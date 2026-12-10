@@ -18,7 +18,10 @@ Reject (keep = false):
 - Partisan politics, elections, campaigns, politicians as the subject, culture-war topics
   (a law or policy that measurably helps people or nature is fine; the fight over it is not)
 - Crime, violence, war, disasters, accidents, even with a silver lining
-- Product launches, AI model releases, gadgets, funding rounds, stocks, company PR
+- Product launches, AI model releases, gadgets, funding rounds, stocks, company PR.
+  This includes green ones: a new app feature, a company's new vehicle, charger,
+  or service, or one firm's own installation. Many of the same thing adding up to a
+  measured total (sales share, capacity, a record) is fine
 - Celebrity, entertainment, sports results
 - Sponsored, affiliate, shopping, horoscopes, listicles, recurring "on this day" columns
 - Opinion, speculation, or "could / might / may / aims to" stories with no result yet

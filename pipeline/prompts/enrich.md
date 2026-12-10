@@ -10,7 +10,9 @@ headline: max 12 words. Plain, specific, present tense. Lead with what happened.
 summary: exactly 2 sentences, max 45 words total. What happened, then the key detail.
   Convert regional number units to plain ones (1 crore = 10 million, 1 lakh = 100,000).
   Write "US" and "UK" without periods.
-whyItMatters: optional, max 15 words. Use null if it would only repeat the summary.
+whyItMatters: max 15 words. The plain reason a reader should care, in terms of people,
+  animals, or the planet. Write one for most stories. Use null only when the summary
+  already says it, or when the text gives no basis for one. Never invent a benefit.
 stage: required, always pick the closest one. early-research (lab, cell, animal, or
   prototype study, and any finding not yet used in the real world), clinical-trial
   (tested in people), approved (cleared by a regulator, court, or lawmakers),
@@ -21,6 +23,8 @@ stage: required, always pick the closest one. early-research (lab, cell, animal,
 location: the most specific real place the story is about, as "City, Country",
   "Region, Country", or "Country". For US stories use the state: "Oakland, California".
   Spell countries out ("United States", "United Kingdom"), never "US" or "UK" here.
+  The place is where the story happens, not where the publisher, a spokesperson,
+  or a press event is. Ignore datelines.
   Use label "Global" with isGlobal true only for worldwide stories. A study run in
   several countries is not global: use null unless the text names one place.
   Use label null if the text does not say. Never guess.

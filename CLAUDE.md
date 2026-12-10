@@ -38,3 +38,7 @@ Local keys go in `.env.local` (git-ignored). In GitHub they are Actions secrets.
 - Per-source cap counts by publisher name, so ScienceDaily's four feeds share one allowance of 4. If a day is short of 36 picks the cap relaxes to 6; the quality bar never relaxes.
 - `seen.json` also remembers items triage rejected, so they are not paid for twice.
 - Defaults taken from PLAN.md section 15: public repo, analytics off, about 3 to 4am Pacific, small "minutes well spent" line.
+- Live site: https://good-news-daily-seven.vercel.app (Vercel Hobby, redeploys on every push, including the bot's daily commit).
+- First real runs (three manual 72h runs on day 1) led to: `max_tokens` 16000 with a halve-and-retry for enrich batches (thinking counts toward the cap), required evidence stage, a second duplicate check on our own headlines (`dropRepeatHeadlines`), a one-time dated retry when a busy feed's newest item is 5+ days old (Good News Network serves a stale cached copy now and then), and stricter triage wording on deals, plans, and product news.
+- A 72h window yields about 55 keepers from 52 feeds. A normal 36h day will be lower; if editions sit under 30 for three days, add feeds before loosening the bar (PLAN.md section 5).
+- The manual "Run workflow" button takes a `since` value (default 36h). Re-running on the same day rebuilds that day's edition from scratch.

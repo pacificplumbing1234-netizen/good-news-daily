@@ -104,3 +104,24 @@ export function dedupe(
   counts.kept = kept.length;
   return { kept: kept.map((k) => k.item), counts };
 }
+
+/** Our own headlines for the same event look alike even when the feed titles did not. */
+export const REPEAT_HEADLINE = 0.4;
+
+/**
+ * Second pass after enrichment: two outlets covering one event can slip past
+ * title dedupe when their feed titles differ. Pass items strongest first; the
+ * first of each look-alike pair is kept.
+ */
+export function dropRepeatHeadlines<T extends { headline: string }>(
+  items: T[],
+): { kept: T[]; dropped: T[] } {
+  const kept: { item: T; tokens: Set<string> }[] = [];
+  const dropped: T[] = [];
+  for (const item of items) {
+    const tokens = titleTokens(item.headline);
+    if (kept.some((k) => jaccard(tokens, k.tokens) >= REPEAT_HEADLINE)) dropped.push(item);
+    else kept.push({ item, tokens });
+  }
+  return { kept: kept.map((k) => k.item), dropped };
+}

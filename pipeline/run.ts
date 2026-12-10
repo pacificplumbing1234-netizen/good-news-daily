@@ -9,7 +9,7 @@ import os from "node:os";
 import path from "node:path";
 import pLimit from "p-limit";
 import { affirm } from "./affirm";
-import { dedupe } from "./dedupe";
+import { dedupe, dropRepeatHeadlines } from "./dedupe";
 import { enrich } from "./enrich";
 import { fetchText } from "./fetch";
 import { resolveImages } from "./images";
@@ -179,9 +179,14 @@ async function main() {
   log(`enriched ${enr.counts.enriched} (dropped ${enr.counts.insufficient} thin, ${enr.counts.invalid} rule breaks)`);
 
   // Hold the ceiling, keeping the strongest.
-  const finalists = [...enr.stories]
-    .sort((a, b) => b.triaged.score - a.triaged.score)
-    .slice(0, CEILING);
+  const strongestFirst = [...enr.stories].sort((a, b) => b.triaged.score - a.triaged.score);
+  // The same event from two outlets, caught by comparing our own headlines.
+  const repeats = dropRepeatHeadlines(strongestFirst);
+  if (repeats.dropped.length > 0) {
+    log(`dropped ${repeats.dropped.length} repeat stories: ${repeats.dropped.map((d) => d.headline).join(" | ")}`);
+  }
+  report.repeatHeadlines = repeats.dropped.map((d) => d.headline);
+  const finalists = repeats.kept.slice(0, CEILING);
   if (finalists.length === 0) throw new Error("no stories survived enrichment");
 
   // 9. Images
