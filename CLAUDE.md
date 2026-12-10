@@ -61,3 +61,11 @@ Local keys go in `.env.local` (git-ignored). In GitHub they are Actions secrets.
 - `/editions` lists past editions; `/editions/[date]` replays one in archive mode (no progress saved). An edition that is a day or more old says so on the first card and the end screen.
 - Vercel Web Analytics component is in the layout (cookie-free). It only records once Blake presses Enable under Analytics in the Vercel project.
 - One font file now (Newsreader roman); nothing in the UI uses italic.
+
+## Third batch (2026-12-10, night)
+
+- Twelve categories now: added `women` (Women & Girls) and `poverty` (Out of Poverty) at Blake's request (girls in school, safer births, wells, clean water, power, income reaching poor communities). Triage routes those stories there ahead of progress, learning, and health.
+- 113 enabled feeds. Charity and UN feeds were hard to find: about 120 probed across three rounds, most block automated readers, are stale, or have no feed. Expect 0 to 2 stories a day in each of the two new categories; a 48h test gave one each.
+- Deviation from PLAN.md section 2.5 ("description only"): the card writer reads up to 2,000 characters of the text a publisher puts in its own feed (`detail` on RawItem), because the first 600 characters of a feature are often an anecdote and good stories were being dropped as too thin. Triage still reads 600. Nothing extra is fetched or displayed.
+- Test runs (`publish` off) now log kept-by-category, near misses with reasons, and titles dropped as too thin. Read those before changing the rubric.
+- Vercel Web Analytics is enabled and receiving page views (checked: the view request returns 200).
