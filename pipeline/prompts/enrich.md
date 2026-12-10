@@ -11,14 +11,18 @@ summary: exactly 2 sentences, max 45 words total. What happened, then the key de
   Convert regional number units to plain ones (1 crore = 10 million, 1 lakh = 100,000).
   Write "US" and "UK" without periods.
 whyItMatters: optional, max 15 words. Use null if it would only repeat the summary.
-stage: early-research (lab, cell, or animal study), clinical-trial, approved,
+stage: required, always pick the closest one. early-research (lab, cell, animal, or
+  prototype study, and any finding not yet used in the real world), clinical-trial
+  (tested in people), approved (cleared by a regulator, court, or lawmakers),
   happening-now (deployed, in effect, observed), or milestone (record, recovery, first).
   For animal or cell studies, say so in the headline, for example "in mice".
   Never use the word "cure" unless the source says a treatment is approved and curative.
   Never write "could", "might", or "may" as if it were a result. Say what was shown.
 location: the most specific real place the story is about, as "City, Country",
   "Region, Country", or "Country". For US stories use the state: "Oakland, California".
-  Use label "Global" with isGlobal true for worldwide stories.
+  Spell countries out ("United States", "United Kingdom"), never "US" or "UK" here.
+  Use label "Global" with isGlobal true only for worldwide stories. A study run in
+  several countries is not global: use null unless the text names one place.
   Use label null if the text does not say. Never guess.
   countryCode: the ISO 3166-1 alpha-2 code for that place, or null if global or unknown.
 imageQuery: 2 to 4 concrete nouns for a stock photo search, such as "sea turtle beach".

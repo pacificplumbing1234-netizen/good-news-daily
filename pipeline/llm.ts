@@ -80,7 +80,7 @@ export async function callStructured<T extends z.ZodType>(opts: {
 
   const response = await getClient().messages.parse({
     model: MODEL,
-    max_tokens: opts.maxTokens ?? 8000,
+    max_tokens: opts.maxTokens ?? 16000,
     // The rubric is identical across batches, so it is cached.
     system: [{ type: "text", text: opts.system, cache_control: { type: "ephemeral" } }],
     messages: [{ role: "user", content: opts.user }],

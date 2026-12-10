@@ -12,7 +12,7 @@ const CardSchema = z.object({
   headline: z.string(),
   summary: z.string(),
   whyItMatters: z.string().nullable(),
-  stage: z.enum(STAGES).nullable(),
+  stage: z.enum(STAGES),
   location: z.object({
     label: z.string().nullable(),
     countryCode: z.string().nullable(),
@@ -87,7 +87,7 @@ function toEnriched(card: Card, triaged: Triaged): Enriched {
     headline: cleanCopy(card.headline).replace(/[.]$/, ""),
     summary: cleanCopy(card.summary),
     whyItMatters: card.whyItMatters ? cleanCopy(card.whyItMatters) : undefined,
-    stage: card.stage ?? undefined,
+    stage: card.stage,
     location: {
       label,
       countryCode: !isGlobal && code && /^[A-Z]{2}$/.test(code) ? code : undefined,
@@ -116,7 +116,7 @@ async function enrichBatch(
     system,
     user: `Write cards for these ${batch.length} stories.\n\n${JSON.stringify(payload, null, 1)}`,
     schema: EnrichSchema,
-    maxTokens: 8000,
+    maxTokens: 16000,
   });
   return result.stories;
 }
@@ -155,6 +155,23 @@ export async function enrich(
               if (isAuthError(err)) throw err;
               log(`enrich batch ${index + 1}/${batches.length} attempt ${attempt} failed: ${describeError(err)}`);
             }
+          }
+          // Still failing (usually a reply that ran out of room): halve the
+          // batch and give each half one more try before giving up on it.
+          if (batch.length > 1) {
+            const mid = Math.ceil(batch.length / 2);
+            const halves = [batch.slice(0, mid), batch.slice(mid)];
+            const rescued: Card[] = [];
+            for (const half of halves) {
+              try {
+                rescued.push(...(await enrichBatch(system, half, fixes)));
+              } catch (err) {
+                if (isAuthError(err)) throw err;
+                counts.failedBatches++;
+                log(`enrich half-batch of ${half.length} failed: ${describeError(err)}`);
+              }
+            }
+            return rescued;
           }
           counts.failedBatches++;
           return [] as Card[];

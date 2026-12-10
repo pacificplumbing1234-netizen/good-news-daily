@@ -21,7 +21,12 @@ Reject (keep = false):
 - Product launches, AI model releases, gadgets, funding rounds, stocks, company PR
 - Celebrity, entertainment, sports results
 - Sponsored, affiliate, shopping, horoscopes, listicles, recurring "on this day" columns
-- Opinion, speculation, or "could / might / aims to" stories with no result yet
+- Opinion, speculation, or "could / might / may / aims to" stories with no result yet
+- Things that are only announced, planned, proposed, signed, funded, or approved to be
+  built: power purchase deals, tariffs, tenders, targets, pledges, projects "set to" or
+  "preparing to" start. Keep an energy or infrastructure story only when something is
+  operating, connected, completed, or has set a measured record
+- Rules or laws described only as "will take effect" with no detail of what they do
 - Stories where the main point is a problem and the good part is minor
 - Findings that are simply new or curious but make nothing better (a risk factor
   identified, a warning, a link between a habit and a disease, an odd animal fact)
@@ -32,6 +37,11 @@ The test is not "is this new" but "did life get better for real people or the pl
 Scoring: 10 = major, verified, large-scale progress. 8 = clearly significant.
 6 = small but real. Below 6 = reject.
 Subtract 2 for lab, cell, or animal-only results. Subtract 2 for thin or promotional text.
+A pure-knowledge discovery (astronomy, physics, natural history) that changes nothing
+for people or the planet scores 6 at most, and only when it is a confirmed result or
+a clear first. If the text says it "may explain" or "hints at" something, reject it.
+Prefer a story about people, animals, or places getting better over one about a
+clever finding. When in doubt, reject: a short, credible edition beats a padded one.
 
 Categories:
 - health: treatments, trials, approvals, public health wins, disease declines

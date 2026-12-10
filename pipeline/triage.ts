@@ -52,7 +52,7 @@ async function triageBatch(system: string, batch: RawItem[]): Promise<Triaged[]>
     system,
     user: `Evaluate these ${batch.length} items.\n\n${JSON.stringify(payload, null, 1)}`,
     schema: TriageSchema,
-    maxTokens: 8000,
+    maxTokens: 16000,
   });
 
   const byId = new Map(batch.map((i) => [i.id, i]));
