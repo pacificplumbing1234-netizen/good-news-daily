@@ -41,7 +41,7 @@ A pure-knowledge discovery (astronomy, physics, natural history) that changes no
 for people or the planet scores 6 at most, and only when it is a confirmed result or
 a clear first. If the text says it "may explain" or "hints at" something, reject it.
 Prefer a story about people, animals, or places getting better over one about a
-clever finding. When in doubt, reject: a short, credible edition beats a padded one.
+clever finding.
 
 Categories:
 - health: treatments, trials, approvals, public health wins, disease declines

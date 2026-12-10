@@ -83,6 +83,8 @@ async function main() {
   log(`fetching ${sources.length} feeds (window ${SINCE_HOURS}h)`);
   const limit = pLimit(8);
   const failed: { id: string; error: string }[] = [];
+  const staleRecovered: string[] = [];
+  const STALE_RETRY_MS = 5 * 86_400_000;
   const perFeed: Record<string, number> = {};
   const raw: RawItem[] = (
     await Promise.all(
@@ -94,7 +96,23 @@ async function main() {
             return [];
           }
           try {
-            const items = await parseFeed(res.text, source);
+            let items = await parseFeed(res.text, source);
+            // Some sites (Good News Network on day 1) now and then hand out a
+            // weeks-old cached copy of a busy feed. Ask once more with a dated
+            // query string and keep whichever copy is newer.
+            const newest = (list: RawItem[]) =>
+              list.reduce((max, i) => Math.max(max, i.publishedAt ? Date.parse(i.publishedAt) : 0), 0);
+            if (items.length >= 10 && now.getTime() - newest(items) > STALE_RETRY_MS) {
+              const retryUrl = `${source.url}${source.url.includes("?") ? "&" : "?"}t=${date}`;
+              const again = await fetchText(retryUrl);
+              if (again.ok) {
+                const fresh = await parseFeed(again.text, source).catch(() => [] as RawItem[]);
+                if (newest(fresh) > newest(items)) {
+                  items = fresh;
+                  staleRecovered.push(source.id);
+                }
+              }
+            }
             perFeed[source.id] = items.length;
             return items;
           } catch (err) {
@@ -106,7 +124,7 @@ async function main() {
     )
   ).flat();
   for (const f of failed) warn(`feed ${f.id} failed: ${f.error}`);
-  report.fetch = { feeds: sources.length, failed, items: raw.length, perFeed };
+  report.fetch = { feeds: sources.length, failed, staleRecovered, items: raw.length, perFeed };
   if (raw.length === 0) throw new Error("no feed returned any items");
 
   // 3. Time window + 4. Prefilter
