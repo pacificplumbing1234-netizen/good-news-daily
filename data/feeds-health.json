@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-10T16:07:16.845Z",
+  "checkedAt": "2026-12-10T16:08:37.286Z",
   "feeds": [
     {
       "id": "gnn",
@@ -8,11 +8,10 @@
       "ok": true,
       "status": 200,
       "itemCount": 40,
-      "newestItem": "2026-11-26T14:00:54.000Z",
-      "itemsPerDay7d": 0,
+      "newestItem": "2026-12-10T16:00:57.000Z",
+      "itemsPerDay7d": 4.4,
       "consecutiveFailures": 0,
-      "disabled": true,
-      "disabledReason": "nothing newer than 14 days"
+      "disabled": false
     },
     {
       "id": "mongabay-upbeat",
@@ -465,8 +464,8 @@
       "ok": true,
       "status": 200,
       "itemCount": 10,
-      "newestItem": "2026-12-10T13:00:00.000Z",
-      "itemsPerDay7d": 1.4,
+      "newestItem": "2026-12-09T15:35:39.000Z",
+      "itemsPerDay7d": 1.1,
       "consecutiveFailures": 0,
       "disabled": false
     },
@@ -579,32 +578,6 @@
       "disabled": false
     },
     {
-      "id": "inspiremore",
-      "name": "InspireMore",
-      "url": "https://www.inspiremore.com/feed/",
-      "ok": true,
-      "status": 200,
-      "itemCount": 10,
-      "newestItem": "2026-10-30T17:00:00.000Z",
-      "itemsPerDay7d": 0,
-      "consecutiveFailures": 0,
-      "disabled": true,
-      "disabledReason": "nothing newer than 14 days"
-    },
-    {
-      "id": "tanks-good-news",
-      "name": "Tank's Good News",
-      "url": "https://tanksgoodnews.com/feed/",
-      "ok": true,
-      "status": 200,
-      "itemCount": 10,
-      "newestItem": "2022-01-13T19:33:44.000Z",
-      "itemsPerDay7d": 0,
-      "consecutiveFailures": 0,
-      "disabled": true,
-      "disabledReason": "nothing newer than 14 days"
-    },
-    {
       "id": "yale-climate-connections",
       "name": "Yale Climate Connections",
       "url": "https://yaleclimateconnections.org/feed/",
@@ -615,45 +588,6 @@
       "itemsPerDay7d": 1.4,
       "consecutiveFailures": 0,
       "disabled": false
-    },
-    {
-      "id": "one-earth",
-      "name": "One Earth",
-      "url": "https://www.oneearth.org/rss/",
-      "ok": false,
-      "status": 404,
-      "itemCount": 0,
-      "newestItem": null,
-      "itemsPerDay7d": 0,
-      "consecutiveFailures": 1,
-      "disabled": false,
-      "error": "HTTP 404"
-    },
-    {
-      "id": "goodnet",
-      "name": "Goodnet",
-      "url": "https://www.goodnet.org/rss",
-      "ok": false,
-      "status": 404,
-      "itemCount": 0,
-      "newestItem": null,
-      "itemsPerDay7d": 0,
-      "consecutiveFailures": 1,
-      "disabled": false,
-      "error": "HTTP 404"
-    },
-    {
-      "id": "unicef",
-      "name": "UNICEF",
-      "url": "https://www.unicef.org/press-releases/rss.xml",
-      "ok": false,
-      "status": 404,
-      "itemCount": 0,
-      "newestItem": null,
-      "itemsPerDay7d": 0,
-      "consecutiveFailures": 1,
-      "disabled": false,
-      "error": "HTTP 404"
     },
     {
       "id": "smithsonian-smart-news",

@@ -38,8 +38,7 @@
     "e039efa3e332": {
       "url": "https://www.sciencedaily.com/releases/2026/12/261209014632.htm",
       "date": "2026-12-10",
-      "r": "published",
-      "t": "A popular superfood could help fight vitamin B12 deficiency"
+      "r": "rejected"
     },
     "96f60b594c63": {
       "url": "https://www.sciencedaily.com/releases/2026/12/261208005148.htm",
@@ -169,7 +168,8 @@
     "66823e7d4a80": {
       "url": "https://www.sciencedaily.com/releases/2026/12/261208005149.htm",
       "date": "2026-12-10",
-      "r": "rejected"
+      "r": "published",
+      "t": "Taking fish oil? A simple switch could help you absorb 25% more omega-3s"
     },
     "3253139299e8": {
       "url": "https://www.sciencedaily.com/releases/2026/12/261202080923.htm",
@@ -389,7 +389,8 @@
     "ddacca7e9bde": {
       "url": "https://phys.org/news/2026-12-rare-idaho-crocodilian-fossils-reveal.html",
       "date": "2026-12-10",
-      "r": "rejected"
+      "r": "published",
+      "t": "Rare Idaho crocodilian fossils reveal ancient links between continents"
     },
     "08fd565f6aa1": {
       "url": "https://phys.org/news/2026-12-longhorn-beetle-genome-reveals-gene.html",
@@ -634,7 +635,8 @@
     "1e08305b7aed": {
       "url": "https://thebetterindia.com/health-care/rajasthan-right-to-health-act-patient-rights-emergency-care-12895544",
       "date": "2026-12-10",
-      "r": "rejected"
+      "r": "published",
+      "t": "Can Hospitals Refuse Emergency Treatment If You Cannot Pay? Understanding Rajasthan’s Right to Health Act"
     },
     "83855e92c45a": {
       "url": "https://thebetterindia.com/wildlife/assam-first-oriental-darter-breeding-colony-12892203",
@@ -1075,8 +1077,7 @@
     "ed23917d87b6": {
       "url": "https://www.anthropocenemagazine.org/2026/12/electric-plasma-cooked-cement-in-seconds-cements-carbon-problem-may-never-be-the-same/",
       "date": "2026-12-10",
-      "r": "published",
-      "t": "Electric plasma cooked cement in seconds. Cement’s carbon problem may never be the same."
+      "r": "rejected"
     },
     "b9f36dda7ccf": {
       "url": "https://www.anthropocenemagazine.org/2026/12/birds-may-not-mind-crowded-cities-as-much-as-we-thought/",
@@ -1449,8 +1450,7 @@
     "472a7ef3b214": {
       "url": "https://science.nasa.gov/missions/chandra/nasas-chandra-confirms-record-breaking-black-hole-pair/",
       "date": "2026-12-10",
-      "r": "published",
-      "t": "NASA’s Chandra Confirms Record-Breaking Black Hole Pair"
+      "r": "rejected"
     },
     "ae6a01c7a8ab": {
       "url": "https://www.optimistdaily.com/2026/12/same-sex-marriage-in-japan-gets-its-first-court-recognition/",
@@ -1674,7 +1674,8 @@
     "7442a006ba07": {
       "url": "https://humanprogress.org/eastern-pacific-leatherbacks-set-a-nesting-record-in-ecuador/",
       "date": "2026-12-10",
-      "r": "rejected"
+      "r": "published",
+      "t": "Eastern Pacific Leatherbacks Set a Nesting Record in Ecuador"
     },
     "e9ebb7c56516": {
       "url": "https://medicalxpress.com/news/2026-12-mri-patients-early-stage-breast.html",
@@ -1693,6 +1694,814 @@
       "date": "2026-12-10",
       "r": "published",
       "t": "Why Bristol is turning rooftops, streets and harbors into wetlands"
+    },
+    "46211ed57c9d": {
+      "url": "https://medicalxpress.com/news/2026-12-falls-short-guidelines-diabetes.html",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "199a16724071": {
+      "url": "https://humanprogress.org/a-new-model-predicts-frontal-crash-dynamics-across-vehicles/",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "986c07f37654": {
+      "url": "https://humanprogress.org/microsofts-faster-more-accurate-speech-model/",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "dfca560bc862": {
+      "url": "https://happyeconews.com/indigenous-rights-in-protected-areas/",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "d4600a3db358": {
+      "url": "https://happyeconews.com/how-ocean-education-is-turning-children-into-conservationists/",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "d1a865ef448c": {
+      "url": "https://happyeconews.com/behind-the-scenes-of-wildlife-rehabilitation-the-heart-hardship-and-hope-behind-every-rescue/",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "3483c476ce14": {
+      "url": "https://happyeconews.com/making-solar-panels-smarter-and-more-efficient/",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "8c3f4da7566a": {
+      "url": "https://happyeconews.com/how-to-choose-a-commercial-dumpster-service-that-helps-your-business-waste-less/",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "9a981d7d4abe": {
+      "url": "https://happyeconews.com/greener-pest-control-for-southern-homes-how-integrated-pest-management-works/",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "9a21e7ab1fd1": {
+      "url": "https://happyeconews.com/mexicos-new-animal-welfare-law/",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "b09ea3eba5f4": {
+      "url": "https://www.vox.com/future-perfect/513786/dengue-vaccine-mosquitoes",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "ed616b8925cc": {
+      "url": "https://www.vox.com/future-perfect/513836/baaja-meat-factory-farm-water-pollution",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "a6fb685db7d6": {
+      "url": "https://www.vox.com/future-perfect/513693/monthly-hiv-pill-prep-prevention",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "fc27b19b7ea6": {
+      "url": "https://www.vox.com/future-perfect/513494/salt-swap-potassium-save-lives",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "95f661badfe0": {
+      "url": "https://electrek.co/2026/12/10/luxury-brand-isnt-giving-up-on-lower-priced-evs/",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "b1e97b66b5fb": {
+      "url": "https://electrek.co/2026/12/10/geely-e5-canada-2027-affordable-chinese-ev/",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "7089c88c675c": {
+      "url": "https://electrek.co/2026/12/10/elon-musk-spacex-wouldnt-pay-up-tesla-tsla-stock/",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "b3517c0196d5": {
+      "url": "https://electrek.co/2026/12/10/renault-geely-zeekr-lynk-co-distribution-brazil-korea-argentina/",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "f6b59d06de80": {
+      "url": "https://electrek.co/2026/12/10/harley-davidsons-electric-motorcycle-company-livewire-just-filed-for-bankruptcy-but-theres-more/",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "980eedd45c0f": {
+      "url": "https://electrek.co/2026/12/09/volkswagen-turns-compact-electric-suv-into-pint-sized-minivan/",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "9cebb7a7377c": {
+      "url": "https://electrek.co/2026/12/09/eve-energy-100c-battery-cell-36-second-charge/",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "41998fb26004": {
+      "url": "https://electrek.co/2026/12/09/hyundais-hydrogen-ev-drove-912-miles-straight-beating-toyotas-world-record/",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "d80d90e3dc14": {
+      "url": "https://electrek.co/2026/12/09/velotric-breeze-1-e-bike-ecoflow-flash-sale-800w-alternator-charger-more/",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "ff59423817a1": {
+      "url": "https://electrek.co/2026/12/09/byds-new-tang-suv-launch-drone-from-its-roof/",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "f673e520cb61": {
+      "url": "https://electrek.co/2026/12/09/rivian-unveils-d2-its-lidar-equipped-uber-set-to-debut-in-2028/",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "9a79ee4c1787": {
+      "url": "https://electrek.co/2026/12/09/rivians-point-to-point-autonomy-is-shockingly-close-to-tesla-fsd/",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "7e56341c9932": {
+      "url": "https://electrek.co/2026/12/09/tesla-megapack-netherlands-mufasa-1-4-gwh-battery/",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "f48c86166982": {
+      "url": "https://electrek.co/2026/12/09/hyundai-santa-fe-sharp-new-look-high-tech-interior-images/",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "bd0187eb07f2": {
+      "url": "https://electrek.co/2026/12/09/mercedes-amg-c-53-electric-671-hp-414-mile-range/",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "9591a7378f1a": {
+      "url": "https://electrek.co/2026/12/09/the-country-where-a-third-of-all-motorcycles-sold-are-electric/",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "368bd8c25d9b": {
+      "url": "https://electrek.co/2026/12/09/woolworths-goes-green-with-41-new-electric-delivery-vans/",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "de87b3ebf157": {
+      "url": "https://electrek.co/2026/12/09/e-bikes-make-great-holiday-gifts-for-teens-but-heres-what-parents-should-know-first/",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "2c8717e6150a": {
+      "url": "https://electrek.co/2026/12/08/tesla-4680-battery-chief-bonne-eggleston-leaves/",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "580423ff499c": {
+      "url": "https://electrek.co/2026/12/08/mitsubishis-new-ev-more-expensive-lease-than-tesla-model-y/",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "613c1d5274d9": {
+      "url": "https://electrek.co/2026/12/08/tesla-2026-holiday-update-fsd-v15-grok-intel/",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "84cb3499fc63": {
+      "url": "https://electrek.co/2026/12/08/ionna-brings-discounted-charging-plug-charge-stellantis-evs/",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "d68daa9c585e": {
+      "url": "https://electrek.co/2026/12/08/ecoflow-christmas-sale-power-station-lectric-e-bikes-segway-more/",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "0a3d87ed284c": {
+      "url": "https://electrek.co/2026/12/08/lexus-tz-on-sale-under-65000-long-range-version-costs-more/",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "43a1f63cbe2c": {
+      "url": "https://electrek.co/2026/12/08/stepranger-pro-60v-review-this-electric-utility-cart-is-way-more-useful-and-fun-than-i-expected/",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "803cca8ed924": {
+      "url": "https://electrek.co/2026/12/08/toyota-readies-highlander-9x-first-extended-range-ev/",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "735bf439e5e5": {
+      "url": "https://electrek.co/2026/12/08/ferrari-ceo-luce-ev-wrong-color-launch/",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "cdd50443f8f9": {
+      "url": "https://electrek.co/2026/12/08/tesla-airstream-electric-rv-robovan-musk/",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "7ef6b4a2b2cb": {
+      "url": "https://electrek.co/2026/12/08/nice-santa-set-to-deliver-gifts-in-a-custom-electric-semi-truck/",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "1341e2131b0a": {
+      "url": "https://electrek.co/2026/12/07/britain-backs-12-big-batteries-and-a-pumped-hydro-comeback/",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "e1420f23b4e0": {
+      "url": "https://electrek.co/2026/12/07/bmw-ditching-ix-for-something-much-better/",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "903960acc0b3": {
+      "url": "https://electrek.co/2026/12/07/house-vote-chinese-car-ban-connected-vehicle-security-act/",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "45a017974111": {
+      "url": "https://electrek.co/2026/12/07/byd-proves-flash-charging-game-changer-22-f-video/",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "c2757a2b2571": {
+      "url": "https://electrek.co/2026/12/07/bluetti-christmas-sale-900wh-nasodium-power-station-aventon-e-bikes-holiday-sale-more/",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "b0562cb940c3": {
+      "url": "https://electrek.co/2026/12/07/10-evs-biggest-price-cuts-over-past-year/",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "aafe717639d8": {
+      "url": "https://electrek.co/2026/12/07/bmw-i3-beats-nearly-every-other-ev-with-468-miles-of-epa-range/",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "e4b04c20ecee": {
+      "url": "https://cleantechnica.com/2026/12/10/electric-barges-battery-logistics-rotterdam-china/",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "de504ed1e3b6": {
+      "url": "https://cleantechnica.com/2026/12/10/an-atlas-of-vanished-places-how-climate-change-is-rewriting-the-books-on-our-shelves/",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "bd1eb3cc0c52": {
+      "url": "https://cleantechnica.com/2026/12/10/making-energy-and-water-affordable-a-policy-agenda-for-michigans-new-leadership/",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "958f5980f3e9": {
+      "url": "https://cleantechnica.com/2026/12/09/teslas-flawed-fsd-referral-program/",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "c1dd73a8e5a0": {
+      "url": "https://cleantechnica.com/2026/12/09/data-centers-power-grab-threatens-u-s-climate-progress/",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "779b2987bc59": {
+      "url": "https://cleantechnica.com/2026/12/09/when-red-tape-pulls-the-plug-on-ev-charging/",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "2f2c44a0c8d5": {
+      "url": "https://cleantechnica.com/2026/12/09/volkswagen-id-polo-achieves-5-stars-in-the-stricter-euro-ncap-safety-test/",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "a77abd84f1e8": {
+      "url": "https://cleantechnica.com/2026/12/09/hyundai-motor-group-breaks-ground-on-new-rd-center-in-india-to-advance-global-development-capabilities/",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "33a6f103c353": {
+      "url": "https://cleantechnica.com/2026/12/09/the-anker-solix-s5000-portable-power-station-cleantechnica-tested/",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "392f11c78837": {
+      "url": "https://cleantechnica.com/2026/12/09/is-wild-tesla-valuation-the-reason-tesla-spacex-arent-merging-or-spacexs/",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "55a200f58cc2": {
+      "url": "https://cleantechnica.com/2026/12/09/387802/",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "2ec6c9f60985": {
+      "url": "https://cleantechnica.com/2026/12/09/wrightbus-hydrogen-buses-battery-supplier/",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "f2c358752c6d": {
+      "url": "https://cleantechnica.com/2026/12/09/waymo-announces-huge-robotaxi-expansion/",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "7d7a7fd4411e": {
+      "url": "https://cleantechnica.com/2026/12/08/western-oems-are-most-of-chinas-overcapacity-problem/",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "472e3883c84f": {
+      "url": "https://cleantechnica.com/2026/12/08/ev-batteries-lmr-research-argonne-oak-ridge-us/",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "787e2295576b": {
+      "url": "https://cleantechnica.com/2026/12/08/sierra-club-reacts-to-tecos-plans-to-retire-coal-at-big-bend-power-plant/",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "389f39b5af16": {
+      "url": "https://cleantechnica.com/2026/12/08/gov-dewine-cements-his-legacy-of-siding-with-coal-industry-over-ohio-with-sb-151-signage/",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "b9680aabdb87": {
+      "url": "https://cleantechnica.com/2026/12/08/victory-court-reaffirms-ruling-against-trumps-illegal-coal-plant-extension/",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "d57da393199b": {
+      "url": "https://cleantechnica.com/2026/12/08/electric-heavy-trucks-more-gears-than-you-think/",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "efd6777cbb77": {
+      "url": "https://cleantechnica.com/2026/12/08/te-and-10-industry-stakeholders-ask-eu-ministers-to-use-the-ets-revision-to-boost-europes-e-fuel-market/",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "23f82fe06523": {
+      "url": "https://cleantechnica.com/2026/12/08/baaja-commercial-rooftop-solar-community-cbre-us/",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "58b748312126": {
+      "url": "https://cleantechnica.com/2026/12/08/solar-power-capacity-doubles-us-baaja-seia-report/",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "472b0e18e6f8": {
+      "url": "https://cleantechnica.com/2026/12/08/why-should-you-care-about-tech-reform/",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "d2c5eba3ad9e": {
+      "url": "https://cleantechnica.com/2026/12/07/the-ss-united-states-has-been-deliberately-sunk-this-is-how-marine-life-will-colonise-the-worlds-largest-artificial-reef/",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "a53394608573": {
+      "url": "https://cleantechnica.com/2026/12/07/elon-musk-has-approval-to-launch-1-million-satellites-an-astronomer-explains-how-this-would-impact-the-sky/",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "1f38cc954e9e": {
+      "url": "https://cleantechnica.com/2026/12/07/the-urander-cybercamp-stargazer-for-the-tesla-cybertruck-cleantechnica-tested/",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "f22120e0c4bf": {
+      "url": "https://cleantechnica.com/2026/12/07/six-months-with-a-byd-sealion-7-bev/",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "034685406667": {
+      "url": "https://cleantechnica.com/2026/12/07/copenhagen-airport-expansion-to-increase-emissions-by-60-by-2050/",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "7942e2716df4": {
+      "url": "https://cleantechnica.com/2026/12/07/natural-gas-generation-set-summer-record-as-renewables-gained-market-share/",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "d4b7914dcfbe": {
+      "url": "https://cleantechnica.com/2026/12/07/trabant-gives-america-a-glimpse-of-a-closed-market-future/",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "9ecc5288f92d": {
+      "url": "https://www.psypost.org/expectations-may-play-a-bigger-role-in-cannabis-stress-relief-than-thc-itself-study-suggests/",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "3c349071a259": {
+      "url": "https://www.psypost.org/a-journalists-joke-about-predicting-the-future-backfired-with-readers-exposing-a-trap-in-science-reporting/",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "30bb522c35df": {
+      "url": "https://www.psypost.org/psychology-says-divorcing-after-your-kids-are-grown-isnt-an-even-split-one-parent-tends-to-grow-closer-while-the-other-quietly-loses-touch/",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "73a90b052a20": {
+      "url": "https://www.psypost.org/asking-if-social-media-hurts-well-being-is-like-asking-if-eating-hurts-your-heart-psychologist-argues/",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "8c59e5e630dd": {
+      "url": "https://www.psypost.org/still-jot-notes-by-hand-instead-of-typing-neuroscientists-tracked-what-it-does-to-your-brain/",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "22554a7a29fb": {
+      "url": "https://www.psypost.org/dark-triad-personality-traits-arent-always-linked-to-less-helping-new-psychology-study-suggests/",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "fefccc070865": {
+      "url": "https://www.psypost.org/psychology-says-high-testosterone-doesnt-mean-youll-be-a-harsher-dad-and-with-one-personal-trait-it-actually-comes-with-warmer-more-responsive-care/",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "a75cfcab8ceb": {
+      "url": "https://www.psypost.org/psychology-says-people-who-embrace-the-lying-flat-lifestyle-tend-to-feel-less-happy-and-the-drop-shows-up-in-just-one-month/",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "a80636be3d0c": {
+      "url": "https://www.psypost.org/your-scrambled-eggs-arent-just-breakfast-scientists-found-eating-at-least-five-a-week-is-linked-to-a-27-percent-lower-alzheimers-risk-d9/",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "8084ce8859d8": {
+      "url": "https://www.psypost.org/astronauts-brains-overcompensate-for-zero-gravity-by-imagining-negative-weight/",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "9dc27153a60d": {
+      "url": "https://www.psypost.org/microdosing-magic-mushrooms-scientists-identify-the-dose-where-effects-become-noticeable/",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "5fd0176868b1": {
+      "url": "https://www.psypost.org/brain-connectivity-in-depression-shifts-along-a-biological-sex-continuum/",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "bb134308940a": {
+      "url": "https://www.psypost.org/psychology-says-men-with-psychopathic-tendencies-dont-dodge-fatherhood-like-you-assume-they-tend-to-have-more-kids-while-investing-less/",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "14f4a4895f0c": {
+      "url": "https://www.psypost.org/new-research-points-to-an-overlooked-cognitive-effect-of-simply-having-a-gun-in-the-room/",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "9e2e288b5dbc": {
+      "url": "https://www.psypost.org/scientists-find-a-hidden-heart-signal-in-babies-during-moments-of-mutual-joy-with-mom/",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "335f48c699f6": {
+      "url": "https://www.psypost.org/is-risky-teen-sexual-behavior-tied-more-to-genes-or-parenting-new-study-offers-an-answer/",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "9bd564eac8e3": {
+      "url": "https://www.psypost.org/psychologists-analyzed-nearly-1-million-facebook-likes-and-found-what-truly-predicts-a-movie-audiences-personality/",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "2700365c3901": {
+      "url": "https://www.psypost.org/psychology-explains-why-putting-off-sleep-hits-many-people-hardest-on-monday-and-tuesday-nights-and-it-isnt-a-lack-of-self-control/",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "bed7f9c8835d": {
+      "url": "https://www.psypost.org/martial-arts-training-does-not-reduce-youth-aggression-study-finds/",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "82211844451b": {
+      "url": "https://www.psypost.org/psychology-says-cuddling-tight-at-bedtime-wasnt-strongly-linked-to-happier-relationships-a-much-simpler-nightly-habit-was/",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "f4c6c8d7d965": {
+      "url": "https://www.news-medical.net/news/20261210/One-in-eight-lung-cancer-patients-had-never-smoked-What-else-could-be-contributing.aspx",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "8b1020ac6916": {
+      "url": "https://www.news-medical.net/news/20261210/Researchers-pinpoint-stressed-brain-cells-driving-emotional-symptoms-in-Parkinsons-disease.aspx",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "e9b5ee33b8fe": {
+      "url": "https://www.news-medical.net/news/20261210/Researchers-identify-inflammatory-pathway-driving-early-lung-cancer-progression.aspx",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "8752f30ef0d7": {
+      "url": "https://www.news-medical.net/news/20261210/Juvenile-mice-develop-parenting-instincts-overnight-through-brain-remodeling.aspx",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "ce08798153ee": {
+      "url": "https://www.news-medical.net/news/20261210/Injectable-hydrogel-shows-promise-in-preventing-breast-implant-complications.aspx",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "13f566f2d1f9": {
+      "url": "https://www.news-medical.net/news/20261210/New-brain-stimulation-pattern-tested-for-Parkinsons-speech-cognitive-symptoms.aspx",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "1e8ff49b7675": {
+      "url": "https://www.news-medical.net/news/20261210/Rising-from-a-chair-gets-harder-with-age-Could-creatine-help.aspx",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "80db2f307e25": {
+      "url": "https://www.news-medical.net/news/20261210/What-happens-to-your-mood-when-you-take-spirulina-for-eight-weeks.aspx",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "3953f5a8d286": {
+      "url": "https://www.news-medical.net/news/20261210/Menopause-symptoms-may-start-before-your-periods-become-irregular.aspx",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "b9ba1df7a89e": {
+      "url": "https://www.news-medical.net/news/20261210/Pregnancy-boosts-resting-metabolism-by-1625.aspx",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "f2cacb4b86f9": {
+      "url": "https://nicenews.com/environment/comedy-wildlife-awards-2026/",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "e8e6a06b86b3": {
+      "url": "https://nicenews.com/culture/untraditional-hanukkah-celebrations-full-of-traditions-jews-of-color/",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "24bd48ee67c7": {
+      "url": "https://yaleclimateconnections.org/2026/12/un-noviembre-templado-pone-fin-al-otono-mas-calido-de-la-historia-de-estados-unidos/",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "2c931657f81a": {
+      "url": "https://yaleclimateconnections.org/2026/12/earth-just-set-a-gobsmacking-new-heat-record/",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "3c07fa8f952a": {
+      "url": "https://yaleclimateconnections.org/2026/12/whats-the-climate-impact-of-biofuels-it-depends-on-what-goes-into-them/",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "28644467309f": {
+      "url": "https://yaleclimateconnections.org/2026/12/a-mild-november-wraps-up-the-warmest-autumn-in-u-s-history/",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "8fb5ae10153b": {
+      "url": "https://yaleclimateconnections.org/2026/12/satellite-data-reveals-more-than-a-hundred-methane-leaks-in-new-mexico-oil-fields/",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "e0d64e90c4cb": {
+      "url": "https://yaleclimateconnections.org/2026/12/la-temporada-de-huracanes-de-2026-en-el-atlantico-ha-terminado/",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "cf324d2ae416": {
+      "url": "https://yaleclimateconnections.org/2026/12/a-dozen-books-of-climate-fiction-and-poetry-for-the-holidays/",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "3c3b70055775": {
+      "url": "https://www.smithsonianmag.com/smart-news/these-iconic-fearsome-velociraptors-may-have-belonged-to-four-different-species-according-to-new-research-180990010/",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "4492ede9b4c7": {
+      "url": "https://www.smithsonianmag.com/smart-news/venus-may-have-once-been-able-to-host-life-but-only-for-a-brief-time-early-in-its-history-computer-simulations-suggest-180990011/",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "033b85adb8f6": {
+      "url": "https://www.smithsonianmag.com/smart-news/a-new-ceremony-is-coming-to-stonehenge-in-2027-four-lucky-couples-can-get-married-at-the-millennia-old-monument-180990012/",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "b0d3c36b847a": {
+      "url": "https://www.smithsonianmag.com/smart-news/what-happens-when-internet-art-enters-the-physical-realm-a-new-exhibition-puts-25-years-of-digitial-works-into-a-giant-desktop-style-gallery-180990006/",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "1ae6df7ee774": {
+      "url": "https://www.smithsonianmag.com/smart-news/napoleon-carried-this-gilded-saber-into-the-pivotal-battle-of-marengo-in-180ss-it-is-now-poised-to-leave-his-family-possession-for-the-first-time-ever-180990007/",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "55fd98c7f204": {
+      "url": "https://www.smithsonianmag.com/smart-news/the-geminid-meteor-shower-peaks-this-weekend-heres-how-to-watch-the-dazzling-display-of-shooting-stars-180990008/",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "e99d28c249f1": {
+      "url": "https://www.smithsonianmag.com/smart-news/these-paper-wasps-recognize-one-anothers-faces-in-a-way-thats-surprisingly-similar-to-how-humans-do-it-study-suggests-180990001/",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "137a32003c0e": {
+      "url": "https://www.smithsonianmag.com/smart-news/former-nasa-contractor-pleads-guilty-to-stealing-a-40000-wheel-from-the-agencys-lunar-rover-and-trying-to-sell-it-on-facebook-180990002/",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "1b7230352a68": {
+      "url": "https://www.smithsonianmag.com/smart-news/extraordinary-objects-including-a-rare-bronze-of-rodin-the-thinker-emerged-from-a-swiss-apartment-they-could-bring-in-millions-at-auction-180990004/",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "3c09738fd33c": {
+      "url": "https://www.smithsonianmag.com/smart-news/thomas-h-begay-one-of-the-last-surviving-world-war-ii-navajo-code-talkers-whose-unbreakable-messages-helped-marines-win-iwo-jima-dies-at-101-180990003/",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "86508aa6b34c": {
+      "url": "https://www.smithsonianmag.com/smart-news/after-years-of-controversy-notre-dame-cathedral-unveils-six-brand-new-stained-glass-windows-illuminating-biblical-scenes-in-contemporary-style-180989999/",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "9b7f53edadd3": {
+      "url": "https://www.smithsonianmag.com/smart-news/a-rare-tropical-sea-snake-washed-ashore-in-california-and-el-nino-might-bring-even-more-of-the-vibrantly-colored-creatures-180990000/",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "7cf1b1311c82": {
+      "url": "https://www.smithsonianmag.com/smart-news/archaeologists-found-42000-year-old-wallaby-bones-on-a-remote-island-in-indonesia-could-humans-have-transported-the-marsupials-by-boat-180989998/",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "763ac639d217": {
+      "url": "https://www.smithsonianmag.com/smart-news/an-astronaut-in-space-just-ran-an-earth-based-marathon-by-strapping-himself-to-a-treadmill-aboard-the-international-space-station-180989993/",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "e88923c24e77": {
+      "url": "https://www.smithsonianmag.com/smart-news/decades-after-looters-ransakced-these-ancient-maya-sites-in-guatemala-archaeologists-are-using-the-same-tunnels-to-reach-untouched-royal-tombs-180989996/",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "77bad9833b69": {
+      "url": "https://www.smithsonianmag.com/smart-news/see-the-first-dazzling-images-snapped-by-nasas-nancy-grace-roman-space-telescope-which-is-still-en-route-to-its-final-destination-180989997/",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "f5e30feaecdb": {
+      "url": "https://www.smithsonianmag.com/smart-news/the-2026-words-of-the-year-are-here-from-slopaganda-to-maxxing-the-choices-highlight-angst-in-the-age-of-ai-180989992/",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "235d6ab9a393": {
+      "url": "https://www.theguardian.com/global-development/2026/dec/10/mining-the-holy-mountain-ecuadorians-fight-to-save-their-sacred-lands",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "f82d11ed344a": {
+      "url": "https://www.theguardian.com/global-development/2026/dec/10/united-arab-emirates-uae-lana-nusseibeh-bully-united-nations-arms-smuggled-sudan",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "0f4a78ef3e5e": {
+      "url": "https://www.theguardian.com/global-development/2026/dec/09/nicaragua-indigenous-people-flee-violence-mining-logging-daniel-ortega",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "5ce8697c09ea": {
+      "url": "https://www.theguardian.com/global-development/2026/dec/09/abdalla-hamdok-sudan-war-failed-state-worse-than-somalia-terrorism-refugees",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "7ee0d5f3fd6d": {
+      "url": "https://www.theguardian.com/global-development/2026/dec/09/polish-religious-conservative-africa-tanzania-ordo-iuris-lgbtq-abortion-sexual-reproductive-rights",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "e181055b7083": {
+      "url": "https://www.theguardian.com/global-development/2026/dec/09/afghanistan-taliban-women-names-erased-public-medical",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "9c3170475863": {
+      "url": "https://civileats.com/2026/12/10/dolores-huertas-true-abundance/",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "9d9990df2dc7": {
+      "url": "https://civileats.com/2026/12/09/epa-to-remove-records-on-pesticides-and-farm-pollution-from-website/",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "551b75004f1d": {
+      "url": "https://civileats.com/2026/12/08/why-jessica-schley-works-to-keep-families-from-losing-ranches/",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "0e191997e6d1": {
+      "url": "https://civileats.com/2026/12/07/lawmakers-reach-compromise-on-farm-bill/",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "df92bdb7fc92": {
+      "url": "https://humanprogress.org/otters-are-now-widespread-across-wales-survey-finds/",
+      "date": "2026-12-10",
+      "r": "published",
+      "t": "Otters Are Now Widespread Across Wales, Survey Finds"
+    },
+    "4906e9f0c008": {
+      "url": "https://www.goodnewsnetwork.org/countrys-few-remaining-old-growth-oak-forests-protected-from-logging-after-rapid-fundraiser/",
+      "date": "2026-12-10",
+      "r": "published",
+      "t": "Country’s Few Remaining Old-Growth Oak Forests Protected from Logging After Rapid Fundraiser"
+    },
+    "9a5b26a208f8": {
+      "url": "https://www.vox.com/future-perfect/513783/wastewater-recycling-toilet-tap-drinking-water-singapore",
+      "date": "2026-12-10",
+      "r": "published",
+      "t": "The future of drinking water is in the toilet"
+    },
+    "450c75b2b4af": {
+      "url": "https://cleantechnica.com/2026/12/08/report-u-s-solar-capacity-surpasses-300-gw-as-solar-storage-drive-76-of-2026-grid-capacity-additions/",
+      "date": "2026-12-10",
+      "r": "published",
+      "t": "REPORT: U.S. Solar Capacity Surpasses 300 GW as Solar & Storage Drive 76% of 2026 Grid Capacity Additions"
+    },
+    "f59d8e608b64": {
+      "url": "https://electrek.co/2026/12/07/us-solar-just-hit-300-gw-it-could-double-in-five-years/",
+      "date": "2026-12-10",
+      "r": "published",
+      "t": "US solar just hit 300 GW. It could double in five years."
+    },
+    "44d9f3f5dc1b": {
+      "url": "https://yaleclimateconnections.org/2026/12/tribal-groups-are-bringing-bison-back-solar-energy-is-powering-their-work/",
+      "date": "2026-12-10",
+      "r": "published",
+      "t": "Tribal groups are bringing bison back. Solar energy is powering their work"
+    },
+    "0d72203b2789": {
+      "url": "https://electrek.co/2026/12/09/global-ev-sales-hit-a-2026-high-as-plug-in-hybrids-stumble/",
+      "date": "2026-12-10",
+      "r": "published",
+      "t": "Global EV sales hit a 2026 high as plug-in hybrids stumble"
+    },
+    "18c1ec150e06": {
+      "url": "https://cleantechnica.com/2026/12/08/environmental-advocates-renew-support-for-offshore-wind-as-americas-first-offshore-wind-project-reaches-a-decade-of-power/",
+      "date": "2026-12-10",
+      "r": "published",
+      "t": "Environmental Advocates Renew Support for Offshore Wind as America’s First Offshore Wind Project Reaches a Decade of Power"
+    },
+    "6c6504a2ec86": {
+      "url": "https://electrek.co/2026/12/09/mumbai-just-launched-a-flying-electric-ferry-that-could-cut-2-hour-trips-to-20-minutes/",
+      "date": "2026-12-10",
+      "r": "published",
+      "t": "Mumbai just launched a flying electric ferry that could cut 2-hour trips to 20 minutes"
+    },
+    "eae24a0a5925": {
+      "url": "https://www.smithsonianmag.com/smart-news/scientists-flew-a-drone-through-whale-blows-to-collect-the-creatures-snot-its-a-promising-new-way-to-sample-the-animals-dna-180989994/",
+      "date": "2026-12-10",
+      "r": "published",
+      "t": "Scientists Flew a Drone Through Whale Blows to Collect the Creatures' Snot. It's a Promising New Way to Sample the Animals' DNA"
+    },
+    "f680af4a3b4c": {
+      "url": "https://electrek.co/2026/12/10/uber-ev-drivers-can-now-fast-charge-without-leaving-the-app/",
+      "date": "2026-12-10",
+      "r": "published",
+      "t": "Uber EV drivers can now fast-charge without leaving the app"
+    },
+    "7e1df9e7f81d": {
+      "url": "https://civileats.com/2026/12/09/the-organizers-who-helped-detroit-became-a-leader-in-urban-agriculture/",
+      "date": "2026-12-10",
+      "r": "published",
+      "t": "The Organizers Who Helped Detroit Become a Leader in Urban Agriculture"
+    },
+    "8b14c2f76f00": {
+      "url": "https://www.goodnewsnetwork.org/teen-turns-chicken-coop-into-support-for-students-in-zimbabwe/",
+      "date": "2026-12-10",
+      "r": "published",
+      "t": "14-Year-Old Who Raised Chickens to Feed his Family Turned Egg Business into Cash for Schools in Zimbabwe"
     }
   }
 }

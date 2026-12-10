@@ -1,14 +1,14 @@
 {
   "date": "2026-12-10",
-  "generatedAt": "2026-12-10T16:05:28.964Z",
+  "generatedAt": "2026-12-10T16:10:26.702Z",
   "stories": [
     {
       "id": "0ba0821a7bbb",
-      "slug": "deaths-from-unsafe-water-and-sanitation-nearly-halved-since",
+      "slug": "deaths-from-unsafe-water-and-sanitation-fall-by-nearly-half",
       "category": "health",
-      "headline": "Deaths from unsafe water and sanitation nearly halved since 2000",
-      "summary": "The World Health Organization estimates that water, sanitation and hygiene improvements saved 3.8 million lives since 2000, including 285,000 in 2023 alone. Deaths linked to unsafe water and sanitation nearly halved between 2000 and 2023.",
-      "stage": "milestone",
+      "headline": "Deaths from unsafe water and sanitation fall by nearly half",
+      "summary": "WHO estimates that improvements in water, sanitation and hygiene saved 3.8 million lives since 2000, including 285,000 in 2023. Deaths attributable to unsafe WASH nearly halved between 2000 and 2023.",
+      "stage": "happening-now",
       "location": {
         "label": "Global",
         "isGlobal": true
@@ -28,63 +28,192 @@
       "score": 9
     },
     {
-      "id": "ae6a01c7a8ab",
-      "slug": "japanese-court-recognizes-same-sex-marriage-contracted-in-fr",
-      "category": "progress",
-      "headline": "Japanese court recognizes same-sex marriage contracted in France",
-      "summary": "A Japanese family court ordered the city of Amagasaki to register the marriage of two women who wed in France. It is the first known ruling in Japan recognizing a same-sex couple married abroad as legally married at home.",
-      "stage": "approved",
+      "id": "df92bdb7fc92",
+      "slug": "otters-now-found-at-93-of-surveyed-sites-across-wales",
+      "category": "planet",
+      "headline": "Otters now found at 93% of surveyed sites across Wales",
+      "summary": "A survey found signs of otters at 93% of sites checked across Wales. The results cap nearly 50 years of monitoring that tracked the species' recovery and spread.",
+      "stage": "happening-now",
       "location": {
-        "label": "Amagasaki, Japan",
-        "countryCode": "JP",
+        "label": "Wales, United Kingdom",
+        "countryCode": "GB",
         "isGlobal": false
       },
       "source": {
-        "name": "The Optimist Daily",
-        "url": "https://www.optimistdaily.com/2026/12/same-sex-marriage-in-japan-gets-its-first-court-recognition/"
+        "name": "Human Progress",
+        "url": "https://humanprogress.org/otters-are-now-widespread-across-wales-survey-finds/"
       },
-      "publishedAt": "2026-12-08T00:00:12.000Z",
+      "publishedAt": "2026-12-10T16:03:17.000Z",
       "image": {
-        "url": "https://www.optimistdaily.com/wp-content/uploads/judge-wooden-mallet-symbol-of-Depositphotos_255507734_S.jpg",
+        "url": "https://humanprogress.org/wp-content/uploads/2026/12/image-54.png",
         "kind": "publisher",
-        "credit": "Photo: The Optimist Daily",
-        "creditUrl": "https://www.optimistdaily.com/2026/12/same-sex-marriage-in-japan-gets-its-first-court-recognition/",
-        "alt": "Photo from the The Optimist Daily story"
+        "credit": "Photo: Human Progress",
+        "creditUrl": "https://humanprogress.org/otters-are-now-widespread-across-wales-survey-finds/",
+        "alt": "Photo from the Human Progress story"
       },
       "score": 8
     },
     {
-      "id": "b3c46c1ac6fb",
-      "slug": "most-breast-cancer-patients-who-skipped-surgery-showed-no-di",
+      "id": "f90227e574b5",
+      "slug": "atlanta-hospital-reaches-1-000-transplants-in-one-year-a-fir",
       "category": "health",
-      "headline": "Most breast cancer patients who skipped surgery showed no distant spread",
-      "summary": "In a phase 3 trial, women with early HER2-positive breast cancer and no detectable disease after treatment skipped surgery. 98.5% were free of distant metastasis after a median of 4.3 years, based on results presented at a major breast cancer symposium.",
-      "stage": "clinical-trial",
+      "headline": "Atlanta hospital reaches 1,000 transplants in one year, a first",
+      "summary": "Emory University Hospital's Transplant Center became the first in US history to perform 1,000 successful organ transplants in one year. The 1,000th patient received a new kidney.",
+      "stage": "milestone",
       "location": {
-        "label": null,
+        "label": "Atlanta, Georgia",
+        "countryCode": "US",
         "isGlobal": false
       },
       "source": {
-        "name": "Medical Xpress",
-        "url": "https://medicalxpress.com/news/2026-12-women-early-stage-her2-positive.html"
+        "name": "Good News Network",
+        "url": "https://www.goodnewsnetwork.org/atlanta-hospital-becomes-first-in-us-history-to-perform-1000-transplants-in-a-single-year/"
       },
-      "publishedAt": "2026-12-10T13:20:01.000Z",
+      "publishedAt": "2026-12-09T12:30:04.000Z",
       "image": {
-        "url": "https://scx1.b-cdn.net/csz/news/800a/2022/prostate-cancer-1.jpg",
+        "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/William-Kitchens-MD-R-performs-Jarquavis-Goobers-transplant-surgery-as-another-member-of-the-transplant-team-assists.-Photo-by-Daniel-Varnado-Emory-Healthcare.jpg",
         "kind": "publisher",
-        "credit": "Photo: Medical Xpress",
-        "creditUrl": "https://medicalxpress.com/news/2026-12-women-early-stage-her2-positive.html",
-        "alt": "Photo from the Medical Xpress story"
+        "credit": "Photo: Good News Network",
+        "creditUrl": "https://www.goodnewsnetwork.org/atlanta-hospital-becomes-first-in-us-history-to-perform-1000-transplants-in-a-single-year/",
+        "alt": "Photo from the Good News Network story"
+      },
+      "score": 8
+    },
+    {
+      "id": "4906e9f0c008",
+      "slug": "activists-save-rare-lithuanian-old-growth-oak-woodland-from",
+      "category": "planet",
+      "headline": "Activists save rare Lithuanian old-growth oak woodland from logging",
+      "summary": "A successful fundraising campaign protected one of the few remaining old-growth woodlands in Lithuania. The mature oaks, aged 130 to 140 years, shelter wildlife including Ural owls, capercaillie and grey-headed woodpeckers.",
+      "stage": "milestone",
+      "location": {
+        "label": "Lithuania",
+        "countryCode": "LT",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Good News Network",
+        "url": "https://www.goodnewsnetwork.org/countrys-few-remaining-old-growth-oak-forests-protected-from-logging-after-rapid-fundraiser/"
+      },
+      "publishedAt": "2026-12-10T16:00:57.000Z",
+      "image": {
+        "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/A-forest-in-Kaunas-Lithuania-credit-unsplash-e1796916476966.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Good News Network",
+        "creditUrl": "https://www.goodnewsnetwork.org/countrys-few-remaining-old-growth-oak-forests-protected-from-logging-after-rapid-fundraiser/",
+        "alt": "Photo from the Good News Network story"
+      },
+      "score": 8
+    },
+    {
+      "id": "0268426d8cbb",
+      "slug": "electric-cars-outsold-petrol-only-cars-in-the-european-union",
+      "category": "energy",
+      "headline": "Electric cars outsold petrol-only cars in the European Union last year",
+      "summary": "More people in the European Union bought fully electric cars than cars running on petrol alone over the past year. The shift marks a threshold in the region's move away from petrol.",
+      "stage": "milestone",
+      "location": {
+        "label": "European Union",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Good Good Good",
+        "url": "https://www.goodgoodgood.co/articles/electric-vehicles-outselling-gas-europe"
+      },
+      "publishedAt": "2026-12-10T15:29:00.000Z",
+      "image": {
+        "url": "https://cdn.prod.website-files.com/6ac7f2e22eaacd2873850a17/6b1ac31aedaf3a7db50c9544_6b1ac317ac2dea16374a45c3_electric-vehicles-outselling-gas-europe-featured.jpeg",
+        "kind": "publisher",
+        "credit": "Photo: Good Good Good",
+        "creditUrl": "https://www.goodgoodgood.co/articles/electric-vehicles-outselling-gas-europe",
+        "alt": "Photo from the Good Good Good story"
+      },
+      "score": 8
+    },
+    {
+      "id": "0a4a9d47d802",
+      "slug": "malaria-efforts-have-saved-an-estimated-15-million-lives-sin",
+      "category": "health",
+      "headline": "Malaria efforts have saved an estimated 15 million lives since 2000",
+      "summary": "Global efforts to fight malaria prevented an estimated 2.5 billion cases since 2000, according to the World Health Organization. The agency said progress is slowing.",
+      "stage": "milestone",
+      "location": {
+        "label": "Global",
+        "isGlobal": true
+      },
+      "source": {
+        "name": "UN News",
+        "url": "https://news.un.org/feed/view/en/story/2026/12/1168965"
+      },
+      "publishedAt": "2026-12-09T12:00:00.000Z",
+      "image": {
+        "url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/22-05-2026-UNFPA-Cent-African-Rep-01.jpg/image560x340cropped.jpg",
+        "kind": "publisher",
+        "credit": "Photo: UN News",
+        "creditUrl": "https://news.un.org/feed/view/en/story/2026/12/1168965",
+        "alt": "Photo from the UN News story"
+      },
+      "score": 8
+    },
+    {
+      "id": "9a5b26a208f8",
+      "slug": "singapore-has-reused-nearly-all-its-wastewater-since-2002",
+      "category": "planet",
+      "headline": "Singapore has reused nearly all its wastewater since 2002",
+      "summary": "Singapore has reused nearly all water passing through its plumbing since 2002, including flushed toilet water. A microbiologist says treated toilet water tastes like any other water.",
+      "stage": "happening-now",
+      "location": {
+        "label": "Singapore",
+        "countryCode": "SG",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Vox Future Perfect",
+        "url": "https://www.vox.com/future-perfect/513783/wastewater-recycling-toilet-tap-drinking-water-singapore"
+      },
+      "publishedAt": "2026-12-10T13:00:00.000Z",
+      "image": {
+        "url": "https://platform.vox.com/wp-content/uploads/sites/2/2026/12/Vox_LucyJones_Water.jpg?quality=90&strip=all&crop=0,0,100,100",
+        "kind": "publisher",
+        "credit": "Photo: Vox Future Perfect",
+        "creditUrl": "https://www.vox.com/future-perfect/513783/wastewater-recycling-toilet-tap-drinking-water-singapore",
+        "alt": "Photo from the Vox Future Perfect story"
+      },
+      "score": 8
+    },
+    {
+      "id": "450c75b2b4af",
+      "slug": "us-solar-capacity-passes-300-gigawatts-as-it-leads-new-grid",
+      "category": "energy",
+      "headline": "US solar capacity passes 300 gigawatts as it leads new grid additions",
+      "summary": "The United States passed 300 gigawatts of cumulative solar capacity in Q3 2026. Solar and storage drove 76% of 2026 grid capacity additions, and recently passed permitting reform is expected to speed deployment.",
+      "stage": "milestone",
+      "location": {
+        "label": "United States",
+        "countryCode": "US",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "CleanTechnica",
+        "url": "https://cleantechnica.com/2026/12/08/report-u-s-solar-capacity-surpasses-300-gw-as-solar-storage-drive-76-of-2026-grid-capacity-additions/"
+      },
+      "publishedAt": "2026-12-09T00:30:01.000Z",
+      "image": {
+        "url": "https://cleantechnica.com/wp-content/uploads/2023/12/CleanTechnica-Solar-Panel-Farm-2-watermark.jpeg",
+        "kind": "publisher",
+        "credit": "Photo: CleanTechnica",
+        "creditUrl": "https://cleantechnica.com/2026/12/08/report-u-s-solar-capacity-surpasses-300-gw-as-solar-storage-drive-76-of-2026-grid-capacity-additions/",
+        "alt": "Photo from the CleanTechnica story"
       },
       "score": 8
     },
     {
       "id": "739c1ecc82e1",
-      "slug": "nonviolent-training-cuts-state-repression-in-sudanese-villag",
+      "slug": "nonviolent-action-training-cuts-state-repression-in-sudanese",
       "category": "progress",
-      "headline": "Nonviolent training cuts state repression in Sudanese villages",
-      "summary": "Training in nonviolent action and peacebuilding helped reduce state repression in small, rural, war-torn villages in Sudan. A new study in the journal Nature Human Behaviour reported the result.",
-      "stage": "happening-now",
+      "headline": "Nonviolent action training cuts state repression in Sudanese villages",
+      "summary": "Training in nonviolent action and peacebuilding helped reduce state repression in small, rural villages in Sudan. The findings come from a new study published in Nature Human Behaviour.",
+      "stage": "early-research",
       "location": {
         "label": "Sudan",
         "countryCode": "SD",
@@ -102,143 +231,40 @@
         "creditUrl": "https://phys.org/news/2026-12-nonviolent-action-peacebuilding-state-repression.html",
         "alt": "Photo from the Phys.org story"
       },
-      "score": 7
+      "score": 8
     },
     {
-      "id": "e9ebb7c56516",
-      "slug": "mri-helps-identify-early-breast-cancer-patients-who-can-skip",
+      "id": "874990b399d8",
+      "slug": "kidney-drugs-reduce-protein-loss-in-children-with-genetic-ki",
       "category": "health",
-      "headline": "MRI helps identify early breast cancer patients who can skip radiation",
-      "summary": "Preoperative MRI picked out stage 1 breast cancer patients who were safe to skip radiotherapy after breast-conserving surgery. The findings come from 10-year follow-up data presented at a major breast cancer symposium.",
+      "headline": "Kidney drugs reduce protein loss in children with genetic kidney disease",
+      "summary": "The first large-scale international study of its kind, across 37 pediatric nephrology centers, found nearly 30% of children with these conditions responded to the drugs. Earlier studies had considered the effects short-lived, so the result challenges that view.",
       "stage": "clinical-trial",
       "location": {
-        "label": null,
+        "label": "Hong Kong",
+        "countryCode": "HK",
         "isGlobal": false
       },
       "source": {
         "name": "Medical Xpress",
-        "url": "https://medicalxpress.com/news/2026-12-mri-patients-early-stage-breast.html"
+        "url": "https://medicalxpress.com/news/2026-12-calcineurin-inhibitors-proteinuria-genetic-podocytopathies.html"
       },
-      "publishedAt": "2026-12-10T13:10:04.000Z",
+      "publishedAt": "2026-12-10T15:00:12.000Z",
       "image": {
-        "url": "https://scx1.b-cdn.net/csz/news/800a/2026/mri-scan-1.jpg",
+        "url": "https://scx1.b-cdn.net/csz/news/800a/2026/study-finds-calcineuri.jpg",
         "kind": "publisher",
         "credit": "Photo: Medical Xpress",
-        "creditUrl": "https://medicalxpress.com/news/2026-12-mri-patients-early-stage-breast.html",
+        "creditUrl": "https://medicalxpress.com/news/2026-12-calcineurin-inhibitors-proteinuria-genetic-podocytopathies.html",
         "alt": "Photo from the Medical Xpress story"
-      },
-      "score": 8
-    },
-    {
-      "id": "cd96d631f28b",
-      "slug": "india-s-lpg-connections-rise-from-145-million-to-334-million",
-      "category": "progress",
-      "headline": "India's LPG connections rise from 145 million to 334 million since 2014",
-      "summary": "LPG connections across India rose from 145 million in 2014 to 334 million in 2026. About 106 million of them are under the Pradhan Mantri Ujjwala Yojana, a scheme for poor households.",
-      "whyItMatters": "Officials link the expansion to the ministry's poverty reduction work.",
-      "stage": "happening-now",
-      "location": {
-        "label": "India",
-        "countryCode": "IN",
-        "isGlobal": false
-      },
-      "source": {
-        "name": "Human Progress",
-        "url": "https://humanprogress.org/lpg-access-has-expanded-across-india-since-2014/"
-      },
-      "publishedAt": "2026-12-09T22:24:45.000Z",
-      "image": {
-        "url": "https://humanprogress.org/wp-content/uploads/2026/12/image-43.png",
-        "kind": "publisher",
-        "credit": "Photo: Human Progress",
-        "creditUrl": "https://humanprogress.org/lpg-access-has-expanded-across-india-since-2014/",
-        "alt": "Photo from the Human Progress story"
       },
       "score": 7
-    },
-    {
-      "id": "16c7097f903d",
-      "slug": "skipping-lymph-node-surgery-did-not-worsen-breast-cancer-out",
-      "category": "health",
-      "headline": "Skipping lymph node surgery did not worsen breast cancer outcomes in trial",
-      "summary": "In the NEONOD2 trial, breast cancer patients with micrometastases in sentinel lymph nodes after chemotherapy skipped axillary lymph node dissection. Their cancer outcomes were no worse than those of patients with no nodal disease who did not have the surgery.",
-      "stage": "clinical-trial",
-      "location": {
-        "label": null,
-        "isGlobal": false
-      },
-      "source": {
-        "name": "Medical Xpress",
-        "url": "https://medicalxpress.com/news/2026-12-axillary-safely-omitted-breast-cancer.html"
-      },
-      "publishedAt": "2026-12-10T13:10:02.000Z",
-      "image": {
-        "url": "https://scx1.b-cdn.net/csz/news/800a/2022/breast-cancer-3.jpg",
-        "kind": "publisher",
-        "credit": "Photo: Medical Xpress",
-        "creditUrl": "https://medicalxpress.com/news/2026-12-axillary-safely-omitted-breast-cancer.html",
-        "alt": "Photo from the Medical Xpress story"
-      },
-      "score": 8
-    },
-    {
-      "id": "11d6693b1a40",
-      "slug": "montana-college-offers-seven-week-welding-course-for-in-dema",
-      "category": "progress",
-      "headline": "Montana college offers seven-week welding course for in-demand jobs",
-      "summary": "Great Falls College offers a seven-week welding program that provides a fast route into in-demand work. The story follows a newly divorced former stay-at-home mom who had been working a low-paying health care job when she learned about it.",
-      "stage": "happening-now",
-      "location": {
-        "label": "Great Falls, Montana",
-        "countryCode": "US",
-        "isGlobal": false
-      },
-      "source": {
-        "name": "Reasons to be Cheerful",
-        "url": "https://reasonstobecheerful.world/montana-college-microcredentials/"
-      },
-      "publishedAt": "2026-12-10T15:53:44.000Z",
-      "image": {
-        "url": "https://reasonstobecheerful.world/wp-content/uploads/2026/12/HE-montana-workforce-training-1-1.jpg",
-        "kind": "publisher",
-        "credit": "Photo: Reasons to be Cheerful",
-        "creditUrl": "https://reasonstobecheerful.world/montana-college-microcredentials/",
-        "alt": "Photo from the Reasons to be Cheerful story"
-      },
-      "score": 6
-    },
-    {
-      "id": "203780792e29",
-      "slug": "modern-cystic-fibrosis-drugs-let-many-patients-live-longer-l",
-      "category": "health",
-      "headline": "Modern cystic fibrosis drugs let many patients live longer lives",
-      "summary": "Medicines targeting the genetic mutations that cause cystic fibrosis came into wide use after the Food and Drug Administration approved triple-combination therapy in 2019. The therapies have made the condition a manageable chronic illness for many of the roughly 40,000 Americans living with it.",
-      "stage": "approved",
-      "location": {
-        "label": "United States",
-        "countryCode": "US",
-        "isGlobal": false
-      },
-      "source": {
-        "name": "Human Progress",
-        "url": "https://humanprogress.org/new-drugs-help-many-with-cystic-fibrosis-live-longer/"
-      },
-      "publishedAt": "2026-12-09T22:24:02.000Z",
-      "image": {
-        "url": "https://humanprogress.org/wp-content/uploads/2026/12/image-42.png",
-        "kind": "publisher",
-        "credit": "Photo: Human Progress",
-        "creditUrl": "https://humanprogress.org/new-drugs-help-many-with-cystic-fibrosis-live-longer/",
-        "alt": "Photo from the Human Progress story"
-      },
-      "score": 8
     },
     {
       "id": "90527f79e7c3",
-      "slug": "fire-management-cut-late-dry-season-blazes-in-australian-sav",
+      "slug": "fire-management-cuts-late-season-savanna-fires-in-australia",
       "category": "planet",
-      "headline": "Fire management cut late dry season blazes in Australian savannas",
-      "summary": "Sustained fire management reduced late-dry-season fires in Australia's tropical savannas by more than two-thirds. The projects covered 17 million hectares, roughly the size of Cambodia.",
+      "headline": "Fire management cuts late-season savanna fires in Australia by over two-thirds",
+      "summary": "Sustained fire management across projects covering 17 million hectares cut late dry season fires in Australia's tropical savannas. The area is roughly the size of Cambodia, according to a new study in an international journal.",
       "stage": "happening-now",
       "location": {
         "label": "Australia",
@@ -260,36 +286,493 @@
       "score": 8
     },
     {
-      "id": "0a4a9d47d802",
-      "slug": "global-malaria-efforts-have-saved-an-estimated-15-million-li",
+      "id": "f59d8e608b64",
+      "slug": "us-solar-capacity-tops-300-gigawatts-with-texas-leading",
+      "category": "energy",
+      "headline": "US solar capacity tops 300 gigawatts, with Texas leading",
+      "summary": "The US passed 300 gigawatts of installed solar capacity in the third quarter of 2026. Texas overtook California to become the largest solar state by total capacity.",
+      "stage": "milestone",
+      "location": {
+        "label": "Texas, United States",
+        "countryCode": "US",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Electrek",
+        "url": "https://electrek.co/2026/12/07/us-solar-just-hit-300-gw-it-could-double-in-five-years/"
+      },
+      "publishedAt": "2026-12-08T05:01:00.000Z",
+      "image": {
+        "url": "https://electrek.co/wp-content/uploads/sites/3/2026/10/Cold-Creek-solar-park-Roncelli.jpg?quality=82&strip=all&w=1200",
+        "kind": "publisher",
+        "credit": "Photo: Electrek",
+        "creditUrl": "https://electrek.co/2026/12/07/us-solar-just-hit-300-gw-it-could-double-in-five-years/",
+        "alt": "Photo from the Electrek story"
+      },
+      "score": 8
+    },
+    {
+      "id": "f95daaa7986e",
+      "slug": "nearly-4-million-syrians-return-home-after-two-years-of-tran",
+      "category": "progress",
+      "headline": "Nearly 4 million Syrians return home after two years of transition",
+      "summary": "The UN refugee agency said nearly 4 million Syrian refugees and displaced people have returned home in the two years since the political transition. It called for sustained international support as humanitarian funding falls short.",
+      "whyItMatters": "Returns continue even as aid funding falls short of need.",
+      "stage": "happening-now",
+      "location": {
+        "label": "Syria",
+        "countryCode": "SY",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "UN News",
+        "url": "https://news.un.org/feed/view/en/story/2026/12/1168961"
+      },
+      "publishedAt": "2026-12-08T12:00:00.000Z",
+      "image": {
+        "url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/08-12-2026-UNHCR-Syria.jpg/image560x340cropped.jpg",
+        "kind": "publisher",
+        "credit": "Photo: UN News",
+        "creditUrl": "https://news.un.org/feed/view/en/story/2026/12/1168961",
+        "alt": "Photo from the UN News story"
+      },
+      "score": 7
+    },
+    {
+      "id": "b3c46c1ac6fb",
+      "slug": "most-early-breast-cancer-patients-who-skipped-surgery-stayed",
       "category": "health",
-      "headline": "Global malaria efforts have saved an estimated 15 million lives since 2000",
-      "summary": "An estimated 2.5 billion malaria cases have been prevented since 2000, according to the World Health Organization. The WHO said on Wednesday that progress against the disease is slowing.",
+      "headline": "Most early breast cancer patients who skipped surgery stayed free of spread",
+      "summary": "Among women with early HER2-positive breast cancer and no detectable disease after treatment, 98.5% of those who skipped surgery were free of distant spread after a median of 4.3 years. Results from the phase 3 AMATERAS-BC trial were presented at a San Antonio symposium.",
+      "stage": "clinical-trial",
+      "location": {
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Medical Xpress",
+        "url": "https://medicalxpress.com/news/2026-12-women-early-stage-her2-positive.html"
+      },
+      "publishedAt": "2026-12-10T13:20:01.000Z",
+      "image": {
+        "url": "https://scx1.b-cdn.net/csz/news/800a/2022/prostate-cancer-1.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Medical Xpress",
+        "creditUrl": "https://medicalxpress.com/news/2026-12-women-early-stage-her2-positive.html",
+        "alt": "Photo from the Medical Xpress story"
+      },
+      "score": 7
+    },
+    {
+      "id": "ddacca7e9bde",
+      "slug": "idaho-fossils-reveal-a-cat-sized-crocodile-ancestor-100-mill",
+      "category": "science",
+      "headline": "Idaho fossils reveal a cat-sized crocodile ancestor 100 million years ago",
+      "summary": "A newly described crocodile ancestor the size of a house cat lived in southeastern Idaho 100 million years ago. It hunted on land, and it is the first North American example of a rare group previously found only in Asia and Europe.",
+      "stage": "early-research",
+      "location": {
+        "label": "Southeastern Idaho, United States",
+        "countryCode": "US",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Phys.org",
+        "url": "https://phys.org/news/2026-12-rare-idaho-crocodilian-fossils-reveal.html"
+      },
+      "publishedAt": "2026-12-10T10:00:29.000Z",
+      "image": {
+        "url": "https://scx1.b-cdn.net/csz/news/800a/2026/rare-idaho-crocodilian.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Phys.org",
+        "creditUrl": "https://phys.org/news/2026-12-rare-idaho-crocodilian-fossils-reveal.html",
+        "alt": "Photo from the Phys.org story"
+      },
+      "score": 6
+    },
+    {
+      "id": "44d9f3f5dc1b",
+      "slug": "northern-cheyenne-tribe-uses-solar-power-to-help-bring-bison",
+      "category": "planet",
+      "headline": "Northern Cheyenne tribe uses solar power to help bring bison back",
+      "summary": "The Northern Cheyenne tribe in Montana is running a solar and battery system on its remote ranch. The system powers the tribe's work to bring bison back.",
+      "stage": "happening-now",
+      "location": {
+        "label": "Montana, United States",
+        "countryCode": "US",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Yale Climate Connections",
+        "url": "https://yaleclimateconnections.org/2026/12/tribal-groups-are-bringing-bison-back-solar-energy-is-powering-their-work/"
+      },
+      "publishedAt": "2026-12-10T11:59:00.000Z",
+      "image": {
+        "url": "https://i0.wp.com/yaleclimateconnections.org/wp-content/uploads/2026/12/121026_bison_1600.jpg?fit=1024%2C576&ssl=1",
+        "kind": "publisher",
+        "credit": "Photo: Yale Climate Connections",
+        "creditUrl": "https://yaleclimateconnections.org/2026/12/tribal-groups-are-bringing-bison-back-solar-energy-is-powering-their-work/",
+        "alt": "Photo from the Yale Climate Connections story"
+      },
+      "score": 7
+    },
+    {
+      "id": "0d72203b2789",
+      "slug": "global-electric-vehicle-sales-hit-a-2026-high-in-november",
+      "category": "energy",
+      "headline": "Global electric vehicle sales hit a 2026 high in November",
+      "summary": "Global EV sales reached 2.26 million in November, the best month of 2026 so far. Fully electric vehicle sales rose more than 20% from a year earlier, while plug-in hybrid sales fell 13%.",
       "stage": "milestone",
       "location": {
         "label": "Global",
         "isGlobal": true
       },
       "source": {
-        "name": "UN News",
-        "url": "https://news.un.org/feed/view/en/story/2026/12/1168965"
+        "name": "Electrek",
+        "url": "https://electrek.co/2026/12/09/global-ev-sales-hit-a-2026-high-as-plug-in-hybrids-stumble/"
       },
-      "publishedAt": "2026-12-09T12:00:00.000Z",
+      "publishedAt": "2026-12-10T00:01:00.000Z",
       "image": {
-        "url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/22-05-2026-UNFPA-Cent-African-Rep-01.jpg/image560x340cropped.jpg",
+        "url": "https://electrek.co/wp-content/uploads/sites/3/2026/12/Renault-5-etech.jpg?quality=82&strip=all&w=1600",
         "kind": "publisher",
-        "credit": "Photo: UN News",
-        "creditUrl": "https://news.un.org/feed/view/en/story/2026/12/1168965",
-        "alt": "Photo from the UN News story"
+        "credit": "Photo: Electrek",
+        "creditUrl": "https://electrek.co/2026/12/09/global-ev-sales-hit-a-2026-high-as-plug-in-hybrids-stumble/",
+        "alt": "Photo from the Electrek story"
       },
-      "score": 8
+      "score": 7
+    },
+    {
+      "id": "ae6a01c7a8ab",
+      "slug": "japanese-court-orders-city-to-recognize-same-sex-marriage-fr",
+      "category": "progress",
+      "headline": "Japanese court orders city to recognize same-sex marriage from France",
+      "summary": "A family court in Japan ordered the city of Amagasaki to register the marriage of two women who wed in France. It is the first known Japanese ruling to recognize a same-sex couple married abroad as legally married at home.",
+      "stage": "approved",
+      "location": {
+        "label": "Amagasaki, Japan",
+        "countryCode": "JP",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "The Optimist Daily",
+        "url": "https://www.optimistdaily.com/2026/12/same-sex-marriage-in-japan-gets-its-first-court-recognition/"
+      },
+      "publishedAt": "2026-12-08T00:00:12.000Z",
+      "image": {
+        "url": "https://www.optimistdaily.com/wp-content/uploads/judge-wooden-mallet-symbol-of-Depositphotos_255507734_S.jpg",
+        "kind": "publisher",
+        "credit": "Photo: The Optimist Daily",
+        "creditUrl": "https://www.optimistdaily.com/2026/12/same-sex-marriage-in-japan-gets-its-first-court-recognition/",
+        "alt": "Photo from the The Optimist Daily story"
+      },
+      "score": 7
+    },
+    {
+      "id": "e9ebb7c56516",
+      "slug": "pre-surgery-mri-identifies-breast-cancer-patients-who-can-sk",
+      "category": "health",
+      "headline": "Pre-surgery MRI identifies breast cancer patients who can skip radiotherapy",
+      "summary": "Preoperative MRI picked out stage 1 breast cancer patients who could safely skip radiotherapy after breast-conserving surgery. The finding comes from 10-year follow-up data presented at the San Antonio Breast Cancer Symposium.",
+      "stage": "clinical-trial",
+      "location": {
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Medical Xpress",
+        "url": "https://medicalxpress.com/news/2026-12-mri-patients-early-stage-breast.html"
+      },
+      "publishedAt": "2026-12-10T13:10:04.000Z",
+      "image": {
+        "url": "https://scx1.b-cdn.net/csz/news/800a/2026/mri-scan-1.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Medical Xpress",
+        "creditUrl": "https://medicalxpress.com/news/2026-12-mri-patients-early-stage-breast.html",
+        "alt": "Photo from the Medical Xpress story"
+      },
+      "score": 7
+    },
+    {
+      "id": "37c1f1b9c023",
+      "slug": "maine-tourist-town-limits-absentee-rentals-and-gains-new-res",
+      "category": "community",
+      "headline": "Maine tourist town limits absentee rentals and gains new residents",
+      "summary": "A Maine tourist town recently limited absentee vacation rentals to protect its year-round community. Out-of-town owners have decreased, more than three dozen new permanent residents have arrived, and new rental housing has grown.",
+      "stage": "happening-now",
+      "location": {
+        "label": "Maine, United States",
+        "countryCode": "US",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Good News Network",
+        "url": "https://www.goodnewsnetwork.org/tourist-towns-plan-to-limit-absentee-rental-owners-works-to-preserve-both-local-charm-and-livelihoods/"
+      },
+      "publishedAt": "2026-12-07T16:30:22.000Z",
+      "image": {
+        "kind": "none",
+        "alt": ""
+      },
+      "score": 7
+    },
+    {
+      "id": "6e3051d6050f",
+      "slug": "nasa-upgrades-its-weather-models-for-weeks-and-months-ahead",
+      "category": "science",
+      "headline": "NASA upgrades its weather models for weeks and months ahead",
+      "summary": "NASA has upgraded its modeling system for longer-range weather outlooks. The system uses satellite observations and a cutting-edge atmosphere-ocean model to help fill a gap in weather knowledge.",
+      "stage": "milestone",
+      "location": {
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "NASA",
+        "url": "https://science.nasa.gov/earth/nasa-upgrades-weather-models-for-weeks-months-ahead/"
+      },
+      "publishedAt": "2026-12-09T20:41:16.000Z",
+      "image": {
+        "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/esnt/Beyond%20the%20Weather%20Forecast_16x9%20(1).jpg?w=1920&h=1080&fit=clip",
+        "kind": "publisher",
+        "credit": "Photo: NASA",
+        "creditUrl": "https://science.nasa.gov/earth/nasa-upgrades-weather-models-for-weeks-months-ahead/",
+        "alt": "Photo from the NASA story"
+      },
+      "score": 6
+    },
+    {
+      "id": "74f9fd5b59a3",
+      "slug": "rainfall-revival-refills-rivers-and-lakes-across-the-sahel",
+      "category": "planet",
+      "headline": "Rainfall revival refills rivers and lakes across the Sahel",
+      "summary": "Decades of rising annual rainfall have revived water supplies in rivers, lakes, and underground reserves across the Sahel. Endangered wildlife is benefiting from the recovery in a region once known for drought and famine.",
+      "stage": "happening-now",
+      "location": {
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Good News Network",
+        "url": "https://www.goodnewsnetwork.org/farmers-and-wildlife-alike-flourishing-with-drought-busting-weather-trends-in-north-africa/"
+      },
+      "publishedAt": "2026-12-08T14:00:29.000Z",
+      "image": {
+        "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Rainfall-in-North-Africa-credit-Andrew-Corbley-%C2%A9-1.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Good News Network",
+        "creditUrl": "https://www.goodnewsnetwork.org/farmers-and-wildlife-alike-flourishing-with-drought-busting-weather-trends-in-north-africa/",
+        "alt": "Photo from the Good News Network story"
+      },
+      "score": 7
+    },
+    {
+      "id": "18c1ec150e06",
+      "slug": "america-s-first-offshore-wind-project-marks-10-years-of-powe",
+      "category": "energy",
+      "headline": "America's first offshore wind project marks 10 years of power",
+      "summary": "December 12 marks ten years since America's first offshore wind project began supplying power. Environmental advocates across the country are celebrating the milestone as a step in the fight against climate change.",
+      "stage": "milestone",
+      "location": {
+        "label": "Washington, D.C., United States",
+        "countryCode": "US",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "CleanTechnica",
+        "url": "https://cleantechnica.com/2026/12/08/environmental-advocates-renew-support-for-offshore-wind-as-americas-first-offshore-wind-project-reaches-a-decade-of-power/"
+      },
+      "publishedAt": "2026-12-09T00:07:17.000Z",
+      "image": {
+        "url": "https://cleantechnica.com/wp-content/uploads/2024/06/wind-6-20-17-e1717528545918.jpg",
+        "kind": "publisher",
+        "credit": "Photo: CleanTechnica",
+        "creditUrl": "https://cleantechnica.com/2026/12/08/environmental-advocates-renew-support-for-offshore-wind-as-americas-first-offshore-wind-project-reaches-a-decade-of-power/",
+        "alt": "Photo from the CleanTechnica story"
+      },
+      "score": 7
+    },
+    {
+      "id": "16c7097f903d",
+      "slug": "skipping-underarm-lymph-node-surgery-did-not-worsen-breast-c",
+      "category": "health",
+      "headline": "Skipping underarm lymph node surgery did not worsen breast cancer outcomes",
+      "summary": "In the NEONOD2 trial, patients with tiny cancer spread in sentinel lymph nodes after pre-surgery treatment did not have worse outcomes when underarm node removal was skipped. Results were presented at the San Antonio Breast Cancer Symposium.",
+      "stage": "clinical-trial",
+      "location": {
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Medical Xpress",
+        "url": "https://medicalxpress.com/news/2026-12-axillary-safely-omitted-breast-cancer.html"
+      },
+      "publishedAt": "2026-12-10T13:10:02.000Z",
+      "image": {
+        "url": "https://scx1.b-cdn.net/csz/news/800a/2022/breast-cancer-3.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Medical Xpress",
+        "creditUrl": "https://medicalxpress.com/news/2026-12-axillary-safely-omitted-breast-cancer.html",
+        "alt": "Photo from the Medical Xpress story"
+      },
+      "score": 7
+    },
+    {
+      "id": "1e08305b7aed",
+      "slug": "rajasthan-becomes-india-s-first-state-with-a-right-to-health",
+      "category": "progress",
+      "headline": "Rajasthan becomes India's first state with a right to health law",
+      "summary": "Rajasthan's Right to Health Act was passed by the state Assembly in March 2023 and published in the Rajasthan Gazette on 13 April 2023. It is India's first state law to set up a legal framework for the right to health.",
+      "whyItMatters": "Aims to put patient needs ahead of deposits and police clearance.",
+      "stage": "approved",
+      "location": {
+        "label": "Rajasthan, India",
+        "countryCode": "IN",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "The Better India",
+        "url": "https://thebetterindia.com/health-care/rajasthan-right-to-health-act-patient-rights-emergency-care-12895544"
+      },
+      "publishedAt": "2026-12-10T11:30:37.000Z",
+      "image": {
+        "url": "https://img-cdn.publive.online/fit-in/1280x960/english-betterindia/media/media_files/2026/12/10/1-2026-12-10-16-02-21.png",
+        "kind": "publisher",
+        "credit": "Photo: The Better India",
+        "creditUrl": "https://thebetterindia.com/health-care/rajasthan-right-to-health-act-patient-rights-emergency-care-12895544",
+        "alt": "Photo from the The Better India story"
+      },
+      "score": 6
+    },
+    {
+      "id": "6c6504a2ec86",
+      "slug": "mumbai-launches-its-first-electric-hydrofoil-ferry",
+      "category": "community",
+      "headline": "Mumbai launches its first electric hydrofoil ferry",
+      "summary": "Mumbai has launched its first Candela P-12 electric hydrofoil ferry. The ferry brings electric transportation to one of the world's most congested cities.",
+      "stage": "happening-now",
+      "location": {
+        "label": "Mumbai, India",
+        "countryCode": "IN",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Electrek",
+        "url": "https://electrek.co/2026/12/09/mumbai-just-launched-a-flying-electric-ferry-that-could-cut-2-hour-trips-to-20-minutes/"
+      },
+      "publishedAt": "2026-12-09T20:54:13.000Z",
+      "image": {
+        "url": "https://electrek.co/wp-content/uploads/sites/3/2026/12/candela-p-12-head-1.jpg?quality=82&strip=all&w=1600",
+        "kind": "publisher",
+        "credit": "Photo: Electrek",
+        "creditUrl": "https://electrek.co/2026/12/09/mumbai-just-launched-a-flying-electric-ferry-that-could-cut-2-hour-trips-to-20-minutes/",
+        "alt": "Photo from the Electrek story"
+      },
+      "score": 6
+    },
+    {
+      "id": "83b570064153",
+      "slug": "michael-jordan-donates-20-million-to-aid-former-nba-players",
+      "category": "kindness",
+      "headline": "Michael Jordan donates $20 million to aid former NBA players",
+      "summary": "Michael Jordan donated $20 million to the NBA Players Legacy Fund to help former players move into new careers. The fund also supports players who face medical or financial difficulties and is jointly supported by the NBA and the players' association.",
+      "stage": "happening-now",
+      "location": {
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Good News Network",
+        "url": "https://www.goodnewsnetwork.org/michael-jordan-20-million-nba-players-legacy-fund/"
+      },
+      "publishedAt": "2026-12-10T14:07:09.000Z",
+      "image": {
+        "kind": "none",
+        "alt": ""
+      },
+      "score": 6
+    },
+    {
+      "id": "eae24a0a5925",
+      "slug": "drone-samples-whale-blow-to-collect-humpback-dna-without-har",
+      "category": "science",
+      "headline": "Drone samples whale blow to collect humpback DNA without harming whales",
+      "summary": "Researchers flew a drone through whale blows to gather genetic information from humpback whales foraging off British Columbia, Canada. The method avoids the usual approach of pulling a small skin and blubber sample from the animals.",
+      "stage": "early-research",
+      "location": {
+        "label": "British Columbia, Canada",
+        "countryCode": "CA",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Smithsonian Magazine",
+        "url": "https://www.smithsonianmag.com/smart-news/scientists-flew-a-drone-through-whale-blows-to-collect-the-creatures-snot-its-a-promising-new-way-to-sample-the-animals-dna-180989994/"
+      },
+      "publishedAt": "2026-12-08T16:20:08.000Z",
+      "image": {
+        "url": "https://th-thumbnailer.cdn-si-edu.com/KRuBEiwSUCCDALVJf-U-x_IJ9E8=/fit-in/1600x0/filters:focal(2690x1793:2691x1794)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/1c/5b/1c5b22a0-9839-4768-9bf8-c33d298c0a27/drone-blow-sampling-nccs.jpeg",
+        "kind": "publisher",
+        "credit": "Photo: Smithsonian Magazine",
+        "creditUrl": "https://www.smithsonianmag.com/smart-news/scientists-flew-a-drone-through-whale-blows-to-collect-the-creatures-snot-its-a-promising-new-way-to-sample-the-animals-dna-180989994/",
+        "alt": "Photo from the Smithsonian Magazine story"
+      },
+      "score": 6
+    },
+    {
+      "id": "7442a006ba07",
+      "slug": "leatherback-turtles-set-nesting-record-on-ecuador-beaches",
+      "category": "planet",
+      "headline": "Leatherback turtles set nesting record on Ecuador beaches",
+      "summary": "A new study found a record number of leatherback nests on several Ecuador beaches in the 2025-2026 season. The nests lie over 1,000 miles from the usual grounds in Mexico and Costa Rica, pointing to a warming ocean.",
+      "stage": "happening-now",
+      "location": {
+        "label": "Ecuador",
+        "countryCode": "EC",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Human Progress",
+        "url": "https://humanprogress.org/eastern-pacific-leatherbacks-set-a-nesting-record-in-ecuador/"
+      },
+      "publishedAt": "2026-12-10T15:50:59.000Z",
+      "image": {
+        "url": "https://humanprogress.org/wp-content/uploads/2026/12/image-57.png",
+        "kind": "publisher",
+        "credit": "Photo: Human Progress",
+        "creditUrl": "https://humanprogress.org/eastern-pacific-leatherbacks-set-a-nesting-record-in-ecuador/",
+        "alt": "Photo from the Human Progress story"
+      },
+      "score": 6
+    },
+    {
+      "id": "f680af4a3b4c",
+      "slug": "uber-ev-drivers-can-now-fast-charge-from-the-uber-driver-app",
+      "category": "energy",
+      "headline": "Uber EV drivers can now fast-charge from the Uber Driver app",
+      "summary": "Uber EV drivers in Los Angeles, San Francisco, and San Diego can find a DC fast charger, start a session, and pay within the app. Electrify America is the first network to join Charge with Uber.",
+      "stage": "happening-now",
+      "location": {
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Electrek",
+        "url": "https://electrek.co/2026/12/10/uber-ev-drivers-can-now-fast-charge-without-leaving-the-app/"
+      },
+      "publishedAt": "2026-12-10T13:00:00.000Z",
+      "image": {
+        "url": "https://electrek.co/wp-content/uploads/sites/3/2026/12/EAxUber-2.jpg?quality=82&strip=all&w=1600",
+        "kind": "publisher",
+        "credit": "Photo: Electrek",
+        "creditUrl": "https://electrek.co/2026/12/10/uber-ev-drivers-can-now-fast-charge-without-leaving-the-app/",
+        "alt": "Photo from the Electrek story"
+      },
+      "score": 6
     },
     {
       "id": "9028a19acb56",
-      "slug": "us-supreme-court-backs-minimum-wage-and-safety-rules-for-det",
+      "slug": "supreme-court-backs-state-wage-and-safety-rules-for-detainee",
       "category": "progress",
-      "headline": "US Supreme Court backs minimum wage and safety rules for detainees",
-      "summary": "The US Supreme Court turned away appeals from GEO Group, leaving in place wage and safety protections for people held in civil confinement. The rulings support states applying minimum wage standards and checking on the health and safety of those detainees.",
+      "headline": "Supreme Court backs state wage and safety rules for detainees",
+      "summary": "The US Supreme Court rejected appeals from Geo Group and kept wage and safety protections for detainees in place. The decisions support states' rights to apply minimum wage standards to people in civil confinement and to check their health and safety.",
       "stage": "approved",
       "location": {
         "label": "United States",
@@ -311,165 +794,88 @@
       "score": 6
     },
     {
-      "id": "874990b399d8",
-      "slug": "nearly-30-of-children-with-genetic-kidney-disorders-responde",
+      "id": "66823e7d4a80",
+      "slug": "chewable-fish-oil-helps-the-body-absorb-25-more-omega-3s",
       "category": "health",
-      "headline": "Nearly 30% of children with genetic kidney disorders responded to kidney drugs",
-      "summary": "A large international study led by The Chinese University of Hong Kong worked with 37 pediatric nephrology centers across several countries and regions. Nearly 30% of children with genetic podocytopathies, a cause of nephrotic syndrome, responded to calcineurin inhibitor kidney drugs over the long term.",
+      "headline": "Chewable fish oil helps the body absorb 25% more omega-3s",
+      "summary": "A clinical trial found chewable fish oil supplements delivered 25% greater omega-3 absorption and 50% higher peak blood levels than soft-gel capsules. The results suggest that changing the supplement format could help the body absorb omega-3s faster and more efficiently.",
       "stage": "clinical-trial",
       "location": {
         "label": null,
         "isGlobal": false
       },
       "source": {
-        "name": "Medical Xpress",
-        "url": "https://medicalxpress.com/news/2026-12-calcineurin-inhibitors-proteinuria-genetic-podocytopathies.html"
-      },
-      "publishedAt": "2026-12-10T15:00:12.000Z",
-      "image": {
-        "url": "https://scx1.b-cdn.net/csz/news/800a/2026/study-finds-calcineuri.jpg",
-        "kind": "publisher",
-        "credit": "Photo: Medical Xpress",
-        "creditUrl": "https://medicalxpress.com/news/2026-12-calcineurin-inhibitors-proteinuria-genetic-podocytopathies.html",
-        "alt": "Photo from the Medical Xpress story"
-      },
-      "score": 7
-    },
-    {
-      "id": "ed23917d87b6",
-      "slug": "sparks-from-microwaved-carbon-fibers-make-cement-in-20-secon",
-      "category": "science",
-      "headline": "Sparks from microwaved carbon fibers make cement in 20 seconds",
-      "summary": "Researchers turned demolition waste into fresh cement using sparks from microwaved carbon fibers. The process took 20 seconds, replacing an hour of heating in fossil-fuel kilns.",
-      "stage": "early-research",
-      "location": {
-        "label": null,
-        "isGlobal": false
-      },
-      "source": {
-        "name": "Anthropocene Magazine",
-        "url": "https://www.anthropocenemagazine.org/2026/12/electric-plasma-cooked-cement-in-seconds-cements-carbon-problem-may-never-be-the-same/"
-      },
-      "publishedAt": "2026-12-10T13:00:15.000Z",
-      "image": {
-        "url": "https://www.anthropocenemagazine.org/wp-content/uploads/2026/12/wrecking-ball-glow5.jpg",
-        "kind": "publisher",
-        "credit": "Photo: Anthropocene Magazine",
-        "creditUrl": "https://www.anthropocenemagazine.org/2026/12/electric-plasma-cooked-cement-in-seconds-cements-carbon-problem-may-never-be-the-same/",
-        "alt": "Photo from the Anthropocene Magazine story"
-      },
-      "score": 6
-    },
-    {
-      "id": "0268426d8cbb",
-      "slug": "more-europeans-bought-electric-cars-than-gasoline-only-cars",
-      "category": "energy",
-      "headline": "More Europeans bought electric cars than gasoline-only cars last year",
-      "summary": "The European Union has passed a turning point in moving away from petrol. In the past year, more people bought fully electric cars than cars that run only on gasoline.",
-      "stage": "milestone",
-      "location": {
-        "label": "European Union",
-        "isGlobal": false
-      },
-      "source": {
-        "name": "Good Good Good",
-        "url": "https://www.goodgoodgood.co/articles/electric-vehicles-outselling-gas-europe"
-      },
-      "publishedAt": "2026-12-10T15:29:00.000Z",
-      "image": {
-        "url": "https://cdn.prod.website-files.com/6ac7f2e22eaacd2873850a17/6b1ac31aedaf3a7db50c9544_6b1ac317ac2dea16374a45c3_electric-vehicles-outselling-gas-europe-featured.jpeg",
-        "kind": "publisher",
-        "credit": "Photo: Good Good Good",
-        "creditUrl": "https://www.goodgoodgood.co/articles/electric-vehicles-outselling-gas-europe",
-        "alt": "Photo from the Good Good Good story"
-      },
-      "score": 8
-    },
-    {
-      "id": "be27c4908d3c",
-      "slug": "fish-variety-grows-in-england-s-rivers-and-estuaries-over-tw",
-      "category": "planet",
-      "headline": "Fish variety grows in England's rivers and estuaries over two decades",
-      "summary": "Fish biodiversity in England's rivers and estuaries has increased over the past two decades, according to a new study led by Queen Mary University of London. The researchers analysed more than 25,000 fish surveys carried out by the Environment Agency.",
-      "whyItMatters": "Atlantic salmon and European eel numbers are still declining.",
-      "stage": "happening-now",
-      "location": {
-        "label": "England, United Kingdom",
-        "countryCode": "GB",
-        "isGlobal": false
-      },
-      "source": {
-        "name": "Human Progress",
-        "url": "https://humanprogress.org/fish-diversity-rose-in-englands-rivers-and-estuaries/"
-      },
-      "publishedAt": "2026-12-09T22:35:08.000Z",
-      "image": {
-        "url": "https://humanprogress.org/wp-content/uploads/2026/12/image-53.png",
-        "kind": "publisher",
-        "credit": "Photo: Human Progress",
-        "creditUrl": "https://humanprogress.org/fish-diversity-rose-in-englands-rivers-and-estuaries/",
-        "alt": "Photo from the Human Progress story"
-      },
-      "score": 7
-    },
-    {
-      "id": "e039efa3e332",
-      "slug": "light-treated-spirulina-becomes-a-source-of-vitamin-b12",
-      "category": "health",
-      "headline": "Light-treated spirulina becomes a source of vitamin B12",
-      "summary": "Scientists changed light conditions to turn spirulina into a sustainable source of active vitamin B12 that rivals beef. The work targets a nutritional deficiency affecting over a billion people and offers a route to less reliance on meat and dairy.",
-      "stage": "early-research",
-      "location": {
-        "label": null,
-        "isGlobal": false
-      },
-      "source": {
         "name": "ScienceDaily",
-        "url": "https://www.sciencedaily.com/releases/2026/12/261209014632.htm"
+        "url": "https://www.sciencedaily.com/releases/2026/12/261208005149.htm"
       },
-      "publishedAt": "2026-12-10T11:35:19.000Z",
+      "publishedAt": "2026-12-09T04:48:25.000Z",
       "image": {
-        "url": "https://www.sciencedaily.com/images/1920/vitamin-b12-chemical-formula.webp",
+        "url": "https://www.sciencedaily.com/images/1920/eyes-hand-holding-omega-3-vitamin-supplement-capsule.webp",
         "kind": "publisher",
         "credit": "Photo: ScienceDaily",
-        "creditUrl": "https://www.sciencedaily.com/releases/2026/12/261209014632.htm",
+        "creditUrl": "https://www.sciencedaily.com/releases/2026/12/261208005149.htm",
         "alt": "Photo from the ScienceDaily story"
       },
       "score": 6
     },
     {
-      "id": "f95daaa7986e",
-      "slug": "nearly-4-million-syrians-return-home-two-years-after-transit",
-      "category": "progress",
-      "headline": "Nearly 4 million Syrians return home two years after transition",
-      "summary": "Nearly 4 million Syrian refugees and displaced people have returned home in the two years since the country's political transition. The UN refugee agency called for continued international support as humanitarian funding falls short.",
-      "whyItMatters": "Humanitarian funding is falling short, the UN refugee agency warns.",
+      "id": "7e1df9e7f81d",
+      "slug": "detroit-food-network-s-20-years-of-organizing-grows-a-resili",
+      "category": "community",
+      "headline": "Detroit food network's 20 years of organizing grows a resilient farmer community",
+      "summary": "The Detroit Black Community Food Sovereignty Network has spent two decades organizing, creating a resilient community of farmers. Its work helped Detroit become a leader in urban agriculture.",
       "stage": "milestone",
       "location": {
-        "label": "Syria",
-        "countryCode": "SY",
+        "label": "Detroit, Michigan",
+        "countryCode": "US",
         "isGlobal": false
       },
       "source": {
-        "name": "UN News",
-        "url": "https://news.un.org/feed/view/en/story/2026/12/1168961"
+        "name": "Civil Eats",
+        "url": "https://civileats.com/2026/12/09/the-organizers-who-helped-detroit-became-a-leader-in-urban-agriculture/"
       },
-      "publishedAt": "2026-12-08T12:00:00.000Z",
+      "publishedAt": "2026-12-09T09:00:32.000Z",
       "image": {
-        "url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/08-12-2026-UNHCR-Syria.jpg/image560x340cropped.jpg",
+        "url": "https://civileats.com/wp-content/uploads/2026/12/261209-Farming-250-Detroit-Ag-hero.png",
         "kind": "publisher",
-        "credit": "Photo: UN News",
-        "creditUrl": "https://news.un.org/feed/view/en/story/2026/12/1168961",
-        "alt": "Photo from the UN News story"
+        "credit": "Photo: Civil Eats",
+        "creditUrl": "https://civileats.com/2026/12/09/the-organizers-who-helped-detroit-became-a-leader-in-urban-agriculture/",
+        "alt": "Photo from the Civil Eats story"
+      },
+      "score": 6
+    },
+    {
+      "id": "8b14c2f76f00",
+      "slug": "fort-worth-teen-s-egg-sales-raise-money-for-zimbabwe-school",
+      "category": "kindness",
+      "headline": "Fort Worth teen's egg sales raise money for Zimbabwe school supplies",
+      "summary": "A 14-year-old who raised chickens to feed his family has spent two years selling the eggs. The money goes to a nonprofit that buys school supplies for students in Zimbabwe, where his family has roots.",
+      "stage": "happening-now",
+      "location": {
+        "label": "Fort Worth, Texas",
+        "countryCode": "US",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Good News Network",
+        "url": "https://www.goodnewsnetwork.org/teen-turns-chicken-coop-into-support-for-students-in-zimbabwe/"
+      },
+      "publishedAt": "2026-12-09T19:34:53.000Z",
+      "image": {
+        "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/chicken-coop-23441280253648vsmi-1.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Good News Network",
+        "creditUrl": "https://www.goodnewsnetwork.org/teen-turns-chicken-coop-into-support-for-students-in-zimbabwe/",
+        "alt": "Photo from the Good News Network story"
       },
       "score": 6
     },
     {
       "id": "7772f62ad96d",
-      "slug": "nasa-s-roman-telescope-shares-first-images-of-the-wide-sky",
+      "slug": "nasa-s-roman-space-telescope-releases-its-first-images",
       "category": "science",
-      "headline": "NASA's Roman telescope shares first images of the wide sky",
-      "summary": "NASA's Nancy Grace Roman Space Telescope has produced its first images. Its wide view captures vast areas of sky in high detail at unprecedented speed, as it probes for dark energy and exoplanets.",
+      "headline": "NASA's Roman space telescope releases its first images",
+      "summary": "The Nancy Grace Roman Space Telescope has captured its first images, showing vast expanses of sky in high detail. Its wide eye is built to probe dark energy and exoplanets at unprecedented speed.",
       "stage": "milestone",
       "location": {
         "label": null,
@@ -488,43 +894,17 @@
         "alt": "Photo from the Science News story"
       },
       "score": 6
-    },
-    {
-      "id": "f78060c5df4b",
-      "slug": "bristol-converts-roofs-streets-and-harbors-into-urban-wetlan",
-      "category": "community",
-      "headline": "Bristol converts roofs, streets and harbors into urban wetlands",
-      "summary": "Bristol is turning rooftops, streets and harbors into wetlands to manage rainwater. The city is moving away from hurrying storm water into drains that can overflow and spill sewage into rivers.",
-      "stage": "happening-now",
-      "location": {
-        "label": "Bristol, England, United Kingdom",
-        "countryCode": "GB",
-        "isGlobal": false
-      },
-      "source": {
-        "name": "The Optimist Daily",
-        "url": "https://www.optimistdaily.com/2026/12/why-bristol-is-turning-rooftops-streets-and-harbors-into-wetlands/"
-      },
-      "publishedAt": "2026-12-10T00:00:17.000Z",
-      "image": {
-        "url": "https://www.optimistdaily.com/wp-content/uploads/bristol-Depositphotos_4464312_S.jpg",
-        "kind": "publisher",
-        "credit": "Photo: The Optimist Daily",
-        "creditUrl": "https://www.optimistdaily.com/2026/12/why-bristol-is-turning-rooftops-streets-and-harbors-into-wetlands/",
-        "alt": "Photo from the The Optimist Daily story"
-      },
-      "score": 6
     }
   ],
-  "affirmation": "Deaths from unsafe water and sanitation nearly halved since 2000. Steady progress like that is still happening.",
+  "affirmation": "Otters now appear at 93% of surveyed sites across Wales, a sign that wild places can recover.",
   "counts": {
     "health": 8,
-    "science": 2,
-    "planet": 2,
-    "energy": 1,
-    "progress": 6,
-    "community": 1,
+    "science": 4,
+    "planet": 7,
+    "energy": 6,
+    "progress": 5,
+    "community": 3,
     "wellbeing": 0,
-    "kindness": 0
+    "kindness": 2
   }
 }
