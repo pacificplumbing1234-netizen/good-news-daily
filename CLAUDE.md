@@ -42,3 +42,11 @@ Local keys go in `.env.local` (git-ignored). In GitHub they are Actions secrets.
 - First real runs (three manual 72h runs on day 1) led to: `max_tokens` 16000 with a halve-and-retry for enrich batches (thinking counts toward the cap), required evidence stage, a second duplicate check on our own headlines (`dropRepeatHeadlines`), a one-time dated retry when a busy feed's newest item is 5+ days old (Good News Network serves a stale cached copy now and then), and stricter triage wording on deals, plans, and product news.
 - A 72h window yields about 55 keepers from 52 feeds. A normal 36h day will be lower; if editions sit under 30 for three days, add feeds before loosening the bar (PLAN.md section 5).
 - The manual "Run workflow" button takes a `since` value (default 36h). Re-running on the same day rebuilds that day's edition from scratch.
+
+## Audit batch (2026-12-10, later the same day)
+
+- Photos are served through the Next/Vercel image optimizer (`getImageProps` in `components/StoryCard.tsx`, three widths, WebP, 31-day cache). Allowed hosts are read from the newest editions in `next.config.ts` at build time (max 50). Fallback chain: optimized, then direct from the publisher, then the category panel. This replaced plain hotlinking for speed (LCP 7.7 s to about 2 s on a slow phone); Blake approved the trade-off that Vercel re-serves the photos. Hobby allowance is 5,000 transformations a month; expected use is about 1,000 to 3,000.
+- Card face shows the summary's first sentence (`firstSentence` in `lib/format.ts`); `whyItMatters` now appears only in the sheet.
+- Pipeline: photo size bar in `pipeline/image-size.ts` (640x360 minimum, 2.4 max aspect), topic cap of 2 via `pipeline/topics.ts`, reworded-repeat check in `pipeline/repeats.ts`.
+- To test the pipeline without changing the live edition: run the workflow by hand with "publish" unticked (`gh workflow run daily.yml -f since=72h -f publish=false`) and read the log. Do not re-publish an edition that people already have open: regenerated headlines change slugs and break shared links.
+- Still open from the audit: the end screen's emotional payoff, a sticky "Read the full story" button on small phones, aggregator sources that link to a re-teller rather than the original, a daily reminder, an archive, and a check on a real iPhone.
