@@ -55,6 +55,7 @@ const nextConfig: NextConfig = {
   // edition files that the build would otherwise leave out.
   outputFileTracingIncludes: {
     "/s/**": ["./data/editions/*.json", "./data/latest.json", "./data/hidden.json"],
+    "/editions/**": ["./data/editions/*.json", "./data/hidden.json"],
   },
   images: {
     remotePatterns: editionImageHosts().map((hostname) => ({ protocol: "https" as const, hostname })),

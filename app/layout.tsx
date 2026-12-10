@@ -1,15 +1,17 @@
 import type { Metadata, Viewport } from "next";
+import { Analytics } from "@vercel/analytics/next";
 import { Newsreader } from "next/font/google";
 import { Toaster } from "sonner";
 import { APP_NAME, APP_TAGLINE } from "@/lib/share";
 import { siteUrl } from "@/lib/site";
 import "./globals.css";
 
-// Editorial serif for headlines and the affirmation. UI text uses the system font.
+// Editorial serif for headlines and the closing line. UI text uses the system font.
+// One file only (no italic): the second file cost 129 KB for a single sentence.
 const newsreader = Newsreader({
   variable: "--font-newsreader",
   subsets: ["latin"],
-  style: ["normal", "italic"],
+  style: ["normal"],
   axes: ["opsz"],
   display: "swap",
 });
@@ -44,6 +46,8 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     <html lang="en" className={newsreader.variable}>
       <body>
         {children}
+        {/* Cookie-free page-view counts (Vercel Web Analytics). No cookies, no personal identifiers. */}
+        <Analytics />
         <Toaster
           theme="dark"
           position="top-center"

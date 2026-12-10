@@ -58,3 +58,21 @@ export function listEditionDates(): string[] {
 export function findStory(edition: Edition, slug: string): Story | undefined {
   return edition.stories.find((s) => s.slug === slug);
 }
+
+export interface EditionSummary {
+  date: string;
+  count: number;
+  /** the edition's first headline, as a taste of the day */
+  opener: string;
+}
+
+/** Every saved edition, newest first, for the "earlier editions" page. */
+export function listEditions(): EditionSummary[] {
+  const out: EditionSummary[] = [];
+  for (const date of listEditionDates()) {
+    const edition = loadEdition(date);
+    if (!edition || edition.stories.length === 0) continue;
+    out.push({ date, count: edition.stories.length, opener: edition.stories[0].headline });
+  }
+  return out;
+}

@@ -6,7 +6,7 @@ import { useEffect, useState, type CSSProperties } from "react";
 import { CATEGORIES } from "@/lib/categories";
 import { getFlag, setFlag } from "@/lib/progress";
 import { APP_NAME, APP_TAGLINE } from "@/lib/share";
-import { CATEGORY_IDS, type CategoryId } from "@/lib/types";
+import type { CategoryId } from "@/lib/types";
 import { ShareButton } from "./ShareButton";
 
 // Fixed values (no randomness) so the server and the browser render the same thing.
@@ -31,6 +31,12 @@ function isIosSafariTab(): boolean {
   return iOS && safari && !standalone;
 }
 
+export interface EditionNumber {
+  /** what is being counted, lowercase: "good things", "countries" */
+  label: string;
+  value: number;
+}
+
 export function EndScreen({
   index,
   active,
@@ -38,7 +44,9 @@ export function EndScreen({
   seenCount,
   minutes,
   affirmation,
-  counts,
+  numbers,
+  mode,
+  dateLabel,
   onRestart,
 }: {
   index: number;
@@ -48,23 +56,26 @@ export function EndScreen({
   seenCount: number;
   minutes: number;
   affirmation: string;
-  counts: Record<CategoryId, number>;
+  /** "today in numbers": up to three plain facts about the edition */
+  numbers: EditionNumber[];
+  /** today's edition, an edition that is a day or more old, or one opened from the archive */
+  mode: "today" | "late" | "archive";
+  dateLabel: string;
   onRestart: () => void;
 }) {
   const [showTip, setShowTip] = useState(false);
 
   // One-time "Add to Home Screen" tip, only in an iOS Safari tab.
   useEffect(() => {
-    if (!active || getFlag("a2hs-tip")) return;
+    if (!active || mode === "archive" || getFlag("a2hs-tip")) return;
     if (isIosSafariTab()) {
       // eslint-disable-next-line react-hooks/set-state-in-effect -- reads browser-only state after reaching the end
       setShowTip(true);
       setFlag("a2hs-tip");
     }
-  }, [active]);
+  }, [active, mode]);
 
   const n = Math.min(seenCount, total);
-  const tally = CATEGORY_IDS.filter((c) => counts[c] > 0);
   let i = 0;
   const step = () => ({ "--i": i++ }) as CSSProperties;
 
@@ -96,54 +107,72 @@ export function EndScreen({
 
       <div className="end-inner">
         <h2 id="end-title" className="end-title" style={step()}>
-          You&rsquo;re all caught up.
+          {mode === "archive" ? `That was ${dateLabel}` : "You’re all caught up"}
         </h2>
-        {/* Say "N of 32" when some were skipped, so this never disagrees with the tally below. */}
-        <p className="end-count" style={step()}>
-          {seenCount <= 0 ? (
-            <>
-              Today had <strong>{total}</strong> good things.
-            </>
-          ) : n >= total ? (
-            <>
-              You took in all <strong>{total}</strong> good things today.
-            </>
-          ) : (
-            <>
-              You took in <strong>{n}</strong> of {total} good things today.
-            </>
-          )}
-        </p>
 
+        {/* The day's closing line is the moment the feed has been building to. */}
         <p className="end-affirm" style={step()}>
           {affirmation}
         </p>
 
-        <ul className="end-tally" style={step()} aria-label="Today by category">
-          {tally.map((c) => (
-            <li key={c} style={{ "--accent": CATEGORIES[c].accent } as CSSProperties}>
-              <i aria-hidden="true" />
-              {counts[c]} {CATEGORIES[c].label}
-            </li>
-          ))}
-        </ul>
+        {/* "N of 32" when some were skipped, so this never disagrees with the numbers below. */}
+        <p className="end-count" style={step()}>
+          {seenCount <= 0 ? (
+            <>
+              This edition had <strong>{total}</strong> good things.
+            </>
+          ) : n >= total ? (
+            <>
+              You took in all <strong>{total}</strong> good things{mode === "archive" ? "" : " today"}.
+            </>
+          ) : (
+            <>
+              You took in <strong>{n}</strong> of {total} good things{mode === "archive" ? "" : " today"}.
+            </>
+          )}
+        </p>
+
+        {numbers.length > 0 && (
+          <dl className="end-numbers" style={step()} aria-label="This edition in numbers">
+            {numbers.map((item) => (
+              <div key={item.label}>
+                <dt>{item.label}</dt>
+                <dd>{item.value}</dd>
+              </div>
+            ))}
+          </dl>
+        )}
+
+        <div style={step()}>
+          <p className="end-next">
+            {mode === "archive"
+              ? "Today has its own good news."
+              : mode === "late"
+                ? "Today’s edition is on its way."
+                : "New edition tomorrow morning."}
+          </p>
+          {minutes >= 1 && mode !== "archive" && (
+            <p className="end-small">
+              {minutes} {minutes === 1 ? "minute" : "minutes"} well spent.
+            </p>
+          )}
+        </div>
 
         <div className="end-actions" style={step()}>
+          {mode === "archive" && (
+            <Link className="btn btn-primary btn-small" href="/">
+              Read today&rsquo;s edition
+            </Link>
+          )}
           <ShareButton
-            className="btn btn-primary"
+            className="btn btn-quiet btn-small"
             label={`Share ${APP_NAME}`}
             title={APP_NAME}
             text={APP_TAGLINE}
             path="/"
           >
-            <span>Share {APP_NAME}</span>
+            <span>Share</span>
           </ShareButton>
-          <p className="end-next">New edition tomorrow morning.</p>
-          {minutes >= 1 && (
-            <p className="end-small">
-              {minutes} {minutes === 1 ? "minute" : "minutes"} well spent.
-            </p>
-          )}
         </div>
 
         {showTip && (
@@ -163,8 +192,11 @@ export function EndScreen({
           <button type="button" className="text-link" onClick={onRestart}>
             Back to the top
           </button>
+          <Link className="text-link" href="/editions">
+            Earlier editions
+          </Link>
           <Link className="text-link" href="/about">
-            About and sources
+            About
           </Link>
         </nav>
       </div>

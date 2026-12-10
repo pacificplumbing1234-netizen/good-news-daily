@@ -7,11 +7,11 @@ import { SOURCES } from "@/pipeline/sources";
 
 export const metadata: Metadata = {
   title: "About",
-  description: "What Good News Daily is, the bar every story has to clear, our sources, and privacy.",
+  description: "What Good News Daily is, the bar every story has to clear, privacy, and our sources.",
 };
 
 export default function About() {
-  // One row per publisher (ScienceDaily has several feeds).
+  // One row per publisher (several have more than one feed).
   const sources = [...new Map(SOURCES.filter((s) => s.enabled).map((s) => [s.name, s])).values()].sort(
     (a, b) => a.name.localeCompare(b.name),
   );
@@ -30,7 +30,8 @@ export default function About() {
       </p>
       <p>
         It is not a replacement for the news. It sits alongside it, as a reminder that a great deal
-        is quietly getting better while the headlines are busy elsewhere.
+        is quietly getting better while the headlines are busy elsewhere. Missed a day?{" "}
+        <Link href="/editions">Earlier editions</Link> are kept.
       </p>
 
       <h2>The bar every story has to clear</h2>
@@ -59,45 +60,40 @@ export default function About() {
 
       <h2>How it is made</h2>
       <p>
-        Each morning a small program reads the public news feeds of the publishers below. An AI
-        editor (Claude, from Anthropic) picks the stories that clear the bar and writes a short
-        headline and summary in our own words, using only the description each publisher puts in
-        its feed. We never copy full articles and never go around a paywall. Every card credits its
-        source and links to the original story, which is where the real reporting lives.
+        Each morning a small program reads the public news feeds of the publishers listed at the
+        bottom of this page. An AI editor (Claude, from Anthropic) picks the stories that clear the
+        bar and writes a short headline and summary in our own words, using only the description
+        each publisher puts in its feed. We never copy full articles and never go around a paywall.
+        Every card credits its source and links to the original story, which is where the real
+        reporting lives.
       </p>
       <p>
         Summaries are written by software and can be wrong. If something looks off, the original
         story is one tap away, and we would like to hear about it.
       </p>
 
-      <h2>Sources</h2>
-      <ul className="source-list">
-        {sources.map((s) => (
-          <li key={s.name}>
-            <a href={s.homepage} target="_blank" rel="noopener noreferrer">
-              {s.name}
-            </a>
-          </li>
-        ))}
-      </ul>
+      <h2>Privacy</h2>
+      <p>
+        No accounts, no login, no cookies, and no ads. Your reading progress is kept only in your
+        own browser so the app can remember where you left off, and it never leaves your device.
+      </p>
+      <p>
+        We count page visits with a cookie-free counter (Vercel Web Analytics), so we can tell
+        whether anyone is reading. It records things like which page was opened and the kind of
+        device, never who you are, and it does not follow you across sites.
+      </p>
+      <p>
+        Photos are resized by our host for speed and come originally from the publishers and from
+        Pexels. When a resized copy is not available, your browser loads the photo straight from
+        the publisher, the same as visiting any web page that shows their pictures.
+      </p>
 
       <h2>Photos</h2>
       <p>
-        When a publisher provides a photo with its story, the card shows that photo, loaded
-        directly from the publisher and credited to them. When there is none, we may use a stock
-        photo from <a href="https://www.pexels.com">Pexels</a>, credited to the photographer and
-        marked as a stock photo. Otherwise the card uses a simple color panel.
-      </p>
-
-      <h2>Privacy</h2>
-      <p>
-        No accounts, no login, no cookies, no ads, and no tracking of individuals. Nothing personal
-        is collected. Your reading progress is kept only in your own browser so the app can remember
-        where you left off, and it never leaves your device.
-      </p>
-      <p>
-        Photos load from publishers and from Pexels, so those sites see an ordinary image request
-        from your browser, the same as visiting any web page that shows their pictures.
+        When a publisher provides a photo with its story, the card shows that photo, credited to
+        them. When there is none, or it is too small to look right, we may use a stock photo from{" "}
+        <a href="https://www.pexels.com">Pexels</a>, credited to the photographer and marked as a
+        stock photo. Otherwise the card uses a simple color panel.
       </p>
 
       <h2>Contact</h2>
@@ -115,6 +111,18 @@ export default function About() {
           . Publishers who would like their feed removed can use the same link.
         </p>
       )}
+
+      <h2>Sources</h2>
+      <p>The {sources.length} publishers whose public feeds we read each morning.</p>
+      <ul className="source-grid">
+        {sources.map((s) => (
+          <li key={s.name}>
+            <a href={s.homepage} target="_blank" rel="noopener noreferrer">
+              {s.name}
+            </a>
+          </li>
+        ))}
+      </ul>
     </main>
   );
 }

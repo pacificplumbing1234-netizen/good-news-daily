@@ -2,11 +2,11 @@
 
 import { ArrowDown, ChevronDown, ChevronUp } from "lucide-react";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
-import { formatEditionDate } from "@/lib/format";
+import { daysBetween, formatEditionDate, pacificToday } from "@/lib/format";
 import { getFlag, loadProgress, saveProgress, setFlag, type Progress } from "@/lib/progress";
 import { APP_NAME } from "@/lib/share";
 import type { Edition, Story } from "@/lib/types";
-import { EndScreen } from "./EndScreen";
+import { EndScreen, type EditionNumber } from "./EndScreen";
 import { StoryCard } from "./StoryCard";
 import { StoryDrawer } from "./StoryDrawer";
 
@@ -20,8 +20,11 @@ export function Feed({
   edition,
   lead,
   leadDate,
+  archive = false,
 }: {
   edition: Edition;
+  /** an earlier edition opened from the archive: nothing is remembered about it */
+  archive?: boolean;
   /** a shared story to show first (deep links) */
   lead?: Story;
   /** the edition date the shared story came from */
@@ -44,6 +47,19 @@ export function Feed({
   const [endReached, setEndReached] = useState(false);
   const [resume, setResume] = useState<{ index: number; leaving: boolean } | null>(null);
   const [newcomer, setNewcomer] = useState(false);
+  // Cards up to this index are fully built. The rest are light shells until the
+  // reader gets near them, which keeps the first load small.
+  const [liveUpTo, setLiveUpTo] = useState(3);
+  // How many days old this edition is (0 = today's). Known only in the browser.
+  const [daysLate, setDaysLate] = useState(0);
+
+  /** Remember progress on this device, except for editions opened from the archive. */
+  const store = useCallback(
+    (progress: Progress) => {
+      if (!archive) saveProgress(progress);
+    },
+    [archive],
+  );
 
   const [drawerOpen, setDrawerOpen] = useState(false);
   const [drawerStory, setDrawerStory] = useState<Story | null>(null);
@@ -52,23 +68,26 @@ export function Feed({
 
   // Load this device's progress for today's edition (a new day starts fresh).
   useEffect(() => {
-    const progress = loadProgress(edition.date);
+    const progress: Progress = archive
+      ? { date: edition.date, seenIds: [], activeMs: 0 }
+      : loadProgress(edition.date);
     progress.seenIds = progress.seenIds.filter((id) => todayIds.has(id));
     progressRef.current = progress;
     lastInteraction.current = Date.now();
     /* eslint-disable react-hooks/set-state-in-effect -- hydrating from localStorage, which the server cannot see */
     setSeenCount(progress.seenIds.length);
     setNewcomer(!getFlag("has-swiped"));
+    if (!archive) setDaysLate(Math.max(0, daysBetween(edition.date, pacificToday())));
 
     // Same-day return visit: offer to resume at the first unseen card.
-    if (!lead && progress.seenIds.length > 0) {
+    if (!lead && !archive && progress.seenIds.length > 0) {
       const seen = new Set(progress.seenIds);
       const firstUnseen = stories.findIndex((s) => !seen.has(s.id));
       // Not worth offering when the next unread card is one swipe away.
       if (firstUnseen >= 2) setResume({ index: firstUnseen, leaving: false });
     }
     /* eslint-enable react-hooks/set-state-in-effect */
-  }, [edition.date, lead, stories, todayIds]);
+  }, [archive, edition.date, lead, stories, todayIds]);
 
   const dismissResume = useCallback(() => {
     setResume((r) => (r && !r.leaving ? { ...r, leaving: true } : r));
@@ -97,6 +116,7 @@ export function Feed({
           }
 
           setActiveIndex(index);
+          setLiveUpTo((upTo) => Math.max(upTo, index + 3));
           if (index > 0) {
             dismissResume(); // the resume offer steps aside once the reader moves on
             if (!getFlag("has-swiped")) {
@@ -119,7 +139,7 @@ export function Feed({
               const progress = progressRef.current;
               if (!progress || progress.seenIds.includes(id)) return;
               progress.seenIds.push(id);
-              saveProgress(progress);
+              store(progress);
               setSeenCount(progress.seenIds.length);
             }, SEEN_DWELL_MS),
           );
@@ -133,7 +153,7 @@ export function Feed({
       observer.disconnect();
       timers.forEach((t) => window.clearTimeout(t));
     };
-  }, [total, dismissResume]);
+  }, [total, dismissResume, store]);
 
   // Active time: only while the tab is visible and there was interaction in the last 30 seconds.
   useEffect(() => {
@@ -151,7 +171,7 @@ export function Feed({
       if (document.visibilityState !== "visible") return;
       if (Date.now() - lastInteraction.current > IDLE_AFTER_MS) return;
       progress.activeMs += ACTIVE_TICK_MS;
-      saveProgress(progress);
+      store(progress);
     }, ACTIVE_TICK_MS);
 
     return () => {
@@ -160,7 +180,7 @@ export function Feed({
       root?.removeEventListener("scroll", touch);
       window.clearInterval(interval);
     };
-  }, []);
+  }, [store]);
 
   // ...or after a few seconds if they stay on the first card.
   useEffect(() => {
@@ -282,7 +302,27 @@ export function Feed({
   // The first card says what this is and that it ends.
   const firstHint = lead
     ? "Shared with you. Swipe up for today's good news."
-    : `${total} good things today, then it ends.${newcomer ? " Swipe up to begin." : ""}`;
+    : archive
+      ? `An earlier edition: ${total} good things from ${dateLabel}.`
+      : daysLate === 1
+        ? "Yesterday's edition. Today's is on its way."
+        : daysLate > 1
+          ? `From ${dateLabel}. A new edition is on its way.`
+          : `${total} good things today, then it ends.${newcomer ? " Swipe up to begin." : ""}`;
+
+  // Today in numbers, for the end screen: plain counts taken from the edition itself.
+  const numbers = useMemo<EditionNumber[]>(() => {
+    const list = edition.stories;
+    const countries = new Set(list.map((s) => s.location.countryCode).filter(Boolean)).size;
+    const sources = new Set(list.map((s) => s.source.name)).size;
+    const milestones = list.filter((s) => s.stage === "milestone" || s.stage === "approved").length;
+    // The story count is already in the sentence above these, so it is not repeated here.
+    const out: EditionNumber[] = [];
+    if (countries >= 2) out.push({ label: "countries", value: countries });
+    if (milestones >= 2) out.push({ label: "milestones and approvals", value: milestones });
+    if (sources >= 2) out.push({ label: "sources", value: sources });
+    return out;
+  }, [edition.stories]);
 
   return (
     <main className="shell">
@@ -300,6 +340,7 @@ export function Feed({
             dateLabel={dateLabel}
             shareDate={lead && story.id === lead.id ? (leadDate ?? edition.date) : edition.date}
             eager={index <= activeIndex + 2}
+            live={index <= liveUpTo}
             hint={index === 0 ? firstHint : undefined}
             onOpen={openStory}
           />
@@ -312,7 +353,9 @@ export function Feed({
           seenCount={seenCount}
           minutes={minutes}
           affirmation={edition.affirmation}
-          counts={edition.counts}
+          numbers={numbers}
+          mode={archive ? "archive" : daysLate >= 1 ? "late" : "today"}
+          dateLabel={dateLabel}
           onRestart={() => jumpTo(0)}
         />
       </div>

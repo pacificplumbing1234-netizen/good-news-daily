@@ -50,3 +50,14 @@ Local keys go in `.env.local` (git-ignored). In GitHub they are Actions secrets.
 - Pipeline: photo size bar in `pipeline/image-size.ts` (640x360 minimum, 2.4 max aspect), topic cap of 2 via `pipeline/topics.ts`, reworded-repeat check in `pipeline/repeats.ts`.
 - To test the pipeline without changing the live edition: run the workflow by hand with "publish" unticked (`gh workflow run daily.yml -f since=72h -f publish=false`) and read the log. Do not re-publish an edition that people already have open: regenerated headlines change slugs and break shared links.
 - Still open from the audit: the end screen's emotional payoff, a sticky "Read the full story" button on small phones, aggregator sources that link to a re-teller rather than the original, a daily reminder, an archive, and a check on a real iPhone.
+
+## Second batch (2026-12-10, evening)
+
+- Goal is 30 solid stories on a normal day. Levers used: 78 enabled feeds, two new categories (`animals`, `learning`), 48h default window. A fresh 48h test gave 36 stories across 9 categories for about 7 cents. Real single days will be lower; judge after three unattended mornings before adding more.
+- `findReturningIds` (pipeline/repeats.ts) drops stories already told in the last five editions. `isWeakWhy` (pipeline/enrich.ts) drops why-it-matters lines that restate the card. The closing line prompt is shown recent days' lines so its shape varies.
+- Photos wider than about 4:5 are shown whole over a blurred copy of themselves (`data-fit="contain"` in StoryCard); tall photos fill the frame.
+- Only the first four cards are fully built at load; the rest are light shells (button, color panel, headline) that fill in as the reader approaches (`liveUpTo` in Feed). Shells keep every headline available to screen readers.
+- End screen: closing line leads, then "N of 32", then three numbers computed from the edition (countries, milestones and approvals, sources), then a small Share.
+- `/editions` lists past editions; `/editions/[date]` replays one in archive mode (no progress saved). An edition that is a day or more old says so on the first card and the end screen.
+- Vercel Web Analytics component is in the layout (cookie-free). It only records once Blake presses Enable under Analytics in the Vercel project.
+- One font file now (Newsreader roman); nothing in the UI uses italic.

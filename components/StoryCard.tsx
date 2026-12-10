@@ -16,6 +16,18 @@ import { StageTag } from "./StageTag";
 /** The card column is at most 30rem wide; on phones the photo spans the screen. */
 const PHOTO_SIZES = "(min-width: 30rem) 30rem, 100vw";
 
+type Fit = "contain" | "cover";
+
+/**
+ * A card's photo frame is tall. A tall (portrait) photo fills it. Anything
+ * squarer or wider is shown whole, over a blurred copy of itself, instead of
+ * having its sides cropped away.
+ */
+function fitFor(width: number | undefined, height: number | undefined, fallback: Fit): Fit {
+  if (!width || !height) return fallback;
+  return width / height <= 0.8 ? "cover" : "contain";
+}
+
 /**
  * The story photo. First choice is a resized copy from the image optimizer
  * (a 1.5 MB publisher PNG becomes roughly 80 KB). If that fails for any reason
@@ -37,11 +49,17 @@ const Photo = memo(function Photo({
   // The very first photo paints as it arrives (it is the page's largest element);
   // later ones fade in over their color panel.
   const [loaded, setLoaded] = useState(first);
+  // Publisher photos are nearly always wide; stock photos are requested tall.
+  const [fit, setFit] = useState<Fit>(() =>
+    fitFor(story.image.width, story.image.height, story.image.kind === "pexels" ? "cover" : "contain"),
+  );
   const Icon = CATEGORY_ICONS[story.category];
 
-  // An image that finished before React attached its handlers never fires onLoad.
-  const settle = useCallback((el: HTMLImageElement | null) => {
-    if (el?.complete && el.naturalWidth > 0) setLoaded(true);
+  // Called when the photo is in: reveal it, and correct the fit from its real shape.
+  const arrived = useCallback((el: HTMLImageElement | null) => {
+    if (!el?.complete || el.naturalWidth === 0) return;
+    setLoaded(true);
+    setFit((current) => fitFor(el.naturalWidth, el.naturalHeight, current));
   }, []);
 
   let optimized: ReturnType<typeof getImageProps>["props"] | null = null;
@@ -60,40 +78,75 @@ const Photo = memo(function Photo({
     }
   }
   const direct = url && (mode === "direct" || (mode === "optimized" && !optimized));
+  const shown = loaded ? "" : undefined;
 
   return (
-    <div className="card-media">
+    <div className="card-media" data-fit={mode === "none" ? undefined : fit}>
       <div className="card-fallback">{mode === "none" && <Icon aria-hidden="true" />}</div>
+
       {optimized && (
-        // eslint-disable-next-line @next/next/no-img-element, jsx-a11y/alt-text -- props come from next/image's getImageProps, alt included
-        <img
-          {...optimized}
-          key="optimized"
-          ref={settle}
-          className="card-photo"
-          data-loaded={loaded ? "" : undefined}
-          fetchPriority={first ? "high" : undefined}
-          draggable={false}
-          onLoad={() => setLoaded(true)}
-          onError={() => setMode("direct")}
-        />
+        <>
+          {/* The same file, blurred and dimmed, fills the frame behind a whole photo. */}
+          {fit === "contain" && (
+            // eslint-disable-next-line @next/next/no-img-element
+            <img
+              {...optimized}
+              key="optimized-backdrop"
+              alt=""
+              aria-hidden="true"
+              className="card-photo card-photo-backdrop"
+              data-loaded={shown}
+              draggable={false}
+            />
+          )}
+          {/* eslint-disable-next-line @next/next/no-img-element, jsx-a11y/alt-text -- props come from next/image's getImageProps, alt included */}
+          <img
+            {...optimized}
+            key="optimized"
+            ref={arrived}
+            className="card-photo"
+            data-loaded={shown}
+            fetchPriority={first ? "high" : undefined}
+            draggable={false}
+            onLoad={(e) => arrived(e.currentTarget)}
+            onError={() => setMode("direct")}
+          />
+        </>
       )}
+
       {direct && (
-        // eslint-disable-next-line @next/next/no-img-element
-        <img
-          key="direct"
-          ref={settle}
-          src={url}
-          alt={story.image.alt}
-          className="card-photo"
-          data-loaded={loaded ? "" : undefined}
-          loading={eager ? "eager" : "lazy"}
-          decoding="async"
-          referrerPolicy="no-referrer"
-          draggable={false}
-          onLoad={() => setLoaded(true)}
-          onError={() => setMode("none")}
-        />
+        <>
+          {fit === "contain" && (
+            // eslint-disable-next-line @next/next/no-img-element
+            <img
+              key="direct-backdrop"
+              src={url}
+              alt=""
+              aria-hidden="true"
+              className="card-photo card-photo-backdrop"
+              data-loaded={shown}
+              loading={eager ? "eager" : "lazy"}
+              decoding="async"
+              referrerPolicy="no-referrer"
+              draggable={false}
+            />
+          )}
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img
+            key="direct"
+            ref={arrived}
+            src={url}
+            alt={story.image.alt}
+            className="card-photo"
+            data-loaded={shown}
+            loading={eager ? "eager" : "lazy"}
+            decoding="async"
+            referrerPolicy="no-referrer"
+            draggable={false}
+            onLoad={(e) => arrived(e.currentTarget)}
+            onError={() => setMode("none")}
+          />
+        </>
       )}
     </div>
   );
@@ -101,7 +154,7 @@ const Photo = memo(function Photo({
 
 /**
  * Memoized: the feed re-renders whenever the reader moves to another card, and
- * without this all 30 to 50 cards would re-render each time.
+ * without this every card would re-render each time.
  */
 export const StoryCard = memo(function StoryCard({
   story,
@@ -110,6 +163,7 @@ export const StoryCard = memo(function StoryCard({
   dateLabel,
   shareDate,
   eager,
+  live,
   hint,
   onOpen,
 }: {
@@ -121,6 +175,12 @@ export const StoryCard = memo(function StoryCard({
   shareDate: string;
   /** load the photo now instead of lazily (the current card and the next two) */
   eager: boolean;
+  /**
+   * Build the whole card. Cards far below the reader start as a light shell
+   * (button, color panel, headline) so the page opens quickly; the shell still
+   * gives keyboard and screen-reader users every headline.
+   */
+  live: boolean;
   /** first card only: a line of orientation under the card */
   hint?: string;
   onOpen: (story: Story) => void;
@@ -143,7 +203,13 @@ export const StoryCard = memo(function StoryCard({
         onClick={() => onOpen(story)}
       />
 
-      <Photo story={story} eager={eager} first={lead} />
+      {live ? (
+        <Photo story={story} eager={eager} first={lead} />
+      ) : (
+        <div className="card-media">
+          <div className="card-fallback" />
+        </div>
+      )}
 
       {/* The first card says where you are. It scrolls away with the card. */}
       {lead && (
@@ -158,47 +224,55 @@ export const StoryCard = memo(function StoryCard({
         </header>
       )}
 
-      <div className="card-top">
-        <CategoryChip category={story.category} />
-        <ProgressCount index={index} total={total} dateLabel={dateLabel} />
-      </div>
+      {live && (
+        <div className="card-top">
+          <CategoryChip category={story.category} />
+          <ProgressCount index={index} total={total} dateLabel={dateLabel} />
+        </div>
+      )}
 
       <div className="card-body">
-        <div className="card-actions">
-          {/* Same action as tapping the card, shown so the tap is discoverable.
-              Keyboard and screen-reader users already have the card button. */}
-          <button
-            type="button"
-            className="more-btn glass"
-            tabIndex={-1}
-            aria-hidden="true"
-            onClick={() => onOpen(story)}
-          >
-            More
-            <ChevronUp aria-hidden="true" />
-          </button>
-          <ShareButton
-            className="icon-btn glass"
-            label={`Share: ${story.headline}`}
-            title={story.headline}
-            path={storyPath(shareDate, story.slug)}
-          />
-        </div>
+        {live && (
+          <div className="card-actions">
+            {/* Same action as tapping the card, shown so the tap is discoverable.
+                Keyboard and screen-reader users already have the card button. */}
+            <button
+              type="button"
+              className="more-btn glass"
+              tabIndex={-1}
+              aria-hidden="true"
+              onClick={() => onOpen(story)}
+            >
+              More
+              <ChevronUp aria-hidden="true" />
+            </button>
+            <ShareButton
+              className="icon-btn glass"
+              label={`Share: ${story.headline}`}
+              title={story.headline}
+              path={storyPath(shareDate, story.slug)}
+            />
+          </div>
+        )}
 
         <h2 id={headingId} className="card-headline">
           {story.headline}
         </h2>
 
-        <div className="card-sub">
-          {story.stage && <StageTag stage={story.stage} />}
-          {/* The facts first: the opening sentence of the summary. */}
-          <p className="card-lede">{firstSentence(story.summary)}</p>
-        </div>
+        {live && (
+          <>
+            <div className="card-sub">
+              {story.stage && <StageTag stage={story.stage} />}
+              {/* The facts first: the opening sentence of the summary. */}
+              <p className="card-lede">{firstSentence(story.summary)}</p>
+            </div>
 
-        <div className="card-foot">
-          <span>via {story.source.name}</span>
-          <LocationPin location={story.location} />
-        </div>
+            <div className="card-foot">
+              <span>via {story.source.name}</span>
+              <LocationPin location={story.location} />
+            </div>
+          </>
+        )}
 
         {hint && <p className="card-hint">{hint}</p>}
       </div>
