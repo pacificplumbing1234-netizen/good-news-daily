@@ -38,7 +38,8 @@
     "e039efa3e332": {
       "url": "https://www.sciencedaily.com/releases/2026/12/261209014632.htm",
       "date": "2026-12-10",
-      "r": "rejected"
+      "r": "published",
+      "t": "A popular superfood could help fight vitamin B12 deficiency"
     },
     "96f60b594c63": {
       "url": "https://www.sciencedaily.com/releases/2026/12/261208005148.htm",
@@ -68,8 +69,7 @@
     "9f2b4bf72b64": {
       "url": "https://www.sciencedaily.com/releases/2026/12/261207182456.htm",
       "date": "2026-12-10",
-      "r": "published",
-      "t": "James Webb reveals the surprisingly rocky past of giant gas planets"
+      "r": "rejected"
     },
     "3385ca83a4f5": {
       "url": "https://www.sciencedaily.com/releases/2026/12/261208005142.htm",
@@ -79,8 +79,7 @@
     "4e0b3593e449": {
       "url": "https://www.sciencedaily.com/releases/2026/12/261207182448.htm",
       "date": "2026-12-10",
-      "r": "published",
-      "t": "Astronomers may have finally solved a 50-year-old mystery of the Sun"
+      "r": "rejected"
     },
     "2ea15f9cf6f5": {
       "url": "https://www.sciencedaily.com/releases/2026/12/261207182505.htm",
@@ -350,8 +349,7 @@
     "1ccbe54f836e": {
       "url": "https://phys.org/news/2026-12-lensed-red-dot-reveals-black.html",
       "date": "2026-12-10",
-      "r": "published",
-      "t": "A lensed little red dot reveals a black hole wrapped in layers of gas"
+      "r": "rejected"
     },
     "e9f607c45480": {
       "url": "https://phys.org/news/2026-12-urban-woodlice-resilient-rural-counterparts.html",
@@ -636,8 +634,7 @@
     "1e08305b7aed": {
       "url": "https://thebetterindia.com/health-care/rajasthan-right-to-health-act-patient-rights-emergency-care-12895544",
       "date": "2026-12-10",
-      "r": "published",
-      "t": "Can Hospitals Refuse Emergency Treatment If You Cannot Pay? Understanding Rajasthan’s Right to Health Act"
+      "r": "rejected"
     },
     "83855e92c45a": {
       "url": "https://thebetterindia.com/wildlife/assam-first-oriental-darter-breeding-colony-12892203",
@@ -1109,8 +1106,7 @@
     "b9553dd279f7": {
       "url": "https://reneweconomy.com.au/worst-wind-drought-to-be-broken-as-some-of-australias-biggest-projects-prepare-to-start-construction/",
       "date": "2026-12-10",
-      "r": "published",
-      "t": "Longest wind drought to be broken as some of Australia’s biggest projects prepare to start construction"
+      "r": "rejected"
     },
     "37076c2b1f75": {
       "url": "https://reneweconomy.com.au/coal-miner-emerges-as-top-bidder-for-embattled-whyalla-steelworks/",
@@ -1165,8 +1161,7 @@
     "a42df8c4a91c": {
       "url": "https://www.pv-magazine.com/2026/12/10/masdar-inks-ppa-for-400-mw-floating-pv-project-in-malaysia/",
       "date": "2026-12-10",
-      "r": "published",
-      "t": "Masdar inks PPA for 400 MW floating PV project in Malaysia"
+      "r": "rejected"
     },
     "d34820faa1ce": {
       "url": "https://www.pv-magazine.com/2026/12/10/german-study-puts-co-located-battery-revenues-within-4-of-standalone/",
@@ -1478,8 +1473,7 @@
     "5e309e35a57a": {
       "url": "https://www.sciencedaily.com/releases/2026/12/261209060225.htm",
       "date": "2026-12-10",
-      "r": "published",
-      "t": "Astronomers discover the first known “disappearing planet”"
+      "r": "rejected"
     },
     "739c1ecc82e1": {
       "url": "https://phys.org/news/2026-12-nonviolent-action-peacebuilding-state-repression.html",
@@ -1526,8 +1520,7 @@
     "b30297113eb6": {
       "url": "https://www.canarymedia.com/articles/electrification/california-flexible-service-connections-ev-charging",
       "date": "2026-12-10",
-      "r": "published",
-      "t": "California to speed up grid connections for EV-charging hubs and more"
+      "r": "rejected"
     },
     "630d335b53db": {
       "url": "https://www.goodnewsnetwork.org/neighbors-pave-road-wheelchair-mom/",
@@ -1584,8 +1577,7 @@
     "03190e72682a": {
       "url": "https://ww2.kqed.org/news/2026/12/09/san-jose-approves-data-center-standards-bucking-moratorium-trend/",
       "date": "2026-12-10",
-      "r": "published",
-      "t": "San José Approves Data Center Standards, Bucking Moratorium Trend"
+      "r": "rejected"
     },
     "366476af76d6": {
       "url": "https://phys.org/news/2026-12-fast-eroding-mountains-carbon-atmosphere.html",
@@ -1636,8 +1628,7 @@
     "48ee89dcde36": {
       "url": "https://www.pv-magazine.com/2026/12/10/masdar-secures-0-02485-kwh-tariff-for-dubai-solar-plus-storage-project/",
       "date": "2026-12-10",
-      "r": "published",
-      "t": "Masdar secures $0.02485/kWh tariff for Dubai solar-plus-storage project"
+      "r": "rejected"
     },
     "203780792e29": {
       "url": "https://humanprogress.org/new-drugs-help-many-with-cystic-fibrosis-live-longer/",
@@ -1648,8 +1639,60 @@
     "e6350bf9e512": {
       "url": "https://ww2.kqed.org/news/2026/12/08/californias-new-online-child-safety-laws-will-soon-take-effect/",
       "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "f337dfe6f09b": {
+      "url": "https://phys.org/news/2026-12-unraveling-anti-aging-secrets-immortal.html",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "cdfee381f945": {
+      "url": "https://phys.org/news/2026-12-urban-trees-stressed-forest-ecologist.html",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "137fbcd8ceab": {
+      "url": "https://phys.org/news/2026-12-green-digital-goals-policy.html",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "dd54e9b28ae2": {
+      "url": "https://medicalxpress.com/news/2026-12-scoop-fiber-supplements-gut-bacteria.html",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "8977ddb54df2": {
+      "url": "https://medicalxpress.com/news/2026-12-ai-generated-patient-neighborhoods-treatment.html",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "e01bd1b72aec": {
+      "url": "https://medicalxpress.com/news/2026-12-ai-radiologists.html",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "7442a006ba07": {
+      "url": "https://humanprogress.org/eastern-pacific-leatherbacks-set-a-nesting-record-in-ecuador/",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "e9ebb7c56516": {
+      "url": "https://medicalxpress.com/news/2026-12-mri-patients-early-stage-breast.html",
+      "date": "2026-12-10",
       "r": "published",
-      "t": "California’s New Online Child Safety Laws Will Soon Take Effect"
+      "t": "MRI may help identify which patients with early-stage breast cancer can skip radiotherapy after surgery"
+    },
+    "11d6693b1a40": {
+      "url": "https://reasonstobecheerful.world/montana-college-microcredentials/",
+      "date": "2026-12-10",
+      "r": "published",
+      "t": "Montana’s Speedy New Path to In-Demand Jobs"
+    },
+    "f78060c5df4b": {
+      "url": "https://www.optimistdaily.com/2026/12/why-bristol-is-turning-rooftops-streets-and-harbors-into-wetlands/",
+      "date": "2026-12-10",
+      "r": "published",
+      "t": "Why Bristol is turning rooftops, streets and harbors into wetlands"
     }
   }
 }

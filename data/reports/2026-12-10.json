@@ -1,173 +1,170 @@
 {
   "date": "2026-12-10",
-  "startedAt": "2026-12-10T16:00:14.251Z",
+  "startedAt": "2026-12-10T16:04:18.927Z",
   "dry": false,
   "sinceHours": 72,
   "model": "claude-haiku-5-5",
   "fetch": {
     "feeds": 37,
-    "failed": [],
-    "items": 940,
+    "failed": [
+      {
+        "id": "nasa",
+        "error": "HTTP 429"
+      }
+    ],
+    "items": 930,
     "perFeed": {
+      "oaklandside": 20,
       "physorg": 30,
-      "mongabay-upbeat": 32,
-      "sciencedaily-science": 40,
-      "sciencedaily-society": 40,
-      "medicalxpress": 30,
-      "sciencedaily-environment": 40,
       "optimist-daily": 10,
+      "mongabay-upbeat": 32,
+      "sciencedaily-environment": 40,
+      "medicalxpress": 30,
+      "sciencedaily-society": 40,
+      "sciencedaily-health": 40,
+      "sciencedaily-science": 40,
       "berkeleyside": 12,
       "science-news": 20,
-      "sciencedaily-health": 40,
-      "oaklandside": 20,
       "good-good-good": 40,
       "canary-media": 40,
       "reasons-to-be-cheerful": 10,
+      "gnn": 40,
       "un-news": 30,
-      "nasa": 10,
       "grist": 20,
       "our-world-in-data": 10,
-      "yale-e360": 40,
-      "next-city": 20,
       "progress-network": 12,
-      "better-india": 40,
-      "yes-magazine": 40,
+      "next-city": 20,
       "human-progress": 10,
+      "better-india": 40,
       "anthropocene": 30,
-      "gnn": 40,
-      "reneweconomy": 10,
-      "mit-news": 40,
+      "yes-magazine": 40,
       "fda": 20,
+      "mit-news": 40,
       "cancer-research-uk": 12,
+      "reneweconomy": 10,
       "harvard-gazette": 40,
-      "carbon-brief": 12,
+      "yale-e360": 40,
       "sf-standard": 10,
+      "carbon-brief": 12,
       "pv-magazine": 10,
       "rewilding-europe": 10,
-      "kqed": 30,
-      "greater-good": 40
+      "greater-good": 40,
+      "kqed": 30
     }
   },
   "prefilter": {
-    "input": 940,
+    "input": 930,
     "undated": 0,
-    "outsideWindow": 583,
+    "outsideWindow": 598,
     "seen": 0,
     "hidden": 0,
     "blockedCategory": 3,
     "recurringColumn": 0,
     "tooThin": 7,
-    "kept": 347
+    "kept": 322
   },
   "dedupe": {
-    "input": 347,
+    "input": 322,
     "exactUrl": 18,
     "nearDuplicate": 6,
     "alreadyPublished": 0,
-    "kept": 323
+    "kept": 298
   },
   "triage": {
-    "input": 323,
-    "batches": 13,
+    "input": 298,
+    "batches": 12,
     "failedBatches": 0,
     "skippedItems": 0,
-    "triaged": 323,
-    "kept": 58
+    "triaged": 298,
+    "kept": 23
   },
   "select": {
-    "candidates": 58,
-    "selected": 37,
+    "candidates": 23,
+    "selected": 21,
     "toppedUp": 0,
-    "relaxedSourceCap": false,
+    "relaxedSourceCap": true,
     "perCategory": {
       "health": 8,
-      "energy": 6,
-      "progress": 7,
-      "planet": 4,
-      "kindness": 2,
+      "energy": 1,
+      "planet": 2,
+      "progress": 6,
       "community": 2,
-      "science": 8
+      "science": 2
     },
     "perSource": {
-      "Human Progress": 4,
+      "Human Progress": 5,
       "Good Good Good": 1,
-      "Phys.org": 3,
-      "Good News Network": 4,
-      "UN News": 2,
-      "Reasons to be Cheerful": 1,
       "Medical Xpress": 4,
-      "Next City": 1,
+      "UN News": 2,
       "The Optimist Daily": 2,
-      "pv magazine": 2,
+      "Next City": 1,
+      "Phys.org": 1,
+      "Reasons to be Cheerful": 1,
       "Anthropocene Magazine": 1,
-      "ScienceDaily": 3,
-      "The Better India": 1,
-      "NASA": 3,
-      "RenewEconomy": 1,
-      "KQED": 3,
-      "Canary Media": 1
+      "ScienceDaily": 1,
+      "KQED": 1,
+      "Science News": 1
     }
   },
   "enrich": {
-    "input": 37,
+    "input": 21,
     "insufficient": 1,
     "invalid": 0,
-    "failedBatches": 1,
-    "enriched": 26,
+    "failedBatches": 0,
+    "enriched": 20,
     "problems": []
   },
   "images": {
-    "feed": 15,
-    "ogImage": 10,
+    "feed": 14,
+    "ogImage": 6,
     "pexels": 0,
-    "none": 1,
+    "none": 0,
     "robotsBlocked": 0,
     "pexelsRequests": 0
   },
   "affirmation": {
-    "affirmation": "Malaria efforts have saved 15 million lives since 2000, and that steady care is still adding up.",
+    "affirmation": "Deaths from unsafe water and sanitation nearly halved since 2000. Steady progress like that is still happening.",
     "source": "model"
   },
   "final": {
-    "stories": 26,
+    "stories": 20,
     "perCategory": {
-      "health": 5,
-      "science": 8,
+      "health": 8,
+      "science": 2,
       "planet": 2,
-      "energy": 6,
-      "progress": 4,
-      "community": 0,
+      "energy": 1,
+      "progress": 6,
+      "community": 1,
       "wellbeing": 0,
-      "kindness": 1
+      "kindness": 0
     },
     "perSource": {
-      "Human Progress": 3,
+      "Human Progress": 5,
+      "The Optimist Daily": 2,
+      "Medical Xpress": 4,
+      "Phys.org": 1,
+      "Reasons to be Cheerful": 1,
+      "UN News": 2,
+      "KQED": 1,
       "Anthropocene Magazine": 1,
       "Good Good Good": 1,
-      "ScienceDaily": 3,
-      "pv magazine": 2,
-      "Phys.org": 3,
-      "NASA": 3,
-      "Good News Network": 2,
-      "RenewEconomy": 1,
-      "The Better India": 1,
-      "UN News": 1,
-      "KQED": 3,
-      "Medical Xpress": 1,
-      "Canary Media": 1
+      "ScienceDaily": 1,
+      "Science News": 1
     },
-    "withImage": 25
+    "withImage": 20
   },
   "usage": {
-    "calls": 20,
-    "inputTokens": 64061,
-    "outputTokens": 68732,
-    "cacheReadTokens": 15493,
-    "cacheWriteTokens": 11456,
-    "estimatedCostUsd": 0.0424
+    "calls": 16,
+    "inputTokens": 53661,
+    "outputTokens": 43476,
+    "cacheReadTokens": 13328,
+    "cacheWriteTokens": 11290,
+    "estimatedCostUsd": 0.0286
   },
   "warnings": [
-    "26 stories, under the floor of 30"
+    "feed nasa failed: HTTP 429",
+    "per-source cap was relaxed to 6 to reach the floor",
+    "20 stories, under the floor of 30"
   ],
-  "finishedAt": "2026-12-10T16:02:20.096Z"
+  "finishedAt": "2026-12-10T16:05:28.967Z"
 }
