@@ -1,60 +1,173 @@
 {
   "date": "2026-12-10",
-  "note": "First edition. Triage and summaries were produced by Claude Haiku helper agents inside the build session, using the same prompts, because the API key was not yet configured. Selection, validation, images, ordering, and writing used the real pipeline code.",
+  "startedAt": "2026-12-10T16:00:14.251Z",
+  "dry": false,
   "sinceHours": 72,
-  "candidates": 324,
+  "model": "claude-haiku-5-5",
+  "fetch": {
+    "feeds": 37,
+    "failed": [],
+    "items": 940,
+    "perFeed": {
+      "physorg": 30,
+      "mongabay-upbeat": 32,
+      "sciencedaily-science": 40,
+      "sciencedaily-society": 40,
+      "medicalxpress": 30,
+      "sciencedaily-environment": 40,
+      "optimist-daily": 10,
+      "berkeleyside": 12,
+      "science-news": 20,
+      "sciencedaily-health": 40,
+      "oaklandside": 20,
+      "good-good-good": 40,
+      "canary-media": 40,
+      "reasons-to-be-cheerful": 10,
+      "un-news": 30,
+      "nasa": 10,
+      "grist": 20,
+      "our-world-in-data": 10,
+      "yale-e360": 40,
+      "next-city": 20,
+      "progress-network": 12,
+      "better-india": 40,
+      "yes-magazine": 40,
+      "human-progress": 10,
+      "anthropocene": 30,
+      "gnn": 40,
+      "reneweconomy": 10,
+      "mit-news": 40,
+      "fda": 20,
+      "cancer-research-uk": 12,
+      "harvard-gazette": 40,
+      "carbon-brief": 12,
+      "sf-standard": 10,
+      "pv-magazine": 10,
+      "rewilding-europe": 10,
+      "kqed": 30,
+      "greater-good": 40
+    }
+  },
+  "prefilter": {
+    "input": 940,
+    "undated": 0,
+    "outsideWindow": 583,
+    "seen": 0,
+    "hidden": 0,
+    "blockedCategory": 3,
+    "recurringColumn": 0,
+    "tooThin": 7,
+    "kept": 347
+  },
+  "dedupe": {
+    "input": 347,
+    "exactUrl": 18,
+    "nearDuplicate": 6,
+    "alreadyPublished": 0,
+    "kept": 323
+  },
   "triage": {
-    "triaged": 324,
-    "kept": 45
+    "input": 323,
+    "batches": 13,
+    "failedBatches": 0,
+    "skippedItems": 0,
+    "triaged": 323,
+    "kept": 58
   },
   "select": {
-    "selected": 36
+    "candidates": 58,
+    "selected": 37,
+    "toppedUp": 0,
+    "relaxedSourceCap": false,
+    "perCategory": {
+      "health": 8,
+      "energy": 6,
+      "progress": 7,
+      "planet": 4,
+      "kindness": 2,
+      "community": 2,
+      "science": 8
+    },
+    "perSource": {
+      "Human Progress": 4,
+      "Good Good Good": 1,
+      "Phys.org": 3,
+      "Good News Network": 4,
+      "UN News": 2,
+      "Reasons to be Cheerful": 1,
+      "Medical Xpress": 4,
+      "Next City": 1,
+      "The Optimist Daily": 2,
+      "pv magazine": 2,
+      "Anthropocene Magazine": 1,
+      "ScienceDaily": 3,
+      "The Better India": 1,
+      "NASA": 3,
+      "RenewEconomy": 1,
+      "KQED": 3,
+      "Canary Media": 1
+    }
   },
   "enrich": {
-    "input": 36,
-    "insufficient": 5,
+    "input": 37,
+    "insufficient": 1,
     "invalid": 0,
-    "enriched": 31
+    "failedBatches": 1,
+    "enriched": 26,
+    "problems": []
   },
   "images": {
-    "feed": 16,
-    "ogImage": 12,
+    "feed": 15,
+    "ogImage": 10,
     "pexels": 0,
-    "none": 3,
+    "none": 1,
     "robotsBlocked": 0,
     "pexelsRequests": 0
   },
-  "final": {
-    "stories": 31,
-    "perCategory": {
-      "health": 8,
-      "science": 5,
-      "planet": 6,
-      "energy": 2,
-      "progress": 6,
-      "community": 2,
-      "wellbeing": 0,
-      "kindness": 2
-    },
-    "perSource": {
-      "Human Progress": 5,
-      "Medical Xpress": 4,
-      "Good News Network": 6,
-      "UN News": 2,
-      "Good Good Good": 2,
-      "NASA": 2,
-      "The Optimist Daily": 1,
-      "ScienceDaily": 3,
-      "Phys.org": 2,
-      "Canary Media": 1,
-      "KQED": 2,
-      "Science News": 1
-    },
-    "withImage": 28
-  },
   "affirmation": {
-    "affirmation": "Deaths from unsafe water have nearly halved since 2000, and humpbacks are back off Brazil. Progress is real.",
+    "affirmation": "Malaria efforts have saved 15 million lives since 2000, and that steady care is still adding up.",
     "source": "model"
   },
-  "finishedAt": "2026-12-10T15:32:13.211Z"
+  "final": {
+    "stories": 26,
+    "perCategory": {
+      "health": 5,
+      "science": 8,
+      "planet": 2,
+      "energy": 6,
+      "progress": 4,
+      "community": 0,
+      "wellbeing": 0,
+      "kindness": 1
+    },
+    "perSource": {
+      "Human Progress": 3,
+      "Anthropocene Magazine": 1,
+      "Good Good Good": 1,
+      "ScienceDaily": 3,
+      "pv magazine": 2,
+      "Phys.org": 3,
+      "NASA": 3,
+      "Good News Network": 2,
+      "RenewEconomy": 1,
+      "The Better India": 1,
+      "UN News": 1,
+      "KQED": 3,
+      "Medical Xpress": 1,
+      "Canary Media": 1
+    },
+    "withImage": 25
+  },
+  "usage": {
+    "calls": 20,
+    "inputTokens": 64061,
+    "outputTokens": 68732,
+    "cacheReadTokens": 15493,
+    "cacheWriteTokens": 11456,
+    "estimatedCostUsd": 0.0424
+  },
+  "warnings": [
+    "26 stories, under the floor of 30"
+  ],
+  "finishedAt": "2026-12-10T16:02:20.096Z"
 }

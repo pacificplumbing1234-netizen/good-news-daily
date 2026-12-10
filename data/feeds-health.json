@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-10T15:25:41.949Z",
+  "checkedAt": "2026-12-10T16:00:13.631Z",
   "feeds": [
     {
       "id": "gnn",
@@ -8,11 +8,10 @@
       "ok": true,
       "status": 200,
       "itemCount": 40,
-      "newestItem": "2026-11-26T14:00:54.000Z",
-      "itemsPerDay7d": 0,
+      "newestItem": "2026-12-10T14:07:09.000Z",
+      "itemsPerDay7d": 4.3,
       "consecutiveFailures": 0,
-      "disabled": true,
-      "disabledReason": "nothing newer than 14 days"
+      "disabled": false
     },
     {
       "id": "mongabay-upbeat",
@@ -93,7 +92,7 @@
       "ok": true,
       "status": 200,
       "itemCount": 30,
-      "newestItem": "2026-12-10T15:20:06.000Z",
+      "newestItem": "2026-12-10T15:40:07.000Z",
       "itemsPerDay7d": 4.3,
       "consecutiveFailures": 0,
       "disabled": false
@@ -105,7 +104,7 @@
       "ok": true,
       "status": 200,
       "itemCount": 30,
-      "newestItem": "2026-12-10T15:20:08.000Z",
+      "newestItem": "2026-12-10T15:40:10.000Z",
       "itemsPerDay7d": 4.3,
       "consecutiveFailures": 0,
       "disabled": false
@@ -153,8 +152,8 @@
       "ok": true,
       "status": 200,
       "itemCount": 10,
-      "newestItem": "2026-12-09T14:50:35.000Z",
-      "itemsPerDay7d": 0.4,
+      "newestItem": "2026-12-10T15:53:44.000Z",
+      "itemsPerDay7d": 0.6,
       "consecutiveFailures": 0,
       "disabled": false
     },
@@ -165,8 +164,8 @@
       "ok": true,
       "status": 200,
       "itemCount": 40,
-      "newestItem": "2026-12-07T20:05:00.000Z",
-      "itemsPerDay7d": 0.9,
+      "newestItem": "2026-12-10T15:29:00.000Z",
+      "itemsPerDay7d": 1.1,
       "consecutiveFailures": 0,
       "disabled": false
     },
@@ -238,7 +237,7 @@
       "status": 200,
       "itemCount": 20,
       "newestItem": "2026-12-10T09:45:00.000Z",
-      "itemsPerDay7d": 1.4,
+      "itemsPerDay7d": 1.3,
       "consecutiveFailures": 0,
       "disabled": false
     },
@@ -285,7 +284,7 @@
       "ok": true,
       "status": 200,
       "itemCount": 10,
-      "newestItem": "2026-12-09T22:40:20.000Z",
+      "newestItem": "2026-12-10T15:50:59.000Z",
       "itemsPerDay7d": 1.4,
       "consecutiveFailures": 0,
       "disabled": false

@@ -68,7 +68,8 @@
     "9f2b4bf72b64": {
       "url": "https://www.sciencedaily.com/releases/2026/12/261207182456.htm",
       "date": "2026-12-10",
-      "r": "rejected"
+      "r": "published",
+      "t": "James Webb reveals the surprisingly rocky past of giant gas planets"
     },
     "3385ca83a4f5": {
       "url": "https://www.sciencedaily.com/releases/2026/12/261208005142.htm",
@@ -78,7 +79,8 @@
     "4e0b3593e449": {
       "url": "https://www.sciencedaily.com/releases/2026/12/261207182448.htm",
       "date": "2026-12-10",
-      "r": "rejected"
+      "r": "published",
+      "t": "Astronomers may have finally solved a 50-year-old mystery of the Sun"
     },
     "2ea15f9cf6f5": {
       "url": "https://www.sciencedaily.com/releases/2026/12/261207182505.htm",
@@ -348,7 +350,8 @@
     "1ccbe54f836e": {
       "url": "https://phys.org/news/2026-12-lensed-red-dot-reveals-black.html",
       "date": "2026-12-10",
-      "r": "rejected"
+      "r": "published",
+      "t": "A lensed little red dot reveals a black hole wrapped in layers of gas"
     },
     "e9f607c45480": {
       "url": "https://phys.org/news/2026-12-urban-woodlice-resilient-rural-counterparts.html",
@@ -633,7 +636,8 @@
     "1e08305b7aed": {
       "url": "https://thebetterindia.com/health-care/rajasthan-right-to-health-act-patient-rights-emergency-care-12895544",
       "date": "2026-12-10",
-      "r": "rejected"
+      "r": "published",
+      "t": "Can Hospitals Refuse Emergency Treatment If You Cannot Pay? Understanding Rajasthan’s Right to Health Act"
     },
     "83855e92c45a": {
       "url": "https://thebetterindia.com/wildlife/assam-first-oriental-darter-breeding-colony-12892203",
@@ -833,7 +837,8 @@
     "cdd52ea9b09a": {
       "url": "https://science.nasa.gov/earth/earth-observatory/a-wet-turnaround-for-the-four-corners/",
       "date": "2026-12-10",
-      "r": "rejected"
+      "r": "published",
+      "t": "A Wet Turnaround for the Four Corners"
     },
     "1deff04533ae": {
       "url": "https://science.nasa.gov/learning-resources/science-activation/nasa-science-activation-program-supports-young-scientists-from-kindergarten-through-life/",
@@ -1073,7 +1078,8 @@
     "ed23917d87b6": {
       "url": "https://www.anthropocenemagazine.org/2026/12/electric-plasma-cooked-cement-in-seconds-cements-carbon-problem-may-never-be-the-same/",
       "date": "2026-12-10",
-      "r": "rejected"
+      "r": "published",
+      "t": "Electric plasma cooked cement in seconds. Cement’s carbon problem may never be the same."
     },
     "b9f36dda7ccf": {
       "url": "https://www.anthropocenemagazine.org/2026/12/birds-may-not-mind-crowded-cities-as-much-as-we-thought/",
@@ -1103,7 +1109,8 @@
     "b9553dd279f7": {
       "url": "https://reneweconomy.com.au/worst-wind-drought-to-be-broken-as-some-of-australias-biggest-projects-prepare-to-start-construction/",
       "date": "2026-12-10",
-      "r": "rejected"
+      "r": "published",
+      "t": "Longest wind drought to be broken as some of Australia’s biggest projects prepare to start construction"
     },
     "37076c2b1f75": {
       "url": "https://reneweconomy.com.au/coal-miner-emerges-as-top-bidder-for-embattled-whyalla-steelworks/",
@@ -1158,7 +1165,8 @@
     "a42df8c4a91c": {
       "url": "https://www.pv-magazine.com/2026/12/10/masdar-inks-ppa-for-400-mw-floating-pv-project-in-malaysia/",
       "date": "2026-12-10",
-      "r": "rejected"
+      "r": "published",
+      "t": "Masdar inks PPA for 400 MW floating PV project in Malaysia"
     },
     "d34820faa1ce": {
       "url": "https://www.pv-magazine.com/2026/12/10/german-study-puts-co-located-battery-revenues-within-4-of-standalone/",
@@ -1530,8 +1538,7 @@
     "f20750b61642": {
       "url": "https://www.sciencedaily.com/releases/2026/12/261207182504.htm",
       "date": "2026-12-10",
-      "r": "published",
-      "t": "Scientists discover how to destroy nearly indestructible “forever chemicals”"
+      "r": "rejected"
     },
     "6e3051d6050f": {
       "url": "https://science.nasa.gov/earth/nasa-upgrades-weather-models-for-weeks-months-ahead/",
@@ -1566,8 +1573,7 @@
     "86a215ea3612": {
       "url": "https://www.goodgoodgood.co/articles/endangered-species-bali-myna",
       "date": "2026-12-10",
-      "r": "published",
-      "t": "A decade ago, just 50 of these critically endangered birds remained in the wild. One zoo’s new hatchling signals hope"
+      "r": "rejected"
     },
     "7772f62ad96d": {
       "url": "https://www.sciencenews.org/article/first-images-nasa-roman-space-telescope",
@@ -1580,6 +1586,70 @@
       "date": "2026-12-10",
       "r": "published",
       "t": "San José Approves Data Center Standards, Bucking Moratorium Trend"
+    },
+    "366476af76d6": {
+      "url": "https://phys.org/news/2026-12-fast-eroding-mountains-carbon-atmosphere.html",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "b4aaab1d32ff": {
+      "url": "https://phys.org/news/2026-12-european-green-crabs-problem.html",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "82d2cbcd163a": {
+      "url": "https://medicalxpress.com/news/2026-12-paid-sick-children-mental-health.html",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "66e3cc6935ed": {
+      "url": "https://medicalxpress.com/news/2026-12-early-late-intermittent-fasting-toe.html",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "ae2147728c74": {
+      "url": "https://www.goodgoodgood.co/articles/megadeth-savage-lands-nonprofit-new-song",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "001415a64991": {
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168973",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "635ef5976d25": {
+      "url": "https://humanprogress.org/us-mens-testosterone-levels-didnt-fall-by-2023/",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "bd83bc405aff": {
+      "url": "https://www.pv-magazine.com/2026/12/10/swiss-manufacturer-installs-115-kwp-adaptive-solar-facade-at-new-factory/",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "0268426d8cbb": {
+      "url": "https://www.goodgoodgood.co/articles/electric-vehicles-outselling-gas-europe",
+      "date": "2026-12-10",
+      "r": "published",
+      "t": "Electric vehicles are now outselling gasoline cars in Europe"
+    },
+    "48ee89dcde36": {
+      "url": "https://www.pv-magazine.com/2026/12/10/masdar-secures-0-02485-kwh-tariff-for-dubai-solar-plus-storage-project/",
+      "date": "2026-12-10",
+      "r": "published",
+      "t": "Masdar secures $0.02485/kWh tariff for Dubai solar-plus-storage project"
+    },
+    "203780792e29": {
+      "url": "https://humanprogress.org/new-drugs-help-many-with-cystic-fibrosis-live-longer/",
+      "date": "2026-12-10",
+      "r": "published",
+      "t": "New Drugs Help Many With Cystic Fibrosis Live Longer"
+    },
+    "e6350bf9e512": {
+      "url": "https://ww2.kqed.org/news/2026/12/08/californias-new-online-child-safety-laws-will-soon-take-effect/",
+      "date": "2026-12-10",
+      "r": "published",
+      "t": "California’s New Online Child Safety Laws Will Soon Take Effect"
     }
   }
 }
