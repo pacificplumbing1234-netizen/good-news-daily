@@ -1,6 +1,6 @@
 "use client";
 
-import { ArrowDown } from "lucide-react";
+import { ArrowDown, ChevronDown, ChevronUp } from "lucide-react";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { formatEditionDate } from "@/lib/format";
 import { getFlag, loadProgress, saveProgress, setFlag, type Progress } from "@/lib/progress";
@@ -163,11 +163,99 @@ export function Feed({
     return () => window.clearTimeout(t);
   }, [resume, dismissResume]);
 
-  const jumpTo = useCallback((index: number) => {
-    const el = feedRef.current?.querySelector<HTMLElement>(`[data-snap="${index}"]`);
-    // A long jump would smooth-scroll past a dozen cards, so it cuts instead.
-    el?.scrollIntoView({ behavior: "instant", block: "start" });
+  /** The card nearest the top of the feed right now (the end screen is index `total`). */
+  const currentIndex = useCallback(() => {
+    const root = feedRef.current;
+    return root ? Math.round(root.scrollTop / root.clientHeight) : 0;
   }, []);
+
+  // Where a programmatic scroll is headed, so quick repeated key presses or
+  // clicks each move one more card instead of re-aiming at the same one.
+  const targetRef = useRef<number | null>(null);
+
+  const goTo = useCallback(
+    (index: number, how: "smooth" | "instant" = "smooth") => {
+      const root = feedRef.current;
+      if (!root) return;
+      const clamped = Math.max(0, Math.min(total, index));
+      const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      targetRef.current = clamped;
+      root.scrollTo({
+        top: clamped * root.clientHeight,
+        behavior: how === "instant" || reduce ? "instant" : "smooth",
+      });
+      window.setTimeout(() => {
+        if (targetRef.current === clamped) targetRef.current = null;
+      }, 700);
+    },
+    [total],
+  );
+
+  const step = useCallback(
+    (delta: 1 | -1) => goTo((targetRef.current ?? currentIndex()) + delta),
+    [goTo, currentIndex],
+  );
+
+  // A long jump would smooth-scroll past a dozen cards, so it cuts instead.
+  const jumpTo = useCallback((index: number) => goTo(index, "instant"), [goTo]);
+
+  // Computer keyboards: arrows, Page Up/Down, Space, Home and End move by one card.
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => {
+      if (drawerOpen || e.metaKey || e.ctrlKey || e.altKey) return;
+      const t = e.target as HTMLElement | null;
+      if (t && (t.tagName === "INPUT" || t.tagName === "TEXTAREA" || t.isContentEditable)) return;
+      const onControl = t?.tagName === "BUTTON" || t?.tagName === "A";
+
+      if (e.key === "ArrowDown" || e.key === "PageDown") step(1);
+      else if (e.key === "ArrowUp" || e.key === "PageUp") step(-1);
+      // Space still presses a focused button; anywhere else it pages like a browser.
+      else if (e.key === " " && !onControl) step(e.shiftKey ? -1 : 1);
+      else if (e.key === "Home") goTo(0);
+      else if (e.key === "End") goTo(total);
+      else return;
+      e.preventDefault();
+    };
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, [drawerOpen, goTo, step, total]);
+
+  // Mouse wheels: one click of a wheel scrolls too little to cross to the next
+  // card, so the browser snaps back and nothing seems to happen. When a wheel
+  // gesture ends on the card it started on, finish the move for the reader.
+  // Trackpad and touch swipes already land on the next card and are left alone.
+  useEffect(() => {
+    const root = feedRef.current;
+    if (!root) return;
+    let travelled = 0;
+    let startIndex = 0;
+    let gesture = false;
+    let timer: number | undefined;
+
+    const onWheel = (e: WheelEvent) => {
+      if (e.ctrlKey) return; // pinch-zoom
+      if (!gesture) {
+        gesture = true;
+        travelled = 0;
+        startIndex = targetRef.current ?? currentIndex();
+      }
+      travelled += e.deltaMode === 1 ? e.deltaY * 40 : e.deltaY;
+      window.clearTimeout(timer);
+      timer = window.setTimeout(() => {
+        gesture = false;
+        if (Math.abs(travelled) < 80) return; // a stray nudge, not a scroll
+        if ((targetRef.current ?? currentIndex()) === startIndex) {
+          goTo(startIndex + Math.sign(travelled));
+        }
+      }, 140);
+    };
+
+    root.addEventListener("wheel", onWheel, { passive: true });
+    return () => {
+      root.removeEventListener("wheel", onWheel);
+      window.clearTimeout(timer);
+    };
+  }, [goTo, currentIndex]);
 
   const openStory = useCallback((story: Story) => {
     setDrawerStory(story);
@@ -231,6 +319,28 @@ export function Feed({
           </button>
         </div>
       )}
+
+      {/* Shown beside the column on computers only (see .desk-nav in globals.css). */}
+      <nav className="desk-nav" aria-label="Move between stories">
+        <button
+          type="button"
+          className="icon-btn glass"
+          aria-label="Previous story"
+          disabled={activeIndex === 0}
+          onClick={() => step(-1)}
+        >
+          <ChevronUp aria-hidden="true" />
+        </button>
+        <button
+          type="button"
+          className="icon-btn glass"
+          aria-label="Next story"
+          disabled={activeIndex >= total}
+          onClick={() => step(1)}
+        >
+          <ChevronDown aria-hidden="true" />
+        </button>
+      </nav>
 
       <StoryDrawer
         story={drawerStory}

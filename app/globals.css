@@ -477,6 +477,41 @@ button,
   height: 0.9rem;
 }
 
+/* Computers: previous / next buttons beside the column. A mouse has no swipe,
+   so the way forward is spelled out. Hidden on touch screens and narrow windows. */
+.desk-nav {
+  display: none;
+}
+
+@media (min-width: 46rem) and (hover: hover) and (pointer: fine) {
+  .desk-nav {
+    position: fixed;
+    z-index: 4;
+    top: 50%;
+    left: calc(50% + 15rem + 1.25rem); /* just outside the 30rem column */
+    transform: translateY(-50%);
+    display: flex;
+    flex-direction: column;
+    gap: 0.625rem;
+  }
+
+  .desk-nav .icon-btn {
+    transition:
+      transform 140ms var(--ease-out),
+      background-color 160ms ease,
+      opacity 160ms ease;
+  }
+
+  .desk-nav .icon-btn:hover:not(:disabled) {
+    background: rgb(246 239 228 / 0.16);
+  }
+
+  .desk-nav .icon-btn:disabled {
+    opacity: 0.35;
+    cursor: default;
+  }
+}
+
 /* ------------------------------------------------------------------ drawer */
 
 .drawer-backdrop {
