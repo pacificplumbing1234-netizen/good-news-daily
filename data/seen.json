@@ -38,7 +38,8 @@
     "e039efa3e332": {
       "url": "https://www.sciencedaily.com/releases/2026/12/261209014632.htm",
       "date": "2026-12-10",
-      "r": "rejected"
+      "r": "published",
+      "t": "A popular superfood could help fight vitamin B12 deficiency"
     },
     "96f60b594c63": {
       "url": "https://www.sciencedaily.com/releases/2026/12/261208005148.htm",
@@ -833,8 +834,7 @@
     "cdd52ea9b09a": {
       "url": "https://science.nasa.gov/earth/earth-observatory/a-wet-turnaround-for-the-four-corners/",
       "date": "2026-12-10",
-      "r": "published",
-      "t": "A Wet Turnaround for the Four Corners"
+      "r": "rejected"
     },
     "1deff04533ae": {
       "url": "https://science.nasa.gov/learning-resources/science-activation/nasa-science-activation-program-supports-young-scientists-from-kindergarten-through-life/",
@@ -1518,8 +1518,7 @@
     "b30297113eb6": {
       "url": "https://www.canarymedia.com/articles/electrification/california-flexible-service-connections-ev-charging",
       "date": "2026-12-10",
-      "r": "published",
-      "t": "California to speed up grid connections for EV-charging hubs and more"
+      "r": "rejected"
     },
     "630d335b53db": {
       "url": "https://www.goodnewsnetwork.org/neighbors-pave-road-wheelchair-mom/",
@@ -1569,13 +1568,13 @@
     "7772f62ad96d": {
       "url": "https://www.sciencenews.org/article/first-images-nasa-roman-space-telescope",
       "date": "2026-12-10",
-      "r": "published",
-      "t": "See the first images from NASA’s Roman space telescope"
+      "r": "rejected"
     },
     "03190e72682a": {
       "url": "https://ww2.kqed.org/news/2026/12/09/san-jose-approves-data-center-standards-bucking-moratorium-trend/",
       "date": "2026-12-10",
-      "r": "rejected"
+      "r": "published",
+      "t": "San José Approves Data Center Standards, Bucking Moratorium Trend"
     },
     "366476af76d6": {
       "url": "https://phys.org/news/2026-12-fast-eroding-mountains-carbon-atmosphere.html",
@@ -2491,7 +2490,8 @@
     "7e1df9e7f81d": {
       "url": "https://civileats.com/2026/12/09/the-organizers-who-helped-detroit-became-a-leader-in-urban-agriculture/",
       "date": "2026-12-10",
-      "r": "rejected"
+      "r": "published",
+      "t": "The Organizers Who Helped Detroit Become a Leader in Urban Agriculture"
     },
     "8b14c2f76f00": {
       "url": "https://www.goodnewsnetwork.org/teen-turns-chicken-coop-into-support-for-students-in-zimbabwe/",
@@ -2515,6 +2515,17 @@
       "date": "2026-12-10",
       "r": "published",
       "t": "Native Woodland Expansion in the Cairngorms, Mapped Tree by Tree"
+    },
+    "b67b30e72431": {
+      "url": "https://www.pv-magazine.com/2026/12/10/rystad-forecasts-159-gw-of-new-battery-storage-and-462-gw-of-solar-in-2027/",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "6e59e8e5c442": {
+      "url": "https://www.goodnewsnetwork.org/local-farmers-volunteer-to-harvest-firefighters-barley-after-he-was-injured-battling-crop-fires/",
+      "date": "2026-12-10",
+      "r": "published",
+      "t": "Local Farmers Volunteer to Harvest Firefighter’s Barley After He Was Injured Battling Crop Fires"
     }
   }
 }
