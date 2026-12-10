@@ -19,7 +19,7 @@ export interface Source {
 }
 
 export const USER_AGENT =
-  "GoodNewsDaily/0.1 (+https://github.com/pacificplumbing1234-netizen/good-news-daily)";
+  "GoodNewsDaily/0.1 (+https://good-news-daily-seven.vercel.app/about)";
 
 /** Short product token used when matching robots.txt groups. */
 export const ROBOTS_TOKEN = "goodnewsdaily";
