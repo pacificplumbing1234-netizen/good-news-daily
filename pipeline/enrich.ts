@@ -129,7 +129,7 @@ async function enrichBatch(
     source: t.item.sourceName,
     category: t.category,
     title: t.item.title,
-    description: t.item.description,
+    text: t.item.detail ?? t.item.description,
     ...(fixes?.get(t.item.id)
       ? { fixThese: fixes.get(t.item.id), note: "Your previous card broke the rules listed in fixThese. Write it again." }
       : {}),

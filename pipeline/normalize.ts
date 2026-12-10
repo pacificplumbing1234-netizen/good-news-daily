@@ -13,8 +13,15 @@ export interface RawItem {
   rssCategories: string[];
   /** ISO timestamp, or null when the feed gave no usable date */
   publishedAt: string | null;
-  /** HTML stripped, max 600 chars */
+  /** HTML stripped, max 600 chars. This is what triage reads. */
   description: string;
+  /**
+   * More of the text the publisher put in its own feed (max 2000 chars), when the
+   * feed carries more than the short description. Only the card writer reads it,
+   * and only to write our own two sentences: a feature story's first 600
+   * characters are often a scene-setting anecdote with none of the facts.
+   */
+  detail?: string;
   imageUrl?: string;
 }
 
@@ -206,6 +213,10 @@ export async function parseFeed(xml: string, source: Source): Promise<RawItem[]>
     const descSource =
       item.contentSnippet || item.summary || item.content || item.contentEncoded || "";
     const description = truncate(stripBoilerplate(stripHtml(descSource)), 600);
+    const fullest = [item.contentEncoded, item.content, descSource]
+      .map((t) => stripBoilerplate(stripHtml(t ?? "")))
+      .sort((a, b) => b.length - a.length)[0];
+    const detail = fullest.length > description.length + 150 ? truncate(fullest, 2000) : undefined;
 
     const dateRaw = item.isoDate ?? item.pubDate;
     const date = dateRaw ? new Date(dateRaw) : null;
@@ -220,6 +231,7 @@ export async function parseFeed(xml: string, source: Source): Promise<RawItem[]>
       rssCategories: categoriesOf(item),
       publishedAt,
       description,
+      ...(detail ? { detail } : {}),
       imageUrl: pickImage(item, url),
     });
   }

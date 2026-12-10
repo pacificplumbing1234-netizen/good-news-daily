@@ -62,8 +62,8 @@ export default function About() {
       <p>
         Each morning a small program reads the public news feeds of the publishers listed at the
         bottom of this page. An AI editor (Claude, from Anthropic) picks the stories that clear the
-        bar and writes a short headline and summary in our own words, using only the description
-        each publisher puts in its feed. We never copy full articles and never go around a paywall.
+        bar and writes a short headline and summary in our own words, using only the text each
+        publisher puts in its own feed. We never copy full articles and never go around a paywall.
         Every card credits its source and links to the original story, which is where the real
         reporting lives.
       </p>
