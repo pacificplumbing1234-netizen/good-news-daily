@@ -3,7 +3,7 @@
 import { ChevronUp, Sunrise } from "lucide-react";
 import { getImageProps } from "next/image";
 import Link from "next/link";
-import { useCallback, useState } from "react";
+import { memo, useCallback, useState } from "react";
 import { firstSentence } from "@/lib/format";
 import { APP_NAME, storyPath } from "@/lib/share";
 import type { Story } from "@/lib/types";
@@ -23,7 +23,15 @@ const PHOTO_SIZES = "(min-width: 30rem) 30rem, 100vw";
  * the browser loads the publisher's file directly, and if that fails too the
  * category color panel underneath simply stays.
  */
-function Photo({ story, eager, first }: { story: Story; eager: boolean; first: boolean }) {
+const Photo = memo(function Photo({
+  story,
+  eager,
+  first,
+}: {
+  story: Story;
+  eager: boolean;
+  first: boolean;
+}) {
   const url = story.image.kind !== "none" ? story.image.url : undefined;
   const [mode, setMode] = useState<"optimized" | "direct" | "none">(url ? "optimized" : "none");
   // The very first photo paints as it arrives (it is the page's largest element);
@@ -89,9 +97,13 @@ function Photo({ story, eager, first }: { story: Story; eager: boolean; first: b
       )}
     </div>
   );
-}
+});
 
-export function StoryCard({
+/**
+ * Memoized: the feed re-renders whenever the reader moves to another card, and
+ * without this all 30 to 50 cards would re-render each time.
+ */
+export const StoryCard = memo(function StoryCard({
   story,
   index,
   total,
@@ -192,4 +204,4 @@ export function StoryCard({
       </div>
     </article>
   );
-}
+});
