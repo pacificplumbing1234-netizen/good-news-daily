@@ -28,6 +28,45 @@ export function pacificDate(now: Date = new Date()): string {
   }).format(now);
 }
 
+// ---- recent editions --------------------------------------------------------
+
+export interface PastEdition {
+  date: string;
+  affirmation: string;
+  headlines: string[];
+}
+
+/** The last few published editions before `today`, newest first. */
+export function loadRecentEditions(today: string, days: number): PastEdition[] {
+  let files: string[] = [];
+  try {
+    files = fs
+      .readdirSync(EDITIONS_DIR)
+      .filter((f) => /^\d{4}-\d{2}-\d{2}\.json$/.test(f))
+      .map((f) => f.replace(/\.json$/, ""))
+      .filter((d) => d < today)
+      .sort()
+      .reverse()
+      .slice(0, days);
+  } catch {
+    return [];
+  }
+  const out: PastEdition[] = [];
+  for (const date of files) {
+    const e = readJson<{ affirmation?: string; stories?: { headline?: string }[] } | null>(
+      path.join(EDITIONS_DIR, `${date}.json`),
+      null,
+    );
+    if (!e) continue;
+    out.push({
+      date,
+      affirmation: e.affirmation ?? "",
+      headlines: (e.stories ?? []).map((s) => s.headline ?? "").filter(Boolean),
+    });
+  }
+  return out;
+}
+
 // ---- seen.json -------------------------------------------------------------
 
 export interface SeenEntry {

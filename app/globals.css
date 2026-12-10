@@ -21,6 +21,8 @@
   --color-community: #ffa257;
   --color-wellbeing: #62d6c6;
   --color-kindness: #ff9ec4;
+  --color-animals: #bfe06b;
+  --color-learning: #e6a1f2;
 
   --font-serif: var(--font-newsreader), ui-serif, "New York", Georgia, serif;
   --font-sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;

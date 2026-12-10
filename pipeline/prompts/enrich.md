@@ -10,9 +10,12 @@ headline: max 12 words. Plain, specific, present tense. Lead with what happened.
 summary: exactly 2 sentences, max 45 words total. What happened, then the key detail.
   Convert regional number units to plain ones (1 crore = 10 million, 1 lakh = 100,000).
   Write "US" and "UK" without periods.
-whyItMatters: max 15 words. The plain reason a reader should care, in terms of people,
-  animals, or the planet. Write one for most stories. Use null only when the summary
-  already says it, or when the text gives no basis for one. Never invent a benefit.
+whyItMatters: max 15 words, or null. It must add something the headline and summary do
+  not already say: who is helped, how many, what changes next, or how rare this is, using
+  only facts in the text. If all you can do is say the same thing again, use null. A
+  missing line is better than a weak one. Never invent a benefit.
+  Vary how these begin. Do not open with "Shows", "Signals", "Means", "Offers", "Helps",
+  "Highlights", "Proves", or "Demonstrates", and never write "This shows that".
 stage: required, always pick the closest one. early-research (lab, cell, animal, or
   prototype study, and any finding not yet used in the real world), clinical-trial
   (tested in people), approved (cleared by a regulator, court, or lawmakers),

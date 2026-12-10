@@ -11,8 +11,13 @@ Keep (score 6 to 10):
 - Clean energy and climate solutions being deployed or hitting records
 - Measurable human progress: education, poverty, health access, rights, safety
 - Communities and cities solving real problems
-- Mental health and wellbeing advances backed by evidence
+- Mental health and wellbeing advances backed by evidence: a therapy or program that
+  worked in a trial, a measured drop in loneliness, stress, or suicide, wider access to care
 - People doing good with real, specific impact
+- Animals: a species coming back, an animal welfare law or ban taking effect, rescues,
+  sanctuaries, or rehoming at real scale
+- Learning and culture: schools, literacy, or graduation improving; libraries and free
+  learning opened up; a language, artwork, or heritage site saved, restored, or returned
 
 Reject (keep = false):
 - Partisan politics, elections, campaigns, politicians as the subject, culture-war topics
@@ -49,12 +54,15 @@ clever finding.
 Categories:
 - health: treatments, trials, approvals, public health wins, disease declines
 - science: research findings, space, new tools and knowledge
-- planet: species recovery, restoration, reforestation, protected areas, cleaner rivers and air
+- planet: habitats and ecosystems (restoration, reforestation, protected areas, cleaner rivers and air)
 - energy: renewables deployed, records, climate solutions at scale
-- progress: education, poverty, rights, access, safety
+- progress: poverty, rights, access, safety, justice
 - community: cities and neighborhoods solving problems, local wins
 - wellbeing: mental health advances with evidence, happiness and connection research
 - kindness: people doing good with real impact
+- animals: specific animals or species (comebacks, welfare wins, rescues at scale).
+  Use planet instead when the story is about a place or habitat
+- learning: education, literacy, libraries, languages, heritage, culture opened up
 
 Return one result for every item id you were given, in the same order.
 reason: at most 10 words. Never use em dashes.

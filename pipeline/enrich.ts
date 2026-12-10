@@ -1,6 +1,7 @@
 import pLimit from "p-limit";
 import { z } from "zod";
 import { STAGES, type CategoryId, type Stage } from "../lib/types";
+import { titleTokens } from "./dedupe";
 import { callStructured, cleanCopy, describeError, isAuthError, loadPrompt } from "./llm";
 import type { Triaged } from "./triage";
 
@@ -77,16 +78,35 @@ export function validateCard(card: {
   return issues;
 }
 
+const WORN_OPENERS = /^(this\s+)?(shows?|signals?|means|offers?|helps?|highlights?|proves?|demonstrates?)\b/i;
+
+/**
+ * A why-it-matters line earns its place only if it adds something. Lines that
+ * open with a stock verb, or whose words are mostly already in the headline and
+ * summary, are dropped (the card simply shows no such line).
+ */
+export function isWeakWhy(why: string, headline: string, summary: string): boolean {
+  if (WORN_OPENERS.test(why.trim())) return true;
+  const words = titleTokens(why);
+  if (words.size < 3) return true;
+  const said = new Set([...titleTokens(headline), ...titleTokens(summary)]);
+  const repeated = [...words].filter((w) => said.has(w)).length;
+  return repeated / words.size >= 0.6;
+}
+
 function toEnriched(card: Card, triaged: Triaged): Enriched {
   const isGlobal = card.location.isGlobal || /^(global|worldwide)$/i.test(card.location.label ?? "");
   const label = isGlobal ? "Global" : card.location.label ? cleanCopy(card.location.label) : null;
   const code = card.location.countryCode?.trim().toUpperCase();
+  const headline = cleanCopy(card.headline).replace(/[.]$/, "");
+  const summary = cleanCopy(card.summary);
+  const why = card.whyItMatters ? cleanCopy(card.whyItMatters) : "";
   return {
     triaged,
     category: triaged.category,
-    headline: cleanCopy(card.headline).replace(/[.]$/, ""),
-    summary: cleanCopy(card.summary),
-    whyItMatters: card.whyItMatters ? cleanCopy(card.whyItMatters) : undefined,
+    headline,
+    summary,
+    whyItMatters: why && !isWeakWhy(why, headline, summary) ? why : undefined,
     stage: card.stage,
     location: {
       label,

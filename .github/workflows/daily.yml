@@ -6,9 +6,9 @@ on:
   workflow_dispatch:
     inputs:
       since:
-        description: "How far back to look, for example 36h or 72h"
+        description: "How far back to look, for example 48h or 72h"
         required: false
-        default: "36h"
+        default: "48h"
       publish:
         description: "Publish the result. Untick for a test run that changes nothing on the site."
         type: boolean
@@ -44,7 +44,7 @@ jobs:
       - name: Build today's edition
         run: npm run pipeline -- --since="$SINCE" $DRY
         env:
-          SINCE: ${{ inputs.since || '36h' }}
+          SINCE: ${{ inputs.since || '48h' }}
           # A manual run with "publish" unticked builds everything and commits nothing.
           DRY: ${{ github.event_name == 'workflow_dispatch' && !inputs.publish && '--dry' || '' }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}

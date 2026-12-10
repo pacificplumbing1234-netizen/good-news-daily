@@ -1,9 +1,11 @@
 import {
+  BookOpen,
   Brain,
   FlaskConical,
   HandHeart,
   HeartPulse,
   Leaf,
+  PawPrint,
   Sun,
   TrendingUp,
   Users,
@@ -22,6 +24,8 @@ export const CATEGORY_ICONS: Record<CategoryId, LucideIcon> = {
   community: Users,
   wellbeing: Brain,
   kindness: HandHeart,
+  animals: PawPrint,
+  learning: BookOpen,
 };
 
 /** CSS custom properties that tint a subtree in a category's color. */

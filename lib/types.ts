@@ -9,6 +9,10 @@ export const CATEGORY_IDS = [
   "community",
   "wellbeing",
   "kindness",
+  // Added 2026-12-10 to widen what a day can draw on. Editions from before
+  // then have no count for these two, which readers of `counts` must allow.
+  "animals",
+  "learning",
 ] as const;
 
 export type CategoryId = (typeof CATEGORY_IDS)[number];

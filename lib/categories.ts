@@ -69,6 +69,20 @@ export const CATEGORIES: Record<CategoryId, CategoryMeta> = {
     deep: "#80254c",
     blurb: "People doing good with real impact",
   },
+  animals: {
+    id: "animals",
+    label: "Animals",
+    accent: "#bfe06b",
+    deep: "#44590f",
+    blurb: "Species coming back, animal welfare wins, rescues and sanctuaries at scale",
+  },
+  learning: {
+    id: "learning",
+    label: "Learning & Culture",
+    accent: "#e6a1f2",
+    deep: "#6a2a78",
+    blurb: "Schools and literacy, libraries, languages and heritage saved, culture opened up",
+  },
 };
 
 export const STAGE_LABELS: Record<Stage, string> = {

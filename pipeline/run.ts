@@ -16,7 +16,7 @@ import { resolveImages } from "./images";
 import { describeError, getUsage, MODEL } from "./llm";
 import { parseFeed, type RawItem } from "./normalize";
 import { prefilter } from "./prefilter";
-import { findRepeatIds } from "./repeats";
+import { findRepeatIds, findReturningIds } from "./repeats";
 import { CEILING, FLOOR, orderFeed, select } from "./select";
 import { SOURCES } from "./sources";
 import { findTopics } from "./topics";
@@ -24,6 +24,7 @@ import {
   DATA_DIR,
   loadFeedsHealth,
   loadHidden,
+  loadRecentEditions,
   loadSeen,
   pacificDate,
   writeJson,
@@ -42,7 +43,9 @@ const args = process.argv.slice(2);
 const DRY = args.includes("--dry");
 const UNTIL = args.find((a) => a.startsWith("--until="))?.split("=")[1];
 const sinceArg = args.find((a) => a.startsWith("--since="))?.split("=")[1];
-const SINCE_HOURS = sinceArg ? Number(sinceArg.replace(/h$/i, "")) : 36;
+// 48 hours by default: seen.json already stops repeats, and the extra half day
+// catches feeds that post late or stamp items with an earlier time.
+const SINCE_HOURS = sinceArg ? Number(sinceArg.replace(/h$/i, "")) : 48;
 if (!Number.isFinite(SINCE_HOURS) || SINCE_HOURS <= 0) {
   console.error(`Bad --since value: ${sinceArg}`);
   process.exit(2);
@@ -209,9 +212,28 @@ async function main() {
     log(`dropped ${reworded.length} reworded repeats: ${reworded.map((d) => d.headline).join(" | ")}`);
   }
   report.repeatHeadlines = [...repeats.dropped, ...reworded].map((d) => d.headline);
-  const finalists = repeats.kept
-    .filter((e) => !repeatIds.has(e.triaged.item.id))
-    .slice(0, CEILING);
+  const fresh = repeats.kept.filter((e) => !repeatIds.has(e.triaged.item.id));
+
+  // ...and stories a daily reader already saw in the last few editions.
+  const recent = loadRecentEditions(date, 5);
+  const returning = await findReturningIds(
+    fresh.map((e) => ({ id: e.triaged.item.id, headline: e.headline, summary: e.summary })),
+    recent.flatMap((p) => p.headlines.map((headline) => ({ date: p.date, headline }))),
+    log,
+  );
+  if (returning.size > 0) {
+    log(
+      `dropped ${returning.size} stories already told on an earlier day: ` +
+        fresh
+          .filter((e) => returning.has(e.triaged.item.id))
+          .map((e) => `${e.headline} (was: ${returning.get(e.triaged.item.id)})`)
+          .join(" | "),
+    );
+  }
+  report.returningStories = fresh
+    .filter((e) => returning.has(e.triaged.item.id))
+    .map((e) => ({ headline: e.headline, earlier: returning.get(e.triaged.item.id) }));
+  const finalists = fresh.filter((e) => !returning.has(e.triaged.item.id)).slice(0, CEILING);
   if (finalists.length === 0) throw new Error("no stories survived enrichment");
 
   // 9. Images
@@ -226,6 +248,7 @@ async function main() {
     stories.map((s) => s.headline),
     date,
     log,
+    recent.map((p) => p.affirmation).filter(Boolean),
   );
   report.affirmation = aff;
 
