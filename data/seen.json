@@ -168,8 +168,7 @@
     "66823e7d4a80": {
       "url": "https://www.sciencedaily.com/releases/2026/12/261208005149.htm",
       "date": "2026-12-10",
-      "r": "published",
-      "t": "Taking fish oil? A simple switch could help you absorb 25% more omega-3s"
+      "r": "rejected"
     },
     "3253139299e8": {
       "url": "https://www.sciencedaily.com/releases/2026/12/261202080923.htm",
@@ -389,8 +388,7 @@
     "ddacca7e9bde": {
       "url": "https://phys.org/news/2026-12-rare-idaho-crocodilian-fossils-reveal.html",
       "date": "2026-12-10",
-      "r": "published",
-      "t": "Rare Idaho crocodilian fossils reveal ancient links between continents"
+      "r": "rejected"
     },
     "08fd565f6aa1": {
       "url": "https://phys.org/news/2026-12-longhorn-beetle-genome-reveals-gene.html",
@@ -635,8 +633,7 @@
     "1e08305b7aed": {
       "url": "https://thebetterindia.com/health-care/rajasthan-right-to-health-act-patient-rights-emergency-care-12895544",
       "date": "2026-12-10",
-      "r": "published",
-      "t": "Can Hospitals Refuse Emergency Treatment If You Cannot Pay? Understanding Rajasthan’s Right to Health Act"
+      "r": "rejected"
     },
     "83855e92c45a": {
       "url": "https://thebetterindia.com/wildlife/assam-first-oriental-darter-breeding-colony-12892203",
@@ -1077,7 +1074,8 @@
     "ed23917d87b6": {
       "url": "https://www.anthropocenemagazine.org/2026/12/electric-plasma-cooked-cement-in-seconds-cements-carbon-problem-may-never-be-the-same/",
       "date": "2026-12-10",
-      "r": "rejected"
+      "r": "published",
+      "t": "Electric plasma cooked cement in seconds. Cement’s carbon problem may never be the same."
     },
     "b9f36dda7ccf": {
       "url": "https://www.anthropocenemagazine.org/2026/12/birds-may-not-mind-crowded-cities-as-much-as-we-thought/",
@@ -1520,7 +1518,8 @@
     "b30297113eb6": {
       "url": "https://www.canarymedia.com/articles/electrification/california-flexible-service-connections-ev-charging",
       "date": "2026-12-10",
-      "r": "rejected"
+      "r": "published",
+      "t": "California to speed up grid connections for EV-charging hubs and more"
     },
     "630d335b53db": {
       "url": "https://www.goodnewsnetwork.org/neighbors-pave-road-wheelchair-mom/",
@@ -1536,8 +1535,7 @@
     "6e3051d6050f": {
       "url": "https://science.nasa.gov/earth/nasa-upgrades-weather-models-for-weeks-months-ahead/",
       "date": "2026-12-10",
-      "r": "published",
-      "t": "NASA Upgrades Weather Models for Weeks, Months Ahead"
+      "r": "rejected"
     },
     "9cbbbe84d15d": {
       "url": "https://www.goodnewsnetwork.org/shes-helped-rehab-and-adopt-out-more-than-2000-stray-cats-now-shes-cnns-hero-of-the-year/",
@@ -2368,7 +2366,8 @@
     "77bad9833b69": {
       "url": "https://www.smithsonianmag.com/smart-news/see-the-first-dazzling-images-snapped-by-nasas-nancy-grace-roman-space-telescope-which-is-still-en-route-to-its-final-destination-180989997/",
       "date": "2026-12-10",
-      "r": "rejected"
+      "r": "published",
+      "t": "See the First Dazzling Images Snapped by NASA's Nancy Grace Roman Space Telescope, Which Is Still En Route to Its Final Destination"
     },
     "f5e30feaecdb": {
       "url": "https://www.smithsonianmag.com/smart-news/the-2026-words-of-the-year-are-here-from-slopaganda-to-maxxing-the-choices-highlight-angst-in-the-age-of-ai-180989992/",
@@ -2476,8 +2475,7 @@
     "6c6504a2ec86": {
       "url": "https://electrek.co/2026/12/09/mumbai-just-launched-a-flying-electric-ferry-that-could-cut-2-hour-trips-to-20-minutes/",
       "date": "2026-12-10",
-      "r": "published",
-      "t": "Mumbai just launched a flying electric ferry that could cut 2-hour trips to 20 minutes"
+      "r": "rejected"
     },
     "eae24a0a5925": {
       "url": "https://www.smithsonianmag.com/smart-news/scientists-flew-a-drone-through-whale-blows-to-collect-the-creatures-snot-its-a-promising-new-way-to-sample-the-animals-dna-180989994/",
@@ -2488,20 +2486,35 @@
     "f680af4a3b4c": {
       "url": "https://electrek.co/2026/12/10/uber-ev-drivers-can-now-fast-charge-without-leaving-the-app/",
       "date": "2026-12-10",
-      "r": "published",
-      "t": "Uber EV drivers can now fast-charge without leaving the app"
+      "r": "rejected"
     },
     "7e1df9e7f81d": {
       "url": "https://civileats.com/2026/12/09/the-organizers-who-helped-detroit-became-a-leader-in-urban-agriculture/",
       "date": "2026-12-10",
-      "r": "published",
-      "t": "The Organizers Who Helped Detroit Become a Leader in Urban Agriculture"
+      "r": "rejected"
     },
     "8b14c2f76f00": {
       "url": "https://www.goodnewsnetwork.org/teen-turns-chicken-coop-into-support-for-students-in-zimbabwe/",
       "date": "2026-12-10",
       "r": "published",
       "t": "14-Year-Old Who Raised Chickens to Feed his Family Turned Egg Business into Cash for Schools in Zimbabwe"
+    },
+    "84de05c2abf1": {
+      "url": "https://happyeconews.com/saving-plants-from-extinction-before-its-too-late/",
+      "date": "2026-12-10",
+      "r": "rejected"
+    },
+    "fb6b8550466b": {
+      "url": "https://happyeconews.com/listening-to-forests-to-protect-biodiversity/",
+      "date": "2026-12-10",
+      "r": "published",
+      "t": "Listening to Forests to Protect Biodiversity: Scientists Record 36 Intact Forests for a Full Year"
+    },
+    "36cfbc244d2e": {
+      "url": "https://happyeconews.com/native-woodland-expansion-in-the-cairngorms/",
+      "date": "2026-12-10",
+      "r": "published",
+      "t": "Native Woodland Expansion in the Cairngorms, Mapped Tree by Tree"
     }
   }
 }

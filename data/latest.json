@@ -1,14 +1,15 @@
 {
   "date": "2026-12-10",
-  "generatedAt": "2026-12-10T16:10:26.702Z",
+  "generatedAt": "2026-12-10T16:15:26.567Z",
   "stories": [
     {
       "id": "0ba0821a7bbb",
-      "slug": "deaths-from-unsafe-water-and-sanitation-fall-by-nearly-half",
+      "slug": "deaths-from-unsafe-water-and-sanitation-nearly-halved-since",
       "category": "health",
-      "headline": "Deaths from unsafe water and sanitation fall by nearly half",
-      "summary": "WHO estimates that improvements in water, sanitation and hygiene saved 3.8 million lives since 2000, including 285,000 in 2023. Deaths attributable to unsafe WASH nearly halved between 2000 and 2023.",
-      "stage": "happening-now",
+      "headline": "Deaths from unsafe water and sanitation nearly halved since 2000",
+      "summary": "Better water, sanitation and hygiene are estimated to have saved 3.8 million lives since 2000, including 285,000 in 2023 alone. A World Health Organization report found deaths linked to unsafe water and sanitation nearly halved between 2000 and 2023.",
+      "whyItMatters": "Fewer people are dying from illnesses caused by unsafe water and poor sanitation.",
+      "stage": "milestone",
       "location": {
         "label": "Global",
         "isGlobal": true
@@ -32,8 +33,9 @@
       "slug": "otters-now-found-at-93-of-surveyed-sites-across-wales",
       "category": "planet",
       "headline": "Otters now found at 93% of surveyed sites across Wales",
-      "summary": "A survey found signs of otters at 93% of sites checked across Wales. The results cap nearly 50 years of monitoring that tracked the species' recovery and spread.",
-      "stage": "happening-now",
+      "summary": "A new survey found signs of otters at 93% of sites across Wales, capping nearly 50 years of monitoring. The work charts the species' recovery and spread across the country, and was run by Cardiff University for Natural Resources Wales.",
+      "whyItMatters": "It shows a native species recovering and spreading across the country.",
+      "stage": "milestone",
       "location": {
         "label": "Wales, United Kingdom",
         "countryCode": "GB",
@@ -54,37 +56,38 @@
       "score": 8
     },
     {
-      "id": "f90227e574b5",
-      "slug": "atlanta-hospital-reaches-1-000-transplants-in-one-year-a-fir",
-      "category": "health",
-      "headline": "Atlanta hospital reaches 1,000 transplants in one year, a first",
-      "summary": "Emory University Hospital's Transplant Center became the first in US history to perform 1,000 successful organ transplants in one year. The 1,000th patient received a new kidney.",
+      "id": "0268426d8cbb",
+      "slug": "electric-cars-outsell-petrol-only-cars-across-the-european-u",
+      "category": "energy",
+      "headline": "Electric cars outsell petrol-only cars across the European Union",
+      "summary": "In the past year, more people in the European Union bought fully electric cars than petrol-only cars. The bloc has crossed a threshold in its move away from petrol.",
+      "whyItMatters": "Moving away from petrol cars is a step toward cleaner transport.",
       "stage": "milestone",
       "location": {
-        "label": "Atlanta, Georgia",
-        "countryCode": "US",
+        "label": "European Union",
         "isGlobal": false
       },
       "source": {
-        "name": "Good News Network",
-        "url": "https://www.goodnewsnetwork.org/atlanta-hospital-becomes-first-in-us-history-to-perform-1000-transplants-in-a-single-year/"
+        "name": "Good Good Good",
+        "url": "https://www.goodgoodgood.co/articles/electric-vehicles-outselling-gas-europe"
       },
-      "publishedAt": "2026-12-09T12:30:04.000Z",
+      "publishedAt": "2026-12-10T15:29:00.000Z",
       "image": {
-        "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/William-Kitchens-MD-R-performs-Jarquavis-Goobers-transplant-surgery-as-another-member-of-the-transplant-team-assists.-Photo-by-Daniel-Varnado-Emory-Healthcare.jpg",
+        "url": "https://cdn.prod.website-files.com/6ac7f2e22eaacd2873850a17/6b1ac31aedaf3a7db50c9544_6b1ac317ac2dea16374a45c3_electric-vehicles-outselling-gas-europe-featured.jpeg",
         "kind": "publisher",
-        "credit": "Photo: Good News Network",
-        "creditUrl": "https://www.goodnewsnetwork.org/atlanta-hospital-becomes-first-in-us-history-to-perform-1000-transplants-in-a-single-year/",
-        "alt": "Photo from the Good News Network story"
+        "credit": "Photo: Good Good Good",
+        "creditUrl": "https://www.goodgoodgood.co/articles/electric-vehicles-outselling-gas-europe",
+        "alt": "Photo from the Good Good Good story"
       },
       "score": 8
     },
     {
       "id": "4906e9f0c008",
-      "slug": "activists-save-rare-lithuanian-old-growth-oak-woodland-from",
+      "slug": "lithuanian-oak-woodland-saved-from-logging-through-fundraise",
       "category": "planet",
-      "headline": "Activists save rare Lithuanian old-growth oak woodland from logging",
-      "summary": "A successful fundraising campaign protected one of the few remaining old-growth woodlands in Lithuania. The mature oaks, aged 130 to 140 years, shelter wildlife including Ural owls, capercaillie and grey-headed woodpeckers.",
+      "headline": "Lithuanian oak woodland saved from logging through fundraiser",
+      "summary": "Activists secured one of the few remaining old-growth woodlands in Lithuania after a fundraising campaign. The mature oaks, aged 130 to 140 years, will be kept for the long term, along with wildlife such as Ural owls, capercaillie and grey-headed woodpeckers.",
+      "whyItMatters": "Keeps ancient oaks and forest birds safe from logging.",
       "stage": "milestone",
       "location": {
         "label": "Lithuania",
@@ -106,61 +109,118 @@
       "score": 8
     },
     {
-      "id": "0268426d8cbb",
-      "slug": "electric-cars-outsold-petrol-only-cars-in-the-european-union",
-      "category": "energy",
-      "headline": "Electric cars outsold petrol-only cars in the European Union last year",
-      "summary": "More people in the European Union bought fully electric cars than cars running on petrol alone over the past year. The shift marks a threshold in the region's move away from petrol.",
+      "id": "f90227e574b5",
+      "slug": "atlanta-hospital-first-in-us-to-reach-1-000-transplants-in-o",
+      "category": "health",
+      "headline": "Atlanta hospital first in US to reach 1,000 transplants in one year",
+      "summary": "Emory University Hospital's Transplant Center performed 1,000 successful organ transplants in a single year, a first in US history. The 1,000th patient received a new kidney.",
+      "whyItMatters": "It shows one hospital reaching a major volume of successful organ transplants.",
       "stage": "milestone",
       "location": {
-        "label": "European Union",
+        "label": "Atlanta, Georgia, United States",
+        "countryCode": "US",
         "isGlobal": false
       },
       "source": {
-        "name": "Good Good Good",
-        "url": "https://www.goodgoodgood.co/articles/electric-vehicles-outselling-gas-europe"
+        "name": "Good News Network",
+        "url": "https://www.goodnewsnetwork.org/atlanta-hospital-becomes-first-in-us-history-to-perform-1000-transplants-in-a-single-year/"
       },
-      "publishedAt": "2026-12-10T15:29:00.000Z",
+      "publishedAt": "2026-12-09T12:30:04.000Z",
       "image": {
-        "url": "https://cdn.prod.website-files.com/6ac7f2e22eaacd2873850a17/6b1ac31aedaf3a7db50c9544_6b1ac317ac2dea16374a45c3_electric-vehicles-outselling-gas-europe-featured.jpeg",
+        "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/William-Kitchens-MD-R-performs-Jarquavis-Goobers-transplant-surgery-as-another-member-of-the-transplant-team-assists.-Photo-by-Daniel-Varnado-Emory-Healthcare.jpg",
         "kind": "publisher",
-        "credit": "Photo: Good Good Good",
-        "creditUrl": "https://www.goodgoodgood.co/articles/electric-vehicles-outselling-gas-europe",
-        "alt": "Photo from the Good Good Good story"
+        "credit": "Photo: Good News Network",
+        "creditUrl": "https://www.goodnewsnetwork.org/atlanta-hospital-becomes-first-in-us-history-to-perform-1000-transplants-in-a-single-year/",
+        "alt": "Photo from the Good News Network story"
       },
       "score": 8
     },
     {
-      "id": "0a4a9d47d802",
-      "slug": "malaria-efforts-have-saved-an-estimated-15-million-lives-sin",
-      "category": "health",
-      "headline": "Malaria efforts have saved an estimated 15 million lives since 2000",
-      "summary": "Global efforts to fight malaria prevented an estimated 2.5 billion cases since 2000, according to the World Health Organization. The agency said progress is slowing.",
+      "id": "44d9f3f5dc1b",
+      "slug": "northern-cheyenne-tribe-powers-its-bison-work-with-solar-and",
+      "category": "planet",
+      "headline": "Northern Cheyenne tribe powers its bison work with solar and batteries",
+      "summary": "The Northern Cheyenne tribe in Montana uses a solar and battery system on its remote ranch. The power supports the tribe's work bringing bison back.",
+      "whyItMatters": "It shows renewable power supporting bison restoration on tribal land.",
+      "stage": "happening-now",
+      "location": {
+        "label": "Montana, United States",
+        "countryCode": "US",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Yale Climate Connections",
+        "url": "https://yaleclimateconnections.org/2026/12/tribal-groups-are-bringing-bison-back-solar-energy-is-powering-their-work/"
+      },
+      "publishedAt": "2026-12-10T11:59:00.000Z",
+      "image": {
+        "url": "https://i0.wp.com/yaleclimateconnections.org/wp-content/uploads/2026/12/121026_bison_1600.jpg?fit=1024%2C576&ssl=1",
+        "kind": "publisher",
+        "credit": "Photo: Yale Climate Connections",
+        "creditUrl": "https://yaleclimateconnections.org/2026/12/tribal-groups-are-bringing-bison-back-solar-energy-is-powering-their-work/",
+        "alt": "Photo from the Yale Climate Connections story"
+      },
+      "score": 8
+    },
+    {
+      "id": "0d72203b2789",
+      "slug": "global-electric-vehicle-sales-hit-2026-high-in-november",
+      "category": "energy",
+      "headline": "Global electric vehicle sales hit 2026 high in November",
+      "summary": "Global electric vehicle sales reached 2.26 million in November, the best month of 2026 so far. Sales rose 11% from a year earlier, with fully electric vehicles up more than 20% while plug-in hybrid sales fell 13%.",
       "stage": "milestone",
       "location": {
         "label": "Global",
         "isGlobal": true
       },
       "source": {
-        "name": "UN News",
-        "url": "https://news.un.org/feed/view/en/story/2026/12/1168965"
+        "name": "Electrek",
+        "url": "https://electrek.co/2026/12/09/global-ev-sales-hit-a-2026-high-as-plug-in-hybrids-stumble/"
       },
-      "publishedAt": "2026-12-09T12:00:00.000Z",
+      "publishedAt": "2026-12-10T00:01:00.000Z",
       "image": {
-        "url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/22-05-2026-UNFPA-Cent-African-Rep-01.jpg/image560x340cropped.jpg",
+        "url": "https://electrek.co/wp-content/uploads/sites/3/2026/12/Renault-5-etech.jpg?quality=82&strip=all&w=1600",
         "kind": "publisher",
-        "credit": "Photo: UN News",
-        "creditUrl": "https://news.un.org/feed/view/en/story/2026/12/1168965",
-        "alt": "Photo from the UN News story"
+        "credit": "Photo: Electrek",
+        "creditUrl": "https://electrek.co/2026/12/09/global-ev-sales-hit-a-2026-high-as-plug-in-hybrids-stumble/",
+        "alt": "Photo from the Electrek story"
+      },
+      "score": 8
+    },
+    {
+      "id": "90527f79e7c3",
+      "slug": "fire-management-cuts-late-season-savanna-fires-in-australia",
+      "category": "planet",
+      "headline": "Fire management cuts late-season savanna fires in Australia by more than two-thirds",
+      "summary": "A new study shows sustained fire management cut late dry season fires in Australia's tropical savannas by more than two-thirds. The projects covered 17 million hectares, roughly the size of Cambodia.",
+      "whyItMatters": "Cutting late-season fires helps protect one of the most fire-prone ecosystems on Earth.",
+      "stage": "milestone",
+      "location": {
+        "label": "Australia",
+        "countryCode": "AU",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Human Progress",
+        "url": "https://humanprogress.org/fire-management-cut-late-season-savanna-fires-in-australia/"
+      },
+      "publishedAt": "2026-12-09T22:40:20.000Z",
+      "image": {
+        "url": "https://humanprogress.org/wp-content/uploads/2026/12/image-59.png",
+        "kind": "publisher",
+        "credit": "Photo: Human Progress",
+        "creditUrl": "https://humanprogress.org/fire-management-cut-late-season-savanna-fires-in-australia/",
+        "alt": "Photo from the Human Progress story"
       },
       "score": 8
     },
     {
       "id": "9a5b26a208f8",
-      "slug": "singapore-has-reused-nearly-all-its-wastewater-since-2002",
-      "category": "planet",
-      "headline": "Singapore has reused nearly all its wastewater since 2002",
-      "summary": "Singapore has reused nearly all water passing through its plumbing since 2002, including flushed toilet water. A microbiologist says treated toilet water tastes like any other water.",
+      "slug": "singapore-has-reused-nearly-all-wastewater-including-toilet",
+      "category": "progress",
+      "headline": "Singapore has reused nearly all wastewater, including toilet water, since 2002",
+      "summary": "Since 2002, nearly every drop of water through Singapore's plumbing has been purged of germs and reused, from showers to flushed water. A microbiologist said chilled treated toilet water tastes like any other water and quenches thirst.",
+      "whyItMatters": "It shows treated wastewater can be made safe enough to drink.",
       "stage": "happening-now",
       "location": {
         "label": "Singapore",
@@ -182,11 +242,64 @@
       "score": 8
     },
     {
+      "id": "0a4a9d47d802",
+      "slug": "malaria-efforts-have-saved-15-million-lives-since-2000",
+      "category": "health",
+      "headline": "Malaria efforts have saved 15 million lives since 2000",
+      "summary": "Global efforts against malaria have prevented an estimated 2.5 billion cases and saved 15 million lives since 2000, according to the World Health Organization. The agency said progress is now slowing.",
+      "whyItMatters": "Fewer people are dying from malaria, though gains are slowing.",
+      "stage": "milestone",
+      "location": {
+        "label": "Global",
+        "isGlobal": true
+      },
+      "source": {
+        "name": "UN News",
+        "url": "https://news.un.org/feed/view/en/story/2026/12/1168965"
+      },
+      "publishedAt": "2026-12-09T12:00:00.000Z",
+      "image": {
+        "url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/22-05-2026-UNFPA-Cent-African-Rep-01.jpg/image560x340cropped.jpg",
+        "kind": "publisher",
+        "credit": "Photo: UN News",
+        "creditUrl": "https://news.un.org/feed/view/en/story/2026/12/1168965",
+        "alt": "Photo from the UN News story"
+      },
+      "score": 8
+    },
+    {
+      "id": "ed23917d87b6",
+      "slug": "researchers-make-new-cement-from-demolition-waste-in-20-seco",
+      "category": "science",
+      "headline": "Researchers make new cement from demolition waste in 20 seconds",
+      "summary": "Researchers used sparks from microwaved carbon fibers in place of an hour of fossil-fuel kiln heating. The process turned demolition waste into fresh cement in 20 seconds.",
+      "whyItMatters": "Swapping out kiln heating targets the carbon cost of making cement.",
+      "stage": "early-research",
+      "location": {
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Anthropocene Magazine",
+        "url": "https://www.anthropocenemagazine.org/2026/12/electric-plasma-cooked-cement-in-seconds-cements-carbon-problem-may-never-be-the-same/"
+      },
+      "publishedAt": "2026-12-10T13:00:15.000Z",
+      "image": {
+        "url": "https://www.anthropocenemagazine.org/wp-content/uploads/2026/12/wrecking-ball-glow5.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Anthropocene Magazine",
+        "creditUrl": "https://www.anthropocenemagazine.org/2026/12/electric-plasma-cooked-cement-in-seconds-cements-carbon-problem-may-never-be-the-same/",
+        "alt": "Photo from the Anthropocene Magazine story"
+      },
+      "score": 6
+    },
+    {
       "id": "450c75b2b4af",
-      "slug": "us-solar-capacity-passes-300-gigawatts-as-it-leads-new-grid",
+      "slug": "us-solar-capacity-passes-300-gigawatts-in-third-quarter",
       "category": "energy",
-      "headline": "US solar capacity passes 300 gigawatts as it leads new grid additions",
-      "summary": "The United States passed 300 gigawatts of cumulative solar capacity in Q3 2026. Solar and storage drove 76% of 2026 grid capacity additions, and recently passed permitting reform is expected to speed deployment.",
+      "headline": "US solar capacity passes 300 gigawatts in third quarter",
+      "summary": "The United States passed 300 gigawatts of cumulative solar capacity in the third quarter of 2026, a major milestone for the country's fastest-growing electricity source. Recently passed bipartisan permitting reform will reduce development delays and put downward pressure on electricity prices.",
+      "whyItMatters": "Faster solar growth puts downward pressure on electricity prices.",
       "stage": "milestone",
       "location": {
         "label": "United States",
@@ -208,12 +321,40 @@
       "score": 8
     },
     {
+      "id": "7442a006ba07",
+      "slug": "leatherback-turtles-set-nesting-record-on-ecuador-beaches",
+      "category": "planet",
+      "headline": "Leatherback turtles set nesting record on Ecuador beaches",
+      "summary": "A new study found a record number of eastern Pacific leatherback nests on several Ecuador beaches in the 2025-2026 season. The nests are over 1,000 miles from usual grounds in Mexico and Costa Rica, suggesting turtles seek new sites as oceans warm.",
+      "whyItMatters": "Offers a hopeful sign for sea turtles facing warming oceans.",
+      "stage": "milestone",
+      "location": {
+        "label": "Ecuador",
+        "countryCode": "EC",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Human Progress",
+        "url": "https://humanprogress.org/eastern-pacific-leatherbacks-set-a-nesting-record-in-ecuador/"
+      },
+      "publishedAt": "2026-12-10T15:50:59.000Z",
+      "image": {
+        "url": "https://humanprogress.org/wp-content/uploads/2026/12/image-57.png",
+        "kind": "publisher",
+        "credit": "Photo: Human Progress",
+        "creditUrl": "https://humanprogress.org/eastern-pacific-leatherbacks-set-a-nesting-record-in-ecuador/",
+        "alt": "Photo from the Human Progress story"
+      },
+      "score": 7
+    },
+    {
       "id": "739c1ecc82e1",
-      "slug": "nonviolent-action-training-cuts-state-repression-in-sudanese",
+      "slug": "nonviolence-training-helps-reduce-state-repression-in-sudan",
       "category": "progress",
-      "headline": "Nonviolent action training cuts state repression in Sudanese villages",
-      "summary": "Training in nonviolent action and peacebuilding helped reduce state repression in small, rural villages in Sudan. The findings come from a new study published in Nature Human Behaviour.",
-      "stage": "early-research",
+      "headline": "Nonviolence training helps reduce state repression in Sudan villages",
+      "summary": "A new study in Nature Human Behaviour found that nonviolent action and peacebuilding training helped reduce state repression in small, rural, war-torn villages in Sudan. The findings focus on communities that have been affected by war.",
+      "whyItMatters": "Offers communities in war-torn areas a way to reduce state repression.",
+      "stage": "happening-now",
       "location": {
         "label": "Sudan",
         "countryCode": "SD",
@@ -231,18 +372,18 @@
         "creditUrl": "https://phys.org/news/2026-12-nonviolent-action-peacebuilding-state-repression.html",
         "alt": "Photo from the Phys.org story"
       },
-      "score": 8
+      "score": 7
     },
     {
       "id": "874990b399d8",
-      "slug": "kidney-drugs-reduce-protein-loss-in-children-with-genetic-ki",
+      "slug": "study-finds-kidney-drugs-help-some-children-with-genetic-kid",
       "category": "health",
-      "headline": "Kidney drugs reduce protein loss in children with genetic kidney disease",
-      "summary": "The first large-scale international study of its kind, across 37 pediatric nephrology centers, found nearly 30% of children with these conditions responded to the drugs. Earlier studies had considered the effects short-lived, so the result challenges that view.",
+      "headline": "Study finds kidney drugs help some children with genetic kidney disease",
+      "summary": "A large international study found that nearly 30% of children with genetic podocytopathies responded to calcineurin inhibitors, a type of kidney drug. Earlier studies had considered the drugs' effects short-lived, so the findings add to what is known about long-term benefit.",
+      "whyItMatters": "Gives some children with a genetic kidney condition an effective treatment option.",
       "stage": "clinical-trial",
       "location": {
-        "label": "Hong Kong",
-        "countryCode": "HK",
+        "label": null,
         "isGlobal": false
       },
       "source": {
@@ -260,37 +401,38 @@
       "score": 7
     },
     {
-      "id": "90527f79e7c3",
-      "slug": "fire-management-cuts-late-season-savanna-fires-in-australia",
-      "category": "planet",
-      "headline": "Fire management cuts late-season savanna fires in Australia by over two-thirds",
-      "summary": "Sustained fire management across projects covering 17 million hectares cut late dry season fires in Australia's tropical savannas. The area is roughly the size of Cambodia, according to a new study in an international journal.",
-      "stage": "happening-now",
+      "id": "fb6b8550466b",
+      "slug": "sound-forest-lab-records-36-intact-forests-for-a-full-year",
+      "category": "science",
+      "headline": "Sound Forest Lab records 36 intact forests for a full year",
+      "summary": "Scientists at the Sound Forest Lab recorded sounds from 36 intact forests over a full year. The recordings build sound baselines that help conservation projects measure whether their work is succeeding.",
+      "whyItMatters": "Helps conservation projects track whether their efforts are protecting biodiversity.",
+      "stage": "milestone",
       "location": {
-        "label": "Australia",
-        "countryCode": "AU",
+        "label": null,
         "isGlobal": false
       },
       "source": {
-        "name": "Human Progress",
-        "url": "https://humanprogress.org/fire-management-cut-late-season-savanna-fires-in-australia/"
+        "name": "Happy Eco News",
+        "url": "https://happyeconews.com/listening-to-forests-to-protect-biodiversity/"
       },
-      "publishedAt": "2026-12-09T22:40:20.000Z",
+      "publishedAt": "2026-12-09T09:00:00.000Z",
       "image": {
-        "url": "https://humanprogress.org/wp-content/uploads/2026/12/image-59.png",
+        "url": "https://happyeconews.com/wp-content/uploads/2026/11/SBP-photos-4.webp",
         "kind": "publisher",
-        "credit": "Photo: Human Progress",
-        "creditUrl": "https://humanprogress.org/fire-management-cut-late-season-savanna-fires-in-australia/",
-        "alt": "Photo from the Human Progress story"
+        "credit": "Photo: Happy Eco News",
+        "creditUrl": "https://happyeconews.com/listening-to-forests-to-protect-biodiversity/",
+        "alt": "Photo from the Happy Eco News story"
       },
-      "score": 8
+      "score": 6
     },
     {
       "id": "f59d8e608b64",
-      "slug": "us-solar-capacity-tops-300-gigawatts-with-texas-leading",
+      "slug": "texas-overtakes-california-as-top-us-solar-state",
       "category": "energy",
-      "headline": "US solar capacity tops 300 gigawatts, with Texas leading",
-      "summary": "The US passed 300 gigawatts of installed solar capacity in the third quarter of 2026. Texas overtook California to become the largest solar state by total capacity.",
+      "headline": "Texas overtakes California as top US solar state",
+      "summary": "The US topped 300 gigawatts of installed solar capacity in the third quarter of 2026. Texas passed California to become the largest solar state by total capacity.",
+      "whyItMatters": "Rapid solar growth adds clean electricity to the nation's power grid.",
       "stage": "milestone",
       "location": {
         "label": "Texas, United States",
@@ -312,13 +454,39 @@
       "score": 8
     },
     {
-      "id": "f95daaa7986e",
-      "slug": "nearly-4-million-syrians-return-home-after-two-years-of-tran",
-      "category": "progress",
-      "headline": "Nearly 4 million Syrians return home after two years of transition",
-      "summary": "The UN refugee agency said nearly 4 million Syrian refugees and displaced people have returned home in the two years since the political transition. It called for sustained international support as humanitarian funding falls short.",
-      "whyItMatters": "Returns continue even as aid funding falls short of need.",
+      "id": "74f9fd5b59a3",
+      "slug": "rising-rainfall-revives-sahel-rivers-lakes-and-endangered-wi",
+      "category": "planet",
+      "headline": "Rising rainfall revives Sahel rivers, lakes and endangered wildlife",
+      "summary": "Decades of rising annual rainfall have replenished water supplies in rivers, lakes, and underground reserves across the Sahel. Endangered wildlife in the region is benefiting from the wetter conditions.",
+      "whyItMatters": "Farmers and endangered wildlife gain water after years of drought.",
       "stage": "happening-now",
+      "location": {
+        "label": "Sahel, Africa",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Good News Network",
+        "url": "https://www.goodnewsnetwork.org/farmers-and-wildlife-alike-flourishing-with-drought-busting-weather-trends-in-north-africa/"
+      },
+      "publishedAt": "2026-12-08T14:00:29.000Z",
+      "image": {
+        "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Rainfall-in-North-Africa-credit-Andrew-Corbley-%C2%A9-1.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Good News Network",
+        "creditUrl": "https://www.goodnewsnetwork.org/farmers-and-wildlife-alike-flourishing-with-drought-busting-weather-trends-in-north-africa/",
+        "alt": "Photo from the Good News Network story"
+      },
+      "score": 7
+    },
+    {
+      "id": "f95daaa7986e",
+      "slug": "almost-4-million-syrians-have-gone-home-since-political-chan",
+      "category": "progress",
+      "headline": "Almost 4 million Syrians have gone home since political change",
+      "summary": "The UN refugee agency says nearly 4 million refugees and displaced people have returned home in Syria over two years. It called for continued international support as humanitarian funding falls short.",
+      "whyItMatters": "Millions of displaced people are home, but aid funding is falling short.",
+      "stage": "milestone",
       "location": {
         "label": "Syria",
         "countryCode": "SY",
@@ -340,10 +508,11 @@
     },
     {
       "id": "b3c46c1ac6fb",
-      "slug": "most-early-breast-cancer-patients-who-skipped-surgery-stayed",
+      "slug": "trial-finds-some-early-breast-cancer-patients-can-skip-surge",
       "category": "health",
-      "headline": "Most early breast cancer patients who skipped surgery stayed free of spread",
-      "summary": "Among women with early HER2-positive breast cancer and no detectable disease after treatment, 98.5% of those who skipped surgery were free of distant spread after a median of 4.3 years. Results from the phase 3 AMATERAS-BC trial were presented at a San Antonio symposium.",
+      "headline": "Trial finds some early breast cancer patients can skip surgery",
+      "summary": "In a phase 3 trial presented at the San Antonio Breast Cancer Symposium, 98.5% of women with early-stage HER2-positive breast cancer who skipped surgery were free of distant spread. Their disease was undetectable after chemotherapy and anti-HER2 therapy, with a median follow-up of 4.3 years.",
+      "whyItMatters": "Spares some patients surgery when no detectable disease remains after treatment.",
       "stage": "clinical-trial",
       "location": {
         "label": null,
@@ -364,88 +533,65 @@
       "score": 7
     },
     {
-      "id": "ddacca7e9bde",
-      "slug": "idaho-fossils-reveal-a-cat-sized-crocodile-ancestor-100-mill",
+      "id": "eae24a0a5925",
+      "slug": "drone-collects-humpback-whale-dna-from-blows-without-disturb",
       "category": "science",
-      "headline": "Idaho fossils reveal a cat-sized crocodile ancestor 100 million years ago",
-      "summary": "A newly described crocodile ancestor the size of a house cat lived in southeastern Idaho 100 million years ago. It hunted on land, and it is the first North American example of a rare group previously found only in Asia and Europe.",
+      "headline": "Drone collects humpback whale DNA from blows without disturbing them",
+      "summary": "Researchers flew a drone through humpback whale blows off British Columbia, Canada, to collect genetic material without disturbing the animals. Scientists usually need to take a small piece of skin and blubber to study the whales' DNA.",
+      "whyItMatters": "Offers a gentler way to study whale genetics without taking skin or blubber.",
       "stage": "early-research",
       "location": {
-        "label": "Southeastern Idaho, United States",
-        "countryCode": "US",
+        "label": "British Columbia, Canada",
+        "countryCode": "CA",
         "isGlobal": false
       },
       "source": {
-        "name": "Phys.org",
-        "url": "https://phys.org/news/2026-12-rare-idaho-crocodilian-fossils-reveal.html"
+        "name": "Smithsonian Magazine",
+        "url": "https://www.smithsonianmag.com/smart-news/scientists-flew-a-drone-through-whale-blows-to-collect-the-creatures-snot-its-a-promising-new-way-to-sample-the-animals-dna-180989994/"
       },
-      "publishedAt": "2026-12-10T10:00:29.000Z",
+      "publishedAt": "2026-12-08T16:20:08.000Z",
       "image": {
-        "url": "https://scx1.b-cdn.net/csz/news/800a/2026/rare-idaho-crocodilian.jpg",
+        "url": "https://th-thumbnailer.cdn-si-edu.com/KRuBEiwSUCCDALVJf-U-x_IJ9E8=/fit-in/1600x0/filters:focal(2690x1793:2691x1794)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/1c/5b/1c5b22a0-9839-4768-9bf8-c33d298c0a27/drone-blow-sampling-nccs.jpeg",
         "kind": "publisher",
-        "credit": "Photo: Phys.org",
-        "creditUrl": "https://phys.org/news/2026-12-rare-idaho-crocodilian-fossils-reveal.html",
-        "alt": "Photo from the Phys.org story"
+        "credit": "Photo: Smithsonian Magazine",
+        "creditUrl": "https://www.smithsonianmag.com/smart-news/scientists-flew-a-drone-through-whale-blows-to-collect-the-creatures-snot-its-a-promising-new-way-to-sample-the-animals-dna-180989994/",
+        "alt": "Photo from the Smithsonian Magazine story"
       },
       "score": 6
     },
     {
-      "id": "44d9f3f5dc1b",
-      "slug": "northern-cheyenne-tribe-uses-solar-power-to-help-bring-bison",
-      "category": "planet",
-      "headline": "Northern Cheyenne tribe uses solar power to help bring bison back",
-      "summary": "The Northern Cheyenne tribe in Montana is running a solar and battery system on its remote ranch. The system powers the tribe's work to bring bison back.",
-      "stage": "happening-now",
+      "id": "18c1ec150e06",
+      "slug": "america-s-first-offshore-wind-project-marks-ten-years-of-pow",
+      "category": "energy",
+      "headline": "America's first offshore wind project marks ten years of power",
+      "summary": "Environmental advocates are celebrating a decade of offshore wind power in America. The country's first offshore wind project reached its tenth anniversary on December 12.",
+      "whyItMatters": "Offshore wind gives communities clean, affordable, and reliable electricity.",
+      "stage": "milestone",
       "location": {
-        "label": "Montana, United States",
-        "countryCode": "US",
+        "label": null,
         "isGlobal": false
       },
       "source": {
-        "name": "Yale Climate Connections",
-        "url": "https://yaleclimateconnections.org/2026/12/tribal-groups-are-bringing-bison-back-solar-energy-is-powering-their-work/"
+        "name": "CleanTechnica",
+        "url": "https://cleantechnica.com/2026/12/08/environmental-advocates-renew-support-for-offshore-wind-as-americas-first-offshore-wind-project-reaches-a-decade-of-power/"
       },
-      "publishedAt": "2026-12-10T11:59:00.000Z",
+      "publishedAt": "2026-12-09T00:07:17.000Z",
       "image": {
-        "url": "https://i0.wp.com/yaleclimateconnections.org/wp-content/uploads/2026/12/121026_bison_1600.jpg?fit=1024%2C576&ssl=1",
+        "url": "https://cleantechnica.com/wp-content/uploads/2024/06/wind-6-20-17-e1717528545918.jpg",
         "kind": "publisher",
-        "credit": "Photo: Yale Climate Connections",
-        "creditUrl": "https://yaleclimateconnections.org/2026/12/tribal-groups-are-bringing-bison-back-solar-energy-is-powering-their-work/",
-        "alt": "Photo from the Yale Climate Connections story"
-      },
-      "score": 7
-    },
-    {
-      "id": "0d72203b2789",
-      "slug": "global-electric-vehicle-sales-hit-a-2026-high-in-november",
-      "category": "energy",
-      "headline": "Global electric vehicle sales hit a 2026 high in November",
-      "summary": "Global EV sales reached 2.26 million in November, the best month of 2026 so far. Fully electric vehicle sales rose more than 20% from a year earlier, while plug-in hybrid sales fell 13%.",
-      "stage": "milestone",
-      "location": {
-        "label": "Global",
-        "isGlobal": true
-      },
-      "source": {
-        "name": "Electrek",
-        "url": "https://electrek.co/2026/12/09/global-ev-sales-hit-a-2026-high-as-plug-in-hybrids-stumble/"
-      },
-      "publishedAt": "2026-12-10T00:01:00.000Z",
-      "image": {
-        "url": "https://electrek.co/wp-content/uploads/sites/3/2026/12/Renault-5-etech.jpg?quality=82&strip=all&w=1600",
-        "kind": "publisher",
-        "credit": "Photo: Electrek",
-        "creditUrl": "https://electrek.co/2026/12/09/global-ev-sales-hit-a-2026-high-as-plug-in-hybrids-stumble/",
-        "alt": "Photo from the Electrek story"
+        "credit": "Photo: CleanTechnica",
+        "creditUrl": "https://cleantechnica.com/2026/12/08/environmental-advocates-renew-support-for-offshore-wind-as-americas-first-offshore-wind-project-reaches-a-decade-of-power/",
+        "alt": "Photo from the CleanTechnica story"
       },
       "score": 7
     },
     {
       "id": "ae6a01c7a8ab",
-      "slug": "japanese-court-orders-city-to-recognize-same-sex-marriage-fr",
+      "slug": "japanese-court-orders-amagasaki-to-record-marriage-of-two-wo",
       "category": "progress",
-      "headline": "Japanese court orders city to recognize same-sex marriage from France",
-      "summary": "A family court in Japan ordered the city of Amagasaki to register the marriage of two women who wed in France. It is the first known Japanese ruling to recognize a same-sex couple married abroad as legally married at home.",
+      "headline": "Japanese court orders Amagasaki to record marriage of two women",
+      "summary": "A family court in Japan ruled that the city of Amagasaki must register the marriage of two women who wed in France. It is the first known Japanese ruling to legally recognize a same-sex couple married abroad as married at home.",
+      "whyItMatters": "Couples married abroad gain legal recognition at home in Japan.",
       "stage": "approved",
       "location": {
         "label": "Amagasaki, Japan",
@@ -468,10 +614,11 @@
     },
     {
       "id": "e9ebb7c56516",
-      "slug": "pre-surgery-mri-identifies-breast-cancer-patients-who-can-sk",
+      "slug": "mri-helps-identify-early-breast-cancer-patients-who-can-skip",
       "category": "health",
-      "headline": "Pre-surgery MRI identifies breast cancer patients who can skip radiotherapy",
-      "summary": "Preoperative MRI picked out stage 1 breast cancer patients who could safely skip radiotherapy after breast-conserving surgery. The finding comes from 10-year follow-up data presented at the San Antonio Breast Cancer Symposium.",
+      "headline": "MRI helps identify early breast cancer patients who can skip radiation",
+      "summary": "Ten-year follow-up data presented at the San Antonio Breast Cancer Symposium showed that MRI before surgery identified stage 1 breast cancer patients who could safely skip radiotherapy after breast-conserving surgery. The results cover 10 years of follow-up.",
+      "whyItMatters": "Helps some patients avoid radiation treatment after breast-conserving surgery.",
       "stage": "clinical-trial",
       "location": {
         "label": null,
@@ -492,59 +639,38 @@
       "score": 7
     },
     {
-      "id": "37c1f1b9c023",
-      "slug": "maine-tourist-town-limits-absentee-rentals-and-gains-new-res",
-      "category": "community",
-      "headline": "Maine tourist town limits absentee rentals and gains new residents",
-      "summary": "A Maine tourist town recently limited absentee vacation rentals to protect its year-round community. Out-of-town owners have decreased, more than three dozen new permanent residents have arrived, and new rental housing has grown.",
+      "id": "36cfbc244d2e",
+      "slug": "detailed-aerial-maps-track-native-woodland-growth-in-the-cai",
+      "category": "planet",
+      "headline": "Detailed aerial maps track native woodland growth in the Cairngorms",
+      "summary": "Scientists used detailed aerial mapping to follow native woodland expansion in the Cairngorms, tree by tree. The mapping helps researchers see where the woodland is spreading.",
       "stage": "happening-now",
       "location": {
-        "label": "Maine, United States",
-        "countryCode": "US",
+        "label": "Cairngorms, Scotland",
+        "countryCode": "GB",
         "isGlobal": false
       },
       "source": {
-        "name": "Good News Network",
-        "url": "https://www.goodnewsnetwork.org/tourist-towns-plan-to-limit-absentee-rental-owners-works-to-preserve-both-local-charm-and-livelihoods/"
+        "name": "Happy Eco News",
+        "url": "https://happyeconews.com/native-woodland-expansion-in-the-cairngorms/"
       },
-      "publishedAt": "2026-12-07T16:30:22.000Z",
+      "publishedAt": "2026-12-10T09:00:00.000Z",
       "image": {
-        "kind": "none",
-        "alt": ""
-      },
-      "score": 7
-    },
-    {
-      "id": "6e3051d6050f",
-      "slug": "nasa-upgrades-its-weather-models-for-weeks-and-months-ahead",
-      "category": "science",
-      "headline": "NASA upgrades its weather models for weeks and months ahead",
-      "summary": "NASA has upgraded its modeling system for longer-range weather outlooks. The system uses satellite observations and a cutting-edge atmosphere-ocean model to help fill a gap in weather knowledge.",
-      "stage": "milestone",
-      "location": {
-        "label": null,
-        "isGlobal": false
-      },
-      "source": {
-        "name": "NASA",
-        "url": "https://science.nasa.gov/earth/nasa-upgrades-weather-models-for-weeks-months-ahead/"
-      },
-      "publishedAt": "2026-12-09T20:41:16.000Z",
-      "image": {
-        "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/esnt/Beyond%20the%20Weather%20Forecast_16x9%20(1).jpg?w=1920&h=1080&fit=clip",
+        "url": "https://happyeconews.com/wp-content/uploads/2026/11/RS36820_PCA332394-1_lpr.jpg",
         "kind": "publisher",
-        "credit": "Photo: NASA",
-        "creditUrl": "https://science.nasa.gov/earth/nasa-upgrades-weather-models-for-weeks-months-ahead/",
-        "alt": "Photo from the NASA story"
+        "credit": "Photo: Happy Eco News",
+        "creditUrl": "https://happyeconews.com/native-woodland-expansion-in-the-cairngorms/",
+        "alt": "Photo from the Happy Eco News story"
       },
       "score": 6
     },
     {
-      "id": "74f9fd5b59a3",
-      "slug": "rainfall-revival-refills-rivers-and-lakes-across-the-sahel",
-      "category": "planet",
-      "headline": "Rainfall revival refills rivers and lakes across the Sahel",
-      "summary": "Decades of rising annual rainfall have revived water supplies in rivers, lakes, and underground reserves across the Sahel. Endangered wildlife is benefiting from the recovery in a region once known for drought and famine.",
+      "id": "83b570064153",
+      "slug": "michael-jordan-donates-20-million-to-aid-former-nba-players",
+      "category": "kindness",
+      "headline": "Michael Jordan donates $20 million to aid former NBA players",
+      "summary": "Michael Jordan donated $20 million to the NBA Players Legacy Fund. The fund has existed for more than 40 years and helps former players with career changes and medical or financial difficulties.",
+      "whyItMatters": "Former players get help with new careers, medical needs, and financial hardship.",
       "stage": "happening-now",
       "location": {
         "label": null,
@@ -552,50 +678,47 @@
       },
       "source": {
         "name": "Good News Network",
-        "url": "https://www.goodnewsnetwork.org/farmers-and-wildlife-alike-flourishing-with-drought-busting-weather-trends-in-north-africa/"
+        "url": "https://www.goodnewsnetwork.org/michael-jordan-20-million-nba-players-legacy-fund/"
       },
-      "publishedAt": "2026-12-08T14:00:29.000Z",
+      "publishedAt": "2026-12-10T14:07:09.000Z",
       "image": {
-        "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Rainfall-in-North-Africa-credit-Andrew-Corbley-%C2%A9-1.jpg",
-        "kind": "publisher",
-        "credit": "Photo: Good News Network",
-        "creditUrl": "https://www.goodnewsnetwork.org/farmers-and-wildlife-alike-flourishing-with-drought-busting-weather-trends-in-north-africa/",
-        "alt": "Photo from the Good News Network story"
+        "kind": "none",
+        "alt": ""
       },
-      "score": 7
+      "score": 6
     },
     {
-      "id": "18c1ec150e06",
-      "slug": "america-s-first-offshore-wind-project-marks-10-years-of-powe",
-      "category": "energy",
-      "headline": "America's first offshore wind project marks 10 years of power",
-      "summary": "December 12 marks ten years since America's first offshore wind project began supplying power. Environmental advocates across the country are celebrating the milestone as a step in the fight against climate change.",
+      "id": "77bad9833b69",
+      "slug": "nasa-s-roman-space-telescope-releases-its-first-images-from",
+      "category": "science",
+      "headline": "NASA's Roman space telescope releases its first images from space",
+      "summary": "NASA's Nancy Grace Roman Space Telescope has shared its first images, though it is still traveling to its final destination. Over the next several years it will survey vast areas of space to search for exoplanets and study dark matter and dark energy.",
       "stage": "milestone",
       "location": {
-        "label": "Washington, D.C., United States",
-        "countryCode": "US",
+        "label": null,
         "isGlobal": false
       },
       "source": {
-        "name": "CleanTechnica",
-        "url": "https://cleantechnica.com/2026/12/08/environmental-advocates-renew-support-for-offshore-wind-as-americas-first-offshore-wind-project-reaches-a-decade-of-power/"
+        "name": "Smithsonian Magazine",
+        "url": "https://www.smithsonianmag.com/smart-news/see-the-first-dazzling-images-snapped-by-nasas-nancy-grace-roman-space-telescope-which-is-still-en-route-to-its-final-destination-180989997/"
       },
-      "publishedAt": "2026-12-09T00:07:17.000Z",
+      "publishedAt": "2026-12-07T21:50:14.000Z",
       "image": {
-        "url": "https://cleantechnica.com/wp-content/uploads/2024/06/wind-6-20-17-e1717528545918.jpg",
+        "url": "https://th-thumbnailer.cdn-si-edu.com/9ASgAdvchK5sOfqNXtKlujbL9ec=/420x240/filters:focal(1000x624:1001x625)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/e5/eb/e5eb358b-d171-43f0-9a84-037dc76f8084/carina-nebula.jpg",
         "kind": "publisher",
-        "credit": "Photo: CleanTechnica",
-        "creditUrl": "https://cleantechnica.com/2026/12/08/environmental-advocates-renew-support-for-offshore-wind-as-americas-first-offshore-wind-project-reaches-a-decade-of-power/",
-        "alt": "Photo from the CleanTechnica story"
+        "credit": "Photo: Smithsonian Magazine",
+        "creditUrl": "https://www.smithsonianmag.com/smart-news/see-the-first-dazzling-images-snapped-by-nasas-nancy-grace-roman-space-telescope-which-is-still-en-route-to-its-final-destination-180989997/",
+        "alt": "Photo from the Smithsonian Magazine story"
       },
-      "score": 7
+      "score": 6
     },
     {
       "id": "16c7097f903d",
       "slug": "skipping-underarm-lymph-node-surgery-did-not-worsen-breast-c",
       "category": "health",
       "headline": "Skipping underarm lymph node surgery did not worsen breast cancer outcomes",
-      "summary": "In the NEONOD2 trial, patients with tiny cancer spread in sentinel lymph nodes after pre-surgery treatment did not have worse outcomes when underarm node removal was skipped. Results were presented at the San Antonio Breast Cancer Symposium.",
+      "summary": "Presented at the San Antonio Breast Cancer Symposium, NEONOD2 trial results found skipping axillary dissection was not linked to worse cancer outcomes. The patients were those with micrometastases in sentinel lymph nodes after neoadjuvant therapy.",
+      "whyItMatters": "Spares some breast cancer patients a lymph node surgery procedure.",
       "stage": "clinical-trial",
       "location": {
         "label": null,
@@ -616,154 +739,55 @@
       "score": 7
     },
     {
-      "id": "1e08305b7aed",
-      "slug": "rajasthan-becomes-india-s-first-state-with-a-right-to-health",
-      "category": "progress",
-      "headline": "Rajasthan becomes India's first state with a right to health law",
-      "summary": "Rajasthan's Right to Health Act was passed by the state Assembly in March 2023 and published in the Rajasthan Gazette on 13 April 2023. It is India's first state law to set up a legal framework for the right to health.",
-      "whyItMatters": "Aims to put patient needs ahead of deposits and police clearance.",
+      "id": "cdd52ea9b09a",
+      "slug": "fall-rains-quickly-reverse-drought-across-much-of-the-southw",
+      "category": "planet",
+      "headline": "Fall rains quickly reverse drought across much of the Southwest",
+      "summary": "Satellite groundwater maps show how fall rains reversed drought in much of the Southwest. The maps show the reversal happened quickly.",
+      "stage": "happening-now",
+      "location": {
+        "label": "Southwest, United States",
+        "countryCode": "US",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "NASA",
+        "url": "https://science.nasa.gov/earth/earth-observatory/a-wet-turnaround-for-the-four-corners/"
+      },
+      "publishedAt": "2026-12-10T05:01:00.000Z",
+      "image": {
+        "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/drought-and-then-deluge-for-the-four-corners/fourcornersgws_grc_20260907.jpg",
+        "kind": "publisher",
+        "credit": "Photo: NASA",
+        "creditUrl": "https://science.nasa.gov/earth/earth-observatory/a-wet-turnaround-for-the-four-corners/",
+        "alt": "Photo from the NASA story"
+      },
+      "score": 6
+    },
+    {
+      "id": "b30297113eb6",
+      "slug": "california-regulators-speed-up-grid-connections-for-ev-charg",
+      "category": "energy",
+      "headline": "California regulators speed up grid connections for EV charging",
+      "summary": "The California Public Utilities Commission issued a fresh decision that makes it faster and cheaper to connect EV-charging hubs and residential heat pumps. The change is meant to do this without overwhelming utility power grids.",
+      "whyItMatters": "Makes it easier to add the electric equipment needed to move off fossil fuels.",
       "stage": "approved",
       "location": {
-        "label": "Rajasthan, India",
-        "countryCode": "IN",
+        "label": "California, United States",
+        "countryCode": "US",
         "isGlobal": false
       },
       "source": {
-        "name": "The Better India",
-        "url": "https://thebetterindia.com/health-care/rajasthan-right-to-health-act-patient-rights-emergency-care-12895544"
+        "name": "Canary Media",
+        "url": "https://www.canarymedia.com/articles/electrification/california-flexible-service-connections-ev-charging"
       },
-      "publishedAt": "2026-12-10T11:30:37.000Z",
+      "publishedAt": "2026-12-09T08:30:00.000Z",
       "image": {
-        "url": "https://img-cdn.publive.online/fit-in/1280x960/english-betterindia/media/media_files/2026/12/10/1-2026-12-10-16-02-21.png",
+        "url": "https://img.canarymedia.com/content/uploads/CA-car-chargers.jpg?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=82&w=1200&s=8cb717b77c7be58be0fd1869486b30c3",
         "kind": "publisher",
-        "credit": "Photo: The Better India",
-        "creditUrl": "https://thebetterindia.com/health-care/rajasthan-right-to-health-act-patient-rights-emergency-care-12895544",
-        "alt": "Photo from the The Better India story"
-      },
-      "score": 6
-    },
-    {
-      "id": "6c6504a2ec86",
-      "slug": "mumbai-launches-its-first-electric-hydrofoil-ferry",
-      "category": "community",
-      "headline": "Mumbai launches its first electric hydrofoil ferry",
-      "summary": "Mumbai has launched its first Candela P-12 electric hydrofoil ferry. The ferry brings electric transportation to one of the world's most congested cities.",
-      "stage": "happening-now",
-      "location": {
-        "label": "Mumbai, India",
-        "countryCode": "IN",
-        "isGlobal": false
-      },
-      "source": {
-        "name": "Electrek",
-        "url": "https://electrek.co/2026/12/09/mumbai-just-launched-a-flying-electric-ferry-that-could-cut-2-hour-trips-to-20-minutes/"
-      },
-      "publishedAt": "2026-12-09T20:54:13.000Z",
-      "image": {
-        "url": "https://electrek.co/wp-content/uploads/sites/3/2026/12/candela-p-12-head-1.jpg?quality=82&strip=all&w=1600",
-        "kind": "publisher",
-        "credit": "Photo: Electrek",
-        "creditUrl": "https://electrek.co/2026/12/09/mumbai-just-launched-a-flying-electric-ferry-that-could-cut-2-hour-trips-to-20-minutes/",
-        "alt": "Photo from the Electrek story"
-      },
-      "score": 6
-    },
-    {
-      "id": "83b570064153",
-      "slug": "michael-jordan-donates-20-million-to-aid-former-nba-players",
-      "category": "kindness",
-      "headline": "Michael Jordan donates $20 million to aid former NBA players",
-      "summary": "Michael Jordan donated $20 million to the NBA Players Legacy Fund to help former players move into new careers. The fund also supports players who face medical or financial difficulties and is jointly supported by the NBA and the players' association.",
-      "stage": "happening-now",
-      "location": {
-        "label": null,
-        "isGlobal": false
-      },
-      "source": {
-        "name": "Good News Network",
-        "url": "https://www.goodnewsnetwork.org/michael-jordan-20-million-nba-players-legacy-fund/"
-      },
-      "publishedAt": "2026-12-10T14:07:09.000Z",
-      "image": {
-        "kind": "none",
-        "alt": ""
-      },
-      "score": 6
-    },
-    {
-      "id": "eae24a0a5925",
-      "slug": "drone-samples-whale-blow-to-collect-humpback-dna-without-har",
-      "category": "science",
-      "headline": "Drone samples whale blow to collect humpback DNA without harming whales",
-      "summary": "Researchers flew a drone through whale blows to gather genetic information from humpback whales foraging off British Columbia, Canada. The method avoids the usual approach of pulling a small skin and blubber sample from the animals.",
-      "stage": "early-research",
-      "location": {
-        "label": "British Columbia, Canada",
-        "countryCode": "CA",
-        "isGlobal": false
-      },
-      "source": {
-        "name": "Smithsonian Magazine",
-        "url": "https://www.smithsonianmag.com/smart-news/scientists-flew-a-drone-through-whale-blows-to-collect-the-creatures-snot-its-a-promising-new-way-to-sample-the-animals-dna-180989994/"
-      },
-      "publishedAt": "2026-12-08T16:20:08.000Z",
-      "image": {
-        "url": "https://th-thumbnailer.cdn-si-edu.com/KRuBEiwSUCCDALVJf-U-x_IJ9E8=/fit-in/1600x0/filters:focal(2690x1793:2691x1794)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/1c/5b/1c5b22a0-9839-4768-9bf8-c33d298c0a27/drone-blow-sampling-nccs.jpeg",
-        "kind": "publisher",
-        "credit": "Photo: Smithsonian Magazine",
-        "creditUrl": "https://www.smithsonianmag.com/smart-news/scientists-flew-a-drone-through-whale-blows-to-collect-the-creatures-snot-its-a-promising-new-way-to-sample-the-animals-dna-180989994/",
-        "alt": "Photo from the Smithsonian Magazine story"
-      },
-      "score": 6
-    },
-    {
-      "id": "7442a006ba07",
-      "slug": "leatherback-turtles-set-nesting-record-on-ecuador-beaches",
-      "category": "planet",
-      "headline": "Leatherback turtles set nesting record on Ecuador beaches",
-      "summary": "A new study found a record number of leatherback nests on several Ecuador beaches in the 2025-2026 season. The nests lie over 1,000 miles from the usual grounds in Mexico and Costa Rica, pointing to a warming ocean.",
-      "stage": "happening-now",
-      "location": {
-        "label": "Ecuador",
-        "countryCode": "EC",
-        "isGlobal": false
-      },
-      "source": {
-        "name": "Human Progress",
-        "url": "https://humanprogress.org/eastern-pacific-leatherbacks-set-a-nesting-record-in-ecuador/"
-      },
-      "publishedAt": "2026-12-10T15:50:59.000Z",
-      "image": {
-        "url": "https://humanprogress.org/wp-content/uploads/2026/12/image-57.png",
-        "kind": "publisher",
-        "credit": "Photo: Human Progress",
-        "creditUrl": "https://humanprogress.org/eastern-pacific-leatherbacks-set-a-nesting-record-in-ecuador/",
-        "alt": "Photo from the Human Progress story"
-      },
-      "score": 6
-    },
-    {
-      "id": "f680af4a3b4c",
-      "slug": "uber-ev-drivers-can-now-fast-charge-from-the-uber-driver-app",
-      "category": "energy",
-      "headline": "Uber EV drivers can now fast-charge from the Uber Driver app",
-      "summary": "Uber EV drivers in Los Angeles, San Francisco, and San Diego can find a DC fast charger, start a session, and pay within the app. Electrify America is the first network to join Charge with Uber.",
-      "stage": "happening-now",
-      "location": {
-        "label": null,
-        "isGlobal": false
-      },
-      "source": {
-        "name": "Electrek",
-        "url": "https://electrek.co/2026/12/10/uber-ev-drivers-can-now-fast-charge-without-leaving-the-app/"
-      },
-      "publishedAt": "2026-12-10T13:00:00.000Z",
-      "image": {
-        "url": "https://electrek.co/wp-content/uploads/sites/3/2026/12/EAxUber-2.jpg?quality=82&strip=all&w=1600",
-        "kind": "publisher",
-        "credit": "Photo: Electrek",
-        "creditUrl": "https://electrek.co/2026/12/10/uber-ev-drivers-can-now-fast-charge-without-leaving-the-app/",
-        "alt": "Photo from the Electrek story"
+        "credit": "Photo: Canary Media",
+        "creditUrl": "https://www.canarymedia.com/articles/electrification/california-flexible-service-connections-ev-charging",
+        "alt": "Photo from the Canary Media story"
       },
       "score": 6
     },
@@ -772,7 +796,8 @@
       "slug": "supreme-court-backs-state-wage-and-safety-rules-for-detainee",
       "category": "progress",
       "headline": "Supreme Court backs state wage and safety rules for detainees",
-      "summary": "The US Supreme Court rejected appeals from Geo Group and kept wage and safety protections for detainees in place. The decisions support states' rights to apply minimum wage standards to people in civil confinement and to check their health and safety.",
+      "summary": "The US Supreme Court rejected appeals from Geo Group in a case about detainees. The decisions support states applying minimum wage standards to people in civil confinement and checking their health and safety.",
+      "whyItMatters": "People held in civil confinement keep minimum wage and health and safety protections.",
       "stage": "approved",
       "location": {
         "label": "United States",
@@ -794,62 +819,12 @@
       "score": 6
     },
     {
-      "id": "66823e7d4a80",
-      "slug": "chewable-fish-oil-helps-the-body-absorb-25-more-omega-3s",
-      "category": "health",
-      "headline": "Chewable fish oil helps the body absorb 25% more omega-3s",
-      "summary": "A clinical trial found chewable fish oil supplements delivered 25% greater omega-3 absorption and 50% higher peak blood levels than soft-gel capsules. The results suggest that changing the supplement format could help the body absorb omega-3s faster and more efficiently.",
-      "stage": "clinical-trial",
-      "location": {
-        "label": null,
-        "isGlobal": false
-      },
-      "source": {
-        "name": "ScienceDaily",
-        "url": "https://www.sciencedaily.com/releases/2026/12/261208005149.htm"
-      },
-      "publishedAt": "2026-12-09T04:48:25.000Z",
-      "image": {
-        "url": "https://www.sciencedaily.com/images/1920/eyes-hand-holding-omega-3-vitamin-supplement-capsule.webp",
-        "kind": "publisher",
-        "credit": "Photo: ScienceDaily",
-        "creditUrl": "https://www.sciencedaily.com/releases/2026/12/261208005149.htm",
-        "alt": "Photo from the ScienceDaily story"
-      },
-      "score": 6
-    },
-    {
-      "id": "7e1df9e7f81d",
-      "slug": "detroit-food-network-s-20-years-of-organizing-grows-a-resili",
-      "category": "community",
-      "headline": "Detroit food network's 20 years of organizing grows a resilient farmer community",
-      "summary": "The Detroit Black Community Food Sovereignty Network has spent two decades organizing, creating a resilient community of farmers. Its work helped Detroit become a leader in urban agriculture.",
-      "stage": "milestone",
-      "location": {
-        "label": "Detroit, Michigan",
-        "countryCode": "US",
-        "isGlobal": false
-      },
-      "source": {
-        "name": "Civil Eats",
-        "url": "https://civileats.com/2026/12/09/the-organizers-who-helped-detroit-became-a-leader-in-urban-agriculture/"
-      },
-      "publishedAt": "2026-12-09T09:00:32.000Z",
-      "image": {
-        "url": "https://civileats.com/wp-content/uploads/2026/12/261209-Farming-250-Detroit-Ag-hero.png",
-        "kind": "publisher",
-        "credit": "Photo: Civil Eats",
-        "creditUrl": "https://civileats.com/2026/12/09/the-organizers-who-helped-detroit-became-a-leader-in-urban-agriculture/",
-        "alt": "Photo from the Civil Eats story"
-      },
-      "score": 6
-    },
-    {
       "id": "8b14c2f76f00",
-      "slug": "fort-worth-teen-s-egg-sales-raise-money-for-zimbabwe-school",
+      "slug": "teen-s-egg-sales-fund-school-supplies-for-students-in-zimbab",
       "category": "kindness",
-      "headline": "Fort Worth teen's egg sales raise money for Zimbabwe school supplies",
-      "summary": "A 14-year-old who raised chickens to feed his family has spent two years selling the eggs. The money goes to a nonprofit that buys school supplies for students in Zimbabwe, where his family has roots.",
+      "headline": "Teen's egg sales fund school supplies for students in Zimbabwe",
+      "summary": "A 14-year-old high school student in Fort Worth, Texas, has spent two years raising chickens and selling eggs. The money goes to a nonprofit that buys school supplies for students in Zimbabwe, where his family has roots.",
+      "whyItMatters": "Provides school supplies for students in Zimbabwe, funded by a teenager's egg sales.",
       "stage": "happening-now",
       "location": {
         "label": "Fort Worth, Texas",
@@ -872,10 +847,10 @@
     },
     {
       "id": "7772f62ad96d",
-      "slug": "nasa-s-roman-space-telescope-releases-its-first-images",
+      "slug": "nasa-s-roman-telescope-captures-vast-space-views-in-high-det",
       "category": "science",
-      "headline": "NASA's Roman space telescope releases its first images",
-      "summary": "The Nancy Grace Roman Space Telescope has captured its first images, showing vast expanses of sky in high detail. Its wide eye is built to probe dark energy and exoplanets at unprecedented speed.",
+      "headline": "NASA's Roman telescope captures vast space views in high detail",
+      "summary": "NASA's Roman space telescope has released first images showing wide areas of space in high detail. It is designed to probe for dark energy and exoplanets at unprecedented speed.",
       "stage": "milestone",
       "location": {
         "label": null,
@@ -894,16 +869,42 @@
         "alt": "Photo from the Science News story"
       },
       "score": 6
+    },
+    {
+      "id": "f78060c5df4b",
+      "slug": "bristol-turns-rooftops-streets-and-harbors-into-wetlands-for",
+      "category": "community",
+      "headline": "Bristol turns rooftops, streets and harbors into wetlands for rainwater",
+      "summary": "Bristol is turning rooftops, streets, and harbors into wetlands. Cities often send rain into drains that overflow in heavy storms and spill sewage into rivers.",
+      "stage": "happening-now",
+      "location": {
+        "label": "Bristol, United Kingdom",
+        "countryCode": "GB",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "The Optimist Daily",
+        "url": "https://www.optimistdaily.com/2026/12/why-bristol-is-turning-rooftops-streets-and-harbors-into-wetlands/"
+      },
+      "publishedAt": "2026-12-10T00:00:17.000Z",
+      "image": {
+        "url": "https://www.optimistdaily.com/wp-content/uploads/bristol-Depositphotos_4464312_S.jpg",
+        "kind": "publisher",
+        "credit": "Photo: The Optimist Daily",
+        "creditUrl": "https://www.optimistdaily.com/2026/12/why-bristol-is-turning-rooftops-streets-and-harbors-into-wetlands/",
+        "alt": "Photo from the The Optimist Daily story"
+      },
+      "score": 6
     }
   ],
-  "affirmation": "Otters now appear at 93% of surveyed sites across Wales, a sign that wild places can recover.",
+  "affirmation": "Otters now turn up at 93% of surveyed sites across Wales, and quiet recoveries like that still count.",
   "counts": {
-    "health": 8,
-    "science": 4,
-    "planet": 7,
+    "health": 7,
+    "science": 5,
+    "planet": 8,
     "energy": 6,
     "progress": 5,
-    "community": 3,
+    "community": 1,
     "wellbeing": 0,
     "kindness": 2
   }
