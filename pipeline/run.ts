@@ -4,6 +4,8 @@
  * npm run pipeline -- --since=72h       widen the time window (first run)
  * npm run pipeline -- --until=dedupe    stop before any model call and print counts
  */
+import fs from "node:fs";
+import os from "node:os";
 import path from "node:path";
 import pLimit from "p-limit";
 import { affirm } from "./affirm";
@@ -126,10 +128,24 @@ async function main() {
   }
   if (dd.kept.length === 0) throw new Error("nothing left to triage after prefilter and dedupe");
 
+  // Fail early and plainly when the model cannot be reached at all.
+  const hasCredentials =
+    Boolean(
+      process.env.ANTHROPIC_API_KEY ||
+        process.env.ANTHROPIC_AUTH_TOKEN ||
+        process.env.ANTHROPIC_PROFILE,
+    ) || fs.existsSync(path.join(os.homedir(), ".config", "anthropic"));
+  if (!hasCredentials) {
+    throw new Error(
+      "ANTHROPIC_API_KEY is not set. Add it as a GitHub Actions secret, or put it in .env.local to run here.",
+    );
+  }
+
   // 6. Triage
   const tri = await triage(dd.kept, log);
   report.triage = tri.counts;
   log(`triage kept ${tri.counts.kept} of ${tri.counts.triaged}`);
+  if (tri.counts.triaged === 0) throw new Error("every triage batch failed (see the log above)");
   if (tri.counts.failedBatches > 0) warn(`${tri.counts.failedBatches} triage batches were skipped`);
 
   // 7. Select
