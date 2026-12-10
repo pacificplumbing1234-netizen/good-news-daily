@@ -42,6 +42,8 @@ export interface EnrichCounts {
   failedBatches: number;
   enriched: number;
   problems: string[];
+  /** feed titles of stories the writer judged too thin (or not good news on a closer read) */
+  thinTitles: string[];
 }
 
 const words = (s: string) => s.trim().split(/\s+/).filter(Boolean).length;
@@ -160,6 +162,7 @@ export async function enrich(
     failedBatches: 0,
     enriched: 0,
     problems: [],
+    thinTitles: [],
   };
   const byId = new Map(picked.map((t) => [t.item.id, t]));
 
@@ -210,6 +213,7 @@ export async function enrich(
       if (!triaged || good.has(card.id)) continue;
       if (card.insufficient) {
         counts.insufficient++;
+        counts.thinTitles.push(`[${triaged.category}] ${triaged.item.title} (${triaged.item.sourceName})`);
         needsFix.delete(card.id);
         continue;
       }

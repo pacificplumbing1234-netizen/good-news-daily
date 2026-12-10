@@ -168,6 +168,24 @@ async function main() {
   const tri = await triage(dd.kept, log);
   report.triage = tri.counts;
   log(`triage kept ${tri.counts.kept} of ${tri.counts.triaged}`);
+  const keptByCategory: Record<string, number> = {};
+  for (const t of tri.results) if (t.keep) keptByCategory[t.category] = (keptByCategory[t.category] ?? 0) + 1;
+  report.keptByCategory = keptByCategory;
+  log(`kept by category: ${JSON.stringify(keptByCategory)}`);
+  if (DRY) {
+    // Test runs print the near misses, which is what tuning the rubric needs.
+    const nearMisses = tri.results
+      .filter((t) => !t.keep && t.score >= 4)
+      .sort((a, b) => b.score - a.score)
+      .slice(0, 30);
+    for (const t of nearMisses) {
+      log(`near miss ${t.score} [${t.category}] ${t.item.title.slice(0, 90)} (${t.item.sourceName}): ${t.reason}`);
+    }
+    for (const category of ["women", "poverty"]) {
+      const all = tri.results.filter((t) => t.category === category);
+      log(`${category}: ${all.length} items judged, ${all.filter((t) => t.keep).length} kept`);
+    }
+  }
   if (tri.counts.triaged === 0) throw new Error("every triage batch failed (see the log above)");
   if (tri.counts.failedBatches > 0) warn(`${tri.counts.failedBatches} triage batches were skipped`);
 
@@ -194,6 +212,7 @@ async function main() {
   const enr = await enrich(sel.picked, log);
   report.enrich = enr.counts;
   log(`enriched ${enr.counts.enriched} (dropped ${enr.counts.insufficient} thin, ${enr.counts.invalid} rule breaks)`);
+  for (const title of enr.counts.thinTitles) log(`too thin to write up: ${title}`);
 
   // Hold the ceiling, keeping the strongest.
   const strongestFirst = [...enr.stories].sort((a, b) => b.triaged.score - a.triaged.score);
