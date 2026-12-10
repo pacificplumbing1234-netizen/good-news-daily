@@ -64,7 +64,8 @@ export function Feed({
     if (!lead && progress.seenIds.length > 0) {
       const seen = new Set(progress.seenIds);
       const firstUnseen = stories.findIndex((s) => !seen.has(s.id));
-      if (firstUnseen > 0) setResume({ index: firstUnseen, leaving: false });
+      // Not worth offering when the next unread card is one swipe away.
+      if (firstUnseen >= 2) setResume({ index: firstUnseen, leaving: false });
     }
     /* eslint-enable react-hooks/set-state-in-effect */
   }, [edition.date, lead, stories, todayIds]);
@@ -215,18 +216,20 @@ export function Feed({
       </div>
 
       {resume && (
-        <button
-          type="button"
-          className="resume glass"
-          data-leaving={resume.leaving ? "" : undefined}
-          onClick={() => {
-            jumpTo(resume.index);
-            dismissResume();
-          }}
-        >
-          <ArrowDown aria-hidden="true" />
-          Pick up at story {resume.index + 1}
-        </button>
+        <div className="resume-wrap">
+          <button
+            type="button"
+            className="resume glass"
+            data-leaving={resume.leaving ? "" : undefined}
+            onClick={() => {
+              jumpTo(resume.index);
+              dismissResume();
+            }}
+          >
+            <ArrowDown aria-hidden="true" />
+            Pick up at story {resume.index + 1}
+          </button>
+        </div>
       )}
 
       <StoryDrawer

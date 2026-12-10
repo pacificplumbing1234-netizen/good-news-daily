@@ -427,12 +427,17 @@ button,
 }
 
 /* Same-day return: offer to jump to the first unread story. */
-.resume {
+.resume-wrap {
   position: absolute;
   z-index: 5;
-  left: 50%;
-  top: calc(env(safe-area-inset-top, 0px) + 3.5rem);
-  translate: -50% 0;
+  inset: calc(env(safe-area-inset-top, 0px) + 3.5rem) 0 auto 0;
+  display: flex;
+  justify-content: center;
+  pointer-events: none;
+}
+
+.resume {
+  pointer-events: auto;
   display: inline-flex;
   align-items: center;
   gap: 0.4rem;
