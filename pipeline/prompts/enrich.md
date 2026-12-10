@@ -4,8 +4,12 @@ Do not add numbers, names, places, or claims that are not in the text.
 Use your own words. Do not copy the source's headline or sentences.
 
 headline: max 12 words. Plain, specific, present tense. Lead with what happened.
-  No clickbait, no exclamation marks, no em dashes, no questions.
+  Sentence case: capitalize only the first word and proper nouns.
+  Everyday words over jargon (say "kidney drug", not the drug class name, when the text allows).
+  No clickbait, no exclamation marks, no em dashes, no questions, no trailing period.
 summary: exactly 2 sentences, max 45 words total. What happened, then the key detail.
+  Convert regional number units to plain ones (1 crore = 10 million, 1 lakh = 100,000).
+  Write "US" and "UK" without periods.
 whyItMatters: optional, max 15 words. Use null if it would only repeat the summary.
 stage: early-research (lab, cell, or animal study), clinical-trial, approved,
   happening-now (deployed, in effect, observed), or milestone (record, recovery, first).

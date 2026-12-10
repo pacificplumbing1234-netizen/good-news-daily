@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-10",
+  "note": "First edition. Triage and summaries were produced by Claude Haiku helper agents inside the build session, using the same prompts, because the API key was not yet configured. Selection, validation, images, ordering, and writing used the real pipeline code.",
+  "sinceHours": 72,
+  "candidates": 324,
+  "triage": {
+    "triaged": 324,
+    "kept": 45
+  },
+  "select": {
+    "selected": 36
+  },
+  "enrich": {
+    "input": 36,
+    "insufficient": 5,
+    "invalid": 0,
+    "enriched": 31
+  },
+  "images": {
+    "feed": 16,
+    "ogImage": 12,
+    "pexels": 0,
+    "none": 3,
+    "robotsBlocked": 0,
+    "pexelsRequests": 0
+  },
+  "final": {
+    "stories": 31,
+    "perCategory": {
+      "health": 8,
+      "science": 5,
+      "planet": 6,
+      "energy": 2,
+      "progress": 6,
+      "community": 2,
+      "wellbeing": 0,
+      "kindness": 2
+    },
+    "perSource": {
+      "Human Progress": 5,
+      "Medical Xpress": 4,
+      "Good News Network": 6,
+      "UN News": 2,
+      "Good Good Good": 2,
+      "NASA": 2,
+      "The Optimist Daily": 1,
+      "ScienceDaily": 3,
+      "Phys.org": 2,
+      "Canary Media": 1,
+      "KQED": 2,
+      "Science News": 1
+    },
+    "withImage": 28
+  },
+  "affirmation": {
+    "affirmation": "Deaths from unsafe water have nearly halved since 2000, and humpbacks are back off Brazil. Progress is real.",
+    "source": "model"
+  },
+  "finishedAt": "2026-12-10T15:32:13.211Z"
+}

@@ -141,9 +141,12 @@ button,
   outline-offset: -4px;
 }
 
+/* The photo takes whatever height the text does not need, so there is never a
+   dead gap under a short headline. The footer row stays put from card to card. */
 .card-media {
   position: relative;
-  flex: 0 0 55%;
+  flex: 1 1 0;
+  min-height: 42%;
   background: var(--color-ink-2);
   pointer-events: none;
 }
@@ -267,8 +270,8 @@ button,
 .card-body {
   position: relative;
   z-index: 2;
-  flex: 1;
-  min-height: 0;
+  flex: 0 0 auto;
+  max-height: 58%;
   display: flex;
   flex-direction: column;
   margin-top: -2.25rem; /* the headline starts inside the scrim, tying text to photo */
@@ -333,8 +336,7 @@ button,
 }
 
 .card-foot {
-  margin-top: auto;
-  padding-top: 0.75rem;
+  margin-top: 1.125rem;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -381,7 +383,7 @@ button,
   gap: 0.35rem;
   font-size: 0.75rem;
   letter-spacing: 0.02em;
-  color: var(--color-paper-faint);
+  color: var(--color-paper-dim);
   opacity: 1;
   transition: opacity 400ms ease;
 
@@ -416,11 +418,12 @@ button,
   height: 1.15rem;
 }
 
+/* Sits on the photo just above the headline, wherever the headline lands. */
 .card-share {
   position: absolute;
-  z-index: 3;
   right: 1rem;
-  top: calc(55% - 5.5rem);
+  top: -3.5rem;
+  pointer-events: auto;
 }
 
 /* Same-day return: offer to jump to the first unread story. */
@@ -659,10 +662,13 @@ button,
   color: var(--color-ink);
 }
 
+/* Long source names wrap to a second line instead of being cut off. */
 .btn-primary span {
-  overflow: hidden;
-  text-overflow: ellipsis;
-  white-space: nowrap;
+  min-width: 0;
+  padding-block: 0.55rem;
+  line-height: 1.2;
+  text-align: center;
+  text-wrap: balance;
 }
 
 .btn-quiet {

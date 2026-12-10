@@ -77,14 +77,14 @@ export function StoryCard({
         <ProgressCount index={index} total={total} dateLabel={dateLabel} />
       </div>
 
-      <ShareButton
-        className="icon-btn glass card-share"
-        label={`Share: ${story.headline}`}
-        title={story.headline}
-        path={storyPath(shareDate, story.slug)}
-      />
-
       <div className="card-body">
+        <ShareButton
+          className="icon-btn glass card-share"
+          label={`Share: ${story.headline}`}
+          title={story.headline}
+          path={storyPath(shareDate, story.slug)}
+        />
+
         <h2 id={headingId} className="card-headline">
           {story.headline}
         </h2>

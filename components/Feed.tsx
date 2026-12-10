@@ -176,7 +176,7 @@ export function Feed({
   }, []);
 
   const firstHint = lead
-    ? "Shared with you. Tap for the summary, swipe up to keep going"
+    ? "Shared with you. Swipe up to keep going"
     : showTapHint
       ? "Tap for the summary, swipe up for the next one"
       : undefined;

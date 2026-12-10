@@ -1,0 +1,805 @@
+{
+  "date": "2026-12-10",
+  "generatedAt": "2026-12-10T15:32:13.205Z",
+  "stories": [
+    {
+      "id": "0ba0821a7bbb",
+      "slug": "deaths-from-unsafe-water-worldwide-drop-by-nearly-half",
+      "category": "health",
+      "headline": "Deaths from unsafe water worldwide drop by nearly half",
+      "summary": "WHO estimates water, sanitation and hygiene improvements saved 3.8 million lives globally since 2000, including 285,000 in 2023. Deaths linked to unsafe water and sanitation nearly halved between 2000 and 2023.",
+      "whyItMatters": "Basic water and sanitation gains keep saving lives across the world.",
+      "stage": "milestone",
+      "location": {
+        "label": "Global",
+        "isGlobal": true
+      },
+      "source": {
+        "name": "Human Progress",
+        "url": "https://humanprogress.org/global-deaths-from-unsafe-water-and-sanitation-nearly-halved/"
+      },
+      "publishedAt": "2026-12-09T22:37:45.000Z",
+      "image": {
+        "url": "https://humanprogress.org/wp-content/uploads/2026/12/image-56.png",
+        "kind": "publisher",
+        "credit": "Photo: Human Progress",
+        "creditUrl": "https://humanprogress.org/global-deaths-from-unsafe-water-and-sanitation-nearly-halved/",
+        "alt": "Photo from the Human Progress story"
+      },
+      "score": 9
+    },
+    {
+      "id": "c9279e074daf",
+      "slug": "brazil-s-poverty-rate-hits-its-lowest-level-since-2012",
+      "category": "progress",
+      "headline": "Brazil's poverty rate hits its lowest level since 2012",
+      "summary": "Brazil's poverty rate fell to 24.8 percent in 2025, the lowest in records dating to 2012. About 52.8 million people were poor, 3.4 million fewer than in 2024.",
+      "stage": "milestone",
+      "location": {
+        "label": "Brazil",
+        "countryCode": "BR",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Human Progress",
+        "url": "https://humanprogress.org/brazils-poverty-rate-falls-to-its-lowest-level-since-2012/"
+      },
+      "publishedAt": "2026-12-09T22:22:06.000Z",
+      "image": {
+        "url": "https://humanprogress.org/wp-content/uploads/2026/12/image-40.png",
+        "kind": "publisher",
+        "credit": "Photo: Human Progress",
+        "creditUrl": "https://humanprogress.org/brazils-poverty-rate-falls-to-its-lowest-level-since-2012/",
+        "alt": "Photo from the Human Progress story"
+      },
+      "score": 9
+    },
+    {
+      "id": "52a00a469441",
+      "slug": "fda-approves-gazyva-for-adults-with-systemic-lupus",
+      "category": "health",
+      "headline": "FDA approves Gazyva for adults with systemic lupus",
+      "summary": "The US Food and Drug Administration approved Genentech's Gazyva (obinutuzumab) for moderate-to-severe systemic lupus erythematosus in adults. It applies to patients who are also receiving standard therapy.",
+      "stage": "approved",
+      "location": {
+        "label": "United States",
+        "countryCode": "US",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Medical Xpress",
+        "url": "https://medicalxpress.com/news/2026-12-fda-gazyva-adults-lupus-erythematosus.html"
+      },
+      "publishedAt": "2026-12-10T04:00:01.000Z",
+      "image": {
+        "url": "https://scx1.b-cdn.net/csz/news/800a/2026/fda-approves-gazyva-fo.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Medical Xpress",
+        "creditUrl": "https://medicalxpress.com/news/2026-12-fda-gazyva-adults-lupus-erythematosus.html",
+        "alt": "Photo from the Medical Xpress story"
+      },
+      "score": 8
+    },
+    {
+      "id": "90527f79e7c3",
+      "slug": "fire-management-cuts-australia-s-late-season-savanna-fires-b",
+      "category": "planet",
+      "headline": "Fire management cuts Australia's late-season savanna fires by over two-thirds",
+      "summary": "A new study shows sustained fire management has cut late dry season fires in Australia's tropical savannas by more than two-thirds. The work covered projects across 17 million hectares, roughly the size of Cambodia.",
+      "whyItMatters": "Sustained management works across one of the most fire-prone ecosystems on Earth.",
+      "stage": "happening-now",
+      "location": {
+        "label": "Australia",
+        "countryCode": "AU",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Human Progress",
+        "url": "https://humanprogress.org/fire-management-cut-late-season-savanna-fires-in-australia/"
+      },
+      "publishedAt": "2026-12-09T22:40:20.000Z",
+      "image": {
+        "url": "https://humanprogress.org/wp-content/uploads/2026/12/image-59.png",
+        "kind": "publisher",
+        "credit": "Photo: Human Progress",
+        "creditUrl": "https://humanprogress.org/fire-management-cut-late-season-savanna-fires-in-australia/",
+        "alt": "Photo from the Human Progress story"
+      },
+      "score": 8
+    },
+    {
+      "id": "f90227e574b5",
+      "slug": "atlanta-hospital-performs-1-000-transplants-in-a-single-year",
+      "category": "health",
+      "headline": "Atlanta hospital performs 1,000 transplants in a single year",
+      "summary": "Emory University Hospital's Transplant Center became the first in US history to perform 1,000 successful organ transplants in one year. Its 1,000th transplant patient received a new kidney.",
+      "stage": "milestone",
+      "location": {
+        "label": "Atlanta, Georgia",
+        "countryCode": "US",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Good News Network",
+        "url": "https://www.goodnewsnetwork.org/atlanta-hospital-becomes-first-in-us-history-to-perform-1000-transplants-in-a-single-year/"
+      },
+      "publishedAt": "2026-12-09T12:30:04.000Z",
+      "image": {
+        "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/William-Kitchens-MD-R-performs-Jarquavis-Goobers-transplant-surgery-as-another-member-of-the-transplant-team-assists.-Photo-by-Daniel-Varnado-Emory-Healthcare.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Good News Network",
+        "creditUrl": "https://www.goodnewsnetwork.org/atlanta-hospital-becomes-first-in-us-history-to-perform-1000-transplants-in-a-single-year/",
+        "alt": "Photo from the Good News Network story"
+      },
+      "score": 8
+    },
+    {
+      "id": "cd96d631f28b",
+      "slug": "cooking-gas-connections-in-india-more-than-double-since-2014",
+      "category": "progress",
+      "headline": "Cooking gas connections in India more than double since 2014",
+      "summary": "India's cooking gas (LPG) connections rose from 145 million in 2014 to 334 million in 2026, a government minister said. Of these, 106 million are under a program for poor households.",
+      "stage": "happening-now",
+      "location": {
+        "label": "India",
+        "countryCode": "IN",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Human Progress",
+        "url": "https://humanprogress.org/lpg-access-has-expanded-across-india-since-2014/"
+      },
+      "publishedAt": "2026-12-09T22:24:45.000Z",
+      "image": {
+        "url": "https://humanprogress.org/wp-content/uploads/2026/12/image-43.png",
+        "kind": "publisher",
+        "credit": "Photo: Human Progress",
+        "creditUrl": "https://humanprogress.org/lpg-access-has-expanded-across-india-since-2014/",
+        "alt": "Photo from the Human Progress story"
+      },
+      "score": 8
+    },
+    {
+      "id": "0a4a9d47d802",
+      "slug": "malaria-efforts-have-saved-15-million-lives-since-2000",
+      "category": "health",
+      "headline": "Malaria efforts have saved 15 million lives since 2000",
+      "summary": "Global malaria efforts have prevented an estimated 2.5 billion cases and saved 15 million lives since 2000, the WHO said. The WHO also notes that progress is slowing.",
+      "stage": "milestone",
+      "location": {
+        "label": "Global",
+        "isGlobal": true
+      },
+      "source": {
+        "name": "UN News",
+        "url": "https://news.un.org/feed/view/en/story/2026/12/1168965"
+      },
+      "publishedAt": "2026-12-09T12:00:00.000Z",
+      "image": {
+        "url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/22-05-2026-UNFPA-Cent-African-Rep-01.jpg/image560x340cropped.jpg",
+        "kind": "publisher",
+        "credit": "Photo: UN News",
+        "creditUrl": "https://news.un.org/feed/view/en/story/2026/12/1168965",
+        "alt": "Photo from the UN News story"
+      },
+      "score": 8
+    },
+    {
+      "id": "2998832b3deb",
+      "slug": "humpback-whales-off-brazil-climb-from-3-400-to-30-000",
+      "category": "planet",
+      "headline": "Humpback whales off Brazil climb from 3,400 to 30,000",
+      "summary": "Humpback whales along Brazil's coast rose from around 3,400 to around 30,000 over 24 years. Researchers are using digital photography and AI to document the comeback along a migration corridor passing Rio de Janeiro.",
+      "stage": "milestone",
+      "location": {
+        "label": "Rio de Janeiro, Brazil",
+        "countryCode": "BR",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Good Good Good",
+        "url": "https://www.goodgoodgood.co/articles/ai-photography-humpback-whales-rio-brazil"
+      },
+      "publishedAt": "2026-12-07T15:38:00.000Z",
+      "image": {
+        "url": "https://cdn.prod.website-files.com/6ac7f2e22eaacd2873850a17/6b16d018b9fb05ea7ebcbbc1_6b16cfe506279ecd5450a42a_ai-photography-humpback-whales-rio-brazil-featured.jpeg",
+        "kind": "publisher",
+        "credit": "Photo: Good Good Good",
+        "creditUrl": "https://www.goodgoodgood.co/articles/ai-photography-humpback-whales-rio-brazil",
+        "alt": "Photo from the Good Good Good story"
+      },
+      "score": 8
+    },
+    {
+      "id": "472a7ef3b214",
+      "slug": "chandra-confirms-tightest-known-pair-of-supermassive-black-h",
+      "category": "science",
+      "headline": "Chandra confirms tightest known pair of supermassive black holes",
+      "summary": "NASA's Chandra X-ray Observatory found direct evidence for the tightest orbiting pair of supermassive black holes in the young universe. The two appear to be only 570 light-years apart, the smallest separation of any confirmed pair at that distance.",
+      "stage": "milestone",
+      "location": {
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "NASA",
+        "url": "https://science.nasa.gov/missions/chandra/nasas-chandra-confirms-record-breaking-black-hole-pair/"
+      },
+      "publishedAt": "2026-12-09T19:46:11.000Z",
+      "image": {
+        "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/chandra/2026/doubleagn.jpg?w=2048&h=2048&fit=clip",
+        "kind": "publisher",
+        "credit": "Photo: NASA",
+        "creditUrl": "https://science.nasa.gov/missions/chandra/nasas-chandra-confirms-record-breaking-black-hole-pair/",
+        "alt": "Photo from the NASA story"
+      },
+      "score": 7
+    },
+    {
+      "id": "ae6a01c7a8ab",
+      "slug": "japanese-court-recognizes-a-same-sex-marriage-made-in-france",
+      "category": "progress",
+      "headline": "Japanese court recognizes a same-sex marriage made in France",
+      "summary": "A Japanese family court ordered the city of Amagasaki to register a marriage between two women who wed in France. It is the first known Japanese ruling to recognize a same-sex couple married abroad as legally married at home.",
+      "stage": "milestone",
+      "location": {
+        "label": "Amagasaki, Japan",
+        "countryCode": "JP",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "The Optimist Daily",
+        "url": "https://www.optimistdaily.com/2026/12/same-sex-marriage-in-japan-gets-its-first-court-recognition/"
+      },
+      "publishedAt": "2026-12-08T00:00:12.000Z",
+      "image": {
+        "url": "https://www.optimistdaily.com/wp-content/uploads/judge-wooden-mallet-symbol-of-Depositphotos_255507734_S.jpg",
+        "kind": "publisher",
+        "credit": "Photo: The Optimist Daily",
+        "creditUrl": "https://www.optimistdaily.com/2026/12/same-sex-marriage-in-japan-gets-its-first-court-recognition/",
+        "alt": "Photo from the The Optimist Daily story"
+      },
+      "score": 8
+    },
+    {
+      "id": "874990b399d8",
+      "slug": "drug-class-helps-nearly-30-of-children-with-genetic-kidney-d",
+      "category": "health",
+      "headline": "Drug class helps nearly 30% of children with genetic kidney disorders",
+      "summary": "In the first large international study of its kind, nearly 30% of children with genetic podocytopathies responded to calcineurin inhibitors. The Chinese University of Hong Kong collaborated with 37 pediatric nephrology centers across different countries and regions.",
+      "whyItMatters": "Earlier thinking held that these drugs' benefits were short-lived for children.",
+      "stage": "clinical-trial",
+      "location": {
+        "label": "Global",
+        "isGlobal": true
+      },
+      "source": {
+        "name": "Medical Xpress",
+        "url": "https://medicalxpress.com/news/2026-12-calcineurin-inhibitors-proteinuria-genetic-podocytopathies.html"
+      },
+      "publishedAt": "2026-12-10T15:00:12.000Z",
+      "image": {
+        "url": "https://scx1.b-cdn.net/csz/news/800a/2026/study-finds-calcineuri.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Medical Xpress",
+        "creditUrl": "https://medicalxpress.com/news/2026-12-calcineurin-inhibitors-proteinuria-genetic-podocytopathies.html",
+        "alt": "Photo from the Medical Xpress story"
+      },
+      "score": 7
+    },
+    {
+      "id": "be27c4908d3c",
+      "slug": "fish-diversity-rises-in-england-s-rivers-and-estuaries-over",
+      "category": "planet",
+      "headline": "Fish diversity rises in England's rivers and estuaries over two decades",
+      "summary": "Fish biodiversity in England's rivers and estuaries has increased over the past two decades, according to a new study. Migratory species such as Atlantic salmon and European eel have continued to decline.",
+      "stage": "milestone",
+      "location": {
+        "label": "England",
+        "countryCode": "GB",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Human Progress",
+        "url": "https://humanprogress.org/fish-diversity-rose-in-englands-rivers-and-estuaries/"
+      },
+      "publishedAt": "2026-12-09T22:35:08.000Z",
+      "image": {
+        "url": "https://humanprogress.org/wp-content/uploads/2026/12/image-53.png",
+        "kind": "publisher",
+        "credit": "Photo: Human Progress",
+        "creditUrl": "https://humanprogress.org/fish-diversity-rose-in-englands-rivers-and-estuaries/",
+        "alt": "Photo from the Human Progress story"
+      },
+      "score": 7
+    },
+    {
+      "id": "5e309e35a57a",
+      "slug": "astronomers-discover-the-first-known-disappearing-planet",
+      "category": "science",
+      "headline": "Astronomers discover the first known disappearing planet",
+      "summary": "Astronomers found a giant, scorching planet whose orbit is being dramatically tilted by the gravity of an unseen neighbor. The planet is likely to remain hidden from transit observations for decades, offering clues about how giant planets form and migrate.",
+      "stage": "milestone",
+      "location": {
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "ScienceDaily",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261209060225.htm"
+      },
+      "publishedAt": "2026-12-10T12:52:44.000Z",
+      "image": {
+        "url": "https://www.sciencedaily.com/images/1920/hot-jupiter-disappearing-planet.webp",
+        "kind": "publisher",
+        "credit": "Photo: ScienceDaily",
+        "creditUrl": "https://www.sciencedaily.com/releases/2026/12/261209060225.htm",
+        "alt": "Photo from the ScienceDaily story"
+      },
+      "score": 6
+    },
+    {
+      "id": "739c1ecc82e1",
+      "slug": "peacebuilding-training-reduces-state-repression-in-sudanese",
+      "category": "progress",
+      "headline": "Peacebuilding training reduces state repression in Sudanese villages",
+      "summary": "Nonviolent action and peacebuilding training in small, rural, war-torn Sudanese villages helped reduce state repression, a new study found. The study was published in the journal Nature Human Behaviour.",
+      "stage": "happening-now",
+      "location": {
+        "label": "Sudan",
+        "countryCode": "SD",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Phys.org",
+        "url": "https://phys.org/news/2026-12-nonviolent-action-peacebuilding-state-repression.html"
+      },
+      "publishedAt": "2026-12-10T10:00:04.000Z",
+      "image": {
+        "url": "https://scx1.b-cdn.net/csz/news/800a/2026/peacebuilding-sudan.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Phys.org",
+        "creditUrl": "https://phys.org/news/2026-12-nonviolent-action-peacebuilding-state-repression.html",
+        "alt": "Photo from the Phys.org story"
+      },
+      "score": 7
+    },
+    {
+      "id": "b3c46c1ac6fb",
+      "slug": "in-breast-cancer-trial-98-5-stay-spread-free-after-skipping",
+      "category": "health",
+      "headline": "In breast cancer trial, 98.5% stay spread-free after skipping surgery",
+      "summary": "In women with early HER2-positive breast cancer who skipped surgery after undetectable disease, 98.5% were free of distant metastasis after a median of 4.3 years. Primary results from the AMATERAS-BC phase 3 trial were presented at the San Antonio Breast Cancer Symposium.",
+      "stage": "clinical-trial",
+      "location": {
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Medical Xpress",
+        "url": "https://medicalxpress.com/news/2026-12-women-early-stage-her2-positive.html"
+      },
+      "publishedAt": "2026-12-10T13:20:01.000Z",
+      "image": {
+        "url": "https://scx1.b-cdn.net/csz/news/800a/2022/prostate-cancer-1.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Medical Xpress",
+        "creditUrl": "https://medicalxpress.com/news/2026-12-women-early-stage-her2-positive.html",
+        "alt": "Photo from the Medical Xpress story"
+      },
+      "score": 7
+    },
+    {
+      "id": "74f9fd5b59a3",
+      "slug": "rising-rainfall-revives-water-supplies-across-africa-s-sahel",
+      "category": "planet",
+      "headline": "Rising rainfall revives water supplies across Africa's Sahel",
+      "summary": "Decades of rising annual rainfall have revived rivers, lakes and underground water reserves across the Sahel, a region long linked to drought. Farmers and endangered wildlife are both benefiting.",
+      "stage": "happening-now",
+      "location": {
+        "label": "The Sahel, Africa",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Good News Network",
+        "url": "https://www.goodnewsnetwork.org/farmers-and-wildlife-alike-flourishing-with-drought-busting-weather-trends-in-north-africa/"
+      },
+      "publishedAt": "2026-12-08T14:00:29.000Z",
+      "image": {
+        "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Rainfall-in-North-Africa-credit-Andrew-Corbley-%C2%A9-1.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Good News Network",
+        "creditUrl": "https://www.goodnewsnetwork.org/farmers-and-wildlife-alike-flourishing-with-drought-busting-weather-trends-in-north-africa/",
+        "alt": "Photo from the Good News Network story"
+      },
+      "score": 7
+    },
+    {
+      "id": "ccadbb404306",
+      "slug": "small-robotic-boat-tracks-seafloor-shifts-to-the-centimeter",
+      "category": "science",
+      "headline": "Small robotic boat tracks seafloor shifts to the centimeter off Japan",
+      "summary": "Researchers from Japan showed that a small robotic boat can track the seafloor with centimeter-level accuracy. The boat worked in the challenging currents around Japan, where some of the world's most powerful earthquakes begin beneath the sea.",
+      "stage": "happening-now",
+      "location": {
+        "label": "Japan",
+        "countryCode": "JP",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Phys.org",
+        "url": "https://phys.org/news/2026-12-kuroshio-small-robotic-boat-tracks.html"
+      },
+      "publishedAt": "2026-12-10T10:00:02.000Z",
+      "image": {
+        "url": "https://scx1.b-cdn.net/csz/news/800a/2026/riding-the-kuroshio-a.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Phys.org",
+        "creditUrl": "https://phys.org/news/2026-12-kuroshio-small-robotic-boat-tracks.html",
+        "alt": "Photo from the Phys.org story"
+      },
+      "score": 6
+    },
+    {
+      "id": "f95daaa7986e",
+      "slug": "nearly-4-million-syrians-return-home-in-two-years",
+      "category": "progress",
+      "headline": "Nearly 4 million Syrians return home in two years",
+      "summary": "Nearly 4 million Syrian refugees and internally displaced people have returned home in the two years since the country's political transition, UNHCR said. The agency called for sustained international support as humanitarian funding falls short.",
+      "stage": "milestone",
+      "location": {
+        "label": "Syria",
+        "countryCode": "SY",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "UN News",
+        "url": "https://news.un.org/feed/view/en/story/2026/12/1168961"
+      },
+      "publishedAt": "2026-12-08T12:00:00.000Z",
+      "image": {
+        "url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/08-12-2026-UNHCR-Syria.jpg/image560x340cropped.jpg",
+        "kind": "publisher",
+        "credit": "Photo: UN News",
+        "creditUrl": "https://news.un.org/feed/view/en/story/2026/12/1168961",
+        "alt": "Photo from the UN News story"
+      },
+      "score": 7
+    },
+    {
+      "id": "16c7097f903d",
+      "slug": "trial-finds-skipping-lymph-node-surgery-does-not-worsen-brea",
+      "category": "health",
+      "headline": "Trial finds skipping lymph node surgery does not worsen breast cancer outcomes",
+      "summary": "In the NEONOD2 trial, breast cancer patients with tiny spread in sentinel lymph nodes after neoadjuvant therapy who skipped axillary dissection had outcomes no worse than patients without nodal disease. The trial results were presented at the San Antonio Breast Cancer Symposium.",
+      "stage": "clinical-trial",
+      "location": {
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Medical Xpress",
+        "url": "https://medicalxpress.com/news/2026-12-axillary-safely-omitted-breast-cancer.html"
+      },
+      "publishedAt": "2026-12-10T13:10:02.000Z",
+      "image": {
+        "url": "https://scx1.b-cdn.net/csz/news/800a/2022/breast-cancer-3.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Medical Xpress",
+        "creditUrl": "https://medicalxpress.com/news/2026-12-axillary-safely-omitted-breast-cancer.html",
+        "alt": "Photo from the Medical Xpress story"
+      },
+      "score": 7
+    },
+    {
+      "id": "83b570064153",
+      "slug": "michael-jordan-donates-20-million-to-fund-for-former-nba-pla",
+      "category": "kindness",
+      "headline": "Michael Jordan donates $20 million to fund for former NBA players",
+      "summary": "Michael Jordan donated $20 million to the NBA Players Legacy Fund, which helps former players move into new careers. The fund, jointly supported by the NBA and the players' association, has existed for more than 40 years.",
+      "whyItMatters": "Support for former players who face medical or financial difficulties.",
+      "stage": "happening-now",
+      "location": {
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Good News Network",
+        "url": "https://www.goodnewsnetwork.org/michael-jordan-20-million-nba-players-legacy-fund/"
+      },
+      "publishedAt": "2026-12-10T14:07:09.000Z",
+      "image": {
+        "kind": "none",
+        "alt": ""
+      },
+      "score": 7
+    },
+    {
+      "id": "b30297113eb6",
+      "slug": "california-regulators-speed-up-grid-connections-for-ev-charg",
+      "category": "energy",
+      "headline": "California regulators speed up grid connections for EV charging hubs",
+      "summary": "California regulators made a new decision that will make it faster and cheaper to connect electric equipment, including EV-charging hubs and residential heat pumps. The decision aims to do this without overwhelming utility power grids.",
+      "stage": "milestone",
+      "location": {
+        "label": "California",
+        "countryCode": "US",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Canary Media",
+        "url": "https://www.canarymedia.com/articles/electrification/california-flexible-service-connections-ev-charging"
+      },
+      "publishedAt": "2026-12-09T08:30:00.000Z",
+      "image": {
+        "url": "https://img.canarymedia.com/content/uploads/CA-car-chargers.jpg?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=82&w=1200&s=8cb717b77c7be58be0fd1869486b30c3",
+        "kind": "publisher",
+        "credit": "Photo: Canary Media",
+        "creditUrl": "https://www.canarymedia.com/articles/electrification/california-flexible-service-connections-ev-charging",
+        "alt": "Photo from the Canary Media story"
+      },
+      "score": 7
+    },
+    {
+      "id": "630d335b53db",
+      "slug": "texas-neighbors-pave-road-so-mom-in-wheelchair-can-reach-bus",
+      "category": "community",
+      "headline": "Texas neighbors pave road so mom in wheelchair can reach bus stop",
+      "summary": "Neighbors paid $20,000 out of their own pockets to pave a local Texas road that potholes and cracks had made impassable. A woman who uses a power wheelchair can now meet her children at the school bus stop.",
+      "stage": "happening-now",
+      "location": {
+        "label": "Texas",
+        "countryCode": "US",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Good News Network",
+        "url": "https://www.goodnewsnetwork.org/neighbors-pave-road-wheelchair-mom/"
+      },
+      "publishedAt": "2026-12-07T18:32:32.000Z",
+      "image": {
+        "kind": "none",
+        "alt": ""
+      },
+      "score": 7
+    },
+    {
+      "id": "f20750b61642",
+      "slug": "new-method-removes-over-90-of-six-forever-chemicals-in-tests",
+      "category": "planet",
+      "headline": "New method removes over 90% of six forever chemicals in tests",
+      "summary": "Scientists developed a technology using hydrogen and palladium nanoparticles to break apart persistent forever chemicals. The system removed more than 90% of six tested PFAS compounds while chemically dismantling much of their durable structure.",
+      "stage": "early-research",
+      "location": {
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "ScienceDaily",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261207182504.htm"
+      },
+      "publishedAt": "2026-12-08T03:20:21.000Z",
+      "image": {
+        "url": "https://www.sciencedaily.com/images/1920/palladium-coated-membrane-breaks-down-pfas.webp",
+        "kind": "publisher",
+        "credit": "Photo: ScienceDaily",
+        "creditUrl": "https://www.sciencedaily.com/releases/2026/12/261207182504.htm",
+        "alt": "Photo from the ScienceDaily story"
+      },
+      "score": 6
+    },
+    {
+      "id": "6e3051d6050f",
+      "slug": "nasa-upgrades-weather-models-for-forecasts-weeks-and-months",
+      "category": "science",
+      "headline": "NASA upgrades weather models for forecasts weeks and months ahead",
+      "summary": "NASA's newly upgraded modeling system uses satellite observations and a cutting-edge atmosphere-ocean model. It helps bridge a gap in our weather knowledge.",
+      "stage": "happening-now",
+      "location": {
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "NASA",
+        "url": "https://science.nasa.gov/earth/nasa-upgrades-weather-models-for-weeks-months-ahead/"
+      },
+      "publishedAt": "2026-12-09T20:41:16.000Z",
+      "image": {
+        "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/esnt/Beyond%20the%20Weather%20Forecast_16x9%20(1).jpg?w=1920&h=1080&fit=clip",
+        "kind": "publisher",
+        "credit": "Photo: NASA",
+        "creditUrl": "https://science.nasa.gov/earth/nasa-upgrades-weather-models-for-weeks-months-ahead/",
+        "alt": "Photo from the NASA story"
+      },
+      "score": 6
+    },
+    {
+      "id": "9cbbbe84d15d",
+      "slug": "founder-of-stray-cat-nonprofit-named-2026-cnn-hero-of-the-ye",
+      "category": "kindness",
+      "headline": "Founder of stray cat nonprofit named 2026 CNN Hero of the Year",
+      "summary": "A San Bernardino resident started a nonprofit after being shocked by the number of feral cats in her new neighborhood. Cats of San Bernardino has helped, rehabbed and found homes for more than 2,000 cats.",
+      "stage": "milestone",
+      "location": {
+        "label": "San Bernardino, California",
+        "countryCode": "US",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Good News Network",
+        "url": "https://www.goodnewsnetwork.org/shes-helped-rehab-and-adopt-out-more-than-2000-stray-cats-now-shes-cnns-hero-of-the-year/"
+      },
+      "publishedAt": "2026-12-07T17:30:27.000Z",
+      "image": {
+        "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Jaina-credit-released-via-CNN-Pressroom.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Good News Network",
+        "creditUrl": "https://www.goodnewsnetwork.org/shes-helped-rehab-and-adopt-out-more-than-2000-stray-cats-now-shes-cnns-hero-of-the-year/",
+        "alt": "Photo from the Good News Network story"
+      },
+      "score": 7
+    },
+    {
+      "id": "37c1f1b9c023",
+      "slug": "maine-town-s-limits-on-absentee-rentals-show-early-success",
+      "category": "community",
+      "headline": "Maine town's limits on absentee rentals show early success",
+      "summary": "A tourist town in Maine limited absentee vacation rentals to protect the character of its year-round community. Out-of-town property owners have fallen in number, and the town has gained over three dozen new permanent residents.",
+      "stage": "happening-now",
+      "location": {
+        "label": "Maine",
+        "countryCode": "US",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Good News Network",
+        "url": "https://www.goodnewsnetwork.org/tourist-towns-plan-to-limit-absentee-rental-owners-works-to-preserve-both-local-charm-and-livelihoods/"
+      },
+      "publishedAt": "2026-12-07T16:30:22.000Z",
+      "image": {
+        "kind": "none",
+        "alt": ""
+      },
+      "score": 7
+    },
+    {
+      "id": "9028a19acb56",
+      "slug": "supreme-court-upholds-wage-and-safety-protections-for-detain",
+      "category": "progress",
+      "headline": "Supreme Court upholds wage and safety protections for detainees",
+      "summary": "The US Supreme Court rejected GEO Group's appeals and affirmed wage and safety protections for detainees. The decisions support states' rights to apply minimum wage standards to people in civil confinement and to check their health and safety.",
+      "stage": "milestone",
+      "location": {
+        "label": "United States",
+        "countryCode": "US",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "KQED",
+        "url": "https://ww2.kqed.org/news/2026/12/09/us-supreme-court-rejects-geo-groups-appeals-affirms-wage-and-safety-protections-for-detainees/"
+      },
+      "publishedAt": "2026-12-09T19:32:28.000Z",
+      "image": {
+        "url": "https://cdn.kqed.org/wp-content/uploads/sites/10/2026/12/DetentionWagesGetty-28847988.jpg",
+        "kind": "publisher",
+        "credit": "Photo: KQED",
+        "creditUrl": "https://ww2.kqed.org/news/2026/12/09/us-supreme-court-rejects-geo-groups-appeals-affirms-wage-and-safety-protections-for-detainees/",
+        "alt": "Photo from the KQED story"
+      },
+      "score": 6
+    },
+    {
+      "id": "5d79da32b6e1",
+      "slug": "feijoa-powder-lowers-blood-pressure-in-six-month-trial",
+      "category": "health",
+      "headline": "Feijoa powder lowers blood pressure in six-month trial",
+      "summary": "A six-month clinical trial found that participants who consumed feijoa powder had greater reductions in systolic blood pressure. Researchers found no meaningful improvements in weight loss or blood sugar control.",
+      "stage": "clinical-trial",
+      "location": {
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "ScienceDaily",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261201200729.htm"
+      },
+      "publishedAt": "2026-12-07T21:42:49.000Z",
+      "image": {
+        "url": "https://www.sciencedaily.com/images/1920/feijoa-fruit.webp",
+        "kind": "publisher",
+        "credit": "Photo: ScienceDaily",
+        "creditUrl": "https://www.sciencedaily.com/releases/2026/12/261201200729.htm",
+        "alt": "Photo from the ScienceDaily story"
+      },
+      "score": 6
+    },
+    {
+      "id": "86a215ea3612",
+      "slug": "chester-zoo-hatches-chick-of-critically-endangered-songbird",
+      "category": "planet",
+      "headline": "Chester Zoo hatches chick of critically endangered songbird",
+      "summary": "A decade ago, just 50 of this critically endangered songbird remained in the wild. Chester Zoo, over 7,000 miles from the bird's native habitat, has run a breeding program that has proved invaluable to the species.",
+      "stage": "milestone",
+      "location": {
+        "label": "Chester, United Kingdom",
+        "countryCode": "GB",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Good Good Good",
+        "url": "https://www.goodgoodgood.co/articles/endangered-species-bali-myna"
+      },
+      "publishedAt": "2026-12-07T20:05:00.000Z",
+      "image": {
+        "url": "https://cdn.prod.website-files.com/6ac7f2e22eaacd2873850a17/6b1710dad7ab8a191623173e_6b1710d80ba135a44e8c1471_endangered-species-bali-myna-featured.webp",
+        "kind": "publisher",
+        "credit": "Photo: Good Good Good",
+        "creditUrl": "https://www.goodgoodgood.co/articles/endangered-species-bali-myna",
+        "alt": "Photo from the Good Good Good story"
+      },
+      "score": 6
+    },
+    {
+      "id": "7772f62ad96d",
+      "slug": "nasa-s-roman-space-telescope-releases-its-first-images",
+      "category": "science",
+      "headline": "NASA's Roman Space Telescope releases its first images",
+      "summary": "The Nancy Grace Roman Space Telescope's wide eye captures vast expanses in high detail at unprecedented speed. Its work probes for dark energy, exoplanets and more.",
+      "stage": "milestone",
+      "location": {
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Science News",
+        "url": "https://www.sciencenews.org/article/first-images-nasa-roman-space-telescope"
+      },
+      "publishedAt": "2026-12-07T21:33:37.000Z",
+      "image": {
+        "url": "https://media.sciencenews.org/wp-content/uploads/sites/2/2026/12/120726_NO_NancyRoman_main-cropped.jpg?w=800",
+        "kind": "publisher",
+        "credit": "Photo: Science News",
+        "creditUrl": "https://www.sciencenews.org/article/first-images-nasa-roman-space-telescope",
+        "alt": "Photo from the Science News story"
+      },
+      "score": 6
+    },
+    {
+      "id": "03190e72682a",
+      "slug": "san-jose-approves-renewable-energy-and-water-rules-for-data",
+      "category": "energy",
+      "headline": "San José approves renewable energy and water rules for data centers",
+      "summary": "San José approved new standards for data centers, which will need to use renewable energy. They must also use recycled water or low-water systems.",
+      "stage": "approved",
+      "location": {
+        "label": "San José, California",
+        "countryCode": "US",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "KQED",
+        "url": "https://ww2.kqed.org/news/2026/12/09/san-jose-approves-data-center-standards-bucking-moratorium-trend/"
+      },
+      "publishedAt": "2026-12-09T17:43:25.000Z",
+      "image": {
+        "url": "https://cdn.kqed.org/wp-content/uploads/sites/10/2026/12/261002-DATACENTERFILE-JG-05_qed-4d760d9e.jpg",
+        "kind": "publisher",
+        "credit": "Photo: KQED",
+        "creditUrl": "https://ww2.kqed.org/news/2026/12/09/san-jose-approves-data-center-standards-bucking-moratorium-trend/",
+        "alt": "Photo from the KQED story"
+      },
+      "score": 6
+    }
+  ],
+  "affirmation": "Deaths from unsafe water have nearly halved since 2000, and humpbacks are back off Brazil. Progress is real.",
+  "counts": {
+    "health": 8,
+    "science": 5,
+    "planet": 6,
+    "energy": 2,
+    "progress": 6,
+    "community": 2,
+    "wellbeing": 0,
+    "kindness": 2
+  }
+}

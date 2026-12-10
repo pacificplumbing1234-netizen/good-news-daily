@@ -102,6 +102,14 @@ export function stripHtml(html: string): string {
     .trim();
 }
 
+/** WordPress feeds append "The post X appeared first on Y." and a "[...]" marker. */
+function stripBoilerplate(s: string): string {
+  return s
+    .replace(/\s*The post .{0,300}? appeared first on .{0,80}?\.?\s*$/i, "")
+    .replace(/\s*\[(?:\u2026|\.\.\.)\]\s*$/, "...")
+    .trim();
+}
+
 function truncate(s: string, max: number): string {
   if (s.length <= max) return s;
   const cut = s.slice(0, max);
@@ -192,7 +200,7 @@ export async function parseFeed(xml: string, source: Source): Promise<RawItem[]>
     // fall back to the start of the feed's content only when there is none.
     const descSource =
       item.contentSnippet || item.summary || item.content || item.contentEncoded || "";
-    const description = truncate(stripHtml(descSource), 600);
+    const description = truncate(stripBoilerplate(stripHtml(descSource)), 600);
 
     const dateRaw = item.isoDate ?? item.pubDate;
     const date = dateRaw ? new Date(dateRaw) : null;
