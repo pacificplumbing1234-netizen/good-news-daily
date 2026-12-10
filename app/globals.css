@@ -1,0 +1,1093 @@
+@import "tailwindcss";
+
+/* ------------------------------------------------------------------ tokens */
+
+@theme {
+  /* Warm near-black and cream: editorial, calm, easy on the eyes at night. */
+  --color-ink: #14110e;
+  --color-ink-2: #1d1915;
+  --color-ink-3: #2a241d;
+  --color-paper: #f6efe4;
+  --color-paper-dim: #cdc4b5;
+  --color-paper-faint: #958c7f; /* 5.2:1 on ink, the lowest contrast used for text */
+  --color-line: rgb(246 239 228 / 0.12);
+
+  /* Category accents (lib/categories.ts mirrors these). */
+  --color-health: #ff8f78;
+  --color-science: #b9a2ff;
+  --color-planet: #7fd88f;
+  --color-energy: #ffc64d;
+  --color-progress: #82b8ff;
+  --color-community: #ffa257;
+  --color-wellbeing: #62d6c6;
+  --color-kindness: #ff9ec4;
+
+  --font-serif: var(--font-newsreader), ui-serif, "New York", Georgia, serif;
+  --font-sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+
+  /* Motion: strong ease-out for anything entering, the iOS sheet curve for the drawer. */
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
+  --ease-drawer: cubic-bezier(0.32, 0.72, 0, 1);
+}
+
+/* ------------------------------------------------------------- base layer */
+
+html {
+  -webkit-tap-highlight-color: transparent; /* every tappable thing has its own :active state */
+  -webkit-text-size-adjust: 100%;
+  overscroll-behavior: none; /* the feed owns vertical scrolling; no pull-to-refresh */
+  color-scheme: dark;
+  background: var(--color-ink);
+}
+
+body {
+  background: var(--color-ink);
+  color: var(--color-paper);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+button,
+a,
+[role="button"] {
+  touch-action: manipulation; /* no double-tap-zoom wait on controls */
+}
+
+button,
+[role="button"] {
+  -webkit-user-select: none;
+  user-select: none; /* long-press should not select a button label */
+  -webkit-touch-callout: none;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-paper);
+  outline-offset: 2px;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+/* -------------------------------------------------------------------- feed */
+
+.shell {
+  position: relative;
+  height: 100dvh; /* tracks the visible area as browser chrome shows and hides */
+  max-width: 30rem;
+  margin-inline: auto;
+  background: var(--color-ink);
+  overflow: hidden;
+}
+
+@media (min-width: 40rem) {
+  body:has(.shell) {
+    background: #0c0a08;
+  }
+  .shell {
+    box-shadow:
+      0 0 0 1px var(--color-line),
+      0 2rem 6rem rgb(0 0 0 / 0.5);
+  }
+}
+
+.feed {
+  height: 100%;
+  overflow-y: auto;
+  scroll-snap-type: y mandatory;
+  overscroll-behavior-y: contain;
+  scrollbar-width: none;
+}
+
+.feed::-webkit-scrollbar {
+  display: none;
+}
+
+.snap {
+  position: relative;
+  height: 100%;
+  scroll-snap-align: start;
+  scroll-snap-stop: always; /* one card per swipe, never skipping */
+}
+
+/* -------------------------------------------------------------------- card */
+
+.card {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background: var(--color-ink);
+}
+
+/* The whole card opens the story. It sits under the content, which lets taps through. */
+.card-hit {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  width: 100%;
+  cursor: pointer;
+  background: transparent;
+  border: 0;
+}
+
+.card-hit:focus-visible {
+  outline-offset: -4px;
+}
+
+.card-media {
+  position: relative;
+  flex: 0 0 55%;
+  background: var(--color-ink-2);
+  pointer-events: none;
+}
+
+.card-media img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Top scrim keeps the chip row readable over bright skies. */
+.card-media::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 8rem;
+  z-index: 1;
+  background: linear-gradient(to bottom, rgb(20 17 14 / 0.6), rgb(20 17 14 / 0.25) 55%, transparent);
+}
+
+/* Bottom scrim melts the photo into the text area (eased stops, no visible band). */
+.card-media::after {
+  content: "";
+  position: absolute;
+  inset: auto 0 0 0;
+  height: 52%;
+  z-index: 1;
+  background: linear-gradient(
+    to top,
+    var(--color-ink) 0%,
+    rgb(20 17 14 / 0.92) 14%,
+    rgb(20 17 14 / 0.7) 32%,
+    rgb(20 17 14 / 0.36) 58%,
+    rgb(20 17 14 / 0.1) 82%,
+    transparent 100%
+  );
+}
+
+/* No photo: a designed panel in the category color. */
+.card-fallback {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  background:
+    radial-gradient(90% 70% at 22% 18%, color-mix(in oklab, var(--accent) 62%, transparent), transparent 70%),
+    radial-gradient(80% 80% at 88% 78%, color-mix(in oklab, var(--accent) 22%, transparent), transparent 72%),
+    linear-gradient(160deg, var(--deep), var(--color-ink-2) 78%);
+}
+
+.card-fallback svg {
+  width: 38%;
+  height: auto;
+  color: var(--color-paper);
+  opacity: 0.2;
+  stroke-width: 1;
+}
+
+.card-top {
+  position: absolute;
+  z-index: 3;
+  top: calc(env(safe-area-inset-top, 0px) + 0.875rem);
+  left: 1rem;
+  right: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  pointer-events: none;
+}
+
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.375rem;
+  height: 1.75rem;
+  padding: 0 0.7rem 0 0.55rem;
+  border-radius: 999px;
+  background: var(--accent);
+  color: var(--color-ink);
+  font-size: 0.8125rem;
+  font-weight: 650;
+  letter-spacing: 0.01em;
+  white-space: nowrap;
+}
+
+.chip svg {
+  width: 0.95rem;
+  height: 0.95rem;
+  stroke-width: 2.4;
+}
+
+/* Translucent material: dark enough that cream text holds AA over a white photo. */
+.glass {
+  background: rgb(20 17 14 / 0.72);
+  -webkit-backdrop-filter: blur(14px) saturate(150%);
+  backdrop-filter: blur(14px) saturate(150%);
+  border: 1px solid rgb(246 239 228 / 0.14);
+}
+
+.count {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  height: 1.75rem;
+  padding: 0 0.7rem;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.02em;
+  color: var(--color-paper);
+  white-space: nowrap;
+}
+
+.count span + span {
+  color: var(--color-paper-dim);
+}
+
+.card-body {
+  position: relative;
+  z-index: 2;
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  margin-top: -2.25rem; /* the headline starts inside the scrim, tying text to photo */
+  padding: 0 1.25rem calc(0.875rem + env(safe-area-inset-bottom, 0px));
+  pointer-events: none;
+}
+
+.card-headline {
+  font-family: var(--font-serif);
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-size: clamp(1.625rem, 7.2vw, 1.9375rem); /* 26 to 31px */
+  line-height: 1.1; /* tight leading for large text */
+  letter-spacing: -0.015em; /* large type wants negative tracking */
+  text-wrap: balance;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 4;
+  overflow: hidden;
+  padding-bottom: 0.08em; /* descenders survive the clamp */
+}
+
+.card-sub {
+  margin-top: 0.75rem;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.55rem;
+  min-height: 0;
+}
+
+.stage {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  height: 1.5rem;
+  padding: 0 0.6rem 0 0.5rem;
+  border-radius: 999px;
+  border: 1px solid rgb(246 239 228 / 0.2);
+  font-size: 0.75rem;
+  letter-spacing: 0.02em;
+  color: var(--color-paper-dim);
+  white-space: nowrap;
+}
+
+.stage::before {
+  content: "";
+  width: 0.375rem;
+  height: 0.375rem;
+  border-radius: 999px;
+  background: var(--accent);
+}
+
+.card-why {
+  font-size: 0.9375rem;
+  line-height: 1.4;
+  color: var(--color-paper-dim);
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  overflow: hidden;
+}
+
+.card-foot {
+  margin-top: auto;
+  padding-top: 0.75rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  font-size: 0.8125rem;
+  color: var(--color-paper-faint);
+}
+
+.card-foot > :first-child {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.pin {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  min-width: 0;
+  max-width: 58%;
+  color: var(--color-paper-dim);
+}
+
+.pin svg {
+  flex: none;
+  width: 0.9rem;
+  height: 0.9rem;
+  color: var(--accent);
+}
+
+.pin span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* First card only: a quiet nudge that fades in once the card has settled. */
+.card-hint {
+  margin-top: 0.7rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.35rem;
+  font-size: 0.75rem;
+  letter-spacing: 0.02em;
+  color: var(--color-paper-faint);
+  opacity: 1;
+  transition: opacity 400ms ease;
+
+  @starting-style {
+    opacity: 0;
+  }
+}
+
+.card-hint svg {
+  width: 0.875rem;
+  height: 0.875rem;
+}
+
+/* Round icon button floating on the photo (share). */
+.icon-btn {
+  display: grid;
+  place-items: center;
+  width: 2.75rem; /* 44px touch target */
+  height: 2.75rem;
+  border-radius: 999px;
+  color: var(--color-paper);
+  cursor: pointer;
+  transition: transform 140ms var(--ease-out);
+}
+
+.icon-btn:active {
+  transform: scale(0.94);
+}
+
+.icon-btn svg {
+  width: 1.15rem;
+  height: 1.15rem;
+}
+
+.card-share {
+  position: absolute;
+  z-index: 3;
+  right: 1rem;
+  top: calc(55% - 5.5rem);
+}
+
+/* Same-day return: offer to jump to the first unread story. */
+.resume {
+  position: absolute;
+  z-index: 5;
+  left: 50%;
+  top: calc(env(safe-area-inset-top, 0px) + 3.5rem);
+  translate: -50% 0;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  height: 2.25rem;
+  padding: 0 0.9rem;
+  border-radius: 999px;
+  font-size: 0.8125rem;
+  font-weight: 550;
+  color: var(--color-paper);
+  cursor: pointer;
+  white-space: nowrap;
+  opacity: 1;
+  transform: translateY(0);
+  transition:
+    opacity 220ms var(--ease-out),
+    transform 220ms var(--ease-out);
+
+  @starting-style {
+    opacity: 0;
+    transform: translateY(-0.5rem);
+  }
+}
+
+.resume:active {
+  transform: scale(0.97);
+}
+
+.resume[data-leaving] {
+  opacity: 0;
+  transform: translateY(-0.5rem);
+  pointer-events: none;
+  transition-duration: 160ms;
+}
+
+.resume svg {
+  width: 0.9rem;
+  height: 0.9rem;
+}
+
+/* ------------------------------------------------------------------ drawer */
+
+.drawer-backdrop {
+  --backdrop-opacity: 0.62;
+  position: fixed;
+  inset: 0;
+  min-height: 100dvh;
+  z-index: 40;
+  background: #000;
+  opacity: calc(var(--backdrop-opacity) * (1 - var(--drawer-swipe-progress, 0)));
+  transition: opacity 450ms var(--ease-drawer);
+}
+
+/* iOS 26+: make sure the backdrop covers the whole visible viewport. */
+@supports (-webkit-touch-callout: none) {
+  .drawer-backdrop {
+    position: absolute;
+  }
+}
+
+.drawer-backdrop[data-starting-style],
+.drawer-backdrop[data-ending-style] {
+  opacity: 0;
+}
+
+.drawer-backdrop[data-swiping] {
+  transition-duration: 0ms; /* 1:1 with the finger while dragging */
+}
+
+.drawer-backdrop[data-ending-style] {
+  transition-duration: calc(var(--drawer-swipe-strength, 1) * 300ms);
+}
+
+.drawer-viewport {
+  position: fixed;
+  inset: 0;
+  z-index: 41;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+}
+
+.drawer-popup {
+  --bleed: 3rem; /* extra height below the fold so an upward over-drag never shows a gap */
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 30rem;
+  max-height: calc(88dvh + var(--bleed));
+  margin-bottom: calc(-1 * var(--bleed));
+  padding: 0.625rem 1.25rem calc(1.25rem + env(safe-area-inset-bottom, 0px) + var(--bleed));
+  border-radius: 1.5rem 1.5rem 0 0;
+  background: var(--color-ink-2);
+  color: var(--color-paper);
+  border-top: 1px solid rgb(246 239 228 / 0.14); /* bright top edge: light catching the sheet */
+  box-shadow: 0 -1.5rem 4rem rgb(0 0 0 / 0.45);
+  outline: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  will-change: transform;
+  transform: translateY(var(--drawer-swipe-movement-y, 0px));
+  transition: transform 450ms var(--ease-drawer);
+}
+
+.drawer-popup[data-starting-style],
+.drawer-popup[data-ending-style] {
+  transform: translateY(calc(100% - var(--bleed) + 2px));
+}
+
+.drawer-popup[data-swiping] {
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+/* A hard flick closes faster than a slow drag. */
+.drawer-popup[data-ending-style] {
+  transition-duration: calc(var(--drawer-swipe-strength, 1) * 300ms);
+}
+
+.drawer-handle {
+  width: 2.5rem;
+  height: 0.3rem;
+  margin: 0 auto 1rem;
+  border-radius: 999px;
+  background: rgb(246 239 228 / 0.28);
+}
+
+.drawer-title {
+  font-family: var(--font-serif);
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-size: 1.625rem;
+  line-height: 1.12;
+  letter-spacing: -0.012em;
+  text-wrap: balance;
+}
+
+.drawer-summary {
+  margin-top: 0.875rem;
+  font-size: 1.0625rem; /* 17px body, comfortable leading */
+  line-height: 1.5;
+  color: var(--color-paper);
+}
+
+.drawer-why {
+  margin-top: 1rem;
+  padding: 0.75rem 0.875rem;
+  border-radius: 0.875rem;
+  background: color-mix(in oklab, var(--accent) 11%, var(--color-ink-2));
+  border: 1px solid color-mix(in oklab, var(--accent) 26%, transparent);
+}
+
+.drawer-why h3 {
+  font-size: 0.6875rem;
+  font-weight: 650;
+  letter-spacing: 0.08em; /* small caps-style label wants positive tracking */
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+.drawer-why p {
+  margin-top: 0.25rem;
+  font-size: 0.9375rem;
+  line-height: 1.45;
+}
+
+.facts {
+  margin-top: 1.125rem;
+  display: grid;
+  grid-template-columns: auto 1fr;
+  column-gap: 1rem;
+  row-gap: 0.55rem;
+  font-size: 0.875rem;
+  line-height: 1.4;
+}
+
+.facts dt {
+  color: var(--color-paper-faint);
+}
+
+.facts dd {
+  color: var(--color-paper-dim);
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.facts a {
+  text-decoration: underline;
+  text-decoration-color: rgb(246 239 228 / 0.35);
+  text-underline-offset: 0.18em;
+}
+
+.drawer-actions {
+  margin-top: 1.375rem;
+  display: flex;
+  gap: 0.625rem;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  min-height: 3.25rem;
+  padding: 0 1.25rem;
+  border-radius: 999px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition:
+    transform 140ms var(--ease-out),
+    background-color 160ms ease;
+}
+
+.btn:active {
+  transform: scale(0.97);
+}
+
+.btn svg {
+  width: 1.1rem;
+  height: 1.1rem;
+  flex: none;
+}
+
+.btn-primary {
+  flex: 1;
+  min-width: 0;
+  background: var(--color-paper);
+  color: var(--color-ink);
+}
+
+.btn-primary span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.btn-quiet {
+  background: rgb(246 239 228 / 0.1);
+  color: var(--color-paper);
+  border: 1px solid rgb(246 239 228 / 0.14);
+}
+
+.btn-square {
+  width: 3.25rem;
+  padding: 0;
+  flex: none;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .btn-primary:hover {
+    background: #fff;
+  }
+  .btn-quiet:hover {
+    background: rgb(246 239 228 / 0.16);
+  }
+  .text-link:hover {
+    color: var(--color-paper);
+  }
+}
+
+/* -------------------------------------------------------------- end screen */
+
+.end {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: calc(env(safe-area-inset-top, 0px) + 2rem) 1.5rem calc(env(safe-area-inset-bottom, 0px) + 1.5rem);
+  text-align: center;
+  overflow: hidden;
+  background: var(--color-ink);
+}
+
+/* Soft dawn glow behind the message. Fades in once, then holds still. */
+.end-glow {
+  position: absolute;
+  inset: -10% -30% auto -30%;
+  height: 70%;
+  background:
+    radial-gradient(50% 55% at 50% 42%, rgb(255 198 77 / 0.2), transparent 70%),
+    radial-gradient(38% 42% at 32% 50%, rgb(255 143 120 / 0.14), transparent 72%),
+    radial-gradient(38% 42% at 70% 52%, rgb(98 214 198 / 0.1), transparent 72%);
+  opacity: 0;
+  transition: opacity 1200ms ease;
+  pointer-events: none;
+}
+
+.end[data-active] .end-glow {
+  opacity: 1;
+}
+
+.end-inner {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: 24rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Content rises in with a short stagger the first time the screen is reached. */
+.end-inner > * {
+  opacity: 0;
+  transform: translateY(0.625rem);
+  transition:
+    opacity 500ms var(--ease-out),
+    transform 500ms var(--ease-out);
+  transition-delay: calc(var(--i, 0) * 70ms);
+}
+
+.end[data-active] .end-inner > * {
+  opacity: 1;
+  transform: none;
+}
+
+.end-title {
+  font-family: var(--font-serif);
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-size: clamp(2.25rem, 10vw, 2.75rem);
+  line-height: 1.04;
+  letter-spacing: -0.022em;
+  text-wrap: balance;
+}
+
+.end-count {
+  margin-top: 0.875rem;
+  font-size: 1.0625rem;
+  line-height: 1.4;
+  color: var(--color-paper-dim);
+}
+
+.end-count strong {
+  color: var(--color-paper);
+  font-weight: 650;
+  font-variant-numeric: tabular-nums;
+}
+
+.end-affirm {
+  margin-top: 1.75rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--color-line);
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 1.3125rem;
+  line-height: 1.32;
+  letter-spacing: -0.005em;
+  text-wrap: balance;
+}
+
+.end-tally {
+  margin-top: 1.5rem;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.4rem 0.9rem;
+  font-size: 0.8125rem;
+  color: var(--color-paper-dim);
+}
+
+.end-tally li {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  white-space: nowrap;
+}
+
+.end-tally i {
+  width: 0.5rem;
+  height: 0.5rem;
+  border-radius: 999px;
+  background: var(--accent);
+}
+
+.end-actions {
+  margin-top: 2rem;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.875rem;
+}
+
+.end-actions .btn-primary {
+  flex: none;
+  width: 100%;
+}
+
+.end-next {
+  font-size: 0.875rem;
+  color: var(--color-paper-dim);
+}
+
+.end-small {
+  font-size: 0.75rem;
+  color: var(--color-paper-faint);
+}
+
+.end-tip {
+  margin-top: 1.25rem;
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.7rem 0.75rem 0.7rem 0.9rem;
+  border-radius: 0.875rem;
+  font-size: 0.8125rem;
+  line-height: 1.35;
+  text-align: left;
+  color: var(--color-paper-dim);
+  background: rgb(246 239 228 / 0.06);
+  border: 1px solid var(--color-line);
+}
+
+.end-tip button {
+  flex: none;
+  width: 2rem;
+  height: 2rem;
+  display: grid;
+  place-items: center;
+  border-radius: 999px;
+  color: var(--color-paper-faint);
+  cursor: pointer;
+}
+
+.end-tip svg {
+  width: 1rem;
+  height: 1rem;
+  flex: none;
+}
+
+.end-links {
+  margin-top: 1.5rem;
+  display: flex;
+  gap: 1.25rem;
+  font-size: 0.8125rem;
+}
+
+.text-link {
+  color: var(--color-paper-faint);
+  text-decoration: underline;
+  text-decoration-color: rgb(246 239 228 / 0.25);
+  text-underline-offset: 0.2em;
+  transition: color 160ms ease;
+}
+
+/* The celebration: a few motes of category color drifting up, once. */
+.motes {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.motes i {
+  position: absolute;
+  bottom: 18%;
+  left: var(--x);
+  width: var(--s);
+  height: var(--s);
+  border-radius: 999px;
+  background: var(--c);
+  opacity: 0;
+}
+
+.end[data-active] .motes i {
+  animation: mote var(--d) var(--ease-out) var(--delay) 1 both;
+}
+
+@keyframes mote {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, 0, 0) scale(0.6);
+  }
+  18% {
+    opacity: 0.9;
+  }
+  100% {
+    opacity: 0;
+    transform: translate3d(var(--dx), -58vh, 0) scale(1);
+  }
+}
+
+/* ------------------------------------------------------------- about / empty */
+
+.page {
+  max-width: 40rem;
+  margin-inline: auto;
+  padding: calc(env(safe-area-inset-top, 0px) + 1.5rem) 1.375rem calc(env(safe-area-inset-bottom, 0px) + 4rem);
+}
+
+.page h1 {
+  font-family: var(--font-serif);
+  font-weight: 500;
+  font-size: clamp(2.25rem, 9vw, 3rem);
+  line-height: 1.04;
+  letter-spacing: -0.022em;
+  text-wrap: balance;
+}
+
+.page h2 {
+  margin-top: 2.75rem;
+  font-family: var(--font-serif);
+  font-weight: 500;
+  font-size: 1.5rem;
+  line-height: 1.15;
+  letter-spacing: -0.012em;
+}
+
+.page p,
+.page li {
+  font-size: 1.0625rem;
+  line-height: 1.6;
+  color: var(--color-paper-dim);
+}
+
+.page p {
+  margin-top: 0.875rem;
+}
+
+.page .lede {
+  margin-top: 1.25rem;
+  font-size: 1.1875rem;
+  line-height: 1.5;
+  color: var(--color-paper);
+}
+
+.page ol,
+.page ul {
+  margin-top: 0.875rem;
+  display: grid;
+  gap: 0.75rem;
+}
+
+.page ol {
+  counter-reset: bar;
+}
+
+.page ol > li {
+  counter-increment: bar;
+  position: relative;
+  padding-left: 2.25rem;
+}
+
+.page ol > li::before {
+  content: counter(bar);
+  position: absolute;
+  left: 0;
+  top: 0.2rem;
+  width: 1.5rem;
+  height: 1.5rem;
+  display: grid;
+  place-items: center;
+  border-radius: 999px;
+  border: 1px solid rgb(246 239 228 / 0.22);
+  font-size: 0.75rem;
+  font-variant-numeric: tabular-nums;
+  color: var(--color-paper-dim);
+}
+
+.page strong {
+  color: var(--color-paper);
+  font-weight: 600;
+}
+
+.page a {
+  color: var(--color-paper);
+  text-decoration: underline;
+  text-decoration-color: rgb(246 239 228 / 0.35);
+  text-underline-offset: 0.2em;
+}
+
+.back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  min-height: 2.75rem;
+  margin-bottom: 1.25rem;
+  font-size: 0.9375rem;
+  color: var(--color-paper-dim);
+  text-decoration: none !important;
+}
+
+.back-link svg {
+  width: 1rem;
+  height: 1rem;
+}
+
+.source-list {
+  margin-top: 1rem;
+  display: grid;
+  gap: 0;
+  border-top: 1px solid var(--color-line);
+}
+
+.source-list li {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.7rem 0;
+  border-bottom: 1px solid var(--color-line);
+  font-size: 1rem;
+}
+
+.source-list small {
+  font-size: 0.8125rem;
+  color: var(--color-paper-faint);
+  text-align: right;
+}
+
+/* ------------------------------------------------- accessibility preferences */
+
+@media (prefers-reduced-motion: reduce) {
+  /* Gentler, not absent: keep fades, drop travel. */
+  .drawer-popup {
+    transform: none !important;
+    transition: opacity 200ms ease;
+  }
+  .drawer-popup[data-starting-style],
+  .drawer-popup[data-ending-style] {
+    opacity: 0;
+  }
+  .end-inner > * {
+    transform: none;
+    transition: opacity 300ms ease;
+    transition-delay: 0ms;
+  }
+  .end[data-active] .motes i {
+    animation: none;
+  }
+  .resume,
+  .resume[data-leaving] {
+    transform: none;
+  }
+  .icon-btn:active,
+  .btn:active,
+  .resume:active {
+    transform: none;
+  }
+}
+
+@media (prefers-reduced-transparency: reduce) {
+  .glass {
+    background: var(--color-ink-2);
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+  }
+}
+
+@media (prefers-contrast: more) {
+  :root {
+    --color-paper-dim: #e6ded0;
+    --color-paper-faint: #c2b9aa;
+    --color-line: rgb(246 239 228 / 0.4);
+  }
+  .glass {
+    background: var(--color-ink);
+    border-color: rgb(246 239 228 / 0.6);
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+  }
+}

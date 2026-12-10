@@ -1,0 +1,133 @@
+"use client";
+
+import { Drawer } from "@base-ui/react/drawer";
+import { ArrowUpRight } from "lucide-react";
+import { STAGE_HINTS, STAGE_LABELS } from "@/lib/categories";
+import { formatPublished } from "@/lib/format";
+import { storyPath } from "@/lib/share";
+import type { Story } from "@/lib/types";
+import { CategoryChip, categoryVars } from "./CategoryChip";
+import { ShareButton } from "./ShareButton";
+
+/**
+ * Bottom sheet with the two-sentence summary and the link out. One instance
+ * serves the whole feed; `story` stays set while the sheet animates closed.
+ */
+export function StoryDrawer({
+  story,
+  shareDate,
+  open,
+  onOpenChange,
+}: {
+  story: Story | null;
+  shareDate: string;
+  open: boolean;
+  onOpenChange: (open: boolean) => void;
+}) {
+  return (
+    <Drawer.Root open={open} onOpenChange={onOpenChange}>
+      <Drawer.Portal>
+        <Drawer.Backdrop className="drawer-backdrop" />
+        <Drawer.Viewport className="drawer-viewport">
+          <Drawer.Popup
+            className="drawer-popup"
+            style={story ? categoryVars(story.category) : undefined}
+            // Start at the top of the sheet, not on the first link.
+            initialFocus={false}
+          >
+            <div className="drawer-handle" aria-hidden="true" />
+            {story && (
+              <Drawer.Content>
+                <CategoryChip category={story.category} />
+
+                <Drawer.Title className="drawer-title mt-3.5">{story.headline}</Drawer.Title>
+                <Drawer.Description className="drawer-summary">{story.summary}</Drawer.Description>
+
+                {story.whyItMatters && (
+                  <div className="drawer-why">
+                    <h3>Why it matters</h3>
+                    <p>{story.whyItMatters}</p>
+                  </div>
+                )}
+
+                <dl className="facts">
+                  {story.stage && (
+                    <>
+                      <dt>Stage</dt>
+                      <dd>
+                        <strong className="font-semibold text-paper">{STAGE_LABELS[story.stage]}.</strong>{" "}
+                        {STAGE_HINTS[story.stage]}
+                      </dd>
+                    </>
+                  )}
+                  {(story.location.isGlobal || story.location.label) && (
+                    <>
+                      <dt>Where</dt>
+                      <dd>{story.location.isGlobal ? "Global" : story.location.label}</dd>
+                    </>
+                  )}
+                  <dt>Published</dt>
+                  <dd>{formatPublished(story.publishedAt)}</dd>
+                  <dt>Source</dt>
+                  <dd>
+                    <a href={story.source.url} target="_blank" rel="noopener noreferrer">
+                      {story.source.name}
+                    </a>
+                  </dd>
+                  {story.image.kind === "publisher" && story.image.credit && (
+                    <>
+                      <dt>Photo</dt>
+                      <dd>{story.image.credit.replace(/^Photo:\s*/, "")}</dd>
+                    </>
+                  )}
+                  {story.image.kind === "pexels" && story.image.credit && (
+                    <>
+                      <dt>Photo</dt>
+                      <dd>
+                        {/* Pexels asks for a link to the photographer and to Pexels. */}
+                        <a
+                          href={story.image.photographerUrl ?? story.image.creditUrl}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                        >
+                          {story.image.credit.replace(/^Photo by\s*/, "").replace(/\s+on Pexels$/, "")}
+                        </a>{" "}
+                        on{" "}
+                        <a
+                          href={story.image.creditUrl ?? "https://www.pexels.com"}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                        >
+                          Pexels
+                        </a>{" "}
+                        (stock photo, not from the story)
+                      </dd>
+                    </>
+                  )}
+                </dl>
+
+                <div className="drawer-actions">
+                  <a
+                    className="btn btn-primary"
+                    href={story.source.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <span>Read the full story at {story.source.name}</span>
+                    <ArrowUpRight aria-hidden="true" />
+                  </a>
+                  <ShareButton
+                    className="btn btn-quiet btn-square"
+                    label="Share this story"
+                    title={story.headline}
+                    path={storyPath(shareDate, story.slug)}
+                  />
+                </div>
+              </Drawer.Content>
+            )}
+          </Drawer.Popup>
+        </Drawer.Viewport>
+      </Drawer.Portal>
+    </Drawer.Root>
+  );
+}

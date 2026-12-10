@@ -1,0 +1,242 @@
+"use client";
+
+import { ArrowDown } from "lucide-react";
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { formatEditionDate } from "@/lib/format";
+import { getFlag, loadProgress, saveProgress, setFlag, type Progress } from "@/lib/progress";
+import { APP_NAME } from "@/lib/share";
+import type { Edition, Story } from "@/lib/types";
+import { EndScreen } from "./EndScreen";
+import { StoryCard } from "./StoryCard";
+import { StoryDrawer } from "./StoryDrawer";
+
+const SEEN_VISIBLE_RATIO = 0.6;
+const SEEN_DWELL_MS = 1000;
+const ACTIVE_TICK_MS = 5000;
+const IDLE_AFTER_MS = 30_000;
+const RESUME_PILL_MS = 9000;
+
+export function Feed({
+  edition,
+  lead,
+  leadDate,
+}: {
+  edition: Edition;
+  /** a shared story to show first (deep links) */
+  lead?: Story;
+  /** the edition date the shared story came from */
+  leadDate?: string;
+}) {
+  const stories = useMemo(
+    () => (lead ? [lead, ...edition.stories.filter((s) => s.id !== lead.id)] : edition.stories),
+    [edition.stories, lead],
+  );
+  const total = stories.length;
+  const dateLabel = formatEditionDate(edition.date);
+
+  const feedRef = useRef<HTMLDivElement>(null);
+  const progressRef = useRef<Progress | null>(null);
+  const lastInteraction = useRef(0);
+
+  const [activeIndex, setActiveIndex] = useState(0);
+  const [seenCount, setSeenCount] = useState(0);
+  const [minutes, setMinutes] = useState(0);
+  const [endReached, setEndReached] = useState(false);
+  const [resume, setResume] = useState<{ index: number; leaving: boolean } | null>(null);
+  const [showTapHint, setShowTapHint] = useState(false);
+
+  const [drawerOpen, setDrawerOpen] = useState(false);
+  const [drawerStory, setDrawerStory] = useState<Story | null>(null);
+
+  const todayIds = useMemo(() => new Set(stories.map((s) => s.id)), [stories]);
+
+  // Load this device's progress for today's edition (a new day starts fresh).
+  useEffect(() => {
+    const progress = loadProgress(edition.date);
+    progress.seenIds = progress.seenIds.filter((id) => todayIds.has(id));
+    progressRef.current = progress;
+    lastInteraction.current = Date.now();
+    /* eslint-disable react-hooks/set-state-in-effect -- hydrating from localStorage, which the server cannot see */
+    setSeenCount(progress.seenIds.length);
+    setShowTapHint(!getFlag("opened-a-story"));
+
+    // Same-day return visit: offer to resume at the first unseen card.
+    if (!lead && progress.seenIds.length > 0) {
+      const seen = new Set(progress.seenIds);
+      const firstUnseen = stories.findIndex((s) => !seen.has(s.id));
+      if (firstUnseen > 0) setResume({ index: firstUnseen, leaving: false });
+    }
+    /* eslint-enable react-hooks/set-state-in-effect */
+  }, [edition.date, lead, stories, todayIds]);
+
+  const dismissResume = useCallback(() => {
+    setResume((r) => (r && !r.leaving ? { ...r, leaving: true } : r));
+    window.setTimeout(() => setResume(null), 180);
+  }, []);
+
+  // Which card is on screen, and which cards have really been seen:
+  // at least 60% visible for at least one second.
+  useEffect(() => {
+    const root = feedRef.current;
+    if (!root) return;
+    const timers = new Map<Element, number>();
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        for (const entry of entries) {
+          const el = entry.target as HTMLElement;
+          const index = Number(el.dataset.snap);
+          const visible = entry.isIntersecting && entry.intersectionRatio >= SEEN_VISIBLE_RATIO;
+
+          if (!visible) {
+            const t = timers.get(el);
+            if (t !== undefined) window.clearTimeout(t);
+            timers.delete(el);
+            continue;
+          }
+
+          setActiveIndex(index);
+          if (index > 0) dismissResume(); // the resume offer steps aside once the reader moves on
+          if (index === total) {
+            setEndReached(true);
+            setMinutes(Math.round((progressRef.current?.activeMs ?? 0) / 60_000));
+            continue;
+          }
+
+          const id = el.dataset.story;
+          if (!id || timers.has(el)) continue;
+          timers.set(
+            el,
+            window.setTimeout(() => {
+              timers.delete(el);
+              const progress = progressRef.current;
+              if (!progress || progress.seenIds.includes(id)) return;
+              progress.seenIds.push(id);
+              saveProgress(progress);
+              setSeenCount(progress.seenIds.length);
+            }, SEEN_DWELL_MS),
+          );
+        }
+      },
+      { root, threshold: [SEEN_VISIBLE_RATIO] },
+    );
+
+    root.querySelectorAll("[data-snap]").forEach((el) => observer.observe(el));
+    return () => {
+      observer.disconnect();
+      timers.forEach((t) => window.clearTimeout(t));
+    };
+  }, [total, dismissResume]);
+
+  // Active time: only while the tab is visible and there was interaction in the last 30 seconds.
+  useEffect(() => {
+    const touch = () => {
+      lastInteraction.current = Date.now();
+    };
+    const root = feedRef.current;
+    window.addEventListener("pointerdown", touch, { passive: true });
+    window.addEventListener("keydown", touch);
+    root?.addEventListener("scroll", touch, { passive: true });
+
+    const interval = window.setInterval(() => {
+      const progress = progressRef.current;
+      if (!progress) return;
+      if (document.visibilityState !== "visible") return;
+      if (Date.now() - lastInteraction.current > IDLE_AFTER_MS) return;
+      progress.activeMs += ACTIVE_TICK_MS;
+      saveProgress(progress);
+    }, ACTIVE_TICK_MS);
+
+    return () => {
+      window.removeEventListener("pointerdown", touch);
+      window.removeEventListener("keydown", touch);
+      root?.removeEventListener("scroll", touch);
+      window.clearInterval(interval);
+    };
+  }, []);
+
+  // ...or after a few seconds if they stay on the first card.
+  useEffect(() => {
+    if (!resume || resume.leaving) return;
+    const t = window.setTimeout(dismissResume, RESUME_PILL_MS);
+    return () => window.clearTimeout(t);
+  }, [resume, dismissResume]);
+
+  const jumpTo = useCallback((index: number) => {
+    const el = feedRef.current?.querySelector<HTMLElement>(`[data-snap="${index}"]`);
+    // A long jump would smooth-scroll past a dozen cards, so it cuts instead.
+    el?.scrollIntoView({ behavior: "instant", block: "start" });
+  }, []);
+
+  const openStory = useCallback((story: Story) => {
+    setDrawerStory(story);
+    setDrawerOpen(true);
+    setFlag("opened-a-story");
+    setShowTapHint(false);
+  }, []);
+
+  const firstHint = lead
+    ? "Shared with you. Tap for the summary, swipe up to keep going"
+    : showTapHint
+      ? "Tap for the summary, swipe up for the next one"
+      : undefined;
+
+  return (
+    <main className="shell">
+      <h1 className="sr-only">
+        {APP_NAME}, {dateLabel}
+      </h1>
+
+      <div ref={feedRef} className="feed" tabIndex={-1}>
+        {stories.map((story, index) => (
+          <StoryCard
+            key={story.id}
+            story={story}
+            index={index}
+            total={total}
+            dateLabel={dateLabel}
+            shareDate={lead && story.id === lead.id ? (leadDate ?? edition.date) : edition.date}
+            eager={index <= activeIndex + 2}
+            hint={index === 0 ? firstHint : undefined}
+            onOpen={openStory}
+          />
+        ))}
+
+        <EndScreen
+          index={total}
+          active={endReached}
+          total={total}
+          seenCount={seenCount}
+          minutes={minutes}
+          affirmation={edition.affirmation}
+          counts={edition.counts}
+          onRestart={() => jumpTo(0)}
+        />
+      </div>
+
+      {resume && (
+        <button
+          type="button"
+          className="resume glass"
+          data-leaving={resume.leaving ? "" : undefined}
+          onClick={() => {
+            jumpTo(resume.index);
+            dismissResume();
+          }}
+        >
+          <ArrowDown aria-hidden="true" />
+          Pick up at story {resume.index + 1}
+        </button>
+      )}
+
+      <StoryDrawer
+        story={drawerStory}
+        shareDate={
+          lead && drawerStory?.id === lead.id ? (leadDate ?? edition.date) : edition.date
+        }
+        open={drawerOpen}
+        onOpenChange={setDrawerOpen}
+      />
+    </main>
+  );
+}

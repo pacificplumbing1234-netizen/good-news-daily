@@ -1,0 +1,40 @@
+# Good News Daily
+
+A "doom scroll, but good" daily feed. Full spec, editorial bar, and milestones: [PLAN.md](PLAN.md). Read it before changing behavior.
+
+@AGENTS.md
+
+## Commands
+
+- `npm run dev` : run the site locally
+- `npm run pipeline` : build today's edition (needs `ANTHROPIC_API_KEY`; `PEXELS_API_KEY` optional)
+- `npm run pipeline -- --dry` : same, but leaves `data/seen.json` alone so it can be repeated
+- `npm run pipeline -- --since=72h` : widen the time window (default 36h)
+- `npm run pipeline -- --until=dedupe` : stop before any model call, print candidate counts
+- `npm run feeds:check` : test every source, write `data/feeds-health.json`
+- `npm run typecheck`, `npm run lint`, `npm run build`
+
+Local keys go in `.env.local` (git-ignored). In GitHub they are Actions secrets.
+
+## How it fits together
+
+- `pipeline/` runs daily in GitHub Actions (`.github/workflows/daily.yml`), writes `data/editions/YYYY-MM-DD.json`, `data/latest.json`, `data/seen.json`, `data/reports/`, and commits. Vercel redeploys on the push.
+- The site (`app/`, `components/`, `lib/`) is static, built from `data/*.json`. No database, no accounts, no cookies.
+- Sources live in `pipeline/sources.ts`. Prompts live in `pipeline/prompts/*.md`.
+- To hide a story: add its id or URL to `data/hidden.json` and commit.
+
+## House rules
+
+- Never use em dashes in user-facing copy, prompts, or generated text. Use commas, periods, or parentheses.
+- Only official RSS/Atom feeds. Never copy full text, never work around a paywall or a bot block. One light request for an `og:image` at most, and only if robots.txt allows.
+- Summaries are written from the feed's description only. Always credit and link the source.
+- UI work follows the Emil Kowalski skills (`emil-design-eng`, `apple-design`, `mobile-native`, `review-animations`, `pick-ui-library`). Install with `npx skills@latest add emilkowalski/skills`. Drawer is Base UI Drawer and toasts are Sonner, per `pick-ui-library`.
+- Blake works from his phone. Keep messages to him short.
+
+## Decisions made on day 1 (2026-12-10)
+
+- Drawer: Base UI Drawer instead of Vaul (the `pick-ui-library` skill's current pick).
+- Structured model output uses `messages.parse` with a zod schema (structured outputs) rather than a forced tool call.
+- Per-source cap counts by publisher name, so ScienceDaily's four feeds share one allowance of 4. If a day is short of 36 picks the cap relaxes to 6; the quality bar never relaxes.
+- `seen.json` also remembers items triage rejected, so they are not paid for twice.
+- Defaults taken from PLAN.md section 15: public repo, analytics off, about 3 to 4am Pacific, small "minutes well spent" line.

@@ -1,0 +1,66 @@
+// Shared between the pipeline (writes editions) and the site (reads them).
+
+export const CATEGORY_IDS = [
+  "health",
+  "science",
+  "planet",
+  "energy",
+  "progress",
+  "community",
+  "wellbeing",
+  "kindness",
+] as const;
+
+export type CategoryId = (typeof CATEGORY_IDS)[number];
+
+export const STAGES = [
+  "early-research",
+  "clinical-trial",
+  "approved",
+  "happening-now",
+  "milestone",
+] as const;
+
+export type Stage = (typeof STAGES)[number];
+
+export interface StoryImage {
+  url?: string;
+  kind: "publisher" | "pexels" | "none";
+  /** "Photo: Mongabay" or "Photo by Jane Doe on Pexels" */
+  credit?: string;
+  /** Where the credit links: the article (publisher) or the photo page (Pexels). */
+  creditUrl?: string;
+  /** Pexels only: the photographer's profile, linked alongside Pexels. */
+  photographerUrl?: string;
+  alt: string;
+}
+
+export interface Story {
+  /** 12-char hash of the canonical URL */
+  id: string;
+  /** kebab-case headline, max 60 chars */
+  slug: string;
+  category: CategoryId;
+  /** max 12 words, our words */
+  headline: string;
+  /** 2 sentences, max 45 words, our words */
+  summary: string;
+  /** max 15 words */
+  whyItMatters?: string;
+  stage?: Stage;
+  location: { label: string | null; countryCode?: string; isGlobal: boolean };
+  source: { name: string; url: string };
+  /** ISO timestamp */
+  publishedAt: string;
+  image: StoryImage;
+  score: number;
+}
+
+export interface Edition {
+  /** YYYY-MM-DD in America/Los_Angeles */
+  date: string;
+  generatedAt: string;
+  stories: Story[];
+  affirmation: string;
+  counts: Record<CategoryId, number>;
+}

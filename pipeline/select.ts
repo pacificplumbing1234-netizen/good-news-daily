@@ -1,0 +1,147 @@
+import { CATEGORY_IDS, type CategoryId, type Story } from "../lib/types";
+import type { Triaged } from "./triage";
+
+export const TARGET = 45; // over-select ~20% so enrichment can reject some
+export const FLOOR = 30;
+export const FLOOR_WITH_BUFFER = 36;
+export const CEILING = 50;
+export const MAX_PER_SOURCE = 4;
+export const RELAXED_MAX_PER_SOURCE = 6;
+export const MAX_PER_CATEGORY = 8;
+export const MAX_KINDNESS = 5; // fluff guard
+export const MIN_PER_CATEGORY = 2;
+
+function categoryCap(category: CategoryId): number {
+  return category === "kindness" ? MAX_KINDNESS : MAX_PER_CATEGORY;
+}
+
+export interface SelectCounts {
+  candidates: number;
+  selected: number;
+  toppedUp: number;
+  relaxedSourceCap: boolean;
+  perCategory: Record<string, number>;
+  perSource: Record<string, number>;
+}
+
+/**
+ * Per-source caps count by publisher name, so the four ScienceDaily feeds
+ * share one allowance rather than getting four each.
+ */
+export function select(triaged: Triaged[]): { picked: Triaged[]; counts: SelectCounts } {
+  const candidates = triaged
+    .filter((t) => t.keep && t.score >= 6)
+    .sort(
+      (a, b) =>
+        b.score - a.score ||
+        (b.item.publishedAt ?? "").localeCompare(a.item.publishedAt ?? ""),
+    );
+
+  const picked: Triaged[] = [];
+  const pickedIds = new Set<string>();
+  const perSource = new Map<string, number>();
+  const perCategory = new Map<CategoryId, number>();
+
+  const take = (t: Triaged) => {
+    picked.push(t);
+    pickedIds.add(t.item.id);
+    perSource.set(t.item.sourceName, (perSource.get(t.item.sourceName) ?? 0) + 1);
+    perCategory.set(t.category, (perCategory.get(t.category) ?? 0) + 1);
+  };
+
+  const greedy = (sourceCap: number, stopAt: number) => {
+    for (const t of candidates) {
+      if (picked.length >= stopAt) break;
+      if (pickedIds.has(t.item.id)) continue;
+      if ((perSource.get(t.item.sourceName) ?? 0) >= sourceCap) continue;
+      if ((perCategory.get(t.category) ?? 0) >= categoryCap(t.category)) continue;
+      take(t);
+    }
+  };
+
+  // 1. Greedy pick with caps.
+  greedy(MAX_PER_SOURCE, TARGET);
+
+  // 2. Top up each category to a minimum of 2 when strong candidates exist.
+  let toppedUp = 0;
+  for (const category of CATEGORY_IDS) {
+    for (const t of candidates) {
+      if ((perCategory.get(category) ?? 0) >= MIN_PER_CATEGORY) break;
+      if (picked.length >= CEILING) break;
+      if (t.category !== category || pickedIds.has(t.item.id)) continue;
+      if ((perSource.get(t.item.sourceName) ?? 0) >= RELAXED_MAX_PER_SOURCE) continue;
+      take(t);
+      toppedUp++;
+    }
+  }
+
+  // 3. Short of the floor (plus room for enrichment to reject a few): loosen
+  //    the diversity cap, never the quality bar, and only as far as the floor.
+  let relaxedSourceCap = false;
+  if (picked.length < FLOOR_WITH_BUFFER && candidates.length > picked.length) {
+    const before = picked.length;
+    greedy(RELAXED_MAX_PER_SOURCE, FLOOR_WITH_BUFFER);
+    relaxedSourceCap = picked.length > before;
+  }
+
+  return {
+    picked,
+    counts: {
+      candidates: candidates.length,
+      selected: picked.length,
+      toppedUp,
+      relaxedSourceCap,
+      perCategory: Object.fromEntries(perCategory),
+      perSource: Object.fromEntries(perSource),
+    },
+  };
+}
+
+/**
+ * Feed order: open with the highest-scoring story that has an image, then
+ * rotate categories so no two neighbors share one (whenever that is possible).
+ */
+export function orderFeed(stories: Story[]): Story[] {
+  if (stories.length <= 1) return stories;
+  const byScore = [...stories].sort(
+    (a, b) => b.score - a.score || b.publishedAt.localeCompare(a.publishedAt),
+  );
+
+  const opener = byScore.find((s) => s.image.kind !== "none") ?? byScore[0];
+  const queues = new Map<CategoryId, Story[]>();
+  for (const s of byScore) {
+    if (s === opener) continue;
+    const q = queues.get(s.category) ?? [];
+    q.push(s);
+    queues.set(s.category, q);
+  }
+
+  const ordered: Story[] = [opener];
+  let previous: CategoryId = opener.category;
+  let remaining = stories.length - 1;
+
+  while (remaining > 0) {
+    // Among categories other than the previous one, take from the fullest
+    // queue (ties go to the higher-scoring story). That keeps large categories
+    // from piling up at the end, where they would be forced to sit together.
+    let best: CategoryId | null = null;
+    for (const [category, q] of queues) {
+      if (q.length === 0 || category === previous) continue;
+      if (best === null) {
+        best = category;
+        continue;
+      }
+      const bq = queues.get(best)!;
+      if (q.length > bq.length || (q.length === bq.length && q[0].score > bq[0].score)) {
+        best = category;
+      }
+    }
+    // Only the previous category has stories left: adjacency is unavoidable.
+    best ??= previous;
+    const next = queues.get(best)!.shift()!;
+    ordered.push(next);
+    previous = next.category;
+    remaining--;
+  }
+  return ordered;
+}

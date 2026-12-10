@@ -1,0 +1,225 @@
+/**
+ * npm run pipeline                      build today's edition
+ * npm run pipeline -- --dry             same, but leave seen.json alone (safe to repeat)
+ * npm run pipeline -- --since=72h       widen the time window (first run)
+ * npm run pipeline -- --until=dedupe    stop before any model call and print counts
+ */
+import path from "node:path";
+import pLimit from "p-limit";
+import { affirm } from "./affirm";
+import { dedupe } from "./dedupe";
+import { enrich } from "./enrich";
+import { fetchText } from "./fetch";
+import { resolveImages } from "./images";
+import { describeError, getUsage, MODEL } from "./llm";
+import { parseFeed, type RawItem } from "./normalize";
+import { prefilter } from "./prefilter";
+import { CEILING, FLOOR, orderFeed, select } from "./select";
+import { SOURCES } from "./sources";
+import {
+  DATA_DIR,
+  loadFeedsHealth,
+  loadHidden,
+  loadSeen,
+  pacificDate,
+  writeJson,
+  type SeenFile,
+} from "./store";
+import { triage } from "./triage";
+import { buildEdition, toStories, updateSeen, writeEdition, writeReport } from "./write";
+
+try {
+  process.loadEnvFile(".env.local");
+} catch {
+  // No local env file: keys come from the environment (GitHub Actions secrets).
+}
+
+const args = process.argv.slice(2);
+const DRY = args.includes("--dry");
+const UNTIL = args.find((a) => a.startsWith("--until="))?.split("=")[1];
+const sinceArg = args.find((a) => a.startsWith("--since="))?.split("=")[1];
+const SINCE_HOURS = sinceArg ? Number(sinceArg.replace(/h$/i, "")) : 36;
+if (!Number.isFinite(SINCE_HOURS) || SINCE_HOURS <= 0) {
+  console.error(`Bad --since value: ${sinceArg}`);
+  process.exit(2);
+}
+
+const warnings: string[] = [];
+const log = (msg: string) => console.log(`[pipeline] ${msg}`);
+const warn = (msg: string) => {
+  warnings.push(msg);
+  console.warn(`[pipeline] WARNING: ${msg}`);
+};
+
+async function main() {
+  const now = new Date();
+  const date = pacificDate(now);
+  const report: Record<string, unknown> = {
+    date,
+    startedAt: now.toISOString(),
+    dry: DRY,
+    sinceHours: SINCE_HOURS,
+    model: MODEL,
+  };
+
+  // Re-running a day rebuilds it from scratch, so today's own entries are ignored.
+  const seenOnDisk = loadSeen();
+  const seen: SeenFile = {
+    items: Object.fromEntries(Object.entries(seenOnDisk.items).filter(([, e]) => e.date !== date)),
+  };
+  const hidden = loadHidden();
+
+  // 1. Fetch + 2. Normalize
+  // Skip feeds the health check has seen fail twice in a row. A feed that only
+  // looked stale is still fetched: a stale copy can be a passing CDN hiccup.
+  const disabledByHealth = new Set(
+    (loadFeedsHealth()?.feeds ?? [])
+      .filter((f) => f.disabled && f.consecutiveFailures >= 2)
+      .map((f) => f.id),
+  );
+  const sources = SOURCES.filter((s) => s.enabled && !disabledByHealth.has(s.id));
+  log(`fetching ${sources.length} feeds (window ${SINCE_HOURS}h)`);
+  const limit = pLimit(8);
+  const failed: { id: string; error: string }[] = [];
+  const perFeed: Record<string, number> = {};
+  const raw: RawItem[] = (
+    await Promise.all(
+      sources.map((source) =>
+        limit(async () => {
+          const res = await fetchText(source.url);
+          if (!res.ok) {
+            failed.push({ id: source.id, error: res.error ?? "unknown" });
+            return [];
+          }
+          try {
+            const items = await parseFeed(res.text, source);
+            perFeed[source.id] = items.length;
+            return items;
+          } catch (err) {
+            failed.push({ id: source.id, error: `parse: ${(err as Error).message.slice(0, 80)}` });
+            return [];
+          }
+        }),
+      ),
+    )
+  ).flat();
+  for (const f of failed) warn(`feed ${f.id} failed: ${f.error}`);
+  report.fetch = { feeds: sources.length, failed, items: raw.length, perFeed };
+  if (raw.length === 0) throw new Error("no feed returned any items");
+
+  // 3. Time window + 4. Prefilter
+  const pre = prefilter(raw, { sinceHours: SINCE_HOURS, now, seen, hidden });
+  report.prefilter = pre.counts;
+
+  // 5. Dedupe
+  const dd = dedupe(pre.kept, seen);
+  report.dedupe = dd.counts;
+  log(`${raw.length} raw, ${pre.counts.kept} after prefilter, ${dd.counts.kept} after dedupe`);
+
+  if (UNTIL === "dedupe") {
+    writeJson(path.join(process.cwd(), ".cache", "candidates.json"), dd.kept);
+    const bySource: Record<string, number> = {};
+    for (const i of dd.kept) bySource[i.sourceId] = (bySource[i.sourceId] ?? 0) + 1;
+    console.table(bySource);
+    log("stopped before triage (--until=dedupe). Candidates written to .cache/candidates.json");
+    return;
+  }
+  if (dd.kept.length === 0) throw new Error("nothing left to triage after prefilter and dedupe");
+
+  // 6. Triage
+  const tri = await triage(dd.kept, log);
+  report.triage = tri.counts;
+  log(`triage kept ${tri.counts.kept} of ${tri.counts.triaged}`);
+  if (tri.counts.failedBatches > 0) warn(`${tri.counts.failedBatches} triage batches were skipped`);
+
+  // 7. Select
+  const sel = select(tri.results);
+  report.select = sel.counts;
+  log(`selected ${sel.counts.selected} of ${sel.counts.candidates} candidates`);
+  if (sel.counts.relaxedSourceCap) warn("per-source cap was relaxed to 6 to reach the floor");
+  if (sel.picked.length === 0) throw new Error("triage found no stories that clear the bar");
+
+  // 8. Enrich
+  const enr = await enrich(sel.picked, log);
+  report.enrich = enr.counts;
+  log(`enriched ${enr.counts.enriched} (dropped ${enr.counts.insufficient} thin, ${enr.counts.invalid} rule breaks)`);
+
+  // Hold the ceiling, keeping the strongest.
+  const finalists = [...enr.stories]
+    .sort((a, b) => b.triaged.score - a.triaged.score)
+    .slice(0, CEILING);
+  if (finalists.length === 0) throw new Error("no stories survived enrichment");
+
+  // 9. Images
+  const img = await resolveImages(finalists, log);
+  report.images = img.counts;
+
+  // Order the feed.
+  const stories = orderFeed(toStories(finalists, img.images));
+
+  // 10. Affirmation
+  const aff = await affirm(
+    stories.map((s) => s.headline),
+    date,
+    log,
+  );
+  report.affirmation = aff;
+
+  // 11. Write
+  const edition = buildEdition(date, stories, aff.affirmation);
+
+  // 12. Safety valves
+  if (stories.length < 20) warn(`only ${stories.length} stories today (published anyway)`);
+  else if (stories.length < FLOOR) warn(`${stories.length} stories, under the floor of ${FLOOR}`);
+  const activeCategories = Object.values(edition.counts).filter((n) => n > 0).length;
+  if (activeCategories < 6) warn(`only ${activeCategories} categories represented`);
+
+  const perSource: Record<string, number> = {};
+  for (const s of stories) perSource[s.source.name] = (perSource[s.source.name] ?? 0) + 1;
+
+  writeEdition(edition);
+  if (!DRY) {
+    const titles = new Map(tri.results.map((t) => [t.item.id, t.item.title]));
+    updateSeen(seenOnDisk, date, edition, tri.results, titles);
+  }
+
+  report.final = {
+    stories: stories.length,
+    perCategory: edition.counts,
+    perSource,
+    withImage: stories.filter((s) => s.image.kind !== "none").length,
+  };
+  report.usage = getUsage();
+  report.warnings = warnings;
+  report.finishedAt = new Date().toISOString();
+  writeReport(date, report);
+
+  const usage = getUsage();
+  log(
+    `done: ${stories.length} stories across ${activeCategories} categories, ` +
+      `${usage.inputTokens} in / ${usage.outputTokens} out tokens, about $${usage.estimatedCostUsd.toFixed(4)}` +
+      (DRY ? " (dry run: seen.json untouched)" : ""),
+  );
+  console.log("\nToday's headlines:");
+  stories.forEach((s, i) =>
+    console.log(`${String(i + 1).padStart(2)}. [${s.category}] ${s.headline} (${s.source.name})`),
+  );
+  console.log(`\nAffirmation: ${edition.affirmation}`);
+}
+
+main().catch((err) => {
+  // latest.json is only written on success, so yesterday's edition stays up.
+  console.error(`[pipeline] FAILED: ${describeError(err)}`);
+  try {
+    writeJson(path.join(DATA_DIR, "reports", `${pacificDate()}-failed.json`), {
+      date: pacificDate(),
+      failedAt: new Date().toISOString(),
+      error: describeError(err),
+      usage: getUsage(),
+      warnings,
+    });
+  } catch {
+    // reporting the failure must not mask it
+  }
+  process.exit(1);
+});

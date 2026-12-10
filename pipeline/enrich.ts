@@ -1,0 +1,207 @@
+import pLimit from "p-limit";
+import { z } from "zod";
+import { STAGES, type CategoryId, type Stage } from "../lib/types";
+import { callStructured, cleanCopy, describeError, isAuthError, loadPrompt } from "./llm";
+import type { Triaged } from "./triage";
+
+export const ENRICH_BATCH = 10;
+
+const CardSchema = z.object({
+  id: z.string(),
+  insufficient: z.boolean(),
+  headline: z.string(),
+  summary: z.string(),
+  whyItMatters: z.string().nullable(),
+  stage: z.enum(STAGES).nullable(),
+  location: z.object({
+    label: z.string().nullable(),
+    countryCode: z.string().nullable(),
+    isGlobal: z.boolean(),
+  }),
+  imageQuery: z.string(),
+});
+const EnrichSchema = z.object({ stories: z.array(CardSchema) });
+type Card = z.infer<typeof CardSchema>;
+
+export interface Enriched {
+  triaged: Triaged;
+  category: CategoryId;
+  headline: string;
+  summary: string;
+  whyItMatters?: string;
+  stage?: Stage;
+  location: { label: string | null; countryCode?: string; isGlobal: boolean };
+  imageQuery: string;
+}
+
+export interface EnrichCounts {
+  input: number;
+  insufficient: number;
+  invalid: number;
+  failedBatches: number;
+  enriched: number;
+  problems: string[];
+}
+
+const words = (s: string) => s.trim().split(/\s+/).filter(Boolean).length;
+
+function sentenceCount(s: string): number {
+  // Count sentence ends, ignoring decimals ("3.5") and common abbreviations.
+  const cleaned = s
+    .replace(/\d\.\d/g, "0")
+    .replace(/\b(U\.S|U\.K|U\.N|Dr|Mr|Mrs|Ms|St|vs|approx|e\.g|i\.e)\./gi, "$1");
+  return (cleaned.match(/[.!?](\s|$)/g) ?? []).length;
+}
+
+/** Returns a list of rule breaks, empty when the card is publishable. */
+export function validateCard(card: {
+  headline: string;
+  summary: string;
+  whyItMatters?: string;
+  stage?: Stage;
+}): string[] {
+  const issues: string[] = [];
+  const all = `${card.headline} ${card.summary} ${card.whyItMatters ?? ""}`;
+  if (words(card.headline) > 12) issues.push(`headline is ${words(card.headline)} words (max 12)`);
+  if (words(card.headline) < 3) issues.push("headline is too short");
+  if (/[!?]/.test(card.headline)) issues.push("headline has ! or ?");
+  if (words(card.summary) > 45) issues.push(`summary is ${words(card.summary)} words (max 45)`);
+  if (sentenceCount(card.summary) !== 2) issues.push("summary must be exactly 2 sentences");
+  if (card.whyItMatters && words(card.whyItMatters) > 15) {
+    issues.push(`whyItMatters is ${words(card.whyItMatters)} words (max 15)`);
+  }
+  if (/[—―]/.test(all)) issues.push("contains an em dash");
+  if (/\bcure[sd]?\b/i.test(all) && card.stage !== "approved") {
+    issues.push('uses "cure" for something not approved');
+  }
+  return issues;
+}
+
+function toEnriched(card: Card, triaged: Triaged): Enriched {
+  const isGlobal = card.location.isGlobal || /^(global|worldwide)$/i.test(card.location.label ?? "");
+  const label = isGlobal ? "Global" : card.location.label ? cleanCopy(card.location.label) : null;
+  const code = card.location.countryCode?.trim().toUpperCase();
+  return {
+    triaged,
+    category: triaged.category,
+    headline: cleanCopy(card.headline).replace(/[.]$/, ""),
+    summary: cleanCopy(card.summary),
+    whyItMatters: card.whyItMatters ? cleanCopy(card.whyItMatters) : undefined,
+    stage: card.stage ?? undefined,
+    location: {
+      label,
+      countryCode: !isGlobal && code && /^[A-Z]{2}$/.test(code) ? code : undefined,
+      isGlobal,
+    },
+    imageQuery: cleanCopy(card.imageQuery).split(/\s+/).slice(0, 5).join(" "),
+  };
+}
+
+async function enrichBatch(
+  system: string,
+  batch: Triaged[],
+  fixes?: Map<string, string[]>,
+): Promise<Card[]> {
+  const payload = batch.map((t) => ({
+    id: t.item.id,
+    source: t.item.sourceName,
+    category: t.category,
+    title: t.item.title,
+    description: t.item.description,
+    ...(fixes?.get(t.item.id)
+      ? { fixThese: fixes.get(t.item.id), note: "Your previous card broke the rules listed in fixThese. Write it again." }
+      : {}),
+  }));
+  const result = await callStructured({
+    system,
+    user: `Write cards for these ${batch.length} stories.\n\n${JSON.stringify(payload, null, 1)}`,
+    schema: EnrichSchema,
+    maxTokens: 8000,
+  });
+  return result.stories;
+}
+
+function chunk<T>(arr: T[], size: number): T[][] {
+  const out: T[][] = [];
+  for (let i = 0; i < arr.length; i += size) out.push(arr.slice(i, i + size));
+  return out;
+}
+
+export async function enrich(
+  picked: Triaged[],
+  log: (msg: string) => void,
+): Promise<{ stories: Enriched[]; counts: EnrichCounts }> {
+  const system = loadPrompt("enrich");
+  const limit = pLimit(4);
+  const counts: EnrichCounts = {
+    input: picked.length,
+    insufficient: 0,
+    invalid: 0,
+    failedBatches: 0,
+    enriched: 0,
+    problems: [],
+  };
+  const byId = new Map(picked.map((t) => [t.item.id, t]));
+
+  const runBatches = async (items: Triaged[], fixes?: Map<string, string[]>) => {
+    const batches = chunk(items, ENRICH_BATCH);
+    const settled = await Promise.all(
+      batches.map((batch, index) =>
+        limit(async () => {
+          for (let attempt = 1; attempt <= 2; attempt++) {
+            try {
+              return await enrichBatch(system, batch, fixes);
+            } catch (err) {
+              if (isAuthError(err)) throw err;
+              log(`enrich batch ${index + 1}/${batches.length} attempt ${attempt} failed: ${describeError(err)}`);
+            }
+          }
+          counts.failedBatches++;
+          return [] as Card[];
+        }),
+      ),
+    );
+    return settled.flat();
+  };
+
+  const good = new Map<string, Enriched>();
+  const needsFix = new Map<string, string[]>();
+
+  const sort = (cards: Card[], final: boolean) => {
+    for (const card of cards) {
+      const triaged = byId.get(card.id);
+      if (!triaged || good.has(card.id)) continue;
+      if (card.insufficient) {
+        counts.insufficient++;
+        needsFix.delete(card.id);
+        continue;
+      }
+      const enriched = toEnriched(card, triaged);
+      const issues = validateCard(enriched);
+      if (issues.length === 0) {
+        good.set(card.id, enriched);
+        needsFix.delete(card.id);
+      } else if (final) {
+        counts.invalid++;
+        counts.problems.push(`${card.id}: ${issues.join("; ")}`);
+        needsFix.delete(card.id);
+      } else {
+        needsFix.set(card.id, issues);
+      }
+    }
+  };
+
+  sort(await runBatches(picked), false);
+
+  // One repair pass for cards that broke a length or wording rule.
+  if (needsFix.size > 0) {
+    const retry = [...needsFix.keys()].map((id) => byId.get(id)!);
+    log(`re-writing ${retry.length} cards that broke a rule`);
+    sort(await runBatches(retry, new Map(needsFix)), true);
+  }
+
+  // Keep the selection order.
+  const stories = picked.map((t) => good.get(t.item.id)).filter((s): s is Enriched => Boolean(s));
+  counts.enriched = stories.length;
+  return { stories, counts };
+}
