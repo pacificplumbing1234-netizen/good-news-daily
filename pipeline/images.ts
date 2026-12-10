@@ -48,7 +48,7 @@ function parseRobots(text: string): RobotsRules {
       if (field === "disallow" && value) current.disallow.push(value);
     }
   }
-  const named = groups.filter((g) => g.agents.some((a) => a !== "*" && ROBOTS_TOKEN.includes(a)));
+  const named = groups.filter((g) => g.agents.some((a) => a.length > 2 && ROBOTS_TOKEN.includes(a)));
   const chosen = named.length ? named : groups.filter((g) => g.agents.includes("*"));
   return {
     allow: chosen.flatMap((g) => g.allow),
