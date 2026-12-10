@@ -16,6 +16,7 @@ import { resolveImages } from "./images";
 import { describeError, getUsage, MODEL } from "./llm";
 import { parseFeed, type RawItem } from "./normalize";
 import { prefilter } from "./prefilter";
+import { findRepeatIds } from "./repeats";
 import { CEILING, FLOOR, orderFeed, select } from "./select";
 import { SOURCES } from "./sources";
 import {
@@ -185,8 +186,19 @@ async function main() {
   if (repeats.dropped.length > 0) {
     log(`dropped ${repeats.dropped.length} repeat stories: ${repeats.dropped.map((d) => d.headline).join(" | ")}`);
   }
-  report.repeatHeadlines = repeats.dropped.map((d) => d.headline);
-  const finalists = repeats.kept.slice(0, CEILING);
+  // ...and the ones worded too differently for that, caught by one small model call.
+  const repeatIds = await findRepeatIds(
+    repeats.kept.map((e) => ({ id: e.triaged.item.id, headline: e.headline, summary: e.summary })),
+    log,
+  );
+  const reworded = repeats.kept.filter((e) => repeatIds.has(e.triaged.item.id));
+  if (reworded.length > 0) {
+    log(`dropped ${reworded.length} reworded repeats: ${reworded.map((d) => d.headline).join(" | ")}`);
+  }
+  report.repeatHeadlines = [...repeats.dropped, ...reworded].map((d) => d.headline);
+  const finalists = repeats.kept
+    .filter((e) => !repeatIds.has(e.triaged.item.id))
+    .slice(0, CEILING);
   if (finalists.length === 0) throw new Error("no stories survived enrichment");
 
   // 9. Images
