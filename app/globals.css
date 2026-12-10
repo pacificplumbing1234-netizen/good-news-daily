@@ -146,7 +146,7 @@ button,
 .card-media {
   position: relative;
   flex: 1 1 0;
-  min-height: 42%;
+  min-height: 34%;
   background: var(--color-ink-2);
   pointer-events: none;
 }
@@ -157,6 +157,16 @@ button,
   width: 100%;
   height: 100%;
   object-fit: cover;
+}
+
+/* Photos fade in over the category panel instead of popping into a blank box. */
+.card-photo {
+  opacity: 0;
+  transition: opacity 320ms ease;
+}
+
+.card-photo[data-loaded] {
+  opacity: 1;
 }
 
 /* Top scrim keeps the chip row readable over bright skies. */
@@ -205,6 +215,57 @@ button,
   color: var(--color-paper);
   opacity: 0.2;
   stroke-width: 1;
+}
+
+/* First card only: the name of the thing, and the way to "what is this?". */
+.masthead {
+  position: absolute;
+  z-index: 3;
+  inset: 0 0 auto 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  height: calc(env(safe-area-inset-top, 0px) + 2.75rem);
+  padding: env(safe-area-inset-top, 0px) 0.375rem 0 1rem;
+  background: rgb(20 17 14 / 0.78);
+  -webkit-backdrop-filter: blur(14px) saturate(150%);
+  backdrop-filter: blur(14px) saturate(150%);
+  border-bottom: 1px solid rgb(246 239 228 / 0.1);
+  pointer-events: none;
+}
+
+.masthead-name {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-family: var(--font-serif);
+  font-optical-sizing: auto;
+  font-size: 1.0625rem;
+  font-weight: 500;
+  letter-spacing: -0.005em;
+  color: var(--color-paper);
+  white-space: nowrap;
+}
+
+.masthead-name svg {
+  width: 1.05rem;
+  height: 1.05rem;
+  color: var(--color-energy);
+}
+
+.masthead-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem; /* 44px touch target */
+  padding: 0 0.625rem;
+  font-size: 0.8125rem;
+  color: var(--color-paper-dim);
+  pointer-events: auto;
+}
+
+.card-lead .card-top {
+  top: calc(env(safe-area-inset-top, 0px) + 2.75rem + 0.75rem);
 }
 
 .card-top {
@@ -271,7 +332,7 @@ button,
   position: relative;
   z-index: 2;
   flex: 0 0 auto;
-  max-height: 58%;
+  max-height: 66%;
   display: flex;
   flex-direction: column;
   margin-top: -2.25rem; /* the headline starts inside the scrim, tying text to photo */
@@ -289,7 +350,7 @@ button,
   text-wrap: balance;
   display: -webkit-box;
   -webkit-box-orient: vertical;
-  -webkit-line-clamp: 4;
+  -webkit-line-clamp: 5;
   overflow: hidden;
   padding-bottom: 0.08em; /* descenders survive the clamp */
 }
@@ -325,13 +386,14 @@ button,
   background: var(--accent);
 }
 
-.card-why {
+/* The summary's first sentence: the facts, on the card, without a tap. */
+.card-lede {
   font-size: 0.9375rem;
-  line-height: 1.4;
+  line-height: 1.42;
   color: var(--color-paper-dim);
   display: -webkit-box;
   -webkit-box-orient: vertical;
-  -webkit-line-clamp: 2;
+  -webkit-line-clamp: 4;
   overflow: hidden;
 }
 
@@ -419,18 +481,48 @@ button,
 }
 
 /* Sits on the photo just above the headline, wherever the headline lands. */
-.card-share {
+.card-actions {
   position: absolute;
   right: 1rem;
   top: -3.5rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.card-actions > * {
   pointer-events: auto;
+}
+
+/* Makes "tap for the rest" visible on every card. */
+.more-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.2rem;
+  height: 2.75rem;
+  padding: 0 0.75rem 0 1rem;
+  border-radius: 999px;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--color-paper);
+  cursor: pointer;
+  transition: transform 140ms var(--ease-out);
+}
+
+.more-btn:active {
+  transform: scale(0.96);
+}
+
+.more-btn svg {
+  width: 1rem;
+  height: 1rem;
 }
 
 /* Same-day return: offer to jump to the first unread story. */
 .resume-wrap {
   position: absolute;
   z-index: 5;
-  inset: calc(env(safe-area-inset-top, 0px) + 3.5rem) 0 auto 0;
+  inset: calc(env(safe-area-inset-top, 0px) + 6.25rem) 0 auto 0;
   display: flex;
   justify-content: center;
   pointer-events: none;
@@ -590,6 +682,22 @@ button,
   transition-duration: calc(var(--drawer-swipe-strength, 1) * 300ms);
 }
 
+/* Stays put while the sheet's content scrolls underneath. */
+.drawer-bar {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  height: 0;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.drawer-close {
+  margin: -0.125rem -0.5rem 0 0;
+  background: var(--color-ink-3);
+  border: 1px solid rgb(246 239 228 / 0.14);
+}
+
 .drawer-handle {
   width: 2.5rem;
   height: 0.3rem;
@@ -741,10 +849,12 @@ button,
   display: flex;
   flex-direction: column;
   align-items: center;
-  justify-content: center;
+  /* Centered when it fits (auto margins on .end-inner); scrolls from the top when it does not. */
+  justify-content: flex-start;
+  overflow-x: hidden;
+  overflow-y: auto;
   padding: calc(env(safe-area-inset-top, 0px) + 2rem) 1.5rem calc(env(safe-area-inset-bottom, 0px) + 1.5rem);
   text-align: center;
-  overflow: hidden;
   background: var(--color-ink);
 }
 
@@ -769,6 +879,7 @@ button,
 .end-inner {
   position: relative;
   z-index: 1;
+  margin-block: auto;
   width: 100%;
   max-width: 24rem;
   display: flex;
@@ -1085,6 +1196,62 @@ button,
   text-align: right;
 }
 
+/* --------------------------------------------- larger text and short screens */
+
+/* When space runs out, the headline and the source line keep their room and the
+   summary sentence gives way first. */
+.card-headline,
+.card-foot,
+.card-hint {
+  flex-shrink: 0;
+}
+
+.card-sub {
+  flex: 0 1 auto;
+  overflow: hidden;
+}
+
+/* Zooming the page (how phones enlarge text) makes the screen shorter and
+   narrower in CSS pixels. Give the words more of the card as that happens. */
+@media (max-height: 33rem) {
+  .card-media {
+    min-height: 28%;
+  }
+  .card-body {
+    max-height: 72%;
+  }
+  .card-lede {
+    -webkit-line-clamp: 2;
+  }
+}
+
+@media (max-height: 29rem) {
+  .card-media {
+    min-height: 22%;
+  }
+  .card-body {
+    max-height: 78%;
+  }
+  /* The full summary is one tap away in the sheet. */
+  .card-lede,
+  .card-hint {
+    display: none;
+  }
+}
+
+@media (max-width: 19rem) {
+  .card-headline {
+    font-size: 1.375rem;
+  }
+  .masthead-name {
+    font-size: 0.9375rem;
+  }
+  /* No room for chip and date side by side: keep the count, drop the date. */
+  .count span + span {
+    display: none;
+  }
+}
+
 /* ------------------------------------------------- accessibility preferences */
 
 @media (prefers-reduced-motion: reduce) {
@@ -1110,13 +1277,22 @@ button,
     transform: none;
   }
   .icon-btn:active,
+  .more-btn:active,
   .btn:active,
   .resume:active {
     transform: none;
   }
+  .card-photo {
+    transition: none;
+  }
 }
 
 @media (prefers-reduced-transparency: reduce) {
+  .masthead {
+    background: var(--color-ink-2);
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+  }
   .glass {
     background: var(--color-ink-2);
     -webkit-backdrop-filter: none;

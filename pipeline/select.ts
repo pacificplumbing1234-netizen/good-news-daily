@@ -10,6 +10,7 @@ export const RELAXED_MAX_PER_SOURCE = 6;
 export const MAX_PER_CATEGORY = 8;
 export const MAX_KINDNESS = 5; // fluff guard
 export const MIN_PER_CATEGORY = 2;
+export const MAX_PER_TOPIC = 2; // e.g. at most two breast cancer trials in one edition
 
 function categoryCap(category: CategoryId): number {
   return category === "kindness" ? MAX_KINDNESS : MAX_PER_CATEGORY;
@@ -20,6 +21,8 @@ export interface SelectCounts {
   selected: number;
   toppedUp: number;
   relaxedSourceCap: boolean;
+  /** candidates passed over because their topic already had MAX_PER_TOPIC stories */
+  topicCapped: number;
   perCategory: Record<string, number>;
   perSource: Record<string, number>;
 }
@@ -28,7 +31,11 @@ export interface SelectCounts {
  * Per-source caps count by publisher name, so the four ScienceDaily feeds
  * share one allowance rather than getting four each.
  */
-export function select(triaged: Triaged[]): { picked: Triaged[]; counts: SelectCounts } {
+export function select(
+  triaged: Triaged[],
+  /** item id -> narrow topic label, from pipeline/topics.ts (optional) */
+  topicOf: Map<string, string> = new Map(),
+): { picked: Triaged[]; counts: SelectCounts } {
   const candidates = triaged
     .filter((t) => t.keep && t.score >= 6)
     .sort(
@@ -41,10 +48,22 @@ export function select(triaged: Triaged[]): { picked: Triaged[]; counts: SelectC
   const pickedIds = new Set<string>();
   const perSource = new Map<string, number>();
   const perCategory = new Map<CategoryId, number>();
+  const perTopic = new Map<string, number>();
+  const topicCappedIds = new Set<string>();
+
+  /** True when this candidate's topic is already full. Never relaxed: variety is the point. */
+  const topicFull = (t: Triaged) => {
+    const topic = topicOf.get(t.item.id);
+    if (!topic || (perTopic.get(topic) ?? 0) < MAX_PER_TOPIC) return false;
+    topicCappedIds.add(t.item.id);
+    return true;
+  };
 
   const take = (t: Triaged) => {
     picked.push(t);
     pickedIds.add(t.item.id);
+    const topic = topicOf.get(t.item.id);
+    if (topic) perTopic.set(topic, (perTopic.get(topic) ?? 0) + 1);
     perSource.set(t.item.sourceName, (perSource.get(t.item.sourceName) ?? 0) + 1);
     perCategory.set(t.category, (perCategory.get(t.category) ?? 0) + 1);
   };
@@ -55,6 +74,7 @@ export function select(triaged: Triaged[]): { picked: Triaged[]; counts: SelectC
       if (pickedIds.has(t.item.id)) continue;
       if ((perSource.get(t.item.sourceName) ?? 0) >= sourceCap) continue;
       if ((perCategory.get(t.category) ?? 0) >= categoryCap(t.category)) continue;
+      if (topicFull(t)) continue;
       take(t);
     }
   };
@@ -70,6 +90,7 @@ export function select(triaged: Triaged[]): { picked: Triaged[]; counts: SelectC
       if (picked.length >= CEILING) break;
       if (t.category !== category || pickedIds.has(t.item.id)) continue;
       if ((perSource.get(t.item.sourceName) ?? 0) >= RELAXED_MAX_PER_SOURCE) continue;
+      if (topicFull(t)) continue;
       take(t);
       toppedUp++;
     }
@@ -91,6 +112,7 @@ export function select(triaged: Triaged[]): { picked: Triaged[]; counts: SelectC
       selected: picked.length,
       toppedUp,
       relaxedSourceCap,
+      topicCapped: topicCappedIds.size,
       perCategory: Object.fromEntries(perCategory),
       perSource: Object.fromEntries(perSource),
     },

@@ -1,7 +1,7 @@
 "use client";
 
 import { Drawer } from "@base-ui/react/drawer";
-import { ArrowUpRight } from "lucide-react";
+import { ArrowUpRight, X } from "lucide-react";
 import { STAGE_HINTS, STAGE_LABELS } from "@/lib/categories";
 import { formatPublished } from "@/lib/format";
 import { storyPath } from "@/lib/share";
@@ -32,9 +32,13 @@ export function StoryDrawer({
           <Drawer.Popup
             className="drawer-popup"
             style={story ? categoryVars(story.category) : undefined}
-            // Start at the top of the sheet, not on the first link.
-            initialFocus={false}
           >
+            {/* Swiping down and tapping outside also close it, but neither is visible. */}
+            <div className="drawer-bar">
+              <Drawer.Close className="icon-btn drawer-close" aria-label="Close">
+                <X aria-hidden="true" />
+              </Drawer.Close>
+            </div>
             <div className="drawer-handle" aria-hidden="true" />
             {story && (
               <Drawer.Content>

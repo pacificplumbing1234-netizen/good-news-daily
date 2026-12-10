@@ -2,6 +2,7 @@ import pLimit from "p-limit";
 import type { StoryImage } from "../lib/types";
 import type { Enriched } from "./enrich";
 import { fetchText } from "./fetch";
+import { probePhoto, type Dimensions } from "./image-size";
 import { decodeEntities } from "./normalize";
 import { ROBOTS_TOKEN, USER_AGENT } from "./sources";
 
@@ -12,6 +13,8 @@ export interface ImageCounts {
   none: number;
   robotsBlocked: number;
   pexelsRequests: number;
+  /** photos that failed the size bar and were passed over */
+  rejected: number;
 }
 
 // ---- robots.txt ------------------------------------------------------------
@@ -145,78 +148,125 @@ async function searchPexels(query: string, key: string, used: Set<number>): Prom
 
 // ---- main ------------------------------------------------------------------
 
-export async function resolveImages(
-  stories: Enriched[],
+/** What the image step needs to know about one story. */
+export interface PhotoRequest {
+  id: string;
+  /** canonical article URL */
+  url: string;
+  sourceName: string;
+  /** image found in the feed item, if any */
+  feedImageUrl?: string;
+  /** stock photo search words */
+  imageQuery?: string;
+}
+
+export async function resolvePhotos(
+  requests: PhotoRequest[],
   log: (msg: string) => void,
 ): Promise<{ images: Map<string, StoryImage>; counts: ImageCounts }> {
-  const counts: ImageCounts = { feed: 0, ogImage: 0, pexels: 0, none: 0, robotsBlocked: 0, pexelsRequests: 0 };
+  const counts: ImageCounts = {
+    feed: 0,
+    ogImage: 0,
+    pexels: 0,
+    none: 0,
+    robotsBlocked: 0,
+    pexelsRequests: 0,
+    rejected: 0,
+  };
   const images = new Map<string, StoryImage>();
   const pexelsKey = process.env.PEXELS_API_KEY?.trim();
-  if (!pexelsKey) log("PEXELS_API_KEY not set: stories without a publisher image get the designed gradient card");
+  if (!pexelsKey) log("PEXELS_API_KEY not set: stories without a usable publisher image get the designed color panel");
   const usedPexels = new Set<number>();
 
   // Hotlink only, never re-host. A small concurrency limit keeps us polite.
   const limit = pLimit(4);
   await Promise.all(
-    stories.map((story) =>
+    requests.map((req) =>
       limit(async () => {
-        const { item } = story.triaged;
-        const publisher = (url: string): StoryImage => ({
+        const publisher = (url: string, size: Dimensions | null): StoryImage => ({
           url,
           kind: "publisher",
-          credit: `Photo: ${item.sourceName}`,
-          creditUrl: item.url,
-          alt: `Photo from the ${item.sourceName} story`,
+          credit: `Photo: ${req.sourceName}`,
+          creditUrl: req.url,
+          alt: `Photo from the ${req.sourceName} story`,
+          ...(size ? { width: size.width, height: size.height } : {}),
         });
+        /** Applies the quality bar (pipeline/image-size.ts). */
+        const usable = async (url: string, from: string): Promise<Dimensions | null | false> => {
+          const verdict = await probePhoto(url);
+          if (verdict.ok) return verdict.size;
+          counts.rejected++;
+          log(`photo skipped for ${req.id} (${from}): ${verdict.reason}`);
+          return false;
+        };
 
         // 1. The feed's own image.
-        if (item.imageUrl) {
-          counts.feed++;
-          images.set(item.id, publisher(item.imageUrl));
-          return;
+        if (req.feedImageUrl) {
+          const size = await usable(req.feedImageUrl, "feed");
+          if (size !== false) {
+            counts.feed++;
+            images.set(req.id, publisher(req.feedImageUrl, size));
+            return;
+          }
         }
 
         // 2. The article's og:image: one GET, first 64 KB only, if robots.txt allows.
-        if (await robotsAllows(item.url)) {
-          const res = await fetchText(item.url, {
+        if (await robotsAllows(req.url)) {
+          const res = await fetchText(req.url, {
             timeoutMs: 5000,
             maxBytes: 64 * 1024,
             accept: "text/html,application/xhtml+xml;q=0.9,*/*;q=0.5",
           });
-          const og = res.ok ? extractOgImage(res.text, res.finalUrl ?? item.url) : undefined;
-          if (og) {
-            counts.ogImage++;
-            images.set(item.id, publisher(og));
-            return;
+          const og = res.ok ? extractOgImage(res.text, res.finalUrl ?? req.url) : undefined;
+          if (og && og !== req.feedImageUrl) {
+            const size = await usable(og, "og:image");
+            if (size !== false) {
+              counts.ogImage++;
+              images.set(req.id, publisher(og, size));
+              return;
+            }
           }
         } else {
           counts.robotsBlocked++;
         }
 
         // 3. Pexels stock photo (credit to the photographer and Pexels is required).
-        if (pexelsKey && story.imageQuery) {
+        if (pexelsKey && req.imageQuery) {
           counts.pexelsRequests++;
-          const photo = await searchPexels(story.imageQuery, pexelsKey, usedPexels);
+          const photo = await searchPexels(req.imageQuery, pexelsKey, usedPexels);
           if (photo) {
             counts.pexels++;
-            images.set(item.id, {
+            images.set(req.id, {
               url: photo.src.portrait ?? photo.src.large2x ?? photo.src.large,
               kind: "pexels",
               credit: `Photo by ${photo.photographer} on Pexels`,
               creditUrl: photo.url,
               photographerUrl: photo.photographer_url,
-              alt: photo.alt?.trim() || `Stock photo: ${story.imageQuery}`,
+              alt: photo.alt?.trim() || `Stock photo: ${req.imageQuery}`,
             });
             return;
           }
         }
 
-        // 4. No image: the card draws a gradient in the category color.
+        // 4. No image: the card draws a panel in the category color.
         counts.none++;
-        images.set(item.id, { kind: "none", alt: "" });
+        images.set(req.id, { kind: "none", alt: "" });
       }),
     ),
   );
 
   return { images, counts };
+}
+
+export function resolveImages(stories: Enriched[], log: (msg: string) => void) {
+  return resolvePhotos(
+    stories.map((story) => ({
+      id: story.triaged.item.id,
+      url: story.triaged.item.url,
+      sourceName: story.triaged.item.sourceName,
+      feedImageUrl: story.triaged.item.imageUrl,
+      imageQuery: story.imageQuery,
+    })),
+    log,
+  );
 }

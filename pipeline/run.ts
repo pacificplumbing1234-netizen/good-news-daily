@@ -19,6 +19,7 @@ import { prefilter } from "./prefilter";
 import { findRepeatIds } from "./repeats";
 import { CEILING, FLOOR, orderFeed, select } from "./select";
 import { SOURCES } from "./sources";
+import { findTopics } from "./topics";
 import {
   DATA_DIR,
   loadFeedsHealth,
@@ -168,9 +169,21 @@ async function main() {
   if (tri.counts.failedBatches > 0) warn(`${tri.counts.failedBatches} triage batches were skipped`);
 
   // 7. Select
-  const sel = select(tri.results);
+  // Group the day's keepers by narrow topic so no subject shows up three times.
+  const topicOf = await findTopics(
+    tri.results.filter((t) => t.keep),
+    log,
+  );
+  const topicSizes: Record<string, number> = {};
+  for (const topic of topicOf.values()) topicSizes[topic] = (topicSizes[topic] ?? 0) + 1;
+  report.topics = topicSizes;
+
+  const sel = select(tri.results, topicOf);
   report.select = sel.counts;
-  log(`selected ${sel.counts.selected} of ${sel.counts.candidates} candidates`);
+  log(
+    `selected ${sel.counts.selected} of ${sel.counts.candidates} candidates` +
+      (sel.counts.topicCapped ? ` (${sel.counts.topicCapped} passed over as a third of the same topic)` : ""),
+  );
   if (sel.counts.relaxedSourceCap) warn("per-source cap was relaxed to 6 to reach the floor");
   if (sel.picked.length === 0) throw new Error("triage found no stories that clear the bar");
 

@@ -127,6 +127,11 @@ function upscaleScienceXThumb(url: string): string {
   return url.replace(/(b-cdn\.net\/csz\/news\/)tmb\//i, "$1800a/");
 }
 
+/** UN News feeds link a 560x340 crop; its media server also serves the same photo at 1170x530. */
+function upscaleUnNewsThumb(url: string): string {
+  return url.replace(/(entermediadb\.net\/.+\/)image560x340cropped(\.jpe?g)$/i, "$1image1170x530cropped$2");
+}
+
 function cleanImageUrl(raw: string | undefined, base: string): string | undefined {
   if (!raw) return undefined;
   try {
@@ -135,7 +140,7 @@ function cleanImageUrl(raw: string | undefined, base: string): string | undefine
     if (u.protocol !== "https:") return undefined;
     if (/\.(svg|gif)(\?|$)/i.test(u.pathname)) return undefined;
     if (/gravatar\.com|feedburner|pixel|\/emoji\/|1x1|spacer/i.test(u.toString())) return undefined;
-    return upscaleScienceXThumb(upscaleWordPressThumb(u.toString()));
+    return upscaleUnNewsThumb(upscaleScienceXThumb(upscaleWordPressThumb(u.toString())));
   } catch {
     return undefined;
   }

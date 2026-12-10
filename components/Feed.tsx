@@ -43,7 +43,7 @@ export function Feed({
   const [minutes, setMinutes] = useState(0);
   const [endReached, setEndReached] = useState(false);
   const [resume, setResume] = useState<{ index: number; leaving: boolean } | null>(null);
-  const [showTapHint, setShowTapHint] = useState(false);
+  const [newcomer, setNewcomer] = useState(false);
 
   const [drawerOpen, setDrawerOpen] = useState(false);
   const [drawerStory, setDrawerStory] = useState<Story | null>(null);
@@ -58,7 +58,7 @@ export function Feed({
     lastInteraction.current = Date.now();
     /* eslint-disable react-hooks/set-state-in-effect -- hydrating from localStorage, which the server cannot see */
     setSeenCount(progress.seenIds.length);
-    setShowTapHint(!getFlag("opened-a-story"));
+    setNewcomer(!getFlag("has-swiped"));
 
     // Same-day return visit: offer to resume at the first unseen card.
     if (!lead && progress.seenIds.length > 0) {
@@ -97,7 +97,13 @@ export function Feed({
           }
 
           setActiveIndex(index);
-          if (index > 0) dismissResume(); // the resume offer steps aside once the reader moves on
+          if (index > 0) {
+            dismissResume(); // the resume offer steps aside once the reader moves on
+            if (!getFlag("has-swiped")) {
+              setFlag("has-swiped"); // they know how it works now
+              setNewcomer(false);
+            }
+          }
           if (index === total) {
             setEndReached(true);
             setMinutes(Math.round((progressRef.current?.activeMs ?? 0) / 60_000));
@@ -260,15 +266,23 @@ export function Feed({
   const openStory = useCallback((story: Story) => {
     setDrawerStory(story);
     setDrawerOpen(true);
-    setFlag("opened-a-story");
-    setShowTapHint(false);
   }, []);
 
+  // Shared links: the recipient came for this one story, so show its summary
+  // without making them discover the tap. The card appears first, then the sheet.
+  useEffect(() => {
+    if (!lead) return;
+    const t = window.setTimeout(() => {
+      setDrawerStory(lead);
+      setDrawerOpen(true);
+    }, 650);
+    return () => window.clearTimeout(t);
+  }, [lead]);
+
+  // The first card says what this is and that it ends.
   const firstHint = lead
-    ? "Shared with you. Swipe up to keep going"
-    : showTapHint
-      ? "Tap for the summary, swipe up for the next one"
-      : undefined;
+    ? "Shared with you. Swipe up for today's good news."
+    : `${total} good things today, then it ends.${newcomer ? " Swipe up to begin." : ""}`;
 
   return (
     <main className="shell">
@@ -303,7 +317,7 @@ export function Feed({
         />
       </div>
 
-      {resume && (
+      {resume && activeIndex === 0 && (
         <div className="resume-wrap">
           <button
             type="button"

@@ -24,7 +24,9 @@
         "kind": "publisher",
         "credit": "Photo: Human Progress",
         "creditUrl": "https://humanprogress.org/global-deaths-from-unsafe-water-and-sanitation-nearly-halved/",
-        "alt": "Photo from the Human Progress story"
+        "alt": "Photo from the Human Progress story",
+        "width": 1024,
+        "height": 1024
       },
       "score": 9
     },
@@ -51,7 +53,9 @@
         "kind": "publisher",
         "credit": "Photo: Human Progress",
         "creditUrl": "https://humanprogress.org/otters-are-now-widespread-across-wales-survey-finds/",
-        "alt": "Photo from the Human Progress story"
+        "alt": "Photo from the Human Progress story",
+        "width": 1024,
+        "height": 1024
       },
       "score": 8
     },
@@ -76,7 +80,9 @@
         "kind": "publisher",
         "credit": "Photo: Medical Xpress",
         "creditUrl": "https://medicalxpress.com/news/2026-12-women-early-stage-her2-positive.html",
-        "alt": "Photo from the Medical Xpress story"
+        "alt": "Photo from the Medical Xpress story",
+        "width": 800,
+        "height": 530
       },
       "score": 8
     },
@@ -103,7 +109,9 @@
         "kind": "publisher",
         "credit": "Photo: Good News Network",
         "creditUrl": "https://www.goodnewsnetwork.org/countrys-few-remaining-old-growth-oak-forests-protected-from-logging-after-rapid-fundraiser/",
-        "alt": "Photo from the Good News Network story"
+        "alt": "Photo from the Good News Network story",
+        "width": 1120,
+        "height": 693
       },
       "score": 8
     },
@@ -129,7 +137,9 @@
         "kind": "publisher",
         "credit": "Photo: Good Good Good",
         "creditUrl": "https://www.goodgoodgood.co/articles/electric-vehicles-outselling-gas-europe",
-        "alt": "Photo from the Good Good Good story"
+        "alt": "Photo from the Good Good Good story",
+        "width": 1200,
+        "height": 675
       },
       "score": 8
     },
@@ -156,7 +166,9 @@
         "kind": "publisher",
         "credit": "Photo: Vox Future Perfect",
         "creditUrl": "https://www.vox.com/future-perfect/513783/wastewater-recycling-toilet-tap-drinking-water-singapore",
-        "alt": "Photo from the Vox Future Perfect story"
+        "alt": "Photo from the Vox Future Perfect story",
+        "width": 1920,
+        "height": 1280
       },
       "score": 8
     },
@@ -183,7 +195,9 @@
         "kind": "publisher",
         "credit": "Photo: Good News Network",
         "creditUrl": "https://www.goodnewsnetwork.org/atlanta-hospital-becomes-first-in-us-history-to-perform-1000-transplants-in-a-single-year/",
-        "alt": "Photo from the Good News Network story"
+        "alt": "Photo from the Good News Network story",
+        "width": 1299,
+        "height": 750
       },
       "score": 8
     },
@@ -209,7 +223,9 @@
         "kind": "publisher",
         "credit": "Photo: Anthropocene Magazine",
         "creditUrl": "https://www.anthropocenemagazine.org/2026/12/electric-plasma-cooked-cement-in-seconds-cements-carbon-problem-may-never-be-the-same/",
-        "alt": "Photo from the Anthropocene Magazine story"
+        "alt": "Photo from the Anthropocene Magazine story",
+        "width": 795,
+        "height": 525
       },
       "score": 6
     },
@@ -236,7 +252,9 @@
         "kind": "publisher",
         "credit": "Photo: Human Progress",
         "creditUrl": "https://humanprogress.org/fire-management-cut-late-season-savanna-fires-in-australia/",
-        "alt": "Photo from the Human Progress story"
+        "alt": "Photo from the Human Progress story",
+        "width": 1024,
+        "height": 1024
       },
       "score": 8
     },
@@ -262,7 +280,9 @@
         "kind": "publisher",
         "credit": "Photo: Electrek",
         "creditUrl": "https://electrek.co/2026/12/09/global-ev-sales-hit-a-2026-high-as-plug-in-hybrids-stumble/",
-        "alt": "Photo from the Electrek story"
+        "alt": "Photo from the Electrek story",
+        "width": 1600,
+        "height": 800
       },
       "score": 8
     },
@@ -284,11 +304,13 @@
       },
       "publishedAt": "2026-12-09T12:00:00.000Z",
       "image": {
-        "url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/22-05-2026-UNFPA-Cent-African-Rep-01.jpg/image560x340cropped.jpg",
+        "url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/22-05-2026-UNFPA-Cent-African-Rep-01.jpg/image1170x530cropped.jpg",
         "kind": "publisher",
         "credit": "Photo: UN News",
         "creditUrl": "https://news.un.org/feed/view/en/story/2026/12/1168965",
-        "alt": "Photo from the UN News story"
+        "alt": "Photo from the UN News story",
+        "width": 1171,
+        "height": 530
       },
       "score": 8
     },
@@ -315,7 +337,9 @@
         "kind": "publisher",
         "credit": "Photo: Phys.org",
         "creditUrl": "https://phys.org/news/2026-12-nonviolent-action-peacebuilding-state-repression.html",
-        "alt": "Photo from the Phys.org story"
+        "alt": "Photo from the Phys.org story",
+        "width": 800,
+        "height": 530
       },
       "score": 7
     },
@@ -341,7 +365,9 @@
         "kind": "publisher",
         "credit": "Photo: ScienceDaily",
         "creditUrl": "https://www.sciencedaily.com/releases/2026/12/261209014632.htm",
-        "alt": "Photo from the ScienceDaily story"
+        "alt": "Photo from the ScienceDaily story",
+        "width": 1920,
+        "height": 1080
       },
       "score": 6
     },
@@ -368,7 +394,9 @@
         "kind": "publisher",
         "credit": "Photo: CleanTechnica",
         "creditUrl": "https://cleantechnica.com/2026/12/08/report-u-s-solar-capacity-surpasses-300-gw-as-solar-storage-drive-76-of-2026-grid-capacity-additions/",
-        "alt": "Photo from the CleanTechnica story"
+        "alt": "Photo from the CleanTechnica story",
+        "width": 1100,
+        "height": 619
       },
       "score": 8
     },
@@ -395,7 +423,9 @@
         "kind": "publisher",
         "credit": "Photo: Yale Climate Connections",
         "creditUrl": "https://yaleclimateconnections.org/2026/12/tribal-groups-are-bringing-bison-back-solar-energy-is-powering-their-work/",
-        "alt": "Photo from the Yale Climate Connections story"
+        "alt": "Photo from the Yale Climate Connections story",
+        "width": 1024,
+        "height": 576
       },
       "score": 7
     },
@@ -421,7 +451,9 @@
         "kind": "publisher",
         "credit": "Photo: Medical Xpress",
         "creditUrl": "https://medicalxpress.com/news/2026-12-calcineurin-inhibitors-proteinuria-genetic-podocytopathies.html",
-        "alt": "Photo from the Medical Xpress story"
+        "alt": "Photo from the Medical Xpress story",
+        "width": 800,
+        "height": 452
       },
       "score": 7
     },
@@ -444,7 +476,7 @@
       },
       "publishedAt": "2026-12-08T12:00:00.000Z",
       "image": {
-        "url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/08-12-2026-UNHCR-Syria.jpg/image560x340cropped.jpg",
+        "url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/08-12-2026-UNHCR-Syria.jpg/image1170x530cropped.jpg",
         "kind": "publisher",
         "credit": "Photo: UN News",
         "creditUrl": "https://news.un.org/feed/view/en/story/2026/12/1168961",
@@ -474,7 +506,9 @@
         "kind": "publisher",
         "credit": "Photo: Happy Eco News",
         "creditUrl": "https://happyeconews.com/listening-to-forests-to-protect-biodiversity/",
-        "alt": "Photo from the Happy Eco News story"
+        "alt": "Photo from the Happy Eco News story",
+        "width": 750,
+        "height": 563
       },
       "score": 6
     },
@@ -501,7 +535,9 @@
         "kind": "publisher",
         "credit": "Photo: Human Progress",
         "creditUrl": "https://humanprogress.org/fish-diversity-rose-in-englands-rivers-and-estuaries/",
-        "alt": "Photo from the Human Progress story"
+        "alt": "Photo from the Human Progress story",
+        "width": 1024,
+        "height": 1024
       },
       "score": 7
     },
@@ -528,7 +564,9 @@
         "kind": "publisher",
         "credit": "Photo: CleanTechnica",
         "creditUrl": "https://cleantechnica.com/2026/12/08/environmental-advocates-renew-support-for-offshore-wind-as-americas-first-offshore-wind-project-reaches-a-decade-of-power/",
-        "alt": "Photo from the CleanTechnica story"
+        "alt": "Photo from the CleanTechnica story",
+        "width": 800,
+        "height": 445
       },
       "score": 7
     },
@@ -554,7 +592,9 @@
         "kind": "publisher",
         "credit": "Photo: Medical Xpress",
         "creditUrl": "https://medicalxpress.com/news/2026-12-mri-patients-early-stage-breast.html",
-        "alt": "Photo from the Medical Xpress story"
+        "alt": "Photo from the Medical Xpress story",
+        "width": 800,
+        "height": 530
       },
       "score": 7
     },
@@ -580,7 +620,9 @@
         "kind": "publisher",
         "credit": "Photo: The Optimist Daily",
         "creditUrl": "https://www.optimistdaily.com/2026/12/same-sex-marriage-in-japan-gets-its-first-court-recognition/",
-        "alt": "Photo from the The Optimist Daily story"
+        "alt": "Photo from the The Optimist Daily story",
+        "width": 1000,
+        "height": 667
       },
       "score": 7
     },
@@ -607,7 +649,9 @@
         "kind": "publisher",
         "credit": "Photo: Good News Network",
         "creditUrl": "https://www.goodnewsnetwork.org/teen-turns-chicken-coop-into-support-for-students-in-zimbabwe/",
-        "alt": "Photo from the Good News Network story"
+        "alt": "Photo from the Good News Network story",
+        "width": 1280,
+        "height": 853
       },
       "score": 7
     },
@@ -634,7 +678,9 @@
         "kind": "publisher",
         "credit": "Photo: Smithsonian Magazine",
         "creditUrl": "https://www.smithsonianmag.com/smart-news/scientists-flew-a-drone-through-whale-blows-to-collect-the-creatures-snot-its-a-promising-new-way-to-sample-the-animals-dna-180989994/",
-        "alt": "Photo from the Smithsonian Magazine story"
+        "alt": "Photo from the Smithsonian Magazine story",
+        "width": 1599,
+        "height": 1066
       },
       "score": 6
     },
@@ -661,7 +707,9 @@
         "kind": "publisher",
         "credit": "Photo: The Optimist Daily",
         "creditUrl": "https://www.optimistdaily.com/2026/12/why-bristol-is-turning-rooftops-streets-and-harbors-into-wetlands/",
-        "alt": "Photo from the The Optimist Daily story"
+        "alt": "Photo from the The Optimist Daily story",
+        "width": 1000,
+        "height": 667
       },
       "score": 6
     },
@@ -687,7 +735,9 @@
         "kind": "publisher",
         "credit": "Photo: Good News Network",
         "creditUrl": "https://www.goodnewsnetwork.org/farmers-and-wildlife-alike-flourishing-with-drought-busting-weather-trends-in-north-africa/",
-        "alt": "Photo from the Good News Network story"
+        "alt": "Photo from the Good News Network story",
+        "width": 1333,
+        "height": 750
       },
       "score": 7
     },
@@ -713,7 +763,9 @@
         "kind": "publisher",
         "credit": "Photo: Medical Xpress",
         "creditUrl": "https://medicalxpress.com/news/2026-12-axillary-safely-omitted-breast-cancer.html",
-        "alt": "Photo from the Medical Xpress story"
+        "alt": "Photo from the Medical Xpress story",
+        "width": 800,
+        "height": 530
       },
       "score": 7
     },
@@ -740,7 +792,9 @@
         "kind": "publisher",
         "credit": "Photo: Good News Network",
         "creditUrl": "https://www.goodnewsnetwork.org/local-farmers-volunteer-to-harvest-firefighters-barley-after-he-was-injured-battling-crop-fires/",
-        "alt": "Photo from the Good News Network story"
+        "alt": "Photo from the Good News Network story",
+        "width": 1124,
+        "height": 635
       },
       "score": 7
     },
@@ -767,7 +821,9 @@
         "kind": "publisher",
         "credit": "Photo: KQED",
         "creditUrl": "https://ww2.kqed.org/news/2026/12/09/san-jose-approves-data-center-standards-bucking-moratorium-trend/",
-        "alt": "Photo from the KQED story"
+        "alt": "Photo from the KQED story",
+        "width": 1999,
+        "height": 1333
       },
       "score": 6
     },
@@ -794,7 +850,9 @@
         "kind": "publisher",
         "credit": "Photo: KQED",
         "creditUrl": "https://ww2.kqed.org/news/2026/12/09/us-supreme-court-rejects-geo-groups-appeals-affirms-wage-and-safety-protections-for-detainees/",
-        "alt": "Photo from the KQED story"
+        "alt": "Photo from the KQED story",
+        "width": 2000,
+        "height": 1333
       },
       "score": 6
     },
@@ -815,11 +873,8 @@
       },
       "publishedAt": "2026-12-07T21:50:14.000Z",
       "image": {
-        "url": "https://th-thumbnailer.cdn-si-edu.com/9ASgAdvchK5sOfqNXtKlujbL9ec=/420x240/filters:focal(1000x624:1001x625)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/e5/eb/e5eb358b-d171-43f0-9a84-037dc76f8084/carina-nebula.jpg",
-        "kind": "publisher",
-        "credit": "Photo: Smithsonian Magazine",
-        "creditUrl": "https://www.smithsonianmag.com/smart-news/see-the-first-dazzling-images-snapped-by-nasas-nancy-grace-roman-space-telescope-which-is-still-en-route-to-its-final-destination-180989997/",
-        "alt": "Photo from the Smithsonian Magazine story"
+        "kind": "none",
+        "alt": ""
       },
       "score": 6
     },
@@ -846,7 +901,9 @@
         "kind": "publisher",
         "credit": "Photo: Civil Eats",
         "creditUrl": "https://civileats.com/2026/12/09/the-organizers-who-helped-detroit-became-a-leader-in-urban-agriculture/",
-        "alt": "Photo from the Civil Eats story"
+        "alt": "Photo from the Civil Eats story",
+        "width": 1200,
+        "height": 800
       },
       "score": 6
     }

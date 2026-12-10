@@ -8,7 +8,12 @@ export function ProgressCount({
   dateLabel: string;
 }) {
   return (
-    <span className="count glass" aria-label={`Story ${index + 1} of ${total}, ${dateLabel}`}>
+    // role="img" makes the label valid on a span and reads the pill as one phrase.
+    <span
+      className="count glass"
+      role="img"
+      aria-label={`Story ${index + 1} of ${total}, ${dateLabel}`}
+    >
       <span aria-hidden="true">
         {index + 1} / {total}
       </span>

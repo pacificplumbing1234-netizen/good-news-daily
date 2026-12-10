@@ -17,3 +17,18 @@ export function formatPublished(iso: string): string {
   if (Number.isNaN(t.getTime())) return "";
   return `${MONTHS[t.getUTCMonth()]} ${t.getUTCDate()}, ${t.getUTCFullYear()}`;
 }
+
+/**
+ * The opening sentence of a two-sentence summary, for the card face.
+ * A sentence ends at . ! or ? followed by a space and a capital (or the end),
+ * so decimals such as "3.8 million" do not split it.
+ */
+export function firstSentence(text: string): string {
+  const trimmed = text.trim();
+  const match = trimmed.match(/^[\s\S]*?[.!?](?=["”')\]]?\s+["“'(\[]?[A-Z0-9]|["”')\]]?$)/);
+  if (!match) return trimmed;
+  const end = match[0].length;
+  // keep a closing quote or bracket that belongs to the sentence
+  const closer = /^["”')\]]/.test(trimmed.slice(end)) ? 1 : 0;
+  return trimmed.slice(0, end + closer);
+}

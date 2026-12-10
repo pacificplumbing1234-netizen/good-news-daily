@@ -32,6 +32,9 @@ export interface StoryImage {
   creditUrl?: string;
   /** Pexels only: the photographer's profile, linked alongside Pexels. */
   photographerUrl?: string;
+  /** Pixel size of the source file, when the pipeline could read it. */
+  width?: number;
+  height?: number;
   alt: string;
 }
 

@@ -9,6 +9,10 @@ on:
         description: "How far back to look, for example 36h or 72h"
         required: false
         default: "36h"
+      publish:
+        description: "Publish the result. Untick for a test run that changes nothing on the site."
+        type: boolean
+        default: true
 
 permissions:
   contents: write
@@ -38,13 +42,16 @@ jobs:
           fi
 
       - name: Build today's edition
-        run: npm run pipeline -- --since="$SINCE"
+        run: npm run pipeline -- --since="$SINCE" $DRY
         env:
           SINCE: ${{ inputs.since || '36h' }}
+          # A manual run with "publish" unticked builds everything and commits nothing.
+          DRY: ${{ github.event_name == 'workflow_dispatch' && !inputs.publish && '--dry' || '' }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
 
       - name: Commit edition
+        if: github.event_name != 'workflow_dispatch' || inputs.publish
         run: |
           git config user.name "good-news-bot"
           git config user.email "github-actions[bot]@users.noreply.github.com"

@@ -63,7 +63,7 @@ export function EndScreen({
     }
   }, [active]);
 
-  const n = seenCount > 0 ? Math.min(seenCount, total) : total;
+  const n = Math.min(seenCount, total);
   const tally = CATEGORY_IDS.filter((c) => counts[c] > 0);
   let i = 0;
   const step = () => ({ "--i": i++ }) as CSSProperties;
@@ -98,8 +98,21 @@ export function EndScreen({
         <h2 id="end-title" className="end-title" style={step()}>
           You&rsquo;re all caught up.
         </h2>
+        {/* Say "N of 32" when some were skipped, so this never disagrees with the tally below. */}
         <p className="end-count" style={step()}>
-          You took in <strong>{n}</strong> good {n === 1 ? "thing" : "things"} today.
+          {seenCount <= 0 ? (
+            <>
+              Today had <strong>{total}</strong> good things.
+            </>
+          ) : n >= total ? (
+            <>
+              You took in all <strong>{total}</strong> good things today.
+            </>
+          ) : (
+            <>
+              You took in <strong>{n}</strong> of {total} good things today.
+            </>
+          )}
         </p>
 
         <p className="end-affirm" style={step()}>
