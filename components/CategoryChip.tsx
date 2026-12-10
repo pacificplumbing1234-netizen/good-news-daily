@@ -1,6 +1,7 @@
 import {
   BookOpen,
   Brain,
+  Droplets,
   FlaskConical,
   HandHeart,
   HeartPulse,
@@ -9,6 +10,7 @@ import {
   Sun,
   TrendingUp,
   Users,
+  Venus,
   type LucideIcon,
 } from "lucide-react";
 import type { CSSProperties } from "react";
@@ -26,6 +28,8 @@ export const CATEGORY_ICONS: Record<CategoryId, LucideIcon> = {
   kindness: HandHeart,
   animals: PawPrint,
   learning: BookOpen,
+  women: Venus,
+  poverty: Droplets,
 };
 
 /** CSS custom properties that tint a subtree in a category's color. */

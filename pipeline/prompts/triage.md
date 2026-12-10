@@ -18,6 +18,11 @@ Keep (score 6 to 10):
   sanctuaries, or rehoming at real scale
 - Learning and culture: schools, literacy, or graduation improving; libraries and free
   learning opened up; a language, artwork, or heritage site saved, restored, or returned
+- Women and girls: girls getting into school and staying there, child marriage and FGM
+  falling, safer pregnancy and birth, women gaining rights, land, pay, credit, or safety
+- People leaving poverty: a village getting a well, clean water, toilets, electricity,
+  clinics, or roads; hunger falling; cash, jobs, or homes reaching people who lacked them.
+  Small is fine when it is real and specific (one community, one project, counted results)
 
 Reject (keep = false):
 - Partisan politics, elections, campaigns, politicians as the subject, culture-war topics
@@ -56,13 +61,17 @@ Categories:
 - science: research findings, space, new tools and knowledge
 - planet: habitats and ecosystems (restoration, reforestation, protected areas, cleaner rivers and air)
 - energy: renewables deployed, records, climate solutions at scale
-- progress: poverty, rights, access, safety, justice
+- progress: rights, access, safety, justice, and whole-country gains that fit nowhere else
 - community: cities and neighborhoods solving problems, local wins
 - wellbeing: mental health advances with evidence, happiness and connection research
 - kindness: people doing good with real impact
 - animals: specific animals or species (comebacks, welfare wins, rescues at scale).
   Use planet instead when the story is about a place or habitat
 - learning: education, literacy, libraries, languages, heritage, culture opened up
+- women: stories where women or girls are the ones whose lives improve. This wins over
+  learning, health, or progress when the story is about them (girls' schooling goes here)
+- poverty: basic needs reaching poor communities (water, food, power, shelter, income),
+  and poverty or hunger falling. This wins over progress and community for those stories
 
 Return one result for every item id you were given, in the same order.
 reason: at most 10 words. Never use em dashes.

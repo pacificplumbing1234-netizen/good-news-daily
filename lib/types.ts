@@ -13,6 +13,9 @@ export const CATEGORY_IDS = [
   // then have no count for these two, which readers of `counts` must allow.
   "animals",
   "learning",
+  // Added later the same day at Blake's request.
+  "women",
+  "poverty",
 ] as const;
 
 export type CategoryId = (typeof CATEGORY_IDS)[number];

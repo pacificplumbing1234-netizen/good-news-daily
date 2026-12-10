@@ -76,6 +76,20 @@ export const CATEGORIES: Record<CategoryId, CategoryMeta> = {
     deep: "#44590f",
     blurb: "Species coming back, animal welfare wins, rescues and sanctuaries at scale",
   },
+  women: {
+    id: "women",
+    label: "Women & Girls",
+    accent: "#f0d48a",
+    deep: "#66500f",
+    blurb: "Girls in school, safer births, women's rights, work, and safety",
+  },
+  poverty: {
+    id: "poverty",
+    label: "Out of Poverty",
+    accent: "#74d4f7",
+    deep: "#0e4d63",
+    blurb: "Clean water, food, power, homes, and income reaching the people who lacked them",
+  },
   learning: {
     id: "learning",
     label: "Learning & Culture",
