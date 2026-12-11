@@ -1970,9 +1970,9 @@ html[data-filtered] .feed:not([data-ready]) {
 .tile-headline {
   font-family: var(--font-serif);
   font-optical-sizing: auto;
-  font-size: 0.9375rem;
+  font-size: 0.8125rem;
   font-weight: 500;
-  line-height: 1.18;
+  line-height: 1.22;
   color: var(--color-paper);
   display: -webkit-box;
   -webkit-box-orient: vertical;
