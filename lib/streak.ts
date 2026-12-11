@@ -5,12 +5,30 @@
 // end screen. Days are the reader's own calendar days. The streak is the run
 // of counted days ending today, or ending yesterday when today is not counted
 // yet (it is still alive until midnight).
+//
+// Streak freezes: a missed day does not end the run while the reader holds a
+// freeze. Each missed day uses one. Everyone starts with one, earns another for
+// every EARN_EVERY days read, and can hold MAX_FREEZES. A frozen day bridges
+// the run but is not counted in its length. If a gap is longer than the
+// freezes held, the streak ends and the freezes are kept.
+//
+// A reader who is out of freezes can earn one at once by sending the app to
+// INVITES_PER_FREEZE friends (counted when the share sheet completes; with no
+// server there is no way to know the friend opened it). Earned on the day they
+// come back after a miss, it also restores the streak that miss just ended.
 
 import { useMemo, useSyncExternalStore } from "react";
 import { addDays, createLocalStore, localDay } from "./local";
 
 /** Days kept for the calendar. The lifetime count lives in `total`. */
 const MAX_DAYS = 400;
+
+export const MAX_FREEZES = 2;
+/** Days read to earn the next freeze. */
+export const EARN_EVERY = 7;
+const START_FREEZES = 1;
+/** Friends to send the app to for one freeze. */
+export const INVITES_PER_FREEZE = 2;
 
 interface StreakData {
   /** counted days, YYYY-MM-DD, ascending, unique */
@@ -20,12 +38,29 @@ interface StreakData {
   total: number;
   /** all stories read, ever */
   stories: number;
+  /** missed days a freeze covered, YYYY-MM-DD, ascending, unique */
+  frozen: string[];
+  /** freezes held, 0 to MAX_FREEZES */
+  freezes: number;
+  /** days read toward the next freeze, 0 to EARN_EVERY - 1 */
+  toward: number;
+  /** invitations sent toward the next freeze, 0 to INVITES_PER_FREEZE - 1 */
+  invites: number;
 }
 
 const DAY_RE = /^\d{4}-\d{2}-\d{2}$/;
 
 function parse(raw: string | null): StreakData {
-  const empty: StreakData = { days: [], best: 0, total: 0, stories: 0 };
+  const empty: StreakData = {
+    days: [],
+    best: 0,
+    total: 0,
+    stories: 0,
+    frozen: [],
+    freezes: START_FREEZES,
+    toward: 0,
+    invites: 0,
+  };
   if (!raw) return empty;
   try {
     const p = JSON.parse(raw) as Partial<StreakData>;
@@ -33,11 +68,24 @@ function parse(raw: string | null): StreakData {
       ? [...new Set(p.days.filter((d): d is string => typeof d === "string" && DAY_RE.test(d)))].sort()
       : [];
     const num = (v: unknown) => (typeof v === "number" && Number.isFinite(v) && v > 0 ? Math.floor(v) : 0);
+    const counted = new Set(days);
+    const frozen = Array.isArray(p.frozen)
+      ? [
+          ...new Set(
+            p.frozen.filter((d): d is string => typeof d === "string" && DAY_RE.test(d) && !counted.has(d)),
+          ),
+        ].sort()
+      : [];
     return {
       days,
       best: num(p.best),
       total: Math.max(num(p.total), days.length),
       stories: num(p.stories),
+      frozen,
+      // Readers from before freezes existed start with one, like everyone else.
+      freezes: typeof p.freezes === "number" ? Math.min(MAX_FREEZES, num(p.freezes)) : START_FREEZES,
+      toward: Math.min(EARN_EVERY - 1, num(p.toward)),
+      invites: Math.min(INVITES_PER_FREEZE - 1, num(p.invites)),
     };
   } catch {
     return empty;
@@ -46,15 +94,58 @@ function parse(raw: string | null): StreakData {
 
 const store = createLocalStore<StreakData>("gnd:streak", parse);
 
-/** Length of the run of counted days that ends on `end`. */
-function runEndingOn(days: ReadonlySet<string>, end: string): number {
+/**
+ * Days read in the run that ends on `end`. Frozen days keep the run going
+ * but are not counted. Zero when `end` is neither read nor frozen.
+ */
+function runEndingOn(days: ReadonlySet<string>, frozen: ReadonlySet<string>, end: string): number {
   let n = 0;
   let day = end;
-  while (days.has(day)) {
-    n++;
+  for (;;) {
+    if (days.has(day)) n++;
+    else if (!frozen.has(day)) break;
     day = addDays(day, -1);
   }
   return n;
+}
+
+/**
+ * Spend freezes on the days missed since the reader was last here, when there
+ * are enough to bridge the whole gap up to yesterday. Returns the same object
+ * when nothing changes.
+ */
+function settle(data: StreakData, today: string): StreakData {
+  if (data.freezes <= 0 || data.days.length === 0) return data;
+  const last = [...data.days, ...data.frozen].filter((d) => d < today).sort().pop();
+  if (!last) return data;
+  const missed: string[] = [];
+  for (let day = addDays(last, 1); day < today; day = addDays(day, 1)) {
+    missed.push(day);
+    if (missed.length > data.freezes) return data; // too long a gap: the streak ends
+  }
+  if (missed.length === 0) return data;
+  return {
+    ...data,
+    frozen: [...data.frozen, ...missed].sort().slice(-MAX_DAYS),
+    freezes: data.freezes - missed.length,
+  };
+}
+
+/**
+ * A run that a missed day has just ended, and that one more freeze would bring
+ * back today. Null when nothing was lost, or the gap is too long to bridge.
+ */
+function repairable(data: StreakData, today: string): { days: number } | null {
+  if (data.days.length === 0) return null;
+  const last = [...data.days, ...data.frozen].filter((d) => d < today).sort().pop();
+  if (!last) return null;
+  let gap = 0;
+  for (let day = addDays(last, 1); day < today; day = addDays(day, 1)) {
+    if (++gap > MAX_FREEZES) return null;
+  }
+  if (gap === 0 || gap - data.freezes !== 1) return null;
+  const days = runEndingOn(new Set(data.days), new Set(data.frozen), last);
+  return days > 0 ? { days } : null;
 }
 
 export interface Streak {
@@ -65,13 +156,31 @@ export interface Streak {
   stories: number;
   /** counted days, for the calendar */
   days: ReadonlySet<string>;
+  /** days a freeze covered, for the calendar */
+  frozen: ReadonlySet<string>;
+  /** freezes held right now */
+  freezes: number;
+  /** days of reading until the next freeze, or null when holding the most allowed */
+  nextFreezeIn: number | null;
+  /** missed days just before today that a freeze covered (0 when none) */
+  justFrozen: number;
+  /** invitations sent toward a freeze */
+  invites: number;
+  /** a streak a miss just ended, which one more freeze would restore today */
+  repair: { days: number } | null;
   today: string;
 }
 
-export function viewStreak(data: StreakData, today: string = localDay()): Streak {
+export function viewStreak(stored: StreakData, today: string = localDay()): Streak {
+  // Shown as if settled, so a saved streak never flashes as lost on arrival.
+  const data = settle(stored, today);
   const days = new Set(data.days);
+  const frozen = new Set(data.frozen);
   const doneToday = days.has(today);
-  const current = doneToday ? runEndingOn(days, today) : runEndingOn(days, addDays(today, -1));
+  const yesterday = addDays(today, -1);
+  const current = runEndingOn(days, frozen, doneToday ? today : yesterday);
+  let justFrozen = 0;
+  for (let day = yesterday; frozen.has(day); day = addDays(day, -1)) justFrozen++;
   return {
     current,
     doneToday,
@@ -79,23 +188,74 @@ export function viewStreak(data: StreakData, today: string = localDay()): Streak
     total: data.total,
     stories: data.stories,
     days,
+    frozen,
+    freezes: data.freezes,
+    nextFreezeIn: data.freezes >= MAX_FREEZES ? null : EARN_EVERY - data.toward,
+    justFrozen,
+    invites: data.invites,
+    repair: repairable(data, today),
     today,
   };
 }
 
+/**
+ * Save any freezes spent on missed days. Returns how many were used just now,
+ * and the streak they protected (0 freezes when nothing changed).
+ */
+export function settleStreak(now: Date = new Date()): { used: number; streak: number } {
+  const stored = store.get();
+  const today = localDay(now);
+  const settled = settle(stored, today);
+  if (settled === stored) return { used: 0, streak: 0 };
+  store.set(settled);
+  return { used: stored.freezes - settled.freezes, streak: viewStreak(settled, today).current };
+}
+
 /** Count today. Safe to call repeatedly; returns true only when this call counted it. */
 export function recordDay(now: Date = new Date()): boolean {
-  const data = store.get();
   const today = localDay(now);
+  const data = settle(store.get(), today);
   const before = viewStreak(data, today);
   if (before.doneToday) return false;
+  // Every EARN_EVERY days read earns a freeze, up to MAX_FREEZES.
+  let { freezes, toward } = data;
+  if (freezes < MAX_FREEZES) {
+    toward += 1;
+    if (toward >= EARN_EVERY) {
+      freezes += 1;
+      toward = 0;
+    }
+  } else {
+    toward = 0;
+  }
   store.set({
+    ...data,
     days: [...data.days, today].sort().slice(-MAX_DAYS),
     best: Math.max(data.best, before.current + 1),
     total: data.total + 1,
-    stories: data.stories,
+    freezes,
+    toward,
   });
   return true;
+}
+
+/**
+ * The reader sent the app to a friend. Every INVITES_PER_FREEZE sends earn a
+ * freeze (when there is room for one), which at once covers a day just missed.
+ * Returns whether this send earned it, and the streak now standing.
+ */
+export function recordInvite(now: Date = new Date()): { granted: boolean; streak: number } {
+  const data = store.get();
+  if (data.freezes >= MAX_FREEZES) return { granted: false, streak: 0 };
+  const invites = data.invites + 1;
+  if (invites < INVITES_PER_FREEZE) {
+    store.set({ ...data, invites });
+    return { granted: false, streak: 0 };
+  }
+  const today = localDay(now);
+  const next = settle({ ...data, invites: 0, freezes: data.freezes + 1 }, today);
+  store.set(next);
+  return { granted: true, streak: viewStreak(next, today).current };
 }
 
 /** One more story read (lifetime count for the Streak tab). */
@@ -191,6 +351,8 @@ export interface CalendarDay {
   /** day of the month */
   n: number;
   done: boolean;
+  /** a freeze covered this missed day */
+  frozen: boolean;
   isToday: boolean;
   isFuture: boolean;
 }
@@ -222,6 +384,7 @@ export function monthCalendar(streak: Streak): { title: string; weeks: (Calendar
       day,
       n: d,
       done: streak.days.has(day),
+      frozen: streak.frozen.has(day),
       isToday: day === streak.today,
       isFuture: day > streak.today,
     });

@@ -11,7 +11,8 @@ import {
   useState,
   type ReactNode,
 } from "react";
-import { useCelebratedDay, useStreak } from "@/lib/streak";
+import { toast } from "sonner";
+import { settleStreak, useCelebratedDay, useStreak } from "@/lib/streak";
 import { SavedTab } from "./SavedTab";
 import { FlameIcon } from "./Streak";
 import { StreakTab } from "./StreakTab";
@@ -60,6 +61,17 @@ export function AppShell({ children }: { children: ReactNode }) {
     else url.searchParams.set("tab", next);
     window.history.replaceState(null, "", url);
   }, []);
+
+  // Back after a missed day: a streak freeze covers it, and says so once.
+  useEffect(() => {
+    const { used, streak } = settleStreak();
+    if (used === 0) return;
+    toast(used === 1 ? "Streak freeze used" : `${used} streak freezes used`, {
+      id: "freeze",
+      description: `Your ${streak} day streak is safe.`,
+      action: { label: "View", onClick: () => setTab("streak") },
+    });
+  }, [setTab]);
 
   const value = useMemo<Tabs>(
     () => ({

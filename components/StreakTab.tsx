@@ -1,14 +1,19 @@
 "use client";
 
-import { BookOpen, Flame, Heart, type LucideIcon } from "lucide-react";
+import { BookOpen, Flame, Heart, Send, Snowflake, type LucideIcon } from "lucide-react";
 import { useEffect, useState, type CSSProperties } from "react";
+import { toast } from "sonner";
 import { CATEGORIES } from "@/lib/categories";
 import { usePrefs } from "@/lib/prefs";
 import { useSavedStories } from "@/lib/saved";
+import { APP_NAME } from "@/lib/share";
 import {
+  INVITES_PER_FREEZE,
+  MAX_FREEZES,
   markCelebrated,
   milestoneTitle,
   monthCalendar,
+  recordInvite,
   useCelebratedDay,
   useGoalProgress,
   useStreak,
@@ -62,8 +67,61 @@ function badges(streak: Streak, saved: number): Badge[] {
 
 const plural = (n: number, one: string, many: string) => `${n} ${n === 1 ? one : many}`;
 
+const INVITE_TEXT = "Positive stories from around the world, fresh every morning. I think you'd like it.";
+
 /**
- * The Streak tab: the day count, today's goal, this month's calendar, totals
+ * Out of freezes: send the app to two friends and one is earned on the spot.
+ * A send counts when the phone's share sheet completes (or, without one, when
+ * the invitation is copied). Nothing checks who received it.
+ */
+function FreezeInvite({ sent }: { sent: number }) {
+  const send = async () => {
+    const url = `${window.location.origin}/`;
+    let done = false;
+    if (typeof navigator.share === "function") {
+      try {
+        await navigator.share({ title: APP_NAME, text: INVITE_TEXT, url });
+        done = true;
+      } catch (err) {
+        if ((err as DOMException)?.name === "AbortError") return; // closed the sheet: not a send
+      }
+    }
+    if (!done) {
+      try {
+        await navigator.clipboard.writeText(`${INVITE_TEXT} ${url}`);
+        toast("Invitation copied", { description: "Paste it into a message to a friend." });
+      } catch {
+        toast("Could not copy the invitation", { description: url });
+        return;
+      }
+    }
+    const result = recordInvite();
+    if (result.granted) {
+      toast("Streak freeze earned", {
+        id: "freeze",
+        description:
+          result.streak > 0
+            ? `Your ${result.streak} day streak is safe.`
+            : "It will cover the next day you miss.",
+      });
+    }
+  };
+
+  return (
+    <div className="freeze-invite">
+      <button type="button" className="btn btn-ice btn-small" onClick={() => void send()}>
+        <Send aria-hidden="true" />
+        Send to a friend
+      </button>
+      <span>
+        {sent} of {INVITES_PER_FREEZE} sent
+      </span>
+    </div>
+  );
+}
+
+/**
+ * The Streak tab: the day count, today's goal, streak freezes, this month's calendar, totals
  * and milestones. The first visit after earning the day plays a small
  * celebration (the flame lights, the number rolls over).
  */
@@ -97,9 +155,14 @@ export function StreakTab() {
   const seen = streak.doneToday ? goal : Math.min(progress.seen, goal);
   const left = Math.max(0, goal - seen);
 
+  const friends = `Send ${APP_NAME} to ${INVITES_PER_FREEZE} friends`;
+
   let title: string;
   let sub: string;
-  if (celebrate) {
+  if (streak.repair && !celebrate) {
+    title = `Save your ${streak.repair.days} day streak`;
+    sub = `You missed a day. ${friends} today and it comes back.`;
+  } else if (celebrate) {
     title = milestoneTitle(n) ?? `Day ${n} done!`;
     sub = `Come back tomorrow to make it ${n + 1}.`;
   } else if (streak.doneToday) {
@@ -117,6 +180,17 @@ export function StreakTab() {
   }
 
   const cal = monthCalendar(streak);
+
+  // Streak freezes: how many are ready, and how to earn the next.
+  const next = streak.nextFreezeIn;
+  const earn = next === null ? "" : `Read ${plural(next, "more day", "more days")} to earn ${streak.freezes > 0 ? "another" : "one"}.`;
+  // Out of freezes, or one short of saving a streak just missed: two sends earn one now.
+  const canInvite = streak.freezes === 0 || streak.repair !== null;
+  const freezeLine = streak.repair
+    ? `${friends} today to bring back your ${streak.repair.days} day streak.`
+    : streak.freezes > 0
+      ? `${streak.freezes} ready. Miss a day and your streak stays safe.${earn ? ` ${earn}` : ""}`
+      : `None left. ${friends} to get one now, or ${earn.charAt(0).toLowerCase()}${earn.slice(1)}`;
 
   return (
     <section className="tab-page" aria-labelledby="streak-title">
@@ -163,6 +237,12 @@ export function StreakTab() {
         </p>
         <h2 className="streak-hero-title">{title}</h2>
         <p className="streak-hero-sub">{sub}</p>
+        {streak.justFrozen > 0 && (
+          <p className="freeze-note">
+            <Snowflake aria-hidden="true" />
+            A freeze covered {streak.justFrozen === 1 ? "yesterday" : `${streak.justFrozen} missed days`}
+          </p>
+        )}
         {n >= 1 && <ShareStreak days={n} />}
       </div>
 
@@ -188,6 +268,24 @@ export function StreakTab() {
         </button>
       </div>
 
+      <div className="freeze-card" data-empty={streak.freezes === 0 ? "" : undefined}>
+        <div className="freeze-row">
+          <span className="freeze-icon" aria-hidden="true">
+            <Snowflake />
+          </span>
+          <div className="freeze-text">
+            <h2>Streak freeze</h2>
+            <p>{freezeLine}</p>
+          </div>
+          <span className="freeze-pips" role="img" aria-label={`${streak.freezes} of ${MAX_FREEZES} ready`}>
+            {Array.from({ length: MAX_FREEZES }, (_, i) => (
+              <i key={i} data-on={i < streak.freezes ? "" : undefined} />
+            ))}
+          </span>
+        </div>
+        {canInvite && <FreezeInvite sent={streak.invites} />}
+      </div>
+
       <section className="cal" aria-labelledby="cal-title">
         <h2 id="cal-title">{cal.title}</h2>
         <div className="cal-grid">
@@ -202,10 +300,11 @@ export function StreakTab() {
                 key={d.day}
                 className="cal-day"
                 data-done={d.done ? "" : undefined}
+                data-frozen={d.frozen ? "" : undefined}
                 data-today={d.isToday ? "" : undefined}
                 data-future={d.isFuture ? "" : undefined}
                 data-celebrate={celebrate && d.isToday ? "" : undefined}
-                aria-label={`${cal.title.split(" ")[0]} ${d.n}${d.done ? ", read" : ""}${d.isToday ? ", today" : ""}`}
+                aria-label={`${cal.title.split(" ")[0]} ${d.n}${d.done ? ", read" : ""}${d.frozen ? ", covered by a streak freeze" : ""}${d.isToday ? ", today" : ""}`}
               >
                 {d.n}
               </span>

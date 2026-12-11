@@ -29,6 +29,7 @@
   /* Saved hearts, and the streak flame's warm orange. */
   --color-heart: #ff6b8b;
   --color-flame: #ff9a3c;
+  --color-ice: #8fd3ff;
 
   --font-serif: var(--font-newsreader), ui-serif, "New York", Georgia, serif;
   --font-sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
@@ -2686,6 +2687,117 @@ html[data-filtered] .feed:not([data-ready]) {
   text-wrap: pretty;
 }
 
+/* Streak freezes: the note in the hero and the card under today's goal. */
+.freeze-note {
+  position: relative;
+  margin-top: 0.75rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.375rem;
+  padding: 0.3rem 0.75rem;
+  border-radius: 999px;
+  background: rgb(143 211 255 / 0.12);
+  color: var(--color-ice);
+  font-size: 0.8125rem;
+  font-weight: 600;
+}
+
+.freeze-note svg {
+  width: 0.9rem;
+  height: 0.9rem;
+}
+
+.freeze-card {
+  margin-top: 0.75rem;
+  padding: 0.875rem 1rem;
+  border-radius: 1.25rem;
+  background: var(--color-ink-2);
+  border: 1px solid var(--color-line);
+}
+
+.freeze-row {
+  display: flex;
+  align-items: center;
+  gap: 0.875rem;
+}
+
+/* Out of freezes: send the app to two friends to earn one. */
+.freeze-invite {
+  margin-top: 0.875rem;
+  display: flex;
+  align-items: center;
+  gap: 0.875rem;
+  font-size: 0.8125rem;
+  color: var(--color-paper-dim);
+}
+
+.btn-ice {
+  background: var(--color-ice);
+  color: var(--color-ink);
+}
+
+.freeze-invite .btn svg {
+  width: 1rem;
+  height: 1rem;
+}
+
+.freeze-icon {
+  flex: none;
+  width: 2.5rem;
+  height: 2.5rem;
+  display: grid;
+  place-items: center;
+  border-radius: 999px;
+  background: rgb(143 211 255 / 0.14);
+  color: var(--color-ice);
+}
+
+.freeze-icon svg {
+  width: 1.25rem;
+  height: 1.25rem;
+}
+
+.freeze-card[data-empty] .freeze-icon {
+  background: rgb(246 239 228 / 0.06);
+  color: var(--color-paper-faint);
+}
+
+.freeze-text {
+  flex: 1;
+  min-width: 0;
+}
+
+.freeze-text h2 {
+  font-size: 0.9375rem;
+  font-weight: 700;
+}
+
+.freeze-text p {
+  margin-top: 0.15rem;
+  font-size: 0.8125rem;
+  line-height: 1.4;
+  color: var(--color-paper-dim);
+  text-wrap: pretty;
+}
+
+.freeze-pips {
+  flex: none;
+  display: flex;
+  gap: 0.3rem;
+}
+
+.freeze-pips i {
+  width: 0.625rem;
+  height: 0.625rem;
+  border-radius: 999px;
+  border: 1.5px solid rgb(143 211 255 / 0.45);
+}
+
+.freeze-pips i[data-on] {
+  background: var(--color-ice);
+  border-color: var(--color-ice);
+}
+
 .goal-card {
   margin-top: 0.75rem;
   padding: 1rem 1rem 0.25rem;
@@ -2789,6 +2901,14 @@ html[data-filtered] .feed:not([data-ready]) {
   color: var(--color-ink);
   font-weight: 700;
   box-shadow: 0 0.2rem 0.6rem rgb(255 106 43 / 0.25);
+}
+
+/* A missed day that a streak freeze covered. */
+.cal-day[data-frozen] {
+  background: rgb(143 211 255 / 0.16);
+  box-shadow: inset 0 0 0 1.5px rgb(143 211 255 / 0.55);
+  color: var(--color-ice);
+  font-weight: 700;
 }
 
 .cal-day[data-celebrate] {
