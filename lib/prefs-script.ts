@@ -9,6 +9,7 @@ export const PREFS_KEY = "gnd:prefs";
  * it takes to apply their choice (instead of flashing a story they turned off).
  * It also notes which edition the reader has already started ("gnd:progress",
  * see lib/progress.ts), so the welcome tile can stay hidden for them from the
- * first paint (components/Cover.tsx).
+ * first paint (components/Cover.tsx). And it carries the reader's text size
+ * (data-text) so the words never jump from standard to large.
  */
-export const PREFS_HEAD_SCRIPT = `try{var p=JSON.parse(localStorage.getItem(${JSON.stringify(PREFS_KEY)})||"null");if(p&&p.hidden&&p.hidden.length)document.documentElement.setAttribute("data-filtered","")}catch(e){}try{var g=JSON.parse(localStorage.getItem("gnd:progress")||"null");if(g&&g.date&&g.seenIds&&g.seenIds.length)document.documentElement.setAttribute("data-read",g.date)}catch(e){}`;
+export const PREFS_HEAD_SCRIPT = `try{var p=JSON.parse(localStorage.getItem(${JSON.stringify(PREFS_KEY)})||"null");if(p&&p.hidden&&p.hidden.length)document.documentElement.setAttribute("data-filtered","");if(p&&(p.text===1||p.text===2))document.documentElement.setAttribute("data-text",String(p.text))}catch(e){}try{var g=JSON.parse(localStorage.getItem("gnd:progress")||"null");if(g&&g.date&&g.seenIds&&g.seenIds.length)document.documentElement.setAttribute("data-read",g.date)}catch(e){}`;

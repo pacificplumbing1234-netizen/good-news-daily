@@ -49,6 +49,13 @@ function parse(raw: string | null): SavedEntry[] {
 
 const store = createLocalStore<SavedEntry[]>("gnd:saved", parse);
 
+/** Fired with the story id each time a story is saved, so its heart can pop. */
+export const SAVED_EVENT = "gnd:saved-now";
+
+export function isSaved(id: string): boolean {
+  return store.get().some((e) => e.story.id === id);
+}
+
 /** Save or unsave. Returns true when the story is now saved. */
 export function toggleSaved(story: Story, date: string): boolean {
   const list = store.get();
@@ -57,6 +64,7 @@ export function toggleSaved(story: Story, date: string): boolean {
     return false;
   }
   store.set([{ story, date, savedAt: new Date().toISOString() }, ...list].slice(0, MAX_SAVED));
+  window.dispatchEvent(new CustomEvent(SAVED_EVENT, { detail: story.id }));
   return true;
 }
 

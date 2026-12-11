@@ -33,6 +33,7 @@ import { EndScreen, type EditionNumber } from "./EndScreen";
 import { SetupSheet } from "./SetupSheet";
 import { StoryCard } from "./StoryCard";
 import { StoryDrawer } from "./StoryDrawer";
+import { TodayList, type ListRow } from "./TodayList";
 
 const noSubscribe = () => () => {};
 
@@ -138,6 +139,13 @@ export function Feed({
   const [drawerOpen, setDrawerOpen] = useState(false);
   const [drawerStory, setDrawerStory] = useState<Story | null>(null);
   const [setupOpen, setSetupOpen] = useState(false);
+  // The list of every story, opened from a card's "6 / 32" counter.
+  const [listOpen, setListOpen] = useState(false);
+  const [listSeen, setListSeen] = useState<ReadonlySet<string>>(() => new Set());
+  const openList = useCallback(() => {
+    setListSeen(new Set(progressRef.current?.seenIds ?? []));
+    setListOpen(true);
+  }, []);
   // Earlier editions, fetched once the reader nears the end (for "Want more").
   const [recent, setRecent] = useState<MoreEdition[] | null>(null);
 
@@ -408,7 +416,7 @@ export function Feed({
   // Computer keyboards: arrows, Page Up/Down, Space, Home and End move by one card.
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
-      if (!active || drawerOpen || setupOpen || e.metaKey || e.ctrlKey || e.altKey) return;
+      if (!active || drawerOpen || setupOpen || listOpen || e.metaKey || e.ctrlKey || e.altKey) return;
       const t = e.target as HTMLElement | null;
       if (t && (t.tagName === "INPUT" || t.tagName === "TEXTAREA" || t.isContentEditable)) return;
       const onControl = t?.tagName === "BUTTON" || t?.tagName === "A";
@@ -424,7 +432,7 @@ export function Feed({
     };
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
-  }, [active, drawerOpen, setupOpen, goTo, step, lastSlot]);
+  }, [active, drawerOpen, setupOpen, listOpen, goTo, step, lastSlot]);
 
   // Tapping the Stories tab while already on it goes back to the first card.
   useEffect(() => {
@@ -500,6 +508,24 @@ export function Feed({
             ? "None of today's stories match your picks, so here is everything."
             : undefined;
 
+  // The list behind the counter: every story in feed order, under "Today" or
+  // the date of the earlier edition it came from ("Want more").
+  const listRows = useMemo<ListRow[]>(() => {
+    const todayGroup = archive || daysLate >= 1 ? dateLabel : "Today";
+    const rows: ListRow[] = [];
+    slots.forEach((slot, i) => {
+      if (slot.kind !== "story") return;
+      const from = extraDates.get(slot.story.id);
+      rows.push({
+        slot: i,
+        n: slot.n,
+        story: slot.story,
+        group: from ? formatEditionDate(from) : todayGroup,
+      });
+    });
+    return rows;
+  }, [slots, extraDates, archive, daysLate, dateLabel]);
+
   // Today in numbers, for the end screen: plain counts taken from what was shown.
   const numbers = useMemo<EditionNumber[]>(() => {
     const list = stories;
@@ -549,6 +575,7 @@ export function Feed({
               live={i <= liveUpTo}
               hint={i === 0 ? firstHint : undefined}
               onOpen={openStory}
+              onList={openList}
             />
           ) : (
             <EndScreen
@@ -631,6 +658,18 @@ export function Feed({
         onOpenChange={setDrawerOpen}
       />
       <SetupSheet open={setupOpen} onOpenChange={setSetupOpen} />
+      <TodayList
+        open={listOpen}
+        onOpenChange={setListOpen}
+        title={archive || daysLate >= 1 ? `Stories from ${dateLabel}` : "Today’s stories"}
+        rows={listRows}
+        current={activeIndex}
+        seen={listSeen}
+        onPick={(slot) => {
+          setListOpen(false);
+          jumpTo(slot);
+        }}
+      />
     </main>
   );
 }

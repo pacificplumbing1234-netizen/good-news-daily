@@ -1,18 +1,31 @@
 "use client";
 
-import { ChevronUp, Sunrise } from "lucide-react";
+import { ChevronUp, Heart, Sunrise } from "lucide-react";
 import { getImageProps } from "next/image";
 import Link from "next/link";
-import { memo, useCallback, useState } from "react";
+import { memo, useCallback, useEffect, useRef, useState, type CSSProperties, type MouseEvent } from "react";
+import { toast } from "sonner";
+import { buzz } from "@/lib/buzz";
 import { firstSentence } from "@/lib/format";
+import { isSaved, toggleSaved } from "@/lib/saved";
 import { APP_NAME } from "@/lib/share";
 import type { Story } from "@/lib/types";
+import { useTabs } from "./AppShell";
 import { CATEGORY_ICONS, CategoryChip, categoryVars } from "./CategoryChip";
 import { LocationPin } from "./LocationPin";
 import { ProgressCount } from "./ProgressCount";
 import { SaveButton } from "./SaveButton";
 import { ShareStory } from "./ShareStory";
 import { StageTag } from "./StageTag";
+
+/**
+ * A second tap this soon after the first, and this close to it, is a double
+ * tap: it saves the story. A lone tap opens the summary once this has passed.
+ */
+const DOUBLE_TAP_MS = 240;
+const DOUBLE_TAP_PX = 48;
+
+type Burst = { key: number; x: number; y: number; tilt: number };
 
 /** The card column is at most 30rem wide; on phones the photo spans the screen. */
 const PHOTO_SIZES = "(min-width: 30rem) 30rem, 100vw";
@@ -168,6 +181,7 @@ export const StoryCard = memo(function StoryCard({
   live,
   hint,
   onOpen,
+  onList,
 }: {
   story: Story;
   /** which story this is, counting from 0 (shown as "3 / 32") */
@@ -189,9 +203,53 @@ export const StoryCard = memo(function StoryCard({
   /** first card only: a line of orientation under the card */
   hint?: string;
   onOpen: (story: Story) => void;
+  /** the "6 / 32" counter was tapped: show the list of stories */
+  onList?: () => void;
 }) {
   const headingId = `story-${story.id}`;
   const lead = index === 0;
+  const tabs = useTabs();
+
+  // One tap opens the summary; two quick taps save the story and a heart
+  // bursts where the finger landed (it never unsaves, as on Instagram).
+  const openTimer = useRef<number | undefined>(undefined);
+  const lastTap = useRef<{ at: number; x: number; y: number } | null>(null);
+  const burstKey = useRef(0);
+  const [bursts, setBursts] = useState<Burst[]>([]);
+  useEffect(() => () => window.clearTimeout(openTimer.current), []);
+
+  const onTap = (e: MouseEvent<HTMLButtonElement>) => {
+    // Keyboards and screen readers (no pointer position): open at once.
+    if (e.detail === 0) return onOpen(story);
+    const prev = lastTap.current;
+    lastTap.current = { at: e.timeStamp, x: e.clientX, y: e.clientY };
+    const double =
+      prev !== null &&
+      e.timeStamp - prev.at < DOUBLE_TAP_MS &&
+      Math.hypot(e.clientX - prev.x, e.clientY - prev.y) < DOUBLE_TAP_PX;
+    window.clearTimeout(openTimer.current);
+    if (!double) {
+      openTimer.current = window.setTimeout(() => onOpen(story), DOUBLE_TAP_MS);
+      return;
+    }
+    const box = e.currentTarget.getBoundingClientRect();
+    burstKey.current += 1;
+    const burst: Burst = {
+      key: burstKey.current,
+      x: e.clientX - box.left,
+      y: e.clientY - box.top,
+      tilt: Math.round(Math.random() * 36 - 18),
+    };
+    setBursts((list) => [...list.slice(-3), burst]);
+    if (isSaved(story.id)) return;
+    toggleSaved(story, shareDate);
+    buzz(8);
+    toast("Saved", {
+      id: "saved",
+      action:
+        tabs && tabs.tab !== "saved" ? { label: "View", onClick: () => tabs.setTab("saved") } : undefined,
+    });
+  };
 
   return (
     <article
@@ -205,8 +263,20 @@ export const StoryCard = memo(function StoryCard({
         type="button"
         className="card-hit"
         aria-label={`Read the summary: ${story.headline}`}
-        onClick={() => onOpen(story)}
+        onClick={onTap}
       />
+
+      {bursts.map((b) => (
+        <span
+          key={b.key}
+          className="heart-burst"
+          aria-hidden="true"
+          style={{ left: b.x, top: b.y, "--tilt": `${b.tilt}deg` } as CSSProperties}
+          onAnimationEnd={() => setBursts((list) => list.filter((x) => x.key !== b.key))}
+        >
+          <Heart />
+        </span>
+      ))}
 
       {live ? (
         <Photo story={story} eager={eager} first={lead} />
@@ -232,7 +302,7 @@ export const StoryCard = memo(function StoryCard({
       {live && (
         <div className="card-top">
           <CategoryChip category={story.category} />
-          <ProgressCount index={index} total={total} dateLabel={dateLabel} />
+          <ProgressCount index={index} total={total} dateLabel={dateLabel} onOpen={onList} />
         </div>
       )}
 

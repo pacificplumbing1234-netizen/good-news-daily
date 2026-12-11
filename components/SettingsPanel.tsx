@@ -6,8 +6,10 @@ import { useId } from "react";
 import { CATEGORIES } from "@/lib/categories";
 import {
   GOALS,
+  TEXT_SIZES,
   setCategoryShown,
   setGoal,
+  setTextSize,
   showAllCategories,
   usePrefs,
   type Goal,
@@ -105,6 +107,7 @@ export function SettingsPanel({
   const hidden = new Set<string>(prefs.hidden);
   const typesId = useId();
   const goalId = useId();
+  const textId = useId();
 
   return (
     <>
@@ -129,6 +132,30 @@ export function SettingsPanel({
         </div>
         <p className="settings-help">Stories to read each day to keep your streak going.</p>
         <GoalPicker value={prefs.goal} onChange={setGoal} labelledBy={goalId} />
+      </section>
+
+      <section className="settings-section" aria-labelledby={textId}>
+        <div className="settings-head">
+          <Heading id={textId}>Text size</Heading>
+        </div>
+        <p className="settings-help">Bigger words on the stories and their summaries.</p>
+        <div className="goal-picker text-picker" role="radiogroup" aria-labelledby={textId}>
+          {TEXT_SIZES.map((t) => (
+            <button
+              key={t.value}
+              type="button"
+              role="radio"
+              aria-checked={prefs.text === t.value}
+              className="goal-option text-option"
+              data-on={prefs.text === t.value ? "" : undefined}
+              data-size={t.value}
+              onClick={() => setTextSize(t.value)}
+            >
+              <strong aria-hidden="true">Aa</strong>
+              <span>{t.label}</span>
+            </button>
+          ))}
+        </div>
       </section>
 
       <nav className="settings-links" aria-label="More">

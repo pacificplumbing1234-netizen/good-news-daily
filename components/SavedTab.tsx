@@ -218,7 +218,7 @@ export function SavedTab() {
                 <Heart />
               </span>
               <h2>Nothing saved yet</h2>
-              <p>Tap the heart on any story and it will wait for you here.</p>
+              <p>Tap the heart on any story, or double-tap the story itself, and it will wait for you here.</p>
               {tabs && (
                 <button type="button" className="btn btn-quiet btn-small" onClick={() => tabs.setTab("stories")}>
                   Read today&rsquo;s stories

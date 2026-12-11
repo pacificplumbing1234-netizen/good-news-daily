@@ -1,10 +1,10 @@
 "use client";
 
 import { Heart } from "lucide-react";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { toast } from "sonner";
 import { buzz } from "@/lib/buzz";
-import { getSaved, restoreSaved, toggleSaved, useIsSaved } from "@/lib/saved";
+import { SAVED_EVENT, getSaved, restoreSaved, toggleSaved, useIsSaved } from "@/lib/saved";
 import type { Story } from "@/lib/types";
 import { useTabs } from "./AppShell";
 
@@ -24,8 +24,16 @@ export function SaveButton({
 }) {
   const saved = useIsSaved(story.id);
   const tabs = useTabs();
-  // Pops only when the reader saves, not when an already-saved heart first appears.
+  // Pops only when the reader saves (here, or by double-tapping the card), not
+  // when an already-saved heart first appears.
   const [pop, setPop] = useState(false);
+  useEffect(() => {
+    const onSaved = (e: Event) => {
+      if ((e as CustomEvent<string>).detail === story.id) setPop(true);
+    };
+    window.addEventListener(SAVED_EVENT, onSaved);
+    return () => window.removeEventListener(SAVED_EVENT, onSaved);
+  }, [story.id]);
 
   return (
     <button
@@ -41,7 +49,6 @@ export function SaveButton({
         const before = getSaved();
         const index = before.findIndex((x) => x.story.id === story.id);
         const now = toggleSaved(story, date);
-        setPop(now);
         if (now) {
           buzz(8);
           toast("Saved", {

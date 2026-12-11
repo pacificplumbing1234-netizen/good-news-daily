@@ -14,6 +14,15 @@ export const GOALS = [
 
 export type Goal = (typeof GOALS)[number]["value"];
 
+/** Story text: 0 as designed, 1 large, 2 largest. */
+export const TEXT_SIZES = [
+  { value: 0, label: "Standard" },
+  { value: 1, label: "Large" },
+  { value: 2, label: "Largest" },
+] as const;
+
+export type TextSize = (typeof TEXT_SIZES)[number]["value"];
+
 export interface Prefs {
   /** categories turned off. Stored as "off" so new categories start on. */
   hidden: CategoryId[];
@@ -21,9 +30,11 @@ export interface Prefs {
   goal: Goal;
   /** true once the reader has been through "Make it yours" at the end of an edition */
   setup: boolean;
+  /** size of the words on stories and in the story sheet */
+  text: TextSize;
 }
 
-export const DEFAULT_PREFS: Prefs = { hidden: [], goal: 5, setup: false };
+export const DEFAULT_PREFS: Prefs = { hidden: [], goal: 5, setup: false, text: 0 };
 
 function parse(raw: string | null): Prefs {
   if (!raw) return DEFAULT_PREFS;
@@ -34,7 +45,13 @@ function parse(raw: string | null): Prefs {
       : [];
     const goal = GOALS.some((g) => g.value === p.goal) ? (p.goal as Goal) : DEFAULT_PREFS.goal;
     // At least one kind of story always stays on.
-    return { hidden: hidden.length >= CATEGORY_IDS.length ? [] : hidden, goal, setup: p.setup === true };
+    const text = TEXT_SIZES.some((t) => t.value === p.text) ? (p.text as TextSize) : DEFAULT_PREFS.text;
+    return {
+      hidden: hidden.length >= CATEGORY_IDS.length ? [] : hidden,
+      goal,
+      setup: p.setup === true,
+      text,
+    };
   } catch {
     return DEFAULT_PREFS;
   }
@@ -66,9 +83,24 @@ export function setGoal(goal: Goal): void {
   store.set({ ...store.get(), goal });
 }
 
+/**
+ * Text size applies at once: the page carries it as data-text, which the
+ * stylesheet reads (the head script sets the same mark before the first paint).
+ */
+export function setTextSize(text: TextSize): void {
+  store.set({ ...store.get(), text });
+  if (text > 0) document.documentElement.setAttribute("data-text", String(text));
+  else document.documentElement.removeAttribute("data-text");
+}
+
 /** The choices made in "Make it yours", saved in one go. */
 export function savePicks(hidden: CategoryId[], goal: Goal): void {
-  store.set({ hidden: hidden.length >= CATEGORY_IDS.length ? [] : hidden, goal, setup: true });
+  store.set({
+    ...store.get(),
+    hidden: hidden.length >= CATEGORY_IDS.length ? [] : hidden,
+    goal,
+    setup: true,
+  });
 }
 
 /**
