@@ -26,7 +26,7 @@ export default function About() {
       <h1>A doom scroll, but good.</h1>
       <p className="lede">
         {APP_NAME} is a short daily feed of genuinely good news: real progress for people, animals,
-        and the planet. Thirty to fifty stories each morning, one per swipe, and then it ends.
+        and the planet, with a little wonder. About thirty stories each morning, one per swipe, and then it ends.
       </p>
       <p>
         It is not a replacement for the news. It sits alongside it, as a reminder that a great deal
@@ -37,17 +37,20 @@ export default function About() {
       <h2>The bar every story has to clear</h2>
       <ol>
         <li>
-          <strong>Real progress.</strong> A concrete improvement that has happened or been
-          demonstrated. Not &ldquo;could,&rdquo; &ldquo;might,&rdquo; or &ldquo;aims to.&rdquo;
+          <strong>Progress and wonder.</strong> Life getting better for people, animals, and the
+          planet, plus the discoveries, records, and inventions that make the world feel bigger.
+          The test is simple: would you be glad you read it, and might you tell a friend?
         </li>
         <li>
-          <strong>No hype.</strong> Every card shows how far along the evidence is (early research,
-          clinical trial, approved, happening now, or milestone). A mouse study says &ldquo;in
-          mice.&rdquo; Nothing is called a cure unless a treatment is approved and curative.
+          <strong>Honest about how far along it is.</strong> Every card shows the stage of the
+          evidence (early research, clinical trial, approved, happening now, or milestone). Early
+          findings are welcome when they are striking, and they are labeled as early. A mouse study
+          says &ldquo;in mice.&rdquo; Nothing is called a cure unless a treatment is approved and
+          curative.
         </li>
         <li>
-          <strong>Better, not just new.</strong> A new gadget, AI model, or funding round is not good
-          news. The test is whether life got better for real people or the planet.
+          <strong>No filler.</strong> No celebrity news, sales pitches, advice lists, or politics,
+          and no story that starts with something sad to get to something nice.
         </li>
         <li>
           <strong>Short.</strong> A headline of twelve words or fewer and a two-sentence summary.
@@ -66,6 +69,10 @@ export default function About() {
         publisher puts in its own feed. We never copy full articles and never go around a paywall.
         Every card credits its source and links to the original story, which is where the real
         reporting lives.
+      </p>
+      <p>
+        The bar itself was set by a person. Our founder marked 200 real stories by hand, yes or
+        no, and the AI editor is tuned to those choices and re-checked against them.
       </p>
       <p>
         Summaries are written by software and can be wrong. If something looks off, the original

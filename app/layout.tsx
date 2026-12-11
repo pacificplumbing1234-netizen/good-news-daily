@@ -21,7 +21,7 @@ const newsreader = Newsreader({
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl()),
   title: { default: APP_NAME, template: `%s | ${APP_NAME}` },
-  description: `${APP_TAGLINE} Thirty to fifty real stories of progress each morning, then it ends.`,
+  description: `${APP_TAGLINE} About thirty real stories of progress and wonder each morning, then it ends.`,
   applicationName: APP_NAME,
   appleWebApp: { capable: true, title: "Good News", statusBarStyle: "black-translucent" },
   formatDetection: { telephone: false },
