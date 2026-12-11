@@ -71,10 +71,6 @@ export default function About() {
         reporting lives.
       </p>
       <p>
-        The bar itself was set by a person. Our founder marked 200 real stories by hand, yes or
-        no, and the AI editor is tuned to those choices and re-checked against them.
-      </p>
-      <p>
         Summaries are written by software and can be wrong. If something looks off, the original
         story is one tap away, and we would like to hear about it.
       </p>
