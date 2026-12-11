@@ -1,11 +1,12 @@
 "use client";
 
-import { Heart } from "lucide-react";
+import { ChevronRight, Heart } from "lucide-react";
 import { getImageProps } from "next/image";
 import { useRef, useState, type KeyboardEvent } from "react";
 import { CATEGORIES } from "@/lib/categories";
+import { usePrefs } from "@/lib/prefs";
 import { useSavedStories } from "@/lib/saved";
-import type { Story } from "@/lib/types";
+import { CATEGORY_IDS, type Story } from "@/lib/types";
 import { useTabs } from "./AppShell";
 import { CATEGORY_ICONS, categoryVars } from "./CategoryChip";
 import { SettingsPanel } from "./SettingsPanel";
@@ -96,9 +97,56 @@ function Tile({ story, onOpen }: { story: Story; onOpen: () => void }) {
 }
 
 /**
+ * The reader's settings at a glance, on the Saved view: which story types are
+ * on (a lit circle each) and the daily goal. Tapping it opens the Settings view.
+ */
+function FeedCard({ onChange }: { onChange: () => void }) {
+  const prefs = usePrefs();
+  const hidden = new Set<string>(prefs.hidden);
+  const total = CATEGORY_IDS.length;
+  const on = total - hidden.size;
+  const types = on === total ? `All ${total} story types` : `${on} of ${total} story types`;
+
+  return (
+    <button
+      type="button"
+      className="feed-card"
+      aria-label={`Your feed: ${types}, goal ${prefs.goal} stories a day. Change in Settings`}
+      onClick={onChange}
+    >
+      <span className="feed-card-head" aria-hidden="true">
+        <span>Your feed</span>
+        <span className="feed-card-change">
+          Change
+          <ChevronRight />
+        </span>
+      </span>
+      <span className="feed-dots" aria-hidden="true">
+        {CATEGORY_IDS.map((id) => {
+          const Icon = CATEGORY_ICONS[id];
+          return (
+            <span
+              key={id}
+              className="feed-dot"
+              style={categoryVars(id)}
+              data-on={hidden.has(id) ? undefined : ""}
+            >
+              <Icon />
+            </span>
+          );
+        })}
+      </span>
+      <span className="feed-card-sum" aria-hidden="true">
+        {types} · Goal: {prefs.goal} a day
+      </span>
+    </button>
+  );
+}
+
+/**
  * The Saved tab, in two views named side by side at the top. Saved: the
- * reader's stories as a grid of tiles, two to a row, newest first, like a
- * profile page without the profile. Settings: story types, daily goal, earlier
+ * reader's settings at a glance, then their stories as a grid of tiles, two to
+ * a row, newest first, like a profile page without the profile. Settings: story types, daily goal, earlier
  * editions and About, right on the page.
  */
 export function SavedTab() {
@@ -163,21 +211,25 @@ export function SavedTab() {
         ) : saved === null ? (
           <div className="tab-loading" aria-busy="true" />
         ) : saved.length === 0 ? (
-          <div className="saved-empty">
-            <span className="saved-empty-icon" aria-hidden="true">
-              <Heart />
-            </span>
-            <h2>Nothing saved yet</h2>
-            <p>Tap the heart on any story and it will wait for you here.</p>
-            {tabs && (
-              <button type="button" className="btn btn-quiet btn-small" onClick={() => tabs.setTab("stories")}>
-                Read today&rsquo;s stories
-              </button>
-            )}
-          </div>
+          <>
+            <FeedCard onChange={() => setView("settings")} />
+            <div className="saved-empty">
+              <span className="saved-empty-icon" aria-hidden="true">
+                <Heart />
+              </span>
+              <h2>Nothing saved yet</h2>
+              <p>Tap the heart on any story and it will wait for you here.</p>
+              {tabs && (
+                <button type="button" className="btn btn-quiet btn-small" onClick={() => tabs.setTab("stories")}>
+                  Read today&rsquo;s stories
+                </button>
+              )}
+            </div>
+          </>
         ) : (
           <>
-            <p className="tab-sub">
+            <FeedCard onChange={() => setView("settings")} />
+            <p className="tab-sub tab-sub-gap">
               {saved.length} {saved.length === 1 ? "story" : "stories"}, kept on this phone
             </p>
             <ul className="tile-grid">

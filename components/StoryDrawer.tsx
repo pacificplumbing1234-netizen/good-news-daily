@@ -24,6 +24,12 @@ export function StoryDrawer({
   open: boolean;
   onOpenChange: (open: boolean) => void;
 }) {
+  // A publisher's own photo credit, without its "Photo:" prefix.
+  const photoCredit =
+    story?.image.kind === "publisher" && story.image.credit
+      ? story.image.credit.replace(/^Photo:\s*/, "").trim()
+      : "";
+
   return (
     <Drawer.Root open={open} onOpenChange={onOpenChange}>
       <Drawer.Portal>
@@ -72,18 +78,19 @@ export function StoryDrawer({
                   )}
                   <dt>Published</dt>
                   <dd>{formatPublished(story.publishedAt)}</dd>
+                  {/* The publisher's photo is nearly always the source's own, so both credits share a row. */}
                   <dt>Source</dt>
                   <dd>
                     <a href={story.source.url} target="_blank" rel="noopener noreferrer">
                       {story.source.name}
                     </a>
+                    {photoCredit &&
+                      (photoCredit.toLowerCase() === story.source.name.toLowerCase() ? (
+                        <span className="facts-aside"> (story and photo)</span>
+                      ) : (
+                        <span className="facts-aside"> · Photo: {photoCredit}</span>
+                      ))}
                   </dd>
-                  {story.image.kind === "publisher" && story.image.credit && (
-                    <>
-                      <dt>Photo</dt>
-                      <dd>{story.image.credit.replace(/^Photo:\s*/, "")}</dd>
-                    </>
-                  )}
                   {story.image.kind === "pexels" && story.image.credit && (
                     <>
                       <dt>Photo</dt>

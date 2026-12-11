@@ -868,6 +868,10 @@ html[data-filtered] .feed:not([data-ready]) {
   overflow-wrap: anywhere;
 }
 
+.facts-aside {
+  color: var(--color-paper-faint);
+}
+
 .facts a {
   text-decoration: underline;
   text-decoration-color: rgb(246 239 228 / 0.35);
@@ -2018,6 +2022,97 @@ html[data-filtered] .feed:not([data-ready]) {
   color: var(--color-paper-dim);
 }
 
+/* Under the "Your feed" card the empty note sits closer. */
+.feed-card + .saved-empty {
+  margin-top: 2.75rem;
+}
+
+.tab-sub-gap {
+  margin-top: 1.125rem;
+}
+
+/* Your feed: the reader's settings at a glance, on the Saved view. */
+.feed-card {
+  margin-top: 1rem;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6875rem;
+  padding: 0.875rem 1rem 0.9375rem;
+  border-radius: 1rem;
+  background: var(--color-ink-2);
+  border: 1px solid var(--color-line);
+  text-align: left;
+  cursor: pointer;
+  transition: transform 140ms var(--ease-out);
+}
+
+.feed-card:active {
+  transform: scale(0.985);
+}
+
+.feed-card-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-paper-dim);
+}
+
+.feed-card-change {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.125rem;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  letter-spacing: 0;
+  text-transform: none;
+  color: var(--color-paper);
+}
+
+.feed-card-change svg {
+  width: 0.9375rem;
+  height: 0.9375rem;
+  color: var(--color-paper-faint);
+}
+
+.feed-dots {
+  display: flex;
+  gap: 0.25rem;
+}
+
+.feed-dot {
+  flex: 0 1 1.5rem;
+  min-width: 0;
+  aspect-ratio: 1;
+  display: grid;
+  place-items: center;
+  border-radius: 999px;
+  border: 1px solid var(--color-line);
+  color: var(--color-paper-faint);
+}
+
+.feed-dot[data-on] {
+  background: var(--accent);
+  border-color: transparent;
+  color: var(--color-ink);
+}
+
+.feed-dot svg {
+  width: 58%;
+  height: 58%;
+}
+
+.feed-card-sum {
+  font-size: 0.875rem;
+  line-height: 1.35;
+  color: var(--color-paper-dim);
+}
+
 .saved-empty .btn {
   margin-top: 1.25rem;
 }
@@ -2688,7 +2783,8 @@ html[data-filtered] .feed:not([data-ready]) {
   .more-btn:active,
   .btn:active,
   .resume:active,
-  .tile:active {
+  .tile:active,
+  .feed-card:active {
     transform: none;
   }
   .card-photo {
