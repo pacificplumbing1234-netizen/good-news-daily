@@ -1,0 +1,1156 @@
+{
+  "round": 1,
+  "made": "2026-12-11",
+  "note": "Blake marks which stories should make the edition. 'filter' is what the pipeline did (hidden from him).",
+  "categories": [
+    {
+      "name": "Health",
+      "items": [
+        {
+          "n": 1,
+          "h": "Pill helps stroke patients recover better in major trial",
+          "l": "A major clinical trial found that edaravone, a pill taken by mouth, significantly improved stroke recovery by protecting the brain from damage.",
+          "src": "ScienceDaily",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261209060232.htm",
+          "filter": "kept",
+          "score": 9,
+          "probe": "big human trial result",
+          "blake": false
+        },
+        {
+          "n": 2,
+          "h": "Malaria control has saved 15 million lives since 2000",
+          "l": "Global malaria efforts are estimated to have prevented 2.5 billion cases and saved 15 million lives since 2000, according to WHO.",
+          "src": "UN News",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168965",
+          "filter": "kept",
+          "score": 8,
+          "probe": "huge long-run statistic",
+          "blake": true
+        },
+        {
+          "n": 3,
+          "h": "Eli Lilly's retatrutide beats Zepbound for weight loss in trial",
+          "l": "Eli Lilly reported that its next-generation weight-loss drug retatrutide did better than Zepbound in a late-stage head-to-head study in adults with obesity.",
+          "src": "Human Progress",
+          "url": "https://humanprogress.org/retatrutide-beats-zepbound-in-obesity-trial/",
+          "filter": "kept",
+          "score": 8,
+          "probe": "drug beats drug, company named",
+          "blake": true
+        },
+        {
+          "n": 4,
+          "h": "Most metastatic breast cancer patients stay stable after stopping HER2 therapy",
+          "l": "Patients with metastatic HER2-positive breast cancer had their disease controlled by HER2-targeted therapy for at least three years before stopping treatment.",
+          "src": "Medical Xpress",
+          "url": "https://medicalxpress.com/news/2026-12-patients-metastatic-breast-cancer-her2.html",
+          "filter": "kept",
+          "score": 7,
+          "probe": "technical, incremental cancer finding",
+          "blake": false
+        },
+        {
+          "n": 5,
+          "h": "Early study examines nemolizumab for itch in patients with cancer",
+          "l": "A Mount Sinai study offers early real-world evidence on nemolizumab, a biologic that targets a key itch pathway.",
+          "src": "Medical Xpress",
+          "url": "https://medicalxpress.com/news/2026-12-biologic-drug-persistent-patients-cancer.html",
+          "filter": "kept",
+          "score": 6,
+          "probe": "early, jargon-heavy study",
+          "blake": false
+        },
+        {
+          "n": 6,
+          "h": "Emory hospital first in US to perform 1,000 transplants in a year",
+          "l": "Emory University Hospital's Transplant Center performed 1,000 successful organ transplants in a single year, a first in US history.",
+          "src": "Good News Network",
+          "url": "https://www.goodnewsnetwork.org/atlanta-hospital-becomes-first-in-us-history-to-perform-1000-transplants-in-a-single-year/",
+          "filter": "kept",
+          "score": 8,
+          "probe": "one hospital's milestone",
+          "blake": false
+        },
+        {
+          "n": 7,
+          "h": "A once-a-month pill could change HIV prevention",
+          "l": "Today, people at risk can wait hours at clinics for a prevention injection.",
+          "src": "Vox Future Perfect",
+          "url": "https://www.vox.com/future-perfect/513693/monthly-hiv-pill-prep-prevention",
+          "filter": "rejected",
+          "feedTitle": "A new monthly pill could change HIV prevention",
+          "probe": "promising but not here yet ('could')",
+          "blake": true
+        },
+        {
+          "n": 8,
+          "h": "Intermittent fasting reversed diabetes in mice",
+          "l": "Long breaks between meals let stressed pancreas cells recover, even on a high-fat diet. Mice only so far.",
+          "src": "ScienceDaily",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261209060235.htm",
+          "filter": "rejected",
+          "feedTitle": "Intermittent fasting completely reverses diabetes in mice, even on a high-fat diet",
+          "probe": "animal-only result",
+          "blake": true
+        },
+        {
+          "n": 9,
+          "h": "Campaign to wipe out trachoma gets $250 million",
+          "l": "The money will pay for 180 million antibiotic treatments and eye surgery for 245,000 people.",
+          "src": "The Telegraph",
+          "url": "https://www.telegraph.co.uk/global-health/science-and-disease/trachoma-elimination-campaign-boosted-by-250m-funding-pledge/",
+          "filter": "rejected",
+          "feedTitle": "Campaign to eliminate trachoma gets $250m funding boost",
+          "probe": "funding pledged, not yet delivered",
+          "blake": false
+        },
+        {
+          "n": 10,
+          "h": "Blood test may detect bowel cancer and cut colonoscopies",
+          "l": "It could add to Denmark's screening program, which now uses a stool test for people aged 50 to 74.",
+          "src": "Medical Xpress",
+          "url": "https://medicalxpress.com/news/2026-12-blood-colorectal-cancer-colonoscopies.html",
+          "filter": "rejected",
+          "feedTitle": "Blood test may detect colorectal cancer, cut colonoscopies",
+          "probe": "'may' diagnostic",
+          "blake": true
+        }
+      ]
+    },
+    {
+      "name": "Discovery",
+      "items": [
+        {
+          "n": 1,
+          "h": "Sparks from microwaved carbon fibers make cement in 20 seconds",
+          "l": "Researchers replaced an hour of kiln heating with sparks from microwaved carbon fibers.",
+          "src": "Anthropocene Magazine",
+          "url": "https://www.anthropocenemagazine.org/2026/12/electric-plasma-cooked-cement-in-seconds-cements-carbon-problem-may-never-be-the-same/",
+          "filter": "kept",
+          "score": 6,
+          "probe": "lab climate tech",
+          "blake": false
+        },
+        {
+          "n": 2,
+          "h": "Light tweaks make spirulina a sustainable source of vitamin B12",
+          "l": "Scientists changed light conditions so spirulina produces biologically active vitamin B12 that rivals beef.",
+          "src": "ScienceDaily",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261209014632.htm",
+          "filter": "kept",
+          "score": 6,
+          "probe": "lab nutrition finding",
+          "blake": false
+        },
+        {
+          "n": 3,
+          "h": "NASA's Roman telescope shares first images while still en route",
+          "l": "NASA's Nancy Grace Roman Space Telescope has taken its first images, though it is still traveling to its final destination.",
+          "src": "Smithsonian Magazine",
+          "url": "https://www.smithsonianmag.com/smart-news/see-the-first-dazzling-images-snapped-by-nasas-nancy-grace-roman-space-telescope-which-is-still-en-route-to-its-final-destination-180989997/",
+          "filter": "kept",
+          "score": 6,
+          "probe": "space milestone, pure knowledge",
+          "blake": false
+        },
+        {
+          "n": 4,
+          "h": "NASA upgrades its weather model to forecast weeks and months ahead",
+          "l": "NASA has upgraded its weather modeling system to cover weeks and months ahead.",
+          "src": "Phys.org",
+          "url": "https://phys.org/news/2026-12-nasa-weather-weeks-months.html",
+          "filter": "kept",
+          "score": 6,
+          "probe": "dull infrastructure upgrade",
+          "blake": true
+        },
+        {
+          "n": 5,
+          "h": "Drone collects humpback whale DNA from blows without disturbing the animals",
+          "l": "Researchers flew a drone through the blows of humpback whales foraging off British Columbia, Canada, and collected genetic material.",
+          "src": "Smithsonian Magazine",
+          "url": "https://www.smithsonianmag.com/smart-news/scientists-flew-a-drone-through-whale-blows-to-collect-the-creatures-snot-its-a-promising-new-way-to-sample-the-animals-dna-180989994/",
+          "filter": "kept",
+          "score": 6,
+          "probe": "clever method, animals",
+          "blake": true
+        },
+        {
+          "n": 6,
+          "h": "Fusion reactor in China sets a record: over 3 hours",
+          "l": "Energy Singularity says its plasma reaction ran longer than any before.",
+          "src": "New Scientist",
+          "url": "https://www.newscientist.com/article/2603880-fusion-reactor-in-china-smashes-duration-power-record/",
+          "filter": "rejected",
+          "feedTitle": "Fusion reactor in China smashes duration power record",
+          "probe": "record, far from daily life",
+          "blake": true
+        },
+        {
+          "n": 7,
+          "h": "Tiny magnets in muscles could make prosthetic hands feel real",
+          "l": "Scientists found the brain reads muscle sensations as patterns, which could make artificial limbs feel more natural.",
+          "src": "ScienceDaily",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261208005152.htm",
+          "filter": "rejected",
+          "feedTitle": "Tiny magnets implanted in muscles could make prosthetic hands feel real",
+          "probe": "wow tech, early ('could')",
+          "blake": true
+        },
+        {
+          "n": 8,
+          "h": "Astronomers find the first 'disappearing planet'",
+          "l": "A giant, scorching world whose orbit is being tilted out of view by an unseen neighbor.",
+          "src": "ScienceDaily",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261209060225.htm",
+          "filter": "rejected",
+          "feedTitle": "Astronomers discover the first known “disappearing planet”",
+          "probe": "pure curiosity, space",
+          "blake": true
+        },
+        {
+          "n": 9,
+          "h": "Snake collected in 1965 turns out to be a new species",
+          "l": "A student's sharp eye led to expeditions in Mexico's cloud forests and DNA tests that confirmed it.",
+          "src": "ScienceDaily",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261207182458.htm",
+          "filter": "rejected",
+          "feedTitle": "Mysterious snake collected in 1965 turns out to be an entirely new species",
+          "probe": "pure curiosity, nature",
+          "blake": false
+        },
+        {
+          "n": 10,
+          "h": "Indian researchers build a machine that turns salty water fresh and cools the air",
+          "l": "A team in Hyderabad patented the system, aimed at coastal villages short of fresh water.",
+          "src": "The Better India",
+          "url": "https://thebetterindia.com/innovation/solar-powered-water-desalination-cooling-technology-hyderabad-12879643",
+          "filter": "rejected",
+          "feedTitle": "Hyderabad College Researchers Build a Machine That Turns Salty Water Into Freshwater & Cools the Air",
+          "probe": "practical invention, not deployed",
+          "blake": true
+        }
+      ]
+    },
+    {
+      "name": "Planet",
+      "items": [
+        {
+          "n": 1,
+          "h": "Otters found at 93% of surveyed sites across Wales",
+          "l": "A survey found otters at 93% of sites across Wales, capping nearly 50 years of monitoring.",
+          "src": "Human Progress",
+          "url": "https://humanprogress.org/otters-are-now-widespread-across-wales-survey-finds/",
+          "filter": "kept",
+          "score": 8,
+          "probe": "species/habitat recovery statistic",
+          "blake": false
+        },
+        {
+          "n": 2,
+          "h": "Activists save Lithuanian old-growth oak forest from logging through fundraiser",
+          "l": "Activists raised funds to acquire one of the few remaining old-growth woodlands in Lithuania, protecting oaks aged 130 to 140 years.",
+          "src": "Good News Network",
+          "url": "https://www.goodnewsnetwork.org/countrys-few-remaining-old-growth-oak-forests-protected-from-logging-after-rapid-fundraiser/",
+          "filter": "kept",
+          "score": 8,
+          "probe": "people-powered win, small place",
+          "blake": true
+        },
+        {
+          "n": 3,
+          "h": "Brazil creates new jaguar refuge linking protected areas with Bolivia",
+          "l": "Brazil created a new jaguar refuge in the Pantanal wetlands on Thursday.",
+          "src": "Phys.org",
+          "url": "https://phys.org/news/2026-12-brazil-jaguar-reserve-key-wildlife.html",
+          "filter": "kept",
+          "score": 8,
+          "probe": "new protected area",
+          "blake": true
+        },
+        {
+          "n": 4,
+          "h": "Alps gain 1.55 million hectares of forest since early 1800s",
+          "l": "Forest area in the Alps has grown by 1.55 million hectares (3.83 million acres) since the early 19th century, roughly twice the size of South Tyrol.",
+          "src": "Phys.org",
+          "url": "https://phys.org/news/2026-12-quarter-today-alpine-forests-grown.html",
+          "filter": "kept",
+          "score": 6,
+          "probe": "slow historical statistic",
+          "blake": true
+        },
+        {
+          "n": 5,
+          "h": "Rainfall returns to Sahel, reviving farms and endangered wildlife",
+          "l": "Decades of higher annual rainfall have refilled rivers, lakes, and underground water across the Sahel region.",
+          "src": "Good News Network",
+          "url": "https://www.goodnewsnetwork.org/farmers-and-wildlife-alike-flourishing-with-drought-busting-weather-trends-in-north-africa/",
+          "filter": "kept",
+          "score": 7,
+          "probe": "nature recovering, partly luck (rain)",
+          "blake": true
+        },
+        {
+          "n": 6,
+          "h": "England's rivers and estuaries host more fish species than two decades ago",
+          "l": "Fish biodiversity in England's rivers and estuaries increased over the past two decades, according to a new study led by Queen Mary University of London.",
+          "src": "Human Progress",
+          "url": "https://humanprogress.org/fish-diversity-rose-in-englands-rivers-and-estuaries/",
+          "filter": "kept",
+          "score": 7,
+          "probe": "recovery statistic, regional",
+          "blake": true
+        },
+        {
+          "n": 7,
+          "h": "Fire management cuts late-season savanna fires in Australia",
+          "l": "A study found sustained fire management reduced late-dry-season fires in Australia's tropical savannas by more than two-thirds.",
+          "src": "Human Progress",
+          "url": "https://humanprogress.org/fire-management-cut-late-season-savanna-fires-in-australia/",
+          "filter": "kept",
+          "score": 8,
+          "probe": "technical management result",
+          "blake": true
+        },
+        {
+          "n": 8,
+          "h": "A heavy metal song is set to save 13,500 acres of California forest",
+          "l": "The Megadeth drummer's nonprofit, Savage Lands, released the song 'Blind Architects' for the cause.",
+          "src": "Good Good Good",
+          "url": "https://www.goodgoodgood.co/articles/megadeth-savage-lands-nonprofit-new-song",
+          "filter": "rejected",
+          "feedTitle": "Thanks to Megadeth drummer, a heavy metal song is set to save nearly 13,500 acres of forest and wildlife in California",
+          "probe": "fun angle, 'set to' not done",
+          "blake": true
+        },
+        {
+          "n": 9,
+          "h": "Hawaii's coral reefs got insurance payouts after this year's storms",
+          "l": "Insurance that pays to repair reefs after hurricanes is gaining ground.",
+          "src": "Mongabay",
+          "url": "https://news.mongabay.com/2026/12/hawaiian-coral-reefs-got-big-payouts-this-storm-season-as-insurance-gains-momentum/",
+          "filter": "rejected",
+          "feedTitle": "Hawaiian coral reefs got big payouts this storm season as insurance gains momentum",
+          "probe": "novel mechanism, a bit wonky",
+          "blake": true
+        },
+        {
+          "n": 10,
+          "h": "Restored Andes forests bring back bears, birds, and water",
+          "l": "A project has planted more than 1.5 million native trees in Peru and Ecuador.",
+          "src": "Happy Eco News",
+          "url": "https://happyeconews.com/restoring-forests-in-the-andes-mountains/",
+          "filter": "unjudged",
+          "feedTitle": "Restoring Forests in the Andes Mountains Brings Back Bears, Birds, and Water for Millions",
+          "probe": "restoration with counted results (not yet judged)",
+          "blake": true
+        }
+      ]
+    },
+    {
+      "name": "Clean Energy",
+      "items": [
+        {
+          "n": 1,
+          "h": "Electric cars outsell petrol-only cars across the European Union",
+          "l": "More people bought fully electric cars than petrol-only cars in the European Union over the past year.",
+          "src": "Good Good Good",
+          "url": "https://www.goodgoodgood.co/articles/electric-vehicles-outselling-gas-europe",
+          "filter": "kept",
+          "score": 8,
+          "probe": "continent-scale tipping point",
+          "blake": true
+        },
+        {
+          "n": 2,
+          "h": "US solar capacity passes 300 gigawatts, a major milestone",
+          "l": "The United States passed 300 gigawatts of cumulative solar capacity in the third quarter of 2026.",
+          "src": "CleanTechnica",
+          "url": "https://cleantechnica.com/2026/12/08/report-u-s-solar-capacity-surpasses-300-gw-as-solar-storage-drive-76-of-2026-grid-capacity-additions/",
+          "filter": "kept",
+          "score": 8,
+          "probe": "national capacity milestone",
+          "blake": true
+        },
+        {
+          "n": 3,
+          "h": "Large New South Wales wind farm sends first power to the grid",
+          "l": "The only wind farm to start construction in New South Wales in the last four years has begun delivering its first power.",
+          "src": "RenewEconomy",
+          "url": "https://reneweconomy.com.au/first-power-flows-from-biggest-wind-project-to-be-built-in-australias-most-coal-dependent-grid/",
+          "filter": "kept",
+          "score": 7,
+          "probe": "single project switched on",
+          "blake": false
+        },
+        {
+          "n": 4,
+          "h": "Rooftop solar sets another output record on sunny days in Australia",
+          "l": "Rooftop solar generation set another record on a sunny day in Australia's most-populous state.",
+          "src": "RenewEconomy",
+          "url": "https://reneweconomy.com.au/sunny-days-propel-rooftop-solar-to-fresh-generation-records-in-australias-biggest-state-grid/",
+          "filter": "kept",
+          "score": 7,
+          "probe": "regional record",
+          "blake": true
+        },
+        {
+          "n": 5,
+          "h": "PPC Group brings Greece's first 4-hour battery storage online",
+          "l": "PPC Group, Greece's largest electric utility, has put the country's first 4-hour duration large-scale battery energy storage system into operation.",
+          "src": "Energy-Storage.news",
+          "url": "https://www.energy-storage.news/utility-ppc-group-brings-greeces-first-4-hour-duration-large-scale-bess-online/",
+          "filter": "kept",
+          "score": 7,
+          "probe": "niche 'first' for one country",
+          "blake": false
+        },
+        {
+          "n": 6,
+          "h": "Taiwan exempts facade-mounted solar panels from a building permit",
+          "l": "Taiwan amended its rules to exempt solar systems attached to building facades from a miscellaneous license under its Building Act.",
+          "src": "pv magazine",
+          "url": "https://www.pv-magazine.com/2026/12/11/taiwan-eases-permitting-requirements-for-building-mounted-solar/",
+          "filter": "kept",
+          "score": 6,
+          "probe": "bureaucratic rule change",
+          "blake": false
+        },
+        {
+          "n": 7,
+          "h": "America's first offshore wind project marks ten years of power",
+          "l": "Environmental advocates are celebrating ten years of offshore wind power in the US.",
+          "src": "CleanTechnica",
+          "url": "https://cleantechnica.com/2026/12/08/environmental-advocates-renew-support-for-offshore-wind-as-americas-first-offshore-wind-project-reaches-a-decade-of-power/",
+          "filter": "kept",
+          "score": 7,
+          "probe": "anniversary",
+          "blake": false
+        },
+        {
+          "n": 8,
+          "h": "In one country, a third of all motorcycles sold are now electric",
+          "l": "Electric motorcycles are still rare in most markets, but there they are becoming mainstream.",
+          "src": "Electrek",
+          "url": "https://electrek.co/2026/12/09/the-country-where-a-third-of-all-motorcycles-sold-are-electric/",
+          "filter": "rejected",
+          "feedTitle": "The country where a third of all motorcycles sold are electric",
+          "probe": "surprising adoption stat",
+          "blake": false
+        },
+        {
+          "n": 9,
+          "h": "Mumbai launches a 'flying' electric ferry",
+          "l": "The hydrofoil boat could cut two-hour trips across the congested city to 20 minutes.",
+          "src": "Electrek",
+          "url": "https://electrek.co/2026/12/09/mumbai-just-launched-a-flying-electric-ferry-that-could-cut-2-hour-trips-to-20-minutes/",
+          "filter": "rejected",
+          "feedTitle": "Mumbai just launched a flying electric ferry that could cut 2-hour trips to 20 minutes",
+          "probe": "cool product launch, one vehicle",
+          "blake": true
+        },
+        {
+          "n": 10,
+          "h": "First-of-its-kind geothermal heating network to expand in Massachusetts",
+          "l": "Homes on the Framingham network stayed warm last winter, and the state has approved growing it.",
+          "src": "Canary Media",
+          "url": "https://www.canarymedia.com/articles/geothermal/framingham-massachusetts-geothermal-heating-cooling-network-expansion",
+          "filter": "rejected",
+          "feedTitle": "First-of-a-kind geothermal heating network to expand in Massachusetts",
+          "probe": "pilot worked, expansion approved",
+          "blake": true
+        }
+      ]
+    },
+    {
+      "name": "Human Progress",
+      "items": [
+        {
+          "n": 1,
+          "h": "Ethiopia expands safe drinking water to more than 85 million people",
+          "l": "Ethiopia has raised safe drinking water coverage to about 70%, reaching more than 85 million people nationwide.",
+          "src": "AllAfrica",
+          "url": "https://allafrica.com/stories/202612110126.html",
+          "filter": "kept",
+          "score": 8,
+          "probe": "huge access gain, one country",
+          "blake": true
+        },
+        {
+          "n": 2,
+          "h": "Deaths from unsafe water and sanitation nearly halved since 2000",
+          "l": "WHO estimates better water, sanitation and hygiene saved 3.8 million lives since 2000, including 285,000 in 2023.",
+          "src": "Human Progress",
+          "url": "https://humanprogress.org/global-deaths-from-unsafe-water-and-sanitation-nearly-halved/",
+          "filter": "kept",
+          "score": 9,
+          "probe": "huge long-run statistic",
+          "blake": true
+        },
+        {
+          "n": 3,
+          "h": "Nearly 4 million Syrians return home after two years of transition",
+          "l": "The UN refugee agency says nearly 4 million Syrian refugees and displaced people have gone home since the political transition.",
+          "src": "UN News",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168961",
+          "filter": "kept",
+          "score": 7,
+          "probe": "large human milestone after conflict",
+          "blake": true
+        },
+        {
+          "n": 4,
+          "h": "Japan court orders recognition of same-sex marriage made abroad",
+          "l": "A family court in Japan ordered the city of Amagasaki to register a marriage between two women who wed in France.",
+          "src": "The Optimist Daily",
+          "url": "https://www.optimistdaily.com/2026/12/same-sex-marriage-in-japan-gets-its-first-court-recognition/",
+          "filter": "kept",
+          "score": 7,
+          "probe": "rights ruling, may feel political",
+          "blake": true
+        },
+        {
+          "n": 5,
+          "h": "Supreme Court upholds wage and safety rules for detained people",
+          "l": "The US Supreme Court turned down appeals from Geo Group, leaving in place protections for people in civil confinement.",
+          "src": "KQED",
+          "url": "https://ww2.kqed.org/news/2026/12/09/us-supreme-court-rejects-geo-groups-appeals-affirms-wage-and-safety-protections-for-detainees/",
+          "filter": "kept",
+          "score": 6,
+          "probe": "court ruling, legal process",
+          "blake": true
+        },
+        {
+          "n": 6,
+          "h": "Waymo self-driving cars have fewer claims than human drivers",
+          "l": "A Swiss Re study of 220.7 million autonomous miles found Waymo cars had 93.7% fewer property damage claims and 95.2% fewer bodily injury claims than human drivers.",
+          "src": "Human Progress",
+          "url": "https://humanprogress.org/waymo-cars-had-fewer-claims-than-humans-in-5-us-metros/",
+          "filter": "kept",
+          "score": 6,
+          "probe": "company safety statistic",
+          "blake": true
+        },
+        {
+          "n": 7,
+          "h": "Oakland man set to walk free after 15 years in prison",
+          "l": "An Alameda County judge dismissed murder charges against Oakland man Pierre Rushing, who has been imprisoned since 2011.",
+          "src": "KQED",
+          "url": "https://ww2.kqed.org/news/2026/12/10/after-more-than-15-years-in-prison-pierre-rushing-is-set-to-come-home/",
+          "filter": "kept",
+          "score": 6,
+          "probe": "one person's justice story, local",
+          "blake": false
+        },
+        {
+          "n": 8,
+          "h": "Amherst County Habitat builds its first concrete-walled home in Virginia",
+          "l": "Amherst County Habitat for Humanity built its first home using insulated concrete form construction, with a US$15,000 Habitat Strong grant.",
+          "src": "Habitat for Humanity",
+          "url": "https://www.habitat.org/stories/safe-at-home",
+          "filter": "kept",
+          "score": 6,
+          "probe": "tiny local charity project",
+          "blake": false
+        },
+        {
+          "n": 9,
+          "h": "Forced to marry at 14, a Malawian woman reclaims her future",
+          "l": "Thabisa Msakwiza was pulled from school to become a wife and mother, and is now back in charge of her life.",
+          "src": "UN News",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168960",
+          "filter": "rejected",
+          "feedTitle": "‘You can be anyone you want to be’: Forced to marry at 14, Malawian woman reclaims her future",
+          "probe": "one person's story, women and girls",
+          "blake": false
+        },
+        {
+          "n": 10,
+          "h": "Uganda connects a new water system to ease shortages in east Kampala",
+          "l": "The national water company has started linking the Katosi supply to homes and businesses.",
+          "src": "AllAfrica",
+          "url": "https://allafrica.com/stories/202612100238.html",
+          "filter": "rejected",
+          "feedTitle": "Uganda: Nwsc Connects Katosi Water System to Ease Shortages in Kampala East",
+          "probe": "infrastructure started, not finished",
+          "blake": true
+        }
+      ]
+    },
+    {
+      "name": "Community",
+      "items": [
+        {
+          "n": 1,
+          "h": "Philadelphia lets homeowners repay back taxes in income-based monthly installments",
+          "l": "Philadelphia's Owner-Occupied Payment Agreement program lets eligible homeowners pay off back property taxes in monthly installments.",
+          "src": "Next City",
+          "url": "https://nextcity.org/urbanist-news/philadelphia-built-a-safety-net-to-keep-longtime-homeowners-from-losing-the",
+          "filter": "kept",
+          "score": 7,
+          "probe": "city policy that helps residents",
+          "blake": false
+        },
+        {
+          "n": 2,
+          "h": "Volunteers in northern Kenya escort children to school past elephants",
+          "l": "A pilot program in northern Kenya uses community volunteers to chaperone groups of schoolchildren along routes that elephants often share.",
+          "src": "Phys.org",
+          "url": "https://phys.org/news/2026-12-volunteer-community-network-kenya-aims.html",
+          "filter": "kept",
+          "score": 6,
+          "probe": "volunteers, vivid local story",
+          "blake": true
+        },
+        {
+          "n": 3,
+          "h": "Detroit food network's two decades of work builds a farmer community",
+          "l": "The Detroit Black Community Food Sovereignty Network has spent two decades organizing, helping build a resilient community of farmers in Detroit.",
+          "src": "Civil Eats",
+          "url": "https://civileats.com/2026/12/09/the-organizers-who-helped-detroit-became-a-leader-in-urban-agriculture/",
+          "filter": "kept",
+          "score": 6,
+          "probe": "long-running local project, feature",
+          "blake": false
+        },
+        {
+          "n": 4,
+          "h": "Bristol adds wetland features to roofs, roads, and harbors",
+          "l": "The city is letting rainwater collect in wetlands on rooftops, streets, and harbors instead of rushing into drains.",
+          "src": "The Optimist Daily",
+          "url": "https://www.optimistdaily.com/2026/12/why-bristol-is-turning-rooftops-streets-and-harbors-into-wetlands/",
+          "filter": "kept",
+          "score": 6,
+          "probe": "city nature project",
+          "blake": true
+        },
+        {
+          "n": 5,
+          "h": "San José requires data centers to use renewable energy",
+          "l": "San José approved new standards for data centers, bucking a wider trend of moratoriums.",
+          "src": "KQED",
+          "url": "https://ww2.kqed.org/news/2026/12/09/san-jose-approves-data-center-standards-bucking-moratorium-trend/",
+          "filter": "kept",
+          "score": 6,
+          "probe": "local rule",
+          "blake": true
+        },
+        {
+          "n": 6,
+          "h": "Portland made its bike share cheap, and riders came",
+          "l": "More than a thousand people turned out for a record-attempt group e-bike ride in July.",
+          "src": "Next City",
+          "url": "https://nextcity.org/urbanist-news/portlands-bike-share-proves-make-bikes-cheap-and-they-will-ride",
+          "filter": "rejected",
+          "feedTitle": "Portland’s Bike Share Proves Skeptics Wrong: Make Bikes Cheap and They Will Ride",
+          "probe": "city program that worked, feature",
+          "blake": true
+        },
+        {
+          "n": 7,
+          "h": "Boston swaps airport traffic jams for bus rides",
+          "l": "Logan Airport is getting travelers to leave their cars in the suburbs and ride in.",
+          "src": "Streetsblog USA",
+          "url": "https://usa.streetsblog.org/2026/12/10/296777",
+          "filter": "rejected",
+          "feedTitle": "Boston Replaces Airport Traffic Jams With Bus Rides",
+          "probe": "transport fix, US local",
+          "blake": true
+        },
+        {
+          "n": 8,
+          "h": "Chicago to reopen a train station closed since 1994",
+          "l": "The 63rd and Racine stop closed for a 'two-year' break and never came back.",
+          "src": "Planetizen",
+          "url": "https://www.planetizen.com/news/2026/12/139038-intentional-economic-devastation-chicago-reopen-train-station-decades-after",
+          "filter": "rejected",
+          "feedTitle": "'Intentional economic devastation:' Chicago to reopen train station decades after closing",
+          "probe": "announced, not done; righting a wrong",
+          "blake": false
+        },
+        {
+          "n": 9,
+          "h": "How Himalayan homes stay warm without heaters",
+          "l": "In Ladakh, sun-warmed houses spare families hours of gathering firewood and breathing smoke.",
+          "src": "Reasons to be Cheerful",
+          "url": "https://reasonstobecheerful.world/passive-solar-heating-ladakh/",
+          "filter": "rejected",
+          "feedTitle": "How Himalayan Homes Stay Toasty Without Heaters",
+          "probe": "solutions feature, no news hook",
+          "blake": true
+        },
+        {
+          "n": 10,
+          "h": "Montana's seven-week courses get people into in-demand jobs",
+          "l": "Great Falls College offers short programs, such as seven weeks of welding, for adults who feel stuck.",
+          "src": "Reasons to be Cheerful",
+          "url": "https://reasonstobecheerful.world/montana-college-microcredentials/",
+          "filter": "kept",
+          "feedTitle": "Montana’s Speedy New Path to In-Demand Jobs",
+          "probe": "program feature with a human face",
+          "blake": true
+        }
+      ]
+    },
+    {
+      "name": "Wellbeing",
+      "items": [
+        {
+          "n": 1,
+          "h": "US teen drug abstention stays at historically high levels",
+          "l": "A nationally representative survey finds teenagers continue to avoid substance use at historically high levels, extending a trend seen since 2021.",
+          "src": "Medical Xpress",
+          "url": "https://medicalxpress.com/news/2026-12-teens-abstain-drug-historically-high.html",
+          "filter": "kept",
+          "score": 6,
+          "probe": "'stays good' statistic",
+          "blake": true
+        },
+        {
+          "n": 2,
+          "h": "Gen Z drinks far less than older generations",
+          "l": "A survey of 168,716 Australians found people born since the mid-1990s have up to 100 fewer drinks a year.",
+          "src": "Neuroscience News",
+          "url": "https://neurosciencenews.com/gen-z-alcohol-aging-psychology-32468/",
+          "filter": "unjudged",
+          "feedTitle": "Gen Z Drinks Far Less Than Older Generations",
+          "probe": "healthy trend statistic (not yet judged)",
+          "blake": true
+        },
+        {
+          "n": 3,
+          "h": "What happened in the first US state to ban phones in schools",
+          "l": "A weekly progress newsletter looks at the results so far.",
+          "src": "The Progress Network",
+          "url": "https://theprogressnetwork.org/school-phone-bans/",
+          "filter": "rejected",
+          "feedTitle": "What Could Go Right? What Happened in the First US State to Ban Phones in Schools?",
+          "probe": "policy result, vague",
+          "blake": true
+        },
+        {
+          "n": 4,
+          "h": "Cooking at home once a week linked to lower dementia risk",
+          "l": "A study found about 25% lower risk, and up to 67% among older adults with limited cooking skills.",
+          "src": "ScienceDaily",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261209060303.htm",
+          "filter": "rejected",
+          "feedTitle": "This simple weekly habit is linked to up to 67% lower dementia risk",
+          "probe": "'linked to' habit study",
+          "blake": true
+        },
+        {
+          "n": 5,
+          "h": "People have struggled to sleep for 3,000 years",
+          "l": "A history of sleep finds our ancestors had insomnia too, which may ease today's worry about perfect sleep.",
+          "src": "ScienceDaily",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261209235634.htm",
+          "filter": "rejected",
+          "feedTitle": "Our obsession with perfect sleep may be what’s keeping us awake",
+          "probe": "reassuring curiosity",
+          "blake": false
+        },
+        {
+          "n": 6,
+          "h": "Writing by hand does more for the brain than typing",
+          "l": "Studies link forming letters by hand to better spelling and reading recall, and wider brain activity.",
+          "src": "PsyPost",
+          "url": "https://www.psypost.org/still-jot-notes-by-hand-instead-of-typing-neuroscientists-tracked-what-it-does-to-your-brain/",
+          "filter": "rejected",
+          "feedTitle": "Still jot notes by hand instead of typing? Neuroscientists tracked what it does to your brain",
+          "probe": "interesting finding, changes nothing",
+          "blake": true
+        },
+        {
+          "n": 7,
+          "h": "Children's hospitals where kids run the radio station",
+          "l": "A foundation's campaign has brought in stars like Jack Black to join them.",
+          "src": "Good Good Good",
+          "url": "https://www.goodgoodgood.co/articles/mckenna-grace-hunger-games-childrens-hospital",
+          "filter": "rejected",
+          "feedTitle": "These children’s hospitals have something unexpected: Radio stations run by kids",
+          "probe": "heartwarming program, celebrity angle",
+          "blake": true
+        },
+        {
+          "n": 8,
+          "h": "5 small habits that keep holiday stress in check",
+          "l": "Tips for holding on to walks, meals, and sleep when the season gets busy.",
+          "src": "The Optimist Daily",
+          "url": "https://www.optimistdaily.com/2026/12/5-small-habits-that-keep-holiday-stress-in-check/",
+          "filter": "rejected",
+          "feedTitle": "5 small habits that keep holiday stress in check",
+          "probe": "advice list",
+          "blake": false
+        },
+        {
+          "n": 9,
+          "h": "Chef Prue Leith on falling in love at 70",
+          "l": "She says it felt 'exactly like falling in love at 17'.",
+          "src": "Upworthy",
+          "url": "https://www.upworthy.com/chef-prue-leith-explains-how-falling-in-love-at-70-felt-exactly-like-falling-in-love-at-17/",
+          "filter": "rejected",
+          "feedTitle": "Chef Prue Leith explains how falling in love at 70 felt ‘exactly like falling in love at 17’",
+          "probe": "celebrity feel-good",
+          "blake": false
+        },
+        {
+          "n": 10,
+          "h": "A woman escaping an abusive ex finds a safe place to start over",
+          "l": "Martha used to hide in the library. Then she found an unusual kind of shelter.",
+          "src": "The 19th",
+          "url": "https://19thnews.org/2026/12/elder-abuse-domestic-violence-shelters/",
+          "filter": "unjudged",
+          "feedTitle": "Martha needed a safe place to begin again. She found one in an unexpected kind of shelter.",
+          "probe": "one person's story, hard topic (not yet judged)",
+          "blake": false
+        }
+      ]
+    },
+    {
+      "name": "Kindness",
+      "items": [
+        {
+          "n": 1,
+          "h": "Teen sells chicken eggs to fund school supplies in Zimbabwe",
+          "l": "A 14-year-old from Fort Worth has spent two years raising chickens and selling eggs.",
+          "src": "Good News Network",
+          "url": "https://www.goodnewsnetwork.org/teen-turns-chicken-coop-into-support-for-students-in-zimbabwe/",
+          "filter": "kept",
+          "score": 7,
+          "probe": "young person helping, small scale",
+          "blake": true
+        },
+        {
+          "n": 2,
+          "h": "Dozens of Queensland farmers volunteer to harvest injured firefighter's barley",
+          "l": "Dozens of farmers in Queensland, Australia, have volunteered to harvest the barley of a firefighter who was hurt battling blazes in his hometown.",
+          "src": "Good News Network",
+          "url": "https://www.goodnewsnetwork.org/local-farmers-volunteer-to-harvest-firefighters-barley-after-he-was-injured-battling-crop-fires/",
+          "filter": "kept",
+          "score": 7,
+          "probe": "neighbors rally for one person",
+          "blake": true
+        },
+        {
+          "n": 3,
+          "h": "Facebook post by Florida teacher leads to two kidney transplants",
+          "l": "Kathy DeBellis, a Seminole High School AP History teacher with polycystic kidney disease, shared her story on Facebook earlier this year while facing dialysis without a transplant.",
+          "src": "Good News Network",
+          "url": "https://www.goodnewsnetwork.org/facebook-post-kidney-transplants-pinellas-teachers/",
+          "filter": "kept",
+          "score": 7,
+          "probe": "viral post leads to life-saving result",
+          "blake": false
+        },
+        {
+          "n": 4,
+          "h": "Man saves two drowning women from the same canal where he saved two men in 2024",
+          "l": "His second double rescue in the same spot.",
+          "src": "Good News Network",
+          "url": "https://www.goodnewsnetwork.org/man-saves-2-drowning-women-in-the-same-canal-where-he-saved-2-drowning-men-in-2024/",
+          "filter": "rejected",
+          "probe": "hero rescue (rejected as accident story)",
+          "blake": true
+        },
+        {
+          "n": 5,
+          "h": "Celebrity jeweler replaces a lost engagement ring",
+          "l": "A feel-good story from Good News Network.",
+          "src": "Good News Network",
+          "url": "https://www.goodnewsnetwork.org/celebrity-jeweler-replaces-lost-engagement-ring/",
+          "filter": "rejected",
+          "probe": "small nice gesture, celebrity",
+          "blake": false
+        },
+        {
+          "n": 6,
+          "h": "Dad travels 5,000 miles to make a charity calendar of his favorite trash bins",
+          "l": "The 52-year-old father of four calls himself a 'bin-fluencer'.",
+          "src": "Nice News",
+          "url": "https://nicenews.com/culture/dad-travels-5000-miles-trash-bin-charity-calendar/",
+          "filter": "rejected",
+          "feedTitle": "Dad Traverses 5,000 Miles for Charity Calendar Highlighting His Favorite Trash Bins",
+          "probe": "quirky charity",
+          "blake": false
+        },
+        {
+          "n": 7,
+          "h": "One small dog sparked an animal welfare movement in Brazil",
+          "l": "In Marília, a pup named Pituco inspired a comic book, a city park, and 15,000 bumper stickers.",
+          "src": "Good Good Good",
+          "url": "https://www.goodgoodgood.co/articles/brazil-i-brake-for-animals-campaign",
+          "filter": "rejected",
+          "feedTitle": "One small dog sparked an animal welfare movement in Brazil: ‘He was the city’s superhero’",
+          "probe": "charming origin story",
+          "blake": true
+        },
+        {
+          "n": 8,
+          "h": "15-year-old Ukrainian refugee creates an online algebra course",
+          "l": "Ivan Dubovyi, a Delaware freshman, made it after learning many students miss out on Algebra I.",
+          "src": "The 74",
+          "url": "https://www.the74million.org/article/15-year-old-ukrainian-refugee-creates-online-algebra-i-course-gains-followers/",
+          "filter": "rejected",
+          "feedTitle": "15-Year-Old Ukrainian Refugee Creates Online Algebra I Course, Gains Followers",
+          "probe": "inspiring young person",
+          "blake": false
+        },
+        {
+          "n": 9,
+          "h": "Groups give kids in foster care bikes for the holidays",
+          "l": "Foster kids often have no easy way to get around. These groups are fixing that.",
+          "src": "Streetsblog USA",
+          "url": "https://usa.streetsblog.org/2026/12/09/these-organizations-are-giving-kids-in-foster-care-bikes-for-the-holidays",
+          "filter": "unjudged",
+          "feedTitle": "These Organizations Are Giving Kids in Foster Care Bikes For the Holidays",
+          "probe": "seasonal giving (not yet judged)",
+          "blake": false
+        },
+        {
+          "n": 10,
+          "h": "Ninth-grader builds a robot that helps teachers from cardboard and e-waste",
+          "l": "Lokasurya, a student in Tamil Nadu, made it from old boxes and discarded electronics.",
+          "src": "The Better India",
+          "url": "https://thebetterindia.com/technology/tamil-nadu-student-remote-controlled-robot-from-waste-innovation-12880777",
+          "filter": "rejected",
+          "feedTitle": "How Class 9 Student Turned Cardboard Boxes & E-Waste Into a Robot That Helps Teachers",
+          "probe": "young inventor",
+          "blake": true
+        }
+      ]
+    },
+    {
+      "name": "Animals",
+      "items": [
+        {
+          "n": 1,
+          "h": "Arabian oryx, once rescued from extinction, keeps coming back",
+          "l": "The species has moved up again on the global Red List, to Near Threatened.",
+          "src": "Phys.org",
+          "url": "https://phys.org/news/2026-12-hooves-arabian-oryx-road-recovery.html",
+          "filter": "kept",
+          "score": 8,
+          "probe": "SAME STORY BLAKE CALLED WEAK, retold: tests telling vs choosing",
+          "blake": false
+        },
+        {
+          "n": 2,
+          "h": "Sei whales are recovering after gaining international protection",
+          "l": "The sei whale, one of the world's largest cetaceans, is showing signs of recovery after gaining international protection, according to a new IUCN Red List update.",
+          "src": "Human Progress",
+          "url": "https://humanprogress.org/sei-whales-show-signs-of-recovery/",
+          "filter": "kept",
+          "score": 8,
+          "probe": "species recovery",
+          "blake": true
+        },
+        {
+          "n": 3,
+          "h": "Mexico passes first national animal welfare law with 470 votes to zero",
+          "l": "Mexico's lower house passed the country's first national animal welfare law 470 to zero, after the Senate approved it in September.",
+          "src": "The Optimist Daily",
+          "url": "https://www.optimistdaily.com/2026/12/470-votes-to-zero-mexico-passes-its-first-national-animal-welfare-law/",
+          "filter": "kept",
+          "score": 7,
+          "probe": "national law passed",
+          "blake": true
+        },
+        {
+          "n": 4,
+          "h": "Thai rangers free trapped elephant calf and reunite it with mom",
+          "l": "Rangers at the Phu Wua Wildlife Sanctuary in northeast Thailand rescued an elephant calf that had been separated from its mother.",
+          "src": "Good News Network",
+          "url": "https://www.goodnewsnetwork.org/rangers-rescue-elephant-calf-from-elephant-calf-sized-crevice-reuniting-it-with-mom/",
+          "filter": "kept",
+          "score": 7,
+          "probe": "single animal rescue, vivid",
+          "blake": false
+        },
+        {
+          "n": 5,
+          "h": "Wildfire-burned orangutan starts recovery at Borneo rehab center",
+          "l": "An orangutan rescued from wildfires in West Kalimantan is eating well at a rehabilitation facility on Indonesian Borneo.",
+          "src": "Phys.org",
+          "url": "https://phys.org/news/2026-12-hungry-indonesian-orangutans-rehab-center.html",
+          "filter": "kept",
+          "score": 6,
+          "probe": "single animal rescue, sad start",
+          "blake": false
+        },
+        {
+          "n": 6,
+          "h": "UK's oldest known marsh tit has fathered up to 70 chicks",
+          "l": "The bird is nearly 12 years old and has had 10 mates.",
+          "src": "The Guardian",
+          "url": "https://www.theguardian.com/environment/2026/dec/11/marsh-tit-bird-becomes-oldest-tit-on-record-uk",
+          "filter": "rejected",
+          "feedTitle": "Bird that has fathered up to 70 chicks becomes oldest tit on record in UK",
+          "probe": "fun animal record",
+          "blake": false
+        },
+        {
+          "n": 7,
+          "h": "Squirrel surprising an owlet wins the Comedy Wildlife photo awards",
+          "l": "The year's funniest animal pictures.",
+          "src": "Nice News",
+          "url": "https://nicenews.com/environment/comedy-wildlife-awards-2026/",
+          "filter": "rejected",
+          "feedTitle": "Look Before You Leap? Hilarious Photo of Squirrel Surprising Owlet Wins 2026 Comedy Wildlife Awards — See the Other Shots",
+          "probe": "pure fun, photos",
+          "blake": true
+        },
+        {
+          "n": 8,
+          "h": "First nests found in Assam of a bird that swims like a snake",
+          "l": "Researchers documented nine active nests on one tall rain tree.",
+          "src": "The Better India",
+          "url": "https://thebetterindia.com/wildlife/assam-first-oriental-darter-breeding-colony-12892203",
+          "filter": "rejected",
+          "feedTitle": "Why Researchers in Assam Are Excited About the First Nests of a Bird That Swims Like a Snake",
+          "probe": "small conservation discovery",
+          "blake": false
+        },
+        {
+          "n": 9,
+          "h": "Some baboons seem to enjoy learning for its own sake",
+          "l": "In a study, they chose harder puzzles without extra rewards.",
+          "src": "Phys.org",
+          "url": "https://phys.org/news/2026-12-humans-baboons-enjoy.html",
+          "filter": "rejected",
+          "feedTitle": "Like humans, some baboons may enjoy learning",
+          "probe": "charming animal finding",
+          "blake": true
+        },
+        {
+          "n": 10,
+          "h": "Primate listed as possibly extinct is alive, and getting a rescue center",
+          "l": "An Indonesian center has rescued dozens of likely Bangka slow lorises and is opening a home for them.",
+          "src": "Mongabay",
+          "url": "https://news.mongabay.com/2026/12/indonesia-rescue-center-to-open-new-bangka-slow-loris-facility-urges-review-of-possibly-extinct-status/",
+          "filter": "unjudged",
+          "feedTitle": "Indonesia rescue center to open new Bangka slow loris facility, urges review of ‘possibly extinct’ status",
+          "probe": "rediscovery plus rescue (not yet judged)",
+          "blake": true
+        }
+      ]
+    },
+    {
+      "name": "Learning & Culture",
+      "items": [
+        {
+          "n": 1,
+          "h": "California launches statewide campaign to improve school attendance",
+          "l": "State Superintendent Tony Thurmond and Richard Barrera announced a statewide attendance campaign called Here Takes All of Us.",
+          "src": "EdSource",
+          "url": "https://edsource.org/updates/california-launches-statewide-school-attendance-campaign",
+          "filter": "kept",
+          "score": 7,
+          "probe": "campaign launched, no result",
+          "blake": false
+        },
+        {
+          "n": 2,
+          "h": "North Carolina district gives every kindergartner 10 free books",
+          "l": "Durham Public Schools partnered with Book Harvest, a nonprofit, to give 10 new books to all 2,300 kindergartners this fall.",
+          "src": "The Hechinger Report",
+          "url": "https://hechingerreport.org/helping-parents-read-to-children/",
+          "filter": "kept",
+          "score": 6,
+          "probe": "small local program",
+          "blake": true
+        },
+        {
+          "n": 3,
+          "h": "Library of Congress adds 25 films to National Film Registry",
+          "l": "The Library of Congress added 25 films to the National Film Registry for preservation, chosen for cultural, historical or aesthetic significance.",
+          "src": "Smithsonian Magazine",
+          "url": "https://www.smithsonianmag.com/smart-news/from-finding-nemo-to-9-to-5-these-25-culturally-historically-or-aesthetically-significant-movies-are-now-joining-the-national-film-registry-for-preservation-180990015/",
+          "filter": "kept",
+          "score": 6,
+          "probe": "cultural list",
+          "blake": false
+        },
+        {
+          "n": 4,
+          "h": "California trains new teachers for its youngest learners",
+          "l": "California launched a new credential in 2024 for teachers of children from preschool through third grade, as it expands transitional kindergarten to all 4-year-olds.",
+          "src": "The 74",
+          "url": "https://www.the74million.org/zero2eight/california-is-offering-a-new-grade-for-its-youngest-learners-whos-teaching-it/",
+          "filter": "kept",
+          "score": 6,
+          "probe": "training program, process",
+          "blake": false
+        },
+        {
+          "n": 5,
+          "h": "Notre-Dame unveils six new stained-glass windows",
+          "l": "The modern designs replace 19th-century glass and have drawn both praise and protest.",
+          "src": "Smithsonian Magazine",
+          "url": "https://www.smithsonianmag.com/smart-news/after-years-of-controversy-notre-dame-cathedral-unveils-six-brand-new-stained-glass-windows-illuminating-biblical-scenes-in-contemporary-style-180989999/",
+          "filter": "rejected",
+          "feedTitle": "After Years of Controversy, Notre-Dame Cathedral Unveils Six New Stained-Glass Windows, Illuminating Biblical Scenes in Contemporary Style",
+          "probe": "culture news, mixed reception",
+          "blake": false
+        },
+        {
+          "n": 6,
+          "h": "Archaeologists uncover a network of tunnels under Hagia Sophia",
+          "l": "Workers have cleared six chambers and nine tunnels beneath the 1,500-year-old landmark.",
+          "src": "Smithsonian Magazine",
+          "url": "https://www.smithsonianmag.com/smart-news/rumors-of-tunnels-under-hagia-sophia-circulated-for-centuries-archaeologists-are-uncovering-a-sprawling-subterranean-network-180990021/",
+          "filter": "unjudged",
+          "feedTitle": "Rumors of Tunnels Under Hagia Sophia Circulated for Centuries. Archaeologists Are Uncovering a Sprawling Subterranean Network",
+          "probe": "history discovery (not yet judged)",
+          "blake": true
+        },
+        {
+          "n": 7,
+          "h": "Cal State enrollment rises for the third year in a row",
+          "l": "Up 5,300 students (1.1%) to over 422,000, close to pre-pandemic levels.",
+          "src": "EdSource",
+          "url": "https://edsource.org/updates/cal-state-student-enrollment-rises-for-third-consecutive-year-nears-pre-pandemic-levels",
+          "filter": "unjudged",
+          "feedTitle": "Cal State student enrollment rises for third consecutive year, nears pre-pandemic levels",
+          "probe": "modest education statistic (not yet judged)",
+          "blake": false
+        },
+        {
+          "n": 8,
+          "h": "A school that began in a leaking cowshed has now taught 2,000 children",
+          "l": "One of nine Indian educators celebrated this year, including a $1 million prize winner.",
+          "src": "The Better India",
+          "url": "https://thebetterindia.com/education/indian-educators-2026-teachers-education-12881170",
+          "filter": "rejected",
+          "feedTitle": "From Teaching in a Cowshed to Winning a $1 Million Prize: 9 Educators We Celebrated in 2026",
+          "probe": "inspiring teachers, roundup",
+          "blake": false
+        },
+        {
+          "n": 9,
+          "h": "8-year-old can name 763 bird species in under 32 minutes",
+          "l": "He helps lead bird walks in Pune, India.",
+          "src": "The Better India",
+          "url": "https://thebetterindia.com/young-achievers/arpit-akshay-choudhary-8-year-old-birder-pune-bird-walks-12896558",
+          "filter": "rejected",
+          "feedTitle": "Meet the 8-YO Who Can Recall 763 Bird Species in Under 32 Minutes",
+          "probe": "child prodigy",
+          "blake": false
+        },
+        {
+          "n": 10,
+          "h": "Bus driver's daughter wins the Nobel Peace Prize",
+          "l": "Navi Pillay grew up in Durban with parents who never got to go to school.",
+          "src": "The Better India",
+          "url": "https://thebetterindia.com/changemakers/navi-pillay-nobel-peace-prize-journey-12898870",
+          "filter": "rejected",
+          "feedTitle": "Her Family Left a Tamil Nadu Village for Africa. Now, the Bus Driver's Daughter Has Won the Nobel Peace Prize",
+          "probe": "inspiring life story",
+          "blake": false
+        }
+      ]
+    }
+  ],
+  "picked": "2026-12-11"
+}

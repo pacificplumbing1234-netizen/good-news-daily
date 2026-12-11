@@ -5,6 +5,12 @@ export const TARGET = 45; // over-select ~20% so enrichment can reject some
 export const FLOOR = 30;
 export const FLOOR_WITH_BUFFER = 36;
 export const CEILING = 50;
+/**
+ * Stories in a published edition: the strongest by score. Blake wants about 30.
+ * The triage rubric (round 1, 2026-12-11) keeps more candidates than this on most
+ * days, so the cut is what makes the edition picky.
+ */
+export const EDITION_SIZE = 32;
 export const MAX_PER_SOURCE = 4;
 export const RELAXED_MAX_PER_SOURCE = 6;
 export const MAX_PER_CATEGORY = 8;

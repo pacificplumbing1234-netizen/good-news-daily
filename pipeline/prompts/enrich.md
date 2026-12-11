@@ -36,9 +36,11 @@ location: the most specific real place the story is about, as "City, Country",
 imageQuery: 2 to 4 concrete nouns for a stock photo search, such as "sea turtle beach".
   Never include people's names.
 insufficient: true only if you would have to guess to write two accurate sentences, or
-  if on a closer read the story is not actually good news. A short text is enough when
-  it says what happened and gives one concrete detail (who, where, how many, or what
-  changed): write the card from that. Still fill the other fields briefly.
+  if on a closer read the story is bad news or a warning. Wonder and delight count as
+  good news here: a discovery, a record, an invention, a funny or charming moment. A
+  short text is enough when it says what happened and gives one concrete detail (who,
+  where, how many, or what changed): write the card from that. Still fill the other
+  fields briefly.
 
 Never use em dashes anywhere. Use commas, periods, or parentheses.
 Return one card for every story id you were given, in the same order.

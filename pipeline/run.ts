@@ -17,7 +17,7 @@ import { describeError, getUsage, MODEL } from "./llm";
 import { parseFeed, type RawItem } from "./normalize";
 import { prefilter } from "./prefilter";
 import { findRepeatIds, findReturningIds } from "./repeats";
-import { CEILING, FLOOR, orderFeed, select } from "./select";
+import { EDITION_SIZE, FLOOR, orderFeed, select } from "./select";
 import { SOURCES } from "./sources";
 import { findTopics } from "./topics";
 import {
@@ -252,7 +252,7 @@ async function main() {
   report.returningStories = fresh
     .filter((e) => returning.has(e.triaged.item.id))
     .map((e) => ({ headline: e.headline, earlier: returning.get(e.triaged.item.id) }));
-  const finalists = fresh.filter((e) => !returning.has(e.triaged.item.id)).slice(0, CEILING);
+  const finalists = fresh.filter((e) => !returning.has(e.triaged.item.id)).slice(0, EDITION_SIZE);
   if (finalists.length === 0) throw new Error("no stories survived enrichment");
 
   // 9. Images
