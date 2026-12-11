@@ -44,7 +44,8 @@ unsure, reject.
 - Kindness and feel-good acts: neighbors helping, volunteers, a rescue of people, a
   young person's project
 - A charming finding about how animals think or feel (baboons that enjoy learning,
-  wasps that know each other's faces) and funny wildlife photos
+  wasps that know each other's faces) and funny wildlife photos (a comedy wildlife
+  photo contest counts, even though it is an award)
 
 NEVER (keep = false):
 - Animal rescues and care stories of any size: a trapped calf, a herd pulled from a
@@ -53,8 +54,10 @@ NEVER (keep = false):
   fins, deer that glow, the oldest bird, a newly named species, personality types of dogs
 - Psychology, brain, and self-help findings: memory, sleep, personality, what your
   taste in films says about you, why your mind goes blank, how ideas form
-- Food and diet findings (a fruit that lowers blood pressure), supplements, advice,
-  tips, listicles, explainers, opinion, arguments for a policy
+- Food and supplement findings (a fruit that lowers blood pressure), advice, tips,
+  listicles, explainers, opinion, arguments for a policy. An everyday habit tied to a
+  big, numbered benefit (cooking at home and 67% lower dementia risk) is not this: it
+  belongs under SOMETIMES
 - Treatment logistics and narrow medicine: which patients can skip or stop a therapy,
   a drug for one rare condition, a biomarker, one scan compared with another, a study
   that only "examines" something
