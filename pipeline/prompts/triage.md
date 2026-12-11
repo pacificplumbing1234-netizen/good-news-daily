@@ -68,6 +68,8 @@ NEVER (keep = false):
 - Charity and agency updates: a program's anniversary, lessons from a project, a
   report, a tool rolled out to staff
 - Money pledged, loans and grants approved, groundbreakings, ministers backing an idea
+- Tenders, bids, and price moves; modeling or simulation studies that only "project"
+  or "likely explain" something
 - School policy and statistics: school grades, enrollment, attendance campaigns,
   teacher training schemes
 - Small or routine items: one farm certified, one house built, a company buying 41
