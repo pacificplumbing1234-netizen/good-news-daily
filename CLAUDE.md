@@ -105,3 +105,12 @@ Blake's long-term goal is easy sharing by text and to Instagram Stories. What a 
 - **Link previews** (`app/s/[date]/[slug]/opengraph-image.tsx`) use the big-number layout when the story has a number, so a texted link matches the picture.
 - **Still to do**: a short custom domain (the address is printed on every picture and the Vercel one is long), a test on a real iPhone (share sheet to Instagram and Messages), and one-tap Share to Story once there is an App Store app.
 - **Next up, agreed order**: measuring (anonymous counts), first-open setup, streak freeze; then optional accounts (Blake leans toward sign-in with Apple, Google, or an email link so saved stories, streak and settings survive a new phone), then reminders.
+
+## Seventh batch (2026-12-11, night): Settings built into the Saved tab
+
+Blake liked the settings but found them hidden behind the gear, and the empty Saved page too blank.
+
+- **Two views, one tab** (`components/SavedTab.tsx`): the title row is now two big words, "Saved" and "Settings" (a tablist; arrow keys switch). The gear is gone. Settings shows the same panel as before, inline. Blake likes the look of the story-type chips, the daily goal, and the Earlier editions and About rows: keep them.
+- **`components/SettingsPanel.tsx`** holds the settings themselves. The Saved tab renders it inline; `SettingsSheet` wraps it for "Change" under the Streak tab's goal.
+- **Today's picks** (`lib/picks.ts`, passed from each page through `AppShell`): while fewer than 4 stories are saved, the Saved view shows up to 4 of today's stories (photo ones first, not already saved, not a turned-off type), each with a heart. Saving one moves it into the grid and the next pick takes its place. The empty note shrinks to a card above them.
+- About page: the line about the founder marking 200 stories is removed (Blake's request). Do not add it back.
