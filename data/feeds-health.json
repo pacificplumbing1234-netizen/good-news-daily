@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-11T16:19:38.039Z",
+  "checkedAt": "2026-12-11T18:20:38.783Z",
   "feeds": [
     {
       "id": "gnn",
@@ -8,8 +8,8 @@
       "ok": true,
       "status": 200,
       "itemCount": 40,
-      "newestItem": "2026-12-11T14:36:22.000Z",
-      "itemsPerDay7d": 4.4,
+      "newestItem": "2026-12-11T16:51:40.000Z",
+      "itemsPerDay7d": 4.6,
       "consecutiveFailures": 0,
       "disabled": false
     },
@@ -57,7 +57,7 @@
       "status": 200,
       "itemCount": 40,
       "newestItem": "2026-12-10T13:30:51.000Z",
-      "itemsPerDay7d": 2.3,
+      "itemsPerDay7d": 2.1,
       "consecutiveFailures": 0,
       "disabled": false
     },
@@ -80,7 +80,7 @@
       "ok": true,
       "status": 200,
       "itemCount": 20,
-      "newestItem": "2026-12-11T00:25:04.000Z",
+      "newestItem": "2026-12-11T16:45:00.000Z",
       "itemsPerDay7d": 2.9,
       "consecutiveFailures": 0,
       "disabled": false
@@ -92,7 +92,7 @@
       "ok": true,
       "status": 200,
       "itemCount": 30,
-      "newestItem": "2026-12-11T16:00:11.000Z",
+      "newestItem": "2026-12-11T18:20:07.000Z",
       "itemsPerDay7d": 4.3,
       "consecutiveFailures": 0,
       "disabled": false
@@ -104,7 +104,7 @@
       "ok": true,
       "status": 200,
       "itemCount": 30,
-      "newestItem": "2026-12-11T16:00:06.000Z",
+      "newestItem": "2026-12-11T18:20:01.000Z",
       "itemsPerDay7d": 4.3,
       "consecutiveFailures": 0,
       "disabled": false
@@ -188,7 +188,7 @@
       "ok": true,
       "status": 200,
       "itemCount": 40,
-      "newestItem": "2026-12-11T08:30:00.000Z",
+      "newestItem": "2026-12-11T17:19:00.000Z",
       "itemsPerDay7d": 2.1,
       "consecutiveFailures": 0,
       "disabled": false
@@ -224,7 +224,7 @@
       "ok": true,
       "status": 200,
       "itemCount": 10,
-      "newestItem": "2026-12-11T15:51:36.000Z",
+      "newestItem": "2026-12-11T17:05:34.000Z",
       "itemsPerDay7d": 1.4,
       "consecutiveFailures": 0,
       "disabled": false
@@ -248,7 +248,7 @@
       "ok": true,
       "status": 200,
       "itemCount": 30,
-      "newestItem": "2026-12-11T15:00:00.000Z",
+      "newestItem": "2026-12-11T17:36:56.000Z",
       "itemsPerDay7d": 4.3,
       "consecutiveFailures": 0,
       "disabled": false
@@ -296,7 +296,7 @@
       "ok": true,
       "status": 200,
       "itemCount": 20,
-      "newestItem": "2026-12-11T13:00:00.000Z",
+      "newestItem": "2026-12-11T16:14:00.000Z",
       "itemsPerDay7d": 1.4,
       "consecutiveFailures": 0,
       "disabled": false
@@ -317,14 +317,13 @@
       "id": "anthropocene",
       "name": "Anthropocene Magazine",
       "url": "https://www.anthropocenemagazine.org/feed/",
-      "ok": false,
-      "status": 202,
-      "itemCount": 0,
-      "newestItem": null,
-      "itemsPerDay7d": 0,
-      "consecutiveFailures": 1,
-      "disabled": false,
-      "error": "parse error: Invalid character in entity name\nLine: 0\nColumn: 120\nChar: ="
+      "ok": true,
+      "status": 200,
+      "itemCount": 30,
+      "newestItem": "2026-12-11T13:00:13.000Z",
+      "itemsPerDay7d": 0.6,
+      "consecutiveFailures": 0,
+      "disabled": false
     },
     {
       "id": "rewilding-europe",
@@ -357,7 +356,7 @@
       "ok": true,
       "status": 200,
       "itemCount": 10,
-      "newestItem": "2026-12-11T13:45:00.000Z",
+      "newestItem": "2026-12-11T17:00:00.000Z",
       "itemsPerDay7d": 1.4,
       "consecutiveFailures": 0,
       "disabled": false
@@ -417,8 +416,8 @@
       "ok": true,
       "status": 200,
       "itemCount": 40,
-      "newestItem": "2026-12-10T21:05:40.000Z",
-      "itemsPerDay7d": 1.9,
+      "newestItem": "2026-12-11T17:57:38.000Z",
+      "itemsPerDay7d": 2,
       "consecutiveFailures": 0,
       "disabled": false
     },
@@ -429,7 +428,7 @@
       "ok": true,
       "status": 200,
       "itemCount": 10,
-      "newestItem": "2026-12-11T14:16:48.000Z",
+      "newestItem": "2026-12-11T16:48:47.000Z",
       "itemsPerDay7d": 1.4,
       "consecutiveFailures": 0,
       "disabled": false
@@ -450,14 +449,13 @@
       "id": "happy-eco-news",
       "name": "Happy Eco News",
       "url": "https://happyeconews.com/feed/",
-      "ok": false,
-      "status": 0,
-      "itemCount": 0,
-      "newestItem": null,
-      "itemsPerDay7d": 0,
-      "consecutiveFailures": 1,
-      "disabled": false,
-      "error": "timeout after 10000ms"
+      "ok": true,
+      "status": 200,
+      "itemCount": 20,
+      "newestItem": "2026-12-11T09:00:00.000Z",
+      "itemsPerDay7d": 2.1,
+      "consecutiveFailures": 0,
+      "disabled": false
     },
     {
       "id": "vox-future-perfect",
@@ -467,7 +465,7 @@
       "status": 200,
       "itemCount": 10,
       "newestItem": "2026-12-11T15:25:00.000Z",
-      "itemsPerDay7d": 1.4,
+      "itemsPerDay7d": 1.3,
       "consecutiveFailures": 0,
       "disabled": false
     },
@@ -478,7 +476,7 @@
       "ok": true,
       "status": 200,
       "itemCount": 40,
-      "newestItem": "2026-12-11T13:50:05.000Z",
+      "newestItem": "2026-12-11T16:26:58.000Z",
       "itemsPerDay7d": 5.7,
       "consecutiveFailures": 0,
       "disabled": false
@@ -515,7 +513,7 @@
       "status": 200,
       "itemCount": 40,
       "newestItem": "2026-12-11T13:44:59.000Z",
-      "itemsPerDay7d": 2.1,
+      "itemsPerDay7d": 2,
       "consecutiveFailures": 0,
       "disabled": false
     },
@@ -527,7 +525,7 @@
       "status": 200,
       "itemCount": 40,
       "newestItem": "2026-12-10T11:35:19.000Z",
-      "itemsPerDay7d": 1.3,
+      "itemsPerDay7d": 1.1,
       "consecutiveFailures": 0,
       "disabled": false
     },
@@ -550,7 +548,7 @@
       "ok": true,
       "status": 200,
       "itemCount": 20,
-      "newestItem": "2026-12-11T16:00:07.000Z",
+      "newestItem": "2026-12-11T17:00:08.000Z",
       "itemsPerDay7d": 2.9,
       "consecutiveFailures": 0,
       "disabled": false
@@ -562,7 +560,7 @@
       "ok": true,
       "status": 200,
       "itemCount": 10,
-      "newestItem": "2026-12-11T09:47:00.000Z",
+      "newestItem": "2026-12-11T18:18:43.000Z",
       "itemsPerDay7d": 1.4,
       "consecutiveFailures": 0,
       "disabled": false
@@ -598,7 +596,7 @@
       "ok": true,
       "status": 200,
       "itemCount": 40,
-      "newestItem": "2026-12-11T15:00:00.000Z",
+      "newestItem": "2026-12-11T16:19:43.000Z",
       "itemsPerDay7d": 4.4,
       "consecutiveFailures": 0,
       "disabled": false
@@ -619,27 +617,25 @@
       "id": "civil-eats",
       "name": "Civil Eats",
       "url": "https://civileats.com/feed/",
-      "ok": false,
-      "status": 202,
-      "itemCount": 0,
-      "newestItem": null,
-      "itemsPerDay7d": 0,
-      "consecutiveFailures": 1,
-      "disabled": false,
-      "error": "parse error: Invalid character in entity name\nLine: 0\nColumn: 120\nChar: ="
+      "ok": true,
+      "status": 200,
+      "itemCount": 20,
+      "newestItem": "2026-12-11T18:11:39.000Z",
+      "itemsPerDay7d": 1.3,
+      "consecutiveFailures": 0,
+      "disabled": false
     },
     {
       "id": "neuroscience-news",
       "name": "Neuroscience News",
       "url": "https://neurosciencenews.com/feed/",
-      "ok": false,
-      "status": 202,
-      "itemCount": 0,
-      "newestItem": null,
-      "itemsPerDay7d": 0,
-      "consecutiveFailures": 1,
-      "disabled": false,
-      "error": "parse error: Invalid character in entity name\nLine: 0\nColumn: 120\nChar: ="
+      "ok": true,
+      "status": 200,
+      "itemCount": 12,
+      "newestItem": "2026-12-11T17:54:20.000Z",
+      "itemsPerDay7d": 1.7,
+      "consecutiveFailures": 0,
+      "disabled": false
     },
     {
       "id": "sciencedaily-mental-health",
@@ -696,7 +692,7 @@
       "ok": true,
       "status": 200,
       "itemCount": 10,
-      "newestItem": "2026-12-11T13:54:06.000Z",
+      "newestItem": "2026-12-11T16:47:00.000Z",
       "itemsPerDay7d": 1.4,
       "consecutiveFailures": 0,
       "disabled": false
@@ -708,7 +704,7 @@
       "ok": true,
       "status": 200,
       "itemCount": 10,
-      "newestItem": "2026-12-11T15:00:00.000Z",
+      "newestItem": "2026-12-11T16:00:00.000Z",
       "itemsPerDay7d": 0.9,
       "consecutiveFailures": 0,
       "disabled": false
@@ -720,7 +716,7 @@
       "ok": true,
       "status": 200,
       "itemCount": 10,
-      "newestItem": "2026-12-11T15:00:23.000Z",
+      "newestItem": "2026-12-11T17:31:33.000Z",
       "itemsPerDay7d": 1.4,
       "consecutiveFailures": 0,
       "disabled": false
@@ -805,7 +801,7 @@
       "status": 200,
       "itemCount": 25,
       "newestItem": "2026-12-11T16:42:27.000Z",
-      "itemsPerDay7d": 3.6,
+      "itemsPerDay7d": 3.3,
       "consecutiveFailures": 0,
       "disabled": false
     },
@@ -828,7 +824,7 @@
       "ok": true,
       "status": 200,
       "itemCount": 30,
-      "newestItem": "2026-12-11T14:00:08.000Z",
+      "newestItem": "2026-12-11T18:00:10.000Z",
       "itemsPerDay7d": 4.3,
       "consecutiveFailures": 0,
       "disabled": false
@@ -864,8 +860,8 @@
       "ok": true,
       "status": 200,
       "itemCount": 40,
-      "newestItem": "2026-12-10T23:49:21.000Z",
-      "itemsPerDay7d": 3.4,
+      "newestItem": "2026-12-11T17:49:00.000Z",
+      "itemsPerDay7d": 3.6,
       "consecutiveFailures": 0,
       "disabled": false
     },
@@ -876,7 +872,7 @@
       "ok": true,
       "status": 200,
       "itemCount": 15,
-      "newestItem": "2026-12-11T08:15:00.000Z",
+      "newestItem": "2026-12-11T18:02:32.000Z",
       "itemsPerDay7d": 2.1,
       "consecutiveFailures": 0,
       "disabled": false
@@ -900,7 +896,7 @@
       "ok": true,
       "status": 200,
       "itemCount": 30,
-      "newestItem": "2026-12-11T13:00:12.000Z",
+      "newestItem": "2026-12-11T17:40:01.000Z",
       "itemsPerDay7d": 4.3,
       "consecutiveFailures": 0,
       "disabled": false
@@ -924,7 +920,7 @@
       "ok": true,
       "status": 200,
       "itemCount": 10,
-      "newestItem": "2026-12-11T15:32:05.000Z",
+      "newestItem": "2026-12-11T17:50:46.000Z",
       "itemsPerDay7d": 1.4,
       "consecutiveFailures": 0,
       "disabled": false
@@ -981,14 +977,13 @@
       "id": "borgen-magazine",
       "name": "BORGEN Magazine",
       "url": "https://www.borgenmagazine.com/feed/",
-      "ok": false,
-      "status": 202,
-      "itemCount": 0,
-      "newestItem": null,
-      "itemsPerDay7d": 0,
-      "consecutiveFailures": 1,
-      "disabled": false,
-      "error": "parse error: Invalid character in entity name\nLine: 0\nColumn: 120\nChar: ="
+      "ok": true,
+      "status": 200,
+      "itemCount": 10,
+      "newestItem": "2026-12-11T11:00:34.000Z",
+      "itemsPerDay7d": 0.6,
+      "consecutiveFailures": 0,
+      "disabled": false
     },
     {
       "id": "givedirectly",
@@ -1006,14 +1001,13 @@
       "id": "ips-news",
       "name": "Inter Press Service",
       "url": "https://www.ipsnews.net/feed/",
-      "ok": false,
-      "status": 0,
-      "itemCount": 0,
-      "newestItem": null,
-      "itemsPerDay7d": 0,
-      "consecutiveFailures": 1,
-      "disabled": false,
-      "error": "fetch failed"
+      "ok": true,
+      "status": 200,
+      "itemCount": 35,
+      "newestItem": "2026-12-11T12:48:29.000Z",
+      "itemsPerDay7d": 3.7,
+      "consecutiveFailures": 0,
+      "disabled": false
     },
     {
       "id": "how-we-made-it-in-africa",
@@ -1107,7 +1101,7 @@
       "status": 200,
       "itemCount": 10,
       "newestItem": "2026-12-10T21:50:14.000Z",
-      "itemsPerDay7d": 0.4,
+      "itemsPerDay7d": 0.3,
       "consecutiveFailures": 0,
       "disabled": false
     },
@@ -1139,14 +1133,13 @@
       "id": "lifewater",
       "name": "Lifewater",
       "url": "https://lifewater.org/feed/",
-      "ok": false,
-      "status": 202,
-      "itemCount": 0,
-      "newestItem": null,
-      "itemsPerDay7d": 0,
-      "consecutiveFailures": 1,
-      "disabled": false,
-      "error": "parse error: Invalid character in entity name\nLine: 0\nColumn: 120\nChar: ="
+      "ok": true,
+      "status": 200,
+      "itemCount": 25,
+      "newestItem": "2026-12-08T00:00:00.000Z",
+      "itemsPerDay7d": 0.1,
+      "consecutiveFailures": 0,
+      "disabled": false
     },
     {
       "id": "ms-magazine",
@@ -1236,14 +1229,13 @@
       "id": "girl-up",
       "name": "Girl Up",
       "url": "https://girlup.org/feed",
-      "ok": false,
-      "status": 415,
-      "itemCount": 0,
-      "newestItem": null,
+      "ok": true,
+      "status": 200,
+      "itemCount": 10,
+      "newestItem": "2026-11-30T16:14:04.000Z",
       "itemsPerDay7d": 0,
-      "consecutiveFailures": 1,
-      "disabled": false,
-      "error": "HTTP 415"
+      "consecutiveFailures": 0,
+      "disabled": false
     },
     {
       "id": "tostan",
@@ -1265,7 +1257,7 @@
       "status": 200,
       "itemCount": 10,
       "newestItem": "2026-12-10T19:08:04.000Z",
-      "itemsPerDay7d": 1,
+      "itemsPerDay7d": 0.9,
       "consecutiveFailures": 0,
       "disabled": false
     },
@@ -1285,14 +1277,13 @@
       "id": "bridges-to-prosperity",
       "name": "Bridges to Prosperity",
       "url": "https://www.bridgestoprosperity.org/feed/",
-      "ok": false,
-      "status": 202,
-      "itemCount": 0,
-      "newestItem": null,
-      "itemsPerDay7d": 0,
-      "consecutiveFailures": 1,
-      "disabled": false,
-      "error": "parse error: Invalid character in entity name\nLine: 0\nColumn: 120\nChar: ="
+      "ok": true,
+      "status": 200,
+      "itemCount": 10,
+      "newestItem": "2026-12-08T16:24:28.000Z",
+      "itemsPerDay7d": 0.1,
+      "consecutiveFailures": 0,
+      "disabled": false
     },
     {
       "id": "water-mission",
@@ -1315,9 +1306,10 @@
       "itemCount": 0,
       "newestItem": null,
       "itemsPerDay7d": 0,
-      "consecutiveFailures": 1,
-      "disabled": false,
-      "error": "HTTP 403"
+      "consecutiveFailures": 2,
+      "disabled": true,
+      "error": "HTTP 403",
+      "disabledReason": "failed twice in a row"
     },
     {
       "id": "opportunity-intl",

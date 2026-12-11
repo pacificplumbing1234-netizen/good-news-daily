@@ -1,67 +1,288 @@
 {
   "date": "2026-12-11",
-  "generatedAt": "2026-12-11T16:21:58.635Z",
+  "generatedAt": "2026-12-11T18:22:50.661Z",
   "stories": [
     {
-      "id": "2d54dd9fe978",
-      "slug": "pill-helps-stroke-patients-recover-better-in-major-trial",
+      "id": "6508f9bb0316",
+      "slug": "chinese-fusion-reactor-sustains-plasma-for-over-three-hours",
+      "category": "science",
+      "headline": "Chinese fusion reactor sustains plasma for over three hours",
+      "summary": "Energy Singularity says its fusion reactor achieved a record-breaking plasma reaction lasting over three hours. The company says the result is a record for duration.",
+      "stage": "milestone",
+      "location": {
+        "label": "China",
+        "countryCode": "CN",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "New Scientist",
+        "url": "https://www.newscientist.com/article/2603880-fusion-reactor-in-china-smashes-duration-power-record/"
+      },
+      "publishedAt": "2026-12-11T15:32:05.000Z",
+      "image": {
+        "url": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_323742661.jpg",
+        "kind": "publisher",
+        "credit": "Photo: New Scientist",
+        "creditUrl": "https://www.newscientist.com/article/2603880-fusion-reactor-in-china-smashes-duration-power-record/",
+        "alt": "Photo from the New Scientist story",
+        "width": 1800,
+        "height": 1200
+      },
+      "score": 9
+    },
+    {
+      "id": "b95f0c82877b",
+      "slug": "intermittent-fasting-reverses-diabetes-in-mice-even-on-high",
       "category": "health",
-      "headline": "Pill helps stroke patients recover better in major trial",
-      "summary": "A major clinical trial found that edaravone, a pill taken by mouth, significantly improved stroke recovery by protecting the brain from damage. Nearly two-thirds of treated patients had little or no disability after 90 days, versus fewer than half on placebo.",
-      "stage": "clinical-trial",
+      "headline": "Intermittent fasting reverses diabetes in mice, even on high-fat diet",
+      "summary": "Intermittent fasting completely reversed diabetes in mice, even while they kept eating a high-fat diet. Researchers at the University of Michigan found that longer breaks between meals let stressed pancreatic cells recover, with no extra calorie cut or weight loss.",
+      "stage": "early-research",
       "location": {
         "label": null,
         "isGlobal": false
       },
       "source": {
         "name": "ScienceDaily",
-        "url": "https://www.sciencedaily.com/releases/2026/12/261209060232.htm"
+        "url": "https://www.sciencedaily.com/releases/2026/12/261209060235.htm"
       },
-      "publishedAt": "2026-12-11T12:20:30.000Z",
+      "publishedAt": "2026-12-11T12:32:24.000Z",
       "image": {
-        "url": "https://www.sciencedaily.com/images/1920/man-headache-brain-stroke.webp",
+        "url": "https://www.sciencedaily.com/images/1920/alarm-clock-intermittent-fasting.webp",
         "kind": "publisher",
         "credit": "Photo: ScienceDaily",
-        "creditUrl": "https://www.sciencedaily.com/releases/2026/12/261209060232.htm",
+        "creditUrl": "https://www.sciencedaily.com/releases/2026/12/261209060235.htm",
         "alt": "Photo from the ScienceDaily story",
         "width": 1920,
         "height": 1080
       },
-      "score": 9
+      "score": 8
     },
     {
-      "id": "134cb1e5e05a",
-      "slug": "arabian-oryx-upgraded-to-near-threatened-on-red-list",
-      "category": "animals",
-      "headline": "Arabian oryx upgraded to Near Threatened on Red List",
-      "summary": "The Arabian oryx has been reclassified as Near Threatened on the IUCN Red List of Threatened Species. The animal was saved from extinction by a last-ditch rescue mission led by Fauna & Flora.",
-      "stage": "milestone",
+      "id": "b4981ce0b015",
+      "slug": "researchers-report-possible-dark-matter-particle-at-lux-zepl",
+      "category": "science",
+      "headline": "Researchers report possible dark matter particle at LUX-ZEPLIN detector",
+      "summary": "Dark matter is one of the universe's most puzzling mysteries. In 2026, researchers at the LUX-ZEPLIN detector possibly found a particle of it, and the finding is not yet confirmed.",
+      "stage": "early-research",
       "location": {
         "label": null,
         "isGlobal": false
       },
       "source": {
-        "name": "Phys.org",
-        "url": "https://phys.org/news/2026-12-hooves-arabian-oryx-road-recovery.html"
+        "name": "New Scientist",
+        "url": "https://www.newscientist.com/article/2593996-dark-matter-may-have-finally-been-detected-this-year/"
       },
-      "publishedAt": "2026-12-11T01:00:04.000Z",
+      "publishedAt": "2026-12-11T07:00:00.000Z",
       "image": {
-        "url": "https://scx1.b-cdn.net/csz/news/800a/2026/carefully-securing-tom.jpg",
+        "url": "https://www.newscientist.com/wp-content/uploads/2026/10/SEI_316577879.jpg",
+        "kind": "publisher",
+        "credit": "Photo: New Scientist",
+        "creditUrl": "https://www.newscientist.com/article/2593996-dark-matter-may-have-finally-been-detected-this-year/",
+        "alt": "Photo from the New Scientist story",
+        "width": 1350,
+        "height": 901
+      },
+      "score": 9
+    },
+    {
+      "id": "42e16196e261",
+      "slug": "south-korea-s-greenhouse-gas-emissions-fall-nearly-19-in-eig",
+      "category": "planet",
+      "headline": "South Korea's greenhouse gas emissions fall nearly 19% in eight years",
+      "summary": "Greenhouse gas emissions in South Korea fell by nearly 19 percent over eight years. The item appears in a daily roundup that also covers life expectancy gains in India and the UK.",
+      "stage": "happening-now",
+      "location": {
+        "label": "South Korea",
+        "countryCode": "KR",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Squirrel News",
+        "url": "https://squirrel-news.net/news/life-expectancy-rises-in-india-and-uk-south-koreas-emissions-drop-brazils-giant-new-jaguar-reserve/"
+      },
+      "publishedAt": "2026-12-11T13:56:27.000Z",
+      "image": {
+        "url": "https://squirrel-news.net/wp-content/uploads/2026/12/Indias-life-expectancy-at-birth-rises-to-72.5-year.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Squirrel News",
+        "creditUrl": "https://squirrel-news.net/news/life-expectancy-rises-in-india-and-uk-south-koreas-emissions-drop-brazils-giant-new-jaguar-reserve/",
+        "alt": "Photo from the Squirrel News story",
+        "width": 1200,
+        "height": 800
+      },
+      "score": 8
+    },
+    {
+      "id": "2fc39fcabe38",
+      "slug": "head-stander-beetle-collects-water-from-fog-in-namib-desert",
+      "category": "science",
+      "headline": "Head-stander beetle collects water from fog in Namib desert",
+      "summary": "The toktokkie, also called the head-stander beetle, climbs sand dunes on foggy nights and stands on its forelegs. Tiny droplets collect on its back as they grow, and only two species in the region show this fog-basking behavior.",
+      "stage": "early-research",
+      "location": {
+        "label": "Coastal Namib desert",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "The Guardian",
+        "url": "https://www.theguardian.com/news/2026/dec/10/meet-the-toktokkie-the-fog-basking-beetle-teaching-researchers-to-harvest-water"
+      },
+      "publishedAt": "2026-12-10T06:00:19.000Z",
+      "image": {
+        "url": "https://i.guim.co.uk/img/media/cbc0174f0c10125c307eef272d635cd6f20b07f2/1564_699_1647_1318/master/1647.jpg?width=700&quality=85&auto=format&fit=max&s=97265b8431a80dab57293c3e0361f039",
+        "kind": "publisher",
+        "credit": "Photo: The Guardian",
+        "creditUrl": "https://www.theguardian.com/news/2026/dec/10/meet-the-toktokkie-the-fog-basking-beetle-teaching-researchers-to-harvest-water",
+        "alt": "Photo from the The Guardian story",
+        "width": 700,
+        "height": 560
+      },
+      "score": 8
+    },
+    {
+      "id": "f01dea2751aa",
+      "slug": "modified-immune-cells-clear-nearly-90-of-plaques-in-alzheime",
+      "category": "health",
+      "headline": "Modified immune cells clear nearly 90% of plaques in Alzheimer's mice",
+      "summary": "Researchers dialed down the aggression of CAR-T cells, letting them cross into the brain. A single intravenous dose of engineered 4X3 CAR-T cells persisted for months and cleared nearly 90 percent of amyloid plaques in Alzheimer's mice.",
+      "whyItMatters": "The blood-brain barrier keeps out most cell therapies, which this study overcame.",
+      "stage": "early-research",
+      "location": {
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Neuroscience News",
+        "url": "https://neurosciencenews.com/car-t-bbb-alzhimers-plaques-32473/"
+      },
+      "publishedAt": "2026-12-10T16:46:21.000Z",
+      "image": {
+        "url": "https://neurosciencenews.com/files/2026/12/car-t-bbb-alzheimers-neuroscience-1155x770.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Neuroscience News",
+        "creditUrl": "https://neurosciencenews.com/car-t-bbb-alzhimers-plaques-32473/",
+        "alt": "Photo from the Neuroscience News story",
+        "width": 1155,
+        "height": 770
+      },
+      "score": 8
+    },
+    {
+      "id": "0ef2d6df9559",
+      "slug": "state-requires-data-centres-to-supply-renewables-and-pay-for",
+      "category": "energy",
+      "headline": "State requires data centres to supply renewables and pay for grid upgrades",
+      "summary": "A state has taken the lead on strict new rules for data centres. The rules require them to supply their own renewables and storage and pay for grid upgrades.",
+      "stage": "approved",
+      "location": {
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "RenewEconomy",
+        "url": "https://reneweconomy.com.au/data-centres-required-to-source-own-renewables-and-pay-for-grid-upgrades-under-strict-new-rules/"
+      },
+      "publishedAt": "2026-12-10T19:45:08.000Z",
+      "image": {
+        "url": "https://reneweconomy.com.au/wp-content/uploads/2026/08/uugular-wind-turbine-delivery-1.jpg",
+        "kind": "publisher",
+        "credit": "Photo: RenewEconomy",
+        "creditUrl": "https://reneweconomy.com.au/data-centres-required-to-source-own-renewables-and-pay-for-grid-upgrades-under-strict-new-rules/",
+        "alt": "Photo from the RenewEconomy story",
+        "width": 1370,
+        "height": 926
+      },
+      "score": 8
+    },
+    {
+      "id": "ea196ac39a58",
+      "slug": "magnetic-storms-on-dying-star-mira-reveal-how-building-block",
+      "category": "science",
+      "headline": "Magnetic storms on dying star Mira reveal how building blocks spread",
+      "summary": "Powerful magnetic storms and a huge eruption on the red giant Mira revealed a previously overlooked way that building blocks of stars, planets, and life spread across the galaxy. The finding challenges decades of astronomical thinking about our cosmic origins.",
+      "stage": "early-research",
+      "location": {
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "ScienceDaily",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261210215145.htm"
+      },
+      "publishedAt": "2026-12-11T11:19:31.000Z",
+      "image": {
+        "url": "https://www.sciencedaily.com/images/1920/massive-solar-eruptions-red-star.webp",
+        "kind": "publisher",
+        "credit": "Photo: ScienceDaily",
+        "creditUrl": "https://www.sciencedaily.com/releases/2026/12/261210215145.htm",
+        "alt": "Photo from the ScienceDaily story",
+        "width": 1920,
+        "height": 1080
+      },
+      "score": 7
+    },
+    {
+      "id": "d1e440e8bb9f",
+      "slug": "buried-loaves-reveal-indigenous-breadmaking-in-amazon-rainfo",
+      "category": "learning",
+      "headline": "Buried loaves reveal Indigenous breadmaking in Amazon rainforest",
+      "summary": "Loaves once mistaken for fungi have been found buried in the Amazon rainforest. A new study by an international team shows Indigenous peoples of the Americas have a long tradition of bread production.",
+      "whyItMatters": "Adds the Americas to a story usually tied to Levant and European grains.",
+      "stage": "early-research",
+      "location": {
+        "label": "Amazon rainforest",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Phys.org",
+        "url": "https://phys.org/news/2026-12-mistaken-fungi-loaves-reveal-indigenous.html"
+      },
+      "publishedAt": "2026-12-11T17:20:08.000Z",
+      "image": {
+        "url": "https://scx1.b-cdn.net/csz/news/800a/2026/ancient-bread-technolo.jpg",
         "kind": "publisher",
         "credit": "Photo: Phys.org",
-        "creditUrl": "https://phys.org/news/2026-12-hooves-arabian-oryx-road-recovery.html",
+        "creditUrl": "https://phys.org/news/2026-12-mistaken-fungi-loaves-reveal-indigenous.html",
         "alt": "Photo from the Phys.org story",
         "width": 800,
         "height": 530
+      },
+      "score": 7
+    },
+    {
+      "id": "06082a7deb67",
+      "slug": "brazil-creates-new-jaguar-refuge-linking-protected-areas-wit",
+      "category": "planet",
+      "headline": "Brazil creates new jaguar refuge linking protected areas with Bolivia",
+      "summary": "Brazil created a new jaguar refuge in the Pantanal wetlands on Thursday. The zone, larger than Belgium, links protected areas across Brazil and Bolivia, according to a conservation group.",
+      "stage": "milestone",
+      "location": {
+        "label": "Pantanal, Brazil",
+        "countryCode": "BR",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Phys.org",
+        "url": "https://phys.org/news/2026-12-brazil-jaguar-reserve-key-wildlife.html"
+      },
+      "publishedAt": "2026-12-11T11:20:01.000Z",
+      "image": {
+        "url": "https://scx1.b-cdn.net/csz/news/800a/2026/the-pantanal-is-home-t.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Phys.org",
+        "creditUrl": "https://phys.org/news/2026-12-brazil-jaguar-reserve-key-wildlife.html",
+        "alt": "Photo from the Phys.org story",
+        "width": 800,
+        "height": 552
       },
       "score": 8
     },
     {
       "id": "7c0b62ccc950",
-      "slug": "eli-lilly-s-retatrutide-beats-zepbound-for-weight-loss-in-tr",
+      "slug": "eli-lilly-s-retatrutide-beats-zepbound-in-late-stage-obesity",
       "category": "health",
-      "headline": "Eli Lilly's retatrutide beats Zepbound for weight loss in trial",
-      "summary": "Eli Lilly reported that its next-generation weight-loss drug retatrutide did better than Zepbound in a late-stage head-to-head study in adults with obesity. Participants without type 2 diabetes lost an average of 28.9% of body weight at 80 weeks, versus 23.5% on Zepbound.",
+      "headline": "Eli Lilly's retatrutide beats Zepbound in late-stage obesity trial",
+      "summary": "Eli Lilly said its weight-loss drug retatrutide met its main goals in a Phase 3 study at 80 weeks. Participants without type 2 diabetes lost an average of 28.9% of body weight, versus 23.5% on Zepbound.",
       "stage": "clinical-trial",
       "location": {
         "label": null,
@@ -81,234 +302,15 @@
         "width": 1024,
         "height": 1024
       },
-      "score": 8
-    },
-    {
-      "id": "02a7f3f3f156",
-      "slug": "large-new-south-wales-wind-farm-sends-first-power-to-the-gri",
-      "category": "energy",
-      "headline": "Large New South Wales wind farm sends first power to the grid",
-      "summary": "The only wind farm to start construction in New South Wales in the last four years has begun delivering its first power. It is also the biggest of its kind to date.",
-      "whyItMatters": "How rare this is: no other NSW wind farm began construction in four years.",
-      "stage": "milestone",
-      "location": {
-        "label": "New South Wales, Australia",
-        "countryCode": "AU",
-        "isGlobal": false
-      },
-      "source": {
-        "name": "RenewEconomy",
-        "url": "https://reneweconomy.com.au/first-power-flows-from-biggest-wind-project-to-be-built-in-australias-most-coal-dependent-grid/"
-      },
-      "publishedAt": "2026-12-11T07:05:46.000Z",
-      "image": {
-        "url": "https://reneweconomy.com.au/wp-content/uploads/2026/12/uunula-squadron-wind.jpg",
-        "kind": "publisher",
-        "credit": "Photo: RenewEconomy",
-        "creditUrl": "https://reneweconomy.com.au/first-power-flows-from-biggest-wind-project-to-be-built-in-australias-most-coal-dependent-grid/",
-        "alt": "Photo from the RenewEconomy story",
-        "width": 1948,
-        "height": 1062
-      },
-      "score": 7
-    },
-    {
-      "id": "72e015972d5e",
-      "slug": "breast-cancer-drug-matches-chemo-results-in-early-trial-for",
-      "category": "health",
-      "headline": "Breast cancer drug matches chemo results in early trial for some women",
-      "summary": "Women with stage 2 HER2-positive breast cancer were treated with the antibody-drug conjugate trastuzumab deruxtecan (Enhertu) for 18 weeks. Their pathologic complete response rate was comparable to patients given standard chemotherapy-containing treatment, in initial phase 2 ADAPT-HER2-IV trial results.",
-      "stage": "clinical-trial",
-      "location": {
-        "label": null,
-        "isGlobal": false
-      },
-      "source": {
-        "name": "Medical Xpress",
-        "url": "https://medicalxpress.com/news/2026-12-antibody-drug-conjugate-chemotherapy-free.html"
-      },
-      "publishedAt": "2026-12-11T13:10:05.000Z",
-      "image": {
-        "url": "https://scx1.b-cdn.net/csz/news/800a/2026/mammogram.jpg",
-        "kind": "publisher",
-        "credit": "Photo: Medical Xpress",
-        "creditUrl": "https://medicalxpress.com/news/2026-12-antibody-drug-conjugate-chemotherapy-free.html",
-        "alt": "Photo from the Medical Xpress story",
-        "width": 800,
-        "height": 530
-      },
-      "score": 7
-    },
-    {
-      "id": "7f1b7ede76e3",
-      "slug": "sei-whales-are-recovering-after-gaining-international-protec",
-      "category": "animals",
-      "headline": "Sei whales are recovering after gaining international protection",
-      "summary": "The sei whale, one of the world's largest cetaceans, is showing signs of recovery after gaining international protection, according to a new IUCN Red List update. The update also notes that the Arabian oryx continues to improve after decades of breeding and reintroduction.",
-      "stage": "happening-now",
-      "location": {
-        "label": null,
-        "isGlobal": false
-      },
-      "source": {
-        "name": "Human Progress",
-        "url": "https://humanprogress.org/sei-whales-show-signs-of-recovery/"
-      },
-      "publishedAt": "2026-12-10T20:56:21.000Z",
-      "image": {
-        "url": "https://humanprogress.org/wp-content/uploads/2026/12/image-39.png",
-        "kind": "publisher",
-        "credit": "Photo: Human Progress",
-        "creditUrl": "https://humanprogress.org/sei-whales-show-signs-of-recovery/",
-        "alt": "Photo from the Human Progress story",
-        "width": 1024,
-        "height": 1024
-      },
-      "score": 8
-    },
-    {
-      "id": "c9e38fd8b98f",
-      "slug": "most-metastatic-breast-cancer-patients-stay-stable-after-sto",
-      "category": "health",
-      "headline": "Most metastatic breast cancer patients stay stable after stopping HER2 therapy",
-      "summary": "Patients with metastatic HER2-positive breast cancer had their disease controlled by HER2-targeted therapy for at least three years before stopping treatment. More than 88% were alive and had no disease progression one year later, in phase 2 STOP-HER2 trial results.",
-      "stage": "clinical-trial",
-      "location": {
-        "label": null,
-        "isGlobal": false
-      },
-      "source": {
-        "name": "Medical Xpress",
-        "url": "https://medicalxpress.com/news/2026-12-patients-metastatic-breast-cancer-her2.html"
-      },
-      "publishedAt": "2026-12-11T13:10:01.000Z",
-      "image": {
-        "url": "https://scx1.b-cdn.net/csz/news/800a/2025/breast-cancer-1.jpg",
-        "kind": "publisher",
-        "credit": "Photo: Medical Xpress",
-        "creditUrl": "https://medicalxpress.com/news/2026-12-patients-metastatic-breast-cancer-her2.html",
-        "alt": "Photo from the Medical Xpress story",
-        "width": 800,
-        "height": 530
-      },
-      "score": 7
-    },
-    {
-      "id": "133287c7ea13",
-      "slug": "rooftop-solar-sets-another-output-record-on-sunny-days-in-au",
-      "category": "energy",
-      "headline": "Rooftop solar sets another output record on sunny days in Australia",
-      "summary": "Rooftop solar generation set another record on a sunny day in Australia's most-populous state. The state's solar output has reached new highs on repeated sunny days.",
-      "stage": "milestone",
-      "location": {
-        "label": "Australia",
-        "countryCode": "AU",
-        "isGlobal": false
-      },
-      "source": {
-        "name": "RenewEconomy",
-        "url": "https://reneweconomy.com.au/sunny-days-propel-rooftop-solar-to-fresh-generation-records-in-australias-biggest-state-grid/"
-      },
-      "publishedAt": "2026-12-11T04:03:48.000Z",
-      "image": {
-        "url": "https://reneweconomy.com.au/wp-content/uploads/2026/12/solar-nsw-dawn.jpg",
-        "kind": "publisher",
-        "credit": "Photo: RenewEconomy",
-        "creditUrl": "https://reneweconomy.com.au/sunny-days-propel-rooftop-solar-to-fresh-generation-records-in-australias-biggest-state-grid/",
-        "alt": "Photo from the RenewEconomy story",
-        "width": 1200,
-        "height": 900
-      },
-      "score": 7
-    },
-    {
-      "id": "7e8ea6b15701",
-      "slug": "genome-sequencing-gave-useful-clues-for-over-half-of-swedish",
-      "category": "health",
-      "headline": "Genome sequencing gave useful clues for over half of Swedish children's tumors",
-      "summary": "A nationwide Swedish study of 521 children with suspected solid tumors found whole-genome sequencing added clinically relevant information in 54 percent of cases. Potential treatment targets were identified in 36 percent, and treatment changed for 10 percent of the children.",
-      "stage": "clinical-trial",
-      "location": {
-        "label": "Sweden",
-        "countryCode": "SE",
-        "isGlobal": false
-      },
-      "source": {
-        "name": "Human Progress",
-        "url": "https://humanprogress.org/sequencing-found-clues-in-many-childrens-solid-tumors/"
-      },
-      "publishedAt": "2026-12-10T20:52:51.000Z",
-      "image": {
-        "url": "https://humanprogress.org/wp-content/uploads/2026/12/image-44.png",
-        "kind": "publisher",
-        "credit": "Photo: Human Progress",
-        "creditUrl": "https://humanprogress.org/sequencing-found-clues-in-many-childrens-solid-tumors/",
-        "alt": "Photo from the Human Progress story",
-        "width": 1024,
-        "height": 1024
-      },
-      "score": 7
-    },
-    {
-      "id": "fe3c28b03fb4",
-      "slug": "california-launches-statewide-campaign-to-improve-school-att",
-      "category": "learning",
-      "headline": "California launches statewide campaign to improve school attendance",
-      "summary": "State Superintendent Tony Thurmond and Richard Barrera announced a statewide attendance campaign called Here Takes All of Us. Chronic absenteeism fell to 18.3% last year but remains above the prepandemic level of 12.1%.",
-      "whyItMatters": "Students should aim to miss fewer than five days each year.",
-      "stage": "happening-now",
-      "location": {
-        "label": "California, United States",
-        "countryCode": "US",
-        "isGlobal": false
-      },
-      "source": {
-        "name": "EdSource",
-        "url": "https://edsource.org/updates/california-launches-statewide-school-attendance-campaign"
-      },
-      "publishedAt": "2026-12-10T04:38:03.000Z",
-      "image": {
-        "kind": "none",
-        "alt": ""
-      },
-      "score": 7
-    },
-    {
-      "id": "5f6cd670e2d6",
-      "slug": "mexico-passes-first-national-animal-welfare-law-with-470-vot",
-      "category": "animals",
-      "headline": "Mexico passes first national animal welfare law with 470 votes to zero",
-      "summary": "Mexico's lower house passed the country's first national animal welfare law 470 to zero, after the Senate approved it in September. The law defines animals as sentient beings, including farmed animals, and takes effect 60 days after it is published.",
-      "whyItMatters": "Covers food animals, over two billion consumed in Mexico in 2025.",
-      "stage": "approved",
-      "location": {
-        "label": "Mexico",
-        "countryCode": "MX",
-        "isGlobal": false
-      },
-      "source": {
-        "name": "The Optimist Daily",
-        "url": "https://www.optimistdaily.com/2026/12/470-votes-to-zero-mexico-passes-its-first-national-animal-welfare-law/"
-      },
-      "publishedAt": "2026-12-11T00:00:39.000Z",
-      "image": {
-        "url": "https://www.optimistdaily.com/wp-content/uploads/selective-focus-grey-piglet-standing-Depositphotos_221396858_S.jpg",
-        "kind": "publisher",
-        "credit": "Photo: The Optimist Daily",
-        "creditUrl": "https://www.optimistdaily.com/2026/12/470-votes-to-zero-mexico-passes-its-first-national-animal-welfare-law/",
-        "alt": "Photo from the The Optimist Daily story",
-        "width": 1000,
-        "height": 667
-      },
       "score": 7
     },
     {
       "id": "d5214c494c87",
-      "slug": "us-wind-output-rose-9-4-in-first-nine-months-of-2026",
+      "slug": "us-wind-output-rose-9-4-over-the-first-nine-months-of-2026",
       "category": "energy",
-      "headline": "US wind output rose 9.4% in first nine months of 2026",
-      "summary": "US wind farms generated 9.4% more electricity in the first nine months of 2026 than a year earlier. The Energy Information Administration expects nearly 10 gigawatts of new wind capacity in 2027, bringing the total to 179 gigawatts.",
-      "whyItMatters": "That is about 20 GW above the end of 2025 total.",
+      "headline": "US wind output rose 9.4% over the first nine months of 2026",
+      "summary": "Wind farms in the US generated 9.4% more electricity in the first nine months of 2026 than a year earlier. The Energy Information Administration expects nearly 10 gigawatts of new wind capacity in 2027, reaching 179 gigawatts by year-end.",
+      "whyItMatters": "That is about 20 GW more than the US had at the end of 2025.",
       "stage": "happening-now",
       "location": {
         "label": "United States",
@@ -332,39 +334,175 @@
       "score": 7
     },
     {
-      "id": "e662b01fc4c3",
-      "slug": "early-study-examines-nemolizumab-for-itch-in-patients-with-c",
-      "category": "health",
-      "headline": "Early study examines nemolizumab for itch in patients with cancer",
-      "summary": "A Mount Sinai study offers early real-world evidence on nemolizumab, a biologic that targets a key itch pathway. The evidence covers its use as a treatment option for patients with active or past cancer and hard-to-treat skin conditions.",
-      "stage": "early-research",
+      "id": "ab04d4b65d11",
+      "slug": "excavation-uncovers-tunnels-beneath-hagia-sophia-in-turkey",
+      "category": "learning",
+      "headline": "Excavation uncovers tunnels beneath Hagia Sophia in Turkey",
+      "summary": "Workers have so far removed debris from six chambers and nine tunnels at the Byzantine landmark. Rumors of tunnels beneath the building had circulated for centuries before this excavation.",
+      "stage": "happening-now",
+      "location": {
+        "label": "Turkey",
+        "countryCode": "TR",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Smithsonian Magazine",
+        "url": "https://www.smithsonianmag.com/smart-news/rumors-of-tunnels-under-hagia-sophia-circulated-for-centuries-archaeologists-are-uncovering-a-sprawling-subterranean-network-180990021/"
+      },
+      "publishedAt": "2026-12-11T16:19:43.000Z",
+      "image": {
+        "kind": "none",
+        "alt": ""
+      },
+      "score": 7
+    },
+    {
+      "id": "8e8824c7ae85",
+      "slug": "boston-s-straight-to-gate-pilot-carries-passengers-to-logan",
+      "category": "community",
+      "headline": "Boston's Straight to Gate pilot carries passengers to Logan by bus",
+      "summary": "Boston Logan International Airport's pilot program, Straight to Gate, has passengers check in at a remote terminal in Framingham and ride a secure bus to Logan. Almost 30,000 passengers have used it since June 1, averaging about 160 a day.",
+      "whyItMatters": "Passengers get an incentive to park miles away instead of driving to Logan.",
+      "stage": "happening-now",
+      "location": {
+        "label": "Boston, Massachusetts",
+        "countryCode": "US",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Streetsblog USA",
+        "url": "https://usa.streetsblog.org/2026/12/10/296777"
+      },
+      "publishedAt": "2026-12-10T05:02:00.000Z",
+      "image": {
+        "url": "https://usa.streetsblog.org/wp-content/uploads/sites/10/2026/12/Screenshot-2026-12-09-at-2.02.10-PM.png?w=1024",
+        "kind": "publisher",
+        "credit": "Photo: Streetsblog USA",
+        "creditUrl": "https://usa.streetsblog.org/2026/12/10/296777",
+        "alt": "Photo from the Streetsblog USA story",
+        "width": 1023,
+        "height": 500
+      },
+      "score": 7
+    },
+    {
+      "id": "6682ef59f478",
+      "slug": "waymo-s-self-driving-cars-had-fewer-claims-than-humans-in-fi",
+      "category": "science",
+      "headline": "Waymo's self-driving cars had fewer claims than humans in five US metros",
+      "summary": "Swiss Re analyzed 220.7 million fully autonomous miles driven by Waymo in Atlanta, Austin, Los Angeles, Phoenix, and the San Francisco Bay Area. Compared with human drivers in the same zip codes, property damage claims were 93.7% lower and bodily injury claims 95.2% lower.",
+      "whyItMatters": "The reduction stays above 90% even against newer cars with driver assistance systems.",
+      "stage": "happening-now",
+      "location": {
+        "label": "United States",
+        "countryCode": "US",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Human Progress",
+        "url": "https://humanprogress.org/waymo-cars-had-fewer-claims-than-humans-in-5-us-metros/"
+      },
+      "publishedAt": "2026-12-11T15:57:53.000Z",
+      "image": {
+        "url": "https://humanprogress.org/wp-content/uploads/2026/12/image-61-680x680.png",
+        "kind": "publisher",
+        "credit": "Photo: Human Progress",
+        "creditUrl": "https://humanprogress.org/waymo-cars-had-fewer-claims-than-humans-in-5-us-metros/",
+        "alt": "Photo from the Human Progress story",
+        "width": 680,
+        "height": 680
+      },
+      "score": 6
+    },
+    {
+      "id": "16ff7417701d",
+      "slug": "andes-forest-restoration-brings-back-bears-birds-and-water",
+      "category": "planet",
+      "headline": "Andes forest restoration brings back bears, birds and water",
+      "summary": "Global Forest Generation and a Peruvian nonprofit are restoring Polylepis forests in the Andes, involving tens of thousands of community members. Acción Andina planted 1,528,969 native trees across 11 projects in Peru and Ecuador between 2024 and 2025.",
+      "whyItMatters": "Only about 500,000 hectares of these forests remain, 2 to 5 percent of their range.",
+      "stage": "happening-now",
       "location": {
         "label": null,
         "isGlobal": false
       },
       "source": {
-        "name": "Medical Xpress",
-        "url": "https://medicalxpress.com/news/2026-12-biologic-drug-persistent-patients-cancer.html"
+        "name": "Happy Eco News",
+        "url": "https://happyeconews.com/restoring-forests-in-the-andes-mountains/"
       },
-      "publishedAt": "2026-12-11T15:20:09.000Z",
+      "publishedAt": "2026-12-11T07:00:00.000Z",
       "image": {
-        "url": "https://scx1.b-cdn.net/csz/news/800a/2026/cancer-patient-2.jpg",
+        "url": "https://happyeconews.com/wp-content/uploads/2026/12/Aquia-38-1620x1080-1.jpg",
         "kind": "publisher",
-        "credit": "Photo: Medical Xpress",
-        "creditUrl": "https://medicalxpress.com/news/2026-12-biologic-drug-persistent-patients-cancer.html",
-        "alt": "Photo from the Medical Xpress story",
-        "width": 800,
-        "height": 530
+        "credit": "Photo: Happy Eco News",
+        "creditUrl": "https://happyeconews.com/restoring-forests-in-the-andes-mountains/",
+        "alt": "Photo from the Happy Eco News story",
+        "width": 1620,
+        "height": 1080
       },
-      "score": 6
+      "score": 8
+    },
+    {
+      "id": "2d54dd9fe978",
+      "slug": "edaravone-pill-helps-stroke-patients-recover-in-major-trial",
+      "category": "health",
+      "headline": "Edaravone pill helps stroke patients recover in major trial",
+      "summary": "A major trial found the oral drug edaravone significantly improved stroke recovery by protecting the brain from oxidative damage. Nearly two-thirds of treated patients had little or no disability after 90 days, versus under half of those given a placebo.",
+      "stage": "clinical-trial",
+      "location": {
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "ScienceDaily",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261209060232.htm"
+      },
+      "publishedAt": "2026-12-11T12:20:30.000Z",
+      "image": {
+        "url": "https://www.sciencedaily.com/images/1920/man-headache-brain-stroke.webp",
+        "kind": "publisher",
+        "credit": "Photo: ScienceDaily",
+        "creditUrl": "https://www.sciencedaily.com/releases/2026/12/261209060232.htm",
+        "alt": "Photo from the ScienceDaily story",
+        "width": 1920,
+        "height": 1080
+      },
+      "score": 7
+    },
+    {
+      "id": "3c496f3f4401",
+      "slug": "worksport-begins-making-a-heat-pump-that-heats-without-pausi",
+      "category": "energy",
+      "headline": "Worksport begins making a heat pump that heats without pausing to defrost",
+      "summary": "Worksport is putting a cold-climate heat pump into production that keeps homes warm without pausing to defrost. It can heat homes down to -31F (-35C), and its subsidiary Terravis Energy will use the first units in a commercial pilot.",
+      "stage": "happening-now",
+      "location": {
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Electrek",
+        "url": "https://electrek.co/2026/12/10/this-new-no-defrost-heat-pump-can-heat-down-to-%e2%88%9231f-%e2%88%9235c/"
+      },
+      "publishedAt": "2026-12-10T21:02:41.000Z",
+      "image": {
+        "url": "https://electrek.co/wp-content/uploads/sites/3/2026/12/aetherlux3-home-winter-street.jpg?quality=82&strip=all&w=1600",
+        "kind": "publisher",
+        "credit": "Photo: Electrek",
+        "creditUrl": "https://electrek.co/2026/12/10/this-new-no-defrost-heat-pump-can-heat-down-to-%e2%88%9231f-%e2%88%9235c/",
+        "alt": "Photo from the Electrek story",
+        "width": 1600,
+        "height": 800
+      },
+      "score": 7
     },
     {
       "id": "eca4472b4454",
-      "slug": "north-carolina-district-gives-every-kindergartner-10-free-bo",
+      "slug": "durham-schools-give-every-kindergartner-10-free-new-books",
       "category": "learning",
-      "headline": "North Carolina district gives every kindergartner 10 free books",
-      "summary": "Durham Public Schools partnered with Book Harvest, a nonprofit, to give 10 new books to all 2,300 kindergartners this fall. Each book has a QR code that links parents to tips on reading with kids.",
-      "whyItMatters": "Book Harvest also serves eight hospitals and runs a summer book program in four states.",
+      "headline": "Durham schools give every kindergartner 10 free new books",
+      "summary": "Durham Public Schools in North Carolina partnered with Book Harvest to give 10 new books to all 2,300 kindergartners this fall. Each book has a QR code linking parents to reading tips, and children pick their own from a large library.",
+      "whyItMatters": "Part of a growing national effort by Book Harvest to reach families.",
       "stage": "happening-now",
       "location": {
         "label": "Durham, North Carolina",
@@ -385,42 +523,127 @@
         "width": 1024,
         "height": 683
       },
-      "score": 6
+      "score": 7
     },
     {
-      "id": "06082a7deb67",
-      "slug": "brazil-creates-new-jaguar-refuge-linking-protected-areas-wit",
-      "category": "planet",
-      "headline": "Brazil creates new jaguar refuge linking protected areas with Bolivia",
-      "summary": "Brazil created a new jaguar refuge in the Pantanal wetlands on Thursday. The zone, larger than Belgium, will connect protected areas across Brazil and Bolivia, according to a conservation group.",
-      "stage": "milestone",
+      "id": "5f6cd670e2d6",
+      "slug": "mexico-s-lawmakers-approve-first-national-law-protecting-ani",
+      "category": "animals",
+      "headline": "Mexico's lawmakers approve first national law protecting animals",
+      "summary": "Mexico's Chamber of Deputies voted 470 to zero, with two abstentions, to pass the country's first national animal welfare law. The law defines animals as sentient beings, including animals raised for food, and takes effect 60 days after it is signed and published.",
+      "whyItMatters": "Unlike many Latin American laws focused on dogs and cats, it covers farm animals.",
+      "stage": "approved",
       "location": {
-        "label": "Pantanal wetlands, Brazil",
-        "countryCode": "BR",
+        "label": "Mexico",
+        "countryCode": "MX",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "The Optimist Daily",
+        "url": "https://www.optimistdaily.com/2026/12/470-votes-to-zero-mexico-passes-its-first-national-animal-welfare-law/"
+      },
+      "publishedAt": "2026-12-11T00:00:39.000Z",
+      "image": {
+        "url": "https://www.optimistdaily.com/wp-content/uploads/selective-focus-grey-piglet-standing-Depositphotos_221396858_S.jpg",
+        "kind": "publisher",
+        "credit": "Photo: The Optimist Daily",
+        "creditUrl": "https://www.optimistdaily.com/2026/12/470-votes-to-zero-mexico-passes-its-first-national-animal-welfare-law/",
+        "alt": "Photo from the The Optimist Daily story",
+        "width": 1000,
+        "height": 667
+      },
+      "score": 7
+    },
+    {
+      "id": "efeb64150147",
+      "slug": "younger-australians-drink-up-to-100-fewer-standard-drinks-a",
+      "category": "wellbeing",
+      "headline": "Younger Australians drink up to 100 fewer standard drinks a year",
+      "summary": "Researchers analyzed data from 168,716 respondents in Australia's National Drug Strategy Household Survey, finding that people born since the mid-1990s consume up to 100 fewer standard drinks per year than older cohorts. Their drinking rises more rapidly with age, though.",
+      "stage": "happening-now",
+      "location": {
+        "label": "Australia",
+        "countryCode": "AU",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Neuroscience News",
+        "url": "https://neurosciencenews.com/gen-z-alcohol-aging-psychology-32468/"
+      },
+      "publishedAt": "2026-12-09T19:47:22.000Z",
+      "image": {
+        "url": "https://neurosciencenews.com/files/2026/12/Inside-the-Generational-Alcohol-Divide-1155x770.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Neuroscience News",
+        "creditUrl": "https://neurosciencenews.com/gen-z-alcohol-aging-psychology-32468/",
+        "alt": "Photo from the Neuroscience News story",
+        "width": 1155,
+        "height": 770
+      },
+      "score": 7
+    },
+    {
+      "id": "b54fbd55716c",
+      "slug": "simulations-point-to-answer-for-x-ray-blips-from-galaxy-cent",
+      "category": "science",
+      "headline": "Simulations point to answer for X-ray blips from galaxy centers",
+      "summary": "Intermittent X-ray blips from galaxy centers have puzzled scientists for a long time. Advanced numerical simulations have likely solved the puzzle, pointing to a star crossing a black hole's gas disk.",
+      "stage": "early-research",
+      "location": {
+        "label": null,
         "isGlobal": false
       },
       "source": {
         "name": "Phys.org",
-        "url": "https://phys.org/news/2026-12-brazil-jaguar-reserve-key-wildlife.html"
+        "url": "https://phys.org/news/2026-12-star-black-hole-gas-disk.html"
       },
-      "publishedAt": "2026-12-11T11:20:01.000Z",
+      "publishedAt": "2026-12-11T14:20:04.000Z",
       "image": {
-        "url": "https://scx1.b-cdn.net/csz/news/800a/2026/the-pantanal-is-home-t.jpg",
+        "url": "https://scx1.b-cdn.net/csz/news/800a/2026/astronomers-use-new-nu-1.jpg",
         "kind": "publisher",
         "credit": "Photo: Phys.org",
-        "creditUrl": "https://phys.org/news/2026-12-brazil-jaguar-reserve-key-wildlife.html",
+        "creditUrl": "https://phys.org/news/2026-12-star-black-hole-gas-disk.html",
         "alt": "Photo from the Phys.org story",
-        "width": 800,
-        "height": 552
+        "width": 768,
+        "height": 512
       },
-      "score": 8
+      "score": 6
+    },
+    {
+      "id": "6867747086aa",
+      "slug": "portland-sets-record-for-largest-group-e-bike-ride-in-july",
+      "category": "community",
+      "headline": "Portland sets record for largest group e-bike ride in July",
+      "summary": "In July, more than 2,000 riders joined Portland's Biketown bike share for a Guinness World Record, the largest group e-bike ride. The first 1,000 participants rode free, and officials are hopeful cheaper rides will revive the program.",
+      "whyItMatters": "A city survey found 70% of respondents would ride more if trips were cheaper.",
+      "stage": "milestone",
+      "location": {
+        "label": "Portland, Oregon",
+        "countryCode": "US",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Planetizen",
+        "url": "https://www.planetizen.com/news/2026/12/139047-how-guinness-world-record-attempt-revived-portlands-bike-share-program"
+      },
+      "publishedAt": "2026-12-11T16:00:00.000Z",
+      "image": {
+        "url": "https://www.planetizen.com/files/styles/large/public/images/shutterstock_2461182305.jpg.webp?itok=H282HDpN",
+        "kind": "publisher",
+        "credit": "Photo: Planetizen",
+        "creditUrl": "https://www.planetizen.com/news/2026/12/139047-how-guinness-world-record-attempt-revived-portlands-bike-share-program",
+        "alt": "Photo from the Planetizen story",
+        "width": 851,
+        "height": 640
+      },
+      "score": 6
     },
     {
       "id": "a63b39782b01",
-      "slug": "ethiopia-expands-safe-drinking-water-to-more-than-85-million",
+      "slug": "ethiopia-extends-safe-drinking-water-to-85-million-people",
       "category": "poverty",
-      "headline": "Ethiopia expands safe drinking water to more than 85 million people",
-      "summary": "Ethiopia has raised safe drinking water coverage to about 70%, reaching more than 85 million people nationwide. President Taye Atske-Selassie announced the figure at the 2026 United Nations Water Conference in Abu Dhabi.",
+      "headline": "Ethiopia extends safe drinking water to 85 million people",
+      "summary": "Ethiopia has raised safe drinking water coverage to approximately 70 percent, reaching more than 85 million people nationwide. President Taye Atske-Selassie announced the figure at the 2026 United Nations Water Conference in Abu Dhabi.",
       "stage": "milestone",
       "location": {
         "label": "Ethiopia",
@@ -436,96 +659,210 @@
         "kind": "none",
         "alt": ""
       },
-      "score": 8
+      "score": 9
     },
     {
-      "id": "76c325baeeee",
-      "slug": "thai-rangers-free-trapped-elephant-calf-and-reunite-it-with",
-      "category": "animals",
-      "headline": "Thai rangers free trapped elephant calf and reunite it with mom",
-      "summary": "Rangers at the Phu Wua Wildlife Sanctuary in northeast Thailand rescued an elephant calf that had been separated from its mother. The calf was stuck in a crevice just its size and could only call out to the nearby herd.",
-      "stage": "milestone",
-      "location": {
-        "label": "Phu Wua Wildlife Sanctuary, Thailand",
-        "countryCode": "TH",
-        "isGlobal": false
-      },
-      "source": {
-        "name": "Good News Network",
-        "url": "https://www.goodnewsnetwork.org/rangers-rescue-elephant-calf-from-elephant-calf-sized-crevice-reuniting-it-with-mom/"
-      },
-      "publishedAt": "2026-12-10T20:30:15.000Z",
-      "image": {
-        "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Image-from-the-Department-of-National-Parks-Wildlife-and-Plant-Conservation-3.jpg",
-        "kind": "publisher",
-        "credit": "Photo: Good News Network",
-        "creditUrl": "https://www.goodnewsnetwork.org/rangers-rescue-elephant-calf-from-elephant-calf-sized-crevice-reuniting-it-with-mom/",
-        "alt": "Photo from the Good News Network story",
-        "width": 750,
-        "height": 560
-      },
-      "score": 7
-    },
-    {
-      "id": "03e34ba4d043",
-      "slug": "ppc-group-brings-greece-s-first-4-hour-battery-storage-onlin",
-      "category": "energy",
-      "headline": "PPC Group brings Greece's first 4-hour battery storage online",
-      "summary": "PPC Group, Greece's largest electric utility, has put the country's first 4-hour duration large-scale battery energy storage system into operation. The 4-hour duration means it can supply power for four hours.",
-      "stage": "milestone",
-      "location": {
-        "label": "Greece",
-        "countryCode": "GR",
-        "isGlobal": false
-      },
-      "source": {
-        "name": "Energy-Storage.news",
-        "url": "https://www.energy-storage.news/utility-ppc-group-brings-greeces-first-4-hour-duration-large-scale-bess-online/"
-      },
-      "publishedAt": "2026-12-10T11:08:38.000Z",
-      "image": {
-        "url": "https://www.energy-storage.news/wp-content/uploads/2026/12/ppc-group-greece-amyntaios-via-LinkedIn.jpeg",
-        "kind": "publisher",
-        "credit": "Photo: Energy-Storage.news",
-        "creditUrl": "https://www.energy-storage.news/utility-ppc-group-brings-greeces-first-4-hour-duration-large-scale-bess-online/",
-        "alt": "Photo from the Energy-Storage.news story",
-        "width": 1280,
-        "height": 720
-      },
-      "score": 7
-    },
-    {
-      "id": "377880d21827",
-      "slug": "philadelphia-lets-homeowners-repay-back-taxes-in-income-base",
-      "category": "community",
-      "headline": "Philadelphia lets homeowners repay back taxes in income-based monthly installments",
-      "summary": "Philadelphia's Owner-Occupied Payment Agreement program lets eligible homeowners pay off back property taxes in monthly installments. Payments are set by income, which is one of the city's more unusual approaches to delinquent taxes.",
-      "whyItMatters": "Aims to keep longtime homeowners from losing homes over back taxes.",
+      "id": "a5ec775b6d64",
+      "slug": "mississippi-delta-landowners-are-paid-to-turn-flood-prone-fa",
+      "category": "planet",
+      "headline": "Mississippi Delta landowners are paid to turn flood-prone farms into forests",
+      "summary": "Conservation programs pay landowners to turn flood-prone farmland back into forests and other natural plant cover. The approach is a way to reduce flooding across the Mississippi Delta.",
       "stage": "happening-now",
       "location": {
-        "label": "Philadelphia, Pennsylvania",
+        "label": "Mississippi Delta, United States",
         "countryCode": "US",
         "isGlobal": false
       },
       "source": {
-        "name": "Next City",
-        "url": "https://nextcity.org/urbanist-news/philadelphia-built-a-safety-net-to-keep-longtime-homeowners-from-losing-the"
+        "name": "Yale Climate Connections",
+        "url": "https://yaleclimateconnections.org/2026/12/tree-planting-offers-a-way-to-reduce-flooding-in-the-mississippi-delta/"
       },
-      "publishedAt": "2026-12-10T13:00:00.000Z",
+      "publishedAt": "2026-12-11T11:59:00.000Z",
       "image": {
-        "kind": "none",
-        "alt": ""
+        "url": "https://i0.wp.com/yaleclimateconnections.org/wp-content/uploads/2026/12/121126_flood_1600.jpg?fit=1024%2C576&ssl=1",
+        "kind": "publisher",
+        "credit": "Photo: Yale Climate Connections",
+        "creditUrl": "https://yaleclimateconnections.org/2026/12/tree-planting-offers-a-way-to-reduce-flooding-in-the-mississippi-delta/",
+        "alt": "Photo from the Yale Climate Connections story",
+        "width": 1024,
+        "height": 576
       },
       "score": 7
     },
     {
-      "id": "b78ea796a11d",
-      "slug": "us-teen-drug-abstention-stays-at-historically-high-levels",
+      "id": "53a21e0d4f57",
+      "slug": "blocking-one-signal-turns-damaging-brain-cells-in-ms-back-to",
       "category": "health",
-      "headline": "US teen drug abstention stays at historically high levels",
-      "summary": "A nationally representative survey finds teenagers continue to avoid substance use at historically high levels, extending a trend seen since 2021. The 2026 Monitoring the Future study polled eighth, 10th and 12th graders.",
-      "whyItMatters": "The annual survey has been run since 1975 by researchers at the University of Michigan.",
+      "headline": "Blocking one signal turns damaging brain cells in MS back to normal",
+      "summary": "Researchers found that a growth factor turns healthy myelin-making brain cells into destructive cells that tear apart their own myelin. Blocking that signal flipped the cells back to normal.",
+      "whyItMatters": "It challenges the long view of MS as mainly an immune attack.",
+      "stage": "early-research",
+      "location": {
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Neuroscience News",
+        "url": "https://neurosciencenews.com/myelin-multiple-sclerosis-reversable-neurology-32472/"
+      },
+      "publishedAt": "2026-12-09T23:25:21.000Z",
+      "image": {
+        "url": "https://neurosciencenews.com/files/2026/12/myelin-damage-reversable-neuroscience-1155x770.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Neuroscience News",
+        "creditUrl": "https://neurosciencenews.com/myelin-multiple-sclerosis-reversable-neurology-32472/",
+        "alt": "Photo from the Neuroscience News story",
+        "width": 1155,
+        "height": 770
+      },
+      "score": 7
+    },
+    {
+      "id": "6dc8e6c2e88d",
+      "slug": "earliest-evidence-of-human-ancestors-butchering-an-elephant",
+      "category": "learning",
+      "headline": "Earliest evidence of human ancestors butchering an elephant found in Ethiopia",
+      "summary": "Fossilized bones with cut marks were found in Ethiopia, surrounded by hundreds of stone tools. Evidence also points to competition with prehistoric crocodiles and hyenas for the food.",
       "stage": "milestone",
+      "location": {
+        "label": "Ethiopia",
+        "countryCode": "ET",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Smithsonian Magazine",
+        "url": "https://www.smithsonianmag.com/smart-news/researchers-in-ethiopia-unearthed-the-earliest-evidence-of-human-ancestors-butchering-an-elephant-2-millions-years-ago-180990020/"
+      },
+      "publishedAt": "2026-12-11T13:10:00.000Z",
+      "image": {
+        "url": "https://th-thumbnailer.cdn-si-edu.com/r1VPZA_vRIjMBkigczPp7R4myTo=/fit-in/1600x0/filters:focal(2016x1517:2017x1518)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/7a/81/7a81e4df-9726-4e60-9eb5-6c05591c9dbf/campisano_265.jpeg",
+        "kind": "publisher",
+        "credit": "Photo: Smithsonian Magazine",
+        "creditUrl": "https://www.smithsonianmag.com/smart-news/researchers-in-ethiopia-unearthed-the-earliest-evidence-of-human-ancestors-butchering-an-elephant-2-millions-years-ago-180990020/",
+        "alt": "Photo from the Smithsonian Magazine story",
+        "width": 1600,
+        "height": 1200
+      },
+      "score": 7
+    },
+    {
+      "id": "7f1b7ede76e3",
+      "slug": "sei-whales-are-recovering-after-gaining-international-protec",
+      "category": "animals",
+      "headline": "Sei whales are recovering after gaining international protection",
+      "summary": "The IUCN Red List update says the sei whale, one of the world's largest whales, is showing signs of recovery after gaining international protection. The Arabian oryx, once extinct in the wild, also keeps improving thanks to decades of breeding and reintroduction.",
+      "stage": "milestone",
+      "location": {
+        "label": "Global",
+        "isGlobal": true
+      },
+      "source": {
+        "name": "Human Progress",
+        "url": "https://humanprogress.org/sei-whales-show-signs-of-recovery/"
+      },
+      "publishedAt": "2026-12-10T20:56:21.000Z",
+      "image": {
+        "url": "https://humanprogress.org/wp-content/uploads/2026/12/image-39.png",
+        "kind": "publisher",
+        "credit": "Photo: Human Progress",
+        "creditUrl": "https://humanprogress.org/sei-whales-show-signs-of-recovery/",
+        "alt": "Photo from the Human Progress story",
+        "width": 1024,
+        "height": 1024
+      },
+      "score": 7
+    },
+    {
+      "id": "45498801eed1",
+      "slug": "ai-device-makes-custom-scents-from-requests-like-a-sister-s",
+      "category": "science",
+      "headline": "AI device makes custom scents from requests like a sister's hug",
+      "summary": "An AI model created custom scents for a participant who asked for smells like a beach honeymoon or a sister's hug. The scents were released from a companion device.",
+      "stage": "early-research",
+      "location": {
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Science News",
+        "url": "https://www.sciencenews.org/article/ai-smellorator-scents"
+      },
+      "publishedAt": "2026-12-11T14:00:00.000Z",
+      "image": {
+        "url": "https://media.sciencenews.org/wp-content/uploads/sites/2/2026/12/120826_KH_smellerator_main.jpg?w=800",
+        "kind": "publisher",
+        "credit": "Photo: Science News",
+        "creditUrl": "https://www.sciencenews.org/article/ai-smellorator-scents",
+        "alt": "Photo from the Science News story",
+        "width": 800,
+        "height": 450
+      },
+      "score": 6
+    },
+    {
+      "id": "133287c7ea13",
+      "slug": "rooftop-solar-sets-new-output-record-in-australia-s-most-pop",
+      "category": "energy",
+      "headline": "Rooftop solar sets new output record in Australia's most-populous state",
+      "summary": "Another sunny day brought another record for solar energy output in Australia's most-populous state. The result adds to a run of solar generation records on the grid.",
+      "stage": "milestone",
+      "location": {
+        "label": "Australia",
+        "countryCode": "AU",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "RenewEconomy",
+        "url": "https://reneweconomy.com.au/sunny-days-propel-rooftop-solar-to-fresh-generation-records-in-australias-biggest-state-grid/"
+      },
+      "publishedAt": "2026-12-11T04:03:48.000Z",
+      "image": {
+        "url": "https://reneweconomy.com.au/wp-content/uploads/2026/12/solar-nsw-dawn.jpg",
+        "kind": "publisher",
+        "credit": "Photo: RenewEconomy",
+        "creditUrl": "https://reneweconomy.com.au/sunny-days-propel-rooftop-solar-to-fresh-generation-records-in-australias-biggest-state-grid/",
+        "alt": "Photo from the RenewEconomy story",
+        "width": 1200,
+        "height": 900
+      },
+      "score": 6
+    },
+    {
+      "id": "07ef0825c4ec",
+      "slug": "architect-builds-ladakh-homes-that-stay-warm-using-sunlight",
+      "category": "community",
+      "headline": "Architect builds Ladakh homes that stay warm using sunlight",
+      "summary": "Architect Shubham Ray builds Ladakh homes that he says will hold around 68°F during snowfall without electricity or fossil fuels. The design uses passive solar heating, letting walls, roof and windows absorb daytime sun and hold heat after sunset.",
+      "whyItMatters": "The region gets far more solar radiation than London or New York.",
+      "stage": "happening-now",
+      "location": {
+        "label": "Ladakh, India",
+        "countryCode": "IN",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Reasons to be Cheerful",
+        "url": "https://reasonstobecheerful.world/passive-solar-heating-ladakh/"
+      },
+      "publishedAt": "2026-12-11T08:00:28.000Z",
+      "image": {
+        "url": "https://reasonstobecheerful.world/wp-content/uploads/2026/12/The-southern-wall-of-a-PSH-building-Ray-is-building-Pic-courtesy-Shubham-Ray.jpeg",
+        "kind": "publisher",
+        "credit": "Photo: Reasons to be Cheerful",
+        "creditUrl": "https://reasonstobecheerful.world/passive-solar-heating-ladakh/",
+        "alt": "Photo from the Reasons to be Cheerful story",
+        "width": 2133,
+        "height": 1200
+      },
+      "score": 6
+    },
+    {
+      "id": "b78ea796a11d",
+      "slug": "us-teens-keep-avoiding-drugs-at-historically-high-levels-sur",
+      "category": "wellbeing",
+      "headline": "US teens keep avoiding drugs at historically high levels, survey shows",
+      "summary": "A nationally representative survey finds teens are still abstaining from substance use at historically high levels, a trend that has continued since 2021. The 2026 Monitoring the Future study has tracked eighth, 10th and 12th graders' drug use attitudes and beliefs annually since 1975.",
+      "stage": "happening-now",
       "location": {
         "label": "United States",
         "countryCode": "US",
@@ -546,333 +883,21 @@
         "height": 530
       },
       "score": 6
-    },
-    {
-      "id": "21f7b1a5a9fc",
-      "slug": "library-of-congress-adds-25-films-to-national-film-registry",
-      "category": "learning",
-      "headline": "Library of Congress adds 25 films to National Film Registry",
-      "summary": "The Library of Congress added 25 films to the National Film Registry for preservation, chosen for cultural, historical or aesthetic significance. The list includes a 60-second hand-colored clip from 1906, several children's movies such as Finding Nemo, and one Best Picture winner, Rain Man.",
-      "stage": "milestone",
-      "location": {
-        "label": null,
-        "isGlobal": false
-      },
-      "source": {
-        "name": "Smithsonian Magazine",
-        "url": "https://www.smithsonianmag.com/smart-news/from-finding-nemo-to-9-to-5-these-25-culturally-historically-or-aesthetically-significant-movies-are-now-joining-the-national-film-registry-for-preservation-180990015/"
-      },
-      "publishedAt": "2026-12-10T18:50:34.000Z",
-      "image": {
-        "kind": "none",
-        "alt": ""
-      },
-      "score": 6
-    },
-    {
-      "id": "6682ef59f478",
-      "slug": "waymo-self-driving-cars-have-fewer-claims-than-human-drivers",
-      "category": "progress",
-      "headline": "Waymo self-driving cars have fewer claims than human drivers",
-      "summary": "A Swiss Re study of 220.7 million autonomous miles found Waymo cars had 93.7% fewer property damage claims and 95.2% fewer bodily injury claims than human drivers. Reductions stayed above 90% against newer cars with driver assistance systems and the lowest-risk drivers.",
-      "whyItMatters": "Swiss Re says the safety advantage grew as operations expanded.",
-      "stage": "happening-now",
-      "location": {
-        "label": null,
-        "isGlobal": false
-      },
-      "source": {
-        "name": "Human Progress",
-        "url": "https://humanprogress.org/waymo-cars-had-fewer-claims-than-humans-in-5-us-metros/"
-      },
-      "publishedAt": "2026-12-11T15:57:53.000Z",
-      "image": {
-        "url": "https://humanprogress.org/wp-content/uploads/2026/12/image-61-680x680.png",
-        "kind": "publisher",
-        "credit": "Photo: Human Progress",
-        "creditUrl": "https://humanprogress.org/waymo-cars-had-fewer-claims-than-humans-in-5-us-metros/",
-        "alt": "Photo from the Human Progress story",
-        "width": 680,
-        "height": 680
-      },
-      "score": 6
-    },
-    {
-      "id": "2f5a122417d1",
-      "slug": "facebook-post-by-florida-teacher-leads-to-two-kidney-transpl",
-      "category": "kindness",
-      "headline": "Facebook post by Florida teacher leads to two kidney transplants",
-      "summary": "Kathy DeBellis, a Seminole High School AP History teacher with polycystic kidney disease, shared her story on Facebook earlier this year while facing dialysis without a transplant. Her post set off a chain reaction that resulted in two life-saving kidney transplants.",
-      "stage": "milestone",
-      "location": {
-        "label": "Florida, United States",
-        "countryCode": "US",
-        "isGlobal": false
-      },
-      "source": {
-        "name": "Good News Network",
-        "url": "https://www.goodnewsnetwork.org/facebook-post-kidney-transplants-pinellas-teachers/"
-      },
-      "publishedAt": "2026-12-11T14:36:22.000Z",
-      "image": {
-        "kind": "none",
-        "alt": ""
-      },
-      "score": 7
-    },
-    {
-      "id": "3ba69cf2814a",
-      "slug": "new-pet-scan-detects-more-ovarian-cancer-spread-than-ct",
-      "category": "health",
-      "headline": "New PET scan detects more ovarian cancer spread than CT",
-      "summary": "FAPI PET showed significantly higher sensitivity than contrast-enhanced CT for assessing tumor spread in ovarian cancer patients. The difference was especially clear in surgically challenging regions of the abdomen.",
-      "stage": "clinical-trial",
-      "location": {
-        "label": null,
-        "isGlobal": false
-      },
-      "source": {
-        "name": "News-Medical",
-        "url": "https://www.news-medical.net/news/20261210/FAPI-PET-outperforms-contrast-enhanced-CT-in-detecting-ovarian-cancer-spread.aspx"
-      },
-      "publishedAt": "2026-12-11T03:34:00.000Z",
-      "image": {
-        "kind": "none",
-        "alt": ""
-      },
-      "score": 6
-    },
-    {
-      "id": "79515810ae10",
-      "slug": "alps-gain-1-55-million-hectares-of-forest-since-early-1800s",
-      "category": "planet",
-      "headline": "Alps gain 1.55 million hectares of forest since early 1800s",
-      "summary": "Forest area in the Alps has grown by 1.55 million hectares (3.83 million acres) since the early 19th century, roughly twice the size of South Tyrol. Growth came in phases, most notably in the Italian and French southern Alps.",
-      "stage": "early-research",
-      "location": {
-        "label": null,
-        "isGlobal": false
-      },
-      "source": {
-        "name": "Phys.org",
-        "url": "https://phys.org/news/2026-12-quarter-today-alpine-forests-grown.html"
-      },
-      "publishedAt": "2026-12-09T17:00:06.000Z",
-      "image": {
-        "kind": "none",
-        "alt": ""
-      },
-      "score": 6
-    },
-    {
-      "id": "ab657b73d837",
-      "slug": "amherst-county-habitat-builds-its-first-concrete-walled-home",
-      "category": "poverty",
-      "headline": "Amherst County Habitat builds its first concrete-walled home in Virginia",
-      "summary": "Amherst County Habitat for Humanity built its first home using insulated concrete form construction, with a US$15,000 Habitat Strong grant. The walls resist extreme weather and fire, and the design lasts about 300 years with little maintenance.",
-      "whyItMatters": "Its first ICF home is for a 51-year-old retail worker and mother of two.",
-      "stage": "milestone",
-      "location": {
-        "label": "Amherst County, Virginia",
-        "countryCode": "US",
-        "isGlobal": false
-      },
-      "source": {
-        "name": "Habitat for Humanity",
-        "url": "https://www.habitat.org/stories/safe-at-home"
-      },
-      "publishedAt": "2026-12-10T19:02:41.000Z",
-      "image": {
-        "kind": "none",
-        "alt": ""
-      },
-      "score": 6
-    },
-    {
-      "id": "9ccc0bfd75ab",
-      "slug": "wildfire-burned-orangutan-starts-recovery-at-borneo-rehab-ce",
-      "category": "animals",
-      "headline": "Wildfire-burned orangutan starts recovery at Borneo rehab center",
-      "summary": "An orangutan rescued from wildfires in West Kalimantan is eating well at a rehabilitation facility on Indonesian Borneo. Bulking up is an important part of recovery for rescued animals like it.",
-      "stage": "happening-now",
-      "location": {
-        "label": "West Kalimantan, Indonesia",
-        "countryCode": "ID",
-        "isGlobal": false
-      },
-      "source": {
-        "name": "Phys.org",
-        "url": "https://phys.org/news/2026-12-hungry-indonesian-orangutans-rehab-center.html"
-      },
-      "publishedAt": "2026-12-11T11:00:02.000Z",
-      "image": {
-        "url": "https://scx1.b-cdn.net/csz/news/800a/2026/a-female-and-a-young-b.jpg",
-        "kind": "publisher",
-        "credit": "Photo: Phys.org",
-        "creditUrl": "https://phys.org/news/2026-12-hungry-indonesian-orangutans-rehab-center.html",
-        "alt": "Photo from the Phys.org story",
-        "width": 800,
-        "height": 532
-      },
-      "score": 6
-    },
-    {
-      "id": "6c8fc504b149",
-      "slug": "taiwan-exempts-facade-mounted-solar-panels-from-a-building-p",
-      "category": "energy",
-      "headline": "Taiwan exempts facade-mounted solar panels from a building permit",
-      "summary": "Taiwan amended its rules to exempt solar systems attached to building facades from a miscellaneous license under its Building Act. Systems must sit within 0.5 meters of the wall and at least 3 meters above the ground.",
-      "whyItMatters": "Systems above vehicle access roads must keep 4.6 meters of clearance.",
-      "stage": "approved",
-      "location": {
-        "label": "Taiwan",
-        "countryCode": "TW",
-        "isGlobal": false
-      },
-      "source": {
-        "name": "pv magazine",
-        "url": "https://www.pv-magazine.com/2026/12/11/taiwan-eases-permitting-requirements-for-building-mounted-solar/"
-      },
-      "publishedAt": "2026-12-11T11:30:00.000Z",
-      "image": {
-        "url": "https://www.pv-magazine.com/wp-content/uploads/2026/09/BAPV_solar-facade-1536x864-1.jpg",
-        "kind": "publisher",
-        "credit": "Photo: pv magazine",
-        "creditUrl": "https://www.pv-magazine.com/2026/12/11/taiwan-eases-permitting-requirements-for-building-mounted-solar/",
-        "alt": "Photo from the pv magazine story",
-        "width": 1536,
-        "height": 864
-      },
-      "score": 6
-    },
-    {
-      "id": "3ac66362af14",
-      "slug": "volunteers-in-northern-kenya-escort-children-to-school-past",
-      "category": "community",
-      "headline": "Volunteers in northern Kenya escort children to school past elephants",
-      "summary": "A pilot program in northern Kenya uses community volunteers to chaperone groups of schoolchildren along routes that elephants often share. Data from a school term, published in the journal Pachyderm, show promising signs that the program is working.",
-      "whyItMatters": "The program covers four primary schools along shared elephant and people routes.",
-      "stage": "happening-now",
-      "location": {
-        "label": "Northern Kenya, Kenya",
-        "countryCode": "KE",
-        "isGlobal": false
-      },
-      "source": {
-        "name": "Phys.org",
-        "url": "https://phys.org/news/2026-12-volunteer-community-network-kenya-aims.html"
-      },
-      "publishedAt": "2026-12-11T12:40:06.000Z",
-      "image": {
-        "url": "https://scx1.b-cdn.net/csz/news/800a/2026/volunteer-community-ne.jpg",
-        "kind": "publisher",
-        "credit": "Photo: Phys.org",
-        "creditUrl": "https://phys.org/news/2026-12-volunteer-community-network-kenya-aims.html",
-        "alt": "Photo from the Phys.org story",
-        "width": 800,
-        "height": 530
-      },
-      "score": 6
-    },
-    {
-      "id": "e57e043224c6",
-      "slug": "california-trains-new-teachers-for-its-youngest-learners",
-      "category": "learning",
-      "headline": "California trains new teachers for its youngest learners",
-      "summary": "California launched a new credential in 2024 for teachers of children from preschool through third grade, as it expands transitional kindergarten to all 4-year-olds. There are now 19 credential programs statewide, and the credential opens job advancement for early educators.",
-      "whyItMatters": "State predicts a need for thousands of additional transitional kindergarten teachers.",
-      "stage": "happening-now",
-      "location": {
-        "label": "California, United States",
-        "countryCode": "US",
-        "isGlobal": false
-      },
-      "source": {
-        "name": "The 74",
-        "url": "https://www.the74million.org/zero2eight/california-is-offering-a-new-grade-for-its-youngest-learners-whos-teaching-it/"
-      },
-      "publishedAt": "2026-12-10T15:30:00.000Z",
-      "image": {
-        "url": "https://www.the74million.org/wp-content/uploads/2026/12/California-new-grade-825x495.jpg?cb=1043336",
-        "kind": "publisher",
-        "credit": "Photo: The 74",
-        "creditUrl": "https://www.the74million.org/zero2eight/california-is-offering-a-new-grade-for-its-youngest-learners-whos-teaching-it/",
-        "alt": "Photo from the The 74 story",
-        "width": 825,
-        "height": 495
-      },
-      "score": 6
-    },
-    {
-      "id": "ab5e0f7c45dc",
-      "slug": "oakland-man-set-to-walk-free-after-15-years-in-prison",
-      "category": "progress",
-      "headline": "Oakland man set to walk free after 15 years in prison",
-      "summary": "An Alameda County judge dismissed murder charges against Oakland man Pierre Rushing, who has been imprisoned since 2011. Prosecutors will not appeal the ruling, which followed new evidence from this summer.",
-      "whyItMatters": "Rushing's family expects him home by 6 p.m. Thursday.",
-      "stage": "milestone",
-      "location": {
-        "label": "Oakland, California",
-        "countryCode": "US",
-        "isGlobal": false
-      },
-      "source": {
-        "name": "KQED",
-        "url": "https://ww2.kqed.org/news/2026/12/10/after-more-than-15-years-in-prison-pierre-rushing-is-set-to-come-home/"
-      },
-      "publishedAt": "2026-12-10T18:16:02.000Z",
-      "image": {
-        "url": "https://cdn.kqed.org/wp-content/uploads/sites/10/2026/12/261210-PierreRushingFolo-09-BL-b8c63214.jpg",
-        "kind": "publisher",
-        "credit": "Photo: KQED",
-        "creditUrl": "https://ww2.kqed.org/news/2026/12/10/after-more-than-15-years-in-prison-pierre-rushing-is-set-to-come-home/",
-        "alt": "Photo from the KQED story",
-        "width": 2000,
-        "height": 1333
-      },
-      "score": 6
-    },
-    {
-      "id": "38002573f806",
-      "slug": "nasa-upgrades-its-weather-model-to-forecast-weeks-and-months",
-      "category": "science",
-      "headline": "NASA upgrades its weather model to forecast weeks and months ahead",
-      "summary": "NASA has upgraded its weather modeling system to cover weeks and months ahead. The system combines satellite observations with a cutting-edge atmosphere-ocean model to help bridge a gap in weather knowledge.",
-      "stage": "happening-now",
-      "location": {
-        "label": null,
-        "isGlobal": false
-      },
-      "source": {
-        "name": "Phys.org",
-        "url": "https://phys.org/news/2026-12-nasa-weather-weeks-months.html"
-      },
-      "publishedAt": "2026-12-11T01:30:01.000Z",
-      "image": {
-        "url": "https://scx1.b-cdn.net/csz/news/800a/2026/nasa-upgrades-weather.jpg",
-        "kind": "publisher",
-        "credit": "Photo: Phys.org",
-        "creditUrl": "https://phys.org/news/2026-12-nasa-weather-weeks-months.html",
-        "alt": "Photo from the Phys.org story",
-        "width": 800,
-        "height": 450
-      },
-      "score": 6
     }
   ],
-  "affirmation": "A Thai calf is back with its mother, and the Arabian oryx has been upgraded to Near Threatened.",
+  "affirmation": "Sei whales are recovering, and Mexico's lawmakers have given animals a national law to stand on.",
   "counts": {
-    "health": 8,
-    "science": 1,
-    "planet": 2,
-    "energy": 5,
-    "progress": 2,
-    "community": 2,
-    "wellbeing": 0,
-    "kindness": 1,
-    "animals": 5,
+    "health": 5,
+    "science": 7,
+    "planet": 4,
+    "energy": 4,
+    "progress": 0,
+    "community": 3,
+    "wellbeing": 2,
+    "kindness": 0,
+    "animals": 2,
     "learning": 4,
     "women": 0,
-    "poverty": 2
+    "poverty": 1
   }
 }
