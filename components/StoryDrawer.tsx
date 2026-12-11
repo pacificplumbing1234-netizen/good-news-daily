@@ -4,10 +4,10 @@ import { Drawer } from "@base-ui/react/drawer";
 import { ArrowUpRight, X } from "lucide-react";
 import { STAGE_HINTS, STAGE_LABELS } from "@/lib/categories";
 import { formatPublished } from "@/lib/format";
-import { storyPath } from "@/lib/share";
 import type { Story } from "@/lib/types";
 import { CategoryChip, categoryVars } from "./CategoryChip";
-import { ShareButton } from "./ShareButton";
+import { SaveButton } from "./SaveButton";
+import { ShareStory } from "./ShareStory";
 
 /**
  * Bottom sheet with the two-sentence summary and the link out. One instance
@@ -120,13 +120,23 @@ export function StoryDrawer({
                     <span>Read the full story at {story.source.name}</span>
                     <ArrowUpRight aria-hidden="true" />
                   </a>
-                  <ShareButton
-                    className="btn btn-quiet btn-square"
-                    label="Share this story"
-                    title={story.headline}
-                    path={storyPath(shareDate, story.slug)}
-                  />
+                  <div className="drawer-actions-row">
+                    <SaveButton story={story} date={shareDate} className="btn btn-quiet" showLabel />
+                    <ShareStory
+                      story={story}
+                      date={shareDate}
+                      className="btn btn-quiet"
+                      label="Share this story"
+                      showLabel
+                    />
+                  </div>
                 </div>
+
+                {/* Plain disclosure where people read, not only on About. */}
+                <p className="drawer-note">
+                  Headline and summary written by AI from {story.source.name}&rsquo;s feed, so they
+                  can make mistakes. The original story has the full details.
+                </p>
               </Drawer.Content>
             )}
           </Drawer.Popup>

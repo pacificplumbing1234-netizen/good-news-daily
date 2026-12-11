@@ -1,13 +1,15 @@
 "use client";
 
-import { SquarePlus, X } from "lucide-react";
+import { ChevronRight, Heart, SquarePlus, X } from "lucide-react";
 import Link from "next/link";
 import { useEffect, useState, type CSSProperties } from "react";
 import { CATEGORIES } from "@/lib/categories";
 import { getFlag, setFlag } from "@/lib/progress";
 import { APP_NAME, APP_TAGLINE } from "@/lib/share";
+import { useStreak } from "@/lib/streak";
 import type { CategoryId } from "@/lib/types";
 import { ShareButton } from "./ShareButton";
+import { FlameIcon, WeekRow } from "./Streak";
 
 // Fixed values (no randomness) so the server and the browser render the same thing.
 const MOTES: { x: string; s: string; c: CategoryId; d: string; delay: string; dx: string }[] = [
@@ -64,6 +66,7 @@ export function EndScreen({
   onRestart: () => void;
 }) {
   const [showTip, setShowTip] = useState(false);
+  const streak = useStreak();
 
   // One-time "Add to Home Screen" tip, only in an iOS Safari tab.
   useEffect(() => {
@@ -110,7 +113,7 @@ export function EndScreen({
           {mode === "archive" ? `That was ${dateLabel}` : "You’re all caught up"}
         </h2>
 
-        {/* The day's closing line is the moment the feed has been building to. */}
+        {/* The day's affirmation (lib/affirmations.ts) is the moment the feed has been building to. */}
         <p className="end-affirm" style={step()}>
           {affirmation}
         </p>
@@ -143,14 +146,33 @@ export function EndScreen({
           </dl>
         )}
 
+        {mode !== "archive" && streak && (
+          // The wrapper takes the entrance stagger; the link keeps its own press feedback.
+          <div className="end-streak-wrap" style={step()}>
+            <Link href="/me" className="end-streak" data-lit={streak.doneToday ? "" : undefined}>
+              <span className="end-streak-head">
+                <FlameIcon lit={streak.doneToday} className="end-streak-flame" />
+                <span>
+                  <strong>{streak.current}</strong> day streak
+                </span>
+                <ChevronRight aria-hidden="true" className="end-streak-go" />
+              </span>
+              <WeekRow streak={streak} className="end-week" />
+            </Link>
+          </div>
+        )}
+
         <div style={step()}>
           <p className="end-next">
             {mode === "archive"
               ? "Today has its own good news."
               : mode === "late"
-                ? "Today’s edition is on its way."
-                : "New edition tomorrow morning."}
+                ? "Today’s stories are on their way."
+                : "New stories tomorrow morning."}
           </p>
+          {mode !== "archive" && streak?.doneToday && (
+            <p className="end-small">Come back to make it {streak.current + 1}.</p>
+          )}
           {minutes >= 1 && mode !== "archive" && (
             <p className="end-small">
               {minutes} {minutes === 1 ? "minute" : "minutes"} well spent.
@@ -162,6 +184,12 @@ export function EndScreen({
           {mode === "archive" && (
             <Link className="btn btn-primary btn-small" href="/">
               Read today&rsquo;s edition
+            </Link>
+          )}
+          {mode !== "archive" && (
+            <Link className="btn btn-quiet btn-small" href="/me">
+              <Heart aria-hidden="true" />
+              <span>Your page</span>
             </Link>
           )}
           <ShareButton

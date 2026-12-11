@@ -74,8 +74,9 @@ export default function About() {
 
       <h2>Privacy</h2>
       <p>
-        No accounts, no login, no cookies, and no ads. Your reading progress is kept only in your
-        own browser so the app can remember where you left off, and it never leaves your device.
+        No accounts, no login, no cookies, and no ads. Your reading progress, your streak, and the
+        stories you save are kept only in your own browser, and they never leave your device.
+        Clearing your browser&rsquo;s data clears them too.
       </p>
       <p>
         We count page visits with a cookie-free counter (Vercel Web Analytics), so we can tell

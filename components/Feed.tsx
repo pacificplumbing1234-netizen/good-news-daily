@@ -2,13 +2,17 @@
 
 import { ArrowDown, ChevronDown, ChevronUp } from "lucide-react";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { affirmationFor } from "@/lib/affirmations";
+import { buzz } from "@/lib/buzz";
 import { daysBetween, formatEditionDate, pacificToday } from "@/lib/format";
 import { getFlag, loadProgress, saveProgress, setFlag, type Progress } from "@/lib/progress";
 import { APP_NAME } from "@/lib/share";
+import { addStoryRead, DAILY_GOAL, recordDay, setGoalProgress, type DayResult } from "@/lib/streak";
 import type { Edition, Story } from "@/lib/types";
 import { EndScreen, type EditionNumber } from "./EndScreen";
 import { StoryCard } from "./StoryCard";
 import { StoryDrawer } from "./StoryDrawer";
+import { StreakCelebration } from "./StreakCelebration";
 
 const SEEN_VISIBLE_RATIO = 0.6;
 const SEEN_DWELL_MS = 1000;
@@ -64,6 +68,32 @@ export function Feed({
   const [drawerOpen, setDrawerOpen] = useState(false);
   const [drawerStory, setDrawerStory] = useState<Story | null>(null);
 
+  // The streak: today counts once DAILY_GOAL stories are read or the end is reached.
+  // `result` outlives `open` so the dialog keeps its words while it animates away.
+  const [celebration, setCelebration] = useState<{ result: DayResult; open: boolean } | null>(null);
+  const celebrateTimer = useRef<number | undefined>(undefined);
+
+  const reachGoal = useCallback(
+    (seen: number, atEnd: boolean) => {
+      if (archive) return;
+      const goal = Math.min(DAILY_GOAL, total);
+      setGoalProgress(goal > 0 ? seen / goal : 1);
+      if (seen < goal && !atEnd) return;
+      const result = recordDay();
+      if (!result.extended) return;
+      buzz([12, 70, 28]);
+      // Let the card (or the end screen) settle first.
+      window.clearTimeout(celebrateTimer.current);
+      celebrateTimer.current = window.setTimeout(
+        () => setCelebration({ result, open: true }),
+        atEnd ? 1100 : 450,
+      );
+    },
+    [archive, total],
+  );
+
+  useEffect(() => () => window.clearTimeout(celebrateTimer.current), []);
+
   const todayIds = useMemo(() => new Set(stories.map((s) => s.id)), [stories]);
 
   // Load this device's progress for today's edition (a new day starts fresh).
@@ -76,6 +106,7 @@ export function Feed({
     lastInteraction.current = Date.now();
     /* eslint-disable react-hooks/set-state-in-effect -- hydrating from localStorage, which the server cannot see */
     setSeenCount(progress.seenIds.length);
+    reachGoal(progress.seenIds.length, false);
     setNewcomer(!getFlag("has-swiped"));
     if (!archive) setDaysLate(Math.max(0, daysBetween(edition.date, pacificToday())));
 
@@ -87,7 +118,7 @@ export function Feed({
       if (firstUnseen >= 2) setResume({ index: firstUnseen, leaving: false });
     }
     /* eslint-enable react-hooks/set-state-in-effect */
-  }, [archive, edition.date, lead, stories, todayIds]);
+  }, [archive, edition.date, lead, stories, todayIds, reachGoal]);
 
   const dismissResume = useCallback(() => {
     setResume((r) => (r && !r.leaving ? { ...r, leaving: true } : r));
@@ -127,6 +158,7 @@ export function Feed({
           if (index === total) {
             setEndReached(true);
             setMinutes(Math.round((progressRef.current?.activeMs ?? 0) / 60_000));
+            reachGoal(progressRef.current?.seenIds.length ?? 0, true);
             continue;
           }
 
@@ -141,6 +173,8 @@ export function Feed({
               progress.seenIds.push(id);
               store(progress);
               setSeenCount(progress.seenIds.length);
+              if (!archive) addStoryRead();
+              reachGoal(progress.seenIds.length, false);
             }, SEEN_DWELL_MS),
           );
         }
@@ -153,7 +187,7 @@ export function Feed({
       observer.disconnect();
       timers.forEach((t) => window.clearTimeout(t));
     };
-  }, [total, dismissResume, store]);
+  }, [total, dismissResume, store, archive, reachGoal]);
 
   // Active time: only while the tab is visible and there was interaction in the last 30 seconds.
   useEffect(() => {
@@ -228,7 +262,7 @@ export function Feed({
   // Computer keyboards: arrows, Page Up/Down, Space, Home and End move by one card.
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
-      if (drawerOpen || e.metaKey || e.ctrlKey || e.altKey) return;
+      if (drawerOpen || celebration?.open || e.metaKey || e.ctrlKey || e.altKey) return;
       const t = e.target as HTMLElement | null;
       if (t && (t.tagName === "INPUT" || t.tagName === "TEXTAREA" || t.isContentEditable)) return;
       const onControl = t?.tagName === "BUTTON" || t?.tagName === "A";
@@ -244,7 +278,7 @@ export function Feed({
     };
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
-  }, [drawerOpen, goTo, step, total]);
+  }, [drawerOpen, celebration?.open, goTo, step, total]);
 
   // Mouse wheels: one click of a wheel scrolls too little to cross to the next
   // card, so the browser snaps back and nothing seems to happen. When a wheel
@@ -341,6 +375,7 @@ export function Feed({
             shareDate={lead && story.id === lead.id ? (leadDate ?? edition.date) : edition.date}
             eager={index <= activeIndex + 2}
             live={index <= liveUpTo}
+            streak={!archive}
             hint={index === 0 ? firstHint : undefined}
             onOpen={openStory}
           />
@@ -352,7 +387,7 @@ export function Feed({
           total={total}
           seenCount={seenCount}
           minutes={minutes}
-          affirmation={edition.affirmation}
+          affirmation={affirmationFor(edition.date)}
           numbers={numbers}
           mode={archive ? "archive" : daysLate >= 1 ? "late" : "today"}
           dateLabel={dateLabel}
@@ -406,6 +441,12 @@ export function Feed({
         }
         open={drawerOpen}
         onOpenChange={setDrawerOpen}
+      />
+
+      <StreakCelebration
+        result={celebration?.result ?? null}
+        open={celebration?.open ?? false}
+        onClose={() => setCelebration((c) => (c ? { ...c, open: false } : c))}
       />
     </main>
   );

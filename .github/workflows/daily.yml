@@ -2,7 +2,13 @@ name: Daily edition
 
 on:
   schedule:
-    - cron: "17 11 * * *" # 3:17am PST / 4:17am PDT (cron is UTC; an odd minute avoids peak delays)
+    # Cron is UTC; odd minutes avoid the top-of-the-hour rush.
+    - cron: "17 11 * * *" # 3:17am PST / 4:17am PDT
+    # Backups. GitHub can delay or drop a scheduled run when it is busy (it
+    # dropped the 2026-12-11 run). Each backup does nothing if today's edition
+    # is already out (see "Skip if today's edition is already out").
+    - cron: "47 12 * * *" # 4:47am PST / 5:47am PDT
+    - cron: "17 14 * * *" # 6:17am PST / 7:17am PDT
   workflow_dispatch:
     inputs:
       since:
@@ -27,21 +33,39 @@ jobs:
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v7
+
+      # Scheduled runs only: a backup run finds today's edition already published
+      # and stops here. Manual runs always build (they may be rebuilding on purpose).
+      - name: Skip if today's edition is already out
+        id: guard
+        if: github.event_name == 'schedule'
+        run: |
+          today="$(TZ=America/Los_Angeles date +%F)"
+          if [ -f "data/editions/$today.json" ]; then
+            echo "Edition $today is already published. Nothing to do."
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "No edition for $today yet. Building it."
+          fi
+
       - uses: actions/setup-node@v7
+        if: steps.guard.outputs.skip != 'true'
         with:
           node-version: 22
           cache: npm
       - run: npm ci
+        if: steps.guard.outputs.skip != 'true'
 
       # Weekly source health check (Mondays, and on every manual run).
       - name: Check feeds
-        if: github.event_name == 'workflow_dispatch' || github.event.schedule != ''
+        if: steps.guard.outputs.skip != 'true' && (github.event_name == 'workflow_dispatch' || github.event.schedule != '')
         run: |
           if [ "${{ github.event_name }}" = "workflow_dispatch" ] || [ "$(date -u +%u)" = "1" ]; then
             npm run feeds:check
           fi
 
       - name: Build today's edition
+        if: steps.guard.outputs.skip != 'true'
         run: npm run pipeline -- --since="$SINCE" $DRY
         env:
           SINCE: ${{ inputs.since || '48h' }}
@@ -51,7 +75,7 @@ jobs:
           PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
 
       - name: Commit edition
-        if: github.event_name != 'workflow_dispatch' || inputs.publish
+        if: steps.guard.outputs.skip != 'true' && (github.event_name != 'workflow_dispatch' || inputs.publish)
         run: |
           git config user.name "good-news-bot"
           git config user.email "github-actions[bot]@users.noreply.github.com"
