@@ -13,11 +13,19 @@ import {
 import { affirmationFor } from "@/lib/affirmations";
 import { buzz } from "@/lib/buzz";
 import { daysBetween, formatEditionDate, formatLongDate, pacificToday } from "@/lib/format";
+import { localDay } from "@/lib/local";
 import { MORE_SIZE, type MoreEdition, type MoreStory } from "@/lib/more";
-import { loadProgress, rememberSeen, saveProgress, seenHistory, type Progress } from "@/lib/progress";
+import {
+  loadProgress,
+  rememberSeen,
+  saveProgress,
+  seenHistory,
+  seenSince,
+  type Progress,
+} from "@/lib/progress";
 import { getPrefs, needsSetup, usePrefs } from "@/lib/prefs";
 import { APP_NAME } from "@/lib/share";
-import { addStoryRead, recordDay, setGoalProgress } from "@/lib/streak";
+import { addStoryRead, countedDays, recordDay, setGoalProgress } from "@/lib/streak";
 import type { Edition, Story } from "@/lib/types";
 import { useTabs } from "./AppShell";
 import { Cover } from "./Cover";
@@ -33,6 +41,9 @@ const SEEN_DWELL_MS = 1000;
 const ACTIVE_TICK_MS = 5000;
 const IDLE_AFTER_MS = 30_000;
 const RESUME_PILL_MS = 9000;
+
+/** One screen of the feed: a story, or an end screen. */
+type Slot = { kind: "story"; story: Story; n: number } | { kind: "end"; order: number };
 
 export function Feed({
   edition,
@@ -74,8 +85,10 @@ export function Feed({
   // If nothing today matches the chosen types, show everything rather than nothing.
   const noMatch = hidden.size > 0 && filtered.length === 0;
   const baseStories = noMatch ? allStories : filtered;
-  // "Want more": unread stories from recent days, added after today's when asked for.
-  const [extra, setExtra] = useState<MoreStory[]>([]);
+  // "Want more": each tap adds a batch of unread stories after the end screen it
+  // was tapped on, and a new end screen after them. Earlier end screens stay.
+  const [batches, setBatches] = useState<MoreStory[][]>([]);
+  const extra = useMemo(() => batches.flat(), [batches]);
   const stories = useMemo(
     () => (extra.length > 0 ? [...baseStories, ...extra.map((x) => x.story)] : baseStories),
     [baseStories, extra],
@@ -84,15 +97,29 @@ export function Feed({
   const extraDates = useMemo(() => new Map(extra.map((x) => [x.story.id, x.date])), [extra]);
   const total = stories.length;
   const dateLabel = formatEditionDate(edition.date);
+  // The feed in order: today's stories, an end screen, then each added batch
+  // with an end screen of its own. A slot's position is its scroll-snap index.
+  const slots = useMemo(() => {
+    const out: Slot[] = [];
+    let n = 0;
+    for (const story of baseStories) out.push({ kind: "story", story, n: n++ });
+    out.push({ kind: "end", order: 0 });
+    batches.forEach((batch, i) => {
+      for (const x of batch) out.push({ kind: "story", story: x.story, n: n++ });
+      out.push({ kind: "end", order: i + 1 });
+    });
+    return out;
+  }, [baseStories, batches]);
+  const lastSlot = slots.length - 1;
 
   const feedRef = useRef<HTMLDivElement>(null);
   const progressRef = useRef<Progress | null>(null);
   const lastInteraction = useRef(0);
 
   const [activeIndex, setActiveIndex] = useState(0);
-  const [seenCount, setSeenCount] = useState(0);
   const [minutes, setMinutes] = useState(0);
-  const [endReached, setEndReached] = useState(false);
+  /** how many end screens the reader has reached so far */
+  const [endsReached, setEndsReached] = useState(0);
   const [resume, setResume] = useState<{ index: number; leaving: boolean } | null>(null);
   // Cards up to this index are fully built. The rest are light shells until the
   // reader gets near them, which keeps the first load small.
@@ -143,7 +170,6 @@ export function Feed({
     progressRef.current = progress;
     lastInteraction.current = Date.now();
     /* eslint-disable react-hooks/set-state-in-effect -- hydrating from localStorage, which the server cannot see */
-    setSeenCount(progress.seenIds.length);
     // Already reading today's edition: no welcome tile on the way back in.
     if (progress.seenIds.length > 0) setCoverUp(false);
     reachGoal(progress.seenIds.length, false);
@@ -190,8 +216,9 @@ export function Feed({
           setActiveIndex(index);
           setLiveUpTo((upTo) => Math.max(upTo, index + 3));
           if (index > 0) dismissResume(); // the resume offer steps aside once the reader moves on
-          if (index === total) {
-            setEndReached(true);
+          const order = el.dataset.end;
+          if (order !== undefined) {
+            setEndsReached((n) => Math.max(n, Number(order) + 1));
             setMinutes(Math.round((progressRef.current?.activeMs ?? 0) / 60_000));
             reachGoal(progressRef.current?.seenIds.length ?? 0, true);
             continue;
@@ -207,7 +234,6 @@ export function Feed({
               if (!progress || progress.seenIds.includes(id)) return;
               progress.seenIds.push(id);
               store(progress);
-              setSeenCount(progress.seenIds.length);
               if (!archive) {
                 addStoryRead();
                 rememberSeen(id);
@@ -225,21 +251,21 @@ export function Feed({
       observer.disconnect();
       timers.forEach((t) => window.clearTimeout(t));
     };
-  }, [total, stories, active, dismissResume, store, archive, reachGoal]);
+  }, [slots, active, dismissResume, store, archive, reachGoal]);
 
   // A change of story types starts the feed again from the top, without any
   // added stories. A reader who makes the change from the end screen ("Make it
   // yours") stays at the end instead.
   const atEnd = useRef(false);
   useEffect(() => {
-    atEnd.current = activeIndex >= total;
-  }, [activeIndex, total]);
+    atEnd.current = slots[activeIndex]?.kind === "end";
+  }, [activeIndex, slots]);
   const shownStories = useRef(baseStories);
   useEffect(() => {
     if (shownStories.current === baseStories) return;
     shownStories.current = baseStories;
     // The added stories belonged to the list that was just replaced.
-    setExtra([]);
+    setBatches([]);
     const root = feedRef.current;
     if (!root) return;
     root.scrollTo({
@@ -249,7 +275,7 @@ export function Feed({
   }, [baseStories]);
 
   // "Want more" draws on the last few editions. Fetched only near the end.
-  const nearEnd = endReached || activeIndex >= total - 3;
+  const nearEnd = endsReached > 0 || activeIndex >= baseStories.length - 3;
   useEffect(() => {
     if (archive || !nearEnd || recent !== null) return;
     let cancelled = false;
@@ -266,14 +292,20 @@ export function Feed({
     };
   }, [archive, nearEnd, recent]);
 
-  // What is left to offer: not in the feed already, not seen on an earlier day,
-  // and of a type the reader keeps on. Newest edition first.
+  // What is left to offer: only stories this reader has not seen. Not in the
+  // feed already, not read on an earlier day, and of a type they keep on.
+  // Newest edition first. Often there is nothing, and that is fine.
   const morePool = useMemo(() => {
     if (!recent) return [];
     const have = new Set(stories.map((s) => s.id));
     const seen = seenHistory();
+    const since = seenSince(localDay());
+    const readDays = countedDays();
     const out: MoreStory[] = [];
     for (const day of recent) {
+      // From before the per-story history began there is no record of what was
+      // read, so an edition from a day the reader read counts as seen in full.
+      if (day.date < since && readDays.has(day.date)) continue;
       for (const story of day.stories) {
         if (have.has(story.id) || seen.has(story.id) || hidden.has(story.category)) continue;
         have.add(story.id);
@@ -283,22 +315,23 @@ export function Feed({
     return out;
   }, [recent, stories, hidden]);
 
-  // The first added story takes the end screen's place, so the reader is
-  // already looking at it; the end screen moves down behind the new ones.
-  // Browsers that keep the visible element in place while content is added
-  // above it would follow the end screen down, so the position is set by hand.
+  // The end screen the reader tapped stays where it is (Blake's call: it is
+  // still there when they scroll back up). The new stories go after it, a new
+  // end screen after them, and the feed moves on to the first new story.
   const landOn = useRef<number | null>(null);
   const loadMore = useCallback(() => {
-    landOn.current = total;
-    setExtra((prev) => [...prev, ...morePool.slice(0, MORE_SIZE)]);
-  }, [morePool, total]);
+    if (morePool.length === 0) return;
+    landOn.current = lastSlot + 1;
+    setBatches((prev) => [...prev, morePool.slice(0, MORE_SIZE)]);
+  }, [morePool, lastSlot]);
   useLayoutEffect(() => {
     const index = landOn.current;
     const root = feedRef.current;
     if (index === null || !root) return;
     landOn.current = null;
-    root.scrollTo({ top: index * root.clientHeight, behavior: "instant" });
-  }, [extra]);
+    const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    root.scrollTo({ top: index * root.clientHeight, behavior: reduce ? "instant" : "smooth" });
+  }, [batches]);
 
   // Active time: only while Stories is showing, the page is visible, and there
   // was interaction in the last 30 seconds.
@@ -350,7 +383,7 @@ export function Feed({
     (index: number, how: "smooth" | "instant" = "smooth") => {
       const root = feedRef.current;
       if (!root) return;
-      const clamped = Math.max(0, Math.min(total, index));
+      const clamped = Math.max(0, Math.min(lastSlot, index));
       const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
       targetRef.current = clamped;
       root.scrollTo({
@@ -361,7 +394,7 @@ export function Feed({
         if (targetRef.current === clamped) targetRef.current = null;
       }, 700);
     },
-    [total],
+    [lastSlot],
   );
 
   const step = useCallback(
@@ -385,13 +418,13 @@ export function Feed({
       // Space still presses a focused button; anywhere else it pages like a browser.
       else if (e.key === " " && !onControl) step(e.shiftKey ? -1 : 1);
       else if (e.key === "Home") goTo(0);
-      else if (e.key === "End") goTo(total);
+      else if (e.key === "End") goTo(lastSlot);
       else return;
       e.preventDefault();
     };
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
-  }, [active, drawerOpen, setupOpen, goTo, step, total]);
+  }, [active, drawerOpen, setupOpen, goTo, step, lastSlot]);
 
   // Tapping the Stories tab while already on it goes back to the first card.
   useEffect(() => {
@@ -495,40 +528,48 @@ export function Feed({
         data-ready={hydrated ? "" : undefined}
         inert={coverUp}
       >
-        {stories.map((story, index) => (
-          <StoryCard
-            key={story.id}
-            story={story}
-            index={index}
-            total={total}
-            dateLabel={extraDates.has(story.id) ? formatEditionDate(extraDates.get(story.id)!) : dateLabel}
-            shareDate={
-              extraDates.get(story.id) ??
-              (lead && story.id === lead.id ? (leadDate ?? edition.date) : edition.date)
-            }
-            eager={index <= activeIndex + 2}
-            live={index <= liveUpTo}
-            hint={index === 0 ? firstHint : undefined}
-            onOpen={openStory}
-          />
-        ))}
-
-        <EndScreen
-          index={total}
-          active={endReached}
-          total={total}
-          seenCount={seenCount}
-          minutes={minutes}
-          affirmation={affirmationFor(edition.date)}
-          numbers={numbers}
-          mode={archive ? "archive" : daysLate >= 1 ? "late" : "today"}
-          dateLabel={dateLabel}
-          onRestart={() => jumpTo(0)}
-          more={Math.min(morePool.length, MORE_SIZE)}
-          onMore={loadMore}
-          setup={hydrated && !archive && needsSetup(prefs)}
-          onSetup={() => setSetupOpen(true)}
-        />
+        {slots.map((slot, i) =>
+          slot.kind === "story" ? (
+            <StoryCard
+              key={slot.story.id}
+              story={slot.story}
+              index={slot.n}
+              snap={i}
+              total={total}
+              dateLabel={
+                extraDates.has(slot.story.id)
+                  ? formatEditionDate(extraDates.get(slot.story.id)!)
+                  : dateLabel
+              }
+              shareDate={
+                extraDates.get(slot.story.id) ??
+                (lead && slot.story.id === lead.id ? (leadDate ?? edition.date) : edition.date)
+              }
+              eager={i <= activeIndex + 2}
+              live={i <= liveUpTo}
+              hint={i === 0 ? firstHint : undefined}
+              onOpen={openStory}
+            />
+          ) : (
+            <EndScreen
+              key={`end-${slot.order}`}
+              index={i}
+              order={slot.order}
+              active={endsReached > slot.order}
+              minutes={minutes}
+              affirmation={affirmationFor(edition.date)}
+              numbers={numbers}
+              mode={archive ? "archive" : daysLate >= 1 ? "late" : "today"}
+              dateLabel={dateLabel}
+              onRestart={() => jumpTo(0)}
+              below={slot.order < batches.length}
+              more={slot.order === batches.length ? Math.min(morePool.length, MORE_SIZE) : 0}
+              onMore={loadMore}
+              setup={!hydrated || archive ? "hidden" : needsSetup(prefs) ? "offer" : "done"}
+              onSetup={() => setSetupOpen(true)}
+            />
+          ),
+        )}
       </div>
 
       {coverUp && (
@@ -573,7 +614,7 @@ export function Feed({
           type="button"
           className="icon-btn glass"
           aria-label="Next story"
-          disabled={activeIndex >= total}
+          disabled={activeIndex >= lastSlot}
           onClick={() => step(1)}
         >
           <ChevronDown aria-hidden="true" />

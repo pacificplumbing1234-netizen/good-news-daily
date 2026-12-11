@@ -1271,6 +1271,12 @@ html[data-filtered] .feed:not([data-ready]) {
   border: 1px solid rgb(255 198 77 / 0.28);
 }
 
+/* Once the picks are made the card stays, quieter. */
+.end-setup[data-done] {
+  background: var(--color-ink-2);
+  border-color: var(--color-line);
+}
+
 .end-setup h3 {
   font-family: var(--font-serif);
   font-optical-sizing: auto;

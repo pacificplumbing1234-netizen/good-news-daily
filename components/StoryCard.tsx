@@ -160,6 +160,7 @@ const Photo = memo(function Photo({
 export const StoryCard = memo(function StoryCard({
   story,
   index,
+  snap,
   total,
   dateLabel,
   shareDate,
@@ -169,7 +170,10 @@ export const StoryCard = memo(function StoryCard({
   onOpen,
 }: {
   story: Story;
+  /** which story this is, counting from 0 (shown as "3 / 32") */
   index: number;
+  /** position in the feed, which also holds end screens; defaults to `index` */
+  snap?: number;
   total: number;
   dateLabel: string;
   /** edition date this story belongs to (for its share link) */
@@ -192,7 +196,7 @@ export const StoryCard = memo(function StoryCard({
   return (
     <article
       className={lead ? "snap card card-lead" : "snap card"}
-      data-snap={index}
+      data-snap={snap ?? index}
       data-story={story.id}
       aria-labelledby={headingId}
       style={categoryVars(story.category)}

@@ -64,6 +64,17 @@ function readSeen(): string[] {
   }
 }
 
+/**
+ * The day this history began on this phone. Editions from before it have no
+ * record of which stories were read, so "Want more" has to judge them by day.
+ */
+export function seenSince(today: string): string {
+  const stored = read(`${SEEN_KEY}-since`);
+  if (stored && /^\d{4}-\d{2}-\d{2}$/.test(stored)) return stored;
+  write(`${SEEN_KEY}-since`, today);
+  return today;
+}
+
 export function seenHistory(): Set<string> {
   return new Set(readSeen());
 }

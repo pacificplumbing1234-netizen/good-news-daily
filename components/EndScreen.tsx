@@ -39,9 +39,8 @@ export interface EditionNumber {
 
 export function EndScreen({
   index,
+  order = 0,
   active,
-  total,
-  seenCount,
   minutes,
   affirmation,
   numbers,
@@ -50,14 +49,16 @@ export function EndScreen({
   onRestart,
   more = 0,
   onMore,
-  setup = false,
+  below = false,
+  setup = "hidden",
   onSetup,
 }: {
+  /** position in the feed (its scroll-snap slot) */
   index: number;
+  /** 0 for the end of today's stories, 1 for the end after the first "Want more", and so on */
+  order?: number;
   /** true once the reader has reached this screen */
   active: boolean;
-  total: number;
-  seenCount: number;
   minutes: number;
   affirmation: string;
   /** "today in numbers": up to three plain facts about the edition */
@@ -66,11 +67,13 @@ export function EndScreen({
   mode: "today" | "late" | "archive";
   dateLabel: string;
   onRestart: () => void;
-  /** unread stories from recent days that "Want more" would add (0 hides the button) */
+  /** unread stories that "Want more" would add (0 hides the button) */
   more?: number;
   onMore?: () => void;
-  /** offer "Make it yours" (the reader has not chosen their story types yet) */
-  setup?: boolean;
+  /** more stories were added after this screen; it stays where it is */
+  below?: boolean;
+  /** "offer": story types not chosen yet. "done": chosen, and still one tap away. */
+  setup?: "offer" | "done" | "hidden";
   onSetup?: () => void;
 }) {
   const [showTip, setShowTip] = useState(false);
@@ -85,7 +88,6 @@ export function EndScreen({
     }
   }, [active, mode]);
 
-  const n = Math.min(seenCount, total);
   let i = 0;
   const step = () => ({ "--i": i++ }) as CSSProperties;
 
@@ -93,8 +95,9 @@ export function EndScreen({
     <section
       className="snap end"
       data-snap={index}
+      data-end={order}
       data-active={active ? "" : undefined}
-      aria-labelledby="end-title"
+      aria-labelledby={`end-title-${order}`}
     >
       <div className="end-glow" aria-hidden="true" />
       <div className="motes" aria-hidden="true">
@@ -116,30 +119,13 @@ export function EndScreen({
       </div>
 
       <div className="end-inner">
-        <h2 id="end-title" className="end-title" style={step()}>
+        <h2 id={`end-title-${order}`} className="end-title" style={step()}>
           {mode === "archive" ? `That was ${dateLabel}` : "You’re all caught up"}
         </h2>
 
         {/* The day's affirmation (lib/affirmations.ts) is the moment the feed has been building to. */}
         <p className="end-affirm" style={step()}>
           {affirmation}
-        </p>
-
-        {/* "N of 32" when some were skipped, so this never disagrees with the numbers below. */}
-        <p className="end-count" style={step()}>
-          {seenCount <= 0 ? (
-            <>
-              This edition had <strong>{total}</strong> good things.
-            </>
-          ) : n >= total ? (
-            <>
-              You took in all <strong>{total}</strong> good things{mode === "archive" ? "" : " today"}.
-            </>
-          ) : (
-            <>
-              You took in <strong>{n}</strong> of {total} good things{mode === "archive" ? "" : " today"}.
-            </>
-          )}
         </p>
 
         {numbers.length > 0 && (
@@ -155,11 +141,15 @@ export function EndScreen({
 
         <div style={step()}>
           <p className="end-next">
-            {mode === "archive"
-              ? "Today has its own good news."
-              : mode === "late"
-                ? "Today’s stories are on their way."
-                : "New stories tomorrow morning."}
+            {below
+              ? "More good news is just below."
+              : mode === "archive"
+                ? "Today has its own good news."
+                : mode === "late"
+                  ? "Today’s stories are on their way."
+                  : more > 0
+                    ? "New stories tomorrow morning."
+                    : "That’s all for today. Come back tomorrow morning for more."}
           </p>
           {minutes >= 1 && mode !== "archive" && (
             <p className="end-small">
@@ -169,13 +159,27 @@ export function EndScreen({
         </div>
 
         {/* After a day of stories, not before: the moment to choose what they want more of. */}
-        {setup && onSetup && (
-          <div className="end-setup" style={step()}>
-            <h3>Make it yours</h3>
-            <p>Pick the kinds of stories you want more of.</p>
-            <button type="button" className="btn btn-gold btn-small" onClick={onSetup}>
-              Pick my story types
-            </button>
+        {/* It stays once the picks are made. A free profile to keep them safe will
+            be offered here when accounts exist (paused until the site has its own address). */}
+        {setup !== "hidden" && onSetup && (
+          <div className="end-setup" data-done={setup === "done" ? "" : undefined} style={step()}>
+            {setup === "offer" ? (
+              <>
+                <h3>Make it yours</h3>
+                <p>Pick the kinds of stories you want more of.</p>
+                <button type="button" className="btn btn-gold btn-small" onClick={onSetup}>
+                  Pick my story types
+                </button>
+              </>
+            ) : (
+              <>
+                <h3>Your picks are saved</h3>
+                <p>On this phone for now. Profiles that keep them safe everywhere are coming soon.</p>
+                <button type="button" className="btn btn-quiet btn-small" onClick={onSetup}>
+                  Change my picks
+                </button>
+              </>
+            )}
           </div>
         )}
 
