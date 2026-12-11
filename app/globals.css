@@ -622,6 +622,151 @@ html[data-filtered] .feed:not([data-ready]) {
 }
 
 /* Same-day return: offer to jump to the first unread story. */
+/* ------------------------------------------------------------ welcome tile */
+
+/* Sits over the home feed like a curtain until the reader swipes it away. */
+.cover {
+  position: absolute;
+  inset: 0;
+  z-index: 6;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: calc(env(safe-area-inset-top, 0px) + 2rem) 1.75rem 7rem;
+  text-align: center;
+  background:
+    radial-gradient(135% 52% at 50% 108%, rgb(255 154 60 / 0.46) 0%, rgb(255 198 77 / 0.16) 44%, transparent 72%),
+    var(--color-ink);
+  box-shadow: 0 1.5rem 3rem rgb(0 0 0 / 0.5);
+  touch-action: none; /* the swipe belongs to the cover, not the page */
+  -webkit-user-select: none;
+  user-select: none;
+  transition: transform 440ms var(--ease-drawer);
+  will-change: transform;
+}
+
+.cover[data-leaving] {
+  transform: translateY(-104%);
+}
+
+.cover-body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.cover-mark {
+  width: 2.75rem;
+  height: 2.75rem;
+  color: var(--color-energy);
+}
+
+.cover h2 {
+  margin-top: 1rem;
+  font-family: var(--font-serif);
+  font-optical-sizing: auto;
+  font-size: clamp(2.5rem, 12vw, 3.25rem);
+  font-weight: 500;
+  line-height: 1;
+  letter-spacing: -0.025em;
+}
+
+.cover-line {
+  margin-top: 0.875rem;
+  max-width: 17.5rem;
+  font-size: 1.125rem;
+  line-height: 1.4;
+  color: var(--color-paper-dim);
+  text-wrap: balance;
+}
+
+.cover-meta {
+  margin-top: 1.25rem;
+  font-size: 0.8125rem;
+  letter-spacing: 0.03em;
+  color: var(--color-paper-faint);
+}
+
+.cover-cue {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 1.5rem;
+  margin-inline: auto;
+  width: fit-content;
+  min-height: 4rem;
+  padding: 0.5rem 1.5rem;
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--color-paper);
+  cursor: pointer;
+}
+
+.cover-cue span {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.cover-cue svg {
+  width: 1.625rem;
+  height: 1.625rem;
+  color: var(--color-energy);
+  animation: cue-bob 1.6s var(--ease-in-out) infinite;
+}
+
+.cue-desk {
+  display: none !important;
+}
+
+.cue-desk svg {
+  animation-name: cue-bob-down;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .cue-touch {
+    display: none !important;
+  }
+  .cue-desk {
+    display: flex !important;
+  }
+}
+
+@keyframes cue-bob {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+@keyframes cue-bob-down {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(6px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cover {
+    transition: opacity 200ms ease;
+  }
+  .cover[data-leaving] {
+    transform: none;
+    opacity: 0;
+  }
+  .cover-cue svg {
+    animation: none;
+  }
+}
+
 .resume-wrap {
   position: absolute;
   z-index: 5;

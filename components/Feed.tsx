@@ -4,13 +4,14 @@ import { ArrowDown, ChevronDown, ChevronUp } from "lucide-react";
 import { useCallback, useEffect, useMemo, useRef, useState, useSyncExternalStore } from "react";
 import { affirmationFor } from "@/lib/affirmations";
 import { buzz } from "@/lib/buzz";
-import { daysBetween, formatEditionDate, pacificToday } from "@/lib/format";
+import { daysBetween, formatEditionDate, formatLongDate, pacificToday } from "@/lib/format";
 import { loadProgress, saveProgress, type Progress } from "@/lib/progress";
 import { getPrefs, usePrefs } from "@/lib/prefs";
 import { APP_NAME } from "@/lib/share";
 import { addStoryRead, recordDay, setGoalProgress } from "@/lib/streak";
 import type { Edition, Story } from "@/lib/types";
 import { useTabs } from "./AppShell";
+import { Cover } from "./Cover";
 import { EndScreen, type EditionNumber } from "./EndScreen";
 import { StoryCard } from "./StoryCard";
 import { StoryDrawer } from "./StoryDrawer";
@@ -39,7 +40,12 @@ export function Feed({
 }) {
   // The tab bar: this feed only tracks reading and takes keys while Stories is showing.
   const tabs = useTabs();
-  const active = !tabs || tabs.tab === "stories";
+  const storiesShowing = !tabs || tabs.tab === "stories";
+  // The welcome tile covers the home feed until the reader lifts it. Nothing is
+  // tracked underneath it, and it is not shown on shared links or old editions.
+  const [coverUp, setCoverUp] = useState(!lead && !archive);
+  const liftCover = useCallback(() => setCoverUp(false), []);
+  const active = storiesShowing && !coverUp;
 
   // Story types the reader turned off in Settings. The server renders every
   // story; the browser applies the choice right after (see PREFS_HEAD_SCRIPT).
@@ -117,6 +123,8 @@ export function Feed({
     lastInteraction.current = Date.now();
     /* eslint-disable react-hooks/set-state-in-effect -- hydrating from localStorage, which the server cannot see */
     setSeenCount(progress.seenIds.length);
+    // Already reading today's edition: no welcome tile on the way back in.
+    if (progress.seenIds.length > 0) setCoverUp(false);
     reachGoal(progress.seenIds.length, false);
     if (!archive) setDaysLate(Math.max(0, daysBetween(edition.date, pacificToday())));
 
@@ -391,7 +399,13 @@ export function Feed({
       </h1>
 
       {/* data-ready lifts the brief hide that PREFS_HEAD_SCRIPT applies for filtered feeds. */}
-      <div ref={feedRef} className="feed" tabIndex={-1} data-ready={hydrated ? "" : undefined}>
+      <div
+        ref={feedRef}
+        className="feed"
+        tabIndex={-1}
+        data-ready={hydrated ? "" : undefined}
+        inert={coverUp}
+      >
         {stories.map((story, index) => (
           <StoryCard
             key={story.id}
@@ -420,6 +434,16 @@ export function Feed({
           onRestart={() => jumpTo(0)}
         />
       </div>
+
+      {coverUp && (
+        <Cover
+          date={edition.date}
+          dateLabel={formatLongDate(edition.date)}
+          total={total}
+          enabled={storiesShowing}
+          onDone={liftCover}
+        />
+      )}
 
       {resume && activeIndex === 0 && (
         <div className="resume-wrap">
