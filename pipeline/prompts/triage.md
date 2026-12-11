@@ -113,6 +113,8 @@ Examples he marked NO:
 - Celebrity jeweler replaces a lost engagement ring
 - Dad travels 5,000 miles to make a charity calendar of his favorite trash bins
 - Wildfire-burned orangutan starts recovery at a rehab center
+- Rangers free a trapped elephant calf and reunite it with its mother
+- Facebook post leads to two kidney transplants for a teacher facing dialysis
 - UK's oldest known marsh tit has fathered up to 70 chicks
 - California launches statewide campaign to improve school attendance
 - 8-year-old can name 763 bird species in under 32 minutes
