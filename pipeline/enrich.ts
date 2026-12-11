@@ -119,7 +119,8 @@ export function checkedKeyNumber(
   const haystack = sourceText.replace(/,/g, "");
   const figures = v.replace(/,/g, "").match(/\d+(?:\.\d+)?/g) ?? [];
   if (!figures.every((f) => haystack.includes(f))) return undefined;
-  return { value: v, label: l };
+  // "nearly 19%" and "Up to 100" both arrive; print them the same way.
+  return { value: v.charAt(0).toUpperCase() + v.slice(1), label: l };
 }
 
 function toEnriched(card: Card, triaged: Triaged): Enriched {
