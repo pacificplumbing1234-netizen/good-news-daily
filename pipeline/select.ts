@@ -14,12 +14,24 @@ export const EDITION_SIZE = 32;
 export const MAX_PER_SOURCE = 4;
 export const RELAXED_MAX_PER_SOURCE = 6;
 export const MAX_PER_CATEGORY = 8;
-export const MAX_KINDNESS = 5; // fluff guard
+/**
+ * Less room for the categories Blake picked from least often when he marked 200
+ * stories (pipeline/calibration): kindness 5 of 20, wellbeing 6, learning 7,
+ * animals 7, community 10; against planet 17, discovery 14, energy 12, health 11.
+ */
+export const CATEGORY_CAPS: Partial<Record<CategoryId, number>> = {
+  kindness: 2,
+  wellbeing: 2,
+  animals: 4,
+  learning: 4,
+  community: 4,
+};
+/** A capped category is not topped up past its cap. */
 export const MIN_PER_CATEGORY = 2;
 export const MAX_PER_TOPIC = 2; // e.g. at most two breast cancer trials in one edition
 
 function categoryCap(category: CategoryId): number {
-  return category === "kindness" ? MAX_KINDNESS : MAX_PER_CATEGORY;
+  return CATEGORY_CAPS[category] ?? MAX_PER_CATEGORY;
 }
 
 export interface SelectCounts {

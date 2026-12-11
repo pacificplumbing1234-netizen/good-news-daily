@@ -1,0 +1,1758 @@
+{
+  "round": 2,
+  "made": "2026-12-11",
+  "note": "Second list Blake marks. 'oldFilter' is what the original pipeline did; 'newFilter' is filled in from the retuned prompt, judged blind before he answered.",
+  "categories": [
+    {
+      "name": "Health",
+      "items": [
+        {
+          "n": 1,
+          "h": "mRNA vaccine shrinks a deadly childhood cancer's tumors by 70% in lab tests",
+          "l": "The neuroblastoma vaccine also delayed tumor growth. Early, pre-human experiments.",
+          "src": "ScienceDaily",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261201005928.htm",
+          "oldFilter": "unjudged",
+          "feedTitle": "Breakthrough mRNA vaccine shrinks deadly childhood cancer tumors by 70%",
+          "feedText": "A pioneering mRNA vaccine reduced the size of neuroblastoma tumors by 70% and delayed their development in preclinical experiments. The innovative technology could open the door to more effective and personalized treatments for some of the hardest-to-treat cancers.",
+          "probe": "striking, preclinical, cancer",
+          "newFilter": {
+            "keep": true,
+            "score": 7,
+            "reason": "Childhood cancer tumors shrink in lab tests; concrete, but early."
+          },
+          "blake": true
+        },
+        {
+          "n": 2,
+          "h": "Experimental drug shrinks tumors with a mutation once called undruggable",
+          "l": "It worked in a good share of patients with hard-to-treat pancreatic and lung cancers. Larger trials are needed.",
+          "src": "ScienceDaily",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261201005905.htm",
+          "oldFilter": "unjudged",
+          "feedTitle": "New cancer drug shrinks tumors by targeting a once “undruggable” mutation",
+          "feedText": "An experimental drug has shown remarkable early potential against hard-to-treat pancreatic and lung cancers by targeting mutations once considered nearly impossible to treat. The drug shrank tumors in a substantial proportion of previously treated patients and was generally well tolerated, although larger clinical trials are needed.",
+          "probe": "striking, early human, cancer",
+          "newFilter": {
+            "keep": true,
+            "score": 7,
+            "reason": "Experimental drug shrinks tumors from once undruggable mutation."
+          },
+          "blake": true
+        },
+        {
+          "n": 3,
+          "h": "Drug reverses signs of skin aging and speeds healing in older mice",
+          "l": "Applied to the skin, it clears out old, damaged cells so wounds heal faster.",
+          "src": "ScienceDaily",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261209014531.htm",
+          "oldFilter": "rejected",
+          "feedTitle": "Breakthrough drug reverses signs of skin aging and dramatically speeds healing",
+          "feedText": "Researchers have discovered a promising way to restore the healing power of aging skin by clearing away old, damaged cells that accumulate over time. When applied directly to the skin of older mice, a drug called ABT-263 significantly accelerated wound healing by removing these dysfunctional cells and activating the skin’s natural repair mechanisms. By day 24, 80% of treated mice had fully healed wounds, compared with just 56% of untreated mice.",
+          "probe": "mice, relatable (aging)",
+          "newFilter": {
+            "keep": true,
+            "score": 6,
+            "reason": "Drug speeds skin healing in old mice; concrete result."
+          },
+          "blake": true
+        },
+        {
+          "n": 4,
+          "h": "One small change to how we season food could save millions of lives",
+          "l": "Vox makes the case for rethinking ordinary table salt.",
+          "src": "Vox Future Perfect",
+          "url": "https://www.vox.com/future-perfect/513494/salt-swap-potassium-save-lives",
+          "oldFilter": "rejected",
+          "feedTitle": "One small change to the way we season food could save millions of lives",
+          "feedText": "Salt has quite the résumé. It has been recorded in various forms since 2700 BC. Its discovery as a preservative ended early civilization’s dependency on seasonal foods. And its chemical properties are critical for the survival of life on Earth. Yet for all of that, table salt — a delicious additive, a crystalline molecule made up of sodium chloride — is also quite the troublemaker when it comes to global health. Excess salt consumption is linked to higher blood pressure, which can lead to increased risk of stroke, heart attack, and heart failure. In fact, the Global Disease Burden study,...",
+          "probe": "'could', public health idea",
+          "newFilter": {
+            "keep": true,
+            "score": 8,
+            "reason": "Simple salt change could save millions of lives."
+          },
+          "blake": false
+        },
+        {
+          "n": 5,
+          "h": "A gentle pulse on the neck curbs appetite without drugs",
+          "l": "Nerve stimulation cut distracted snacking by 23.6% and food intake by 9.6% in a study.",
+          "src": "Neuroscience News",
+          "url": "https://neurosciencenews.com/vagus-nerve-stimulation-appetite-32467/",
+          "oldFilter": "unjudged",
+          "feedTitle": "Neck Nerve Stimulation Curbs Appetite Without Drugs",
+          "feedText": "Can a barely perceptible electrical pulse on the neck help curb overeating without medication or calorie counting? Researchers found that gentle vagus nerve stimulation slowed distracted snacking by 23.6% and reduced food intake by 9.6% while preserving fullness.",
+          "probe": "relatable gadget finding",
+          "newFilter": {
+            "keep": true,
+            "score": 7,
+            "reason": "Gentle neck nerve pulse cuts snacking by a quarter."
+          },
+          "blake": true
+        },
+        {
+          "n": 6,
+          "h": "Engineered immune cells clear 90% of Alzheimer's plaques in mice",
+          "l": "A single dose crossed into the brain and kept working for months.",
+          "src": "Neuroscience News",
+          "url": "https://neurosciencenews.com/car-t-bbb-alzhimers-plaques-32473/",
+          "oldFilter": "unjudged",
+          "feedTitle": "CAR-T Cells Cross Brain Barrier to Clear Amyloid Plaques",
+          "feedText": "The blood-brain barrier keeps out most cell therapies, yet researchers discovered that dialing down CAR-T cell aggression turns them into peaceful brain residents.A single intravenous dose of these engineered 4X3 CAR-T cells crossed into the brain, persisted for months, and cleared nearly 90% of amyloid plaques in Alzheimer's mice.",
+          "probe": "mice, big disease",
+          "newFilter": {
+            "keep": false,
+            "score": 4,
+            "reason": "Engineered cells clear Alzheimer's plaques in mice; jargon-heavy."
+          },
+          "blake": true
+        },
+        {
+          "n": 7,
+          "h": "Freezing treatment lets some early breast cancer patients skip surgery",
+          "l": "Results from an ongoing trial of the outpatient procedure, called cryoablation.",
+          "src": "Nice News",
+          "url": "https://nicenews.com/health-and-wellness/cryoablation-early-stage-breast-cancer/",
+          "oldFilter": "unjudged",
+          "feedTitle": "Cryoablation: Minimally Invasive Early-Stage Breast Cancer Treatment Is Alternative to Surgery, Trial Suggests",
+          "feedText": "Some patients with early-stage breast cancer can safely forgo surgery in favor of a minimally invasive outpatient procedure called cryoablation, new research suggests. The promising findings come from an ongoing trial and were presented last week at the annual meeting of the Radiological Society of North America in Chicago. Also known as cryotherapy or cryosurgery,...",
+          "probe": "trial, clear patient benefit",
+          "newFilter": {
+            "keep": false,
+            "score": 5,
+            "reason": "Cryoablation trial for breast cancer; narrow and technical."
+          },
+          "blake": false
+        },
+        {
+          "n": 8,
+          "h": "Kidney drug response seen in nearly 30% of children with genetic disease",
+          "l": "A large international study with 37 pediatric kidney centers found nearly 30% of children with genetic kidney conditions responded to calcineurin inhibitors.",
+          "src": "Medical Xpress",
+          "url": "https://medicalxpress.com/news/2026-12-calcineurin-inhibitors-proteinuria-genetic-podocytopathies.html",
+          "oldFilter": "kept",
+          "feedTitle": "Kidney drug response seen in nearly 30% of children with genetic disease",
+          "feedText": "A large international study with 37 pediatric kidney centers found nearly 30% of children with genetic kidney conditions responded to calcineurin inhibitors. The drugs reduced protein in the urine of those children, a key sign of kidney function.",
+          "probe": "narrow trial, rare disease",
+          "newFilter": {
+            "keep": false,
+            "score": 4,
+            "reason": "Kidney drug response in one patient group; technical."
+          },
+          "blake": false
+        },
+        {
+          "n": 9,
+          "h": "Some early breast cancer patients skipped surgery without cancer spreading in trial",
+          "l": "In a phase 3 trial, 98.5% of women with early HER2-positive breast cancer were free of distant spread after a median of 4.3 years.",
+          "src": "Medical Xpress",
+          "url": "https://medicalxpress.com/news/2026-12-women-early-stage-her2-positive.html",
+          "oldFilter": "kept",
+          "feedTitle": "Some early breast cancer patients skipped surgery without cancer spreading in trial",
+          "feedText": "In a phase 3 trial, 98.5% of women with early HER2-positive breast cancer were free of distant spread after a median of 4.3 years. These women had no detectable disease after chemotherapy and anti-HER2 therapy and skipped surgery.",
+          "probe": "trial, skip surgery",
+          "newFilter": {
+            "keep": true,
+            "score": 6,
+            "reason": "Some breast cancer patients skipped surgery safely in trial."
+          },
+          "blake": false
+        },
+        {
+          "n": 10,
+          "h": "Diabetes drug may also protect against heart attacks and strokes",
+          "l": "The approved drug cut blood clot formation by about 60% in mice.",
+          "src": "ScienceDaily",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261201010143.htm",
+          "oldFilter": "unjudged",
+          "feedTitle": "Diabetes drug reveals a surprising way to protect against heart attacks and strokes",
+          "feedText": "An FDA-approved diabetes drug may have a remarkable ability to protect against heart attacks and strokes. Scientists discovered that sotagliflozin suppresses excessive platelet activation, reducing blood clot formation by approximately 60% in mice. Its unique mechanism sets it apart from other widely prescribed diabetes medications.",
+          "probe": "mice, existing drug, 'may'",
+          "newFilter": {
+            "keep": true,
+            "score": 7,
+            "reason": "Approved diabetes drug cuts clots in mice; easy to grasp."
+          },
+          "blake": true
+        }
+      ]
+    },
+    {
+      "name": "Discovery",
+      "items": [
+        {
+          "n": 1,
+          "h": "Giant magnetic storms on a dying star may explain where planets' building blocks come from",
+          "l": "An eruption on the red giant Mira revealed an overlooked way they spread through the galaxy.",
+          "src": "ScienceDaily",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261210215145.htm",
+          "oldFilter": "rejected",
+          "feedTitle": "Earth may owe its existence to giant magnetic storms on dying stars",
+          "feedText": "Powerful magnetic storms and a gigantic eruption on the red giant Mira have revealed a previously overlooked mechanism for spreading the building blocks of stars, planets, and life throughout the galaxy. The discovery challenges decades of astronomical thinking and could rewrite part of the story of our own cosmic origins.",
+          "probe": "space finding, abstract",
+          "newFilter": {
+            "keep": true,
+            "score": 6,
+            "reason": "Dying stars may have seeded life's building blocks."
+          },
+          "blake": true
+        },
+        {
+          "n": 2,
+          "h": "A fog-drinking desert beetle is teaching researchers to harvest water",
+          "l": "The Namib desert's toktokkie collects water from night fog.",
+          "src": "The Guardian",
+          "url": "https://www.theguardian.com/news/2026/dec/10/meet-the-toktokkie-the-fog-basking-beetle-teaching-researchers-to-harvest-water",
+          "oldFilter": "rejected",
+          "feedTitle": "Meet the toktokkie, the fog-basking beetle teaching researchers to harvest water",
+          "feedText": "Also known as the head-stander beetle, the toktokkie goes out at night to get water by immersing itself in fog Nobody really likes fog, with the exception of the toktokkie or head-stander beetle. This is an unusual insect found in the coastal Namib desert of south-western Africa. And it loves fog. At night during foggy weather, toktokkies climb up sand dunes and stand on their forelegs, hence “head-stander”. Fog-basking behaviour is seen in only two species, both endemic to the region. Tiny droplets of water from the fog accumulate on the surface of the beetle’s back. As the droplets grow,...",
+          "probe": "nature-inspired idea",
+          "newFilter": {
+            "keep": true,
+            "score": 7,
+            "reason": "Desert beetle drinks fog; inspires water harvesting."
+          },
+          "blake": true
+        },
+        {
+          "n": 3,
+          "h": "Gene behind one man's extraordinary memory boosts recall in mice",
+          "l": "His 'highly superior' memory was traced to a rare mutation.",
+          "src": "New Scientist",
+          "url": "https://www.newscientist.com/article/2604124-rare-mutation-in-man-with-exceptional-memory-boosts-recall-when-engineered-into-mice/",
+          "oldFilter": "unjudged",
+          "feedTitle": "Rare mutation in man with exceptional memory boosts recall when engineered into mice",
+          "feedText": "A man's \"highly superior\" memory has largely been pinpointed to a rare genetic mutation, which seemed to improve the recall of mice that were engineered to carry it",
+          "probe": "curiosity, mice",
+          "newFilter": {
+            "keep": true,
+            "score": 6,
+            "reason": "Rare gene mutation boosts memory in mice; easy to picture."
+          },
+          "blake": true
+        },
+        {
+          "n": 4,
+          "h": "Light-based test spots pesticides in food and water in 15 minutes",
+          "l": "The method makes hidden residues of common pesticides glow.",
+          "src": "Phys.org",
+          "url": "https://phys.org/news/2026-12-based-pesticides-food-minutes.html",
+          "oldFilter": "rejected",
+          "feedTitle": "Light-based test can detect pesticides in food and water in 15 minutes",
+          "feedText": "Scientists have found a way to light up harmful pesticide residues hidden in food and drinking water. In a study published Dec. 11 in the journal iScience, researchers leveraged light-emitting chemical reactions to create an innovative testing method for neonicotinoids, common pesticides that jeopardize the health of humans and wildlife. In a single test that took less than 15 minutes, they used ultraviolet light to detect multiple types of neonicotinoids in drinking water, tea, vegetables, fruits and honey.",
+          "probe": "practical invention",
+          "newFilter": {
+            "keep": true,
+            "score": 6,
+            "reason": "Light test finds pesticides in food and water in 15 minutes."
+          },
+          "blake": false
+        },
+        {
+          "n": 5,
+          "h": "Scientists solve how baby squid brains grow so fast",
+          "l": "New nerve cells form in an organ behind the eyes, then travel to the brain.",
+          "src": "Smithsonian Magazine",
+          "url": "https://www.smithsonianmag.com/smart-news/this-squids-brain-goes-through-an-explosive-growth-spurt-after-hatching-how-most-new-nerve-cells-come-from-a-different-organ-180990018/",
+          "oldFilter": "rejected",
+          "feedTitle": "This Squid's Brain Goes Through an Explosive Growth Spurt After Hatching. How? Most New Nerve Cells Come From a Different Organ",
+          "feedText": "Scientists have long wondered how baby cephalopods' brains balloon so much so quickly. Now, a team has found that in at least one squid species, new neurons form in an organ tucked behind the creatures' eyes, then travel to the brain",
+          "probe": "plain animal biology",
+          "newFilter": {
+            "keep": false,
+            "score": 5,
+            "reason": "Squid brain grows from nerve cells in another organ; odd fact."
+          },
+          "blake": false
+        },
+        {
+          "n": 6,
+          "h": "Astronaut runs a marathon in space on the station's treadmill",
+          "l": "Anil Menon finished the Memphis Marathon in 3 hours 47 minutes while in orbit.",
+          "src": "Smithsonian Magazine",
+          "url": "https://www.smithsonianmag.com/smart-news/an-astronaut-in-space-just-ran-an-earth-based-marathon-by-strapping-himself-to-a-treadmill-aboard-the-international-space-station-180989993/",
+          "oldFilter": "rejected",
+          "feedTitle": "An Astronaut in Space Just Ran an Earth-Based Marathon by Strapping Himself to a Treadmill Aboard the International Space Station",
+          "feedText": "NASA astronaut Anil Menon completed the St. Jude Memphis Marathon in 3 hours and 47 minutes during an eight-month mission on the ISS. He's the third person to complete a marathon while orbiting our planet",
+          "probe": "fun space feat",
+          "newFilter": {
+            "keep": true,
+            "score": 8,
+            "reason": "Astronaut runs a marathon on a treadmill in orbit."
+          },
+          "blake": true
+        },
+        {
+          "n": 7,
+          "h": "Dryer lint could become graphite for batteries",
+          "l": "An early analysis suggests 'cooking' laundry fibers keeps microplastics out of nature too.",
+          "src": "Anthropocene Magazine",
+          "url": "https://www.anthropocenemagazine.org/2026/12/researchers-found-a-possible-new-source-for-battery-graphite-its-recycled-dryer-lint/",
+          "oldFilter": "rejected",
+          "feedTitle": "Researchers found a possible new source for battery graphite. It’s recycled dryer lint.",
+          "feedText": "An early analysis suggests that \"cooking\" laundry microfibers into graphite and activated carbon could keep microplastics out of the environment and replace energy-hungry production of materials vital to batteries and clean water.",
+          "probe": "quirky early green tech",
+          "newFilter": {
+            "keep": true,
+            "score": 6,
+            "reason": "Battery graphite could come from recycled dryer lint."
+          },
+          "blake": true
+        },
+        {
+          "n": 8,
+          "h": "Dark matter may have finally been detected",
+          "l": "Researchers at the LUX-ZEPLIN detector may have found a particle of it this year.",
+          "src": "New Scientist",
+          "url": "https://www.newscientist.com/article/2593996-dark-matter-may-have-finally-been-detected-this-year/",
+          "oldFilter": "rejected",
+          "feedTitle": "Dark matter may have finally been detected this year",
+          "feedText": "Dark matter is one of the universe’s most puzzling and enduring mysteries, and in 2026 researchers at the LUX-ZEPLIN detector may have finally found a particle of it",
+          "probe": "big physics 'may'",
+          "newFilter": {
+            "keep": true,
+            "score": 6,
+            "reason": "Possible dark matter particle detection; big but hedged."
+          },
+          "blake": true
+        },
+        {
+          "n": 9,
+          "h": "Humanoid robots have performed a surgical first",
+          "l": "Nature looks at how fast remote-controlled surgery is developing.",
+          "src": "Nature",
+          "url": "https://www.nature.com/articles/d41586-026-03786-6",
+          "oldFilter": "unjudged",
+          "feedTitle": "Humanoid robots have achieved a surgical first — what comes next?",
+          "feedText": "Nature, Published online: 09 December 2026; doi:10.1038/d41586-026-03786-6 With the technology for remote-controlled surgery developing quickly, Lucas Liang considers its future uses.",
+          "probe": "wow tech, thin",
+          "newFilter": {
+            "keep": false,
+            "score": 5,
+            "reason": "Opinion piece on robot surgery; no concrete news."
+          },
+          "blake": true
+        },
+        {
+          "n": 10,
+          "h": "Robot submarine finds the deepest explosive volcanic eruptions ever recorded",
+          "l": "The evidence came from an expedition to the Mariana Trench.",
+          "src": "ScienceDaily",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261208005148.htm",
+          "oldFilter": "rejected",
+          "feedTitle": "Robot submarine makes a record-breaking volcanic discovery in Earth’s deepest ocean trench",
+          "feedText": "An expedition to the Mariana Trench has uncovered evidence of the deepest explosive underwater volcanic eruptions ever recorded. Scientists discovered volcanic rocks in an unexpected location where conditions are generally considered unfavorable for magma formation.",
+          "probe": "record discovery, earth science",
+          "newFilter": {
+            "keep": true,
+            "score": 8,
+            "reason": "Robot submarine finds deepest explosive volcanic eruptions on record."
+          },
+          "blake": true
+        }
+      ]
+    },
+    {
+      "name": "Planet",
+      "items": [
+        {
+          "n": 1,
+          "h": "Oysters return to the Scottish Highlands a century after dying out",
+          "l": "Two restored reefs, 12 years and 140,000 oysters in the making, are now breeding on their own.",
+          "src": "Good News Network",
+          "url": "https://www.goodnewsnetwork.org/oysters-are-making-a-comeack-after-extinction-from-scottish-highlands-over-100-years-ago/",
+          "oldFilter": "unjudged",
+          "feedTitle": "Oysters Are Making a Comeback After Extinction from Scottish Highlands Over 100 Years Ago",
+          "feedText": "One of the first native oyster restoration projects in Europe has returned these brilliant bivalves to the coastal seas off the Scottish Highlands. Described as “12 years and 140,000 oysters in the making,” the 2 oyster reefs are successfully reproducing autonomously, but further introductions will continue with the hopes they will soon number in the...",
+          "probe": "restoration success",
+          "newFilter": {
+            "keep": true,
+            "score": 8,
+            "reason": "Oyster reefs return to Scottish seas after 100 years."
+          },
+          "blake": true
+        },
+        {
+          "n": 2,
+          "h": "Volunteers collect nearly 200,000 acorns to regrow hurricane-hit Appalachian forests",
+          "l": "The 193,664 acorns will help restore native oak woodlands destroyed in 2024.",
+          "src": "Good News Network",
+          "url": "https://www.goodnewsnetwork.org/nearly-200000-acorns-collected-to-rebuild-appalachian-forests-devastated-by-hurricane-helene/",
+          "oldFilter": "unjudged",
+          "feedTitle": "Nearly 200,000 Acorns Collected to Rebuild Appalachian Forests Devastated by Hurricane Helene",
+          "feedText": "A remarkable 193,664 acorns have been collected across the southern Appalachians to help restore native oak woodlands destroyed during 2024’s Hurricane Helene. The October collection drive saw dozens of hands scouring state forests, parks, and private properties for seeds that could help grow the next generation of trees. The effort brought together US Forest Service...",
+          "probe": "volunteers, starts from disaster",
+          "newFilter": {
+            "keep": true,
+            "score": 8,
+            "reason": "193,664 acorns collected to regrow Appalachian oak forests."
+          },
+          "blake": true
+        },
+        {
+          "n": 3,
+          "h": "World's largest wildlife crossing opens over a Los Angeles freeway",
+          "l": "It spans 10 lanes of Highway 101, and animals were using it before the ribbon was cut.",
+          "src": "The Optimist Daily",
+          "url": "https://www.optimistdaily.com/2026/12/worlds-largest-wildlife-crossing-opens-over-la-freeway/",
+          "oldFilter": "unjudged",
+          "feedTitle": "World’s largest wildlife crossing opens over LA freeway",
+          "feedText": "BY THE OPTIMIST DAILY EDITORIAL TEAM The world’s largest wildlife crossing is officially open, and animals were using it before the ribbon was cut. The Wallis Annenberg Wildlife Crossing now spans 10 lanes of Highway 101 north of Los Angeles, reconnecting two halves of the Santa Monica Mountains that have been split by one of […] World’s largest wildlife crossing opens over LA freeway first appeared on The Optimist Daily: Making Solutions the News.",
+          "probe": "big built thing for nature",
+          "newFilter": {
+            "keep": true,
+            "score": 9,
+            "reason": "World's largest wildlife crossing opens over a Los Angeles freeway."
+          },
+          "blake": true
+        },
+        {
+          "n": 4,
+          "h": "Otters are returning to Seoul after its streams were restored",
+          "l": "A growing number have been seen along creeks that flow into the Han River.",
+          "src": "Mongabay",
+          "url": "https://news.mongabay.com/2026/12/seoul-welcomes-back-growing-number-of-otters-after-habitat-rehabilitation/",
+          "oldFilter": "unjudged",
+          "feedTitle": "Seoul welcomes back growing number of otters after habitat rehabilitation",
+          "feedText": "SEOUL — On a winter night in February 2025, Kate and her husband took an evening stroll along the South Korean capital’s snow-covered Seongnae Creek, a tributary that flows into the Han River. But their saunter was disrupted by abrupt splashes in the water. Upon further investigation, the couple learned that there was an innocuous...",
+          "probe": "otters again (he passed on Welsh otters)",
+          "newFilter": {
+            "keep": true,
+            "score": 7,
+            "reason": "Otters return to a Seoul creek after habitat repair."
+          },
+          "blake": true
+        },
+        {
+          "n": 5,
+          "h": "Regenerative organic farms now cover 22 million acres",
+          "l": "548 certified farms meet standards for soil health, animal welfare, and fair work.",
+          "src": "Happy Eco News",
+          "url": "https://happyeconews.com/regenerative-organic-certified-farms-and-food/",
+          "oldFilter": "unjudged",
+          "feedTitle": "Regenerative Organic Certified Farms and Food Now Span 22 Million Acres",
+          "feedText": "Happy Eco News Regenerative Organic Certified Farms and Food Now Span 22 Million Acres Regenerative Organic Certified farms and food now span 548 farms and 22 million acres, meeting high standards for soil health, animal welfare, and farmworker fairness.",
+          "probe": "certification total",
+          "newFilter": {
+            "keep": true,
+            "score": 6,
+            "reason": "Regenerative organic farmland now spans 22 million acres."
+          },
+          "blake": true
+        },
+        {
+          "n": 6,
+          "h": "Villagers become forest guardians as Cambodia protects 40% of the country",
+          "l": "It backs over 400 community forestry groups and has planted 70,000 mangroves.",
+          "src": "Happy Eco News",
+          "url": "https://happyeconews.com/cambodias-climate-action-gains-ground/",
+          "oldFilter": "unjudged",
+          "feedTitle": "Villagers Become Forest Guardians as Cambodia’s Climate Action Gains Ground",
+          "feedText": "Happy Eco News Villagers Become Forest Guardians as Cambodia’s Climate Action Gains Ground Cambodia’s climate action protects 40% of the country, backs over 400 community forestry groups, plants 70,000 mangroves, and cuts waste in garment factories as it works toward a 55% emissions cut.",
+          "probe": "national conservation roundup",
+          "newFilter": {
+            "keep": true,
+            "score": 8,
+            "reason": "Cambodia protects 40% of land; 400 village forest groups."
+          },
+          "blake": true
+        },
+        {
+          "n": 7,
+          "h": "Native woodland is spreading in Scotland's Cairngorms",
+          "l": "Scientists are mapping the expansion tree by tree from the air.",
+          "src": "Happy Eco News",
+          "url": "https://happyeconews.com/native-woodland-expansion-in-the-cairngorms/",
+          "oldFilter": "kept",
+          "feedTitle": "Native Woodland Expansion in the Cairngorms, Mapped Tree by Tree",
+          "feedText": "Happy Eco News Native Woodland Expansion in the Cairngorms, Mapped Tree by Tree Detailed aerial mapping helps scientists track native woodland expansion in the Cairngorms.",
+          "probe": "quiet nature gain",
+          "newFilter": {
+            "keep": true,
+            "score": 6,
+            "reason": "Native woodland expanding in Scotland, mapped in detail."
+          },
+          "blake": false
+        },
+        {
+          "n": 8,
+          "h": "Wisconsin family farm earns bird-friendly land certification",
+          "l": "The National Audubon Society announced the certification this week.",
+          "src": "Audubon",
+          "url": "https://www.audubon.org/great-lakes/news/riemer-provisions-celebrates-audubon-bird-friendly-land-certification-riemer",
+          "oldFilter": "rejected",
+          "feedTitle": "Riemer Provisions Celebrates Audubon Bird-Friendly Land Certification at Riemer Family Farm",
+          "feedText": "BRODHEAD, Wis., (December 10, 2026) The National Audubon Society is proud to announce that Riemer Family Farm, home of Riemer Provisions, near Brodhead, Wisconsin, has earned Audubon Certified...",
+          "probe": "one farm, certification (floor)",
+          "newFilter": {
+            "keep": false,
+            "score": 4,
+            "reason": "One farm earns a certification; company news."
+          },
+          "blake": false
+        },
+        {
+          "n": 9,
+          "h": "New UN index ranks Benin second in the world for living well with nature",
+          "l": "The scorecard measures how countries help people and nature thrive together.",
+          "src": "Phys.org",
+          "url": "https://phys.org/news/2026-12-african-countries-nature-index-benin.html",
+          "oldFilter": "rejected",
+          "feedTitle": "How well do African countries support nature? A new UN index puts Benin second in the world",
+          "feedText": "The 2026 United Nations Human Development Report recently introduced a new scorecard detailing how countries create conditions for people and nature to thrive together. The new Nature Relationship Index complements the Human Development Index by looking beyond people's health, education and living standards to consider how countries care for nature. Together, the two measures help show where countries could improve life for people and nature alike.",
+          "probe": "index ranking",
+          "newFilter": {
+            "keep": false,
+            "score": 5,
+            "reason": "Country ranking on a new UN nature index."
+          },
+          "blake": true
+        },
+        {
+          "n": 10,
+          "h": "Paying farmers to replant forests could reduce flooding in the Mississippi Delta",
+          "l": "Conservation programs convert flood-prone farmland back into forest.",
+          "src": "Yale Climate Connections",
+          "url": "https://yaleclimateconnections.org/2026/12/tree-planting-offers-a-way-to-reduce-flooding-in-the-mississippi-delta/",
+          "oldFilter": "rejected",
+          "feedTitle": "Tree planting offers a way to reduce flooding in the Mississippi Delta",
+          "feedText": "Conservation programs pay landowners to convert flood-prone farmland back into forests and other natural vegetation.",
+          "probe": "'could', program explainer",
+          "newFilter": {
+            "keep": true,
+            "score": 6,
+            "reason": "Paying farmers to plant trees reduces Mississippi Delta flooding."
+          },
+          "blake": true
+        }
+      ]
+    },
+    {
+      "name": "Clean Energy",
+      "items": [
+        {
+          "n": 1,
+          "h": "Global electric car sales reach 2026 high as plug-in hybrids fall",
+          "l": "Global EV sales reached 2.26 million in November, the best month of 2026 so far.",
+          "src": "Electrek",
+          "url": "https://electrek.co/2026/12/09/global-ev-sales-hit-a-2026-high-as-plug-in-hybrids-stumble/",
+          "oldFilter": "kept",
+          "feedTitle": "Global electric car sales reach 2026 high as plug-in hybrids fall",
+          "feedText": "Global EV sales reached 2.26 million in November, the best month of 2026 so far. Fully electric sales rose more than 20% year on year, while plug-in hybrid sales fell 13%.",
+          "probe": "global sales record",
+          "newFilter": {
+            "keep": true,
+            "score": 6,
+            "reason": "Global electric car sales hit a 2026 high."
+          },
+          "blake": true
+        },
+        {
+          "n": 2,
+          "h": "US wind output rose 9.4% in first nine months of 2026",
+          "l": "US wind farms generated 9.4% more electricity in the first nine months of 2026 than a year earlier.",
+          "src": "Electrek",
+          "url": "https://electrek.co/2026/12/10/us-wind-power-jumped-9-4-percent-what-to-expect-in-2027/",
+          "oldFilter": "kept",
+          "feedTitle": "US wind output rose 9.4% in first nine months of 2026",
+          "feedText": "US wind farms generated 9.4% more electricity in the first nine months of 2026 than a year earlier. The Energy Information Administration expects nearly 10 gigawatts of new wind capacity in 2027, bringing the total to 179 gigawatts.",
+          "probe": "national percentage rise",
+          "newFilter": {
+            "keep": true,
+            "score": 6,
+            "reason": "US wind power up 9.4% in first nine months of 2026."
+          },
+          "blake": true
+        },
+        {
+          "n": 3,
+          "h": "Hydrogen car drives 912 miles without refueling, a world record",
+          "l": "Hyundai's Nexo beat the Guinness record previously held by Toyota.",
+          "src": "Electrek",
+          "url": "https://electrek.co/2026/12/09/hyundais-hydrogen-ev-drove-912-miles-straight-beating-toyotas-world-record/",
+          "oldFilter": "rejected",
+          "feedTitle": "Hyundai’s hydrogen EV drove 912 miles straight, beating Toyota’s world record",
+          "feedText": "Hyundai drove the hydrogen-powered Nexo for 912 miles (1468.95 km) without stopping to refuel, setting a new Guinness World Record previously held by Toyota. more…",
+          "probe": "record by one company's car",
+          "newFilter": {
+            "keep": true,
+            "score": 6,
+            "reason": "Hydrogen car drives 912 miles on one tank; new record."
+          },
+          "blake": true
+        },
+        {
+          "n": 4,
+          "h": "Battery maker claims a cell that charges in 36 seconds",
+          "l": "EVE Energy unveiled the racing cell, but left out some key numbers.",
+          "src": "Electrek",
+          "url": "https://electrek.co/2026/12/09/eve-energy-100c-battery-cell-36-second-charge/",
+          "oldFilter": "rejected",
+          "feedTitle": "EVE claims insane 100C battery cell that charges in 36 seconds",
+          "feedText": "EVE Energy, the Chinese company making the large cylindrical cells in BMW’s new iX3, has unveiled a racing battery cell it says can charge and discharge at more than 100C. At that rate, a full charge of the cell takes 36 seconds or less. EVE is calling it “a battery that shouldn’t exist.” But the company left out the numbers that would tell us how much energy the cell holds. more…",
+          "probe": "company claim, wow number",
+          "newFilter": {
+            "keep": false,
+            "score": 3,
+            "reason": "Battery company claim with key numbers missing."
+          },
+          "blake": true
+        },
+        {
+          "n": 5,
+          "h": "New heat pump keeps working at −31°F without pausing to defrost",
+          "l": "The cold-climate unit is going into production and a first commercial pilot.",
+          "src": "Electrek",
+          "url": "https://electrek.co/2026/12/10/this-new-no-defrost-heat-pump-can-heat-down-to-%e2%88%9231f-%e2%88%9235c/",
+          "oldFilter": "rejected",
+          "feedTitle": "This new no-defrost heat pump can heat down to −31F (−35C)",
+          "feedText": "Worksport is putting a cold-climate heat pump into production that’s designed to keep your home warm without pausing to defrost. Its subsidiary, Terravis Energy, will use the first AetherLux units in a commercial pilot. more…",
+          "probe": "product, useful tech",
+          "newFilter": {
+            "keep": false,
+            "score": 4,
+            "reason": "Company product launch for a new heat pump."
+          },
+          "blake": true
+        },
+        {
+          "n": 6,
+          "h": "The Netherlands is building its biggest grid battery",
+          "l": "The 1.4 GWh project uses 372 Tesla Megapacks and should switch on in 2027.",
+          "src": "Electrek",
+          "url": "https://electrek.co/2026/12/09/tesla-megapack-netherlands-mufasa-1-4-gwh-battery/",
+          "oldFilter": "rejected",
+          "feedTitle": "Tesla is installing 372 Megapacks in a 1.4 GWh Dutch grid battery",
+          "feedText": "The Netherlands’ biggest grid battery is taking shape in the port of Vlissingen, and it runs on 372 Tesla Megapacks. Project Mufasa is rated at 350 MW / 1.4 GWh and should come online in 2027. And Tesla isn’t only shipping batteries. It’s running the whole job, from engineering to construction, at a time when Chinese suppliers hold the top three spots in Europe’s storage market. more…",
+          "probe": "big project, not yet on",
+          "newFilter": {
+            "keep": false,
+            "score": 4,
+            "reason": "Grid battery still being built; due 2027."
+          },
+          "blake": true
+        },
+        {
+          "n": 7,
+          "h": "Supermarket chain adds 41 electric delivery vans in New Zealand",
+          "l": "Woolworths is electrifying its home deliveries.",
+          "src": "Electrek",
+          "url": "https://electrek.co/2026/12/09/woolworths-goes-green-with-41-new-electric-delivery-vans/",
+          "oldFilter": "rejected",
+          "feedTitle": "Woolworths goes green with 41 new electric delivery vans",
+          "feedText": "Woolworths is electrifying its last-mile delivery operations in New Zealand with the deployment of a new fleet of Foton electric box vans powered and charged by the energy infrastructure experts at Zenobē. more…",
+          "probe": "company fleet, small",
+          "newFilter": {
+            "keep": false,
+            "score": 4,
+            "reason": "Retailer adds 41 electric delivery vans; company news."
+          },
+          "blake": false
+        },
+        {
+          "n": 8,
+          "h": "Australian state makes data centers bring their own renewable power",
+          "l": "Strict new rules also make them pay for grid upgrades.",
+          "src": "RenewEconomy",
+          "url": "https://reneweconomy.com.au/data-centres-required-to-source-own-renewables-and-pay-for-grid-upgrades-under-strict-new-rules/",
+          "oldFilter": "rejected",
+          "feedTitle": "Data centres required to source own renewables and pay for grid upgrades under strict new rules",
+          "feedText": "State takes lead on strict new rules that require data centres to supply their own renewables and storage and pay for grid upgrades.",
+          "probe": "rule with teeth",
+          "newFilter": {
+            "keep": false,
+            "score": 5,
+            "reason": "New state rules for data centers; a policy, not a result."
+          },
+          "blake": true
+        },
+        {
+          "n": 9,
+          "h": "Australia's energy ministers back plug-in solar and batteries",
+          "l": "They agreed to set standards 'as soon as possible', which would help renters.",
+          "src": "RenewEconomy",
+          "url": "https://reneweconomy.com.au/energy-ministers-back-rollout-of-plug-in-solar-and-batteries-in-australia-as-soon-as-possible/",
+          "oldFilter": "rejected",
+          "feedTitle": "Energy ministers back rollout of plug-in solar and batteries in Australia “as soon as possible”",
+          "feedText": "State and federal ministers agree to set standards for plug in solar and batteries \"as soon as possible\", but advocates want a deadline to be set because renters need it.",
+          "probe": "backing, nothing done yet",
+          "newFilter": {
+            "keep": false,
+            "score": 4,
+            "reason": "Ministers agree to set standards for plug-in solar."
+          },
+          "blake": false
+        },
+        {
+          "n": 10,
+          "h": "No fan in May and 40% lower bills: three Indian homes built to stay cool",
+          "l": "Families who rethought how their houses handle heat and power.",
+          "src": "The Better India",
+          "url": "https://thebetterindia.com/sustainability/energy-conservation-at-home-india-solar-mud-house-12897711",
+          "oldFilter": "rejected",
+          "feedTitle": "No Fan in May, 40% Lower Electricity Bills: 3 Indian Homes Rethinking Energy Use",
+          "feedText": "In April 2022, an extreme heatwave caused India's worst electricity shortage in years, with demand falling short of supply by 1.9 billion units, or 1.6 per cent, the IEA (International Energy Agency) noted. Through that year, The Better India was writing about households that handled heat and power differently. One story came from the Nilgiris, one from a Madhya Pradesh village, and a third, from a year earlier, from a Bengaluru rooftop. And now the strain is set to grow. The IEA's World Energy Outlook 2026, released in November, projects 200 million more household air conditioners in India...",
+          "probe": "clever homes feature",
+          "newFilter": {
+            "keep": false,
+            "score": 5,
+            "reason": "Three households' cooling habits; small and local."
+          },
+          "blake": false
+        }
+      ]
+    },
+    {
+      "name": "Human Progress",
+      "items": [
+        {
+          "n": 1,
+          "h": "Life expectancy rises in India and the UK",
+          "l": "A roundup that also notes South Korea's emissions fell by nearly 19% in eight years.",
+          "src": "Squirrel News",
+          "url": "https://squirrel-news.net/news/life-expectancy-rises-in-india-and-uk-south-koreas-emissions-drop-brazils-giant-new-jaguar-reserve/",
+          "oldFilter": "unjudged",
+          "feedTitle": "Life expectancy rises in India and UK, South Korea’s emissions drop, Brazil’s giant new jaguar reserve",
+          "feedText": "In today's edition: both India and the UK see their life expectancy levels rise, greenhouse gas emissions in South Korea fall by nearly 19% in eight years, and a new jaguar reserve in Brazil connects protected areas in a wildlife corridor spanning 3.5 million hectares. Source",
+          "probe": "digest of several wins",
+          "newFilter": {
+            "keep": true,
+            "score": 7,
+            "reason": "Brazil jaguar reserve links 3.5 million hectares; life expectancy rises."
+          },
+          "blake": true
+        },
+        {
+          "n": 2,
+          "h": "Peacebuilding training helps reduce state repression in Sudanese villages",
+          "l": "A new study in Nature Human Behaviour found that training in nonviolent action and peacebuilding helped reduce state repression in Sudan.",
+          "src": "Phys.org",
+          "url": "https://phys.org/news/2026-12-nonviolent-action-peacebuilding-state-repression.html",
+          "oldFilter": "kept",
+          "feedTitle": "Peacebuilding training helps reduce state repression in Sudanese villages",
+          "feedText": "A new study in Nature Human Behaviour found that training in nonviolent action and peacebuilding helped reduce state repression in Sudan. The training took place in small, rural, war-torn villages.",
+          "probe": "study result, conflict zone",
+          "newFilter": {
+            "keep": false,
+            "score": 5,
+            "reason": "Peace training in Sudan villages; early study, repression theme."
+          },
+          "blake": false
+        },
+        {
+          "n": 3,
+          "h": "Ten years of Liberia's community health program",
+          "l": "Before it, one villager recalls, sick children had no one to help and women gave birth at home.",
+          "src": "Last Mile Health",
+          "url": "https://lastmilehealth.org/2026/12/08/liberias-national-community-health-program-a-decade-of-care-a-generation-of-impact/",
+          "oldFilter": "unjudged",
+          "feedTitle": "Liberia’s National Community Health Program: A decade of care, a generation of impact",
+          "feedText": "Rebecca Wheh remembers what life was like in her community without access to healthcare. “Back then, when children got sick, there was nobody to help,” she remembers, sitting in the shade outside her home in Tompoe Town, Liberia. “Everybody gave birth at home. Many women died this way.” For her, the impact was deeply personal:...",
+          "probe": "NGO anniversary with real change",
+          "newFilter": {
+            "keep": false,
+            "score": 5,
+            "reason": "Decade-long Liberia health program profile; anniversary framing."
+          },
+          "blake": false
+        },
+        {
+          "n": 4,
+          "h": "AI assistant helps Ethiopia's village health workers with hard cases",
+          "l": "Workers who go door to door now get clinical support when they are unsure.",
+          "src": "Last Mile Health",
+          "url": "https://lastmilehealth.org/2026/12/08/hep-assist-equips-ethiopias-community-health-workers-with-ai-powered-clinical-support/",
+          "oldFilter": "unjudged",
+          "feedTitle": "HEP Assist equips Ethiopia’s community health workers with AI-powered clinical support",
+          "feedText": "In Ethiopia’s Layo Tirgo kebele, Fikre Fargo is a lifeline. She provides door-to-door care as a community health worker, treating simple conditions herself and referring serious illnesses for care at a higher-level facility. But until recently, when Fikre faced a challenging case and was uncertain how to proceed, her only choice was referral—even if the...",
+          "probe": "tech for poor communities",
+          "newFilter": {
+            "keep": false,
+            "score": 5,
+            "reason": "AI support tool for health workers; no clear result."
+          },
+          "blake": false
+        },
+        {
+          "n": 5,
+          "h": "Charity checks 90 solar-powered water systems in Cameroon",
+          "l": "Lifewater shares what it found, and why safe water takes more than a tap.",
+          "src": "Lifewater",
+          "url": "https://www.waterforgood.org/what-90-water-systems-in-cameroon-taught-us/",
+          "oldFilter": "unjudged",
+          "feedTitle": "What 90 Water Systems in Cameroon Taught Us",
+          "feedText": "Our team inspected 90 solar-powered water systems in Cameroon. Here's what we found, and why clean, safe water takes more than a water point.",
+          "probe": "NGO report",
+          "newFilter": {
+            "keep": false,
+            "score": 4,
+            "reason": "Lessons report on water systems; no clear win."
+          },
+          "blake": false
+        },
+        {
+          "n": 6,
+          "h": "New UN-backed plan aims to get more young refugees into university",
+          "l": "It sets out to remove barriers to degrees and job training.",
+          "src": "UN News",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168954",
+          "oldFilter": "rejected",
+          "feedTitle": "Aiming Higher initiative increases education opportunities for young refugees",
+          "feedText": "A new UN-backed initiative aims to remove barriers blocking refugees from attending university or pursuing vocational training.",
+          "probe": "initiative launched ('aims')",
+          "newFilter": {
+            "keep": false,
+            "score": 4,
+            "reason": "New initiative aims to help refugees reach university."
+          },
+          "blake": true
+        },
+        {
+          "n": 7,
+          "h": "Sierra Leone's First Lady escaped early marriage and now fights it",
+          "l": "Her 'Hands Off Our Girls' campaign works to end child marriage and keep girls in school.",
+          "src": "Inter Press Service",
+          "url": "https://www.ipsnews.net/2026/12/the-first-lady-of-sierra-leones-escape-from-early-marriage/",
+          "oldFilter": "unjudged",
+          "feedTitle": "The First Lady of Sierra Leone’s Escape from Early Marriage",
+          "feedText": "To most people, Dr Fatima Maada Bio is a fierce advocate for girls and women. In her tenure as the First Lady of the Republic of Sierra Leone, she has created a campaign called ‘Hands Off Our Girls’. A movement that focuses on eradicating sexual violence against women and girls, ending child marriage and keeping girls in...",
+          "probe": "profile, hardship origin, women",
+          "newFilter": {
+            "keep": false,
+            "score": 5,
+            "reason": "Profile of Sierra Leone's First Lady and child marriage fight."
+          },
+          "blake": false
+        },
+        {
+          "n": 8,
+          "h": "Ghana approves €225 million loan for water in the north",
+          "l": "Parliament also accepted a €98.8 million grant for the water and sanitation program.",
+          "src": "AllAfrica",
+          "url": "https://allafrica.com/stories/202612110007.html",
+          "oldFilter": "rejected",
+          "feedTitle": "Ghana: Parliament Approves €225m Loan, €98.8m Grant for Northern Water Project",
+          "feedText": "[Ghanaian Times] Parliament has approved a €225 million credit facility and €98.8 million grant agreement to finance the implementation of the Northern Ghana Water and Sanitation Programme.",
+          "probe": "funding approved, basic need",
+          "newFilter": {
+            "keep": false,
+            "score": 3,
+            "reason": "Parliament approves loan and grant for water project."
+          },
+          "blake": false
+        },
+        {
+          "n": 9,
+          "h": "Could immigrants help refill Spain's emptying villages?",
+          "l": "A Venezuelan exile's experiment might help with both rising immigration and shrinking rural towns.",
+          "src": "The Christian Science Monitor",
+          "url": "https://www.csmonitor.com/World/Europe/2026/1211/spain-housing-shortage-venezuela-migrants?icid=rss",
+          "oldFilter": "unjudged",
+          "feedTitle": "Could immigrants help refill the ‘emptied Spain’?",
+          "feedText": "Spain has been coping with more immigration and decreasing rural populations. A Venezuelan exile’s experiment might help address both issues.",
+          "probe": "hopeful experiment, question headline",
+          "newFilter": {
+            "keep": false,
+            "score": 5,
+            "reason": "Immigrant revival experiment in Spain; speculative."
+          },
+          "blake": false
+        },
+        {
+          "n": 10,
+          "h": "Doctor who fled Myanmar with a stethoscope now treats 150,000 refugees a year",
+          "l": "The UN honored Dr Cynthia Maung for the clinic she built on the Thai border nearly 40 years ago.",
+          "src": "The Telegraph",
+          "url": "https://www.telegraph.co.uk/global-health/terror-and-security/the-doctor-who-fled-myanmar-treats-150000-refugees-a-year/",
+          "oldFilter": "unjudged",
+          "feedTitle": "Doctor who fled Myanmar with only a stethoscope now treats 150,000 refugees a year",
+          "feedText": "The UN recognised Dr Cynthia Maung for a clinic she built on the Thai-Myanmar border nearly 40 years ago, but the future is uncertain",
+          "probe": "inspiring person with scale, hardship origin",
+          "newFilter": {
+            "keep": true,
+            "score": 6,
+            "reason": "Doctor treats 150,000 refugees a year on Myanmar border."
+          },
+          "blake": true
+        }
+      ]
+    },
+    {
+      "name": "Community",
+      "items": [
+        {
+          "n": 1,
+          "h": "Maine tourist town limits absentee vacation rentals, and locals return",
+          "l": "Out-of-town owners are down and the town has gained more than three dozen permanent residents.",
+          "src": "Good News Network",
+          "url": "https://www.goodnewsnetwork.org/tourist-towns-plan-to-limit-absentee-rental-owners-works-to-preserve-both-local-charm-and-livelihoods/",
+          "oldFilter": "kept",
+          "feedTitle": "Tourist Town’s Plan to Limit Absentee Rental Owners Works to Preserve Both Local Charm and Livelihoods",
+          "feedText": "A tourist town in Maine recently limited absentee vacation rentals in a bid to protect the character of its year-round community—and the early effects are very encouraging. The number of out-of-town property owners has fallen, while the town has seen over 3 dozen new permanent residents and a growth in new rental housing. The need...",
+          "probe": "policy that worked, small town",
+          "newFilter": {
+            "keep": true,
+            "score": 7,
+            "reason": "Maine town limits rentals; new residents and homes follow."
+          },
+          "blake": false
+        },
+        {
+          "n": 2,
+          "h": "Eight stories of affordable homes break ground in downtown San Diego",
+          "l": "The $47 million building will hold 124 homes for lower-income singles and families.",
+          "src": "Good News Network",
+          "url": "https://www.goodnewsnetwork.org/father-joes-villages-launches-124-affordable-homes-in-san-diego/",
+          "oldFilter": "unjudged",
+          "feedTitle": "8-Stories of Affordable Homes in Downtown San Diego Breaks Ground Thanks to Father Joe’s Nonprofit",
+          "feedText": "Officials in November broke ground on a $47 million development that will bring 124 affordable homes to downtown San Diego for lower-income singles and families who are often one rent increase away from losing their housing. The eight-story building is part a pledge from a nonprofit organization, Father Joe’s Villages, to create 2,000 new affordable...",
+          "probe": "groundbreaking, not built",
+          "newFilter": {
+            "keep": true,
+            "score": 6,
+            "reason": "124 affordable homes break ground in San Diego."
+          },
+          "blake": false
+        },
+        {
+          "n": 3,
+          "h": "The Dutch are testing floating homes as an answer to rising seas",
+          "l": "Vox looks at whether houses on water can work.",
+          "src": "Vox Future Perfect",
+          "url": "https://www.vox.com/future-perfect/513314/floating-homes-netherlands-denmark-sea-level-rise-climate",
+          "oldFilter": "unjudged",
+          "feedTitle": "Are floating homes the answer to rising seas? The Dutch are testing it out.",
+          "feedText": "Ten years ago, Finn Nørkjær needed a place to live for a few months. He’s a partner at a celebrated Danish architecture firm, Bjarke Ingels Group, which has raised lustrous Manhattan skyscrapers and bold, quirky buildings like Denmark’s Lego Brand House, which looks like a giant’s colorful plaything. But instead of seeking out such showy edifices, he chose a humbler setting: a unit in a cluster of floating apartments in the Copenhagen port, built from reclaimed shipping containers. “Oh, it was so beautiful!” Nørkjær told me, recalling his time there, “I could just open my door and jump into...",
+          "probe": "clever idea, feature",
+          "newFilter": {
+            "keep": true,
+            "score": 6,
+            "reason": "Floating homes tested as an answer to rising seas."
+          },
+          "blake": true
+        },
+        {
+          "n": 4,
+          "h": "San Francisco waives builder fees to get family housing moving",
+          "l": "Developers in family zoning areas can skip some charges, though most projects are still stalled.",
+          "src": "The San Francisco Standard",
+          "url": "https://sfstandard.com/2026/12/10/sherrill-impact-fees-housing-development/",
+          "oldFilter": "rejected",
+          "feedTitle": "SF waives builder fees for Muni and childcare. Backers say the small fix is worth it",
+          "feedText": "Developers in Family Zoning areas can skip charges that fund city services. However, most projects are still stuck in the ground, in the red.",
+          "probe": "fee rule, mixed result",
+          "newFilter": {
+            "keep": false,
+            "score": 4,
+            "reason": "Fee waiver policy; most projects still stalled."
+          },
+          "blake": true
+        },
+        {
+          "n": 5,
+          "h": "Berkeley's People's Park mural looks set to be saved",
+          "l": "From Berkeleyside's local news roundup.",
+          "src": "Berkeleyside",
+          "url": "https://www.berkeleyside.org/2026/12/10/the-wire-peoples-park-mural-looks-to-be-saved",
+          "oldFilter": "rejected",
+          "feedTitle": "The Wire: People’s Park mural looks to be saved",
+          "feedText": "Also: A Berkeley fishing captain is among those who died after his boat capsized.",
+          "probe": "tiny local item",
+          "newFilter": {
+            "keep": false,
+            "score": 5,
+            "reason": "Newsletter roundup; mural saved, boat death also mentioned."
+          },
+          "blake": true
+        },
+        {
+          "n": 6,
+          "h": "Before Dutch kids bike to school, they pass a test in real traffic",
+          "l": "The cycling exam lets children show what they do on actual streets.",
+          "src": "Upworthy",
+          "url": "https://www.upworthy.com/before-dutch-kids-ride-a-bike-to-school-they-take-a-test-in-real-traffic-its-surprisingly-complex/",
+          "oldFilter": "rejected",
+          "feedTitle": "Before Dutch kids ride a bike to school, they take a test in real traffic. It’s surprisingly complex.",
+          "feedText": "In the Dutch cycling exam, children get to show what they do when the traffic is real.",
+          "probe": "charming how-they-do-it",
+          "newFilter": {
+            "keep": true,
+            "score": 6,
+            "reason": "Dutch kids take a real-traffic bike test before school."
+          },
+          "blake": false
+        },
+        {
+          "n": 7,
+          "h": "A San Francisco club teaches fly fishing for free in Golden Gate Park",
+          "l": "They will even give you a free hot dog.",
+          "src": "KQED",
+          "url": "https://ww2.kqed.org/news/2026/12/10/you-can-learn-to-fly-fish-for-free-in-the-middle-of-golden-gate-park/",
+          "oldFilter": "rejected",
+          "feedTitle": "You Can Learn to Fly Fish for Free — in the Middle of Golden Gate Park",
+          "feedText": "The Golden Gate Angling and Casting Club wants you to learn how to fly fish — and they’ll give you a free hot dog, too.",
+          "probe": "local free activity",
+          "newFilter": {
+            "keep": false,
+            "score": 5,
+            "reason": "Free fly fishing class; small local item."
+          },
+          "blake": false
+        },
+        {
+          "n": 8,
+          "h": "California school district cancels plan to close a top-rated school after outcry",
+          "l": "Cupertino had planned the move to help close a $7 million budget gap.",
+          "src": "EdSource",
+          "url": "https://edsource.org/updates/cupertino-school-district-cancels-school-closure-plans-amid-outcry",
+          "oldFilter": "rejected",
+          "feedTitle": "Cupertino school district cancels school closure plans amid outcry",
+          "feedText": "The planned closure of a highly rated elementary school in the Cupertino Unified School District will not move forward, The San Jose Mercury News reported. The K-8 district scheduled a Dec. 17 board vote on the plan to move classes from the Faria Elementary School Alternative Program as part an effort to close a $7 million budget deficit. Faria Elementary admits students via lottery... read more",
+          "probe": "bad thing avoided",
+          "newFilter": {
+            "keep": true,
+            "score": 6,
+            "reason": "District drops plan to close a well-liked school."
+          },
+          "blake": false
+        },
+        {
+          "n": 9,
+          "h": "Detroit teens train as conservation leaders in one of the world's largest freshwater deltas",
+          "l": "An Audubon program teaches them through sound, science, and wetlands.",
+          "src": "Audubon",
+          "url": "https://www.audubon.org/great-lakes/news/listening-land-how-detroit-youth-are-training-become-next-generation-of",
+          "oldFilter": "rejected",
+          "feedTitle": "Listening to the Land: How Detroit Youth Are Training to Become the Next Generation of Conservation Leaders Through Sound, Science, and Wetlands",
+          "feedText": "(December 11, 2026) — About an hour north of Detroit, the St. Clair River empties into Lake St. Clair, forming one of the world’s largest freshwater deltas. At St. Clair Flats, vast stretches of...",
+          "probe": "youth program feature",
+          "newFilter": {
+            "keep": false,
+            "score": 5,
+            "reason": "Youth training program profile; no clear win yet."
+          },
+          "blake": false
+        },
+        {
+          "n": 10,
+          "h": "Young herders in Kyrgyzstan work to keep an old way of life alive",
+          "l": "A letter from the mountain pastures.",
+          "src": "The Christian Science Monitor",
+          "url": "https://www.csmonitor.com/World/Asia-South-Central/2026/1210/kyrgyzstan-young-pastoralist-herders-summit?icid=rss",
+          "oldFilter": "rejected",
+          "feedTitle": "Letter from Kyrgyzstan: How young herders are trying to keep pastoralism alive",
+          "feedText": "For one week, an international cohort with the Inter-Regional School for Young Pastoralists leaves their flocks to bring pastoralism into the future.",
+          "probe": "culture feature",
+          "newFilter": {
+            "keep": false,
+            "score": 5,
+            "reason": "Letter on young herders; feature, no clear win."
+          },
+          "blake": false
+        }
+      ]
+    },
+    {
+      "name": "Wellbeing",
+      "items": [
+        {
+          "n": 1,
+          "h": "Gut bacteria may hold a key to better sleep",
+          "l": "Researchers are studying the link as sleep problems grow more common with age.",
+          "src": "Medical Xpress",
+          "url": "https://medicalxpress.com/news/2026-12-gut-microbiome-key.html",
+          "oldFilter": "rejected",
+          "feedTitle": "Could the gut microbiome offer a key to better sleep?",
+          "feedText": "Sleep disruptions, which are incredibly common, can harm both physical and mental health. Research shows they grow even more common as people age. Poor sleep weakens the immune system, increases the risk of cardiovascular disease, and harms cognitive functions such as focus and decision-making. It also makes people more vulnerable to anxiety, depression and other mental health conditions.",
+          "probe": "'may', relatable",
+          "newFilter": {
+            "keep": false,
+            "score": 3,
+            "reason": "Speculative gut and sleep question; explainer."
+          },
+          "blake": false
+        },
+        {
+          "n": 2,
+          "h": "Study shows how fasting affects the brain",
+          "l": "A German team published new findings on what going without food does to the body.",
+          "src": "Medical Xpress",
+          "url": "https://medicalxpress.com/news/2026-12-fasting-affect-brain.html",
+          "oldFilter": "rejected",
+          "feedTitle": "Study shows how fasting can affect the brain",
+          "feedText": "It is a fixed event in the Christian calendar: the 46-day period of Lent. However, many people also choose to abstain from food temporarily for health reasons. Now, a research team led by the University of Münster has gained new insights into how fasting can affect the body. The study, published in the journal JAMA Psychiatry, shows how fat metabolism—and, as a consequence, signal transmission in the human brain—changes.",
+          "probe": "vague finding",
+          "newFilter": {
+            "keep": false,
+            "score": 4,
+            "reason": "Fasting and brain fat metabolism study; technical."
+          },
+          "blake": false
+        },
+        {
+          "n": 3,
+          "h": "4,000 children across India say what play means to them",
+          "l": "Their words became a national 'play manifesto'. 'No one tells us what to do in play,' says one six-year-old.",
+          "src": "The Better India",
+          "url": "https://thebetterindia.com/parenting/free-play-for-children-importance-india-12895987",
+          "oldFilter": "rejected",
+          "feedTitle": "Are We Giving Our Children Enough Time to Play? Here’s What 4000+ Kids Across India Told Us",
+          "feedText": "“I like that no one tells us what to do in play,” says six-year-old Arpita. Thirteen-year-old Anshu has something equally telling to share: “If I am told to play for 24 hours, I can do that, just needs to be said.” Both children contributed to Voices of Play: A National Play Manifesto, a collection of children's experiences, ideas and wishes about something many of us remember fondly from our own childhood — playing simply because we enjoyed it. A stone became a wicket. Two slippers became goalposts. We invented our own games, argued over rules, made up after disagreements and often returned...",
+          "probe": "sweet survey",
+          "newFilter": {
+            "keep": false,
+            "score": 4,
+            "reason": "Survey of kids on play; report, not a win."
+          },
+          "blake": false
+        },
+        {
+          "n": 4,
+          "h": "Scientists see what happens in the brain when your mind goes blank",
+          "l": "Brief sleep-like waves can pause conscious thought even while you are wide awake.",
+          "src": "Neuroscience News",
+          "url": "https://neurosciencenews.com/mind-blanking-consciousness-neuroscience-32469/",
+          "oldFilter": "unjudged",
+          "feedTitle": "What Happens in the Brain When Your Mind Goes Completely Blank",
+          "feedText": "Ever suddenly realized you were thinking of nothing at all? Combining simultaneous fMRI and EEG recordings, researchers discovered that \"mind-blanking\" is not a single brain state, even while fully awake, brief sleep-like slow waves and widespread network hyperconnectivity can momentarily pause conscious thought.",
+          "probe": "curiosity about yourself",
+          "newFilter": {
+            "keep": false,
+            "score": 4,
+            "reason": "Brain activity during blank moments; plain curiosity."
+          },
+          "blake": false
+        },
+        {
+          "n": 5,
+          "h": "Your favorite movies say a lot about your personality",
+          "l": "Film tastes map onto the 'Big 5' personality traits, researchers found.",
+          "src": "New Scientist",
+          "url": "https://www.newscientist.com/article/2604028-your-favourite-movies-give-away-a-lot-about-your-personality/",
+          "oldFilter": "rejected",
+          "feedTitle": "Your favourite movies give away a lot about your personality",
+          "feedText": "Researchers have found that film preferences map onto a popular model of psychology that distils the “Big 5” personality traits. Columnist David Robson explores how what we watch can reveal who we are",
+          "probe": "fun psychology",
+          "newFilter": {
+            "keep": false,
+            "score": 5,
+            "reason": "Movie tastes linked to personality; interesting but minor."
+          },
+          "blake": false
+        },
+        {
+          "n": 6,
+          "h": "Great ideas come from trial and error, not light-bulb moments",
+          "l": "A study of inventors using 3D printers shows why setbacks lead to breakthroughs.",
+          "src": "Phys.org",
+          "url": "https://phys.org/news/2026-12-bulb-moment-great-ideas-built.html",
+          "oldFilter": "rejected",
+          "feedTitle": "Forget the light bulb moment: Study shows why great ideas are built through trial and error",
+          "feedText": "New research published in Organization Studies has revealed how 3D printers and other technologies are transforming entrepreneurship, helping people turn ambitious ideas into reality while showing why setbacks can lead to breakthroughs.",
+          "probe": "encouraging finding",
+          "newFilter": {
+            "keep": false,
+            "score": 4,
+            "reason": "Study on trial and error in entrepreneurship; no wow."
+          },
+          "blake": false
+        },
+        {
+          "n": 7,
+          "h": "Why you can stop worrying about AI taking all the jobs",
+          "l": "A new book argues AI can scale analysis but cannot decide what really matters.",
+          "src": "Harvard Gazette",
+          "url": "https://news.harvard.edu/gazette/story/2026/12/time-to-stop-worrying-about-ai-taking-all-the-jobs/",
+          "oldFilter": "rejected",
+          "feedTitle": "Time to stop worrying about AI taking all the jobs",
+          "feedText": "New book argues it can scale intelligence and analysis but can’t decide what really matters, says key learning how to make decisions",
+          "probe": "reassurance, opinion",
+          "newFilter": {
+            "keep": false,
+            "score": 3,
+            "reason": "Opinion on AI and jobs from a new book."
+          },
+          "blake": false
+        },
+        {
+          "n": 8,
+          "h": "Writing things down really does free up your brain",
+          "l": "Storing memories in notes and devices can clear them from your head, which may help with to-do lists.",
+          "src": "Medical Xpress",
+          "url": "https://medicalxpress.com/news/2026-12-offloading-memories-technology-delete-brain.html",
+          "oldFilter": "unjudged",
+          "feedTitle": "Offloading memories into technology can delete them from your brain: Why this might help with your to‑do list",
+          "feedText": "Where are your memories stored? Many philosophers and scientists argue that the answer is not just \"in your brain\" but also in the world around you: in photographs, written notes, digital devices and wearable tech.",
+          "probe": "useful everyday finding",
+          "newFilter": {
+            "keep": false,
+            "score": 4,
+            "reason": "Tip-style explainer on offloading memories to devices."
+          },
+          "blake": false
+        },
+        {
+          "n": 9,
+          "h": "Your brain has a filter that decides which memories to keep",
+          "l": "Scientists found the amygdala chooses what to preserve, a possible target for memory disorders.",
+          "src": "ScienceDaily",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261202080920.htm",
+          "oldFilter": "rejected",
+          "feedTitle": "Your brain has a hidden filter that helps decide which memories to keep",
+          "feedText": "Scientists have discovered that the amygdala acts as a powerful memory filter, helping the brain decide which experiences to preserve and which to forget. The breakthrough challenges long-standing assumptions about how memories form and reveals a potential new target for treating memory disorders.",
+          "probe": "brain finding",
+          "newFilter": {
+            "keep": true,
+            "score": 6,
+            "reason": "A brain region filters which memories we keep."
+          },
+          "blake": false
+        },
+        {
+          "n": 10,
+          "h": "A little-known green fruit lowered blood pressure in a six-month trial",
+          "l": "People who ate feijoa powder saw bigger drops, though not in weight or blood sugar.",
+          "src": "ScienceDaily",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261201200729.htm",
+          "oldFilter": "kept",
+          "feedTitle": "This little-known green fruit could help lower blood pressure",
+          "feedText": "A six-month clinical trial has revealed an unexpected potential health benefit of feijoa, a fruit packed with biologically active compounds. Although researchers found no meaningful improvements in weight loss or blood sugar control, participants consuming feijoa powder experienced greater reductions in systolic blood pressure.",
+          "probe": "food finding, trial",
+          "newFilter": {
+            "keep": true,
+            "score": 6,
+            "reason": "Feijoa fruit powder lowers blood pressure in trial."
+          },
+          "blake": false
+        }
+      ]
+    },
+    {
+      "name": "Kindness",
+      "items": [
+        {
+          "n": 1,
+          "h": "Neighbors spend $20,000 to pave a road so a mom in a wheelchair can reach the bus stop",
+          "l": "The Texas mother simply wanted to meet her children after school.",
+          "src": "Good News Network",
+          "url": "https://www.goodnewsnetwork.org/neighbors-pave-road-wheelchair-mom/",
+          "oldFilter": "kept",
+          "feedTitle": "Neighbors Spend $20,000 to Pave Road so Mom Wheelchair Can Finally Reach School Bus Stop",
+          "feedText": "When potholes and cracks made a local road impassable for a Texas woman, neighbors paid $20,000 out of their own pockets to turn a dream most parents take for granted into a reality. Danielle Tyler, who uses a power wheel chair, simply wanted to meet her children at the school bus stop, but road conditions...",
+          "probe": "neighbors rally",
+          "newFilter": {
+            "keep": true,
+            "score": 8,
+            "reason": "Neighbors pay $20,000 to pave road for wheelchair mom."
+          },
+          "blake": false
+        },
+        {
+          "n": 2,
+          "h": "After a hungry child called 911, police officers bought her family groceries",
+          "l": "Oklahoma City officers pooled their own money.",
+          "src": "Good News Network",
+          "url": "https://www.goodnewsnetwork.org/244522-2/",
+          "oldFilter": "unjudged",
+          "feedTitle": "After Child Called 911 Saying She Was Hungry, Police Officers Pool Money for Groceries",
+          "feedText": "Oklahoma City police officers went grocery shopping for a family in need after a child called 911 saying she was hungry. “She knew that you’re supposed to call 911 when you need help, so that’s exactly what she did,” Fox 25 reported those involved as having said. It was last week when the call came...",
+          "probe": "kind act, sad start",
+          "newFilter": {
+            "keep": true,
+            "score": 6,
+            "reason": "Police pool money to feed a hungry child's family."
+          },
+          "blake": false
+        },
+        {
+          "n": 3,
+          "h": "Ferry crew sails past midnight to get a sick baby to care",
+          "l": "Bad weather had grounded every plane, boat, and helicopter off Washington's San Juan Islands.",
+          "src": "Good News Network",
+          "url": "https://www.goodnewsnetwork.org/ferryboat-crew-plays-hero-to-infant-with-medical-emergency-braving-weather-when-others-wouldnt/",
+          "oldFilter": "unjudged",
+          "feedTitle": "Ferryboat Crew Plays Hero to Infant with Medical Emergency, Braving Weather When Others Wouldn’t",
+          "feedText": "When bad weather had grounded all planes, boats, and helicopters off Washington State’s San Juan Islands, it was a generous ferry boat crew who volunteered to be heroes to an infant with a medical emergency. Turning around and altering their schedule—keeping them on the water past midnight—the ferry got Anu Katherine George’s son to Seattle...",
+          "probe": "hero rescue, medical",
+          "newFilter": {
+            "keep": true,
+            "score": 7,
+            "reason": "Ferry crew defies storm to rescue sick infant."
+          },
+          "blake": false
+        },
+        {
+          "n": 4,
+          "h": "Michael Jordan gives $20 million to help former NBA players",
+          "l": "The fund helps retired players start new careers and get through medical or money trouble.",
+          "src": "Good News Network",
+          "url": "https://www.goodnewsnetwork.org/michael-jordan-20-million-nba-players-legacy-fund/",
+          "oldFilter": "kept",
+          "feedTitle": "Michael Jordan Gives $20 Million to Change the Game for Former NBA Players",
+          "feedText": "Michael Jordan has donated $20 million to the NBA Players Legacy Fund to help former players transition to new careers and get support if they face medical or financial difficulties. The fund has existed for more than 40 years and is jointly supported by the NBA and the players’ association. It has already helped roughly...",
+          "probe": "celebrity donation",
+          "newFilter": {
+            "keep": false,
+            "score": 4,
+            "reason": "Celebrity donation and funding pledge."
+          },
+          "blake": false
+        },
+        {
+          "n": 5,
+          "h": "Jelly Roll gives $500,000 to St. Jude in honor of a teen patient",
+          "l": "The country star dedicated it to a 17-year-old being treated for bone cancer.",
+          "src": "Good News Network",
+          "url": "https://www.goodnewsnetwork.org/jelly-roll-st-jude-donation/",
+          "oldFilter": "unjudged",
+          "feedTitle": "Jelly Roll Gives $500,000 to St. Jude in the Name of the Teen Patient Who Inspired Him",
+          "feedText": "Jelly Roll has donated half a million dollars to St. Jude Children’s Research Hospital and dedicated the gift to Faith, a 17-year-old who has spent nine months there being treated for Ewing sarcoma, a rare bone cancer.⁠ The country star met Faith in 2025 at the Country Radio Seminar in Nashville, where she spoke about...",
+          "probe": "celebrity donation, illness",
+          "newFilter": {
+            "keep": false,
+            "score": 4,
+            "reason": "Celebrity donation to a cancer hospital; starts in illness."
+          },
+          "blake": false
+        },
+        {
+          "n": 6,
+          "h": "She found homes for more than 2,000 stray cats, and is CNN's Hero of the Year",
+          "l": "A San Bernardino resident started the rescue after seeing how many feral cats lived nearby.",
+          "src": "Good News Network",
+          "url": "https://www.goodnewsnetwork.org/shes-helped-rehab-and-adopt-out-more-than-2000-stray-cats-now-shes-cnns-hero-of-the-year/",
+          "oldFilter": "kept",
+          "feedTitle": "She’s Helped Rehab and Adopt Out More Than 2,000 Stray Cats. Now She’s CNN’s Hero of the Year",
+          "feedText": "Shocked by the number of feral cats in her new neighborhood, one San Bernardino resident started a nonprofit that has since put 2,000 of them in homes. Jaina Spagis and Cats of San Bernardino have helped, rehabbed, and found homes for more than 2,000 cats. On Saturday, Spagis was named the 2026 CNN Hero of...",
+          "probe": "award, but real action at scale",
+          "newFilter": {
+            "keep": false,
+            "score": 5,
+            "reason": "Cat rescuer with 2,000 homes, but framed as an award."
+          },
+          "blake": false
+        },
+        {
+          "n": 7,
+          "h": "Teen raises $110,000 to honor Pearl Harbor and builds a 3D experience online",
+          "l": "He set out at age ten to raise $100,000.",
+          "src": "Nice News",
+          "url": "https://nicenews.com/humanity/harrison-johnson-pearl-harbor-virtual-reality-experience/",
+          "oldFilter": "unjudged",
+          "feedTitle": "Teen Raised $110K to Honor Pearl Harbor’s Legacy — And Used It to Create a 3D Experience You Can Access Online",
+          "feedText": "When Nice News first spoke to Harrison Johnson back in 2023, he was on an important mission. Ten years old at the time, he had set out to raise $100,000 to honor the heroes and history connected to the Dec. 7, 1941, attack on Pearl Harbor. We’re ecstatic to share that not only did Harrison...",
+          "probe": "young person project",
+          "newFilter": {
+            "keep": true,
+            "score": 7,
+            "reason": "Teen raises $110K to honor Pearl Harbor online."
+          },
+          "blake": false
+        },
+        {
+          "n": 8,
+          "h": "Woman and her team rebuild a crumbling preschool from 3,000 kg of factory waste",
+          "l": "Parents in a Gujarat village had been afraid to send their children to the old building.",
+          "src": "The Better India",
+          "url": "https://thebetterindia.com/sustainability/gujarat-anganwadi-greenbanana-industrial-waste-sustainable-construction-12874029",
+          "oldFilter": "unjudged",
+          "feedTitle": "This Gujarat Woman & Her Team Used 3000 Kg of Factory Waste to Turn a Crumbling Anganwadi Into a Happy Classroom",
+          "feedText": "“The earlier building was very old, the slide was broken, and there was seepage on the walls. Many times, we would hesitate to send our children there. We would worry about whether the building was even safe for them, and preferred to take them along with us to the farms instead,” says Anjali ben, a parent from Vansda in Gujarat’s Navsari district. For families who spend much of their day working in the fields, an Anganwadi offers young children a place to learn and play while their parents are away. But in Vansda, the deteriorating building had become another source of worry. Water leaked...",
+          "probe": "making something for others",
+          "newFilter": {
+            "keep": true,
+            "score": 7,
+            "reason": "Factory waste turns crumbling kids' school into a happy classroom."
+          },
+          "blake": false
+        },
+        {
+          "n": 9,
+          "h": "Teacher lets kindergarteners choose their own name for a day",
+          "l": "Among the picks: 'Marshmallow'.",
+          "src": "Upworthy",
+          "url": "https://www.upworthy.com/teacher-lets-kindergarteners-choose-their-unhinged-names-for-a-day-ex1/",
+          "oldFilter": "rejected",
+          "feedTitle": "Teacher lets kindergarteners choose their name for a day. Their choices are delightfully unhinged.",
+          "feedText": "\"Marshmallow\" and \"Ochy\" will remember this day for a long time.",
+          "probe": "cute, no impact",
+          "newFilter": {
+            "keep": true,
+            "score": 6,
+            "reason": "Kindergartners pick delightfully odd names for a day."
+          },
+          "blake": false
+        },
+        {
+          "n": 10,
+          "h": "Matt Damon joins a UN push to bring water to remote villages",
+          "l": "He told a UN conference about a Zambian schoolgirl who could only attend class because of a nearby well.",
+          "src": "UN News",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168964",
+          "oldFilter": "rejected",
+          "feedTitle": "‘I saw myself in this kid’: Matt Damon joins UN push to finance water from the bottom up",
+          "feedText": "When Hollywood star Matt Damon met a schoolgirl in rural Zambia who dreamed of becoming a nurse, he had a flashback to being 14. On Wednesday he told the UN Water Conference in Abu Dhabi that without a well near her remote home, she would never have been in class.",
+          "probe": "celebrity in a real cause",
+          "newFilter": {
+            "keep": false,
+            "score": 5,
+            "reason": "Celebrity joins UN campaign to finance water."
+          },
+          "blake": false
+        }
+      ]
+    },
+    {
+      "name": "Animals",
+      "items": [
+        {
+          "n": 1,
+          "h": "Nine bison pulled from a swamp in a rescue mission in Poland",
+          "l": "Rescuers freed the trapped herd of Europe's heaviest land animal from a bog.",
+          "src": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/08/herd-nine-european-bison-freed-swamp-rescue-mission-poland",
+          "oldFilter": "unjudged",
+          "feedTitle": "Herd of bison freed from swampy prison after heroic rescue mission in Poland",
+          "feedText": "Rescuers pull nine European bison, continent’s heaviest land animal, from bog that had snared them A white-haired conservationist wearing delicate glasses reaches toward a massive European bison, looking the mud-caked animal in the eye as he struggles to free it from a swamp where it is trapped alongside its herd. The dramatic photo of Jacek Więckowski, a member of the West Pomeranian Nature Society (ZTP) conservation group, which saved the herd of nine bison on Monday, went viral overnight in Poland. Continue reading...",
+          "probe": "herd rescue (he passed on single rescues)",
+          "newFilter": {
+            "keep": false,
+            "score": 4,
+            "reason": "Trapped bison rescued from a bog; starts in suffering."
+          },
+          "blake": false
+        },
+        {
+          "n": 2,
+          "h": "Only 50 of these songbirds were left in the wild. A zoo just hatched a new chick",
+          "l": "Chester Zoo's breeding program is helping the critically endangered species.",
+          "src": "Good Good Good",
+          "url": "https://www.goodgoodgood.co/articles/endangered-species-bali-myna",
+          "oldFilter": "rejected",
+          "feedTitle": "A decade ago, just 50 of these critically endangered birds remained in the wild. One zoo’s new hatchling signals hope",
+          "feedText": "Although Chester Zoo is over 7,000 miles away from the songbird’s native habitat, the breeding program has proved invaluable to the future of the species.",
+          "probe": "one hatchling, hopeful",
+          "newFilter": {
+            "keep": true,
+            "score": 6,
+            "reason": "Rare songbird hatches at zoo; species recovering from 50 left."
+          },
+          "blake": false
+        },
+        {
+          "n": 3,
+          "h": "Humpback whales off Brazil have grown from 3,400 to about 30,000 in 24 years",
+          "l": "Researchers used photos and AI to document the comeback near Rio de Janeiro.",
+          "src": "Good Good Good",
+          "url": "https://www.goodgoodgood.co/articles/ai-photography-humpback-whales-rio-brazil",
+          "oldFilter": "kept",
+          "feedTitle": "Digital photography and AI help researchers document humpback whales’ comeback in Rio",
+          "feedText": "In 24 years, the population of humpback whales along the Brazilian coast soared from around 3,400 to around 30,000, with researchers identifying a key migration corridor passing by the city of Rio de Janeiro.",
+          "probe": "big comeback number",
+          "newFilter": {
+            "keep": true,
+            "score": 9,
+            "reason": "Humpback whales up from 3,400 to 30,000 near Rio."
+          },
+          "blake": true
+        },
+        {
+          "n": 4,
+          "h": "Vaccine shows promise against a 'silent killer' of dogs",
+          "l": "Chagas disease affects more than 10% of dogs in parts of the southern US.",
+          "src": "Phys.org",
+          "url": "https://phys.org/news/2026-12-vaccine-dogs-silent-killer.html",
+          "oldFilter": "unjudged",
+          "feedTitle": "Vaccine shows promise in helping dogs fight 'silent killer'",
+          "feedText": "Most dog owners have never heard of it. Veterinarians have no reliable way of diagnosing it. Yet Chagas disease affects more than 10% of dogs in parts of the southern U.S., silently causing damage that can lead to heart failure or sudden death.",
+          "probe": "pets, early",
+          "newFilter": {
+            "keep": true,
+            "score": 6,
+            "reason": "Early vaccine shows promise against a deadly dog disease."
+          },
+          "blake": false
+        },
+        {
+          "n": 5,
+          "h": "Humpback whales use their huge fins as radiators",
+          "l": "Their flippers and tails shed heat as they migrate from Alaska to Hawaii.",
+          "src": "New Scientist",
+          "url": "https://www.newscientist.com/article/2603452-humpback-whales-use-their-huge-fins-as-radiators-to-avoid-overheating/",
+          "oldFilter": "rejected",
+          "feedTitle": "Humpback whales use their huge fins as radiators to avoid overheating",
+          "feedText": "Humpbacks weather big swings in temperature as they migrate from Alaska to Hawaii, but their massive flukes and flippers could help shed huge amounts of heat",
+          "probe": "animal curiosity",
+          "newFilter": {
+            "keep": true,
+            "score": 7,
+            "reason": "Humpback whales use fins as radiators to cool down."
+          },
+          "blake": false
+        },
+        {
+          "n": 6,
+          "h": "Spotted hyenas aren't scary: they are smart and deeply social",
+          "l": "An ecologist who followed one clan for two years sets the record straight.",
+          "src": "Phys.org",
+          "url": "https://phys.org/news/2026-12-hyenas-scary-theyre-intelligent-complex.html",
+          "oldFilter": "rejected",
+          "feedTitle": "Spotted hyenas aren't scary. They're intelligent and have complex social bonds",
+          "feedText": "Few African animals have a worse reputation than the spotted hyena, which is usually portrayed as a cowardly scavenger rather than a skilled hunter. Joh Henschel is an ecologist who spent over two years following a single clan (a large group that shares and defends a territory) in South Africa's Kruger National Park for his doctoral research.",
+          "probe": "animal explainer",
+          "newFilter": {
+            "keep": true,
+            "score": 6,
+            "reason": "Spotted hyenas are smart, with complex social bonds."
+          },
+          "blake": false
+        },
+        {
+          "n": 7,
+          "h": "Paper wasps recognize each other's faces, much as people do",
+          "l": "They seem to have special brain cells tuned to faces.",
+          "src": "Smithsonian Magazine",
+          "url": "https://www.smithsonianmag.com/smart-news/these-paper-wasps-recognize-one-anothers-faces-in-a-way-thats-surprisingly-similar-to-how-humans-do-it-study-suggests-180990001/",
+          "oldFilter": "rejected",
+          "feedTitle": "These Paper Wasps Recognize One Another's Faces in a Way That's Surprisingly Similar to How Humans Do It, Study Suggests",
+          "feedText": "Females of the species Polistes fuscatus can visually distinguish individuals to help maintain social order in their nests. They seem to have specialized nerve cells in their brains that are fine-tuned to faces—just like in primates",
+          "probe": "animal curiosity",
+          "newFilter": {
+            "keep": true,
+            "score": 6,
+            "reason": "Paper wasps recognize faces much like humans do."
+          },
+          "blake": true
+        },
+        {
+          "n": 8,
+          "h": "White-tailed deer glow under ultraviolet light",
+          "l": "Rudolph is not the only one, a University of Georgia study found.",
+          "src": "Phys.org",
+          "url": "https://phys.org/news/2026-12-rudolph-isnt-deer-white-tailed.html",
+          "oldFilter": "rejected",
+          "feedTitle": "Rudolph isn't the only deer that glows: White-tailed deer glow under UV light",
+          "feedText": "Everyone is familiar with a particular reindeer that boasts a glowing nose. Outside of the storybooks, however, real-life deer share a similar radiance. A new study from the University of Georgia's Warnell School of Forestry and Natural Resources found that white-tailed deer glow under ultraviolet light, generating photoluminescence on certain parts of their bodies.",
+          "probe": "fun fact, seasonal",
+          "newFilter": {
+            "keep": true,
+            "score": 7,
+            "reason": "White-tailed deer glow under UV light, like Rudolph."
+          },
+          "blake": false
+        },
+        {
+          "n": 9,
+          "h": "A long-lived wolf nicknamed Guy Fieri is changing what we know about animal elders",
+          "l": "Most wolves die young. This white-tufted male did not.",
+          "src": "The Guardian",
+          "url": "https://www.theguardian.com/environment/2026/dec/07/guy-fieri-wolf-north-america-ageing-research",
+          "oldFilter": "unjudged",
+          "feedTitle": "How Guy Fieri the wolf could revolutionize our understanding of animal elders",
+          "feedText": "Most wolves’ lives are short. But one long-lived male, with white tufts of fur on his head, points to intriguing new possibilities The life of a wolf in North America is nasty, brutish and short. If they’re not shot, trapped or poisoned by humans, they are often killed by another wolf. If they survive that, starvation looms. Few wolves living outside the protection of a national park or forest survive to three years of age. And so Guy Fieri, a rickety sea wolf living on the fringes of a coastal Canadian village, turned heads. Not just because the white tufts of fur on his head shimmered in...",
+          "probe": "charming individual animal",
+          "newFilter": {
+            "keep": false,
+            "score": 4,
+            "reason": "Long-lived wolf story; opens with wolves killed by humans."
+          },
+          "blake": false
+        },
+        {
+          "n": 10,
+          "h": "Dogs come in five personality types, an AI study finds",
+          "l": "Behavior, not breed or age, is what sets them apart.",
+          "src": "Phys.org",
+          "url": "https://phys.org/news/2026-12-ai-analysis-behavior-distinguishes-dog.html",
+          "oldFilter": "unjudged",
+          "feedTitle": "Beyond breed: AI analysis finds behavior best distinguishes five dog personality types",
+          "feedText": "Dogs have characters their owners know well. Now, an AI study led by the University of East London (UEL) has found further evidence for five previously identified canine personality types, showing that behavior remains their defining feature even when breed, age and other background characteristics are taken into account.",
+          "probe": "pets, fun finding",
+          "newFilter": {
+            "keep": true,
+            "score": 6,
+            "reason": "AI finds dogs have five clear personality types."
+          },
+          "blake": false
+        }
+      ]
+    },
+    {
+      "name": "Learning & Culture",
+      "items": [
+        {
+          "n": 1,
+          "h": "Buried loaves reveal an ancient bread tradition in the Amazon",
+          "l": "Once mistaken for fungi, they show Indigenous peoples of the Americas have long made bread too.",
+          "src": "Phys.org",
+          "url": "https://phys.org/news/2026-12-mistaken-fungi-loaves-reveal-indigenous.html",
+          "oldFilter": "unjudged",
+          "feedTitle": "Once mistaken for fungi, buried loaves reveal Indigenous breadmaking in the Amazon rainforest",
+          "feedText": "Bread is a major staple of diets around the world today. The origins of this technology tend to be associated with the emergence of grains like wheat, barley and rye in the Levant and their expansion across Europe. However, a new study by an international team shows that the Indigenous peoples of the Americas also have a long tradition of bread production.",
+          "probe": "archaeology curiosity",
+          "newFilter": {
+            "keep": true,
+            "score": 7,
+            "reason": "Buried loaves show Amazon peoples baked bread long ago."
+          },
+          "blake": true
+        },
+        {
+          "n": 2,
+          "h": "Human ancestors butchered an elephant 2.6 million years ago",
+          "l": "Researchers in Ethiopia found cut-marked bones surrounded by hundreds of stone tools.",
+          "src": "Smithsonian Magazine",
+          "url": "https://www.smithsonianmag.com/smart-news/researchers-in-ethiopia-unearthed-the-earliest-evidence-of-human-ancestors-butchering-an-elephant-2-millions-years-ago-180990020/",
+          "oldFilter": "rejected",
+          "feedTitle": "Researchers in Ethiopia Unearthed the Earliest Evidence of Human Ancestors Butchering an Elephant, 2.6 Million Years Ago",
+          "feedText": "Scientists found fossilized bones with cut marks, surrounded by hundreds of stone tools, as well as evidence that hominins may have competed with prehistoric crocodiles and hyenas for the bounty",
+          "probe": "deep-time discovery",
+          "newFilter": {
+            "keep": true,
+            "score": 8,
+            "reason": "Oldest evidence of ancestors butchering elephants, 2.6 million years ago."
+          },
+          "blake": false
+        },
+        {
+          "n": 3,
+          "h": "Life-size statue of a mysterious woman unearthed in a Roman-era city",
+          "l": "The well-preserved marble figure was found in ruins in Turkey once known for their sculptors.",
+          "src": "Good News Network",
+          "url": "https://www.goodnewsnetwork.org/life-size-statue-of-mysterious-woman-unearthed-in-ruins-of-roman-empires-sculpture-capital/",
+          "oldFilter": "rejected",
+          "feedTitle": "Life-Size Statue of Mysterious Woman Unearthed in Ruins of Roman Empire’s Sculpture Capital",
+          "feedText": "A remarkably well-preserved marble statue of a noble woman has emerged from the ruins of an ancient Turkish city once called the “Sculptural Capital” of the Roman world. Carved from fine-grained white marble, the sculpture depicts a woman wearing a flowing tunic and cloak, historians believe it may be of a wealthy benefactress of the...",
+          "probe": "archaeology find, visual",
+          "newFilter": {
+            "keep": true,
+            "score": 7,
+            "reason": "Life-size Roman statue of a noblewoman unearthed in Turkey."
+          },
+          "blake": false
+        },
+        {
+          "n": 4,
+          "h": "Archaeologists use looters' old tunnels to reach untouched Maya royal tombs",
+          "l": "In Guatemala's jungle they found a 1,600-year-old tortilla griddle and a burial shaft.",
+          "src": "Smithsonian Magazine",
+          "url": "https://www.smithsonianmag.com/smart-news/decades-after-looters-ransakced-these-ancient-maya-sites-in-guatemala-archaeologists-are-using-the-same-tunnels-to-reach-untouched-royal-tombs-180989996/",
+          "oldFilter": "rejected",
+          "feedTitle": "Decades After Looters Ransacked These Ancient Maya Sites in Guatemala, Archaeologists Are Using the Same Tunnels to Reach Untouched Royal Tombs",
+          "feedText": "Deep in the jungle, archaeologists unearthed a 1,600-year-old tortilla griddle and the remains of roughly 100 people at the bottom of a burial shaft, offering fresh clues to how the powerful city-state of Teotihuacan interacted with the Maya world",
+          "probe": "archaeology adventure",
+          "newFilter": {
+            "keep": true,
+            "score": 7,
+            "reason": "Archaeologists reach untouched Maya royal tombs through old tunnels."
+          },
+          "blake": true
+        },
+        {
+          "n": 5,
+          "h": "Uzbekistan is opening up great books to young readers",
+          "l": "One student was frustrated he couldn't find the classics in Uzbek.",
+          "src": "Reasons to be Cheerful",
+          "url": "https://reasonstobecheerful.world/translating-books-into-uzbek/",
+          "oldFilter": "unjudged",
+          "feedTitle": "Uzbekistan Is Writing a New Chapter for Young Readers",
+          "feedText": "As a high school student in Uzbekistan, Komiljon Ibrokhimov was frustrated by his inability to access important books in his mother tongue. The 20-year-old aspiring economist wanted to read the great works of Adam Smith, Karl Marx and more. “I couldn’t find these books in Uzbek,” says Ibrokhimov, who lives...",
+          "probe": "reading access feature",
+          "newFilter": {
+            "keep": true,
+            "score": 6,
+            "reason": "Uzbek young readers gain books in their own language."
+          },
+          "blake": false
+        },
+        {
+          "n": 6,
+          "h": "Bangladesh gives free school lunch to 11 million children; 5,000 schools reopen in Syria",
+          "l": "A roundup of the day's good news in education.",
+          "src": "Squirrel News",
+          "url": "https://squirrel-news.net/news/free-lunch-for-bangladeshi-primary-students-4869-schools-reopen-in-syria-thailands-tigers-reclaim-lost-territory/",
+          "oldFilter": "unjudged",
+          "feedTitle": "Free lunch for Bangladeshi primary students, 4,869 schools reopen in Syria, Thailand’s tigers reclaim lost territory",
+          "feedText": "In today's edition: Bangladesh expands its free school meals programme to 11 million primary school-aged pupils, nearly 5,000 schools reopen across Syria's eastern provinces, and a conservation programme in Thailand is gradually seeing results. Source",
+          "probe": "big education numbers, digest",
+          "newFilter": {
+            "keep": true,
+            "score": 7,
+            "reason": "Free school meals reach 11 million Bangladeshi pupils."
+          },
+          "blake": true
+        },
+        {
+          "n": 7,
+          "h": "Indiana grades its schools for the first time since 2018, and most earn an A or B",
+          "l": "The state released the report cards on Wednesday.",
+          "src": "Chalkbeat",
+          "url": "https://www.chalkbeat.org/indiana/2026/12/09/a-f-grades-return-for-schools/",
+          "oldFilter": "rejected",
+          "feedTitle": "Indiana has graded its schools for the first time since 2018. Most earned an A or B.",
+          "feedText": "Did you know search engines like Google are changing the way you see news? Keep Chalkbeat’s valuable education coverage at the top of your feeds by clicking here and checking the box next to our name. Data analysis by Thomas Wilburn Report cards are in. Indiana released letter grades for schools on Wednesday for the first time since 2018 under a new grading metric the State Board of Education approved in the spring. The vast majority of Indiana schools — 70% of the 2,300 traditional public, charter, and accredited private schools assessed — received an A or B. But around 8% of schools...",
+          "probe": "US education statistic",
+          "newFilter": {
+            "keep": false,
+            "score": 4,
+            "reason": "School report card grades released; statistics only."
+          },
+          "blake": false
+        },
+        {
+          "n": 8,
+          "h": "California starts its first paid residency for arts teachers",
+          "l": "A ballot measure created new demand for arts teachers, and training them is expensive.",
+          "src": "EdSource",
+          "url": "https://edsource.org/2026/sacramento-state-arts-residency/771793",
+          "oldFilter": "rejected",
+          "feedTitle": "California’s first paid arts teacher residency aims to build more ‘viable’ credential pathway",
+          "feedText": "Prop. 28 created new demand for arts teachers — with little change to California’s expensive credentialing process. One program is trying to change that.",
+          "probe": "training scheme (process)",
+          "newFilter": {
+            "keep": false,
+            "score": 4,
+            "reason": "Teacher residency program aims to ease credentials."
+          },
+          "blake": true
+        },
+        {
+          "n": 9,
+          "h": "In medieval times, old manuscripts were turned into clothes",
+          "l": "Open Culture on the strange history of 'wearable books'.",
+          "src": "Open Culture",
+          "url": "https://www.openculture.com/2026/12/wearable-books-in-medieval-times.html",
+          "oldFilter": "rejected",
+          "feedTitle": "Wearable Books: In Medieval Times, They Took Old Manuscripts & Turned Them into Clothes",
+          "feedText": "I like old newspaper, smoothing it out to read about what was happening on the day an older relative packed away the good crystal or some other fragile tchotchke. Traveling in India, I dug how the snacks I purchased to eat on the train came wrapped in old book pages. When my traveling companion realized...",
+          "probe": "history curiosity",
+          "newFilter": {
+            "keep": false,
+            "score": 5,
+            "reason": "History curiosity on medieval book clothing; no clear win."
+          },
+          "blake": false
+        },
+        {
+          "n": 10,
+          "h": "A rare bronze of Rodin's 'The Thinker' turns up in a Swiss apartment",
+          "l": "One family owned it for nearly a century. It has never been offered at auction.",
+          "src": "Smithsonian Magazine",
+          "url": "https://www.smithsonianmag.com/smart-news/extraordinary-objects-including-a-rare-bronze-of-rodin-the-thinker-emerged-from-a-swiss-apartment-they-could-bring-in-millions-at-auction-180990004/",
+          "oldFilter": "rejected",
+          "feedTitle": "'Extraordinary Objects,' Including a Rare Bronze of Rodin's 'The Thinker' Emerged From a Swiss Apartment. They Could Bring in Millions at Auction",
+          "feedText": "\"The Thinker,\" which depicts a pensive nude man sitting on a rock, has been owned by the same family for nearly a century and has never been offered at auction. It was originally conceived by the French sculptor as part of a larger work, \"The Gates of Hell\"",
+          "probe": "art find, auction",
+          "newFilter": {
+            "keep": false,
+            "score": 3,
+            "reason": "Art auction sale of a Rodin bronze."
+          },
+          "blake": true
+        }
+      ]
+    }
+  ],
+  "picked": "2026-12-11"
+}
