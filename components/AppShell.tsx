@@ -12,6 +12,13 @@ import {
   type ReactNode,
 } from "react";
 import { toast } from "sonner";
+import {
+  askToPlayRecap,
+  markRecapTold,
+  recapUntold,
+  recapWaiting,
+  useRecapWaiting,
+} from "@/lib/recap";
 import { settleStreak, useCelebratedDay, useStreak } from "@/lib/streak";
 import { SavedTab } from "./SavedTab";
 import { FlameIcon } from "./Streak";
@@ -73,6 +80,24 @@ export function AppShell({ children }: { children: ReactNode }) {
     });
   }, [setTab]);
 
+  // A new week: last week's recap is ready on the Streak tab. Said once.
+  useEffect(() => {
+    const week = recapWaiting();
+    if (!week || !recapUntold(week)) return;
+    markRecapTold(week);
+    toast("Your week in good news is ready", {
+      id: "recap",
+      duration: 8000,
+      action: {
+        label: "Watch",
+        onClick: () => {
+          askToPlayRecap();
+          setTab("streak");
+        },
+      },
+    });
+  }, [setTab]);
+
   const value = useMemo<Tabs>(
     () => ({
       tab,
@@ -120,6 +145,8 @@ function TabBar({ tab, onChoose }: { tab: Tab; onChoose: (tab: Tab) => void }) {
   const lit = Boolean(streak?.doneToday);
   // Earned today but not looked at yet: the flame pops and a dot waits on the tab.
   const fresh = lit && celebratedDay !== null && celebratedDay !== streak?.today;
+  // Last week's recap is waiting on the Streak tab: the dot shows for that too.
+  const recapWaits = useRecapWaiting();
 
   return (
     <nav className="tabbar" aria-label="Main">
@@ -157,7 +184,7 @@ function TabBar({ tab, onChoose }: { tab: Tab; onChoose: (tab: Tab) => void }) {
         <span className="tab-flame" aria-hidden="true">
           <FlameIcon lit={lit} />
           {streak && streak.current > 0 && <span className="tab-count">{streak.current}</span>}
-          {fresh && <span className="tab-dot" />}
+          {(fresh || recapWaits) && <span className="tab-dot" />}
         </span>
         <span aria-hidden="true">Streak</span>
       </button>

@@ -25,6 +25,35 @@ export async function shareLink(opts: { title: string; text?: string; path: stri
   await copyLink(opts.path);
 }
 
+/**
+ * Hand a picture to the phone's share sheet, with the site's address copied
+ * for pasting (a link sticker, say). Browsers that cannot share files save
+ * the picture instead.
+ */
+export async function sharePicture(file: File, text: string): Promise<void> {
+  const home = window.location.origin;
+  const canShare = typeof navigator.canShare === "function" && navigator.canShare({ files: [file] });
+  if (!canShare) {
+    const url = URL.createObjectURL(file);
+    const a = document.createElement("a");
+    a.href = url;
+    a.download = file.name;
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+    window.setTimeout(() => URL.revokeObjectURL(url), 10_000);
+    toast("Picture saved");
+    return;
+  }
+  void navigator.clipboard?.writeText(home).catch(() => undefined);
+  try {
+    await navigator.share({ files: [file], title: APP_NAME, text: `${text}\n${home}` });
+  } catch (err) {
+    if ((err as DOMException)?.name === "AbortError") return; // closed the sheet
+    toast("Could not share the picture");
+  }
+}
+
 /** Copy a page's full address and say so. */
 export async function copyLink(path: string): Promise<void> {
   const url = new URL(path, window.location.origin).toString();

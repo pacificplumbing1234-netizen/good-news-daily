@@ -3509,3 +3509,1236 @@ html[data-text] .drawer-note {
     transform: none;
   }
 }
+
+/* ============================================================ weekly recap */
+
+/* The card on the Streak tab. */
+.week-card {
+  position: relative;
+  margin-top: 0.75rem;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1rem 1rem 1rem 1.125rem;
+  border-radius: 1.25rem;
+  /* a thin sunrise-colored edge once watched; the whole card glows while new */
+  background:
+    linear-gradient(var(--color-ink-2), var(--color-ink-2)) padding-box,
+    linear-gradient(120deg, #ff8a3d, #ff6b8b 55%, #b9a2ff) border-box;
+  border: 1px solid transparent;
+  color: var(--color-paper);
+  text-align: left;
+  overflow: hidden;
+  transition: transform 160ms var(--ease-out);
+}
+
+button.week-card {
+  cursor: pointer;
+}
+
+button.week-card:active {
+  transform: scale(0.98);
+}
+
+.week-card[data-fresh] {
+  background: linear-gradient(120deg, #ffb14d 0%, #ff8a5c 38%, #ff7d9c 72%, #c3a6ff 115%);
+  color: var(--color-ink);
+}
+
+/* A slow glint across the new card, a couple of times a minute at most. */
+.week-card[data-fresh]::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(105deg, transparent 38%, rgb(255 255 255 / 0.42) 50%, transparent 62%);
+  transform: translateX(-100%);
+  animation: week-glint 3.6s var(--ease-in-out) 0.8s infinite;
+  pointer-events: none;
+}
+
+@keyframes week-glint {
+  0% {
+    transform: translateX(-100%);
+  }
+  45%,
+  100% {
+    transform: translateX(100%);
+  }
+}
+
+.week-card-text {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.week-card-text strong {
+  font-family: var(--font-serif);
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-size: 1.375rem;
+  line-height: 1.1;
+  letter-spacing: -0.012em;
+}
+
+.week-card-text > span:not(.week-new) {
+  font-size: 0.875rem;
+  line-height: 1.4;
+  color: var(--color-paper-dim);
+}
+
+.week-card[data-fresh] .week-card-text > span:not(.week-new) {
+  color: rgb(20 17 14 / 0.78);
+  font-weight: 550;
+}
+
+.week-new {
+  align-self: flex-start;
+  margin-bottom: 0.3rem;
+  padding: 0.15rem 0.5rem;
+  border-radius: 999px;
+  background: var(--color-ink);
+  color: var(--color-paper);
+  font-size: 0.6875rem;
+  font-weight: 750;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.week-play {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 3rem;
+  height: 3rem;
+  border-radius: 999px;
+  background: var(--color-paper);
+  color: var(--color-ink);
+}
+
+.week-card[data-fresh] .week-play {
+  background: var(--color-ink);
+  color: var(--color-paper);
+}
+
+.week-play svg {
+  width: 1.15rem;
+  height: 1.15rem;
+  margin-left: 0.12rem; /* a play triangle looks centered a touch right of center */
+  fill: currentColor;
+}
+
+/* Before a first finished week: the week in progress. */
+.week-card-soon {
+  flex-direction: column;
+  align-items: stretch;
+  gap: 0.875rem;
+  background: var(--color-ink-2);
+  border-color: var(--color-line);
+}
+
+.week-dots {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 0.35rem;
+}
+
+.week-dots > span {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.3rem;
+  font-size: 0.6875rem;
+  font-weight: 650;
+  color: var(--color-paper-faint);
+}
+
+.week-dots b {
+  display: grid;
+  place-items: center;
+  width: 100%;
+  max-width: 2.125rem;
+  aspect-ratio: 1;
+  border-radius: 999px;
+  border: 1.5px solid rgb(246 239 228 / 0.14);
+}
+
+.week-dots [data-read] b {
+  border: 0;
+  background: linear-gradient(160deg, #ffd25e, #ff7a2f);
+  color: var(--color-ink);
+}
+
+.week-dots [data-frozen] b {
+  border-color: var(--color-ice);
+  background: rgb(143 211 255 / 0.1);
+  color: var(--color-ice);
+}
+
+.week-dots [data-today]:not([data-read]) b {
+  border-color: var(--color-paper-dim);
+}
+
+.week-dots [data-today] {
+  color: var(--color-paper);
+}
+
+.week-dots svg {
+  width: 52%;
+  height: 52%;
+  fill: currentColor;
+}
+
+.week-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  font-size: 0.8125rem;
+  line-height: 1.35;
+  color: var(--color-paper-faint);
+}
+
+.week-foot .btn {
+  flex: none;
+  min-height: 2.5rem;
+  padding: 0 0.95rem 0 0.8rem;
+}
+
+.week-foot .btn svg {
+  width: 0.8rem;
+  height: 0.8rem;
+  fill: currentColor;
+}
+
+/* ------------------------------------------------------- the recap itself */
+
+.recap-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  background: #000;
+  transition: opacity 320ms ease;
+}
+
+.recap-backdrop[data-starting-style],
+.recap-backdrop[data-ending-style] {
+  opacity: 0;
+}
+
+.recap {
+  position: fixed;
+  inset: 0;
+  z-index: 61;
+  display: flex;
+  justify-content: center;
+  outline: 0;
+  color: var(--color-paper);
+  transition:
+    opacity 300ms ease,
+    transform 460ms var(--ease-drawer);
+}
+
+/* Grows out of the card that was tapped; leaves faster, downward. */
+.recap[data-starting-style] {
+  opacity: 0;
+  transform: scale(0.92);
+}
+
+.recap[data-ending-style] {
+  opacity: 0;
+  transform: translateY(2.5rem) scale(0.97);
+  transition-duration: 220ms;
+  pointer-events: none; /* never in the way of the page while it leaves */
+}
+
+.recap-stage {
+  position: relative;
+  width: 100%;
+  max-width: 30rem;
+  height: 100%;
+  overflow: hidden;
+  background: var(--color-ink);
+  touch-action: none; /* holds and pulls are ours */
+  -webkit-user-select: none;
+  user-select: none;
+  will-change: transform;
+}
+
+/* One thin bar per screen along the top, filling as its screen plays. */
+.recap-bars {
+  position: absolute;
+  z-index: 5;
+  top: calc(env(safe-area-inset-top, 0px) + 0.625rem);
+  left: 0.75rem;
+  right: 0.75rem;
+  display: flex;
+  gap: 0.25rem;
+  pointer-events: none;
+}
+
+.recap-bar {
+  flex: 1;
+  height: 0.1875rem;
+  border-radius: 999px;
+  background: rgb(255 255 255 / 0.28);
+  overflow: hidden;
+}
+
+.recap-bar i {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: #fff;
+  transform: scaleX(0);
+  transform-origin: left;
+}
+
+.recap-bar[data-state="done"] i {
+  transform: scaleX(1);
+}
+
+.recap-bar[data-state="now"] i {
+  animation: recap-bar linear both; /* its length is set per screen */
+}
+
+.recap-bar[data-state="now"][data-still] i {
+  animation: none;
+  transform: scaleX(1);
+}
+
+.recap-stage[data-paused] .recap-bar i {
+  animation-play-state: paused;
+}
+
+@keyframes recap-bar {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+
+.recap-head {
+  position: absolute;
+  z-index: 5;
+  top: calc(env(safe-area-inset-top, 0px) + 1.125rem);
+  left: 1.125rem;
+  right: 0.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  pointer-events: none;
+}
+
+.recap-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-family: var(--font-serif);
+  font-size: 1rem;
+  font-weight: 500;
+  color: rgb(246 239 228 / 0.92);
+}
+
+.recap-brand svg {
+  width: 1.1rem;
+  height: 1.1rem;
+  color: var(--color-energy);
+}
+
+.recap-close {
+  pointer-events: auto;
+}
+
+/* Left third goes back, the rest moves on. They sit under the screens, which let taps through. */
+.recap-zone {
+  position: absolute;
+  z-index: 1;
+  top: 0;
+  bottom: 0;
+  background: transparent;
+  border: 0;
+  cursor: pointer;
+}
+
+.recap-zone:disabled {
+  cursor: default;
+}
+
+.recap-prev {
+  left: 0;
+  width: 30%;
+}
+
+.recap-next {
+  right: 0;
+  width: 70%;
+}
+
+.recap-zone:focus-visible {
+  outline-offset: -6px;
+}
+
+.recap-slide {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: calc(env(safe-area-inset-top, 0px) + 4.75rem) 1.75rem calc(env(safe-area-inset-bottom, 0px) + 3rem);
+  overflow: hidden;
+  pointer-events: none;
+  opacity: 0;
+  visibility: hidden;
+  transition:
+    opacity 420ms ease,
+    visibility 0s linear 420ms;
+  background:
+    radial-gradient(95% 55% at 12% 0%, color-mix(in oklab, var(--accent) 40%, transparent), transparent 72%),
+    radial-gradient(85% 50% at 100% 100%, color-mix(in oklab, var(--accent) 24%, transparent), transparent 72%),
+    linear-gradient(
+      180deg,
+      color-mix(in oklab, var(--deep) 86%, #000),
+      color-mix(in oklab, var(--deep) 50%, var(--color-ink))
+    );
+}
+
+.recap-slide[data-active] {
+  opacity: 1;
+  visibility: visible;
+  transition:
+    opacity 420ms ease,
+    visibility 0s;
+}
+
+/* Two soft lights that drift, so a screen is never quite still. */
+.recap-orb {
+  position: absolute;
+  width: 85vmin;
+  max-width: 26rem;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: radial-gradient(circle, color-mix(in oklab, var(--accent) 30%, transparent), transparent 68%);
+}
+
+.recap-orb-a {
+  top: -16%;
+  left: -32%;
+}
+
+.recap-orb-b {
+  right: -36%;
+  bottom: -14%;
+}
+
+.recap-slide[data-active] .recap-orb-a {
+  animation: orb-a 11s ease-in-out infinite alternate;
+}
+
+.recap-slide[data-active] .recap-orb-b {
+  animation: orb-b 13s ease-in-out infinite alternate;
+}
+
+@keyframes orb-a {
+  to {
+    transform: translate(20%, 14%) scale(1.18);
+  }
+}
+
+@keyframes orb-b {
+  to {
+    transform: translate(-18%, -16%) scale(1.22);
+  }
+}
+
+.recap-content {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+/* Words arrive one after another: up a little, out of a slight blur. */
+.recap-slide .rise,
+.recap-slide .pop {
+  opacity: 0;
+}
+
+.recap-slide[data-active] .rise {
+  animation: recap-rise 700ms var(--ease-out) var(--d, 0ms) both;
+}
+
+.recap-slide[data-active] .pop {
+  transform-origin: 0 60%;
+  animation: recap-pop 820ms var(--ease-out) var(--d, 0ms) both;
+}
+
+@keyframes recap-rise {
+  from {
+    opacity: 0;
+    transform: translateY(1.5rem);
+    filter: blur(8px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+    filter: none;
+  }
+}
+
+@keyframes recap-pop {
+  from {
+    opacity: 0;
+    transform: scale(0.8);
+    filter: blur(10px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+    filter: none;
+  }
+}
+
+@keyframes recap-fade {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.rk {
+  font-size: 0.8125rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+.recap-title {
+  margin-top: 0.75rem;
+  font-family: var(--font-serif);
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-size: clamp(2.75rem, 13.5vw, 3.875rem);
+  line-height: 1;
+  letter-spacing: -0.028em;
+  text-wrap: balance;
+}
+
+.recap-num {
+  margin-top: 0.4rem;
+  font-family: var(--font-serif);
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-size: clamp(6.5rem, 38vw, 10.5rem);
+  line-height: 0.92;
+  letter-spacing: -0.045em;
+  font-variant-numeric: tabular-nums;
+}
+
+.recap-unit {
+  margin-top: 0.35rem;
+  font-family: var(--font-serif);
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-size: clamp(1.75rem, 8.2vw, 2.375rem);
+  line-height: 1.08;
+  letter-spacing: -0.018em;
+  color: var(--accent);
+}
+
+.recap-cap {
+  margin-top: 1.25rem;
+  max-width: 21rem;
+  font-size: 1.0625rem;
+  line-height: 1.45;
+  color: rgb(246 239 228 / 0.88);
+  text-wrap: pretty;
+}
+
+/* --- opening screen: the sun comes up */
+.recap-sun {
+  display: grid;
+  place-items: center;
+  width: 5.5rem;
+  height: 5.5rem;
+  margin-bottom: 1.75rem;
+  border-radius: 50%;
+  background: radial-gradient(circle at 50% 62%, #ffd25e, #ff7a2f);
+  color: var(--color-ink);
+  box-shadow:
+    0 0 0 0.75rem rgb(255 154 60 / 0.16),
+    0 0 5rem rgb(255 154 60 / 0.5);
+  opacity: 0;
+}
+
+.recap-sun svg {
+  width: 2.75rem;
+  height: 2.75rem;
+  stroke-width: 2;
+}
+
+.recap-slide[data-active] .recap-sun {
+  animation: sun-up 1100ms var(--ease-out) both;
+}
+
+@keyframes sun-up {
+  from {
+    opacity: 0;
+    transform: translateY(3.5rem) scale(0.8);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.recap-cue {
+  position: absolute;
+  top: calc(100% + 3rem);
+  left: 0;
+  font-size: 0.8125rem;
+  letter-spacing: 0.02em;
+  color: rgb(246 239 228 / 0.7);
+  opacity: 0;
+}
+
+.recap-slide[data-active] .recap-cue {
+  animation: cue-breathe 1.9s ease-in-out 1.6s infinite alternate;
+}
+
+@keyframes cue-breathe {
+  from {
+    opacity: 0.25;
+  }
+  to {
+    opacity: 0.9;
+  }
+}
+
+/* --- story count: the types they read drift up behind it */
+.recap-floaters {
+  position: fixed;
+  inset: 0;
+}
+
+.recap-floaters i {
+  position: absolute;
+  left: var(--x);
+  bottom: -3.5rem;
+  width: var(--s);
+  height: var(--s);
+  color: var(--c);
+  opacity: 0;
+}
+
+.recap-floaters svg {
+  width: 100%;
+  height: 100%;
+  stroke-width: 1.75;
+}
+
+.recap-slide[data-active] .recap-floaters i {
+  animation: floater var(--t) linear var(--wait) infinite;
+}
+
+@keyframes floater {
+  0% {
+    opacity: 0;
+    transform: translateY(0) rotate(-10deg);
+  }
+  12% {
+    opacity: 0.5;
+  }
+  78% {
+    opacity: 0.35;
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-112vh) rotate(16deg);
+  }
+}
+
+/* --- days: seven circles light up one by one */
+.recap-week {
+  margin-top: 1.25rem;
+  width: 100%;
+  max-width: 22rem;
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 0.4rem;
+}
+
+.recap-day {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.45rem;
+  font-size: 0.75rem;
+  font-weight: 650;
+  color: rgb(246 239 228 / 0.72);
+}
+
+.recap-day b {
+  display: grid;
+  place-items: center;
+  width: 100%;
+  max-width: 2.75rem;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  border: 1.5px solid rgb(246 239 228 / 0.3);
+  opacity: 0;
+}
+
+.recap-day[data-read] b {
+  border: 0;
+  background: linear-gradient(160deg, #ffe07a, #ff7a2f);
+  color: var(--color-ink);
+  box-shadow: 0 0 1.25rem rgb(255 170 70 / 0.5);
+}
+
+.recap-day[data-frozen] b {
+  border-color: var(--color-ice);
+  background: rgb(143 211 255 / 0.14);
+  color: var(--color-ice);
+}
+
+.recap-day[data-future] b {
+  border-style: dashed;
+  border-color: rgb(246 239 228 / 0.2);
+}
+
+.recap-day svg {
+  width: 52%;
+  height: 52%;
+  fill: currentColor;
+}
+
+.recap-slide[data-active] .recap-day b {
+  animation: circle-pop 520ms var(--ease-out) calc(380ms + var(--i) * 110ms) both;
+}
+
+@keyframes circle-pop {
+  0% {
+    opacity: 0;
+    transform: scale(0.6);
+  }
+  60% {
+    opacity: 1;
+    transform: scale(1.12);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.recap-big {
+  margin-top: 1.75rem;
+  font-family: var(--font-serif);
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-size: clamp(2.375rem, 11vw, 3.125rem);
+  line-height: 1.04;
+  letter-spacing: -0.022em;
+}
+
+.recap-big strong {
+  font-weight: 500;
+  color: var(--accent);
+}
+
+.recap-big + .recap-cap {
+  margin-top: 0.75rem;
+}
+
+.recap-chip {
+  margin-top: 1.25rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  height: 2.25rem;
+  padding: 0 0.9rem 0 0.7rem;
+  border-radius: 999px;
+  background: rgb(0 0 0 / 0.3);
+  border: 1px solid rgb(246 239 228 / 0.16);
+  font-size: 0.9375rem;
+  font-weight: 650;
+}
+
+.recap-chip svg {
+  width: 1.05rem;
+  height: 1.05rem;
+  color: var(--color-flame);
+  fill: currentColor;
+}
+
+/* --- story types: bars grow from the left */
+.recap-types {
+  margin-top: 1.5rem;
+  width: 100%;
+  max-width: 24rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.125rem;
+}
+
+.recap-type {
+  display: grid;
+  grid-template-columns: 2.75rem minmax(0, 1fr) auto;
+  column-gap: 0.8rem;
+  align-items: center;
+}
+
+.recap-type-icon {
+  grid-row: span 2;
+  display: grid;
+  place-items: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  border-radius: 50%;
+  background: var(--accent);
+  color: var(--color-ink);
+}
+
+.recap-type-icon svg {
+  width: 1.3rem;
+  height: 1.3rem;
+  stroke-width: 2.2;
+}
+
+.recap-type-name {
+  font-size: 1.0625rem;
+  font-weight: 650;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.recap-type-n {
+  grid-row: span 2;
+  min-width: 1.5rem;
+  font-family: var(--font-serif);
+  font-size: 1.75rem;
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+}
+
+.recap-type-bar {
+  grid-column: 2;
+  height: 0.5rem;
+  margin-top: 0.35rem;
+  border-radius: 999px;
+  background: rgb(246 239 228 / 0.12);
+  overflow: hidden;
+}
+
+.recap-type-bar i {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: var(--accent);
+  transform: scaleX(var(--w));
+  transform-origin: left;
+}
+
+.recap-slide[data-active] .recap-type-bar i {
+  animation: bar-grow 950ms var(--ease-out) calc(550ms + var(--i) * 160ms) both;
+}
+
+@keyframes bar-grow {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(var(--w));
+  }
+}
+
+/* --- the reader's type for the week: a badge inside turning rays */
+.recap-slide[data-kind="persona"] .recap-content {
+  align-items: center;
+  text-align: center;
+}
+
+.recap-badge {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 10.5rem;
+  height: 10.5rem;
+  margin: 2.25rem 0 2.5rem;
+}
+
+.recap-rays {
+  position: absolute;
+  inset: -3rem;
+  border-radius: 50%;
+  background: repeating-conic-gradient(
+    from 0deg,
+    color-mix(in oklab, var(--accent) 60%, transparent) 0 5deg,
+    transparent 5deg 18deg
+  );
+  -webkit-mask: radial-gradient(circle, transparent 43%, #000 44%, transparent 71%);
+  mask: radial-gradient(circle, transparent 43%, #000 44%, transparent 71%);
+  opacity: 0;
+}
+
+.recap-slide[data-active] .recap-rays {
+  animation:
+    recap-rays-in 900ms ease 500ms both,
+    rays-turn 30s linear infinite;
+}
+
+@keyframes recap-rays-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 0.6;
+  }
+}
+
+@keyframes rays-turn {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.recap-coin {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 8.5rem;
+  height: 8.5rem;
+  border-radius: 50%;
+  background: var(--accent);
+  color: var(--color-ink);
+  box-shadow:
+    0 0 0 0.5rem color-mix(in oklab, var(--accent) 24%, transparent),
+    0 1.5rem 3.5rem rgb(0 0 0 / 0.35);
+  opacity: 0;
+}
+
+.recap-coin svg {
+  width: 4rem;
+  height: 4rem;
+  stroke-width: 1.75;
+}
+
+.recap-slide[data-active] .recap-coin {
+  animation: coin-in 900ms var(--ease-out) 300ms both;
+}
+
+@keyframes coin-in {
+  0% {
+    opacity: 0;
+    transform: scale(0.7) rotate(-16deg);
+  }
+  55% {
+    opacity: 1;
+    transform: scale(1.08) rotate(3deg);
+  }
+  100% {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.recap-persona {
+  font-family: var(--font-serif);
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-size: clamp(2.5rem, 12.5vw, 3.625rem);
+  line-height: 1;
+  letter-spacing: -0.028em;
+  text-wrap: balance;
+}
+
+.recap-slide[data-kind="persona"] .recap-cap {
+  margin-top: 1rem;
+}
+
+/* --- countries: flags pop in */
+.recap-flags {
+  margin-top: 1.25rem;
+  max-width: 21.5rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.recap-flags li {
+  display: grid;
+  place-items: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  border-radius: 50%;
+  background: rgb(0 0 0 / 0.28);
+  border: 1px solid rgb(246 239 228 / 0.16);
+  font-size: 1.375rem;
+  line-height: 1;
+  opacity: 0;
+}
+
+.recap-flags .recap-flags-more {
+  font-size: 0.8125rem;
+  font-weight: 700;
+}
+
+.recap-slide[data-active] .recap-flags li {
+  animation: circle-pop 480ms var(--ease-out) calc(950ms + var(--i) * 80ms) both;
+}
+
+/* --- one striking number */
+.recap-figure {
+  margin-top: 0.75rem;
+  font-family: var(--font-serif);
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-size: clamp(4.5rem, 24vw, 7rem);
+  line-height: 0.96;
+  letter-spacing: -0.04em;
+  text-wrap: balance;
+  overflow-wrap: anywhere;
+}
+
+.recap-figure[data-size="s"] {
+  font-size: clamp(6.5rem, 38vw, 10.5rem);
+}
+
+.recap-figure[data-size="l"] {
+  font-size: clamp(3.25rem, 16.5vw, 4.75rem);
+  line-height: 1;
+}
+
+.recap-figure-label {
+  margin-top: 1rem;
+  max-width: 21rem;
+  font-family: var(--font-serif);
+  font-optical-sizing: auto;
+  font-size: clamp(1.375rem, 6.4vw, 1.75rem);
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+  color: var(--accent);
+  text-wrap: pretty;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 5;
+  overflow: hidden;
+}
+
+/* --- the hour they read at */
+.recap-sky {
+  width: 4.25rem;
+  height: 4.25rem;
+  margin-bottom: 1.25rem;
+  color: var(--accent);
+  opacity: 0;
+}
+
+.recap-sky svg {
+  width: 100%;
+  height: 100%;
+  stroke-width: 1.6;
+}
+
+.recap-slide[data-active] .recap-sky {
+  animation: sky-arc 1300ms var(--ease-out) both;
+}
+
+@keyframes sky-arc {
+  from {
+    opacity: 0;
+    transform: translate(-3.5rem, 2.5rem) rotate(-45deg);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.recap-clock small {
+  margin-left: 0.12em;
+  font-size: 0.3em;
+  letter-spacing: 0;
+  color: var(--accent);
+}
+
+/* --- the last screen: the week on one card, to keep or share */
+.recap-slide[data-kind="summary"] .recap-content {
+  align-items: stretch;
+}
+
+.recap-card {
+  padding: 1.375rem 1.375rem 1.5rem;
+  border-radius: 1.5rem;
+  background: rgb(10 8 6 / 0.42);
+  border: 1px solid rgb(246 239 228 / 0.16);
+}
+
+.recap-card-range {
+  margin-top: 0.3rem;
+  font-size: 0.9375rem;
+  color: var(--color-paper-dim);
+}
+
+.recap-card-who {
+  margin-top: 1.125rem;
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  font-family: var(--font-serif);
+  font-optical-sizing: auto;
+  font-size: clamp(1.75rem, 8.4vw, 2.25rem);
+  line-height: 1.02;
+  letter-spacing: -0.02em;
+}
+
+.recap-card-who span {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 3.25rem;
+  height: 3.25rem;
+  border-radius: 50%;
+  background: var(--accent);
+  color: var(--color-ink);
+}
+
+.recap-card-who svg {
+  width: 1.6rem;
+  height: 1.6rem;
+  stroke-width: 2;
+}
+
+.recap-stats {
+  margin-top: 1.375rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid rgb(246 239 228 / 0.14);
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.125rem 0.75rem;
+}
+
+.recap-stats div {
+  display: flex;
+  flex-direction: column-reverse;
+  gap: 0.2rem;
+}
+
+.recap-stats dd {
+  font-family: var(--font-serif);
+  font-optical-sizing: auto;
+  font-size: 2.5rem;
+  line-height: 1;
+  letter-spacing: -0.025em;
+  font-variant-numeric: tabular-nums;
+  color: var(--accent);
+}
+
+.recap-stats dt {
+  font-size: 0.8125rem;
+  color: var(--color-paper-dim);
+}
+
+.recap-actions {
+  margin-top: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.625rem;
+  pointer-events: auto;
+}
+
+.recap-actions .btn-primary {
+  flex: none;
+}
+
+/* Short phones: tighten so every screen still fits. */
+@media (max-height: 40rem) {
+  .recap-slide {
+    padding-top: calc(env(safe-area-inset-top, 0px) + 4rem);
+    padding-bottom: calc(env(safe-area-inset-bottom, 0px) + 1.5rem);
+  }
+  .recap-num,
+  .recap-figure[data-size="s"] {
+    font-size: clamp(5.5rem, 32vw, 8rem);
+  }
+  .recap-badge {
+    width: 8.5rem;
+    height: 8.5rem;
+    margin: 1.5rem 0 1.75rem;
+  }
+  .recap-coin {
+    width: 7rem;
+    height: 7rem;
+  }
+  .recap-coin svg {
+    width: 3.25rem;
+    height: 3.25rem;
+  }
+  .recap-sun {
+    width: 4.5rem;
+    height: 4.5rem;
+    margin-bottom: 1.25rem;
+  }
+  .recap-types {
+    gap: 0.875rem;
+  }
+  .recap-cue {
+    top: calc(100% + 1.5rem);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  /* The recap still tells its story: words fade in, nothing travels or spins,
+     and it moves on only when tapped (see `still` in components/Recap.tsx). */
+  .recap,
+  .recap[data-starting-style],
+  .recap[data-ending-style] {
+    transform: none;
+  }
+  .recap-slide[data-active] .rise,
+  .recap-slide[data-active] .pop,
+  .recap-slide[data-active] .recap-sun,
+  .recap-slide[data-active] .recap-coin,
+  .recap-slide[data-active] .recap-sky,
+  .recap-slide[data-active] .recap-day b,
+  .recap-slide[data-active] .recap-flags li {
+    animation: recap-fade 300ms ease both;
+  }
+  .recap-slide[data-active] .recap-rays {
+    animation: none;
+    opacity: 0.6;
+  }
+  .recap-slide[data-active] .recap-orb-a,
+  .recap-slide[data-active] .recap-orb-b,
+  .recap-slide[data-active] .recap-type-bar i {
+    animation: none;
+  }
+  .recap-floaters {
+    display: none;
+  }
+  .recap-slide[data-active] .recap-cue {
+    animation: none;
+    opacity: 0.8;
+  }
+  .recap-bar[data-state="now"] i {
+    animation: none;
+    transform: scaleX(1);
+  }
+  .week-card[data-fresh]::after {
+    animation: none;
+  }
+  button.week-card:active {
+    transform: none;
+  }
+}

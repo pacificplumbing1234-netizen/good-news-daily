@@ -23,6 +23,7 @@ import type { CategoryId } from "@/lib/types";
 import { SettingsSheet } from "./SettingsSheet";
 import { ShareStreak } from "./ShareStreak";
 import { FlameIcon } from "./Streak";
+import { WeekCard } from "./WeekCard";
 
 // Sparks that burst out of the flame when the day is celebrated. Fixed values.
 const SPARKS: { a: string; r: string; c: CategoryId; s: string; delay: string }[] = [
@@ -121,8 +122,8 @@ function FreezeInvite({ sent }: { sent: number }) {
 }
 
 /**
- * The Streak tab: the day count, today's goal, streak freezes, this month's calendar, totals
- * and milestones. The first visit after earning the day plays a small
+ * The Streak tab: the day count, the weekly recap, today's goal, streak
+ * freezes, this month's calendar, totals and milestones. The first visit after earning the day plays a small
  * celebration (the flame lights, the number rolls over).
  */
 export function StreakTab() {
@@ -245,6 +246,8 @@ export function StreakTab() {
         )}
         {n >= 1 && <ShareStreak days={n} />}
       </div>
+
+      <WeekCard />
 
       <div className="goal-card">
         <div className="goal-row">

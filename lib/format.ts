@@ -57,3 +57,9 @@ export function formatLongDate(date: string): string {
   const weekday = new Date(Date.UTC(y, m - 1, d)).getUTCDay();
   return `${LONG_WEEKDAYS[weekday]}, ${LONG_MONTHS[m - 1]} ${d}`;
 }
+
+/** "2026-12-06" -> "Dec 6" */
+export function formatShortDay(date: string): string {
+  const [, m, d] = date.split("-").map(Number);
+  return `${MONTHS[m - 1]} ${d}`;
+}

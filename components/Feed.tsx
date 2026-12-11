@@ -13,6 +13,7 @@ import {
 import { affirmationFor } from "@/lib/affirmations";
 import { buzz } from "@/lib/buzz";
 import { daysBetween, formatEditionDate, formatLongDate, pacificToday } from "@/lib/format";
+import { addReadingTime, logReads } from "@/lib/journal";
 import { localDay } from "@/lib/local";
 import { MORE_SIZE, type MoreEdition, type MoreStory } from "@/lib/more";
 import {
@@ -168,6 +169,7 @@ export function Feed({
   }, [archive, prefs.goal, total]);
 
   const todayIds = useMemo(() => new Set(stories.map((s) => s.id)), [stories]);
+  const byId = useMemo(() => new Map(stories.map((s) => [s.id, s])), [stories]);
 
   // Load this device's progress for today's edition (a new day starts fresh).
   useEffect(() => {
@@ -177,6 +179,12 @@ export function Feed({
     progress.seenIds = progress.seenIds.filter((id) => todayIds.has(id));
     progressRef.current = progress;
     lastInteraction.current = Date.now();
+    // The journal behind the weekly recap (lib/journal.ts). Stories read
+    // before it existed are added once, without an hour.
+    if (!archive && progress.seenIds.length > 0) {
+      const seen = new Set(progress.seenIds);
+      logReads(stories.filter((s) => seen.has(s.id)), false);
+    }
     /* eslint-disable react-hooks/set-state-in-effect -- hydrating from localStorage, which the server cannot see */
     // Already reading today's edition: no welcome tile on the way back in.
     if (progress.seenIds.length > 0) setCoverUp(false);
@@ -245,6 +253,8 @@ export function Feed({
               if (!archive) {
                 addStoryRead();
                 rememberSeen(id);
+                const story = byId.get(id);
+                if (story) logReads([story], true);
               }
               reachGoal(progress.seenIds.length, false);
             }, SEEN_DWELL_MS),
@@ -259,7 +269,7 @@ export function Feed({
       observer.disconnect();
       timers.forEach((t) => window.clearTimeout(t));
     };
-  }, [slots, active, dismissResume, store, archive, reachGoal]);
+  }, [slots, byId, active, dismissResume, store, archive, reachGoal]);
 
   // A change of story types starts the feed again from the top, without any
   // added stories. A reader who makes the change from the end screen ("Make it
@@ -360,6 +370,7 @@ export function Feed({
       if (Date.now() - lastInteraction.current > IDLE_AFTER_MS) return;
       progress.activeMs += ACTIVE_TICK_MS;
       store(progress);
+      if (!archive) addReadingTime(ACTIVE_TICK_MS);
     }, ACTIVE_TICK_MS);
 
     return () => {
@@ -368,7 +379,7 @@ export function Feed({
       root?.removeEventListener("scroll", touch);
       window.clearInterval(interval);
     };
-  }, [store, active]);
+  }, [store, active, archive]);
 
   // ...or after a few seconds if they stay on the first card.
   useEffect(() => {

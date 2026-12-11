@@ -8,6 +8,7 @@
 //   "number"   a big figure on the category's color, for stories that have one
 //   "headline" the headline and first sentence on dark, for any story
 //   streak     the reader's day count (drawStreakImage)
+//   recap      the reader's week in numbers (drawRecapImage)
 //
 // Instagram and others lay their own controls over the top and bottom of a
 // story, and the reader adds a link sticker by hand, so text stays in the
@@ -476,6 +477,85 @@ export async function drawStreakImage(input: { days: number; line: string; host:
     ctx.fillText(l, W / 2, y);
   }
   ctx.textAlign = "left";
+
+  drawMark(ctx, {
+    serif,
+    icon: appIcon,
+    line: `Good news, every morning  ·  ${input.host}`,
+    name: PAPER,
+    rule: "rgba(246, 239, 228, 0.14)",
+    sub: PAPER_DIM,
+    small: PAPER_FAINT,
+  });
+  return toBlob(canvas);
+}
+
+// ------------------------------------------------------------------- recap
+
+/** "My week in good news": the reader's type for the week and up to four numbers. */
+export async function drawRecapImage(input: {
+  /** "Dec 6 to Dec 12" */
+  range: string;
+  /** "The Naturalist", or a plain line when the week has no type */
+  title: string;
+  stats: { value: string; label: string }[];
+  accent: string;
+  host: string;
+  appIcon?: string;
+}): Promise<Blob> {
+  const serif = serifFamily();
+  const { canvas, ctx } = newCanvas();
+  await ready(serif, `${input.title} ${input.stats.map((s) => s.value).join(" ")}`);
+  const appIcon = await loadSvg(input.appIcon, CATEGORIES.energy.accent);
+
+  ctx.fillStyle = INK;
+  ctx.fillRect(0, 0, W, H);
+  const glow = ctx.createRadialGradient(W * 0.2, 380, 0, W * 0.2, 380, 1100);
+  glow.addColorStop(0, `${input.accent}66`);
+  glow.addColorStop(0.55, `${input.accent}1c`);
+  glow.addColorStop(1, `${input.accent}00`);
+  ctx.fillStyle = glow;
+  ctx.fillRect(0, 0, W, H);
+
+  ctx.font = `700 36px ${SANS}`;
+  setSpacing(ctx, 6);
+  ctx.fillStyle = input.accent;
+  ctx.fillText("MY WEEK IN GOOD NEWS", PAD, SAFE_TOP + 40);
+  ctx.font = `400 36px ${SANS}`;
+  setSpacing(ctx, 0.2);
+  ctx.fillStyle = PAPER_DIM;
+  ctx.fillText(input.range, PAD, SAFE_TOP + 100);
+
+  const title = fitLines(ctx, input.title, (s) => `500 ${s}px ${serif}`, { from: 168, to: 104, step: 8 }, TEXT_W, 2, -0.02);
+  ctx.font = `500 ${title.size}px ${serif}`;
+  setSpacing(ctx, -title.size * 0.02);
+  ctx.fillStyle = PAPER;
+  let y = SAFE_TOP + 150;
+  for (const l of title.lines) {
+    y += Math.round(title.size * 1.02);
+    ctx.fillText(l, PAD, y);
+  }
+
+  // Up to four numbers, two to a row, ending at TEXT_BOTTOM.
+  const rows = Math.ceil(input.stats.length / 2);
+  const rowH = 232;
+  const top = Math.max(y + 110, TEXT_BOTTOM - rows * rowH + 40);
+  input.stats.forEach((stat, i) => {
+    const x = PAD + (i % 2) * (TEXT_W / 2 + 12);
+    const base = top + Math.floor(i / 2) * rowH + 118;
+    let size = 132;
+    for (; size > 72; size -= 6) {
+      ctx.font = `500 ${size}px ${serif}`;
+      setSpacing(ctx, -size * 0.03);
+      if (ctx.measureText(stat.value).width <= TEXT_W / 2 - 36) break;
+    }
+    ctx.fillStyle = input.accent;
+    ctx.fillText(stat.value, x, base);
+    ctx.font = `600 34px ${SANS}`;
+    setSpacing(ctx, 0.2);
+    ctx.fillStyle = PAPER_DIM;
+    ctx.fillText(stat.label, x + 2, base + 54);
+  });
 
   drawMark(ctx, {
     serif,

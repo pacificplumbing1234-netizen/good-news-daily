@@ -77,9 +77,10 @@ export default function About() {
 
       <h2>Privacy</h2>
       <p>
-        No accounts, no login, no cookies, and no ads. Your reading progress, your streak, and the
-        stories you save are kept only in your own browser. We never receive them, and clearing
-        your browser&rsquo;s data clears them too.
+        No accounts, no login, no cookies, and no ads. Your reading progress, your streak, the
+        stories you save, and the tally behind your weekly recap (how many stories of each kind
+        you read, which countries they came from, and at what hour) are kept only in your own
+        browser. We never receive them, and clearing your browser&rsquo;s data clears them too.
       </p>
       <p>
         We count page visits with a cookie-free counter (Vercel Web Analytics), so we can tell
