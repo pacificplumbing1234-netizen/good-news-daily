@@ -143,8 +143,8 @@ export function SettingsPanel({
       </nav>
 
       <p className="settings-note">
-        Your settings, streak, and saved stories stay on this phone. No account, nothing sent to
-        us.
+        Your settings, streak, and saved stories stay on this phone. No account. We only count
+        visits, with no names or IDs.
       </p>
     </>
   );

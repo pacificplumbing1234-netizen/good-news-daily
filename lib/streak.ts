@@ -258,6 +258,11 @@ export function recordInvite(now: Date = new Date()): { granted: boolean; streak
   return { granted: true, streak: viewStreak(next, today).current };
 }
 
+/** The streak length right now (outside React). */
+export function currentStreak(): number {
+  return viewStreak(store.get()).current;
+}
+
 /** The days this reader has counted, as kept for the calendar. */
 export function countedDays(): ReadonlySet<string> {
   return new Set(store.get().days);

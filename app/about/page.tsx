@@ -78,13 +78,16 @@ export default function About() {
       <h2>Privacy</h2>
       <p>
         No accounts, no login, no cookies, and no ads. Your reading progress, your streak, and the
-        stories you save are kept only in your own browser, and they never leave your device.
-        Clearing your browser&rsquo;s data clears them too.
+        stories you save are kept only in your own browser. We never receive them, and clearing
+        your browser&rsquo;s data clears them too.
       </p>
       <p>
         We count page visits with a cookie-free counter (Vercel Web Analytics), so we can tell
-        whether anyone is reading. It records things like which page was opened and the kind of
-        device, never who you are, and it does not follow you across sites.
+        whether anyone is reading and whether people come back. It records things like which page
+        was opened and the kind of device. For visits to the front page your browser adds one
+        word, worked out on your own device: new, returning, or daily reader. That word is all we
+        learn. There is no name, no ID, and nothing that could single you out, and the counter
+        does not follow you across sites.
       </p>
       <p>
         Photos are resized by our host for speed and come originally from the publishers and from

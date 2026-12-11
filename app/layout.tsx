@@ -1,8 +1,8 @@
 import type { Metadata, Viewport } from "next";
-import { Analytics } from "@vercel/analytics/next";
 import { Newsreader } from "next/font/google";
 import Script from "next/script";
 import { Toaster } from "sonner";
+import { VisitCounts } from "@/components/VisitCounts";
 import { PREFS_HEAD_SCRIPT } from "@/lib/prefs-script";
 import { APP_NAME, APP_TAGLINE } from "@/lib/share";
 import { siteUrl } from "@/lib/site";
@@ -52,8 +52,9 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           {PREFS_HEAD_SCRIPT}
         </Script>
         {children}
-        {/* Cookie-free page-view counts (Vercel Web Analytics). No cookies, no personal identifiers. */}
-        <Analytics />
+        {/* Cookie-free visit counts (Vercel Web Analytics). No cookies, no ids; home-page
+            visits carry one word: new, returning or daily. See components/VisitCounts.tsx. */}
+        <VisitCounts />
         <Toaster
           theme="dark"
           position="top-center"
