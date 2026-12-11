@@ -57,6 +57,13 @@ export interface Story {
   summary: string;
   /** max 15 words */
   whyItMatters?: string;
+  /**
+   * The story's most striking number, for the "big number" share picture:
+   * value as a poster would print it ("90%", "15 million"), label finishing the
+   * thought ("of Alzheimer's plaques cleared in mice"). Editions from before
+   * 2026-12-12 have none; lib/key-number.ts reads one from the headline instead.
+   */
+  keyNumber?: { value: string; label: string };
   stage?: Stage;
   location: { label: string | null; countryCode?: string; isGlobal: boolean };
   source: { name: string; url: string };

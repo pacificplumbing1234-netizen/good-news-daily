@@ -1,21 +1,29 @@
 "use client";
 
 import { Drawer } from "@base-ui/react/drawer";
-import { Download, Image as ImageIcon, Link2, Share, Sunrise, X } from "lucide-react";
-import { useCallback, useEffect, useRef, useState } from "react";
+import { Download, Image as ImageIcon, Link2, MessageCircle, Share, Sunrise, X } from "lucide-react";
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { toast } from "sonner";
-import { shareLink, storyPath } from "@/lib/share";
-import { drawStoryImage } from "@/lib/story-image";
+import { keyNumberOf } from "@/lib/key-number";
+import { copyLink, smsHref, storyPath } from "@/lib/share";
+import { drawStoryImage, type StoryImageStyle } from "@/lib/story-image";
 import type { Story } from "@/lib/types";
 import { CATEGORY_ICONS, categoryVars } from "./CategoryChip";
 
 type Picture = { file: File; url: string };
 
+const STYLE_LABELS: Record<StoryImageStyle, string> = { number: "Big number", headline: "Headline" };
+
 /**
  * Share button for one story. Opens a sheet with the story drawn as a tall
- * picture, ready to post, plus the plain link. The picture is drawn as soon as
- * the sheet opens, so it is ready before the reader taps (phones only allow
- * sharing straight from a tap).
+ * picture, ready to post: a "big number" style when the story has a striking
+ * figure, and a headline style for every story. The pictures are drawn as soon
+ * as the sheet opens, so they are ready before the reader taps (phones only
+ * allow sharing straight from a tap).
+ *
+ * Instagram cannot take a link from a website, only the picture. So sharing
+ * also copies the story's link, and a line under the buttons says how to add
+ * it as a link sticker.
  */
 export function ShareStory({
   story,
@@ -32,58 +40,76 @@ export function ShareStory({
   /** the word "Share" beside the icon */
   showLabel?: boolean;
 }) {
+  const keyNumber = useMemo(() => keyNumberOf(story), [story]);
+  const styles = useMemo<StoryImageStyle[]>(() => (keyNumber ? ["number", "headline"] : ["headline"]), [keyNumber]);
+
   const [open, setOpen] = useState(false);
-  const [picture, setPicture] = useState<Picture | null>(null);
+  const [style, setStyle] = useState<StoryImageStyle>(styles[0]);
+  const [pictures, setPictures] = useState<Partial<Record<StoryImageStyle, Picture>>>({});
   const [failed, setFailed] = useState(false);
   const [canShareFiles, setCanShareFiles] = useState(false);
+  const [sms, setSms] = useState<string | null>(null);
   const iconsRef = useRef<HTMLDivElement>(null);
   const path = storyPath(date, story.slug);
   const Icon = CATEGORY_ICONS[story.category];
+  const picture = pictures[style];
 
-  // Draw the picture when the sheet opens; drop it when the sheet has closed.
+  // Draw every style when the sheet opens; drop them when it has closed.
   useEffect(() => {
     if (!open) return;
     let cancelled = false;
     const icons = iconsRef.current?.querySelectorAll("svg");
-    drawStoryImage({
-      story,
-      date,
-      host: window.location.host,
-      categoryIcon: icons?.[0]?.outerHTML,
-      appIcon: icons?.[1]?.outerHTML,
-    })
-      .then((blob) => {
-        if (cancelled) return;
-        const file = new File([blob], `good-news-${story.slug}.png`, { type: "image/png" });
-        setCanShareFiles(typeof navigator.canShare === "function" && navigator.canShare({ files: [file] }));
-        setPicture({ file, url: URL.createObjectURL(blob) });
-      })
-      .catch(() => {
-        if (!cancelled) setFailed(true);
-      });
+    const url = new URL(path, window.location.origin).toString();
+    // eslint-disable-next-line react-hooks/set-state-in-effect -- phone-only link, known only in the browser
+    setSms(smsHref(`${story.headline} ${url}`));
+
+    (async () => {
+      for (const s of styles) {
+        try {
+          const blob = await drawStoryImage({
+            story,
+            style: s,
+            keyNumber,
+            date,
+            host: window.location.host,
+            categoryIcon: icons?.[0]?.outerHTML,
+            appIcon: icons?.[1]?.outerHTML,
+          });
+          if (cancelled) return;
+          const file = new File([blob], `good-news-${story.slug}-${s}.png`, { type: "image/png" });
+          setCanShareFiles(typeof navigator.canShare === "function" && navigator.canShare({ files: [file] }));
+          setPictures((p) => ({ ...p, [s]: { file, url: URL.createObjectURL(blob) } }));
+        } catch {
+          if (!cancelled) setFailed(true);
+        }
+      }
+    })();
     return () => {
       cancelled = true;
     };
-  }, [open, story, date]);
+  }, [open, story, date, path, styles, keyNumber]);
 
   const reset = useCallback(() => {
-    setPicture((p) => {
-      if (p) URL.revokeObjectURL(p.url);
-      return null;
+    setPictures((p) => {
+      Object.values(p).forEach((pic) => pic && URL.revokeObjectURL(pic.url));
+      return {};
     });
     setFailed(false);
-  }, []);
+    setStyle(styles[0]);
+  }, [styles]);
 
   const sharePicture = async () => {
     if (!picture) return;
     const url = new URL(path, window.location.origin).toString();
+    // Started in the same tap as the share, with the file already made. The link
+    // goes to the clipboard for apps that take only the picture (Instagram).
+    void navigator.clipboard?.writeText(url).catch(() => undefined);
     try {
-      // Called straight from the tap, with the file already made.
       await navigator.share({ files: [picture.file], title: story.headline, text: `${story.headline}\n${url}` });
       setOpen(false);
     } catch (err) {
       if ((err as DOMException)?.name === "AbortError") return; // closed the share sheet
-      toast("Could not share the picture", { description: "Try Share link instead." });
+      toast("Could not share the picture", { description: "Try Copy link instead." });
     }
   };
 
@@ -138,10 +164,28 @@ export function ShareStory({
                 A picture of the story to post, or a link to it.
               </Drawer.Description>
 
-              <div className="share-preview" data-ready={picture ? "" : undefined}>
+              {styles.length > 1 && (
+                <div className="share-styles" role="radiogroup" aria-label="Picture style">
+                  {styles.map((s) => (
+                    <button
+                      key={s}
+                      type="button"
+                      role="radio"
+                      aria-checked={style === s}
+                      data-on={style === s ? "" : undefined}
+                      onClick={() => setStyle(s)}
+                    >
+                      {STYLE_LABELS[s]}
+                    </button>
+                  ))}
+                </div>
+              )}
+
+              <div className="share-preview" data-style={style} data-ready={picture ? "" : undefined}>
                 {picture ? (
                   // eslint-disable-next-line @next/next/no-img-element -- a local blob, nothing to optimize
                   <img
+                    key={style}
                     src={picture.url}
                     alt={`Picture of the story: ${story.headline}, via ${story.source.name}`}
                     draggable={false}
@@ -170,15 +214,26 @@ export function ShareStory({
                     <span>Save picture</span>
                   </button>
                 )}
-                <button
-                  type="button"
-                  className="btn btn-quiet"
-                  onClick={() => void shareLink({ title: story.headline, path })}
-                >
-                  <Link2 aria-hidden="true" />
-                  <span>Share link</span>
-                </button>
+                <div className="share-row">
+                  {sms && (
+                    <a className="btn btn-quiet" href={sms}>
+                      <MessageCircle aria-hidden="true" />
+                      <span>Text it</span>
+                    </a>
+                  )}
+                  <button type="button" className="btn btn-quiet" onClick={() => void copyLink(path)}>
+                    <Link2 aria-hidden="true" />
+                    <span>Copy link</span>
+                  </button>
+                </div>
               </div>
+
+              {canShareFiles && (
+                <p className="share-tip">
+                  Posting to Instagram? The link is copied when you share. In your story, add a Link
+                  sticker and paste it.
+                </p>
+              )}
             </Drawer.Content>
           </Drawer.Popup>
         </Drawer.Viewport>

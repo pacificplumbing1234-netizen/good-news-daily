@@ -33,6 +33,14 @@ location: the most specific real place the story is about, as "City, Country",
   several countries is not global: use null unless the text names one place.
   Use label null if the text does not say. Never guess.
   countryCode: the ISO 3166-1 alpha-2 code for that place, or null if global or unknown.
+keyNumber: the single most striking number in the story, written short the way a poster
+  would print it: "90%", "15 million", "3 hours", "912 miles", "3,400 to 30,000".
+  At most 14 characters. It must be a figure that appears in the text. Never a year or
+  a date. Use null when no number stands out: many stories have none, and a forced
+  number is worse than none.
+keyNumberLabel: at most 10 words that finish the thought after the number, starting
+  lowercase, no period: "of Alzheimer's plaques cleared in mice", "lives saved from
+  malaria since 2000", "driven on one tank of hydrogen". null when keyNumber is null.
 imageQuery: 2 to 4 concrete nouns for a stock photo search, such as "sea turtle beach".
   Never include people's names.
 insufficient: true only if you would have to guess to write two accurate sentences, or

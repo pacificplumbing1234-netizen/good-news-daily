@@ -1580,6 +1580,69 @@ html[data-filtered] .feed:not([data-ready]) {
   width: 100%;
 }
 
+/* Picture style: Big number or Headline. */
+.share-styles {
+  margin-top: 0.875rem;
+  display: inline-grid;
+  grid-auto-flow: column;
+  grid-auto-columns: 1fr;
+  padding: 0.1875rem;
+  border-radius: 999px;
+  background: rgb(246 239 228 / 0.08);
+  border: 1px solid rgb(246 239 228 / 0.1);
+}
+
+.share-styles button {
+  min-height: 2.25rem;
+  padding: 0 1rem;
+  border-radius: 999px;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: var(--color-paper-dim);
+  cursor: pointer;
+  white-space: nowrap;
+  transition:
+    background-color 160ms ease,
+    color 160ms ease;
+}
+
+.share-styles button[data-on] {
+  background: var(--color-paper);
+  color: var(--color-ink);
+}
+
+/* The bright "big number" picture sits on its own color while it loads. */
+.share-preview[data-style="number"] {
+  background: var(--accent);
+}
+
+/* Text it and Copy link, side by side. */
+.share-row {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: 1fr;
+  gap: 0.625rem;
+}
+
+.share-row .btn {
+  min-height: 2.875rem;
+  font-size: 0.9375rem;
+}
+
+.share-tip {
+  margin-top: 0.875rem;
+  font-size: 0.75rem;
+  line-height: 1.45;
+  text-align: center;
+  text-wrap: pretty;
+  color: var(--color-paper-faint);
+}
+
+.share-streak {
+  position: relative;
+  margin-top: 1rem;
+}
+
 .btn:disabled {
   opacity: 0.5;
   cursor: default;

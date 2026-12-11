@@ -38,6 +38,7 @@ export function toStories(enriched: Enriched[], images: Map<string, StoryImage>)
       summary: e.summary,
       ...(e.whyItMatters ? { whyItMatters: e.whyItMatters } : {}),
       ...(e.stage ? { stage: e.stage } : {}),
+      ...(e.keyNumber ? { keyNumber: e.keyNumber } : {}),
       location: e.location,
       source: { name: item.sourceName, url: item.url },
       publishedAt: item.publishedAt ?? new Date().toISOString(),

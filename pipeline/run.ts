@@ -213,6 +213,10 @@ async function main() {
   report.enrich = enr.counts;
   log(`enriched ${enr.counts.enriched} (dropped ${enr.counts.insufficient} thin, ${enr.counts.invalid} rule breaks)`);
   for (const title of enr.counts.thinTitles) log(`too thin to write up: ${title}`);
+  // The figure each "big number" share picture leads with (checked against the source text).
+  const numbered = enr.stories.filter((s) => s.keyNumber);
+  log(`key numbers on ${numbered.length} of ${enr.stories.length} cards`);
+  for (const s of numbered) log(`key number: ${s.keyNumber!.value} | ${s.keyNumber!.label} | ${s.headline}`);
 
   // Hold the ceiling, keeping the strongest.
   const strongestFirst = [...enr.stories].sort((a, b) => b.triaged.score - a.triaged.score);

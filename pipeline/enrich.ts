@@ -20,6 +20,8 @@ const CardSchema = z.object({
     isGlobal: z.boolean(),
   }),
   imageQuery: z.string(),
+  keyNumber: z.string().nullable(),
+  keyNumberLabel: z.string().nullable(),
 });
 const EnrichSchema = z.object({ stories: z.array(CardSchema) });
 type Card = z.infer<typeof CardSchema>;
@@ -33,6 +35,7 @@ export interface Enriched {
   stage?: Stage;
   location: { label: string | null; countryCode?: string; isGlobal: boolean };
   imageQuery: string;
+  keyNumber?: { value: string; label: string };
 }
 
 export interface EnrichCounts {
@@ -96,6 +99,29 @@ export function isWeakWhy(why: string, headline: string, summary: string): boole
   return repeated / words.size >= 0.6;
 }
 
+/**
+ * The number for the "big number" share picture. Kept only when it is short, is
+ * not a bare year, and every figure in it appears in the source text or in our
+ * own headline and summary (so the writer cannot invent one). A bad one is
+ * dropped quietly: the card is still fine without it.
+ */
+export function checkedKeyNumber(
+  value: string | null,
+  label: string | null,
+  sourceText: string,
+): { value: string; label: string } | undefined {
+  if (!value || !label) return undefined;
+  const v = cleanCopy(value).replace(/\s+/g, " ").trim();
+  const l = cleanCopy(label).replace(/[.]$/, "").trim();
+  if (v.length < 1 || v.length > 16 || !/\d/.test(v)) return undefined;
+  if (/^(19|20)\d{2}$/.test(v)) return undefined;
+  if (words(l) < 2 || words(l) > 12 || /[—―]/.test(v + l)) return undefined;
+  const haystack = sourceText.replace(/,/g, "");
+  const figures = v.replace(/,/g, "").match(/\d+(?:\.\d+)?/g) ?? [];
+  if (!figures.every((f) => haystack.includes(f))) return undefined;
+  return { value: v, label: l };
+}
+
 function toEnriched(card: Card, triaged: Triaged): Enriched {
   const isGlobal = card.location.isGlobal || /^(global|worldwide)$/i.test(card.location.label ?? "");
   const label = isGlobal ? "Global" : card.location.label ? cleanCopy(card.location.label) : null;
@@ -116,6 +142,11 @@ function toEnriched(card: Card, triaged: Triaged): Enriched {
       isGlobal,
     },
     imageQuery: cleanCopy(card.imageQuery).split(/\s+/).slice(0, 5).join(" "),
+    keyNumber: checkedKeyNumber(
+      card.keyNumber,
+      card.keyNumberLabel,
+      `${triaged.item.title} ${triaged.item.detail ?? triaged.item.description} ${headline} ${summary}`,
+    ),
   };
 }
 

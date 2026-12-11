@@ -16,6 +16,7 @@ import {
 } from "@/lib/streak";
 import type { CategoryId } from "@/lib/types";
 import { SettingsSheet } from "./SettingsSheet";
+import { ShareStreak } from "./ShareStreak";
 import { FlameIcon } from "./Streak";
 
 // Sparks that burst out of the flame when the day is celebrated. Fixed values.
@@ -162,6 +163,7 @@ export function StreakTab() {
         </p>
         <h2 className="streak-hero-title">{title}</h2>
         <p className="streak-hero-sub">{sub}</p>
+        {n >= 1 && <ShareStreak days={n} />}
       </div>
 
       <div className="goal-card">

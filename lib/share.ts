@@ -22,10 +22,29 @@ export async function shareLink(opts: { title: string; text?: string; path: stri
       // fall through to copy
     }
   }
+  await copyLink(opts.path);
+}
+
+/** Copy a page's full address and say so. */
+export async function copyLink(path: string): Promise<void> {
+  const url = new URL(path, window.location.origin).toString();
   try {
     await navigator.clipboard.writeText(url);
     toast("Link copied");
   } catch {
     toast("Could not copy the link", { description: url });
   }
+}
+
+/**
+ * A link that opens the phone's Messages app with the text filled in, or null
+ * on computers (where "sms:" usually goes nowhere). iPhones and Android phones
+ * disagree on the separator before "body".
+ */
+export function smsHref(body: string): string | null {
+  const ua = navigator.userAgent;
+  const ios = /iPhone|iPad|iPod/.test(ua) || (ua.includes("Macintosh") && navigator.maxTouchPoints > 1);
+  const android = /Android/.test(ua);
+  if (!ios && !android) return null;
+  return `sms:${ios ? "&" : "?"}body=${encodeURIComponent(body)}`;
 }
