@@ -19,9 +19,11 @@ export interface Prefs {
   hidden: CategoryId[];
   /** stories a day for the streak */
   goal: Goal;
+  /** true once the reader has been through "Make it yours" at the end of an edition */
+  setup: boolean;
 }
 
-export const DEFAULT_PREFS: Prefs = { hidden: [], goal: 5 };
+export const DEFAULT_PREFS: Prefs = { hidden: [], goal: 5, setup: false };
 
 function parse(raw: string | null): Prefs {
   if (!raw) return DEFAULT_PREFS;
@@ -32,7 +34,7 @@ function parse(raw: string | null): Prefs {
       : [];
     const goal = GOALS.some((g) => g.value === p.goal) ? (p.goal as Goal) : DEFAULT_PREFS.goal;
     // At least one kind of story always stays on.
-    return { hidden: hidden.length >= CATEGORY_IDS.length ? [] : hidden, goal };
+    return { hidden: hidden.length >= CATEGORY_IDS.length ? [] : hidden, goal, setup: p.setup === true };
   } catch {
     return DEFAULT_PREFS;
   }
@@ -62,4 +64,17 @@ export function showAllCategories(): void {
 
 export function setGoal(goal: Goal): void {
   store.set({ ...store.get(), goal });
+}
+
+/** The choices made in "Make it yours", saved in one go. */
+export function savePicks(hidden: CategoryId[], goal: Goal): void {
+  store.set({ hidden: hidden.length >= CATEGORY_IDS.length ? [] : hidden, goal, setup: true });
+}
+
+/**
+ * Whether to offer "Make it yours": not yet done, and nothing changed by hand
+ * in Settings either (someone who already tuned their feed needs no invitation).
+ */
+export function needsSetup(prefs: Prefs): boolean {
+  return !prefs.setup && prefs.hidden.length === 0 && prefs.goal === DEFAULT_PREFS.goal;
 }

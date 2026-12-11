@@ -1,18 +1,28 @@
 "use client";
 
 import { ArrowDown, ChevronDown, ChevronUp } from "lucide-react";
-import { useCallback, useEffect, useMemo, useRef, useState, useSyncExternalStore } from "react";
+import {
+  useCallback,
+  useEffect,
+  useLayoutEffect,
+  useMemo,
+  useRef,
+  useState,
+  useSyncExternalStore,
+} from "react";
 import { affirmationFor } from "@/lib/affirmations";
 import { buzz } from "@/lib/buzz";
 import { daysBetween, formatEditionDate, formatLongDate, pacificToday } from "@/lib/format";
-import { loadProgress, saveProgress, type Progress } from "@/lib/progress";
-import { getPrefs, usePrefs } from "@/lib/prefs";
+import { MORE_SIZE, type MoreEdition, type MoreStory } from "@/lib/more";
+import { loadProgress, rememberSeen, saveProgress, seenHistory, type Progress } from "@/lib/progress";
+import { getPrefs, needsSetup, usePrefs } from "@/lib/prefs";
 import { APP_NAME } from "@/lib/share";
 import { addStoryRead, recordDay, setGoalProgress } from "@/lib/streak";
 import type { Edition, Story } from "@/lib/types";
 import { useTabs } from "./AppShell";
 import { Cover } from "./Cover";
 import { EndScreen, type EditionNumber } from "./EndScreen";
+import { SetupSheet } from "./SetupSheet";
 import { StoryCard } from "./StoryCard";
 import { StoryDrawer } from "./StoryDrawer";
 
@@ -63,7 +73,15 @@ export function Feed({
   );
   // If nothing today matches the chosen types, show everything rather than nothing.
   const noMatch = hidden.size > 0 && filtered.length === 0;
-  const stories = noMatch ? allStories : filtered;
+  const baseStories = noMatch ? allStories : filtered;
+  // "Want more": unread stories from recent days, added after today's when asked for.
+  const [extra, setExtra] = useState<MoreStory[]>([]);
+  const stories = useMemo(
+    () => (extra.length > 0 ? [...baseStories, ...extra.map((x) => x.story)] : baseStories),
+    [baseStories, extra],
+  );
+  /** edition date of each added story (its link and its date label come from there) */
+  const extraDates = useMemo(() => new Map(extra.map((x) => [x.story.id, x.date])), [extra]);
   const total = stories.length;
   const dateLabel = formatEditionDate(edition.date);
 
@@ -92,6 +110,9 @@ export function Feed({
 
   const [drawerOpen, setDrawerOpen] = useState(false);
   const [drawerStory, setDrawerStory] = useState<Story | null>(null);
+  const [setupOpen, setSetupOpen] = useState(false);
+  // Earlier editions, fetched once the reader nears the end (for "Want more").
+  const [recent, setRecent] = useState<MoreEdition[] | null>(null);
 
   // The streak: today counts once the daily goal (Settings) is read or the end is
   // reached. Nothing shows here; the Streak tab's flame lights up instead.
@@ -187,7 +208,10 @@ export function Feed({
               progress.seenIds.push(id);
               store(progress);
               setSeenCount(progress.seenIds.length);
-              if (!archive) addStoryRead();
+              if (!archive) {
+                addStoryRead();
+                rememberSeen(id);
+              }
               reachGoal(progress.seenIds.length, false);
             }, SEEN_DWELL_MS),
           );
@@ -203,13 +227,78 @@ export function Feed({
     };
   }, [total, stories, active, dismissResume, store, archive, reachGoal]);
 
-  // A change of story types in Settings starts the feed again from the top.
-  const shownStories = useRef(stories);
+  // A change of story types starts the feed again from the top, without any
+  // added stories. A reader who makes the change from the end screen ("Make it
+  // yours") stays at the end instead.
+  const atEnd = useRef(false);
   useEffect(() => {
-    if (shownStories.current === stories) return;
-    shownStories.current = stories;
-    feedRef.current?.scrollTo({ top: 0, behavior: "instant" });
-  }, [stories]);
+    atEnd.current = activeIndex >= total;
+  }, [activeIndex, total]);
+  const shownStories = useRef(baseStories);
+  useEffect(() => {
+    if (shownStories.current === baseStories) return;
+    shownStories.current = baseStories;
+    // The added stories belonged to the list that was just replaced.
+    setExtra([]);
+    const root = feedRef.current;
+    if (!root) return;
+    root.scrollTo({
+      top: atEnd.current ? baseStories.length * root.clientHeight : 0,
+      behavior: "instant",
+    });
+  }, [baseStories]);
+
+  // "Want more" draws on the last few editions. Fetched only near the end.
+  const nearEnd = endReached || activeIndex >= total - 3;
+  useEffect(() => {
+    if (archive || !nearEnd || recent !== null) return;
+    let cancelled = false;
+    fetch("/more.json")
+      .then((r) => (r.ok ? (r.json() as Promise<{ editions?: MoreEdition[] }>) : null))
+      .then((data) => {
+        if (!cancelled) setRecent(Array.isArray(data?.editions) ? data.editions : []);
+      })
+      .catch(() => {
+        if (!cancelled) setRecent([]);
+      });
+    return () => {
+      cancelled = true;
+    };
+  }, [archive, nearEnd, recent]);
+
+  // What is left to offer: not in the feed already, not seen on an earlier day,
+  // and of a type the reader keeps on. Newest edition first.
+  const morePool = useMemo(() => {
+    if (!recent) return [];
+    const have = new Set(stories.map((s) => s.id));
+    const seen = seenHistory();
+    const out: MoreStory[] = [];
+    for (const day of recent) {
+      for (const story of day.stories) {
+        if (have.has(story.id) || seen.has(story.id) || hidden.has(story.category)) continue;
+        have.add(story.id);
+        out.push({ story, date: day.date });
+      }
+    }
+    return out;
+  }, [recent, stories, hidden]);
+
+  // The first added story takes the end screen's place, so the reader is
+  // already looking at it; the end screen moves down behind the new ones.
+  // Browsers that keep the visible element in place while content is added
+  // above it would follow the end screen down, so the position is set by hand.
+  const landOn = useRef<number | null>(null);
+  const loadMore = useCallback(() => {
+    landOn.current = total;
+    setExtra((prev) => [...prev, ...morePool.slice(0, MORE_SIZE)]);
+  }, [morePool, total]);
+  useLayoutEffect(() => {
+    const index = landOn.current;
+    const root = feedRef.current;
+    if (index === null || !root) return;
+    landOn.current = null;
+    root.scrollTo({ top: index * root.clientHeight, behavior: "instant" });
+  }, [extra]);
 
   // Active time: only while Stories is showing, the page is visible, and there
   // was interaction in the last 30 seconds.
@@ -286,7 +375,7 @@ export function Feed({
   // Computer keyboards: arrows, Page Up/Down, Space, Home and End move by one card.
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
-      if (!active || drawerOpen || e.metaKey || e.ctrlKey || e.altKey) return;
+      if (!active || drawerOpen || setupOpen || e.metaKey || e.ctrlKey || e.altKey) return;
       const t = e.target as HTMLElement | null;
       if (t && (t.tagName === "INPUT" || t.tagName === "TEXTAREA" || t.isContentEditable)) return;
       const onControl = t?.tagName === "BUTTON" || t?.tagName === "A";
@@ -302,7 +391,7 @@ export function Feed({
     };
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
-  }, [active, drawerOpen, goTo, step, total]);
+  }, [active, drawerOpen, setupOpen, goTo, step, total]);
 
   // Tapping the Stories tab while already on it goes back to the first card.
   useEffect(() => {
@@ -412,8 +501,11 @@ export function Feed({
             story={story}
             index={index}
             total={total}
-            dateLabel={dateLabel}
-            shareDate={lead && story.id === lead.id ? (leadDate ?? edition.date) : edition.date}
+            dateLabel={extraDates.has(story.id) ? formatEditionDate(extraDates.get(story.id)!) : dateLabel}
+            shareDate={
+              extraDates.get(story.id) ??
+              (lead && story.id === lead.id ? (leadDate ?? edition.date) : edition.date)
+            }
             eager={index <= activeIndex + 2}
             live={index <= liveUpTo}
             hint={index === 0 ? firstHint : undefined}
@@ -432,6 +524,10 @@ export function Feed({
           mode={archive ? "archive" : daysLate >= 1 ? "late" : "today"}
           dateLabel={dateLabel}
           onRestart={() => jumpTo(0)}
+          more={Math.min(morePool.length, MORE_SIZE)}
+          onMore={loadMore}
+          setup={hydrated && !archive && needsSetup(prefs)}
+          onSetup={() => setSetupOpen(true)}
         />
       </div>
 
@@ -487,11 +583,13 @@ export function Feed({
       <StoryDrawer
         story={drawerStory}
         shareDate={
-          lead && drawerStory?.id === lead.id ? (leadDate ?? edition.date) : edition.date
+          (drawerStory && extraDates.get(drawerStory.id)) ??
+          (lead && drawerStory?.id === lead.id ? (leadDate ?? edition.date) : edition.date)
         }
         open={drawerOpen}
         onOpenChange={setDrawerOpen}
       />
+      <SetupSheet open={setupOpen} onOpenChange={setSetupOpen} />
     </main>
   );
 }

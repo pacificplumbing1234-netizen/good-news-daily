@@ -1,6 +1,6 @@
 "use client";
 
-import { SquarePlus, X } from "lucide-react";
+import { Plus, SquarePlus, X } from "lucide-react";
 import Link from "next/link";
 import { useEffect, useState, type CSSProperties } from "react";
 import { CATEGORIES } from "@/lib/categories";
@@ -48,6 +48,10 @@ export function EndScreen({
   mode,
   dateLabel,
   onRestart,
+  more = 0,
+  onMore,
+  setup = false,
+  onSetup,
 }: {
   index: number;
   /** true once the reader has reached this screen */
@@ -62,6 +66,12 @@ export function EndScreen({
   mode: "today" | "late" | "archive";
   dateLabel: string;
   onRestart: () => void;
+  /** unread stories from recent days that "Want more" would add (0 hides the button) */
+  more?: number;
+  onMore?: () => void;
+  /** offer "Make it yours" (the reader has not chosen their story types yet) */
+  setup?: boolean;
+  onSetup?: () => void;
 }) {
   const [showTip, setShowTip] = useState(false);
 
@@ -158,7 +168,26 @@ export function EndScreen({
           )}
         </div>
 
+        {/* After a day of stories, not before: the moment to choose what they want more of. */}
+        {setup && onSetup && (
+          <div className="end-setup" style={step()}>
+            <h3>Make it yours</h3>
+            <p>Pick the kinds of stories you want more of.</p>
+            <button type="button" className="btn btn-gold btn-small" onClick={onSetup}>
+              Pick my story types
+            </button>
+          </div>
+        )}
+
         <div className="end-actions" style={step()}>
+          {more > 0 && onMore && (
+            <button type="button" className="btn btn-primary btn-small" onClick={onMore}>
+              <Plus aria-hidden="true" />
+              <span>
+                Want more? {more} more {more === 1 ? "story" : "stories"}
+              </span>
+            </button>
+          )}
           {mode === "archive" && (
             <Link className="btn btn-primary btn-small" href="/">
               Read today&rsquo;s edition

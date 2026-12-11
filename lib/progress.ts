@@ -50,6 +50,31 @@ export function saveProgress(progress: Progress): void {
   write(KEY, JSON.stringify(progress));
 }
 
+// Stories this reader has already seen on earlier days, so "Want more" only
+// offers ones that are new to them. Ids only, newest last, capped.
+const SEEN_KEY = "gnd:seen";
+const MAX_SEEN = 600;
+
+function readSeen(): string[] {
+  try {
+    const list = JSON.parse(read(SEEN_KEY) ?? "[]") as unknown;
+    return Array.isArray(list) ? list.filter((x): x is string => typeof x === "string") : [];
+  } catch {
+    return [];
+  }
+}
+
+export function seenHistory(): Set<string> {
+  return new Set(readSeen());
+}
+
+export function rememberSeen(id: string): void {
+  const list = readSeen();
+  if (list.includes(id)) return;
+  list.push(id);
+  write(SEEN_KEY, JSON.stringify(list.slice(-MAX_SEEN)));
+}
+
 export function getFlag(name: string): boolean {
   return read(`gnd:${name}`) === "1";
 }
