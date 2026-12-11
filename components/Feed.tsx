@@ -5,7 +5,7 @@ import { useCallback, useEffect, useMemo, useRef, useState, useSyncExternalStore
 import { affirmationFor } from "@/lib/affirmations";
 import { buzz } from "@/lib/buzz";
 import { daysBetween, formatEditionDate, pacificToday } from "@/lib/format";
-import { getFlag, loadProgress, saveProgress, setFlag, type Progress } from "@/lib/progress";
+import { loadProgress, saveProgress, type Progress } from "@/lib/progress";
 import { getPrefs, usePrefs } from "@/lib/prefs";
 import { APP_NAME } from "@/lib/share";
 import { addStoryRead, recordDay, setGoalProgress } from "@/lib/streak";
@@ -58,7 +58,6 @@ export function Feed({
   // If nothing today matches the chosen types, show everything rather than nothing.
   const noMatch = hidden.size > 0 && filtered.length === 0;
   const stories = noMatch ? allStories : filtered;
-  const isFiltered = hidden.size > 0 && !noMatch && filtered.length < allStories.length;
   const total = stories.length;
   const dateLabel = formatEditionDate(edition.date);
 
@@ -71,7 +70,6 @@ export function Feed({
   const [minutes, setMinutes] = useState(0);
   const [endReached, setEndReached] = useState(false);
   const [resume, setResume] = useState<{ index: number; leaving: boolean } | null>(null);
-  const [newcomer, setNewcomer] = useState(false);
   // Cards up to this index are fully built. The rest are light shells until the
   // reader gets near them, which keeps the first load small.
   const [liveUpTo, setLiveUpTo] = useState(3);
@@ -120,7 +118,6 @@ export function Feed({
     /* eslint-disable react-hooks/set-state-in-effect -- hydrating from localStorage, which the server cannot see */
     setSeenCount(progress.seenIds.length);
     reachGoal(progress.seenIds.length, false);
-    setNewcomer(!getFlag("has-swiped"));
     if (!archive) setDaysLate(Math.max(0, daysBetween(edition.date, pacificToday())));
 
     // Same-day return visit: offer to resume at the first unseen card.
@@ -163,13 +160,7 @@ export function Feed({
 
           setActiveIndex(index);
           setLiveUpTo((upTo) => Math.max(upTo, index + 3));
-          if (index > 0) {
-            dismissResume(); // the resume offer steps aside once the reader moves on
-            if (!getFlag("has-swiped")) {
-              setFlag("has-swiped"); // they know how it works now
-              setNewcomer(false);
-            }
-          }
+          if (index > 0) dismissResume(); // the resume offer steps aside once the reader moves on
           if (index === total) {
             setEndReached(true);
             setMinutes(Math.round((progressRef.current?.activeMs ?? 0) / 60_000));
@@ -365,7 +356,8 @@ export function Feed({
     return () => window.clearTimeout(t);
   }, [lead]);
 
-  // The first card says what this is and that it ends.
+  // A line under the first card, only when something is out of the ordinary.
+  // A normal day has none (Blake asked to drop "32 good things today, then it ends").
   const firstHint = lead
     ? "Shared with you. Swipe up for today's good news."
     : archive
@@ -374,11 +366,9 @@ export function Feed({
         ? "Yesterday's edition. Today's is on its way."
         : daysLate > 1
           ? `From ${dateLabel}. A new edition is on its way.`
-          : isFiltered
-            ? `${total} good things today from the types you picked, then it ends.`
-            : noMatch
-              ? "None of today's stories match your picks, so here is everything."
-              : `${total} good things today, then it ends.${newcomer ? " Swipe up to begin." : ""}`;
+          : noMatch
+            ? "None of today's stories match your picks, so here is everything."
+            : undefined;
 
   // Today in numbers, for the end screen: plain counts taken from what was shown.
   const numbers = useMemo<EditionNumber[]>(() => {

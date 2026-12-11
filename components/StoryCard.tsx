@@ -233,25 +233,6 @@ export const StoryCard = memo(function StoryCard({
       )}
 
       <div className="card-body">
-        {live && (
-          <div className="card-actions">
-            {/* Same action as tapping the card, shown so the tap is discoverable.
-                Keyboard and screen-reader users already have the card button. */}
-            <button
-              type="button"
-              className="more-btn glass"
-              tabIndex={-1}
-              aria-hidden="true"
-              onClick={() => onOpen(story)}
-            >
-              More
-              <ChevronUp aria-hidden="true" />
-            </button>
-            <SaveButton story={story} date={shareDate} className="icon-btn glass" />
-            <ShareStory story={story} date={shareDate} className="icon-btn glass" />
-          </div>
-        )}
-
         <h2 id={headingId} className="card-headline">
           {story.headline}
         </h2>
@@ -264,9 +245,28 @@ export const StoryCard = memo(function StoryCard({
               <p className="card-lede">{firstSentence(story.summary)}</p>
             </div>
 
+            {/* Credit on the left; More, Save and Share on the right, low on the card. */}
             <div className="card-foot">
-              <span>via {story.source.name}</span>
-              <LocationPin location={story.location} />
+              <div className="card-credit">
+                <span>via {story.source.name}</span>
+                <LocationPin location={story.location} />
+              </div>
+              <div className="card-actions">
+                {/* Same action as tapping the card, shown so the tap is discoverable.
+                    Keyboard and screen-reader users already have the card button. */}
+                <button
+                  type="button"
+                  className="more-btn glass"
+                  tabIndex={-1}
+                  aria-hidden="true"
+                  onClick={() => onOpen(story)}
+                >
+                  More
+                  <ChevronUp aria-hidden="true" />
+                </button>
+                <SaveButton story={story} date={shareDate} className="icon-btn glass" />
+                <ShareStory story={story} date={shareDate} className="icon-btn glass" />
+              </div>
             </div>
           </>
         )}
