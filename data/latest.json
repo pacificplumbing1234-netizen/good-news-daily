@@ -1,441 +1,123 @@
 {
-  "date": "2026-12-10",
-  "generatedAt": "2026-12-10T16:18:50.341Z",
+  "date": "2026-12-11",
+  "generatedAt": "2026-12-11T16:21:58.635Z",
   "stories": [
     {
-      "id": "0ba0821a7bbb",
-      "slug": "deaths-from-unsafe-water-and-sanitation-nearly-halved-since",
+      "id": "2d54dd9fe978",
+      "slug": "pill-helps-stroke-patients-recover-better-in-major-trial",
       "category": "health",
-      "headline": "Deaths from unsafe water and sanitation nearly halved since 2000",
-      "summary": "WHO estimates better water, sanitation and hygiene saved 3.8 million lives since 2000, including 285,000 in 2023. Deaths linked to unsafe water and sanitation nearly halved between 2000 and 2023.",
-      "whyItMatters": "Fewer people are dying from unsafe water and poor sanitation.",
-      "stage": "milestone",
-      "location": {
-        "label": "Global",
-        "isGlobal": true
-      },
-      "source": {
-        "name": "Human Progress",
-        "url": "https://humanprogress.org/global-deaths-from-unsafe-water-and-sanitation-nearly-halved/"
-      },
-      "publishedAt": "2026-12-09T22:37:45.000Z",
-      "image": {
-        "url": "https://humanprogress.org/wp-content/uploads/2026/12/image-56.png",
-        "kind": "publisher",
-        "credit": "Photo: Human Progress",
-        "creditUrl": "https://humanprogress.org/global-deaths-from-unsafe-water-and-sanitation-nearly-halved/",
-        "alt": "Photo from the Human Progress story",
-        "width": 1024,
-        "height": 1024
-      },
-      "score": 9
-    },
-    {
-      "id": "df92bdb7fc92",
-      "slug": "otters-found-at-93-of-surveyed-sites-across-wales",
-      "category": "planet",
-      "headline": "Otters found at 93% of surveyed sites across Wales",
-      "summary": "A survey found otters at 93% of sites across Wales, capping nearly 50 years of monitoring. The Otter Survey of Wales, run by Natural Resources Wales and Cardiff University, charted the species' recovery and spread.",
-      "whyItMatters": "Shows a wildlife species has recovered and spread across Wales.",
-      "stage": "milestone",
-      "location": {
-        "label": "Wales, United Kingdom",
-        "countryCode": "GB",
-        "isGlobal": false
-      },
-      "source": {
-        "name": "Human Progress",
-        "url": "https://humanprogress.org/otters-are-now-widespread-across-wales-survey-finds/"
-      },
-      "publishedAt": "2026-12-10T16:03:17.000Z",
-      "image": {
-        "url": "https://humanprogress.org/wp-content/uploads/2026/12/image-54.png",
-        "kind": "publisher",
-        "credit": "Photo: Human Progress",
-        "creditUrl": "https://humanprogress.org/otters-are-now-widespread-across-wales-survey-finds/",
-        "alt": "Photo from the Human Progress story",
-        "width": 1024,
-        "height": 1024
-      },
-      "score": 8
-    },
-    {
-      "id": "b3c46c1ac6fb",
-      "slug": "some-early-breast-cancer-patients-skipped-surgery-without-ca",
-      "category": "health",
-      "headline": "Some early breast cancer patients skipped surgery without cancer spreading in trial",
-      "summary": "In a phase 3 trial, 98.5% of women with early HER2-positive breast cancer were free of distant spread after a median of 4.3 years. These women had no detectable disease after chemotherapy and anti-HER2 therapy and skipped surgery.",
+      "headline": "Pill helps stroke patients recover better in major trial",
+      "summary": "A major clinical trial found that edaravone, a pill taken by mouth, significantly improved stroke recovery by protecting the brain from damage. Nearly two-thirds of treated patients had little or no disability after 90 days, versus fewer than half on placebo.",
       "stage": "clinical-trial",
-      "location": {
-        "label": null,
-        "isGlobal": false
-      },
-      "source": {
-        "name": "Medical Xpress",
-        "url": "https://medicalxpress.com/news/2026-12-women-early-stage-her2-positive.html"
-      },
-      "publishedAt": "2026-12-10T13:20:01.000Z",
-      "image": {
-        "url": "https://scx1.b-cdn.net/csz/news/800a/2022/prostate-cancer-1.jpg",
-        "kind": "publisher",
-        "credit": "Photo: Medical Xpress",
-        "creditUrl": "https://medicalxpress.com/news/2026-12-women-early-stage-her2-positive.html",
-        "alt": "Photo from the Medical Xpress story",
-        "width": 800,
-        "height": 530
-      },
-      "score": 8
-    },
-    {
-      "id": "4906e9f0c008",
-      "slug": "activists-save-lithuanian-old-growth-oak-forest-from-logging",
-      "category": "planet",
-      "headline": "Activists save Lithuanian old-growth oak forest from logging through fundraiser",
-      "summary": "Activists raised funds to acquire one of the few remaining old-growth woodlands in Lithuania, protecting oaks aged 130 to 140 years. The forest also shelters wildlife including the Ural owl, capercaillie and grey-headed woodpecker.",
-      "whyItMatters": "Keeps habitat intact for owls, woodpeckers and mature oaks.",
-      "stage": "milestone",
-      "location": {
-        "label": "Lithuania",
-        "countryCode": "LT",
-        "isGlobal": false
-      },
-      "source": {
-        "name": "Good News Network",
-        "url": "https://www.goodnewsnetwork.org/countrys-few-remaining-old-growth-oak-forests-protected-from-logging-after-rapid-fundraiser/"
-      },
-      "publishedAt": "2026-12-10T16:00:57.000Z",
-      "image": {
-        "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/A-forest-in-Kaunas-Lithuania-credit-unsplash-e1796916476966.jpg",
-        "kind": "publisher",
-        "credit": "Photo: Good News Network",
-        "creditUrl": "https://www.goodnewsnetwork.org/countrys-few-remaining-old-growth-oak-forests-protected-from-logging-after-rapid-fundraiser/",
-        "alt": "Photo from the Good News Network story",
-        "width": 1120,
-        "height": 693
-      },
-      "score": 8
-    },
-    {
-      "id": "0268426d8cbb",
-      "slug": "electric-cars-outsell-petrol-only-cars-across-the-european-u",
-      "category": "energy",
-      "headline": "Electric cars outsell petrol-only cars across the European Union",
-      "summary": "More people bought fully electric cars than petrol-only cars in the European Union over the past year. The shift marks a threshold in the region's move away from petrol.",
-      "whyItMatters": "Signals a shift away from petrol-powered driving across the region.",
-      "stage": "happening-now",
-      "location": {
-        "label": "European Union",
-        "isGlobal": false
-      },
-      "source": {
-        "name": "Good Good Good",
-        "url": "https://www.goodgoodgood.co/articles/electric-vehicles-outselling-gas-europe"
-      },
-      "publishedAt": "2026-12-10T15:29:00.000Z",
-      "image": {
-        "url": "https://cdn.prod.website-files.com/6ac7f2e22eaacd2873850a17/6b1ac31aedaf3a7db50c9544_6b1ac317ac2dea16374a45c3_electric-vehicles-outselling-gas-europe-featured.jpeg",
-        "kind": "publisher",
-        "credit": "Photo: Good Good Good",
-        "creditUrl": "https://www.goodgoodgood.co/articles/electric-vehicles-outselling-gas-europe",
-        "alt": "Photo from the Good Good Good story",
-        "width": 1200,
-        "height": 675
-      },
-      "score": 8
-    },
-    {
-      "id": "9a5b26a208f8",
-      "slug": "singapore-has-recycled-nearly-all-its-wastewater-since-2002",
-      "category": "planet",
-      "headline": "Singapore has recycled nearly all its wastewater since 2002",
-      "summary": "Since 2002, nearly every drop of Singapore's used water, including toilet water, has been treated and reused. Treated, it tastes like any other water, according to a microbiologist who studies water reuse.",
-      "whyItMatters": "Reusing wastewater means less demand on other freshwater sources.",
-      "stage": "happening-now",
-      "location": {
-        "label": "Singapore",
-        "countryCode": "SG",
-        "isGlobal": false
-      },
-      "source": {
-        "name": "Vox Future Perfect",
-        "url": "https://www.vox.com/future-perfect/513783/wastewater-recycling-toilet-tap-drinking-water-singapore"
-      },
-      "publishedAt": "2026-12-10T13:00:00.000Z",
-      "image": {
-        "url": "https://platform.vox.com/wp-content/uploads/sites/2/2026/12/Vox_LucyJones_Water.jpg?quality=90&strip=all&crop=0,0,100,100",
-        "kind": "publisher",
-        "credit": "Photo: Vox Future Perfect",
-        "creditUrl": "https://www.vox.com/future-perfect/513783/wastewater-recycling-toilet-tap-drinking-water-singapore",
-        "alt": "Photo from the Vox Future Perfect story",
-        "width": 1920,
-        "height": 1280
-      },
-      "score": 8
-    },
-    {
-      "id": "f90227e574b5",
-      "slug": "emory-hospital-first-in-us-to-perform-1-000-transplants-in-a",
-      "category": "health",
-      "headline": "Emory hospital first in US to perform 1,000 transplants in a year",
-      "summary": "Emory University Hospital's Transplant Center performed 1,000 successful organ transplants in a single year, a first in US history. The 1,000th transplant patient received a new kidney.",
-      "whyItMatters": "Means more patients are getting lifesaving organ transplants.",
-      "stage": "milestone",
-      "location": {
-        "label": "Atlanta, Georgia",
-        "countryCode": "US",
-        "isGlobal": false
-      },
-      "source": {
-        "name": "Good News Network",
-        "url": "https://www.goodnewsnetwork.org/atlanta-hospital-becomes-first-in-us-history-to-perform-1000-transplants-in-a-single-year/"
-      },
-      "publishedAt": "2026-12-09T12:30:04.000Z",
-      "image": {
-        "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/William-Kitchens-MD-R-performs-Jarquavis-Goobers-transplant-surgery-as-another-member-of-the-transplant-team-assists.-Photo-by-Daniel-Varnado-Emory-Healthcare.jpg",
-        "kind": "publisher",
-        "credit": "Photo: Good News Network",
-        "creditUrl": "https://www.goodnewsnetwork.org/atlanta-hospital-becomes-first-in-us-history-to-perform-1000-transplants-in-a-single-year/",
-        "alt": "Photo from the Good News Network story",
-        "width": 1299,
-        "height": 750
-      },
-      "score": 8
-    },
-    {
-      "id": "ed23917d87b6",
-      "slug": "sparks-from-microwaved-carbon-fibers-make-cement-in-20-secon",
-      "category": "science",
-      "headline": "Sparks from microwaved carbon fibers make cement in 20 seconds",
-      "summary": "Researchers replaced an hour of kiln heating with sparks from microwaved carbon fibers. The method turned demolition waste into fresh cement in 20 seconds.",
-      "whyItMatters": "Replacing fossil-fuel kilns could reduce the carbon cost of making cement.",
-      "stage": "early-research",
-      "location": {
-        "label": null,
-        "isGlobal": false
-      },
-      "source": {
-        "name": "Anthropocene Magazine",
-        "url": "https://www.anthropocenemagazine.org/2026/12/electric-plasma-cooked-cement-in-seconds-cements-carbon-problem-may-never-be-the-same/"
-      },
-      "publishedAt": "2026-12-10T13:00:15.000Z",
-      "image": {
-        "url": "https://www.anthropocenemagazine.org/wp-content/uploads/2026/12/wrecking-ball-glow5.jpg",
-        "kind": "publisher",
-        "credit": "Photo: Anthropocene Magazine",
-        "creditUrl": "https://www.anthropocenemagazine.org/2026/12/electric-plasma-cooked-cement-in-seconds-cements-carbon-problem-may-never-be-the-same/",
-        "alt": "Photo from the Anthropocene Magazine story",
-        "width": 795,
-        "height": 525
-      },
-      "score": 6
-    },
-    {
-      "id": "90527f79e7c3",
-      "slug": "fire-management-cuts-late-season-savanna-fires-in-australia",
-      "category": "planet",
-      "headline": "Fire management cuts late-season savanna fires in Australia",
-      "summary": "A study found sustained fire management reduced late-dry-season fires in Australia's tropical savannas by more than two-thirds. The projects covered 17 million hectares, roughly the size of Cambodia.",
-      "whyItMatters": "Less late-season burning helps protect the savanna ecosystem.",
-      "stage": "happening-now",
-      "location": {
-        "label": "Australia",
-        "countryCode": "AU",
-        "isGlobal": false
-      },
-      "source": {
-        "name": "Human Progress",
-        "url": "https://humanprogress.org/fire-management-cut-late-season-savanna-fires-in-australia/"
-      },
-      "publishedAt": "2026-12-09T22:40:20.000Z",
-      "image": {
-        "url": "https://humanprogress.org/wp-content/uploads/2026/12/image-59.png",
-        "kind": "publisher",
-        "credit": "Photo: Human Progress",
-        "creditUrl": "https://humanprogress.org/fire-management-cut-late-season-savanna-fires-in-australia/",
-        "alt": "Photo from the Human Progress story",
-        "width": 1024,
-        "height": 1024
-      },
-      "score": 8
-    },
-    {
-      "id": "0d72203b2789",
-      "slug": "global-electric-car-sales-reach-2026-high-as-plug-in-hybrids",
-      "category": "energy",
-      "headline": "Global electric car sales reach 2026 high as plug-in hybrids fall",
-      "summary": "Global EV sales reached 2.26 million in November, the best month of 2026 so far. Fully electric sales rose more than 20% year on year, while plug-in hybrid sales fell 13%.",
-      "whyItMatters": "Shows fully electric cars gaining ground worldwide, even as hybrids slow.",
-      "stage": "happening-now",
-      "location": {
-        "label": "Global",
-        "isGlobal": true
-      },
-      "source": {
-        "name": "Electrek",
-        "url": "https://electrek.co/2026/12/09/global-ev-sales-hit-a-2026-high-as-plug-in-hybrids-stumble/"
-      },
-      "publishedAt": "2026-12-10T00:01:00.000Z",
-      "image": {
-        "url": "https://electrek.co/wp-content/uploads/sites/3/2026/12/Renault-5-etech.jpg?quality=82&strip=all&w=1600",
-        "kind": "publisher",
-        "credit": "Photo: Electrek",
-        "creditUrl": "https://electrek.co/2026/12/09/global-ev-sales-hit-a-2026-high-as-plug-in-hybrids-stumble/",
-        "alt": "Photo from the Electrek story",
-        "width": 1600,
-        "height": 800
-      },
-      "score": 8
-    },
-    {
-      "id": "0a4a9d47d802",
-      "slug": "malaria-control-has-saved-15-million-lives-since-2000",
-      "category": "health",
-      "headline": "Malaria control has saved 15 million lives since 2000",
-      "summary": "Global malaria efforts are estimated to have prevented 2.5 billion cases and saved 15 million lives since 2000, according to WHO. The agency said progress is slowing.",
-      "whyItMatters": "Fewer people getting sick or dying from a disease spread by mosquitoes.",
-      "stage": "milestone",
-      "location": {
-        "label": "Global",
-        "isGlobal": true
-      },
-      "source": {
-        "name": "UN News",
-        "url": "https://news.un.org/feed/view/en/story/2026/12/1168965"
-      },
-      "publishedAt": "2026-12-09T12:00:00.000Z",
-      "image": {
-        "url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/22-05-2026-UNFPA-Cent-African-Rep-01.jpg/image1170x530cropped.jpg",
-        "kind": "publisher",
-        "credit": "Photo: UN News",
-        "creditUrl": "https://news.un.org/feed/view/en/story/2026/12/1168965",
-        "alt": "Photo from the UN News story",
-        "width": 1171,
-        "height": 530
-      },
-      "score": 8
-    },
-    {
-      "id": "739c1ecc82e1",
-      "slug": "peacebuilding-training-helps-reduce-state-repression-in-suda",
-      "category": "progress",
-      "headline": "Peacebuilding training helps reduce state repression in Sudanese villages",
-      "summary": "A new study in Nature Human Behaviour found that training in nonviolent action and peacebuilding helped reduce state repression in Sudan. The training took place in small, rural, war-torn villages.",
-      "whyItMatters": "Shows nonviolent training can ease pressure on people in war-hit villages.",
-      "stage": "happening-now",
-      "location": {
-        "label": "Sudan",
-        "countryCode": "SD",
-        "isGlobal": false
-      },
-      "source": {
-        "name": "Phys.org",
-        "url": "https://phys.org/news/2026-12-nonviolent-action-peacebuilding-state-repression.html"
-      },
-      "publishedAt": "2026-12-10T10:00:04.000Z",
-      "image": {
-        "url": "https://scx1.b-cdn.net/csz/news/800a/2026/peacebuilding-sudan.jpg",
-        "kind": "publisher",
-        "credit": "Photo: Phys.org",
-        "creditUrl": "https://phys.org/news/2026-12-nonviolent-action-peacebuilding-state-repression.html",
-        "alt": "Photo from the Phys.org story",
-        "width": 800,
-        "height": 530
-      },
-      "score": 7
-    },
-    {
-      "id": "e039efa3e332",
-      "slug": "light-tweaks-make-spirulina-a-sustainable-source-of-vitamin",
-      "category": "science",
-      "headline": "Light tweaks make spirulina a sustainable source of vitamin B12",
-      "summary": "Scientists changed light conditions so spirulina produces biologically active vitamin B12 that rivals beef. It is presented as a way to tackle a deficiency affecting over a billion people, with less reliance on meat and dairy.",
-      "whyItMatters": "Over a billion people face the deficiency this finding could help address.",
-      "stage": "early-research",
       "location": {
         "label": null,
         "isGlobal": false
       },
       "source": {
         "name": "ScienceDaily",
-        "url": "https://www.sciencedaily.com/releases/2026/12/261209014632.htm"
+        "url": "https://www.sciencedaily.com/releases/2026/12/261209060232.htm"
       },
-      "publishedAt": "2026-12-10T11:35:19.000Z",
+      "publishedAt": "2026-12-11T12:20:30.000Z",
       "image": {
-        "url": "https://www.sciencedaily.com/images/1920/vitamin-b12-chemical-formula.webp",
+        "url": "https://www.sciencedaily.com/images/1920/man-headache-brain-stroke.webp",
         "kind": "publisher",
         "credit": "Photo: ScienceDaily",
-        "creditUrl": "https://www.sciencedaily.com/releases/2026/12/261209014632.htm",
+        "creditUrl": "https://www.sciencedaily.com/releases/2026/12/261209060232.htm",
         "alt": "Photo from the ScienceDaily story",
         "width": 1920,
         "height": 1080
       },
-      "score": 6
+      "score": 9
     },
     {
-      "id": "450c75b2b4af",
-      "slug": "us-solar-capacity-passes-300-gigawatts-a-major-milestone",
-      "category": "energy",
-      "headline": "US solar capacity passes 300 gigawatts, a major milestone",
-      "summary": "The United States passed 300 gigawatts of cumulative solar capacity in the third quarter of 2026. Solar and storage made up 76% of new grid capacity added in 2026.",
-      "whyItMatters": "Shows solar growing fast as a source of new electricity across the country.",
+      "id": "134cb1e5e05a",
+      "slug": "arabian-oryx-upgraded-to-near-threatened-on-red-list",
+      "category": "animals",
+      "headline": "Arabian oryx upgraded to Near Threatened on Red List",
+      "summary": "The Arabian oryx has been reclassified as Near Threatened on the IUCN Red List of Threatened Species. The animal was saved from extinction by a last-ditch rescue mission led by Fauna & Flora.",
       "stage": "milestone",
       "location": {
-        "label": "United States",
-        "countryCode": "US",
+        "label": null,
         "isGlobal": false
       },
       "source": {
-        "name": "CleanTechnica",
-        "url": "https://cleantechnica.com/2026/12/08/report-u-s-solar-capacity-surpasses-300-gw-as-solar-storage-drive-76-of-2026-grid-capacity-additions/"
+        "name": "Phys.org",
+        "url": "https://phys.org/news/2026-12-hooves-arabian-oryx-road-recovery.html"
       },
-      "publishedAt": "2026-12-09T00:30:01.000Z",
+      "publishedAt": "2026-12-11T01:00:04.000Z",
       "image": {
-        "url": "https://cleantechnica.com/wp-content/uploads/2023/12/CleanTechnica-Solar-Panel-Farm-2-watermark.jpeg",
+        "url": "https://scx1.b-cdn.net/csz/news/800a/2026/carefully-securing-tom.jpg",
         "kind": "publisher",
-        "credit": "Photo: CleanTechnica",
-        "creditUrl": "https://cleantechnica.com/2026/12/08/report-u-s-solar-capacity-surpasses-300-gw-as-solar-storage-drive-76-of-2026-grid-capacity-additions/",
-        "alt": "Photo from the CleanTechnica story",
-        "width": 1100,
-        "height": 619
+        "credit": "Photo: Phys.org",
+        "creditUrl": "https://phys.org/news/2026-12-hooves-arabian-oryx-road-recovery.html",
+        "alt": "Photo from the Phys.org story",
+        "width": 800,
+        "height": 530
       },
       "score": 8
     },
     {
-      "id": "44d9f3f5dc1b",
-      "slug": "northern-cheyenne-tribe-powers-bison-ranch-with-solar-and-ba",
-      "category": "planet",
-      "headline": "Northern Cheyenne tribe powers bison ranch with solar and batteries",
-      "summary": "The Northern Cheyenne tribe in Montana is using a solar and battery system on its remote ranch. The system supports tribal efforts to bring bison back.",
-      "whyItMatters": "Shows solar power supporting efforts to bring bison back.",
-      "stage": "happening-now",
+      "id": "7c0b62ccc950",
+      "slug": "eli-lilly-s-retatrutide-beats-zepbound-for-weight-loss-in-tr",
+      "category": "health",
+      "headline": "Eli Lilly's retatrutide beats Zepbound for weight loss in trial",
+      "summary": "Eli Lilly reported that its next-generation weight-loss drug retatrutide did better than Zepbound in a late-stage head-to-head study in adults with obesity. Participants without type 2 diabetes lost an average of 28.9% of body weight at 80 weeks, versus 23.5% on Zepbound.",
+      "stage": "clinical-trial",
       "location": {
-        "label": "Montana, United States",
-        "countryCode": "US",
+        "label": null,
         "isGlobal": false
       },
       "source": {
-        "name": "Yale Climate Connections",
-        "url": "https://yaleclimateconnections.org/2026/12/tribal-groups-are-bringing-bison-back-solar-energy-is-powering-their-work/"
+        "name": "Human Progress",
+        "url": "https://humanprogress.org/retatrutide-beats-zepbound-in-obesity-trial/"
       },
-      "publishedAt": "2026-12-10T11:59:00.000Z",
+      "publishedAt": "2026-12-11T14:43:40.000Z",
       "image": {
-        "url": "https://i0.wp.com/yaleclimateconnections.org/wp-content/uploads/2026/12/121026_bison_1600.jpg?fit=1024%2C576&ssl=1",
+        "url": "https://humanprogress.org/wp-content/uploads/2026/12/image-60.png",
         "kind": "publisher",
-        "credit": "Photo: Yale Climate Connections",
-        "creditUrl": "https://yaleclimateconnections.org/2026/12/tribal-groups-are-bringing-bison-back-solar-energy-is-powering-their-work/",
-        "alt": "Photo from the Yale Climate Connections story",
+        "credit": "Photo: Human Progress",
+        "creditUrl": "https://humanprogress.org/retatrutide-beats-zepbound-in-obesity-trial/",
+        "alt": "Photo from the Human Progress story",
         "width": 1024,
-        "height": 576
+        "height": 1024
+      },
+      "score": 8
+    },
+    {
+      "id": "02a7f3f3f156",
+      "slug": "large-new-south-wales-wind-farm-sends-first-power-to-the-gri",
+      "category": "energy",
+      "headline": "Large New South Wales wind farm sends first power to the grid",
+      "summary": "The only wind farm to start construction in New South Wales in the last four years has begun delivering its first power. It is also the biggest of its kind to date.",
+      "whyItMatters": "How rare this is: no other NSW wind farm began construction in four years.",
+      "stage": "milestone",
+      "location": {
+        "label": "New South Wales, Australia",
+        "countryCode": "AU",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "RenewEconomy",
+        "url": "https://reneweconomy.com.au/first-power-flows-from-biggest-wind-project-to-be-built-in-australias-most-coal-dependent-grid/"
+      },
+      "publishedAt": "2026-12-11T07:05:46.000Z",
+      "image": {
+        "url": "https://reneweconomy.com.au/wp-content/uploads/2026/12/uunula-squadron-wind.jpg",
+        "kind": "publisher",
+        "credit": "Photo: RenewEconomy",
+        "creditUrl": "https://reneweconomy.com.au/first-power-flows-from-biggest-wind-project-to-be-built-in-australias-most-coal-dependent-grid/",
+        "alt": "Photo from the RenewEconomy story",
+        "width": 1948,
+        "height": 1062
       },
       "score": 7
     },
     {
-      "id": "874990b399d8",
-      "slug": "kidney-drug-response-seen-in-nearly-30-of-children-with-gene",
+      "id": "72e015972d5e",
+      "slug": "breast-cancer-drug-matches-chemo-results-in-early-trial-for",
       "category": "health",
-      "headline": "Kidney drug response seen in nearly 30% of children with genetic disease",
-      "summary": "A large international study with 37 pediatric kidney centers found nearly 30% of children with genetic kidney conditions responded to calcineurin inhibitors. The drugs reduced protein in the urine of those children, a key sign of kidney function.",
-      "whyItMatters": "Gives families and doctors more information on a treatment for children's kidney disease.",
+      "headline": "Breast cancer drug matches chemo results in early trial for some women",
+      "summary": "Women with stage 2 HER2-positive breast cancer were treated with the antibody-drug conjugate trastuzumab deruxtecan (Enhertu) for 18 weeks. Their pathologic complete response rate was comparable to patients given standard chemotherapy-containing treatment, in initial phase 2 ADAPT-HER2-IV trial results.",
       "stage": "clinical-trial",
       "location": {
         "label": null,
@@ -443,98 +125,124 @@
       },
       "source": {
         "name": "Medical Xpress",
-        "url": "https://medicalxpress.com/news/2026-12-calcineurin-inhibitors-proteinuria-genetic-podocytopathies.html"
+        "url": "https://medicalxpress.com/news/2026-12-antibody-drug-conjugate-chemotherapy-free.html"
       },
-      "publishedAt": "2026-12-10T15:00:12.000Z",
+      "publishedAt": "2026-12-11T13:10:05.000Z",
       "image": {
-        "url": "https://scx1.b-cdn.net/csz/news/800a/2026/study-finds-calcineuri.jpg",
+        "url": "https://scx1.b-cdn.net/csz/news/800a/2026/mammogram.jpg",
         "kind": "publisher",
         "credit": "Photo: Medical Xpress",
-        "creditUrl": "https://medicalxpress.com/news/2026-12-calcineurin-inhibitors-proteinuria-genetic-podocytopathies.html",
+        "creditUrl": "https://medicalxpress.com/news/2026-12-antibody-drug-conjugate-chemotherapy-free.html",
         "alt": "Photo from the Medical Xpress story",
         "width": 800,
-        "height": 452
+        "height": 530
       },
       "score": 7
     },
     {
-      "id": "f95daaa7986e",
-      "slug": "nearly-4-million-syrians-return-home-after-two-years-of-tran",
-      "category": "progress",
-      "headline": "Nearly 4 million Syrians return home after two years of transition",
-      "summary": "The UN refugee agency says nearly 4 million Syrian refugees and displaced people have gone home since the political transition. It urges continued international support because humanitarian funding is falling short.",
-      "whyItMatters": "Families who fled can return home, though aid funding remains short.",
-      "stage": "milestone",
-      "location": {
-        "label": "Syria",
-        "countryCode": "SY",
-        "isGlobal": false
-      },
-      "source": {
-        "name": "UN News",
-        "url": "https://news.un.org/feed/view/en/story/2026/12/1168961"
-      },
-      "publishedAt": "2026-12-08T12:00:00.000Z",
-      "image": {
-        "url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/08-12-2026-UNHCR-Syria.jpg/image1170x530cropped.jpg",
-        "kind": "publisher",
-        "credit": "Photo: UN News",
-        "creditUrl": "https://news.un.org/feed/view/en/story/2026/12/1168961",
-        "alt": "Photo from the UN News story"
-      },
-      "score": 7
-    },
-    {
-      "id": "fb6b8550466b",
-      "slug": "sound-forest-lab-records-36-intact-forests-for-a-full-year",
-      "category": "science",
-      "headline": "Sound Forest Lab records 36 intact forests for a full year",
-      "summary": "Scientists at the Sound Forest Lab recorded sounds from 36 intact forests over a full year. The recordings create baselines that conservation projects can use to measure their success.",
-      "whyItMatters": "Helps protect forest biodiversity by showing whether conservation efforts work.",
-      "stage": "early-research",
+      "id": "7f1b7ede76e3",
+      "slug": "sei-whales-are-recovering-after-gaining-international-protec",
+      "category": "animals",
+      "headline": "Sei whales are recovering after gaining international protection",
+      "summary": "The sei whale, one of the world's largest cetaceans, is showing signs of recovery after gaining international protection, according to a new IUCN Red List update. The update also notes that the Arabian oryx continues to improve after decades of breeding and reintroduction.",
+      "stage": "happening-now",
       "location": {
         "label": null,
         "isGlobal": false
       },
       "source": {
-        "name": "Happy Eco News",
-        "url": "https://happyeconews.com/listening-to-forests-to-protect-biodiversity/"
+        "name": "Human Progress",
+        "url": "https://humanprogress.org/sei-whales-show-signs-of-recovery/"
       },
-      "publishedAt": "2026-12-09T09:00:00.000Z",
+      "publishedAt": "2026-12-10T20:56:21.000Z",
       "image": {
-        "url": "https://happyeconews.com/wp-content/uploads/2026/11/SBP-photos-4.webp",
+        "url": "https://humanprogress.org/wp-content/uploads/2026/12/image-39.png",
         "kind": "publisher",
-        "credit": "Photo: Happy Eco News",
-        "creditUrl": "https://happyeconews.com/listening-to-forests-to-protect-biodiversity/",
-        "alt": "Photo from the Happy Eco News story",
-        "width": 750,
-        "height": 563
+        "credit": "Photo: Human Progress",
+        "creditUrl": "https://humanprogress.org/sei-whales-show-signs-of-recovery/",
+        "alt": "Photo from the Human Progress story",
+        "width": 1024,
+        "height": 1024
       },
-      "score": 6
+      "score": 8
     },
     {
-      "id": "be27c4908d3c",
-      "slug": "england-s-rivers-and-estuaries-host-more-fish-species-than-t",
-      "category": "planet",
-      "headline": "England's rivers and estuaries host more fish species than two decades ago",
-      "summary": "Fish biodiversity in England's rivers and estuaries increased over the past two decades, according to a new study led by Queen Mary University of London. Migratory species such as Atlantic salmon and European eel have continued to decline.",
-      "whyItMatters": "Shows rivers and estuaries supporting a wider range of fish species.",
-      "stage": "happening-now",
+      "id": "c9e38fd8b98f",
+      "slug": "most-metastatic-breast-cancer-patients-stay-stable-after-sto",
+      "category": "health",
+      "headline": "Most metastatic breast cancer patients stay stable after stopping HER2 therapy",
+      "summary": "Patients with metastatic HER2-positive breast cancer had their disease controlled by HER2-targeted therapy for at least three years before stopping treatment. More than 88% were alive and had no disease progression one year later, in phase 2 STOP-HER2 trial results.",
+      "stage": "clinical-trial",
       "location": {
-        "label": "England, United Kingdom",
-        "countryCode": "GB",
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Medical Xpress",
+        "url": "https://medicalxpress.com/news/2026-12-patients-metastatic-breast-cancer-her2.html"
+      },
+      "publishedAt": "2026-12-11T13:10:01.000Z",
+      "image": {
+        "url": "https://scx1.b-cdn.net/csz/news/800a/2025/breast-cancer-1.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Medical Xpress",
+        "creditUrl": "https://medicalxpress.com/news/2026-12-patients-metastatic-breast-cancer-her2.html",
+        "alt": "Photo from the Medical Xpress story",
+        "width": 800,
+        "height": 530
+      },
+      "score": 7
+    },
+    {
+      "id": "133287c7ea13",
+      "slug": "rooftop-solar-sets-another-output-record-on-sunny-days-in-au",
+      "category": "energy",
+      "headline": "Rooftop solar sets another output record on sunny days in Australia",
+      "summary": "Rooftop solar generation set another record on a sunny day in Australia's most-populous state. The state's solar output has reached new highs on repeated sunny days.",
+      "stage": "milestone",
+      "location": {
+        "label": "Australia",
+        "countryCode": "AU",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "RenewEconomy",
+        "url": "https://reneweconomy.com.au/sunny-days-propel-rooftop-solar-to-fresh-generation-records-in-australias-biggest-state-grid/"
+      },
+      "publishedAt": "2026-12-11T04:03:48.000Z",
+      "image": {
+        "url": "https://reneweconomy.com.au/wp-content/uploads/2026/12/solar-nsw-dawn.jpg",
+        "kind": "publisher",
+        "credit": "Photo: RenewEconomy",
+        "creditUrl": "https://reneweconomy.com.au/sunny-days-propel-rooftop-solar-to-fresh-generation-records-in-australias-biggest-state-grid/",
+        "alt": "Photo from the RenewEconomy story",
+        "width": 1200,
+        "height": 900
+      },
+      "score": 7
+    },
+    {
+      "id": "7e8ea6b15701",
+      "slug": "genome-sequencing-gave-useful-clues-for-over-half-of-swedish",
+      "category": "health",
+      "headline": "Genome sequencing gave useful clues for over half of Swedish children's tumors",
+      "summary": "A nationwide Swedish study of 521 children with suspected solid tumors found whole-genome sequencing added clinically relevant information in 54 percent of cases. Potential treatment targets were identified in 36 percent, and treatment changed for 10 percent of the children.",
+      "stage": "clinical-trial",
+      "location": {
+        "label": "Sweden",
+        "countryCode": "SE",
         "isGlobal": false
       },
       "source": {
         "name": "Human Progress",
-        "url": "https://humanprogress.org/fish-diversity-rose-in-englands-rivers-and-estuaries/"
+        "url": "https://humanprogress.org/sequencing-found-clues-in-many-childrens-solid-tumors/"
       },
-      "publishedAt": "2026-12-09T22:35:08.000Z",
+      "publishedAt": "2026-12-10T20:52:51.000Z",
       "image": {
-        "url": "https://humanprogress.org/wp-content/uploads/2026/12/image-53.png",
+        "url": "https://humanprogress.org/wp-content/uploads/2026/12/image-44.png",
         "kind": "publisher",
         "credit": "Photo: Human Progress",
-        "creditUrl": "https://humanprogress.org/fish-diversity-rose-in-englands-rivers-and-estuaries/",
+        "creditUrl": "https://humanprogress.org/sequencing-found-clues-in-many-childrens-solid-tumors/",
         "alt": "Photo from the Human Progress story",
         "width": 1024,
         "height": 1024
@@ -542,84 +250,52 @@
       "score": 7
     },
     {
-      "id": "18c1ec150e06",
-      "slug": "america-s-first-offshore-wind-project-marks-ten-years-of-pow",
-      "category": "energy",
-      "headline": "America's first offshore wind project marks ten years of power",
-      "summary": "Environmental advocates are celebrating ten years of offshore wind power in the US. December 12 marks a decade since America's first offshore wind project, which advocates say provides clean, affordable, and reliable power.",
-      "whyItMatters": "Communities gain clean, affordable, and reliable electricity from offshore wind.",
-      "stage": "milestone",
+      "id": "fe3c28b03fb4",
+      "slug": "california-launches-statewide-campaign-to-improve-school-att",
+      "category": "learning",
+      "headline": "California launches statewide campaign to improve school attendance",
+      "summary": "State Superintendent Tony Thurmond and Richard Barrera announced a statewide attendance campaign called Here Takes All of Us. Chronic absenteeism fell to 18.3% last year but remains above the prepandemic level of 12.1%.",
+      "whyItMatters": "Students should aim to miss fewer than five days each year.",
+      "stage": "happening-now",
       "location": {
-        "label": "United States",
+        "label": "California, United States",
         "countryCode": "US",
         "isGlobal": false
       },
       "source": {
-        "name": "CleanTechnica",
-        "url": "https://cleantechnica.com/2026/12/08/environmental-advocates-renew-support-for-offshore-wind-as-americas-first-offshore-wind-project-reaches-a-decade-of-power/"
+        "name": "EdSource",
+        "url": "https://edsource.org/updates/california-launches-statewide-school-attendance-campaign"
       },
-      "publishedAt": "2026-12-09T00:07:17.000Z",
+      "publishedAt": "2026-12-10T04:38:03.000Z",
       "image": {
-        "url": "https://cleantechnica.com/wp-content/uploads/2024/06/wind-6-20-17-e1717528545918.jpg",
-        "kind": "publisher",
-        "credit": "Photo: CleanTechnica",
-        "creditUrl": "https://cleantechnica.com/2026/12/08/environmental-advocates-renew-support-for-offshore-wind-as-americas-first-offshore-wind-project-reaches-a-decade-of-power/",
-        "alt": "Photo from the CleanTechnica story",
-        "width": 800,
-        "height": 445
+        "kind": "none",
+        "alt": ""
       },
       "score": 7
     },
     {
-      "id": "e9ebb7c56516",
-      "slug": "mri-identifies-early-breast-cancer-patients-who-can-skip-rad",
-      "category": "health",
-      "headline": "MRI identifies early breast cancer patients who can skip radiotherapy",
-      "summary": "Preoperative MRI identified stage 1 breast cancer patients who could safely skip radiotherapy after breast-conserving surgery. Ten-year follow-up data, presented at the San Antonio Breast Cancer Symposium in December 2026, showed this.",
-      "whyItMatters": "Helps spare some patients a course of radiotherapy after surgery.",
-      "stage": "clinical-trial",
-      "location": {
-        "label": null,
-        "isGlobal": false
-      },
-      "source": {
-        "name": "Medical Xpress",
-        "url": "https://medicalxpress.com/news/2026-12-mri-patients-early-stage-breast.html"
-      },
-      "publishedAt": "2026-12-10T13:10:04.000Z",
-      "image": {
-        "url": "https://scx1.b-cdn.net/csz/news/800a/2026/mri-scan-1.jpg",
-        "kind": "publisher",
-        "credit": "Photo: Medical Xpress",
-        "creditUrl": "https://medicalxpress.com/news/2026-12-mri-patients-early-stage-breast.html",
-        "alt": "Photo from the Medical Xpress story",
-        "width": 800,
-        "height": 530
-      },
-      "score": 7
-    },
-    {
-      "id": "ae6a01c7a8ab",
-      "slug": "japan-court-orders-recognition-of-same-sex-marriage-made-abr",
-      "category": "progress",
-      "headline": "Japan court orders recognition of same-sex marriage made abroad",
-      "summary": "A family court in Japan ordered the city of Amagasaki to register a marriage between two women who wed in France. It is the first known Japanese ruling to recognize a same-sex couple married abroad as legally married at home.",
+      "id": "5f6cd670e2d6",
+      "slug": "mexico-passes-first-national-animal-welfare-law-with-470-vot",
+      "category": "animals",
+      "headline": "Mexico passes first national animal welfare law with 470 votes to zero",
+      "summary": "Mexico's lower house passed the country's first national animal welfare law 470 to zero, after the Senate approved it in September. The law defines animals as sentient beings, including farmed animals, and takes effect 60 days after it is published.",
+      "whyItMatters": "Covers food animals, over two billion consumed in Mexico in 2025.",
       "stage": "approved",
       "location": {
-        "label": "Amagasaki, Japan",
-        "countryCode": "JP",
+        "label": "Mexico",
+        "countryCode": "MX",
         "isGlobal": false
       },
       "source": {
         "name": "The Optimist Daily",
-        "url": "https://www.optimistdaily.com/2026/12/same-sex-marriage-in-japan-gets-its-first-court-recognition/"
+        "url": "https://www.optimistdaily.com/2026/12/470-votes-to-zero-mexico-passes-its-first-national-animal-welfare-law/"
       },
-      "publishedAt": "2026-12-08T00:00:12.000Z",
+      "publishedAt": "2026-12-11T00:00:39.000Z",
       "image": {
-        "url": "https://www.optimistdaily.com/wp-content/uploads/judge-wooden-mallet-symbol-of-Depositphotos_255507734_S.jpg",
+        "url": "https://www.optimistdaily.com/wp-content/uploads/selective-focus-grey-piglet-standing-Depositphotos_221396858_S.jpg",
         "kind": "publisher",
         "credit": "Photo: The Optimist Daily",
-        "creditUrl": "https://www.optimistdaily.com/2026/12/same-sex-marriage-in-japan-gets-its-first-court-recognition/",
+        "creditUrl": "https://www.optimistdaily.com/2026/12/470-votes-to-zero-mexico-passes-its-first-national-animal-welfare-law/",
         "alt": "Photo from the The Optimist Daily story",
         "width": 1000,
         "height": 667
@@ -627,241 +303,256 @@
       "score": 7
     },
     {
-      "id": "8b14c2f76f00",
-      "slug": "teen-sells-chicken-eggs-to-fund-school-supplies-in-zimbabwe",
-      "category": "kindness",
-      "headline": "Teen sells chicken eggs to fund school supplies in Zimbabwe",
-      "summary": "A 14-year-old from Fort Worth has spent two years raising chickens and selling eggs. The money goes to a nonprofit that buys school supplies for students in Zimbabwe, where his family has roots.",
-      "whyItMatters": "Students in Zimbabwe gain school supplies through a teenager's egg sales.",
+      "id": "d5214c494c87",
+      "slug": "us-wind-output-rose-9-4-in-first-nine-months-of-2026",
+      "category": "energy",
+      "headline": "US wind output rose 9.4% in first nine months of 2026",
+      "summary": "US wind farms generated 9.4% more electricity in the first nine months of 2026 than a year earlier. The Energy Information Administration expects nearly 10 gigawatts of new wind capacity in 2027, bringing the total to 179 gigawatts.",
+      "whyItMatters": "That is about 20 GW above the end of 2025 total.",
       "stage": "happening-now",
       "location": {
-        "label": "Fort Worth, Texas",
+        "label": "United States",
         "countryCode": "US",
         "isGlobal": false
       },
       "source": {
-        "name": "Good News Network",
-        "url": "https://www.goodnewsnetwork.org/teen-turns-chicken-coop-into-support-for-students-in-zimbabwe/"
+        "name": "Electrek",
+        "url": "https://electrek.co/2026/12/10/us-wind-power-jumped-9-4-percent-what-to-expect-in-2027/"
       },
-      "publishedAt": "2026-12-09T19:34:53.000Z",
+      "publishedAt": "2026-12-10T22:42:52.000Z",
       "image": {
-        "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/chicken-coop-23441280253648vsmi-1.jpg",
+        "url": "https://electrek.co/wp-content/uploads/sites/3/2026/12/SARENS_Onshore-Wind.jpg?quality=82&strip=all&w=1600",
         "kind": "publisher",
-        "credit": "Photo: Good News Network",
-        "creditUrl": "https://www.goodnewsnetwork.org/teen-turns-chicken-coop-into-support-for-students-in-zimbabwe/",
-        "alt": "Photo from the Good News Network story",
-        "width": 1280,
-        "height": 853
+        "credit": "Photo: Electrek",
+        "creditUrl": "https://electrek.co/2026/12/10/us-wind-power-jumped-9-4-percent-what-to-expect-in-2027/",
+        "alt": "Photo from the Electrek story",
+        "width": 1600,
+        "height": 800
       },
       "score": 7
     },
     {
-      "id": "eae24a0a5925",
-      "slug": "drone-collects-humpback-whale-dna-from-blows-without-disturb",
-      "category": "science",
-      "headline": "Drone collects humpback whale DNA from blows without disturbing the animals",
-      "summary": "Researchers flew a drone through the blows of humpback whales foraging off British Columbia, Canada, and collected genetic material. The method avoids the usual approach of pulling a tiny skin and blubber sample from the animals.",
-      "whyItMatters": "Lets scientists study whale DNA without bothering the animals.",
+      "id": "e662b01fc4c3",
+      "slug": "early-study-examines-nemolizumab-for-itch-in-patients-with-c",
+      "category": "health",
+      "headline": "Early study examines nemolizumab for itch in patients with cancer",
+      "summary": "A Mount Sinai study offers early real-world evidence on nemolizumab, a biologic that targets a key itch pathway. The evidence covers its use as a treatment option for patients with active or past cancer and hard-to-treat skin conditions.",
       "stage": "early-research",
       "location": {
-        "label": "British Columbia, Canada",
-        "countryCode": "CA",
-        "isGlobal": false
-      },
-      "source": {
-        "name": "Smithsonian Magazine",
-        "url": "https://www.smithsonianmag.com/smart-news/scientists-flew-a-drone-through-whale-blows-to-collect-the-creatures-snot-its-a-promising-new-way-to-sample-the-animals-dna-180989994/"
-      },
-      "publishedAt": "2026-12-08T16:20:08.000Z",
-      "image": {
-        "url": "https://th-thumbnailer.cdn-si-edu.com/KRuBEiwSUCCDALVJf-U-x_IJ9E8=/fit-in/1600x0/filters:focal(2690x1793:2691x1794)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/1c/5b/1c5b22a0-9839-4768-9bf8-c33d298c0a27/drone-blow-sampling-nccs.jpeg",
-        "kind": "publisher",
-        "credit": "Photo: Smithsonian Magazine",
-        "creditUrl": "https://www.smithsonianmag.com/smart-news/scientists-flew-a-drone-through-whale-blows-to-collect-the-creatures-snot-its-a-promising-new-way-to-sample-the-animals-dna-180989994/",
-        "alt": "Photo from the Smithsonian Magazine story",
-        "width": 1599,
-        "height": 1066
-      },
-      "score": 6
-    },
-    {
-      "id": "f78060c5df4b",
-      "slug": "bristol-adds-wetland-features-to-roofs-roads-and-harbors",
-      "category": "community",
-      "headline": "Bristol adds wetland features to roofs, roads, and harbors",
-      "summary": "The city is letting rainwater collect in wetlands on rooftops, streets, and harbors instead of rushing into drains. This matters because heavy storms can overwhelm pipes and spill sewage into rivers.",
-      "whyItMatters": "Fewer sewage spills could mean cleaner rivers for people and wildlife.",
-      "stage": "happening-now",
-      "location": {
-        "label": "Bristol, United Kingdom",
-        "countryCode": "GB",
-        "isGlobal": false
-      },
-      "source": {
-        "name": "The Optimist Daily",
-        "url": "https://www.optimistdaily.com/2026/12/why-bristol-is-turning-rooftops-streets-and-harbors-into-wetlands/"
-      },
-      "publishedAt": "2026-12-10T00:00:17.000Z",
-      "image": {
-        "url": "https://www.optimistdaily.com/wp-content/uploads/bristol-Depositphotos_4464312_S.jpg",
-        "kind": "publisher",
-        "credit": "Photo: The Optimist Daily",
-        "creditUrl": "https://www.optimistdaily.com/2026/12/why-bristol-is-turning-rooftops-streets-and-harbors-into-wetlands/",
-        "alt": "Photo from the The Optimist Daily story",
-        "width": 1000,
-        "height": 667
-      },
-      "score": 6
-    },
-    {
-      "id": "74f9fd5b59a3",
-      "slug": "rainfall-returns-to-sahel-reviving-farms-and-endangered-wild",
-      "category": "planet",
-      "headline": "Rainfall returns to Sahel, reviving farms and endangered wildlife",
-      "summary": "Decades of higher annual rainfall have refilled rivers, lakes, and underground water across the Sahel region. Farmers and endangered wildlife are benefiting from the revival.",
-      "whyItMatters": "Farmers and endangered animals gain water after decades of drought.",
-      "stage": "happening-now",
-      "location": {
-        "label": null,
-        "isGlobal": false
-      },
-      "source": {
-        "name": "Good News Network",
-        "url": "https://www.goodnewsnetwork.org/farmers-and-wildlife-alike-flourishing-with-drought-busting-weather-trends-in-north-africa/"
-      },
-      "publishedAt": "2026-12-08T14:00:29.000Z",
-      "image": {
-        "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Rainfall-in-North-Africa-credit-Andrew-Corbley-%C2%A9-1.jpg",
-        "kind": "publisher",
-        "credit": "Photo: Good News Network",
-        "creditUrl": "https://www.goodnewsnetwork.org/farmers-and-wildlife-alike-flourishing-with-drought-busting-weather-trends-in-north-africa/",
-        "alt": "Photo from the Good News Network story",
-        "width": 1333,
-        "height": 750
-      },
-      "score": 7
-    },
-    {
-      "id": "16c7097f903d",
-      "slug": "some-breast-cancer-patients-can-safely-skip-lymph-node-surge",
-      "category": "health",
-      "headline": "Some breast cancer patients can safely skip lymph node surgery",
-      "summary": "In the NEONOD2 clinical trial, skipping axillary lymph node dissection was not linked to worse cancer outcomes in patients with small cancer spread after neoadjuvant therapy. Results were presented at the San Antonio Breast Cancer Symposium, held in December 2026.",
-      "whyItMatters": "Offers a way to avoid lymph node surgery for some patients.",
-      "stage": "clinical-trial",
-      "location": {
         "label": null,
         "isGlobal": false
       },
       "source": {
         "name": "Medical Xpress",
-        "url": "https://medicalxpress.com/news/2026-12-axillary-safely-omitted-breast-cancer.html"
+        "url": "https://medicalxpress.com/news/2026-12-biologic-drug-persistent-patients-cancer.html"
       },
-      "publishedAt": "2026-12-10T13:10:02.000Z",
+      "publishedAt": "2026-12-11T15:20:09.000Z",
       "image": {
-        "url": "https://scx1.b-cdn.net/csz/news/800a/2022/breast-cancer-3.jpg",
+        "url": "https://scx1.b-cdn.net/csz/news/800a/2026/cancer-patient-2.jpg",
         "kind": "publisher",
         "credit": "Photo: Medical Xpress",
-        "creditUrl": "https://medicalxpress.com/news/2026-12-axillary-safely-omitted-breast-cancer.html",
+        "creditUrl": "https://medicalxpress.com/news/2026-12-biologic-drug-persistent-patients-cancer.html",
         "alt": "Photo from the Medical Xpress story",
         "width": 800,
         "height": 530
       },
-      "score": 7
+      "score": 6
     },
     {
-      "id": "6e59e8e5c442",
-      "slug": "dozens-of-queensland-farmers-volunteer-to-harvest-injured-fi",
-      "category": "kindness",
-      "headline": "Dozens of Queensland farmers volunteer to harvest injured firefighter's barley",
-      "summary": "Dozens of farmers in Queensland, Australia, have volunteered to harvest the barley of a firefighter who was hurt battling blazes in his hometown. He is a farmer, firefighter, and father of four, and he had responded to a major crop fire in the region.",
-      "whyItMatters": "Shows neighbors stepping up to support a community member after an injury.",
+      "id": "eca4472b4454",
+      "slug": "north-carolina-district-gives-every-kindergartner-10-free-bo",
+      "category": "learning",
+      "headline": "North Carolina district gives every kindergartner 10 free books",
+      "summary": "Durham Public Schools partnered with Book Harvest, a nonprofit, to give 10 new books to all 2,300 kindergartners this fall. Each book has a QR code that links parents to tips on reading with kids.",
+      "whyItMatters": "Book Harvest also serves eight hospitals and runs a summer book program in four states.",
       "stage": "happening-now",
       "location": {
-        "label": "Queensland, Australia",
-        "countryCode": "AU",
-        "isGlobal": false
-      },
-      "source": {
-        "name": "Good News Network",
-        "url": "https://www.goodnewsnetwork.org/local-farmers-volunteer-to-harvest-firefighters-barley-after-he-was-injured-battling-crop-fires/"
-      },
-      "publishedAt": "2026-12-08T12:30:08.000Z",
-      "image": {
-        "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/supplied-to-ABC-News-Phil-Down-e1796715123311.jpg",
-        "kind": "publisher",
-        "credit": "Photo: Good News Network",
-        "creditUrl": "https://www.goodnewsnetwork.org/local-farmers-volunteer-to-harvest-firefighters-barley-after-he-was-injured-battling-crop-fires/",
-        "alt": "Photo from the Good News Network story",
-        "width": 1124,
-        "height": 635
-      },
-      "score": 7
-    },
-    {
-      "id": "03190e72682a",
-      "slug": "san-jose-requires-data-centers-to-use-renewable-energy",
-      "category": "energy",
-      "headline": "San José requires data centers to use renewable energy",
-      "summary": "San José approved new standards for data centers, bucking a wider trend of moratoriums. Under the rules, data centers must use renewable energy and either recycled water or low-water systems.",
-      "whyItMatters": "Cuts water use and pushes data centers toward cleaner power.",
-      "stage": "approved",
-      "location": {
-        "label": "San José, California",
+        "label": "Durham, North Carolina",
         "countryCode": "US",
         "isGlobal": false
       },
       "source": {
-        "name": "KQED",
-        "url": "https://ww2.kqed.org/news/2026/12/09/san-jose-approves-data-center-standards-bucking-moratorium-trend/"
+        "name": "The Hechinger Report",
+        "url": "https://hechingerreport.org/helping-parents-read-to-children/"
       },
-      "publishedAt": "2026-12-09T17:43:25.000Z",
+      "publishedAt": "2026-12-11T15:22:16.000Z",
       "image": {
-        "url": "https://cdn.kqed.org/wp-content/uploads/sites/10/2026/12/261002-DATACENTERFILE-JG-05_qed-4d760d9e.jpg",
+        "url": "https://i0.wp.com/hechingerreport.org/wp-content/uploads/2026/12/Adriane-Burnett-reads-to-her-son-Karter-FEAT-scaled-1.jpg?fit=1024%2C683&ssl=1",
         "kind": "publisher",
-        "credit": "Photo: KQED",
-        "creditUrl": "https://ww2.kqed.org/news/2026/12/09/san-jose-approves-data-center-standards-bucking-moratorium-trend/",
-        "alt": "Photo from the KQED story",
-        "width": 1999,
-        "height": 1333
+        "credit": "Photo: The Hechinger Report",
+        "creditUrl": "https://hechingerreport.org/helping-parents-read-to-children/",
+        "alt": "Photo from the The Hechinger Report story",
+        "width": 1024,
+        "height": 683
       },
       "score": 6
     },
     {
-      "id": "9028a19acb56",
-      "slug": "supreme-court-upholds-wage-and-safety-rules-for-detained-peo",
-      "category": "progress",
-      "headline": "Supreme Court upholds wage and safety rules for detained people",
-      "summary": "The US Supreme Court turned down appeals from Geo Group, leaving in place protections for people in civil confinement. The decisions confirm that states can apply minimum wage standards to them and check on their health and safety.",
-      "whyItMatters": "People held in civil confinement stay covered by wage and safety protections.",
-      "stage": "approved",
+      "id": "06082a7deb67",
+      "slug": "brazil-creates-new-jaguar-refuge-linking-protected-areas-wit",
+      "category": "planet",
+      "headline": "Brazil creates new jaguar refuge linking protected areas with Bolivia",
+      "summary": "Brazil created a new jaguar refuge in the Pantanal wetlands on Thursday. The zone, larger than Belgium, will connect protected areas across Brazil and Bolivia, according to a conservation group.",
+      "stage": "milestone",
+      "location": {
+        "label": "Pantanal wetlands, Brazil",
+        "countryCode": "BR",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Phys.org",
+        "url": "https://phys.org/news/2026-12-brazil-jaguar-reserve-key-wildlife.html"
+      },
+      "publishedAt": "2026-12-11T11:20:01.000Z",
+      "image": {
+        "url": "https://scx1.b-cdn.net/csz/news/800a/2026/the-pantanal-is-home-t.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Phys.org",
+        "creditUrl": "https://phys.org/news/2026-12-brazil-jaguar-reserve-key-wildlife.html",
+        "alt": "Photo from the Phys.org story",
+        "width": 800,
+        "height": 552
+      },
+      "score": 8
+    },
+    {
+      "id": "a63b39782b01",
+      "slug": "ethiopia-expands-safe-drinking-water-to-more-than-85-million",
+      "category": "poverty",
+      "headline": "Ethiopia expands safe drinking water to more than 85 million people",
+      "summary": "Ethiopia has raised safe drinking water coverage to about 70%, reaching more than 85 million people nationwide. President Taye Atske-Selassie announced the figure at the 2026 United Nations Water Conference in Abu Dhabi.",
+      "stage": "milestone",
+      "location": {
+        "label": "Ethiopia",
+        "countryCode": "ET",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "AllAfrica",
+        "url": "https://allafrica.com/stories/202612110126.html"
+      },
+      "publishedAt": "2026-12-11T05:20:27.000Z",
+      "image": {
+        "kind": "none",
+        "alt": ""
+      },
+      "score": 8
+    },
+    {
+      "id": "76c325baeeee",
+      "slug": "thai-rangers-free-trapped-elephant-calf-and-reunite-it-with",
+      "category": "animals",
+      "headline": "Thai rangers free trapped elephant calf and reunite it with mom",
+      "summary": "Rangers at the Phu Wua Wildlife Sanctuary in northeast Thailand rescued an elephant calf that had been separated from its mother. The calf was stuck in a crevice just its size and could only call out to the nearby herd.",
+      "stage": "milestone",
+      "location": {
+        "label": "Phu Wua Wildlife Sanctuary, Thailand",
+        "countryCode": "TH",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Good News Network",
+        "url": "https://www.goodnewsnetwork.org/rangers-rescue-elephant-calf-from-elephant-calf-sized-crevice-reuniting-it-with-mom/"
+      },
+      "publishedAt": "2026-12-10T20:30:15.000Z",
+      "image": {
+        "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Image-from-the-Department-of-National-Parks-Wildlife-and-Plant-Conservation-3.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Good News Network",
+        "creditUrl": "https://www.goodnewsnetwork.org/rangers-rescue-elephant-calf-from-elephant-calf-sized-crevice-reuniting-it-with-mom/",
+        "alt": "Photo from the Good News Network story",
+        "width": 750,
+        "height": 560
+      },
+      "score": 7
+    },
+    {
+      "id": "03e34ba4d043",
+      "slug": "ppc-group-brings-greece-s-first-4-hour-battery-storage-onlin",
+      "category": "energy",
+      "headline": "PPC Group brings Greece's first 4-hour battery storage online",
+      "summary": "PPC Group, Greece's largest electric utility, has put the country's first 4-hour duration large-scale battery energy storage system into operation. The 4-hour duration means it can supply power for four hours.",
+      "stage": "milestone",
+      "location": {
+        "label": "Greece",
+        "countryCode": "GR",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Energy-Storage.news",
+        "url": "https://www.energy-storage.news/utility-ppc-group-brings-greeces-first-4-hour-duration-large-scale-bess-online/"
+      },
+      "publishedAt": "2026-12-10T11:08:38.000Z",
+      "image": {
+        "url": "https://www.energy-storage.news/wp-content/uploads/2026/12/ppc-group-greece-amyntaios-via-LinkedIn.jpeg",
+        "kind": "publisher",
+        "credit": "Photo: Energy-Storage.news",
+        "creditUrl": "https://www.energy-storage.news/utility-ppc-group-brings-greeces-first-4-hour-duration-large-scale-bess-online/",
+        "alt": "Photo from the Energy-Storage.news story",
+        "width": 1280,
+        "height": 720
+      },
+      "score": 7
+    },
+    {
+      "id": "377880d21827",
+      "slug": "philadelphia-lets-homeowners-repay-back-taxes-in-income-base",
+      "category": "community",
+      "headline": "Philadelphia lets homeowners repay back taxes in income-based monthly installments",
+      "summary": "Philadelphia's Owner-Occupied Payment Agreement program lets eligible homeowners pay off back property taxes in monthly installments. Payments are set by income, which is one of the city's more unusual approaches to delinquent taxes.",
+      "whyItMatters": "Aims to keep longtime homeowners from losing homes over back taxes.",
+      "stage": "happening-now",
+      "location": {
+        "label": "Philadelphia, Pennsylvania",
+        "countryCode": "US",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Next City",
+        "url": "https://nextcity.org/urbanist-news/philadelphia-built-a-safety-net-to-keep-longtime-homeowners-from-losing-the"
+      },
+      "publishedAt": "2026-12-10T13:00:00.000Z",
+      "image": {
+        "kind": "none",
+        "alt": ""
+      },
+      "score": 7
+    },
+    {
+      "id": "b78ea796a11d",
+      "slug": "us-teen-drug-abstention-stays-at-historically-high-levels",
+      "category": "health",
+      "headline": "US teen drug abstention stays at historically high levels",
+      "summary": "A nationally representative survey finds teenagers continue to avoid substance use at historically high levels, extending a trend seen since 2021. The 2026 Monitoring the Future study polled eighth, 10th and 12th graders.",
+      "whyItMatters": "The annual survey has been run since 1975 by researchers at the University of Michigan.",
+      "stage": "milestone",
       "location": {
         "label": "United States",
         "countryCode": "US",
         "isGlobal": false
       },
       "source": {
-        "name": "KQED",
-        "url": "https://ww2.kqed.org/news/2026/12/09/us-supreme-court-rejects-geo-groups-appeals-affirms-wage-and-safety-protections-for-detainees/"
+        "name": "Medical Xpress",
+        "url": "https://medicalxpress.com/news/2026-12-teens-abstain-drug-historically-high.html"
       },
-      "publishedAt": "2026-12-09T19:32:28.000Z",
+      "publishedAt": "2026-12-11T15:00:12.000Z",
       "image": {
-        "url": "https://cdn.kqed.org/wp-content/uploads/sites/10/2026/12/DetentionWagesGetty-28847988.jpg",
+        "url": "https://scx1.b-cdn.net/csz/news/800a/2026/alcohol-use.jpg",
         "kind": "publisher",
-        "credit": "Photo: KQED",
-        "creditUrl": "https://ww2.kqed.org/news/2026/12/09/us-supreme-court-rejects-geo-groups-appeals-affirms-wage-and-safety-protections-for-detainees/",
-        "alt": "Photo from the KQED story",
-        "width": 2000,
-        "height": 1333
+        "credit": "Photo: Medical Xpress",
+        "creditUrl": "https://medicalxpress.com/news/2026-12-teens-abstain-drug-historically-high.html",
+        "alt": "Photo from the Medical Xpress story",
+        "width": 800,
+        "height": 530
       },
       "score": 6
     },
     {
-      "id": "77bad9833b69",
-      "slug": "nasa-s-roman-telescope-shares-first-images-while-still-en-ro",
-      "category": "science",
-      "headline": "NASA's Roman telescope shares first images while still en route",
-      "summary": "NASA's Nancy Grace Roman Space Telescope has taken its first images, though it is still traveling to its final destination. Over the next several years it will capture fine detail across vast areas of space, hunting exoplanets and probing dark matter.",
+      "id": "21f7b1a5a9fc",
+      "slug": "library-of-congress-adds-25-films-to-national-film-registry",
+      "category": "learning",
+      "headline": "Library of Congress adds 25 films to National Film Registry",
+      "summary": "The Library of Congress added 25 films to the National Film Registry for preservation, chosen for cultural, historical or aesthetic significance. The list includes a 60-second hand-colored clip from 1906, several children's movies such as Finding Nemo, and one Best Picture winner, Rain Man.",
       "stage": "milestone",
       "location": {
         "label": null,
@@ -869,9 +560,9 @@
       },
       "source": {
         "name": "Smithsonian Magazine",
-        "url": "https://www.smithsonianmag.com/smart-news/see-the-first-dazzling-images-snapped-by-nasas-nancy-grace-roman-space-telescope-which-is-still-en-route-to-its-final-destination-180989997/"
+        "url": "https://www.smithsonianmag.com/smart-news/from-finding-nemo-to-9-to-5-these-25-culturally-historically-or-aesthetically-significant-movies-are-now-joining-the-national-film-registry-for-preservation-180990015/"
       },
-      "publishedAt": "2026-12-07T21:50:14.000Z",
+      "publishedAt": "2026-12-10T18:50:34.000Z",
       "image": {
         "kind": "none",
         "alt": ""
@@ -879,44 +570,309 @@
       "score": 6
     },
     {
-      "id": "7e1df9e7f81d",
-      "slug": "detroit-food-network-s-two-decades-of-work-builds-a-farmer-c",
-      "category": "community",
-      "headline": "Detroit food network's two decades of work builds a farmer community",
-      "summary": "The Detroit Black Community Food Sovereignty Network has spent two decades organizing, helping build a resilient community of farmers in Detroit. The work is credited with helping make the city a leader in urban agriculture.",
-      "whyItMatters": "Supports local farmers and community-led food growing in the city.",
+      "id": "6682ef59f478",
+      "slug": "waymo-self-driving-cars-have-fewer-claims-than-human-drivers",
+      "category": "progress",
+      "headline": "Waymo self-driving cars have fewer claims than human drivers",
+      "summary": "A Swiss Re study of 220.7 million autonomous miles found Waymo cars had 93.7% fewer property damage claims and 95.2% fewer bodily injury claims than human drivers. Reductions stayed above 90% against newer cars with driver assistance systems and the lowest-risk drivers.",
+      "whyItMatters": "Swiss Re says the safety advantage grew as operations expanded.",
       "stage": "happening-now",
       "location": {
-        "label": "Detroit, Michigan",
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Human Progress",
+        "url": "https://humanprogress.org/waymo-cars-had-fewer-claims-than-humans-in-5-us-metros/"
+      },
+      "publishedAt": "2026-12-11T15:57:53.000Z",
+      "image": {
+        "url": "https://humanprogress.org/wp-content/uploads/2026/12/image-61-680x680.png",
+        "kind": "publisher",
+        "credit": "Photo: Human Progress",
+        "creditUrl": "https://humanprogress.org/waymo-cars-had-fewer-claims-than-humans-in-5-us-metros/",
+        "alt": "Photo from the Human Progress story",
+        "width": 680,
+        "height": 680
+      },
+      "score": 6
+    },
+    {
+      "id": "2f5a122417d1",
+      "slug": "facebook-post-by-florida-teacher-leads-to-two-kidney-transpl",
+      "category": "kindness",
+      "headline": "Facebook post by Florida teacher leads to two kidney transplants",
+      "summary": "Kathy DeBellis, a Seminole High School AP History teacher with polycystic kidney disease, shared her story on Facebook earlier this year while facing dialysis without a transplant. Her post set off a chain reaction that resulted in two life-saving kidney transplants.",
+      "stage": "milestone",
+      "location": {
+        "label": "Florida, United States",
         "countryCode": "US",
         "isGlobal": false
       },
       "source": {
-        "name": "Civil Eats",
-        "url": "https://civileats.com/2026/12/09/the-organizers-who-helped-detroit-became-a-leader-in-urban-agriculture/"
+        "name": "Good News Network",
+        "url": "https://www.goodnewsnetwork.org/facebook-post-kidney-transplants-pinellas-teachers/"
       },
-      "publishedAt": "2026-12-09T09:00:32.000Z",
+      "publishedAt": "2026-12-11T14:36:22.000Z",
       "image": {
-        "url": "https://civileats.com/wp-content/uploads/2026/12/261209-Farming-250-Detroit-Ag-hero.png",
+        "kind": "none",
+        "alt": ""
+      },
+      "score": 7
+    },
+    {
+      "id": "3ba69cf2814a",
+      "slug": "new-pet-scan-detects-more-ovarian-cancer-spread-than-ct",
+      "category": "health",
+      "headline": "New PET scan detects more ovarian cancer spread than CT",
+      "summary": "FAPI PET showed significantly higher sensitivity than contrast-enhanced CT for assessing tumor spread in ovarian cancer patients. The difference was especially clear in surgically challenging regions of the abdomen.",
+      "stage": "clinical-trial",
+      "location": {
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "News-Medical",
+        "url": "https://www.news-medical.net/news/20261210/FAPI-PET-outperforms-contrast-enhanced-CT-in-detecting-ovarian-cancer-spread.aspx"
+      },
+      "publishedAt": "2026-12-11T03:34:00.000Z",
+      "image": {
+        "kind": "none",
+        "alt": ""
+      },
+      "score": 6
+    },
+    {
+      "id": "79515810ae10",
+      "slug": "alps-gain-1-55-million-hectares-of-forest-since-early-1800s",
+      "category": "planet",
+      "headline": "Alps gain 1.55 million hectares of forest since early 1800s",
+      "summary": "Forest area in the Alps has grown by 1.55 million hectares (3.83 million acres) since the early 19th century, roughly twice the size of South Tyrol. Growth came in phases, most notably in the Italian and French southern Alps.",
+      "stage": "early-research",
+      "location": {
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Phys.org",
+        "url": "https://phys.org/news/2026-12-quarter-today-alpine-forests-grown.html"
+      },
+      "publishedAt": "2026-12-09T17:00:06.000Z",
+      "image": {
+        "kind": "none",
+        "alt": ""
+      },
+      "score": 6
+    },
+    {
+      "id": "ab657b73d837",
+      "slug": "amherst-county-habitat-builds-its-first-concrete-walled-home",
+      "category": "poverty",
+      "headline": "Amherst County Habitat builds its first concrete-walled home in Virginia",
+      "summary": "Amherst County Habitat for Humanity built its first home using insulated concrete form construction, with a US$15,000 Habitat Strong grant. The walls resist extreme weather and fire, and the design lasts about 300 years with little maintenance.",
+      "whyItMatters": "Its first ICF home is for a 51-year-old retail worker and mother of two.",
+      "stage": "milestone",
+      "location": {
+        "label": "Amherst County, Virginia",
+        "countryCode": "US",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Habitat for Humanity",
+        "url": "https://www.habitat.org/stories/safe-at-home"
+      },
+      "publishedAt": "2026-12-10T19:02:41.000Z",
+      "image": {
+        "kind": "none",
+        "alt": ""
+      },
+      "score": 6
+    },
+    {
+      "id": "9ccc0bfd75ab",
+      "slug": "wildfire-burned-orangutan-starts-recovery-at-borneo-rehab-ce",
+      "category": "animals",
+      "headline": "Wildfire-burned orangutan starts recovery at Borneo rehab center",
+      "summary": "An orangutan rescued from wildfires in West Kalimantan is eating well at a rehabilitation facility on Indonesian Borneo. Bulking up is an important part of recovery for rescued animals like it.",
+      "stage": "happening-now",
+      "location": {
+        "label": "West Kalimantan, Indonesia",
+        "countryCode": "ID",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Phys.org",
+        "url": "https://phys.org/news/2026-12-hungry-indonesian-orangutans-rehab-center.html"
+      },
+      "publishedAt": "2026-12-11T11:00:02.000Z",
+      "image": {
+        "url": "https://scx1.b-cdn.net/csz/news/800a/2026/a-female-and-a-young-b.jpg",
         "kind": "publisher",
-        "credit": "Photo: Civil Eats",
-        "creditUrl": "https://civileats.com/2026/12/09/the-organizers-who-helped-detroit-became-a-leader-in-urban-agriculture/",
-        "alt": "Photo from the Civil Eats story",
-        "width": 1200,
-        "height": 800
+        "credit": "Photo: Phys.org",
+        "creditUrl": "https://phys.org/news/2026-12-hungry-indonesian-orangutans-rehab-center.html",
+        "alt": "Photo from the Phys.org story",
+        "width": 800,
+        "height": 532
+      },
+      "score": 6
+    },
+    {
+      "id": "6c8fc504b149",
+      "slug": "taiwan-exempts-facade-mounted-solar-panels-from-a-building-p",
+      "category": "energy",
+      "headline": "Taiwan exempts facade-mounted solar panels from a building permit",
+      "summary": "Taiwan amended its rules to exempt solar systems attached to building facades from a miscellaneous license under its Building Act. Systems must sit within 0.5 meters of the wall and at least 3 meters above the ground.",
+      "whyItMatters": "Systems above vehicle access roads must keep 4.6 meters of clearance.",
+      "stage": "approved",
+      "location": {
+        "label": "Taiwan",
+        "countryCode": "TW",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "pv magazine",
+        "url": "https://www.pv-magazine.com/2026/12/11/taiwan-eases-permitting-requirements-for-building-mounted-solar/"
+      },
+      "publishedAt": "2026-12-11T11:30:00.000Z",
+      "image": {
+        "url": "https://www.pv-magazine.com/wp-content/uploads/2026/09/BAPV_solar-facade-1536x864-1.jpg",
+        "kind": "publisher",
+        "credit": "Photo: pv magazine",
+        "creditUrl": "https://www.pv-magazine.com/2026/12/11/taiwan-eases-permitting-requirements-for-building-mounted-solar/",
+        "alt": "Photo from the pv magazine story",
+        "width": 1536,
+        "height": 864
+      },
+      "score": 6
+    },
+    {
+      "id": "3ac66362af14",
+      "slug": "volunteers-in-northern-kenya-escort-children-to-school-past",
+      "category": "community",
+      "headline": "Volunteers in northern Kenya escort children to school past elephants",
+      "summary": "A pilot program in northern Kenya uses community volunteers to chaperone groups of schoolchildren along routes that elephants often share. Data from a school term, published in the journal Pachyderm, show promising signs that the program is working.",
+      "whyItMatters": "The program covers four primary schools along shared elephant and people routes.",
+      "stage": "happening-now",
+      "location": {
+        "label": "Northern Kenya, Kenya",
+        "countryCode": "KE",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Phys.org",
+        "url": "https://phys.org/news/2026-12-volunteer-community-network-kenya-aims.html"
+      },
+      "publishedAt": "2026-12-11T12:40:06.000Z",
+      "image": {
+        "url": "https://scx1.b-cdn.net/csz/news/800a/2026/volunteer-community-ne.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Phys.org",
+        "creditUrl": "https://phys.org/news/2026-12-volunteer-community-network-kenya-aims.html",
+        "alt": "Photo from the Phys.org story",
+        "width": 800,
+        "height": 530
+      },
+      "score": 6
+    },
+    {
+      "id": "e57e043224c6",
+      "slug": "california-trains-new-teachers-for-its-youngest-learners",
+      "category": "learning",
+      "headline": "California trains new teachers for its youngest learners",
+      "summary": "California launched a new credential in 2024 for teachers of children from preschool through third grade, as it expands transitional kindergarten to all 4-year-olds. There are now 19 credential programs statewide, and the credential opens job advancement for early educators.",
+      "whyItMatters": "State predicts a need for thousands of additional transitional kindergarten teachers.",
+      "stage": "happening-now",
+      "location": {
+        "label": "California, United States",
+        "countryCode": "US",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "The 74",
+        "url": "https://www.the74million.org/zero2eight/california-is-offering-a-new-grade-for-its-youngest-learners-whos-teaching-it/"
+      },
+      "publishedAt": "2026-12-10T15:30:00.000Z",
+      "image": {
+        "url": "https://www.the74million.org/wp-content/uploads/2026/12/California-new-grade-825x495.jpg?cb=1043336",
+        "kind": "publisher",
+        "credit": "Photo: The 74",
+        "creditUrl": "https://www.the74million.org/zero2eight/california-is-offering-a-new-grade-for-its-youngest-learners-whos-teaching-it/",
+        "alt": "Photo from the The 74 story",
+        "width": 825,
+        "height": 495
+      },
+      "score": 6
+    },
+    {
+      "id": "ab5e0f7c45dc",
+      "slug": "oakland-man-set-to-walk-free-after-15-years-in-prison",
+      "category": "progress",
+      "headline": "Oakland man set to walk free after 15 years in prison",
+      "summary": "An Alameda County judge dismissed murder charges against Oakland man Pierre Rushing, who has been imprisoned since 2011. Prosecutors will not appeal the ruling, which followed new evidence from this summer.",
+      "whyItMatters": "Rushing's family expects him home by 6 p.m. Thursday.",
+      "stage": "milestone",
+      "location": {
+        "label": "Oakland, California",
+        "countryCode": "US",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "KQED",
+        "url": "https://ww2.kqed.org/news/2026/12/10/after-more-than-15-years-in-prison-pierre-rushing-is-set-to-come-home/"
+      },
+      "publishedAt": "2026-12-10T18:16:02.000Z",
+      "image": {
+        "url": "https://cdn.kqed.org/wp-content/uploads/sites/10/2026/12/261210-PierreRushingFolo-09-BL-b8c63214.jpg",
+        "kind": "publisher",
+        "credit": "Photo: KQED",
+        "creditUrl": "https://ww2.kqed.org/news/2026/12/10/after-more-than-15-years-in-prison-pierre-rushing-is-set-to-come-home/",
+        "alt": "Photo from the KQED story",
+        "width": 2000,
+        "height": 1333
+      },
+      "score": 6
+    },
+    {
+      "id": "38002573f806",
+      "slug": "nasa-upgrades-its-weather-model-to-forecast-weeks-and-months",
+      "category": "science",
+      "headline": "NASA upgrades its weather model to forecast weeks and months ahead",
+      "summary": "NASA has upgraded its weather modeling system to cover weeks and months ahead. The system combines satellite observations with a cutting-edge atmosphere-ocean model to help bridge a gap in weather knowledge.",
+      "stage": "happening-now",
+      "location": {
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Phys.org",
+        "url": "https://phys.org/news/2026-12-nasa-weather-weeks-months.html"
+      },
+      "publishedAt": "2026-12-11T01:30:01.000Z",
+      "image": {
+        "url": "https://scx1.b-cdn.net/csz/news/800a/2026/nasa-upgrades-weather.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Phys.org",
+        "creditUrl": "https://phys.org/news/2026-12-nasa-weather-weeks-months.html",
+        "alt": "Photo from the Phys.org story",
+        "width": 800,
+        "height": 450
       },
       "score": 6
     }
   ],
-  "affirmation": "Otters were found at 93% of surveyed Welsh sites, a quiet sign that care pays off.",
+  "affirmation": "A Thai calf is back with its mother, and the Arabian oryx has been upgraded to Near Threatened.",
   "counts": {
-    "health": 7,
-    "science": 5,
-    "planet": 7,
+    "health": 8,
+    "science": 1,
+    "planet": 2,
     "energy": 5,
-    "progress": 4,
+    "progress": 2,
     "community": 2,
     "wellbeing": 0,
-    "kindness": 2
+    "kindness": 1,
+    "animals": 5,
+    "learning": 4,
+    "women": 0,
+    "poverty": 2
   }
 }

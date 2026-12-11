@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-10T18:22:37.064Z",
+  "checkedAt": "2026-12-11T16:19:38.039Z",
   "feeds": [
     {
       "id": "gnn",
@@ -8,7 +8,7 @@
       "ok": true,
       "status": 200,
       "itemCount": 40,
-      "newestItem": "2026-12-10T16:00:57.000Z",
+      "newestItem": "2026-12-11T14:36:22.000Z",
       "itemsPerDay7d": 4.4,
       "consecutiveFailures": 0,
       "disabled": false
@@ -20,8 +20,8 @@
       "ok": true,
       "status": 200,
       "itemCount": 32,
-      "newestItem": "2026-12-08T04:28:34.000Z",
-      "itemsPerDay7d": 0.1,
+      "newestItem": "2026-12-11T03:44:57.000Z",
+      "itemsPerDay7d": 0.3,
       "consecutiveFailures": 0,
       "disabled": false
     },
@@ -32,7 +32,7 @@
       "ok": true,
       "status": 200,
       "itemCount": 40,
-      "newestItem": "2026-12-10T12:52:44.000Z",
+      "newestItem": "2026-12-11T13:44:59.000Z",
       "itemsPerDay7d": 5.7,
       "consecutiveFailures": 0,
       "disabled": false
@@ -44,7 +44,7 @@
       "ok": true,
       "status": 200,
       "itemCount": 40,
-      "newestItem": "2026-12-10T13:07:21.000Z",
+      "newestItem": "2026-12-11T13:44:59.000Z",
       "itemsPerDay7d": 5.7,
       "consecutiveFailures": 0,
       "disabled": false
@@ -57,7 +57,7 @@
       "status": 200,
       "itemCount": 40,
       "newestItem": "2026-12-10T13:30:51.000Z",
-      "itemsPerDay7d": 2.6,
+      "itemsPerDay7d": 2.3,
       "consecutiveFailures": 0,
       "disabled": false
     },
@@ -68,8 +68,8 @@
       "ok": true,
       "status": 200,
       "itemCount": 40,
-      "newestItem": "2026-12-10T12:14:59.000Z",
-      "itemsPerDay7d": 0.6,
+      "newestItem": "2026-12-11T12:54:29.000Z",
+      "itemsPerDay7d": 0.7,
       "consecutiveFailures": 0,
       "disabled": false
     },
@@ -80,7 +80,7 @@
       "ok": true,
       "status": 200,
       "itemCount": 20,
-      "newestItem": "2026-12-09T22:22:17.000Z",
+      "newestItem": "2026-12-11T00:25:04.000Z",
       "itemsPerDay7d": 2.9,
       "consecutiveFailures": 0,
       "disabled": false
@@ -92,7 +92,7 @@
       "ok": true,
       "status": 200,
       "itemCount": 30,
-      "newestItem": "2026-12-10T18:20:08.000Z",
+      "newestItem": "2026-12-11T16:00:11.000Z",
       "itemsPerDay7d": 4.3,
       "consecutiveFailures": 0,
       "disabled": false
@@ -104,7 +104,7 @@
       "ok": true,
       "status": 200,
       "itemCount": 30,
-      "newestItem": "2026-12-10T18:20:06.000Z",
+      "newestItem": "2026-12-11T16:00:06.000Z",
       "itemsPerDay7d": 4.3,
       "consecutiveFailures": 0,
       "disabled": false
@@ -116,7 +116,7 @@
       "ok": true,
       "status": 200,
       "itemCount": 10,
-      "newestItem": "2026-12-10T00:00:48.000Z",
+      "newestItem": "2026-12-11T00:00:39.000Z",
       "itemsPerDay7d": 1.4,
       "consecutiveFailures": 0,
       "disabled": false
@@ -128,8 +128,8 @@
       "ok": true,
       "status": 200,
       "itemCount": 20,
-      "newestItem": "2026-12-10T15:00:00.000Z",
-      "itemsPerDay7d": 1.7,
+      "newestItem": "2026-12-11T16:00:00.000Z",
+      "itemsPerDay7d": 1.6,
       "consecutiveFailures": 0,
       "disabled": false
     },
@@ -140,7 +140,7 @@
       "ok": true,
       "status": 200,
       "itemCount": 12,
-      "newestItem": "2026-12-10T14:55:00.000Z",
+      "newestItem": "2026-12-11T15:00:00.000Z",
       "itemsPerDay7d": 1.7,
       "consecutiveFailures": 0,
       "disabled": false
@@ -152,7 +152,7 @@
       "ok": true,
       "status": 200,
       "itemCount": 10,
-      "newestItem": "2026-12-10T15:53:44.000Z",
+      "newestItem": "2026-12-11T08:00:28.000Z",
       "itemsPerDay7d": 0.6,
       "consecutiveFailures": 0,
       "disabled": false
@@ -164,7 +164,7 @@
       "ok": true,
       "status": 200,
       "itemCount": 40,
-      "newestItem": "2026-12-10T17:57:00.000Z",
+      "newestItem": "2026-12-10T22:13:00.000Z",
       "itemsPerDay7d": 1.3,
       "consecutiveFailures": 0,
       "disabled": false
@@ -176,7 +176,7 @@
       "ok": true,
       "status": 200,
       "itemCount": 40,
-      "newestItem": "2026-12-10T13:32:32.000Z",
+      "newestItem": "2026-12-11T14:01:45.000Z",
       "itemsPerDay7d": 5.1,
       "consecutiveFailures": 0,
       "disabled": false
@@ -188,8 +188,8 @@
       "ok": true,
       "status": 200,
       "itemCount": 40,
-      "newestItem": "2026-12-10T08:30:00.000Z",
-      "itemsPerDay7d": 2,
+      "newestItem": "2026-12-11T08:30:00.000Z",
+      "itemsPerDay7d": 2.1,
       "consecutiveFailures": 0,
       "disabled": false
     },
@@ -200,7 +200,7 @@
       "ok": true,
       "status": 200,
       "itemCount": 40,
-      "newestItem": "2026-12-10T13:28:00.000Z",
+      "newestItem": "2026-12-11T13:10:00.000Z",
       "itemsPerDay7d": 0.7,
       "consecutiveFailures": 0,
       "disabled": false
@@ -212,7 +212,7 @@
       "ok": true,
       "status": 200,
       "itemCount": 30,
-      "newestItem": "2026-12-10T12:00:00.000Z",
+      "newestItem": "2026-12-11T12:00:00.000Z",
       "itemsPerDay7d": 4.3,
       "consecutiveFailures": 0,
       "disabled": false
@@ -224,7 +224,7 @@
       "ok": true,
       "status": 200,
       "itemCount": 10,
-      "newestItem": "2026-12-10T16:30:00.000Z",
+      "newestItem": "2026-12-11T15:51:36.000Z",
       "itemsPerDay7d": 1.4,
       "consecutiveFailures": 0,
       "disabled": false
@@ -236,8 +236,8 @@
       "ok": true,
       "status": 200,
       "itemCount": 20,
-      "newestItem": "2026-12-10T09:45:00.000Z",
-      "itemsPerDay7d": 1.3,
+      "newestItem": "2026-12-11T09:45:00.000Z",
+      "itemsPerDay7d": 1.6,
       "consecutiveFailures": 0,
       "disabled": false
     },
@@ -248,7 +248,7 @@
       "ok": true,
       "status": 200,
       "itemCount": 30,
-      "newestItem": "2026-12-10T18:16:02.000Z",
+      "newestItem": "2026-12-11T15:00:00.000Z",
       "itemsPerDay7d": 4.3,
       "consecutiveFailures": 0,
       "disabled": false
@@ -284,7 +284,7 @@
       "ok": true,
       "status": 200,
       "itemCount": 10,
-      "newestItem": "2026-12-10T16:33:11.000Z",
+      "newestItem": "2026-12-11T15:57:53.000Z",
       "itemsPerDay7d": 1.4,
       "consecutiveFailures": 0,
       "disabled": false
@@ -296,7 +296,7 @@
       "ok": true,
       "status": 200,
       "itemCount": 20,
-      "newestItem": "2026-12-10T13:00:00.000Z",
+      "newestItem": "2026-12-11T13:00:00.000Z",
       "itemsPerDay7d": 1.4,
       "consecutiveFailures": 0,
       "disabled": false
@@ -317,13 +317,14 @@
       "id": "anthropocene",
       "name": "Anthropocene Magazine",
       "url": "https://www.anthropocenemagazine.org/feed/",
-      "ok": true,
-      "status": 200,
-      "itemCount": 30,
-      "newestItem": "2026-12-10T13:00:15.000Z",
-      "itemsPerDay7d": 0.6,
-      "consecutiveFailures": 0,
-      "disabled": false
+      "ok": false,
+      "status": 202,
+      "itemCount": 0,
+      "newestItem": null,
+      "itemsPerDay7d": 0,
+      "consecutiveFailures": 1,
+      "disabled": false,
+      "error": "parse error: Invalid character in entity name\nLine: 0\nColumn: 120\nChar: ="
     },
     {
       "id": "rewilding-europe",
@@ -344,7 +345,7 @@
       "ok": true,
       "status": 200,
       "itemCount": 10,
-      "newestItem": "2026-12-10T06:03:00.000Z",
+      "newestItem": "2026-12-11T07:05:46.000Z",
       "itemsPerDay7d": 1.4,
       "consecutiveFailures": 0,
       "disabled": false
@@ -356,7 +357,7 @@
       "ok": true,
       "status": 200,
       "itemCount": 10,
-      "newestItem": "2026-12-10T17:00:00.000Z",
+      "newestItem": "2026-12-11T13:45:00.000Z",
       "itemsPerDay7d": 1.4,
       "consecutiveFailures": 0,
       "disabled": false
@@ -368,7 +369,7 @@
       "ok": true,
       "status": 200,
       "itemCount": 12,
-      "newestItem": "2026-12-10T06:00:00.000Z",
+      "newestItem": "2026-12-11T12:36:10.000Z",
       "itemsPerDay7d": 0.9,
       "consecutiveFailures": 0,
       "disabled": false
@@ -392,8 +393,8 @@
       "ok": true,
       "status": 200,
       "itemCount": 12,
-      "newestItem": "2026-12-08T10:55:36.000Z",
-      "itemsPerDay7d": 0.1,
+      "newestItem": "2026-12-11T12:05:21.000Z",
+      "itemsPerDay7d": 0.3,
       "consecutiveFailures": 0,
       "disabled": false
     },
@@ -404,8 +405,8 @@
       "ok": true,
       "status": 200,
       "itemCount": 40,
-      "newestItem": "2026-12-10T05:00:00.000Z",
-      "itemsPerDay7d": 3.4,
+      "newestItem": "2026-12-10T22:10:00.000Z",
+      "itemsPerDay7d": 3.3,
       "consecutiveFailures": 0,
       "disabled": false
     },
@@ -416,8 +417,8 @@
       "ok": true,
       "status": 200,
       "itemCount": 40,
-      "newestItem": "2026-12-10T17:32:29.000Z",
-      "itemsPerDay7d": 2,
+      "newestItem": "2026-12-10T21:05:40.000Z",
+      "itemsPerDay7d": 1.9,
       "consecutiveFailures": 0,
       "disabled": false
     },
@@ -428,7 +429,7 @@
       "ok": true,
       "status": 200,
       "itemCount": 10,
-      "newestItem": "2026-12-10T14:00:00.000Z",
+      "newestItem": "2026-12-11T14:16:48.000Z",
       "itemsPerDay7d": 1.4,
       "consecutiveFailures": 0,
       "disabled": false
@@ -441,7 +442,7 @@
       "status": 200,
       "itemCount": 40,
       "newestItem": "2026-12-09T14:38:00.000Z",
-      "itemsPerDay7d": 0.6,
+      "itemsPerDay7d": 0.4,
       "consecutiveFailures": 0,
       "disabled": false
     },
@@ -449,13 +450,14 @@
       "id": "happy-eco-news",
       "name": "Happy Eco News",
       "url": "https://happyeconews.com/feed/",
-      "ok": true,
-      "status": 200,
-      "itemCount": 20,
-      "newestItem": "2026-12-10T16:41:29.000Z",
-      "itemsPerDay7d": 2.1,
-      "consecutiveFailures": 0,
-      "disabled": false
+      "ok": false,
+      "status": 0,
+      "itemCount": 0,
+      "newestItem": null,
+      "itemsPerDay7d": 0,
+      "consecutiveFailures": 1,
+      "disabled": false,
+      "error": "timeout after 10000ms"
     },
     {
       "id": "vox-future-perfect",
@@ -464,7 +466,7 @@
       "ok": true,
       "status": 200,
       "itemCount": 10,
-      "newestItem": "2026-12-10T16:45:00.000Z",
+      "newestItem": "2026-12-11T15:25:00.000Z",
       "itemsPerDay7d": 1.4,
       "consecutiveFailures": 0,
       "disabled": false
@@ -476,7 +478,7 @@
       "ok": true,
       "status": 200,
       "itemCount": 40,
-      "newestItem": "2026-12-10T17:36:58.000Z",
+      "newestItem": "2026-12-11T13:50:05.000Z",
       "itemsPerDay7d": 5.7,
       "consecutiveFailures": 0,
       "disabled": false
@@ -488,7 +490,7 @@
       "ok": true,
       "status": 200,
       "itemCount": 40,
-      "newestItem": "2026-12-10T15:39:56.000Z",
+      "newestItem": "2026-12-11T14:59:28.000Z",
       "itemsPerDay7d": 5.7,
       "consecutiveFailures": 0,
       "disabled": false
@@ -500,7 +502,7 @@
       "ok": true,
       "status": 200,
       "itemCount": 40,
-      "newestItem": "2026-12-10T13:07:21.000Z",
+      "newestItem": "2026-12-11T13:44:59.000Z",
       "itemsPerDay7d": 5.7,
       "consecutiveFailures": 0,
       "disabled": false
@@ -512,8 +514,8 @@
       "ok": true,
       "status": 200,
       "itemCount": 40,
-      "newestItem": "2026-12-10T12:43:24.000Z",
-      "itemsPerDay7d": 1.7,
+      "newestItem": "2026-12-11T13:44:59.000Z",
+      "itemsPerDay7d": 2.1,
       "consecutiveFailures": 0,
       "disabled": false
     },
@@ -525,7 +527,7 @@
       "status": 200,
       "itemCount": 40,
       "newestItem": "2026-12-10T11:35:19.000Z",
-      "itemsPerDay7d": 1.6,
+      "itemsPerDay7d": 1.3,
       "consecutiveFailures": 0,
       "disabled": false
     },
@@ -548,7 +550,7 @@
       "ok": true,
       "status": 200,
       "itemCount": 20,
-      "newestItem": "2026-12-10T17:00:15.000Z",
+      "newestItem": "2026-12-11T16:00:07.000Z",
       "itemsPerDay7d": 2.9,
       "consecutiveFailures": 0,
       "disabled": false
@@ -560,7 +562,7 @@
       "ok": true,
       "status": 200,
       "itemCount": 10,
-      "newestItem": "2026-12-10T18:02:40.000Z",
+      "newestItem": "2026-12-11T09:47:00.000Z",
       "itemsPerDay7d": 1.4,
       "consecutiveFailures": 0,
       "disabled": false
@@ -572,7 +574,7 @@
       "ok": true,
       "status": 200,
       "itemCount": 10,
-      "newestItem": "2026-12-10T00:30:00.000Z",
+      "newestItem": "2026-12-11T00:15:00.000Z",
       "itemsPerDay7d": 0.9,
       "consecutiveFailures": 0,
       "disabled": false
@@ -584,7 +586,7 @@
       "ok": true,
       "status": 200,
       "itemCount": 10,
-      "newestItem": "2026-12-10T11:59:00.000Z",
+      "newestItem": "2026-12-11T11:59:00.000Z",
       "itemsPerDay7d": 1.4,
       "consecutiveFailures": 0,
       "disabled": false
@@ -596,7 +598,7 @@
       "ok": true,
       "status": 200,
       "itemCount": 40,
-      "newestItem": "2026-12-10T16:00:00.000Z",
+      "newestItem": "2026-12-11T15:00:00.000Z",
       "itemsPerDay7d": 4.4,
       "consecutiveFailures": 0,
       "disabled": false
@@ -608,8 +610,8 @@
       "ok": true,
       "status": 200,
       "itemCount": 40,
-      "newestItem": "2026-12-10T13:00:27.000Z",
-      "itemsPerDay7d": 1.4,
+      "newestItem": "2026-12-11T05:00:48.000Z",
+      "itemsPerDay7d": 1.3,
       "consecutiveFailures": 0,
       "disabled": false
     },
@@ -617,25 +619,27 @@
       "id": "civil-eats",
       "name": "Civil Eats",
       "url": "https://civileats.com/feed/",
-      "ok": true,
-      "status": 200,
-      "itemCount": 20,
-      "newestItem": "2026-12-10T16:49:19.000Z",
-      "itemsPerDay7d": 1.4,
-      "consecutiveFailures": 0,
-      "disabled": false
+      "ok": false,
+      "status": 202,
+      "itemCount": 0,
+      "newestItem": null,
+      "itemsPerDay7d": 0,
+      "consecutiveFailures": 1,
+      "disabled": false,
+      "error": "parse error: Invalid character in entity name\nLine: 0\nColumn: 120\nChar: ="
     },
     {
       "id": "neuroscience-news",
       "name": "Neuroscience News",
       "url": "https://neurosciencenews.com/feed/",
-      "ok": true,
-      "status": 200,
-      "itemCount": 12,
-      "newestItem": "2026-12-10T17:32:35.000Z",
-      "itemsPerDay7d": 1.7,
-      "consecutiveFailures": 0,
-      "disabled": false
+      "ok": false,
+      "status": 202,
+      "itemCount": 0,
+      "newestItem": null,
+      "itemsPerDay7d": 0,
+      "consecutiveFailures": 1,
+      "disabled": false,
+      "error": "parse error: Invalid character in entity name\nLine: 0\nColumn: 120\nChar: ="
     },
     {
       "id": "sciencedaily-mental-health",
@@ -657,7 +661,7 @@
       "status": 200,
       "itemCount": 10,
       "newestItem": "2026-12-09T22:38:03.000Z",
-      "itemsPerDay7d": 1,
+      "itemsPerDay7d": 0.9,
       "consecutiveFailures": 0,
       "disabled": false
     },
@@ -668,7 +672,7 @@
       "ok": true,
       "status": 200,
       "itemCount": 40,
-      "newestItem": "2026-12-09T00:00:00.000Z",
+      "newestItem": "2026-12-11T00:00:00.000Z",
       "itemsPerDay7d": 0.4,
       "consecutiveFailures": 0,
       "disabled": false
@@ -680,7 +684,7 @@
       "ok": true,
       "status": 200,
       "itemCount": 10,
-      "newestItem": "2026-12-10T05:05:00.000Z",
+      "newestItem": "2026-12-11T05:02:00.000Z",
       "itemsPerDay7d": 1.4,
       "consecutiveFailures": 0,
       "disabled": false
@@ -692,7 +696,7 @@
       "ok": true,
       "status": 200,
       "itemCount": 10,
-      "newestItem": "2026-12-10T15:55:00.000Z",
+      "newestItem": "2026-12-11T13:54:06.000Z",
       "itemsPerDay7d": 1.4,
       "consecutiveFailures": 0,
       "disabled": false
@@ -704,7 +708,7 @@
       "ok": true,
       "status": 200,
       "itemCount": 10,
-      "newestItem": "2026-12-10T17:00:00.000Z",
+      "newestItem": "2026-12-11T15:00:00.000Z",
       "itemsPerDay7d": 0.9,
       "consecutiveFailures": 0,
       "disabled": false
@@ -716,7 +720,7 @@
       "ok": true,
       "status": 200,
       "itemCount": 10,
-      "newestItem": "2026-12-10T18:16:20.000Z",
+      "newestItem": "2026-12-11T15:00:23.000Z",
       "itemsPerDay7d": 1.4,
       "consecutiveFailures": 0,
       "disabled": false
@@ -728,7 +732,7 @@
       "ok": true,
       "status": 200,
       "itemCount": 10,
-      "newestItem": "2026-12-09T13:40:15.000Z",
+      "newestItem": "2026-12-11T13:56:27.000Z",
       "itemsPerDay7d": 0.4,
       "consecutiveFailures": 0,
       "disabled": false
@@ -752,7 +756,7 @@
       "ok": true,
       "status": 200,
       "itemCount": 10,
-      "newestItem": "2026-12-10T00:27:56.000Z",
+      "newestItem": "2026-12-11T15:06:45.000Z",
       "itemsPerDay7d": 1.4,
       "consecutiveFailures": 0,
       "disabled": false
@@ -764,7 +768,7 @@
       "ok": true,
       "status": 200,
       "itemCount": 20,
-      "newestItem": "2026-12-10T17:19:46.000Z",
+      "newestItem": "2026-12-11T16:00:10.000Z",
       "itemsPerDay7d": 2.9,
       "consecutiveFailures": 0,
       "disabled": false
@@ -776,8 +780,8 @@
       "ok": true,
       "status": 200,
       "itemCount": 32,
-      "newestItem": "2026-12-09T16:32:10.000Z",
-      "itemsPerDay7d": 0.6,
+      "newestItem": "2026-12-11T03:44:57.000Z",
+      "itemsPerDay7d": 0.7,
       "consecutiveFailures": 0,
       "disabled": false
     },
@@ -789,7 +793,7 @@
       "status": 200,
       "itemCount": 10,
       "newestItem": "2026-12-10T13:23:00.000Z",
-      "itemsPerDay7d": 0.3,
+      "itemsPerDay7d": 0.1,
       "consecutiveFailures": 0,
       "disabled": false
     },
@@ -800,8 +804,8 @@
       "ok": true,
       "status": 200,
       "itemCount": 25,
-      "newestItem": "2026-12-10T17:13:58.000Z",
-      "itemsPerDay7d": 3,
+      "newestItem": "2026-12-11T16:42:27.000Z",
+      "itemsPerDay7d": 3.6,
       "consecutiveFailures": 0,
       "disabled": false
     },
@@ -812,7 +816,7 @@
       "ok": true,
       "status": 200,
       "itemCount": 30,
-      "newestItem": "2026-12-10T18:00:06.000Z",
+      "newestItem": "2026-12-11T14:00:08.000Z",
       "itemsPerDay7d": 4.3,
       "consecutiveFailures": 0,
       "disabled": false
@@ -824,7 +828,7 @@
       "ok": true,
       "status": 200,
       "itemCount": 30,
-      "newestItem": "2026-12-10T14:40:06.000Z",
+      "newestItem": "2026-12-11T14:00:08.000Z",
       "itemsPerDay7d": 4.3,
       "consecutiveFailures": 0,
       "disabled": false
@@ -836,7 +840,7 @@
       "ok": true,
       "status": 200,
       "itemCount": 25,
-      "newestItem": "2026-12-10T16:35:18.000Z",
+      "newestItem": "2026-12-11T13:01:00.000Z",
       "itemsPerDay7d": 3.6,
       "consecutiveFailures": 0,
       "disabled": false
@@ -848,8 +852,8 @@
       "ok": true,
       "status": 200,
       "itemCount": 10,
-      "newestItem": "2026-12-10T07:05:00.000Z",
-      "itemsPerDay7d": 0.7,
+      "newestItem": "2026-12-11T15:22:16.000Z",
+      "itemsPerDay7d": 0.9,
       "consecutiveFailures": 0,
       "disabled": false
     },
@@ -860,8 +864,8 @@
       "ok": true,
       "status": 200,
       "itemCount": 40,
-      "newestItem": "2026-12-10T16:42:38.000Z",
-      "itemsPerDay7d": 4.1,
+      "newestItem": "2026-12-10T23:49:21.000Z",
+      "itemsPerDay7d": 3.4,
       "consecutiveFailures": 0,
       "disabled": false
     },
@@ -872,7 +876,7 @@
       "ok": true,
       "status": 200,
       "itemCount": 15,
-      "newestItem": "2026-12-10T08:09:00.000Z",
+      "newestItem": "2026-12-11T08:15:00.000Z",
       "itemsPerDay7d": 2.1,
       "consecutiveFailures": 0,
       "disabled": false
@@ -884,7 +888,7 @@
       "ok": true,
       "status": 200,
       "itemCount": 15,
-      "newestItem": "2026-12-10T10:00:21.000Z",
+      "newestItem": "2026-12-11T09:00:40.000Z",
       "itemsPerDay7d": 1.3,
       "consecutiveFailures": 0,
       "disabled": false
@@ -896,7 +900,7 @@
       "ok": true,
       "status": 200,
       "itemCount": 30,
-      "newestItem": "2026-12-10T18:20:08.000Z",
+      "newestItem": "2026-12-11T13:00:12.000Z",
       "itemsPerDay7d": 4.3,
       "consecutiveFailures": 0,
       "disabled": false
@@ -908,7 +912,7 @@
       "ok": true,
       "status": 200,
       "itemCount": 40,
-      "newestItem": "2026-12-10T00:00:00.000Z",
+      "newestItem": "2026-12-11T00:00:00.000Z",
       "itemsPerDay7d": 5.7,
       "consecutiveFailures": 0,
       "disabled": false
@@ -920,7 +924,7 @@
       "ok": true,
       "status": 200,
       "itemCount": 10,
-      "newestItem": "2026-12-10T18:00:00.000Z",
+      "newestItem": "2026-12-11T15:32:05.000Z",
       "itemsPerDay7d": 1.4,
       "consecutiveFailures": 0,
       "disabled": false
@@ -932,8 +936,8 @@
       "ok": true,
       "status": 200,
       "itemCount": 40,
-      "newestItem": "2026-12-10T13:32:52.000Z",
-      "itemsPerDay7d": 3.7,
+      "newestItem": "2026-12-11T12:08:52.000Z",
+      "itemsPerDay7d": 3.6,
       "consecutiveFailures": 0,
       "disabled": false
     },
@@ -956,7 +960,7 @@
       "ok": true,
       "status": 200,
       "itemCount": 15,
-      "newestItem": "2026-12-09T18:09:35.000Z",
+      "newestItem": "2026-12-11T13:23:54.000Z",
       "itemsPerDay7d": 0.3,
       "consecutiveFailures": 0,
       "disabled": false
@@ -969,7 +973,7 @@
       "status": 200,
       "itemCount": 10,
       "newestItem": "2026-12-04T16:10:15.000Z",
-      "itemsPerDay7d": 0.1,
+      "itemsPerDay7d": 0,
       "consecutiveFailures": 0,
       "disabled": false
     },
@@ -977,13 +981,14 @@
       "id": "borgen-magazine",
       "name": "BORGEN Magazine",
       "url": "https://www.borgenmagazine.com/feed/",
-      "ok": true,
-      "status": 200,
-      "itemCount": 10,
-      "newestItem": "2026-12-09T11:00:02.000Z",
-      "itemsPerDay7d": 0.4,
-      "consecutiveFailures": 0,
-      "disabled": false
+      "ok": false,
+      "status": 202,
+      "itemCount": 0,
+      "newestItem": null,
+      "itemsPerDay7d": 0,
+      "consecutiveFailures": 1,
+      "disabled": false,
+      "error": "parse error: Invalid character in entity name\nLine: 0\nColumn: 120\nChar: ="
     },
     {
       "id": "givedirectly",
@@ -1001,13 +1006,14 @@
       "id": "ips-news",
       "name": "Inter Press Service",
       "url": "https://www.ipsnews.net/feed/",
-      "ok": true,
-      "status": 200,
-      "itemCount": 35,
-      "newestItem": "2026-12-10T16:20:37.000Z",
-      "itemsPerDay7d": 3.7,
-      "consecutiveFailures": 0,
-      "disabled": false
+      "ok": false,
+      "status": 0,
+      "itemCount": 0,
+      "newestItem": null,
+      "itemsPerDay7d": 0,
+      "consecutiveFailures": 1,
+      "disabled": false,
+      "error": "fetch failed"
     },
     {
       "id": "how-we-made-it-in-africa",
@@ -1028,8 +1034,8 @@
       "ok": true,
       "status": 200,
       "itemCount": 30,
-      "newestItem": "2026-12-08T12:00:00.000Z",
-      "itemsPerDay7d": 0.3,
+      "newestItem": "2026-12-10T12:00:00.000Z",
+      "itemsPerDay7d": 0.6,
       "consecutiveFailures": 0,
       "disabled": false
     },
@@ -1040,7 +1046,7 @@
       "ok": true,
       "status": 200,
       "itemCount": 30,
-      "newestItem": "2026-12-09T12:00:00.000Z",
+      "newestItem": "2026-12-10T12:00:00.000Z",
       "itemsPerDay7d": 0.7,
       "consecutiveFailures": 0,
       "disabled": false
@@ -1064,8 +1070,8 @@
       "ok": true,
       "status": 200,
       "itemCount": 30,
-      "newestItem": "2026-12-10T12:00:00.000Z",
-      "itemsPerDay7d": 1.4,
+      "newestItem": "2026-12-11T12:00:00.000Z",
+      "itemsPerDay7d": 1.6,
       "consecutiveFailures": 0,
       "disabled": false
     },
@@ -1076,7 +1082,7 @@
       "ok": true,
       "status": 200,
       "itemCount": 30,
-      "newestItem": "2026-12-10T12:27:00.000Z",
+      "newestItem": "2026-12-11T16:10:34.000Z",
       "itemsPerDay7d": 4.3,
       "consecutiveFailures": 0,
       "disabled": false
@@ -1088,7 +1094,7 @@
       "ok": true,
       "status": 200,
       "itemCount": 30,
-      "newestItem": "2026-12-10T08:37:46.000Z",
+      "newestItem": "2026-12-11T10:06:02.000Z",
       "itemsPerDay7d": 3.4,
       "consecutiveFailures": 0,
       "disabled": false
@@ -1100,8 +1106,8 @@
       "ok": true,
       "status": 200,
       "itemCount": 10,
-      "newestItem": "2026-12-08T20:42:16.000Z",
-      "itemsPerDay7d": 0.3,
+      "newestItem": "2026-12-10T21:50:14.000Z",
+      "itemsPerDay7d": 0.4,
       "consecutiveFailures": 0,
       "disabled": false
     },
@@ -1118,18 +1124,6 @@
       "disabled": false
     },
     {
-      "id": "brac",
-      "name": "BRAC",
-      "url": "https://blog.brac.net/feed/",
-      "ok": true,
-      "status": 200,
-      "itemCount": 12,
-      "newestItem": null,
-      "itemsPerDay7d": 0,
-      "consecutiveFailures": 0,
-      "disabled": false
-    },
-    {
       "id": "givewell",
       "name": "GiveWell",
       "url": "https://blog.givewell.org/feed/",
@@ -1137,86 +1131,22 @@
       "status": 200,
       "itemCount": 10,
       "newestItem": "2026-12-07T22:14:13.000Z",
-      "itemsPerDay7d": 0.3,
-      "consecutiveFailures": 0,
-      "disabled": false
-    },
-    {
-      "id": "one-campaign",
-      "name": "ONE",
-      "url": "https://www.one.org/us/feed/",
-      "ok": true,
-      "status": 200,
-      "itemCount": 10,
-      "newestItem": "2026-10-28T15:41:22.000Z",
-      "itemsPerDay7d": 0,
-      "consecutiveFailures": 0,
-      "disabled": true,
-      "disabledReason": "nothing newer than 14 days"
-    },
-    {
-      "id": "lifewater",
-      "name": "Lifewater",
-      "url": "https://lifewater.org/feed/",
-      "ok": true,
-      "status": 200,
-      "itemCount": 25,
-      "newestItem": "2026-12-08T00:00:00.000Z",
       "itemsPerDay7d": 0.1,
       "consecutiveFailures": 0,
       "disabled": false
     },
     {
-      "id": "the-water-project",
-      "name": "The Water Project",
-      "url": "https://thewaterproject.org/feed",
+      "id": "lifewater",
+      "name": "Lifewater",
+      "url": "https://lifewater.org/feed/",
       "ok": false,
-      "status": 403,
+      "status": 202,
       "itemCount": 0,
       "newestItem": null,
       "itemsPerDay7d": 0,
       "consecutiveFailures": 1,
       "disabled": false,
-      "error": "HTTP 403"
-    },
-    {
-      "id": "cgdev",
-      "name": "Center for Global Development",
-      "url": "https://www.cgdev.org/rss.xml",
-      "ok": false,
-      "status": 403,
-      "itemCount": 0,
-      "newestItem": null,
-      "itemsPerDay7d": 0,
-      "consecutiveFailures": 1,
-      "disabled": false,
-      "error": "HTTP 403"
-    },
-    {
-      "id": "evidence-action",
-      "name": "Evidence Action",
-      "url": "https://www.evidenceaction.org/feed",
-      "ok": false,
-      "status": 404,
-      "itemCount": 0,
-      "newestItem": null,
-      "itemsPerDay7d": 0,
-      "consecutiveFailures": 1,
-      "disabled": false,
-      "error": "HTTP 404"
-    },
-    {
-      "id": "context-news",
-      "name": "Context",
-      "url": "https://www.context.news/rss",
-      "ok": false,
-      "status": 200,
-      "itemCount": 0,
-      "newestItem": null,
-      "itemsPerDay7d": 0,
-      "consecutiveFailures": 1,
-      "disabled": false,
-      "error": "parsed, but no items"
+      "error": "parse error: Invalid character in entity name\nLine: 0\nColumn: 120\nChar: ="
     },
     {
       "id": "ms-magazine",
@@ -1237,23 +1167,10 @@
       "ok": true,
       "status": 200,
       "itemCount": 20,
-      "newestItem": "2026-12-10T17:33:41.000Z",
+      "newestItem": "2026-12-11T15:50:12.000Z",
       "itemsPerDay7d": 1.1,
       "consecutiveFailures": 0,
       "disabled": false
-    },
-    {
-      "id": "women-deliver",
-      "name": "Women Deliver",
-      "url": "https://womendeliver.org/feed/",
-      "ok": true,
-      "status": 200,
-      "itemCount": 10,
-      "newestItem": "2024-07-23T20:43:26.000Z",
-      "itemsPerDay7d": 0,
-      "consecutiveFailures": 0,
-      "disabled": true,
-      "disabledReason": "nothing newer than 14 days"
     },
     {
       "id": "global-fund-for-women",
@@ -1263,22 +1180,9 @@
       "status": 200,
       "itemCount": 10,
       "newestItem": "2026-12-03T19:46:09.000Z",
-      "itemsPerDay7d": 0.1,
+      "itemsPerDay7d": 0,
       "consecutiveFailures": 0,
       "disabled": false
-    },
-    {
-      "id": "vital-voices",
-      "name": "Vital Voices",
-      "url": "https://www.vitalvoices.org/feed/",
-      "ok": false,
-      "status": 500,
-      "itemCount": 0,
-      "newestItem": null,
-      "itemsPerDay7d": 0,
-      "consecutiveFailures": 1,
-      "disabled": false,
-      "error": "HTTP 500"
     },
     {
       "id": "global-voices",
@@ -1287,8 +1191,179 @@
       "ok": true,
       "status": 200,
       "itemCount": 15,
-      "newestItem": "2026-12-10T16:30:46.000Z",
-      "itemsPerDay7d": 2,
+      "newestItem": "2026-12-11T06:28:51.000Z",
+      "itemsPerDay7d": 2.1,
+      "consecutiveFailures": 0,
+      "disabled": false
+    },
+    {
+      "id": "days-for-girls",
+      "name": "Days for Girls",
+      "url": "https://www.daysforgirls.org/feed/",
+      "ok": true,
+      "status": 200,
+      "itemCount": 10,
+      "newestItem": "2026-12-08T16:59:42.000Z",
+      "itemsPerDay7d": 0.1,
+      "consecutiveFailures": 0,
+      "disabled": false
+    },
+    {
+      "id": "women-for-women",
+      "name": "Women for Women International",
+      "url": "https://www.womenforwomen.org/rss.xml",
+      "ok": true,
+      "status": 200,
+      "itemCount": 40,
+      "newestItem": "2026-12-02T00:00:00.000Z",
+      "itemsPerDay7d": 0,
+      "consecutiveFailures": 0,
+      "disabled": false
+    },
+    {
+      "id": "womankind",
+      "name": "Womankind Worldwide",
+      "url": "https://www.womankind.org.uk/feed/",
+      "ok": true,
+      "status": 200,
+      "itemCount": 12,
+      "newestItem": "2026-12-09T11:40:07.000Z",
+      "itemsPerDay7d": 0.1,
+      "consecutiveFailures": 0,
+      "disabled": false
+    },
+    {
+      "id": "girl-up",
+      "name": "Girl Up",
+      "url": "https://girlup.org/feed",
+      "ok": false,
+      "status": 415,
+      "itemCount": 0,
+      "newestItem": null,
+      "itemsPerDay7d": 0,
+      "consecutiveFailures": 1,
+      "disabled": false,
+      "error": "HTTP 415"
+    },
+    {
+      "id": "tostan",
+      "name": "Tostan",
+      "url": "https://tostan.org/feed/",
+      "ok": true,
+      "status": 200,
+      "itemCount": 10,
+      "newestItem": "2026-11-30T16:26:51.000Z",
+      "itemsPerDay7d": 0,
+      "consecutiveFailures": 0,
+      "disabled": false
+    },
+    {
+      "id": "habitat",
+      "name": "Habitat for Humanity",
+      "url": "https://www.habitat.org/rss.xml",
+      "ok": true,
+      "status": 200,
+      "itemCount": 10,
+      "newestItem": "2026-12-10T19:08:04.000Z",
+      "itemsPerDay7d": 1,
+      "consecutiveFailures": 0,
+      "disabled": false
+    },
+    {
+      "id": "rotary",
+      "name": "Rotary",
+      "url": "https://www.rotary.org/en/rss.xml",
+      "ok": true,
+      "status": 200,
+      "itemCount": 40,
+      "newestItem": "2026-12-01T17:10:00.000Z",
+      "itemsPerDay7d": 0,
+      "consecutiveFailures": 0,
+      "disabled": false
+    },
+    {
+      "id": "bridges-to-prosperity",
+      "name": "Bridges to Prosperity",
+      "url": "https://www.bridgestoprosperity.org/feed/",
+      "ok": false,
+      "status": 202,
+      "itemCount": 0,
+      "newestItem": null,
+      "itemsPerDay7d": 0,
+      "consecutiveFailures": 1,
+      "disabled": false,
+      "error": "parse error: Invalid character in entity name\nLine: 0\nColumn: 120\nChar: ="
+    },
+    {
+      "id": "water-mission",
+      "name": "Water Mission",
+      "url": "https://watermission.org/feed/",
+      "ok": true,
+      "status": 200,
+      "itemCount": 20,
+      "newestItem": "2026-12-03T05:00:00.000Z",
+      "itemsPerDay7d": 0,
+      "consecutiveFailures": 0,
+      "disabled": false
+    },
+    {
+      "id": "water-for-people",
+      "name": "Water For People",
+      "url": "https://www.waterforpeople.org/feed/",
+      "ok": false,
+      "status": 403,
+      "itemCount": 0,
+      "newestItem": null,
+      "itemsPerDay7d": 0,
+      "consecutiveFailures": 1,
+      "disabled": false,
+      "error": "HTTP 403"
+    },
+    {
+      "id": "opportunity-intl",
+      "name": "Opportunity International",
+      "url": "https://opportunity.org/feed",
+      "ok": true,
+      "status": 200,
+      "itemCount": 20,
+      "newestItem": "2026-12-01T15:45:00.000Z",
+      "itemsPerDay7d": 0,
+      "consecutiveFailures": 0,
+      "disabled": false
+    },
+    {
+      "id": "last-mile-health",
+      "name": "Last Mile Health",
+      "url": "https://lastmilehealth.org/feed/",
+      "ok": true,
+      "status": 200,
+      "itemCount": 10,
+      "newestItem": "2026-12-09T12:29:19.000Z",
+      "itemsPerDay7d": 0.6,
+      "consecutiveFailures": 0,
+      "disabled": false
+    },
+    {
+      "id": "npr-goats-soda",
+      "name": "NPR Goats and Soda",
+      "url": "https://feeds.npr.org/1039/rss.xml",
+      "ok": true,
+      "status": 200,
+      "itemCount": 10,
+      "newestItem": "2026-12-11T13:00:00.000Z",
+      "itemsPerDay7d": 1.4,
+      "consecutiveFailures": 0,
+      "disabled": false
+    },
+    {
+      "id": "telegraph-global-health",
+      "name": "The Telegraph",
+      "url": "https://www.telegraph.co.uk/global-health/rss.xml",
+      "ok": true,
+      "status": 200,
+      "itemCount": 40,
+      "newestItem": "2026-12-11T09:49:23.000Z",
+      "itemsPerDay7d": 1.4,
       "consecutiveFailures": 0,
       "disabled": false
     }

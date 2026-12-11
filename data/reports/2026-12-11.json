@@ -1,0 +1,346 @@
+{
+  "date": "2026-12-11",
+  "startedAt": "2026-12-11T16:19:38.835Z",
+  "dry": false,
+  "sinceHours": 48,
+  "model": "claude-haiku-5-5",
+  "fetch": {
+    "feeds": 113,
+    "failed": [
+      {
+        "id": "anthropocene",
+        "error": "parse: Invalid character in entity name\nLine: 0\nColumn: 120\nChar: ="
+      },
+      {
+        "id": "neuroscience-news",
+        "error": "parse: Invalid character in entity name\nLine: 0\nColumn: 120\nChar: ="
+      },
+      {
+        "id": "civil-eats",
+        "error": "parse: Invalid character in entity name\nLine: 0\nColumn: 120\nChar: ="
+      },
+      {
+        "id": "borgen-magazine",
+        "error": "parse: Invalid character in entity name\nLine: 0\nColumn: 120\nChar: ="
+      },
+      {
+        "id": "ips-news",
+        "error": "fetch failed"
+      },
+      {
+        "id": "lifewater",
+        "error": "parse: Invalid character in entity name\nLine: 0\nColumn: 120\nChar: ="
+      },
+      {
+        "id": "girl-up",
+        "error": "HTTP 415"
+      },
+      {
+        "id": "bridges-to-prosperity",
+        "error": "parse: Invalid character in entity name\nLine: 0\nColumn: 120\nChar: ="
+      },
+      {
+        "id": "water-for-people",
+        "error": "HTTP 403"
+      },
+      {
+        "id": "happy-eco-news",
+        "error": "timeout after 10000ms"
+      }
+    ],
+    "staleRecovered": [],
+    "items": 2384,
+    "perFeed": {
+      "oaklandside": 20,
+      "mongabay-upbeat": 32,
+      "physorg": 30,
+      "sciencedaily-health": 40,
+      "sciencedaily-society": 40,
+      "sciencedaily-environment": 40,
+      "medicalxpress": 30,
+      "optimist-daily": 10,
+      "berkeleyside": 12,
+      "good-good-good": 40,
+      "canary-media": 40,
+      "yale-e360": 40,
+      "sciencedaily-science": 40,
+      "un-news": 30,
+      "reasons-to-be-cheerful": 10,
+      "nasa": 10,
+      "better-india": 40,
+      "grist": 20,
+      "human-progress": 10,
+      "progress-network": 12,
+      "science-news": 20,
+      "next-city": 20,
+      "yes-magazine": 40,
+      "reneweconomy": 10,
+      "cancer-research-uk": 12,
+      "fda": 20,
+      "harvard-gazette": 40,
+      "carbon-brief": 12,
+      "mit-news": 40,
+      "pv-magazine": 10,
+      "vox-future-perfect": 10,
+      "sf-standard": 10,
+      "electrek": 40,
+      "cleantechnica": 40,
+      "our-world-in-data": 10,
+      "gnn": 40,
+      "sciencedaily-medicine": 40,
+      "sciencedaily-mind": 40,
+      "news-medical": 10,
+      "sciencedaily-animals": 40,
+      "psypost": 20,
+      "yale-climate-connections": 10,
+      "nice-news": 10,
+      "guardian-development": 40,
+      "sciencedaily-climate": 40,
+      "smithsonian-smart-news": 40,
+      "sciencedaily-mental-health": 40,
+      "mindful": 10,
+      "streetsblog-usa": 10,
+      "smart-cities-dive": 10,
+      "csmonitor": 10,
+      "planetizen": 10,
+      "upworthy": 10,
+      "rewilding-europe": 10,
+      "mongabay-solutions": 32,
+      "strong-towns": 40,
+      "guardian-wildlife": 20,
+      "oceana": 10,
+      "audubon": 25,
+      "physorg-ecology": 30,
+      "the-74": 25,
+      "hechinger": 10,
+      "physorg-plants-animals": 30,
+      "chalkbeat": 40,
+      "physorg-environment": 30,
+      "nature": 40,
+      "edsource": 15,
+      "squirrel-news": 10,
+      "open-culture": 15,
+      "guardian-womens-rights": 20,
+      "energy-storage-news": 40,
+      "good-black-news": 10,
+      "how-we-made-it-in-africa": 20,
+      "un-news-women": 30,
+      "un-news-sdgs": 30,
+      "un-news-development": 30,
+      "un-news-africa": 30,
+      "greater-good": 40,
+      "fuller-project": 15,
+      "givedirectly": 10,
+      "care": 10,
+      "allafrica-women": 30,
+      "allafrica-water": 30,
+      "world-vision": 10,
+      "the-19th": 20,
+      "kqed": 30,
+      "days-for-girls": 10,
+      "givewell": 10,
+      "womankind": 12,
+      "new-scientist": 10,
+      "ms-magazine": 10,
+      "habitat": 10,
+      "women-for-women": 40,
+      "rotary": 40,
+      "last-mile-health": 10,
+      "npr-goats-soda": 10,
+      "telegraph-global-health": 40,
+      "global-voices": 15,
+      "opportunity-intl": 20,
+      "womens-enews": 10,
+      "global-fund-for-women": 10,
+      "water-mission": 20,
+      "tostan": 10
+    }
+  },
+  "prefilter": {
+    "input": 2384,
+    "undated": 0,
+    "outsideWindow": 1696,
+    "seen": 168,
+    "hidden": 0,
+    "blockedCategory": 7,
+    "recurringColumn": 0,
+    "tooThin": 14,
+    "kept": 499
+  },
+  "dedupe": {
+    "input": 499,
+    "exactUrl": 37,
+    "nearDuplicate": 5,
+    "alreadyPublished": 0,
+    "kept": 457
+  },
+  "triage": {
+    "input": 457,
+    "batches": 19,
+    "failedBatches": 0,
+    "skippedItems": 0,
+    "triaged": 457,
+    "kept": 37
+  },
+  "keptByCategory": {
+    "kindness": 1,
+    "animals": 6,
+    "health": 9,
+    "community": 2,
+    "planet": 3,
+    "energy": 6,
+    "progress": 3,
+    "learning": 4,
+    "science": 1,
+    "poverty": 2
+  },
+  "topics": {
+    "her2 breast cancer treatment": 2,
+    "brazil jaguar reserve": 2,
+    "solar power growth": 2,
+    "wind power generation": 2,
+    "california education policy": 2,
+    "endangered species recovery": 2
+  },
+  "select": {
+    "candidates": 37,
+    "selected": 36,
+    "toppedUp": 1,
+    "relaxedSourceCap": true,
+    "topicCapped": 0,
+    "perCategory": {
+      "health": 8,
+      "planet": 3,
+      "energy": 6,
+      "poverty": 2,
+      "animals": 6,
+      "progress": 3,
+      "kindness": 1,
+      "community": 2,
+      "learning": 4,
+      "science": 1
+    },
+    "perSource": {
+      "ScienceDaily": 1,
+      "Human Progress": 5,
+      "Phys.org": 6,
+      "Canary Media": 1,
+      "AllAfrica": 1,
+      "Good News Network": 2,
+      "Squirrel News": 1,
+      "Medical Xpress": 4,
+      "RenewEconomy": 2,
+      "The Optimist Daily": 1,
+      "Electrek": 1,
+      "Next City": 1,
+      "Energy-Storage.news": 1,
+      "EdSource": 1,
+      "The Hechinger Report": 1,
+      "pv magazine": 1,
+      "Mongabay": 1,
+      "News-Medical": 1,
+      "Habitat for Humanity": 1,
+      "Smithsonian Magazine": 1,
+      "KQED": 1,
+      "The 74": 1
+    }
+  },
+  "enrich": {
+    "input": 36,
+    "insufficient": 0,
+    "invalid": 1,
+    "failedBatches": 0,
+    "enriched": 35,
+    "problems": [
+      "be4df488f8da: summary must be exactly 2 sentences"
+    ],
+    "thinTitles": []
+  },
+  "repeatHeadlines": [
+    "Life expectancy rises in India and UK as South Korea cuts emissions"
+  ],
+  "returningStories": [
+    {
+      "headline": "Battery-electric cars outsell gas cars across the European Union",
+      "earlier": "Electric cars outsell petrol-only cars across the European Union"
+    },
+    {
+      "headline": "Nearly 4 million displaced Syrians have returned home since 2024",
+      "earlier": "Nearly 4 million Syrians return home after two years of transition"
+    }
+  ],
+  "images": {
+    "feed": 16,
+    "ogImage": 8,
+    "pexels": 0,
+    "none": 8,
+    "robotsBlocked": 0,
+    "pexelsRequests": 0,
+    "rejected": 6
+  },
+  "affirmation": {
+    "affirmation": "A Thai calf is back with its mother, and the Arabian oryx has been upgraded to Near Threatened.",
+    "source": "model"
+  },
+  "final": {
+    "stories": 32,
+    "perCategory": {
+      "health": 8,
+      "science": 1,
+      "planet": 2,
+      "energy": 5,
+      "progress": 2,
+      "community": 2,
+      "wellbeing": 0,
+      "kindness": 1,
+      "animals": 5,
+      "learning": 4,
+      "women": 0,
+      "poverty": 2
+    },
+    "perSource": {
+      "ScienceDaily": 1,
+      "Phys.org": 6,
+      "Human Progress": 4,
+      "RenewEconomy": 2,
+      "Medical Xpress": 4,
+      "EdSource": 1,
+      "The Optimist Daily": 1,
+      "Electrek": 1,
+      "The Hechinger Report": 1,
+      "AllAfrica": 1,
+      "Good News Network": 2,
+      "Energy-Storage.news": 1,
+      "Next City": 1,
+      "Smithsonian Magazine": 1,
+      "News-Medical": 1,
+      "Habitat for Humanity": 1,
+      "pv magazine": 1,
+      "The 74": 1,
+      "KQED": 1
+    },
+    "withImage": 24
+  },
+  "usage": {
+    "calls": 28,
+    "inputTokens": 106288,
+    "outputTokens": 85105,
+    "cacheReadTokens": 35427,
+    "cacheWriteTokens": 17343,
+    "estimatedCostUsd": 0.0557
+  },
+  "warnings": [
+    "feed anthropocene failed: parse: Invalid character in entity name\nLine: 0\nColumn: 120\nChar: =",
+    "feed neuroscience-news failed: parse: Invalid character in entity name\nLine: 0\nColumn: 120\nChar: =",
+    "feed civil-eats failed: parse: Invalid character in entity name\nLine: 0\nColumn: 120\nChar: =",
+    "feed borgen-magazine failed: parse: Invalid character in entity name\nLine: 0\nColumn: 120\nChar: =",
+    "feed ips-news failed: fetch failed",
+    "feed lifewater failed: parse: Invalid character in entity name\nLine: 0\nColumn: 120\nChar: =",
+    "feed girl-up failed: HTTP 415",
+    "feed bridges-to-prosperity failed: parse: Invalid character in entity name\nLine: 0\nColumn: 120\nChar: =",
+    "feed water-for-people failed: HTTP 403",
+    "feed happy-eco-news failed: timeout after 10000ms",
+    "per-source cap was relaxed to 6 to reach the floor"
+  ],
+  "finishedAt": "2026-12-11T16:21:58.638Z"
+}
