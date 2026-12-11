@@ -9,6 +9,7 @@ import { useSavedStories } from "@/lib/saved";
 import { CATEGORY_IDS, type Story } from "@/lib/types";
 import { useTabs } from "./AppShell";
 import { CATEGORY_ICONS, categoryVars } from "./CategoryChip";
+import { ProfileHeader } from "./Profile";
 import { SettingsPanel } from "./SettingsPanel";
 import { StoryDrawer } from "./StoryDrawer";
 
@@ -212,6 +213,7 @@ export function SavedTab() {
           <div className="tab-loading" aria-busy="true" />
         ) : saved.length === 0 ? (
           <>
+            <ProfileHeader />
             <FeedCard onChange={() => setView("settings")} />
             <div className="saved-empty">
               <span className="saved-empty-icon" aria-hidden="true">
@@ -228,6 +230,7 @@ export function SavedTab() {
           </>
         ) : (
           <>
+            <ProfileHeader />
             <FeedCard onChange={() => setView("settings")} />
             <p className="tab-sub tab-sub-gap">
               {saved.length} {saved.length === 1 ? "story" : "stories"}, kept on this phone
