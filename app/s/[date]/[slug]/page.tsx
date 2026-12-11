@@ -4,7 +4,6 @@ import { Suspense } from "react";
 import { AppShell } from "@/components/AppShell";
 import { Feed } from "@/components/Feed";
 import { findStory, listEditionDates, loadEdition, loadLatest } from "@/lib/edition";
-import { picksFrom } from "@/lib/picks";
 import { APP_NAME } from "@/lib/share";
 
 type Params = Promise<{ date: string; slug: string }>;
@@ -61,7 +60,7 @@ async function SharedStory({ params }: { params: Params }) {
   // The shared story comes first, then "keep going" into today's edition.
   const today = loadLatest() ?? from;
   return (
-    <AppShell picks={picksFrom(today)}>
+    <AppShell>
       <Feed edition={today} lead={story} leadDate={date} />
     </AppShell>
   );

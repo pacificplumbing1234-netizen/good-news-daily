@@ -4,12 +4,10 @@ import { Heart } from "lucide-react";
 import { getImageProps } from "next/image";
 import { useRef, useState, type KeyboardEvent } from "react";
 import { CATEGORIES } from "@/lib/categories";
-import type { Picks } from "@/lib/picks";
-import { usePrefs } from "@/lib/prefs";
 import { useSavedStories } from "@/lib/saved";
 import type { Story } from "@/lib/types";
+import { useTabs } from "./AppShell";
 import { CATEGORY_ICONS, categoryVars } from "./CategoryChip";
-import { SaveButton } from "./SaveButton";
 import { SettingsPanel } from "./SettingsPanel";
 import { StoryDrawer } from "./StoryDrawer";
 
@@ -77,9 +75,6 @@ const VIEWS: { id: View; label: string }[] = [
   { id: "settings", label: "Settings" },
 ];
 
-/** Under this many saved stories, the tab also offers a few of today's. */
-const SPARSE = 4;
-
 /** A story as a photo tile: category and headline over the picture. */
 function Tile({ story, onOpen }: { story: Story; onOpen: () => void }) {
   return (
@@ -102,14 +97,13 @@ function Tile({ story, onOpen }: { story: Story; onOpen: () => void }) {
 
 /**
  * The Saved tab, in two views named side by side at the top. Saved: the
- * reader's stories as a grid of tiles, newest first, like a profile page
- * without the profile; while that grid is empty or nearly so, a few of today's
- * stories sit under it with a heart on each. Settings: story types, daily
- * goal, earlier editions and About, right on the page.
+ * reader's stories as a grid of tiles, two to a row, newest first, like a
+ * profile page without the profile. Settings: story types, daily goal, earlier
+ * editions and About, right on the page.
  */
-export function SavedTab({ picks }: { picks?: Picks }) {
+export function SavedTab() {
   const saved = useSavedStories();
-  const prefs = usePrefs();
+  const tabs = useTabs();
   const [view, setView] = useState<View>("saved");
   const [drawerOpen, setDrawerOpen] = useState(false);
   const [current, setCurrent] = useState<{ story: Story; date: string } | null>(null);
@@ -128,14 +122,6 @@ export function SavedTab({ picks }: { picks?: Picks }) {
     setView(next);
     tabRefs.current[next]?.focus();
   };
-
-  // Today's stories the reader has not saved and has not turned off.
-  let suggestions: Story[] = [];
-  if (picks && saved !== null && saved.length < SPARSE) {
-    const have = new Set(saved.map((entry) => entry.story.id));
-    const hidden = new Set<string>(prefs.hidden);
-    suggestions = picks.stories.filter((s) => !have.has(s.id) && !hidden.has(s.category)).slice(0, 4);
-  }
 
   return (
     <section className="tab-page" aria-labelledby="saved-title">
@@ -176,49 +162,31 @@ export function SavedTab({ picks }: { picks?: Picks }) {
           <SettingsPanel heading="h2" />
         ) : saved === null ? (
           <div className="tab-loading" aria-busy="true" />
+        ) : saved.length === 0 ? (
+          <div className="saved-empty">
+            <span className="saved-empty-icon" aria-hidden="true">
+              <Heart />
+            </span>
+            <h2>Nothing saved yet</h2>
+            <p>Tap the heart on any story and it will wait for you here.</p>
+            {tabs && (
+              <button type="button" className="btn btn-quiet btn-small" onClick={() => tabs.setTab("stories")}>
+                Read today&rsquo;s stories
+              </button>
+            )}
+          </div>
         ) : (
           <>
-            {saved.length === 0 ? (
-              <div className="saved-empty" data-compact={suggestions.length > 0 ? "" : undefined}>
-                <span className="saved-empty-icon" aria-hidden="true">
-                  <Heart />
-                </span>
-                <div>
-                  <h2>Nothing saved yet</h2>
-                  <p>Tap the heart on any story and it will wait for you here.</p>
-                </div>
-              </div>
-            ) : (
-              <>
-                <p className="tab-sub">
-                  {saved.length} {saved.length === 1 ? "story" : "stories"}, kept on this phone
-                </p>
-                <ul className="tile-grid">
-                  {saved.map((entry) => (
-                    <li key={entry.story.id}>
-                      <Tile story={entry.story} onOpen={() => open(entry.story, entry.date)} />
-                    </li>
-                  ))}
-                </ul>
-              </>
-            )}
-
-            {picks && suggestions.length > 0 && (
-              <section className="picks" aria-labelledby="picks-title">
-                <div className="settings-head">
-                  <h2 id="picks-title">{saved.length === 0 ? "From today\u2019s stories" : "More from today"}</h2>
-                </div>
-                <p className="settings-help">Tap a heart to keep one.</p>
-                <ul className="tile-grid">
-                  {suggestions.map((story) => (
-                    <li key={story.id} className="pick">
-                      <Tile story={story} onOpen={() => open(story, picks.date)} />
-                      <SaveButton story={story} date={picks.date} className="pick-save" />
-                    </li>
-                  ))}
-                </ul>
-              </section>
-            )}
+            <p className="tab-sub">
+              {saved.length} {saved.length === 1 ? "story" : "stories"}, kept on this phone
+            </p>
+            <ul className="tile-grid">
+              {saved.map((entry) => (
+                <li key={entry.story.id}>
+                  <Tile story={entry.story} onOpen={() => open(entry.story, entry.date)} />
+                </li>
+              ))}
+            </ul>
           </>
         )}
       </div>

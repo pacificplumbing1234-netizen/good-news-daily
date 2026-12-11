@@ -2018,77 +2018,8 @@ html[data-filtered] .feed:not([data-ready]) {
   color: var(--color-paper-dim);
 }
 
-/* With today's picks underneath, the empty note shrinks to a card. */
-.saved-empty[data-compact] {
-  margin-top: 1rem;
-  flex-direction: row;
-  gap: 0.875rem;
-  padding: 0.875rem 1rem;
-  border-radius: 1rem;
-  background: var(--color-ink-2);
-  border: 1px solid var(--color-line);
-  text-align: left;
-}
-
-.saved-empty[data-compact] .saved-empty-icon {
-  flex: none;
-  width: 2.75rem;
-  height: 2.75rem;
-}
-
-.saved-empty[data-compact] .saved-empty-icon svg {
-  width: 1.25rem;
-  height: 1.25rem;
-}
-
-.saved-empty[data-compact] h2 {
-  margin-top: 0;
-  font-size: 1.125rem;
-}
-
-.saved-empty[data-compact] p {
-  margin-top: 0.15rem;
-  max-width: none;
-  font-size: 0.875rem;
-  line-height: 1.4;
-}
-
-/* A few of today's stories, each with a heart, while Saved is still sparse. */
-.picks {
-  margin-top: 1.75rem;
-}
-
-.picks .tile-grid {
-  margin-top: 0.75rem;
-}
-
-.pick {
-  position: relative;
-}
-
-.pick-save {
-  position: absolute;
-  top: 0.375rem;
-  right: 0.375rem;
-  width: 2.75rem;
-  height: 2.75rem;
-  display: grid;
-  place-items: center;
-  border-radius: 999px;
-  background: rgb(20 17 14 / 0.55);
-  -webkit-backdrop-filter: blur(8px);
-  backdrop-filter: blur(8px);
-  color: var(--color-paper);
-  transition: transform 140ms var(--ease-out);
-}
-
-.pick-save:active {
-  transform: scale(0.92);
-}
-
-.pick-save svg {
-  width: 1.25rem;
-  height: 1.25rem;
+.saved-empty .btn {
+  margin-top: 1.25rem;
 }
 
 /* ---------------------------------------------------------------- settings */
@@ -2757,8 +2688,7 @@ html[data-filtered] .feed:not([data-ready]) {
   .more-btn:active,
   .btn:active,
   .resume:active,
-  .tile:active,
-  .pick-save:active {
+  .tile:active {
     transform: none;
   }
   .card-photo {

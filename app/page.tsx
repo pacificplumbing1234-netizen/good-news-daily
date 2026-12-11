@@ -2,7 +2,6 @@ import Link from "next/link";
 import { AppShell } from "@/components/AppShell";
 import { Feed } from "@/components/Feed";
 import { loadLatest } from "@/lib/edition";
-import { picksFrom } from "@/lib/picks";
 import { APP_NAME } from "@/lib/share";
 
 export default function Home() {
@@ -21,7 +20,7 @@ export default function Home() {
   }
 
   return (
-    <AppShell picks={picksFrom(edition)}>
+    <AppShell>
       <Feed edition={edition} />
     </AppShell>
   );

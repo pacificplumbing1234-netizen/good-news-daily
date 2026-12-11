@@ -11,7 +11,6 @@ import {
   useState,
   type ReactNode,
 } from "react";
-import type { Picks } from "@/lib/picks";
 import { useCelebratedDay, useStreak } from "@/lib/streak";
 import { SavedTab } from "./SavedTab";
 import { FlameIcon } from "./Streak";
@@ -43,14 +42,7 @@ function isTab(v: string | null): v is Tab {
  * the reader left off. The tab is mirrored in the address (?tab=saved) so a
  * reload keeps it.
  */
-export function AppShell({
-  children,
-  picks,
-}: {
-  children: ReactNode;
-  /** a few of today's stories, offered on the Saved tab while it is sparse */
-  picks?: Picks;
-}) {
+export function AppShell({ children }: { children: ReactNode }) {
   const [tab, setTabState] = useState<Tab>("stories");
   const storiesTop = useRef<(() => void) | null>(null);
   const pageRef = useRef<HTMLDivElement>(null);
@@ -100,7 +92,7 @@ export function AppShell({
           </div>
           {tab !== "stories" && (
             <div ref={pageRef} className="panel panel-page" key={tab}>
-              {tab === "saved" ? <SavedTab picks={picks} /> : <StreakTab />}
+              {tab === "saved" ? <SavedTab /> : <StreakTab />}
             </div>
           )}
         </div>

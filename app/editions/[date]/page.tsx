@@ -3,9 +3,8 @@ import Link from "next/link";
 import { Suspense } from "react";
 import { AppShell } from "@/components/AppShell";
 import { Feed } from "@/components/Feed";
-import { listEditionDates, loadEdition, loadLatest } from "@/lib/edition";
+import { listEditionDates, loadEdition } from "@/lib/edition";
 import { formatLongDate } from "@/lib/format";
-import { picksFrom } from "@/lib/picks";
 
 type Params = Promise<{ date: string }>;
 
@@ -40,7 +39,7 @@ async function PastEdition({ params }: { params: Params }) {
     );
   }
   return (
-    <AppShell picks={picksFrom(loadLatest() ?? edition)}>
+    <AppShell>
       <Feed edition={edition} archive />
     </AppShell>
   );
