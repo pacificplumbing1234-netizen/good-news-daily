@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { AppShell } from "@/components/AppShell";
 import { Feed } from "@/components/Feed";
 import { loadLatest } from "@/lib/edition";
 import { APP_NAME } from "@/lib/share";
@@ -18,5 +19,9 @@ export default function Home() {
     );
   }
 
-  return <Feed edition={edition} />;
+  return (
+    <AppShell>
+      <Feed edition={edition} />
+    </AppShell>
+  );
 }

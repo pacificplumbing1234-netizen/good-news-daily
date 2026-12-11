@@ -2,12 +2,10 @@ export function ProgressCount({
   index,
   total,
   dateLabel,
-  showDate = true,
 }: {
   index: number;
   total: number;
   dateLabel: string;
-  showDate?: boolean;
 }) {
   return (
     // role="img" makes the label valid on a span and reads the pill as one phrase.
@@ -19,7 +17,7 @@ export function ProgressCount({
       <span aria-hidden="true">
         {index + 1} / {total}
       </span>
-      {showDate && <span aria-hidden="true">{dateLabel}</span>}
+      <span aria-hidden="true">{dateLabel}</span>
     </span>
   );
 }

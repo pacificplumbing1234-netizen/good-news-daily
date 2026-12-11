@@ -1,7 +1,9 @@
 import type { Metadata, Viewport } from "next";
 import { Analytics } from "@vercel/analytics/next";
 import { Newsreader } from "next/font/google";
+import Script from "next/script";
 import { Toaster } from "sonner";
+import { PREFS_HEAD_SCRIPT } from "@/lib/prefs-script";
 import { APP_NAME, APP_TAGLINE } from "@/lib/share";
 import { siteUrl } from "@/lib/site";
 import "./globals.css";
@@ -43,8 +45,12 @@ export const viewport: Viewport = {
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html lang="en" className={newsreader.variable}>
+    // suppressHydrationWarning: the head script below may mark <html> before React loads.
+    <html lang="en" className={newsreader.variable} suppressHydrationWarning>
       <body>
+        <Script id="gnd-prefs" strategy="beforeInteractive">
+          {PREFS_HEAD_SCRIPT}
+        </Script>
         {children}
         {/* Cookie-free page-view counts (Vercel Web Analytics). No cookies, no personal identifiers. */}
         <Analytics />

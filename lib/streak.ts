@@ -1,16 +1,15 @@
 // The reading streak, kept only in this browser (no account, nothing sent).
 //
-// A day counts once the reader has read DAILY_GOAL stories of the current
-// edition, or reached its end screen. Days are the reader's own calendar days.
-// The streak is the run of counted days ending today, or ending yesterday when
-// today is not counted yet (it is still alive until midnight).
+// A day counts once the reader has read their daily goal of stories (3, 5 or
+// 10, set in Settings; 5 by default) from the current edition, or reached its
+// end screen. Days are the reader's own calendar days. The streak is the run
+// of counted days ending today, or ending yesterday when today is not counted
+// yet (it is still alive until midnight).
 
 import { useMemo, useSyncExternalStore } from "react";
 import { addDays, createLocalStore, localDay } from "./local";
 
-export const DAILY_GOAL = 5;
-
-/** Days kept for the calendar views. The lifetime count lives in `total`. */
+/** Days kept for the calendar. The lifetime count lives in `total`. */
 const MAX_DAYS = 400;
 
 interface StreakData {
@@ -64,7 +63,7 @@ export interface Streak {
   best: number;
   total: number;
   stories: number;
-  /** counted days, for calendars */
+  /** counted days, for the calendar */
   days: ReadonlySet<string>;
   today: string;
 }
@@ -84,40 +83,22 @@ export function viewStreak(data: StreakData, today: string = localDay()): Streak
   };
 }
 
-export interface DayResult {
-  /** true when this call counted today (false if it was already counted) */
-  extended: boolean;
-  current: number;
-  previous: number;
-  /** the very first counted day on this device */
-  first: boolean;
-}
-
-/** Count today. Safe to call repeatedly; only the first call each day changes anything. */
-export function recordDay(now: Date = new Date()): DayResult {
+/** Count today. Safe to call repeatedly; returns true only when this call counted it. */
+export function recordDay(now: Date = new Date()): boolean {
   const data = store.get();
   const today = localDay(now);
   const before = viewStreak(data, today);
-  if (before.doneToday) {
-    return { extended: false, current: before.current, previous: before.current, first: false };
-  }
-  const days = [...data.days, today].sort().slice(-MAX_DAYS);
-  const next: StreakData = {
-    days,
+  if (before.doneToday) return false;
+  store.set({
+    days: [...data.days, today].sort().slice(-MAX_DAYS),
     best: Math.max(data.best, before.current + 1),
     total: data.total + 1,
     stories: data.stories,
-  };
-  store.set(next);
-  return {
-    extended: true,
-    current: before.current + 1,
-    previous: before.current,
-    first: data.total === 0,
-  };
+  });
+  return true;
 }
 
-/** One more story read (lifetime count for the profile page). */
+/** One more story read (lifetime count for the Streak tab). */
 export function addStoryRead(): void {
   const data = store.get();
   store.set({ ...data, stories: data.stories + 1 });
@@ -131,32 +112,59 @@ export function useStreak(): Streak | null {
   return useMemo(() => (data ? viewStreak(data) : null), [data]);
 }
 
-// Today's progress toward the goal (0 to 1). Not stored: the feed sets it from
-// the edition's reading progress so the streak pill can show a filling ring.
-let goal = 0;
+// Today's progress toward the goal, from the feed's reading progress. Not
+// stored: the feed stays mounted behind the other tabs and keeps it current.
+export interface GoalProgress {
+  seen: number;
+  goal: number;
+}
+
+let goalProgress: GoalProgress = { seen: 0, goal: 0 };
 const goalListeners = new Set<() => void>();
 
-export function setGoalProgress(value: number): void {
-  const v = Math.max(0, Math.min(1, value));
-  if (v === goal) return;
-  goal = v;
+export function setGoalProgress(seen: number, goal: number): void {
+  if (seen === goalProgress.seen && goal === goalProgress.goal) return;
+  goalProgress = { seen, goal };
   goalListeners.forEach((l) => l());
 }
 
-export function useGoalProgress(): number {
+const SERVER_GOAL: GoalProgress = { seen: 0, goal: 0 };
+
+export function useGoalProgress(): GoalProgress {
   return useSyncExternalStore(
     (l) => {
       goalListeners.add(l);
       return () => goalListeners.delete(l);
     },
-    () => goal,
-    () => 0,
+    () => goalProgress,
+    () => SERVER_GOAL,
   );
+}
+
+// The day the Streak tab last celebrated, so the celebration plays once per
+// earned day and the tab can show a dot until then.
+const celebrated = createLocalStore<string>("gnd:celebrated", (raw) => {
+  try {
+    const v = JSON.parse(raw ?? '""') as unknown;
+    return typeof v === "string" ? v : "";
+  } catch {
+    return "";
+  }
+});
+
+export function useCelebratedDay(): string | null {
+  return useSyncExternalStore<string | null>(celebrated.subscribe, celebrated.get, () => null);
+}
+
+export function markCelebrated(day: string): void {
+  celebrated.set(day);
 }
 
 /** Words for a streak length worth celebrating more than usual. */
 export function milestoneTitle(n: number): string | null {
   switch (n) {
+    case 1:
+      return "Your streak has started!";
     case 3:
       return "3 days in a row!";
     case 7:
@@ -178,28 +186,48 @@ export function milestoneTitle(n: number): string | null {
   }
 }
 
-export interface WeekDay {
+export interface CalendarDay {
   day: string;
-  /** "M", "T", ... */
-  letter: string;
+  /** day of the month */
+  n: number;
   done: boolean;
   isToday: boolean;
+  isFuture: boolean;
 }
 
-const LETTERS = ["S", "M", "T", "W", "T", "F", "S"];
+const MONTH_NAMES = [
+  "January",
+  "February",
+  "March",
+  "April",
+  "May",
+  "June",
+  "July",
+  "August",
+  "September",
+  "October",
+  "November",
+  "December",
+];
 
-/** The last seven days, oldest first, ending today. */
-export function lastSevenDays(streak: Streak): WeekDay[] {
-  const out: WeekDay[] = [];
-  for (let i = 6; i >= 0; i--) {
-    const day = addDays(streak.today, -i);
-    const [y, m, d] = day.split("-").map(Number);
-    out.push({
+/** This month as calendar rows (Sunday first). Blank cells are null. */
+export function monthCalendar(streak: Streak): { title: string; weeks: (CalendarDay | null)[][] } {
+  const [y, m] = streak.today.split("-").map(Number);
+  const first = new Date(Date.UTC(y, m - 1, 1));
+  const daysInMonth = new Date(Date.UTC(y, m, 0)).getUTCDate();
+  const cells: (CalendarDay | null)[] = Array.from({ length: first.getUTCDay() }, () => null);
+  for (let d = 1; d <= daysInMonth; d++) {
+    const day = `${y}-${String(m).padStart(2, "0")}-${String(d).padStart(2, "0")}`;
+    cells.push({
       day,
-      letter: LETTERS[new Date(Date.UTC(y, m - 1, d)).getUTCDay()],
+      n: d,
       done: streak.days.has(day),
-      isToday: i === 0,
+      isToday: day === streak.today,
+      isFuture: day > streak.today,
     });
   }
-  return out;
+  while (cells.length % 7 !== 0) cells.push(null);
+  const weeks: (CalendarDay | null)[][] = [];
+  for (let i = 0; i < cells.length; i += 7) weeks.push(cells.slice(i, i + 7));
+  return { title: `${MONTH_NAMES[m - 1]} ${y}`, weeks };
 }

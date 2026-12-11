@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Suspense } from "react";
+import { AppShell } from "@/components/AppShell";
 import { Feed } from "@/components/Feed";
 import { findStory, listEditionDates, loadEdition, loadLatest } from "@/lib/edition";
 import { APP_NAME } from "@/lib/share";
@@ -58,7 +59,11 @@ async function SharedStory({ params }: { params: Params }) {
 
   // The shared story comes first, then "keep going" into today's edition.
   const today = loadLatest() ?? from;
-  return <Feed edition={today} lead={story} leadDate={date} />;
+  return (
+    <AppShell>
+      <Feed edition={today} lead={story} leadDate={date} />
+    </AppShell>
+  );
 }
 
 export default function StoryPage({ params }: { params: Params }) {

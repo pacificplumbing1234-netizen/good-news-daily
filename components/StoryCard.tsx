@@ -13,7 +13,6 @@ import { ProgressCount } from "./ProgressCount";
 import { SaveButton } from "./SaveButton";
 import { ShareStory } from "./ShareStory";
 import { StageTag } from "./StageTag";
-import { StreakPill } from "./Streak";
 
 /** The card column is at most 30rem wide; on phones the photo spans the screen. */
 const PHOTO_SIZES = "(min-width: 30rem) 30rem, 100vw";
@@ -166,7 +165,6 @@ export const StoryCard = memo(function StoryCard({
   shareDate,
   eager,
   live,
-  streak,
   hint,
   onOpen,
 }: {
@@ -184,8 +182,6 @@ export const StoryCard = memo(function StoryCard({
    * gives keyboard and screen-reader users every headline.
    */
   live: boolean;
-  /** show the reader's streak at the top (not in archived editions) */
-  streak: boolean;
   /** first card only: a line of orientation under the card */
   hint?: string;
   onOpen: (story: Story) => void;
@@ -232,11 +228,7 @@ export const StoryCard = memo(function StoryCard({
       {live && (
         <div className="card-top">
           <CategoryChip category={story.category} />
-          <div className="card-top-end">
-            {streak && <StreakPill />}
-            {/* The date orients on the first card; after that the count is enough. */}
-            <ProgressCount index={index} total={total} dateLabel={dateLabel} showDate={lead} />
-          </div>
+          <ProgressCount index={index} total={total} dateLabel={dateLabel} />
         </div>
       )}
 

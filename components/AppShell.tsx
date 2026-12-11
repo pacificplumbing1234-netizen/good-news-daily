@@ -1,0 +1,154 @@
+"use client";
+
+import { Heart, Sunrise } from "lucide-react";
+import {
+  createContext,
+  useCallback,
+  useContext,
+  useEffect,
+  useMemo,
+  useRef,
+  useState,
+  type ReactNode,
+} from "react";
+import { useCelebratedDay, useStreak } from "@/lib/streak";
+import { SavedTab } from "./SavedTab";
+import { FlameIcon } from "./Streak";
+import { StreakTab } from "./StreakTab";
+
+export type Tab = "stories" | "saved" | "streak";
+
+interface Tabs {
+  tab: Tab;
+  setTab: (tab: Tab) => void;
+  /** the feed registers how to jump back to its first card (tapping Stories again) */
+  setStoriesTop: (fn: (() => void) | null) => void;
+}
+
+const TabsContext = createContext<Tabs | null>(null);
+
+/** The tab bar's state, or null outside the app shell. */
+export function useTabs(): Tabs | null {
+  return useContext(TabsContext);
+}
+
+function isTab(v: string | null): v is Tab {
+  return v === "stories" || v === "saved" || v === "streak";
+}
+
+/**
+ * Three tabs along the bottom: Stories (the feed), Saved, and Streak. The feed
+ * stays mounted behind the other two, so switching back lands exactly where
+ * the reader left off. The tab is mirrored in the address (?tab=saved) so a
+ * reload keeps it.
+ */
+export function AppShell({ children }: { children: ReactNode }) {
+  const [tab, setTabState] = useState<Tab>("stories");
+  const storiesTop = useRef<(() => void) | null>(null);
+  const pageRef = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    const t = new URLSearchParams(window.location.search).get("tab");
+    // eslint-disable-next-line react-hooks/set-state-in-effect -- the address is only readable in the browser
+    if (isTab(t) && t !== "stories") setTabState(t);
+  }, []);
+
+  const setTab = useCallback((next: Tab) => {
+    setTabState(next);
+    const url = new URL(window.location.href);
+    if (next === "stories") url.searchParams.delete("tab");
+    else url.searchParams.set("tab", next);
+    window.history.replaceState(null, "", url);
+  }, []);
+
+  const value = useMemo<Tabs>(
+    () => ({
+      tab,
+      setTab,
+      setStoriesTop: (fn) => {
+        storiesTop.current = fn;
+      },
+    }),
+    [tab, setTab],
+  );
+
+  const choose = (next: Tab) => {
+    if (next !== tab) return setTab(next);
+    // Tapping the tab you are on goes back to the top, as in other apps.
+    if (next === "stories") storiesTop.current?.();
+    else pageRef.current?.scrollTo({ top: 0, behavior: "smooth" });
+  };
+
+  return (
+    <TabsContext.Provider value={value}>
+      <div className="app">
+        <div className="app-panels">
+          <div
+            className="panel panel-stories"
+            data-active={tab === "stories" ? "" : undefined}
+            inert={tab !== "stories"}
+          >
+            {children}
+          </div>
+          {tab !== "stories" && (
+            <div ref={pageRef} className="panel panel-page" key={tab}>
+              {tab === "saved" ? <SavedTab /> : <StreakTab />}
+            </div>
+          )}
+        </div>
+        <TabBar tab={tab} onChoose={choose} />
+      </div>
+    </TabsContext.Provider>
+  );
+}
+
+function TabBar({ tab, onChoose }: { tab: Tab; onChoose: (tab: Tab) => void }) {
+  const streak = useStreak();
+  const celebratedDay = useCelebratedDay();
+  const lit = Boolean(streak?.doneToday);
+  // Earned today but not looked at yet: the flame pops and a dot waits on the tab.
+  const fresh = lit && celebratedDay !== null && celebratedDay !== streak?.today;
+
+  return (
+    <nav className="tabbar" aria-label="Main">
+      <button
+        type="button"
+        className="tab"
+        aria-current={tab === "stories" ? "page" : undefined}
+        onClick={() => onChoose("stories")}
+      >
+        <Sunrise aria-hidden="true" />
+        <span>Stories</span>
+      </button>
+      <button
+        type="button"
+        className="tab tab-saved"
+        aria-current={tab === "saved" ? "page" : undefined}
+        onClick={() => onChoose("saved")}
+      >
+        <Heart aria-hidden="true" />
+        <span>Saved</span>
+      </button>
+      <button
+        type="button"
+        className="tab tab-streak"
+        aria-current={tab === "streak" ? "page" : undefined}
+        aria-label={
+          streak
+            ? `Streak: ${streak.current} ${streak.current === 1 ? "day" : "days"}${lit ? ", today done" : ""}`
+            : "Streak"
+        }
+        data-lit={lit ? "" : undefined}
+        data-fresh={fresh ? "" : undefined}
+        onClick={() => onChoose("streak")}
+      >
+        <span className="tab-flame" aria-hidden="true">
+          <FlameIcon lit={lit} />
+          {streak && streak.current > 0 && <span className="tab-count">{streak.current}</span>}
+          {fresh && <span className="tab-dot" />}
+        </span>
+        <span aria-hidden="true">Streak</span>
+      </button>
+    </nav>
+  );
+}

@@ -1,14 +1,14 @@
 "use client";
 
 import { Heart } from "lucide-react";
-import { useRouter } from "next/navigation";
 import { useState } from "react";
 import { toast } from "sonner";
 import { buzz } from "@/lib/buzz";
-import { toggleSaved, useIsSaved } from "@/lib/saved";
+import { getSaved, restoreSaved, toggleSaved, useIsSaved } from "@/lib/saved";
 import type { Story } from "@/lib/types";
+import { useTabs } from "./AppShell";
 
-/** Heart: keeps a story on the reader's own page (on this device only). */
+/** Heart: keeps a story in the Saved tab (on this device only). */
 export function SaveButton({
   story,
   date,
@@ -23,7 +23,7 @@ export function SaveButton({
   showLabel?: boolean;
 }) {
   const saved = useIsSaved(story.id);
-  const router = useRouter();
+  const tabs = useTabs();
   // Pops only when the reader saves, not when an already-saved heart first appears.
   const [pop, setPop] = useState(false);
 
@@ -32,22 +32,31 @@ export function SaveButton({
       type="button"
       className={className ? `save-btn ${className}` : "save-btn"}
       aria-pressed={saved}
-      aria-label={saved ? `Saved: ${story.headline}. Tap to remove from your page` : `Save to your page: ${story.headline}`}
+      aria-label={saved ? `Saved: ${story.headline}. Tap to remove` : `Save: ${story.headline}`}
       data-saved={saved ? "" : undefined}
       data-pop={pop ? "" : undefined}
       onAnimationEnd={() => setPop(false)}
       onClick={(e) => {
         e.stopPropagation();
+        const before = getSaved();
+        const index = before.findIndex((x) => x.story.id === story.id);
         const now = toggleSaved(story, date);
         setPop(now);
         if (now) {
           buzz(8);
-          toast("Saved to your page", {
+          toast("Saved", {
             id: "saved",
-            action: { label: "View", onClick: () => router.push("/me") },
+            action:
+              tabs && tabs.tab !== "saved"
+                ? { label: "View", onClick: () => tabs.setTab("saved") }
+                : undefined,
           });
         } else {
-          toast("Removed from your page", { id: "saved" });
+          const entry = before[index];
+          toast("Removed from Saved", {
+            id: "saved",
+            action: entry ? { label: "Undo", onClick: () => restoreSaved(entry, index) } : undefined,
+          });
         }
       }}
     >

@@ -1,0 +1,256 @@
+"use client";
+
+import { BookOpen, Flame, Heart, type LucideIcon } from "lucide-react";
+import { useEffect, useState, type CSSProperties } from "react";
+import { CATEGORIES } from "@/lib/categories";
+import { usePrefs } from "@/lib/prefs";
+import { useSavedStories } from "@/lib/saved";
+import {
+  markCelebrated,
+  milestoneTitle,
+  monthCalendar,
+  useCelebratedDay,
+  useGoalProgress,
+  useStreak,
+  type Streak,
+} from "@/lib/streak";
+import type { CategoryId } from "@/lib/types";
+import { SettingsSheet } from "./SettingsSheet";
+import { FlameIcon } from "./Streak";
+
+// Sparks that burst out of the flame when the day is celebrated. Fixed values.
+const SPARKS: { a: string; r: string; c: CategoryId; s: string; delay: string }[] = [
+  { a: "-80deg", r: "7.5rem", c: "energy", s: "7px", delay: "0ms" },
+  { a: "-40deg", r: "6.5rem", c: "health", s: "6px", delay: "30ms" },
+  { a: "-5deg", r: "7rem", c: "kindness", s: "5px", delay: "60ms" },
+  { a: "30deg", r: "6rem", c: "energy", s: "6px", delay: "20ms" },
+  { a: "70deg", r: "6.75rem", c: "community", s: "7px", delay: "50ms" },
+  { a: "110deg", r: "7.25rem", c: "women", s: "5px", delay: "10ms" },
+  { a: "150deg", r: "6.25rem", c: "health", s: "6px", delay: "70ms" },
+  { a: "190deg", r: "7rem", c: "energy", s: "7px", delay: "40ms" },
+  { a: "230deg", r: "6.5rem", c: "kindness", s: "5px", delay: "25ms" },
+  { a: "265deg", r: "7.5rem", c: "community", s: "6px", delay: "55ms" },
+];
+
+const WEEKDAY_LETTERS = ["S", "M", "T", "W", "T", "F", "S"];
+
+interface Badge {
+  key: string;
+  icon: LucideIcon;
+  color: string;
+  title: string;
+  have: number;
+  need: number;
+}
+
+function badges(streak: Streak, saved: number): Badge[] {
+  const flame = "#ff8a3d";
+  const book = CATEGORIES.science.accent;
+  const heart = "#ff6b8b";
+  return [
+    { key: "s3", icon: Flame, color: flame, title: "3 day streak", have: streak.best, need: 3 },
+    { key: "s7", icon: Flame, color: flame, title: "One week", have: streak.best, need: 7 },
+    { key: "s30", icon: Flame, color: flame, title: "One month", have: streak.best, need: 30 },
+    { key: "s100", icon: Flame, color: flame, title: "100 days", have: streak.best, need: 100 },
+    { key: "r10", icon: BookOpen, color: book, title: "10 stories", have: streak.stories, need: 10 },
+    { key: "r100", icon: BookOpen, color: book, title: "100 stories", have: streak.stories, need: 100 },
+    { key: "r500", icon: BookOpen, color: book, title: "500 stories", have: streak.stories, need: 500 },
+    { key: "h1", icon: Heart, color: heart, title: "First save", have: saved, need: 1 },
+  ];
+}
+
+const plural = (n: number, one: string, many: string) => `${n} ${n === 1 ? one : many}`;
+
+/**
+ * The Streak tab: the day count, today's goal, this month's calendar, totals
+ * and milestones. The first visit after earning the day plays a small
+ * celebration (the flame lights, the number rolls over).
+ */
+export function StreakTab() {
+  const streak = useStreak();
+  const celebratedDay = useCelebratedDay();
+  const progress = useGoalProgress();
+  const prefs = usePrefs();
+  const saved = useSavedStories();
+  const [settingsOpen, setSettingsOpen] = useState(false);
+
+  // Decided once, on arrival: celebrate if today is earned and not yet celebrated.
+  const [celebrate] = useState(
+    () => Boolean(streak?.doneToday) && celebratedDay !== null && celebratedDay !== streak?.today,
+  );
+
+  useEffect(() => {
+    if (celebrate && streak) markCelebrated(streak.today);
+  }, [celebrate, streak]);
+
+  if (!streak) {
+    return (
+      <section className="tab-page">
+        <div className="tab-loading" aria-busy="true" />
+      </section>
+    );
+  }
+
+  const n = streak.current;
+  const goal = progress.goal > 0 ? progress.goal : prefs.goal;
+  const seen = streak.doneToday ? goal : Math.min(progress.seen, goal);
+  const left = Math.max(0, goal - seen);
+
+  let title: string;
+  let sub: string;
+  if (celebrate) {
+    title = milestoneTitle(n) ?? `Day ${n} done!`;
+    sub = `Come back tomorrow to make it ${n + 1}.`;
+  } else if (streak.doneToday) {
+    title = "Today’s done.";
+    sub = `Come back tomorrow to make it ${n + 1}.`;
+  } else if (n > 0) {
+    title = "Keep it going";
+    sub = `Read ${plural(left, "more story", "more stories")} today to make it ${n + 1}.`;
+  } else if (streak.total > 0) {
+    title = "Start a new streak";
+    sub = `Read ${plural(goal, "story", "stories")} today to light the flame.`;
+  } else {
+    title = "Start your streak";
+    sub = `Read ${plural(goal, "story", "stories")} in a day to light the flame.`;
+  }
+
+  const cal = monthCalendar(streak);
+
+  return (
+    <section className="tab-page" aria-labelledby="streak-title">
+      <header className="tab-head">
+        <h1 id="streak-title">Streak</h1>
+      </header>
+
+      <div
+        className="streak-hero"
+        data-lit={streak.doneToday ? "" : undefined}
+        data-celebrate={celebrate ? "" : undefined}
+      >
+        <div className="streak-hero-glow" aria-hidden="true" />
+        <div className="streak-hero-flame" aria-hidden="true">
+          {celebrate && (
+            <div className="sparks">
+              {SPARKS.map((s) => (
+                <i
+                  key={s.a}
+                  style={
+                    {
+                      "--a": s.a,
+                      "--r": s.r,
+                      "--c": CATEGORIES[s.c].accent,
+                      "--s": s.s,
+                      "--delay": s.delay,
+                    } as CSSProperties
+                  }
+                />
+              ))}
+            </div>
+          )}
+          <FlameIcon lit={streak.doneToday} className="streak-hero-icon" />
+        </div>
+
+        {/* On the celebration the old number rolls up and away as the new one arrives. */}
+        <div className="streak-hero-num" aria-hidden="true">
+          {celebrate && n > 0 && <span className="num-old">{n - 1}</span>}
+          <span className="num-new">{n}</span>
+        </div>
+        <p className="streak-hero-unit">
+          <span className="sr-only">{n} </span>
+          day streak
+        </p>
+        <h2 className="streak-hero-title">{title}</h2>
+        <p className="streak-hero-sub">{sub}</p>
+      </div>
+
+      <div className="goal-card">
+        <div className="goal-row">
+          <span>Today</span>
+          <span>
+            {streak.doneToday ? "Goal reached" : `${seen} of ${plural(goal, "story", "stories")}`}
+          </span>
+        </div>
+        <div
+          className="goal-bar"
+          role="progressbar"
+          aria-label="Today's goal"
+          aria-valuemin={0}
+          aria-valuemax={goal}
+          aria-valuenow={seen}
+        >
+          <i style={{ "--w": `${goal > 0 ? (seen / goal) * 100 : 0}%` } as CSSProperties} />
+        </div>
+        <button type="button" className="settings-link goal-change" onClick={() => setSettingsOpen(true)}>
+          Daily goal: {plural(prefs.goal, "story", "stories")}. Change
+        </button>
+      </div>
+
+      <section className="cal" aria-labelledby="cal-title">
+        <h2 id="cal-title">{cal.title}</h2>
+        <div className="cal-grid">
+          {WEEKDAY_LETTERS.map((l, i) => (
+            <span key={i} className="cal-letter" aria-hidden="true">
+              {l}
+            </span>
+          ))}
+          {cal.weeks.flat().map((d, i) =>
+            d ? (
+              <span
+                key={d.day}
+                className="cal-day"
+                data-done={d.done ? "" : undefined}
+                data-today={d.isToday ? "" : undefined}
+                data-future={d.isFuture ? "" : undefined}
+                data-celebrate={celebrate && d.isToday ? "" : undefined}
+                aria-label={`${cal.title.split(" ")[0]} ${d.n}${d.done ? ", read" : ""}${d.isToday ? ", today" : ""}`}
+              >
+                {d.n}
+              </span>
+            ) : (
+              <span key={`blank-${i}`} className="cal-blank" aria-hidden="true" />
+            ),
+          )}
+        </div>
+      </section>
+
+      <dl className="streak-stats">
+        <div>
+          <dt>Best streak</dt>
+          <dd>{streak.best}</dd>
+        </div>
+        <div>
+          <dt>Days read</dt>
+          <dd>{streak.total}</dd>
+        </div>
+        <div>
+          <dt>Stories read</dt>
+          <dd>{streak.stories}</dd>
+        </div>
+      </dl>
+
+      <h2 className="tab-section-title">Milestones</h2>
+      <ul className="badges">
+        {badges(streak, saved?.length ?? 0).map((b) => {
+          const earned = b.have >= b.need;
+          const Icon = b.icon;
+          return (
+            <li key={b.key} data-earned={earned ? "" : undefined} style={{ "--badge": b.color } as CSSProperties}>
+              <span className="badge-coin" aria-hidden="true">
+                <Icon />
+              </span>
+              <span className="badge-title">{b.title}</span>
+              <span className="badge-progress">
+                {earned ? "Earned" : `${Math.min(b.have, b.need)} of ${b.need}`}
+              </span>
+            </li>
+          );
+        })}
+      </ul>
+
+      <p className="tab-note">Your streak lives on this phone. Clearing your browser&rsquo;s data resets it.</p>
+
+      <SettingsSheet open={settingsOpen} onOpenChange={setSettingsOpen} />
+    </section>
+  );
+}

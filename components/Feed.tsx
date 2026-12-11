@@ -1,18 +1,21 @@
 "use client";
 
 import { ArrowDown, ChevronDown, ChevronUp } from "lucide-react";
-import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState, useSyncExternalStore } from "react";
 import { affirmationFor } from "@/lib/affirmations";
 import { buzz } from "@/lib/buzz";
 import { daysBetween, formatEditionDate, pacificToday } from "@/lib/format";
 import { getFlag, loadProgress, saveProgress, setFlag, type Progress } from "@/lib/progress";
+import { getPrefs, usePrefs } from "@/lib/prefs";
 import { APP_NAME } from "@/lib/share";
-import { addStoryRead, DAILY_GOAL, recordDay, setGoalProgress, type DayResult } from "@/lib/streak";
+import { addStoryRead, recordDay, setGoalProgress } from "@/lib/streak";
 import type { Edition, Story } from "@/lib/types";
+import { useTabs } from "./AppShell";
 import { EndScreen, type EditionNumber } from "./EndScreen";
 import { StoryCard } from "./StoryCard";
 import { StoryDrawer } from "./StoryDrawer";
-import { StreakCelebration } from "./StreakCelebration";
+
+const noSubscribe = () => () => {};
 
 const SEEN_VISIBLE_RATIO = 0.6;
 const SEEN_DWELL_MS = 1000;
@@ -34,10 +37,28 @@ export function Feed({
   /** the edition date the shared story came from */
   leadDate?: string;
 }) {
-  const stories = useMemo(
+  // The tab bar: this feed only tracks reading and takes keys while Stories is showing.
+  const tabs = useTabs();
+  const active = !tabs || tabs.tab === "stories";
+
+  // Story types the reader turned off in Settings. The server renders every
+  // story; the browser applies the choice right after (see PREFS_HEAD_SCRIPT).
+  const prefs = usePrefs();
+  const hydrated = useSyncExternalStore(noSubscribe, () => true, () => false);
+  const hidden = useMemo(() => new Set(prefs.hidden), [prefs.hidden]);
+  const allStories = useMemo(
     () => (lead ? [lead, ...edition.stories.filter((s) => s.id !== lead.id)] : edition.stories),
     [edition.stories, lead],
   );
+  const filtered = useMemo(
+    // A shared story always shows, whatever its type.
+    () => allStories.filter((s) => s === lead || !hidden.has(s.category)),
+    [allStories, hidden, lead],
+  );
+  // If nothing today matches the chosen types, show everything rather than nothing.
+  const noMatch = hidden.size > 0 && filtered.length === 0;
+  const stories = noMatch ? allStories : filtered;
+  const isFiltered = hidden.size > 0 && !noMatch && filtered.length < allStories.length;
   const total = stories.length;
   const dateLabel = formatEditionDate(edition.date);
 
@@ -68,31 +89,23 @@ export function Feed({
   const [drawerOpen, setDrawerOpen] = useState(false);
   const [drawerStory, setDrawerStory] = useState<Story | null>(null);
 
-  // The streak: today counts once DAILY_GOAL stories are read or the end is reached.
-  // `result` outlives `open` so the dialog keeps its words while it animates away.
-  const [celebration, setCelebration] = useState<{ result: DayResult; open: boolean } | null>(null);
-  const celebrateTimer = useRef<number | undefined>(undefined);
-
+  // The streak: today counts once the daily goal (Settings) is read or the end is
+  // reached. Nothing shows here; the Streak tab's flame lights up instead.
   const reachGoal = useCallback(
     (seen: number, atEnd: boolean) => {
       if (archive) return;
-      const goal = Math.min(DAILY_GOAL, total);
-      setGoalProgress(goal > 0 ? seen / goal : 1);
+      const goal = Math.min(getPrefs().goal, total);
+      setGoalProgress(seen, goal);
       if (seen < goal && !atEnd) return;
-      const result = recordDay();
-      if (!result.extended) return;
-      buzz([12, 70, 28]);
-      // Let the card (or the end screen) settle first.
-      window.clearTimeout(celebrateTimer.current);
-      celebrateTimer.current = window.setTimeout(
-        () => setCelebration({ result, open: true }),
-        atEnd ? 1100 : 450,
-      );
+      if (recordDay()) buzz([12, 70, 28]);
     },
     [archive, total],
   );
 
-  useEffect(() => () => window.clearTimeout(celebrateTimer.current), []);
+  // The daily goal can change in Settings while the feed is open.
+  useEffect(() => {
+    if (!archive) setGoalProgress(progressRef.current?.seenIds.length ?? 0, Math.min(prefs.goal, total));
+  }, [archive, prefs.goal, total]);
 
   const todayIds = useMemo(() => new Set(stories.map((s) => s.id)), [stories]);
 
@@ -127,9 +140,11 @@ export function Feed({
 
   // Which card is on screen, and which cards have really been seen:
   // at least 60% visible for at least one second.
+  // Paused while another tab covers the feed; re-created on return, which also
+  // re-reports the card on screen.
   useEffect(() => {
     const root = feedRef.current;
-    if (!root) return;
+    if (!root || !active) return;
     const timers = new Map<Element, number>();
 
     const observer = new IntersectionObserver(
@@ -187,10 +202,20 @@ export function Feed({
       observer.disconnect();
       timers.forEach((t) => window.clearTimeout(t));
     };
-  }, [total, dismissResume, store, archive, reachGoal]);
+  }, [total, stories, active, dismissResume, store, archive, reachGoal]);
 
-  // Active time: only while the tab is visible and there was interaction in the last 30 seconds.
+  // A change of story types in Settings starts the feed again from the top.
+  const shownStories = useRef(stories);
   useEffect(() => {
+    if (shownStories.current === stories) return;
+    shownStories.current = stories;
+    feedRef.current?.scrollTo({ top: 0, behavior: "instant" });
+  }, [stories]);
+
+  // Active time: only while Stories is showing, the page is visible, and there
+  // was interaction in the last 30 seconds.
+  useEffect(() => {
+    if (!active) return;
     const touch = () => {
       lastInteraction.current = Date.now();
     };
@@ -214,7 +239,7 @@ export function Feed({
       root?.removeEventListener("scroll", touch);
       window.clearInterval(interval);
     };
-  }, [store]);
+  }, [store, active]);
 
   // ...or after a few seconds if they stay on the first card.
   useEffect(() => {
@@ -262,7 +287,7 @@ export function Feed({
   // Computer keyboards: arrows, Page Up/Down, Space, Home and End move by one card.
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
-      if (drawerOpen || celebration?.open || e.metaKey || e.ctrlKey || e.altKey) return;
+      if (!active || drawerOpen || e.metaKey || e.ctrlKey || e.altKey) return;
       const t = e.target as HTMLElement | null;
       if (t && (t.tagName === "INPUT" || t.tagName === "TEXTAREA" || t.isContentEditable)) return;
       const onControl = t?.tagName === "BUTTON" || t?.tagName === "A";
@@ -278,7 +303,14 @@ export function Feed({
     };
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
-  }, [drawerOpen, celebration?.open, goTo, step, total]);
+  }, [active, drawerOpen, goTo, step, total]);
+
+  // Tapping the Stories tab while already on it goes back to the first card.
+  useEffect(() => {
+    if (!tabs) return;
+    tabs.setStoriesTop(() => jumpTo(0));
+    return () => tabs.setStoriesTop(null);
+  }, [tabs, jumpTo]);
 
   // Mouse wheels: one click of a wheel scrolls too little to cross to the next
   // card, so the browser snaps back and nothing seems to happen. When a wheel
@@ -342,11 +374,15 @@ export function Feed({
         ? "Yesterday's edition. Today's is on its way."
         : daysLate > 1
           ? `From ${dateLabel}. A new edition is on its way.`
-          : `${total} good things today, then it ends.${newcomer ? " Swipe up to begin." : ""}`;
+          : isFiltered
+            ? `${total} good things today from the types you picked, then it ends.`
+            : noMatch
+              ? "None of today's stories match your picks, so here is everything."
+              : `${total} good things today, then it ends.${newcomer ? " Swipe up to begin." : ""}`;
 
-  // Today in numbers, for the end screen: plain counts taken from the edition itself.
+  // Today in numbers, for the end screen: plain counts taken from what was shown.
   const numbers = useMemo<EditionNumber[]>(() => {
-    const list = edition.stories;
+    const list = stories;
     const countries = new Set(list.map((s) => s.location.countryCode).filter(Boolean)).size;
     const sources = new Set(list.map((s) => s.source.name)).size;
     const milestones = list.filter((s) => s.stage === "milestone" || s.stage === "approved").length;
@@ -356,7 +392,7 @@ export function Feed({
     if (milestones >= 2) out.push({ label: "milestones and approvals", value: milestones });
     if (sources >= 2) out.push({ label: "sources", value: sources });
     return out;
-  }, [edition.stories]);
+  }, [stories]);
 
   return (
     <main className="shell">
@@ -364,7 +400,8 @@ export function Feed({
         {APP_NAME}, {dateLabel}
       </h1>
 
-      <div ref={feedRef} className="feed" tabIndex={-1}>
+      {/* data-ready lifts the brief hide that PREFS_HEAD_SCRIPT applies for filtered feeds. */}
+      <div ref={feedRef} className="feed" tabIndex={-1} data-ready={hydrated ? "" : undefined}>
         {stories.map((story, index) => (
           <StoryCard
             key={story.id}
@@ -375,7 +412,6 @@ export function Feed({
             shareDate={lead && story.id === lead.id ? (leadDate ?? edition.date) : edition.date}
             eager={index <= activeIndex + 2}
             live={index <= liveUpTo}
-            streak={!archive}
             hint={index === 0 ? firstHint : undefined}
             onOpen={openStory}
           />
@@ -441,12 +477,6 @@ export function Feed({
         }
         open={drawerOpen}
         onOpenChange={setDrawerOpen}
-      />
-
-      <StreakCelebration
-        result={celebration?.result ?? null}
-        open={celebration?.open ?? false}
-        onClose={() => setCelebration((c) => (c ? { ...c, open: false } : c))}
       />
     </main>
   );

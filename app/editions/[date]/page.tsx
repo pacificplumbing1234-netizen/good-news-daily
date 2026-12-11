@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Suspense } from "react";
+import { AppShell } from "@/components/AppShell";
 import { Feed } from "@/components/Feed";
 import { listEditionDates, loadEdition } from "@/lib/edition";
 import { formatLongDate } from "@/lib/format";
@@ -37,7 +38,11 @@ async function PastEdition({ params }: { params: Params }) {
       </main>
     );
   }
-  return <Feed edition={edition} archive />;
+  return (
+    <AppShell>
+      <Feed edition={edition} archive />
+    </AppShell>
+  );
 }
 
 export default function EditionPage({ params }: { params: Params }) {

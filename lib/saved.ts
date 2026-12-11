@@ -1,100 +1,85 @@
-// Saved stories ("Your page"), kept only in this browser. Each entry is a
-// small copy of the card (our own headline and summary, the credit and link),
-// so the page works without fetching anything and survives the edition files
-// moving on.
+// Saved stories (the Saved tab), kept only in this browser. Each entry keeps a
+// copy of the card as it was (our own headline and summary, the credit, link
+// and photo address), so the tab works without fetching anything and survives
+// the edition files moving on.
 
 import { useSyncExternalStore } from "react";
 import { createLocalStore } from "./local";
-import { CATEGORY_IDS, STAGES, type CategoryId, type Stage, type Story } from "./types";
+import { CATEGORY_IDS, type Story } from "./types";
 
 const MAX_SAVED = 500;
 
-export interface SavedStory {
-  id: string;
-  slug: string;
+export interface SavedEntry {
+  story: Story;
   /** edition date the story came from (for its link) */
   date: string;
-  category: CategoryId;
-  headline: string;
-  summary: string;
-  stage?: Stage;
-  source: { name: string; url: string };
-  place: string | null;
   /** ISO timestamp */
   savedAt: string;
 }
 
-function isSaved(x: unknown): x is SavedStory {
+function isEntry(x: unknown): x is SavedEntry {
   if (!x || typeof x !== "object") return false;
-  const s = x as Partial<SavedStory>;
+  const e = x as Partial<SavedEntry>;
+  const s = e.story as Partial<Story> | undefined;
   return (
+    typeof e.date === "string" &&
+    typeof e.savedAt === "string" &&
+    !!s &&
     typeof s.id === "string" &&
     typeof s.slug === "string" &&
-    typeof s.date === "string" &&
     typeof s.headline === "string" &&
     typeof s.summary === "string" &&
     (CATEGORY_IDS as readonly string[]).includes(s.category as string) &&
-    (s.stage === undefined || (STAGES as readonly string[]).includes(s.stage)) &&
     typeof s.source?.name === "string" &&
-    typeof s.source?.url === "string"
+    typeof s.source?.url === "string" &&
+    typeof s.location === "object" &&
+    typeof s.image === "object"
   );
 }
 
-function parse(raw: string | null): SavedStory[] {
+function parse(raw: string | null): SavedEntry[] {
   if (!raw) return [];
   try {
     const list = JSON.parse(raw) as unknown;
-    return Array.isArray(list) ? list.filter(isSaved).slice(0, MAX_SAVED) : [];
+    return Array.isArray(list) ? list.filter(isEntry).slice(0, MAX_SAVED) : [];
   } catch {
     return [];
   }
 }
 
-const store = createLocalStore<SavedStory[]>("gnd:saved", parse);
+const store = createLocalStore<SavedEntry[]>("gnd:saved", parse);
 
 /** Save or unsave. Returns true when the story is now saved. */
 export function toggleSaved(story: Story, date: string): boolean {
   const list = store.get();
-  if (list.some((s) => s.id === story.id)) {
-    store.set(list.filter((s) => s.id !== story.id));
+  if (list.some((e) => e.story.id === story.id)) {
+    store.set(list.filter((e) => e.story.id !== story.id));
     return false;
   }
-  const entry: SavedStory = {
-    id: story.id,
-    slug: story.slug,
-    date,
-    category: story.category,
-    headline: story.headline,
-    summary: story.summary,
-    stage: story.stage,
-    source: { name: story.source.name, url: story.source.url },
-    place: story.location.isGlobal ? "Global" : story.location.label,
-    savedAt: new Date().toISOString(),
-  };
-  store.set([entry, ...list].slice(0, MAX_SAVED));
+  store.set([{ story, date, savedAt: new Date().toISOString() }, ...list].slice(0, MAX_SAVED));
   return true;
 }
 
-export function removeSaved(id: string): void {
-  store.set(store.get().filter((s) => s.id !== id));
-}
-
 /** Put a removed story back where it was (for "Undo"). */
-export function restoreSaved(entry: SavedStory, index: number): void {
-  const list = store.get().filter((s) => s.id !== entry.id);
+export function restoreSaved(entry: SavedEntry, index: number): void {
+  const list = store.get().filter((e) => e.story.id !== entry.story.id);
   list.splice(Math.max(0, Math.min(index, list.length)), 0, entry);
   store.set(list.slice(0, MAX_SAVED));
 }
 
+export function getSaved(): SavedEntry[] {
+  return store.get();
+}
+
 /** Every saved story, newest first, or null before the page has hydrated. */
-export function useSavedStories(): SavedStory[] | null {
-  return useSyncExternalStore<SavedStory[] | null>(store.subscribe, store.get, () => null);
+export function useSavedStories(): SavedEntry[] | null {
+  return useSyncExternalStore<SavedEntry[] | null>(store.subscribe, store.get, () => null);
 }
 
 export function useIsSaved(id: string): boolean {
   return useSyncExternalStore(
     store.subscribe,
-    () => store.get().some((s) => s.id === id),
+    () => store.get().some((e) => e.story.id === id),
     () => false,
   );
 }
