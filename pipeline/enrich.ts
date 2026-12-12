@@ -184,7 +184,7 @@ function chunk<T>(arr: T[], size: number): T[][] {
 export async function enrich(
   picked: Triaged[],
   log: (msg: string) => void,
-): Promise<{ stories: Enriched[]; counts: EnrichCounts }> {
+): Promise<{ stories: Enriched[]; counts: EnrichCounts; droppedIds: string[] }> {
   const system = loadPrompt("enrich");
   const limit = pLimit(4);
   const counts: EnrichCounts = {
@@ -238,6 +238,8 @@ export async function enrich(
 
   const good = new Map<string, Enriched>();
   const needsFix = new Map<string, string[]>();
+  /** judged too thin, or still breaking a rule after the repair pass: not worth another try */
+  const droppedIds: string[] = [];
 
   const sort = (cards: Card[], final: boolean) => {
     for (const card of cards) {
@@ -246,6 +248,7 @@ export async function enrich(
       if (card.insufficient) {
         counts.insufficient++;
         counts.thinTitles.push(`[${triaged.category}] ${triaged.item.title} (${triaged.item.sourceName})`);
+        droppedIds.push(card.id);
         needsFix.delete(card.id);
         continue;
       }
@@ -257,6 +260,7 @@ export async function enrich(
       } else if (final) {
         counts.invalid++;
         counts.problems.push(`${card.id}: ${issues.join("; ")}`);
+        droppedIds.push(card.id);
         needsFix.delete(card.id);
       } else {
         needsFix.set(card.id, issues);
@@ -276,5 +280,5 @@ export async function enrich(
   // Keep the selection order.
   const stories = picked.map((t) => good.get(t.item.id)).filter((s): s is Enriched => Boolean(s));
   counts.enriched = stories.length;
-  return { stories, counts };
+  return { stories, counts, droppedIds };
 }

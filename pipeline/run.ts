@@ -3,6 +3,7 @@
  * npm run pipeline -- --dry             same, but leave seen.json alone (safe to repeat)
  * npm run pipeline -- --since=72h       widen the time window (first run)
  * npm run pipeline -- --until=dedupe    stop before any model call and print counts
+ * npm run pipeline -- --collect         gather new feed items into .inbox/ and stop (no model call)
  */
 import fs from "node:fs";
 import os from "node:os";
@@ -14,25 +15,31 @@ import { dedupe, dropRepeatHeadlines } from "./dedupe";
 import { enrich } from "./enrich";
 import { fetchText } from "./fetch";
 import { resolveImages } from "./images";
+import { loadInbox, mergeInbox, saveInbox } from "./inbox";
 import { describeError, getUsage, MODEL } from "./llm";
 import { parseFeed, type RawItem } from "./normalize";
 import { prefilter } from "./prefilter";
 import { findRepeatIds, findReturningIds } from "./repeats";
-import { EDITION_SIZE, FLOOR, orderFeed, select } from "./select";
+import { EDITION_SIZE, FINAL_CATEGORY_CAP, FLOOR, finalCut, orderFeed, select } from "./select";
 import { SOURCES } from "./sources";
 import { findTopics } from "./topics";
 import {
   DATA_DIR,
+  RESERVE_DAYS,
+  RESERVE_MAX,
+  daysBetween,
   loadFeedsHealth,
   loadHidden,
   loadRecentEditions,
+  loadReserve,
   loadSeen,
   pacificDate,
   writeJson,
+  type ReserveEntry,
   type SeenFile,
 } from "./store";
-import { triage } from "./triage";
-import { buildEdition, toStories, updateSeen, writeEdition, writeReport } from "./write";
+import { triage, type Triaged } from "./triage";
+import { buildEdition, toStories, updateSeen, writeEdition, writeReport, writeReserve } from "./write";
 
 try {
   process.loadEnvFile(".env.local");
@@ -42,6 +49,7 @@ try {
 
 const args = process.argv.slice(2);
 const DRY = args.includes("--dry");
+const COLLECT = args.includes("--collect");
 const UNTIL = args.find((a) => a.startsWith("--until="))?.split("=")[1];
 const sinceArg = args.find((a) => a.startsWith("--since="))?.split("=")[1];
 // 48 hours by default: seen.json already stops repeats, and the extra half day
@@ -92,7 +100,7 @@ async function main() {
   const staleRecovered: string[] = [];
   const STALE_RETRY_MS = 5 * 86_400_000;
   const perFeed: Record<string, number> = {};
-  const raw: RawItem[] = (
+  const fetched: RawItem[] = (
     await Promise.all(
       sources.map((source) =>
         limit(async () => {
@@ -130,8 +138,29 @@ async function main() {
     )
   ).flat();
   for (const f of failed) warn(`feed ${f.id} failed: ${f.error}`);
-  report.fetch = { feeds: sources.length, failed, staleRecovered, items: raw.length, perFeed };
+
+  // What earlier looks gathered since the last edition (see pipeline/inbox.ts).
+  const merged = mergeInbox(fetched, loadInbox());
+  const raw = merged.items;
+  if (merged.added > 0) log(`${merged.added} items from earlier looks today that the feeds no longer list`);
+  report.fetch = {
+    feeds: sources.length,
+    failed,
+    staleRecovered,
+    items: raw.length,
+    fromInbox: merged.added,
+    perFeed,
+  };
   if (raw.length === 0) throw new Error("no feed returned any items");
+
+  if (COLLECT) {
+    // Keep what a morning run could still use: in the time window, never judged
+    // (today's judgments included, unlike a rebuild), not hidden, not junk.
+    const keep = prefilter(raw, { sinceHours: SINCE_HOURS, now, seen: seenOnDisk, hidden });
+    saveInbox(keep.kept);
+    log(`collected: ${keep.kept.length} items waiting for the next edition (${fetched.length} listed by ${sources.length} feeds, ${merged.added} carried from earlier looks)`);
+    return;
+  }
 
   // 3. Time window + 4. Prefilter
   const pre = prefilter(raw, { sinceHours: SINCE_HOURS, now, seen, hidden });
@@ -190,21 +219,43 @@ async function main() {
   if (tri.counts.triaged === 0) throw new Error("every triage batch failed (see the log above)");
   if (tri.counts.failedBatches > 0) warn(`${tri.counts.failedBatches} triage batches were skipped`);
 
+  // The reserve: stories that cleared the bar on an earlier day and did not run
+  // (the day was full, or their type or subject had its share). They compete
+  // with today's on score, and on a thin day they fill it out.
+  const freshIds = new Set(tri.results.map((t) => t.item.id));
+  const hiddenIds = new Set(hidden.ids);
+  const hiddenUrls = new Set(hidden.urls);
+  const reserveIn = loadReserve().items.filter(
+    (e) =>
+      e.keptOn !== date && // a rebuild of today starts from scratch
+      daysBetween(e.keptOn, date) <= RESERVE_DAYS &&
+      !freshIds.has(e.item.id) &&
+      !hiddenIds.has(e.item.id) &&
+      !hiddenUrls.has(e.item.url),
+  );
+  const keptOnOf = new Map(reserveIn.map((e) => [e.item.id, e.keptOn]));
+  const pool: Triaged[] = [
+    ...tri.results,
+    ...reserveIn.map((e) => ({ item: e.item, keep: true, score: e.score, category: e.category, reason: e.reason })),
+  ];
+  if (reserveIn.length > 0) log(`${reserveIn.length} stories waiting in the reserve join today's ${tri.counts.kept}`);
+
   // 7. Select
-  // Group the day's keepers by narrow topic so no subject shows up three times.
+  // Group the keepers by subject so none shows up more than twice.
   const topicOf = await findTopics(
-    tri.results.filter((t) => t.keep),
+    pool.filter((t) => t.keep),
     log,
   );
   const topicSizes: Record<string, number> = {};
   for (const topic of topicOf.values()) topicSizes[topic] = (topicSizes[topic] ?? 0) + 1;
   report.topics = topicSizes;
+  log(`subjects: ${JSON.stringify(topicSizes)}`);
 
-  const sel = select(tri.results, topicOf);
+  const sel = select(pool, topicOf);
   report.select = sel.counts;
   log(
     `selected ${sel.counts.selected} of ${sel.counts.candidates} candidates` +
-      (sel.counts.topicCapped ? ` (${sel.counts.topicCapped} passed over as a third of the same topic)` : ""),
+      (sel.counts.topicCapped ? ` (${sel.counts.topicCapped} passed over: their subject was full)` : ""),
   );
   if (sel.counts.relaxedSourceCap) warn("per-source cap was relaxed to 6 to reach the floor");
   if (sel.picked.length === 0) throw new Error("triage found no stories that clear the bar");
@@ -257,8 +308,59 @@ async function main() {
   report.returningStories = fresh
     .filter((e) => returning.has(e.triaged.item.id))
     .map((e) => ({ headline: e.headline, earlier: returning.get(e.triaged.item.id) }));
-  const finalists = fresh.filter((e) => !returning.has(e.triaged.item.id)).slice(0, EDITION_SIZE);
+  // The cut to the edition: the strongest, no story type over its share, no
+  // subject more than twice. (`fresh` is still strongest first.)
+  const eligible = fresh.filter((e) => !returning.has(e.triaged.item.id));
+  const cut = finalCut(eligible, topicOf, EDITION_SIZE);
+  const finalists = cut.kept;
+  report.finalCut = {
+    eligible: eligible.length,
+    kept: finalists.length,
+    overCategory: cut.overCategory,
+    overTopic: cut.overTopic,
+    overSize: cut.overSize,
+  };
+  if (cut.overCategory + cut.overTopic + cut.overSize > 0) {
+    log(
+      `held back: ${cut.overCategory} over their type's share (${FINAL_CATEGORY_CAP} a type), ` +
+        `${cut.overTopic} a third on one subject, ${cut.overSize} past ${EDITION_SIZE} stories`,
+    );
+  }
   if (finalists.length === 0) throw new Error("no stories survived enrichment");
+
+  // What cleared the bar and did not run today waits in the reserve. What was
+  // dropped for a reason that will not change (too thin to write up, a repeat
+  // of another story, already told on an earlier day) is not read again.
+  const finalIds = new Set(finalists.map((e) => e.triaged.item.id));
+  const droppedForGood = new Map<string, string>();
+  const urlOf = new Map(pool.map((t) => [t.item.id, t.item.url]));
+  for (const id of [
+    ...enr.droppedIds,
+    ...repeats.dropped.map((e) => e.triaged.item.id),
+    ...repeatIds,
+    ...returning.keys(),
+  ]) {
+    const url = urlOf.get(id);
+    if (url) droppedForGood.set(id, url);
+  }
+  const leftover = pool.filter(
+    (t) => t.keep && t.score >= 6 && !finalIds.has(t.item.id) && !droppedForGood.has(t.item.id),
+  );
+  const nextReserve: ReserveEntry[] = leftover
+    .map((t) => ({
+      item: t.item,
+      score: t.score,
+      category: t.category,
+      reason: t.reason,
+      keptOn: keptOnOf.get(t.item.id) ?? date,
+    }))
+    // still usable tomorrow
+    .filter((e) => daysBetween(e.keptOn, date) < RESERVE_DAYS)
+    .sort((a, b) => b.score - a.score || (b.item.publishedAt ?? "").localeCompare(a.item.publishedAt ?? ""))
+    .slice(0, RESERVE_MAX);
+  const fromReserve = finalists.filter((e) => keptOnOf.has(e.triaged.item.id)).length;
+  report.reserve = { waiting: reserveIn.length, used: fromReserve, saved: nextReserve.length };
+  log(`reserve: ${fromReserve} of today's stories came from it, ${nextReserve.length} wait for another day`);
 
   // 9. Images
   const img = await resolveImages(finalists, log);
@@ -294,8 +396,16 @@ async function main() {
 
   writeEdition(edition);
   if (!DRY) {
-    const titles = new Map(tri.results.map((t) => [t.item.id, t.item.title]));
-    updateSeen(seenOnDisk, date, edition, tri.results, titles);
+    const titles = new Map(pool.map((t) => [t.item.id, t.item.title]));
+    updateSeen(seenOnDisk, date, edition, tri.results, titles, {
+      reserved: new Map(
+        leftover.map((t) => [t.item.id, { url: t.item.url, keptOn: keptOnOf.get(t.item.id) ?? date }]),
+      ),
+      rejected: droppedForGood,
+    });
+    writeReserve(nextReserve);
+    // Everything gathered so far has now been judged.
+    saveInbox([]);
   }
 
   report.final = {

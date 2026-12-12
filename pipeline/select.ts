@@ -13,7 +13,16 @@ export const CEILING = 50;
 export const EDITION_SIZE = 32;
 export const MAX_PER_SOURCE = 4;
 export const RELAXED_MAX_PER_SOURCE = 6;
-export const MAX_PER_CATEGORY = 8;
+/** Before the cards are written: a little over the final share, so the writer can reject some. */
+export const MAX_PER_CATEGORY = 9;
+/**
+ * In the published edition no story type has more than about a fifth of a full
+ * day: 7 of 32. The number is not scaled down on a thin day. What read as
+ * lopsided on 2026-12-12 (14 stories, 7 of them Discovery) was four of those
+ * being about space, which the subject cap below handles; cutting Discovery to
+ * three would only have made a short day shorter.
+ */
+export const MAX_CATEGORY_SHARE = 0.22;
 /**
  * Less room for the categories Blake picked from least often when he marked 200
  * stories (pipeline/calibration): kindness 5 of 20, wellbeing 6, learning 7,
@@ -28,7 +37,13 @@ export const CATEGORY_CAPS: Partial<Record<CategoryId, number>> = {
 };
 /** A capped category is not topped up past its cap. */
 export const MIN_PER_CATEGORY = 2;
-export const MAX_PER_TOPIC = 2; // e.g. at most two breast cancer trials in one edition
+/**
+ * At most two stories on one subject in an edition: two about space, two about
+ * electric cars, two cancer trials (subjects come from pipeline/topics.ts).
+ * One more is let through before the cards are written, in case one is dropped.
+ */
+export const MAX_PER_TOPIC = 2;
+export const MAX_PER_TOPIC_BEFORE_WRITING = 3;
 
 function categoryCap(category: CategoryId): number {
   return CATEGORY_CAPS[category] ?? MAX_PER_CATEGORY;
@@ -39,7 +54,7 @@ export interface SelectCounts {
   selected: number;
   toppedUp: number;
   relaxedSourceCap: boolean;
-  /** candidates passed over because their topic already had MAX_PER_TOPIC stories */
+  /** candidates passed over because their subject was already full */
   topicCapped: number;
   perCategory: Record<string, number>;
   perSource: Record<string, number>;
@@ -72,7 +87,7 @@ export function select(
   /** True when this candidate's topic is already full. Never relaxed: variety is the point. */
   const topicFull = (t: Triaged) => {
     const topic = topicOf.get(t.item.id);
-    if (!topic || (perTopic.get(topic) ?? 0) < MAX_PER_TOPIC) return false;
+    if (!topic || (perTopic.get(topic) ?? 0) < MAX_PER_TOPIC_BEFORE_WRITING) return false;
     topicCappedIds.add(t.item.id);
     return true;
   };
@@ -135,6 +150,48 @@ export function select(
       perSource: Object.fromEntries(perSource),
     },
   };
+}
+
+/** The most stories one type may have in the published edition. */
+export const FINAL_CATEGORY_CAP = Math.round(EDITION_SIZE * MAX_CATEGORY_SHARE);
+
+/**
+ * The cut from written cards to the published edition: the strongest stories,
+ * with no story type over its share and no subject more than twice. Pass the
+ * cards strongest first. What is left over is not thrown away: the caller banks
+ * it for a thinner day (data/reserve.json).
+ */
+export function finalCut<T extends { triaged: Triaged; category: CategoryId }>(
+  strongestFirst: T[],
+  topicOf: Map<string, string> = new Map(),
+  size: number = EDITION_SIZE,
+): { kept: T[]; overCategory: number; overTopic: number; overSize: number } {
+  const kept: T[] = [];
+  const perCategory = new Map<CategoryId, number>();
+  const perTopic = new Map<string, number>();
+  let overCategory = 0;
+  let overTopic = 0;
+  let overSize = 0;
+  for (const e of strongestFirst) {
+    if (kept.length >= size) {
+      overSize++;
+      continue;
+    }
+    const limit = Math.min(CATEGORY_CAPS[e.category] ?? Infinity, FINAL_CATEGORY_CAP);
+    if ((perCategory.get(e.category) ?? 0) >= limit) {
+      overCategory++;
+      continue;
+    }
+    const topic = topicOf.get(e.triaged.item.id);
+    if (topic && (perTopic.get(topic) ?? 0) >= MAX_PER_TOPIC) {
+      overTopic++;
+      continue;
+    }
+    kept.push(e);
+    perCategory.set(e.category, (perCategory.get(e.category) ?? 0) + 1);
+    if (topic) perTopic.set(topic, (perTopic.get(topic) ?? 0) + 1);
+  }
+  return { kept, overCategory, overTopic, overSize };
 }
 
 /**

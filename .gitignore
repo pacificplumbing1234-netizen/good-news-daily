@@ -42,5 +42,6 @@ next-env.d.ts
 
 # local pipeline scratch + agent skills (reinstall: see CLAUDE.md)
 .cache/
+.inbox/
 .claude/
 skills-lock.json

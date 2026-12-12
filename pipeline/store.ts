@@ -1,5 +1,7 @@
 import fs from "node:fs";
 import path from "node:path";
+import type { CategoryId } from "../lib/types";
+import type { RawItem } from "./normalize";
 
 export const DATA_DIR = path.join(process.cwd(), "data");
 export const EDITIONS_DIR = path.join(DATA_DIR, "editions");
@@ -76,8 +78,12 @@ export interface SeenEntry {
   url: string;
   /** edition date (YYYY-MM-DD) when it was recorded */
   date: string;
-  /** published in an edition, or rejected by triage (no need to pay to re-read it) */
-  r: "published" | "rejected";
+  /**
+   * published in an edition; rejected (by triage, by the card writer, or as a
+   * repeat: no need to pay to re-read it); or reserved: it cleared the bar and
+   * is waiting in data/reserve.json, so the feeds need not supply it again.
+   */
+  r: "published" | "rejected" | "reserved";
   /** original feed title, kept for published stories so repeats can be caught */
   t?: string;
 }
@@ -101,6 +107,43 @@ export function pruneSeen(seen: SeenFile, today: string): SeenFile {
     if (new Date(`${entry.date}T00:00:00Z`).getTime() >= cutoff) items[id] = entry;
   }
   return { items };
+}
+
+// ---- reserve.json ----------------------------------------------------------
+
+/**
+ * Stories that cleared the bar and did not make an edition: the day was full,
+ * their story type had its share, or their subject already had two. They wait
+ * here for a thinner day (weekends bring about half a weekday's news), so a
+ * good story is not lost to a busy morning and a quiet morning is not short.
+ * Good news keeps for a few days; after RESERVE_DAYS an entry is dropped.
+ */
+export interface ReserveEntry {
+  item: RawItem;
+  score: number;
+  category: CategoryId;
+  reason: string;
+  /** edition date (YYYY-MM-DD) on which it first cleared the bar */
+  keptOn: string;
+}
+
+export interface ReserveFile {
+  items: ReserveEntry[];
+}
+
+export const RESERVE_FILE = path.join(DATA_DIR, "reserve.json");
+/** An entry can run up to this many days after it first cleared the bar. */
+export const RESERVE_DAYS = 4;
+export const RESERVE_MAX = 80;
+
+export function loadReserve(): ReserveFile {
+  const f = readJson<Partial<ReserveFile>>(RESERVE_FILE, {});
+  return { items: Array.isArray(f.items) ? f.items.filter((e) => e && e.item && typeof e.item.id === "string") : [] };
+}
+
+/** Whole days from one YYYY-MM-DD to a later one. */
+export function daysBetween(earlier: string, later: string): number {
+  return Math.round((Date.parse(`${later}T00:00:00Z`) - Date.parse(`${earlier}T00:00:00Z`)) / 86_400_000);
 }
 
 // ---- hidden.json -----------------------------------------------------------

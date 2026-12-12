@@ -5,9 +5,11 @@ import {
   DATA_DIR,
   EDITIONS_DIR,
   REPORTS_DIR,
+  RESERVE_FILE,
   SEEN_FILE,
   pruneSeen,
   writeJson,
+  type ReserveEntry,
   type SeenFile,
 } from "./store";
 import type { Triaged } from "./triage";
@@ -70,10 +72,15 @@ export function writeReport(date: string, report: unknown): void {
   writeJson(path.join(REPORTS_DIR, `${date}.json`), report);
 }
 
+export function writeReserve(items: ReserveEntry[]): void {
+  writeJson(RESERVE_FILE, { items });
+}
+
 /**
- * Remember what was published (never pick it again) and what triage rejected
- * (no need to pay to read it again). Stories that passed triage but missed the
- * cut stay eligible for tomorrow.
+ * Remember what was published (never pick it again), what was rejected (by
+ * triage, by the card writer, or as a repeat of another story: no need to pay
+ * to read it again), and what cleared the bar but did not run. Those wait in
+ * data/reserve.json and are marked here so the feeds do not supply them again.
  */
 export function updateSeen(
   seen: SeenFile,
@@ -81,11 +88,21 @@ export function updateSeen(
   edition: Edition,
   triaged: Triaged[],
   originalTitles: Map<string, string>,
+  extra: {
+    /** cleared the bar, not published today: id -> its url and the day it first cleared */
+    reserved?: Map<string, { url: string; keptOn: string }>;
+    /** dropped after triage for a reason that will not change: id -> url */
+    rejected?: Map<string, string>;
+  } = {},
 ): void {
   const next = pruneSeen(seen, date);
   for (const t of triaged) {
     if (!t.keep) next.items[t.item.id] = { url: t.item.url, date, r: "rejected" };
   }
+  for (const [id, url] of extra.rejected ?? []) next.items[id] = { url, date, r: "rejected" };
+  // Dated by the day it first cleared the bar, so re-running today does not
+  // treat an older reserved story as today's own entry and read it again.
+  for (const [id, e] of extra.reserved ?? []) next.items[id] = { url: e.url, date: e.keptOn, r: "reserved" };
   for (const s of edition.stories) {
     next.items[s.id] = {
       url: s.source.url,

@@ -11,7 +11,9 @@ run-name: Timer ${{ inputs.lane }}
 #   1. it starts the next run of itself (so the clock keeps going),
 #   2. it checks that the other clock is still going, and restarts it if not,
 #   3. if it is past 3am Pacific and today's edition is not out, it starts the
-#      daily run (daily.yml), which builds it.
+#      daily run (daily.yml), which builds it,
+#   4. otherwise, if the feeds have not been looked at for about two hours, it
+#      starts collect.yml, which saves what is new for the next edition.
 # The wait is an environment's wait timer ("half-hour-timer", 30 minutes, set in
 # the repo's Settings, Environments). A waiting job sits in GitHub's queue: no
 # machine is used and nothing is billed. A workflow may start another with the
@@ -156,11 +158,28 @@ jobs:
           # ten seconds, not a second edition.
           today="$(TZ=America/Los_Angeles date +%F)"
           hour="$(TZ=America/Los_Angeles date +%-H)"
+          building=false
           if [ "$hour" -lt 3 ]; then
             echo "Before 3am Pacific. Edition $today is built later this morning."
           elif gh api "repos/$GH_REPO/contents/data/editions/$today.json?ref=main" --silent 2>/dev/null; then
             echo "Edition $today is out."
           else
             echo "Edition $today is not out yet. Starting the daily run."
+            building=true
             start daily.yml --ref main -f tick=true || echo "::error::Could not start the daily run."
+          fi
+
+          # 4. Look at the feeds about every two hours, so the busy ones do not
+          # scroll past unseen (collect.yml). Not when a build was just started:
+          # that takes its own look. One try only; the next ring tries again.
+          if [ "$building" = "false" ]; then
+            last="$(gh api "repos/$GH_REPO/actions/workflows/collect.yml/runs?per_page=1" --jq '.workflow_runs[0].created_at // "never"')" || last=unknown
+            if [ "$last" = "unknown" ]; then
+              echo "Could not read when the feeds were last looked at. Leaving it for the next ring."
+            elif [ "$last" = "never" ] || [ $(( $(date +%s) - $(date -d "$last" +%s) )) -ge 6900 ]; then
+              echo "Feeds last looked at: $last. Looking again."
+              gh workflow run collect.yml --ref main || echo "::warning::Could not start the look at the feeds."
+            else
+              echo "Feeds were looked at recently ($last)."
+            fi
           fi

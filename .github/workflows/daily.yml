@@ -113,6 +113,17 @@ jobs:
             npm run feeds:check
           fi
 
+      # Feed items gathered since the last edition by collect.yml (the newest
+      # "inbox-" entry in the Actions cache). None is fine: the run then works
+      # from its own look at the feeds.
+      - name: What the day's earlier looks gathered
+        if: steps.guard.outputs.skip != 'true'
+        uses: actions/cache/restore@v6
+        with:
+          path: .inbox
+          key: inbox-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: inbox-
+
       - name: Build today's edition
         if: steps.guard.outputs.skip != 'true'
         run: npm run pipeline -- --since="$SINCE" $DRY
@@ -146,6 +157,15 @@ jobs:
           done
           echo "Could not publish the edition after three tries."
           exit 1
+
+      # A published run has judged everything gathered so far and emptied the
+      # inbox. Save that, so the next look starts from nothing.
+      - name: Save the emptied inbox
+        if: steps.guard.outputs.skip != 'true' && (github.event_name != 'workflow_dispatch' || inputs.publish)
+        uses: actions/cache/save@v6
+        with:
+          path: .inbox
+          key: inbox-${{ github.run_id }}-${{ github.run_attempt }}
 
       # Every run of this workflow, however it started and however it ended,
       # makes sure both clocks in timer.yml are going, and starts any that is
