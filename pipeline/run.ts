@@ -258,6 +258,7 @@ async function main() {
       (sel.counts.topicCapped ? ` (${sel.counts.topicCapped} passed over: their subject was full)` : ""),
   );
   if (sel.counts.relaxedSourceCap) warn("per-source cap was relaxed to 6 to reach the floor");
+  if (sel.counts.thinDay) log("thin day: a story type was let past its usual room before the cards were written");
   if (sel.picked.length === 0) throw new Error("triage found no stories that clear the bar");
 
   // 8. Enrich
@@ -319,7 +320,11 @@ async function main() {
     overCategory: cut.overCategory,
     overTopic: cut.overTopic,
     overSize: cut.overSize,
+    filled: cut.filled,
   };
+  if (cut.filled > 0) {
+    log(`thin day: ${cut.filled} stories past their type's usual share were let in to reach ${finalists.length}`);
+  }
   if (cut.overCategory + cut.overTopic + cut.overSize > 0) {
     log(
       `held back: ${cut.overCategory} over their type's share (${FINAL_CATEGORY_CAP} a type), ` +

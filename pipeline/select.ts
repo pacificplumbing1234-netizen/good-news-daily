@@ -24,6 +24,17 @@ export const MAX_PER_CATEGORY = 9;
  */
 export const MAX_CATEGORY_SHARE = 0.22;
 /**
+ * A thin day. Most days most of what clears the bar is Discovery (27 of 44 on
+ * 2026-12-12), and on a weekend the other types can be down to one or two
+ * stories each. Holding Discovery to 7 then leaves an edition of 17. So when
+ * the edition would be under THIN_DAY stories, a type may go past its share, up
+ * to THIN_DAY_CATEGORY_CAP, until the edition reaches THIN_DAY. The subject cap
+ * still holds, so the extra Discovery stories are about different things.
+ * Types Blake picks least (CATEGORY_CAPS) keep their own smaller caps.
+ */
+export const THIN_DAY = 24;
+export const THIN_DAY_CATEGORY_CAP = 12;
+/**
  * Less room for the categories Blake picked from least often when he marked 200
  * stories (pipeline/calibration): kindness 5 of 20, wellbeing 6, learning 7,
  * animals 7, community 10; against planet 17, discovery 14, energy 12, health 11.
@@ -54,6 +65,8 @@ export interface SelectCounts {
   selected: number;
   toppedUp: number;
   relaxedSourceCap: boolean;
+  /** a type was let past its usual room because the day was thin */
+  thinDay: boolean;
   /** candidates passed over because their subject was already full */
   topicCapped: number;
   perCategory: Record<string, number>;
@@ -101,12 +114,17 @@ export function select(
     perCategory.set(t.category, (perCategory.get(t.category) ?? 0) + 1);
   };
 
-  const greedy = (sourceCap: number, stopAt: number) => {
+  const greedy = (sourceCap: number, stopAt: number, thinDay = false) => {
     for (const t of candidates) {
       if (picked.length >= stopAt) break;
       if (pickedIds.has(t.item.id)) continue;
       if ((perSource.get(t.item.sourceName) ?? 0) >= sourceCap) continue;
-      if ((perCategory.get(t.category) ?? 0) >= categoryCap(t.category)) continue;
+      // On a thin day a type may go past its usual room (see THIN_DAY), a
+      // little over the published cap so the card writer can reject some.
+      const cap = thinDay
+        ? Math.min(CATEGORY_CAPS[t.category] ?? Infinity, THIN_DAY_CATEGORY_CAP + 2)
+        : categoryCap(t.category);
+      if ((perCategory.get(t.category) ?? 0) >= cap) continue;
       if (topicFull(t)) continue;
       take(t);
     }
@@ -138,6 +156,14 @@ export function select(
     relaxedSourceCap = picked.length > before;
   }
 
+  // 4. Still short of a thin day's worth: let a type past its usual room.
+  let thinDay = false;
+  if (picked.length < THIN_DAY + 6 && candidates.length > picked.length) {
+    const before = picked.length;
+    greedy(RELAXED_MAX_PER_SOURCE, THIN_DAY + 6, true);
+    thinDay = picked.length > before;
+  }
+
   return {
     picked,
     counts: {
@@ -145,6 +171,7 @@ export function select(
       selected: picked.length,
       toppedUp,
       relaxedSourceCap,
+      thinDay,
       topicCapped: topicCappedIds.size,
       perCategory: Object.fromEntries(perCategory),
       perSource: Object.fromEntries(perSource),
@@ -165,8 +192,9 @@ export function finalCut<T extends { triaged: Triaged; category: CategoryId }>(
   strongestFirst: T[],
   topicOf: Map<string, string> = new Map(),
   size: number = EDITION_SIZE,
-): { kept: T[]; overCategory: number; overTopic: number; overSize: number } {
+): { kept: T[]; overCategory: number; overTopic: number; overSize: number; filled: number } {
   const kept: T[] = [];
+  const passedOver: T[] = [];
   const perCategory = new Map<CategoryId, number>();
   const perTopic = new Map<string, number>();
   let overCategory = 0;
@@ -180,6 +208,7 @@ export function finalCut<T extends { triaged: Triaged; category: CategoryId }>(
     const limit = Math.min(CATEGORY_CAPS[e.category] ?? Infinity, FINAL_CATEGORY_CAP);
     if ((perCategory.get(e.category) ?? 0) >= limit) {
       overCategory++;
+      passedOver.push(e);
       continue;
     }
     const topic = topicOf.get(e.triaged.item.id);
@@ -191,7 +220,24 @@ export function finalCut<T extends { triaged: Triaged; category: CategoryId }>(
     perCategory.set(e.category, (perCategory.get(e.category) ?? 0) + 1);
     if (topic) perTopic.set(topic, (perTopic.get(topic) ?? 0) + 1);
   }
-  return { kept, overCategory, overTopic, overSize };
+
+  // A thin day: fill toward THIN_DAY with stories held back only by their
+  // type's share. Never a third story on one subject.
+  let filled = 0;
+  const floor = Math.min(THIN_DAY, size);
+  for (const e of passedOver) {
+    if (kept.length >= floor) break;
+    const limit = Math.min(CATEGORY_CAPS[e.category] ?? Infinity, THIN_DAY_CATEGORY_CAP);
+    if ((perCategory.get(e.category) ?? 0) >= limit) continue;
+    const topic = topicOf.get(e.triaged.item.id);
+    if (topic && (perTopic.get(topic) ?? 0) >= MAX_PER_TOPIC) continue;
+    kept.push(e);
+    filled++;
+    overCategory--;
+    perCategory.set(e.category, (perCategory.get(e.category) ?? 0) + 1);
+    if (topic) perTopic.set(topic, (perTopic.get(topic) ?? 0) + 1);
+  }
+  return { kept, overCategory, overTopic, overSize, filled };
 }
 
 /**
