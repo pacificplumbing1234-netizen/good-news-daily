@@ -210,6 +210,11 @@ const Photo = memo(function Photo({
 const PULL_TO_CLOSE_PX = 28;
 /** Where a wide photo sits in its tall frame (object-position in globals.css). */
 const PHOTO_SITS_AT = 0.4;
+/**
+ * A wide photo grows to fill the strip, but only this far: past it too much of
+ * the picture is lost, and the blurred bands above and below are the better look.
+ */
+const MAX_ZOOM = 1.3;
 
 /**
  * What the card shows before it is opened. A story with a longer summary shows
@@ -409,7 +414,7 @@ export const StoryCard = memo(function StoryCard({
         const h = Math.min(frameH, frameW / shape);
         const w = h * shape;
         middle = PHOTO_SITS_AT * (frameH - h) + h / 2;
-        zoom = Math.max(1, frameW / w, (strip - under) / h);
+        zoom = Math.min(MAX_ZOOM, Math.max(1, frameW / w, (strip - under) / h));
       }
       card.style.setProperty("--open-shift", `${Math.round((under + strip) / 2 - middle)}px`);
       card.style.setProperty("--open-zoom", zoom.toFixed(3));

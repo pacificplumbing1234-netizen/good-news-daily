@@ -756,6 +756,15 @@ html[data-filtered] .feed:not([data-ready]) {
   transform: translateY(var(--open-shift, 0px)) scale(var(--open-zoom, 1));
 }
 
+/* The shade that melts the photo into the face's words is not needed now. */
+.card-media::after {
+  transition: opacity 220ms ease;
+}
+
+.card[data-open] .card-media::after {
+  opacity: 0;
+}
+
 /* Tap it, or pull it down, to close. */
 .open-handle {
   position: relative;
