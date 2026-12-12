@@ -1,0 +1,166 @@
+name: Timer
+run-name: Timer ${{ inputs.lane }}
+
+# A clock that does not depend on GitHub's scheduler.
+#
+# Why it exists: GitHub's "schedule" trigger is best effort, and on this repo it
+# barely works (one start in the first three days, 17 hours late; see CLAUDE.md,
+# nineteenth batch). So the morning edition cannot hang on it.
+#
+# How it works: a run of this workflow waits half an hour and then "rings":
+#   1. it starts the next run of itself (so the clock keeps going),
+#   2. it checks that the other clock is still going, and restarts it if not,
+#   3. if it is past 3am Pacific and today's edition is not out, it starts the
+#      daily run (daily.yml), which builds it.
+# The wait is an environment's wait timer ("half-hour-timer", 30 minutes, set in
+# the repo's Settings, Environments). A waiting job sits in GitHub's queue: no
+# machine is used and nothing is billed. A workflow may start another with the
+# built-in token only through workflow_dispatch, which is what this uses.
+#
+# There are two clocks, "a" and "b", about 15 minutes apart. Either one alone
+# keeps the edition coming, and each restarts the other, so the clock only stops
+# if both fail inside the same half hour. If that ever happens, any run of
+# daily.yml (a scheduled try, or "Run workflow" by hand) starts both again.
+#
+# To stop the clock: disable this workflow in the Actions tab. To start it:
+# run daily.yml or this workflow by hand.
+
+on:
+  workflow_dispatch:
+    inputs:
+      lane:
+        description: "Which of the two clocks this is."
+        type: choice
+        options: [a, b]
+        default: a
+      first:
+        description: "First wait of a restarted clock: 15 minutes instead of 30, so the two clocks do not ring together."
+        type: boolean
+        default: false
+
+permissions: {}
+
+jobs:
+  gate:
+    name: Is this clock already running
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      actions: read
+    outputs:
+      go: ${{ steps.check.outputs.go }}
+    steps:
+      - id: check
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          LANE: ${{ inputs.lane }}
+        run: |
+          # If the list cannot be read, carry on: a clock that stops is worse
+          # than a clock that briefly runs twice.
+          runs="$(gh api "repos/$GH_REPO/actions/workflows/timer.yml/runs?per_page=40")" || runs='{"workflow_runs":[]}'
+
+          # Another run of this same clock that is already waiting, or one that
+          # started in the same few minutes just ahead of this one: step aside.
+          # (The run that started this one is neither: it is ringing, not
+          # waiting, and it is at least 15 minutes old.)
+          fresh="$(date -u -d '5 minutes ago' +%Y-%m-%dT%H:%M:%SZ)"
+          twins="$(echo "$runs" | jq --arg t "Timer $LANE" --arg fresh "$fresh" --argjson me "$GITHUB_RUN_ID" '
+            [.workflow_runs[]
+              | select(.id != $me and .display_title == $t)
+              | select(.status == "waiting"
+                  or (.status != "completed" and .id < $me and .created_at >= $fresh))]
+            | length')"
+
+          # A brake. Two clocks make about four runs an hour. Far more than that
+          # means something is starting runs without waiting; stop feeding it.
+          hour_ago="$(date -u -d '60 minutes ago' +%Y-%m-%dT%H:%M:%SZ)"
+          recent="$(echo "$runs" | jq --arg s "$hour_ago" '[.workflow_runs[] | select(.created_at >= $s)] | length')"
+
+          if [ "${twins:-0}" -gt 0 ]; then
+            echo "Timer $LANE is already waiting. This run is not needed."
+            echo "go=false" >> "$GITHUB_OUTPUT"
+          elif [ "${recent:-0}" -gt 12 ]; then
+            echo "::error::$recent timer runs in the last hour (about four are expected). Not starting another wait."
+            echo "go=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "Timer $LANE: waiting, then ringing."
+            echo "go=true" >> "$GITHUB_OUTPUT"
+          fi
+
+  wait:
+    name: Wait, then ring
+    needs: gate
+    if: needs.gate.outputs.go == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    # The wait itself. "deployment: false" keeps these runs out of the repo's
+    # list of deployments, which belongs to the site.
+    environment:
+      name: ${{ inputs.first && 'quarter-hour-timer' || 'half-hour-timer' }}
+      deployment: false
+    permissions:
+      actions: write
+      contents: read
+    steps:
+      - name: Ring
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          LANE: ${{ inputs.lane }}
+          FIRST: ${{ inputs.first }}
+        run: |
+          # Did the wait really happen? If an environment's timer is ever
+          # removed, this job would start at once and the clock would turn into
+          # a loop of runs. Stop instead.
+          need=1200
+          if [ "$FIRST" = "true" ]; then need=600; fi
+          started="$(gh api "repos/$GH_REPO/actions/runs/$GITHUB_RUN_ID" --jq '.run_started_at // .created_at')" || started=""
+          if [ -n "$started" ]; then
+            waited=$(( $(date +%s) - $(date -d "$started" +%s) ))
+            echo "Waited $(( waited / 60 )) minutes."
+            if [ "$waited" -lt "$need" ]; then
+              echo "::error::The wait did not happen (only $waited seconds). Check the wait timer on the environment in Settings, Environments. Not ringing."
+              exit 1
+            fi
+          fi
+
+          # GitHub has short outages now and then. Keep trying for 40 minutes
+          # rather than let the clock stop.
+          start() {
+            for try in $(seq 1 20); do
+              if gh workflow run "$@"; then return 0; fi
+              echo "Could not start it (try $try). Trying again in two minutes."
+              sleep 120
+            done
+            return 1
+          }
+
+          # 1. The next wait of this clock.
+          start timer.yml --ref main -f lane="$LANE" || echo "::error::Could not start the next wait of timer $LANE."
+
+          # 2. Is the other clock going?
+          other=b
+          if [ "$LANE" = "b" ]; then other=a; fi
+          alive="$(gh api "repos/$GH_REPO/actions/workflows/timer.yml/runs?per_page=40" \
+            --jq "[.workflow_runs[] | select(.status != \"completed\" and .display_title == \"Timer $other\")] | length")" || alive=1
+          if [ "$alive" = "0" ]; then
+            echo "Timer $other is not running. Restarting it."
+            start timer.yml --ref main -f lane="$other" -f first=true || echo "::error::Could not restart timer $other."
+          else
+            echo "Timer $other is running."
+          fi
+
+          # 3. Is today's edition due and not out? The daily run checks again
+          # for itself on a fresh copy of the repo, so a wrong answer here costs
+          # ten seconds, not a second edition.
+          today="$(TZ=America/Los_Angeles date +%F)"
+          hour="$(TZ=America/Los_Angeles date +%-H)"
+          if [ "$hour" -lt 3 ]; then
+            echo "Before 3am Pacific. Edition $today is built later this morning."
+          elif gh api "repos/$GH_REPO/contents/data/editions/$today.json?ref=main" --silent 2>/dev/null; then
+            echo "Edition $today is out."
+          else
+            echo "Edition $today is not out yet. Starting the daily run."
+            start daily.yml --ref main -f tick=true || echo "::error::Could not start the daily run."
+          fi

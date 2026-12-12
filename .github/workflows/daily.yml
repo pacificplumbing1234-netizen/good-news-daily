@@ -1,14 +1,18 @@
 name: Daily edition
+run-name: ${{ inputs.tick && 'Daily edition (timer)' || 'Daily edition' }}
+
+# What starts this each morning: timer.yml, a clock of our own that rings every
+# half hour and starts this run (with "tick") once it is past 3am Pacific and
+# today's edition is not out. The schedule below is only a second way in.
 
 on:
   schedule:
     # Every half hour, all day (cron is UTC; odd minutes avoid the top-of-the-hour
-    # rush). GitHub's scheduler is best effort: on this repo it started the
-    # 2026-12-11 morning run 17 hours late and had not started either 2026-12-12
-    # run three hours after it was due. So no single time is trusted. Each try
-    # takes about ten seconds and does nothing unless it is past 3am Pacific and
-    # today's edition is not out yet (see "Is there anything to do"). The first
-    # try GitHub actually starts after 3am builds the edition.
+    # rush). GitHub's scheduler is best effort and on this repo it barely works:
+    # it started the 2026-12-11 morning run 17 hours late, and on 2026-12-12 it
+    # started none of five tries. So nothing depends on it. When it does start a
+    # try, the try takes ten seconds, builds the edition if it is due and missing
+    # (see "Is there anything to do"), and restarts the timer if it has stopped.
     - cron: "17,47 * * * *"
   workflow_dispatch:
     inputs:
@@ -20,18 +24,25 @@ on:
         description: "Publish the result. Untick for a test run that changes nothing on the site."
         type: boolean
         default: true
+      tick:
+        description: "Set by the timer (timer.yml): build only if today's edition is due and missing. Leave unticked."
+        type: boolean
+        default: false
 
-permissions:
-  contents: write
-
-concurrency:
-  group: daily-edition
-  cancel-in-progress: false
+permissions: {}
 
 jobs:
   edition:
     runs-on: ubuntu-latest
     timeout-minutes: 20
+    # contents: publish the edition. actions: read earlier runs, restart the timer.
+    permissions:
+      contents: write
+      actions: write
+    # One build at a time. A second run waits, then finds the edition published.
+    concurrency:
+      group: daily-edition
+      cancel-in-progress: false
     steps:
       # The branch as it is when the job starts, not as it was when the run was
       # queued: a try that waited behind another one must see the edition that
@@ -40,24 +51,49 @@ jobs:
         with:
           ref: ${{ github.ref }}
 
-      # Scheduled runs only. Manual runs always build (they may be rebuilding on
-      # purpose). The edition is dated by the Pacific calendar day and is never
-      # built before 3am Pacific, so it holds the night's news.
+      # Runs started by the timer or the schedule. Runs started by a person
+      # always build (they may be rebuilding on purpose). The edition is dated by
+      # the Pacific calendar day and is never built before 3am Pacific, so it
+      # holds the night's news.
       - name: Is there anything to do
         id: guard
-        if: github.event_name == 'schedule'
+        if: github.event_name == 'schedule' || inputs.tick
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
         run: |
           today="$(TZ=America/Los_Angeles date +%F)"
           hour="$(TZ=America/Los_Angeles date +%-H)"
           if [ -f "data/editions/$today.json" ]; then
             echo "Edition $today is already published. Nothing to do."
             echo "skip=true" >> "$GITHUB_OUTPUT"
-          elif [ "$hour" -lt 3 ]; then
+            exit 0
+          fi
+          if [ "$hour" -lt 3 ]; then
             echo "It is before 3am Pacific. Edition $today is built later this morning."
             echo "skip=true" >> "$GITHUB_OUTPUT"
-          else
-            echo "No edition for $today yet. Building it."
+            exit 0
           fi
+          # A failed build is tried again, but not at every ring and not all
+          # day: each try can cost a few cents of model calls. One try in any 50
+          # minutes, six in a day (enough to outlast an outage of a few hours),
+          # then it waits for a person.
+          failures_since() {
+            gh api "repos/$GH_REPO/actions/workflows/daily.yml/runs?status=failure&created=%3E%3D$(date -u -d "$1" +%Y-%m-%dT%H:%M:%SZ)&per_page=1" --jq .total_count || echo 0
+          }
+          today_failed="$(failures_since '20 hours ago')"
+          just_failed="$(failures_since '50 minutes ago')"
+          if [ "${today_failed:-0}" -ge 6 ]; then
+            echo "::error::Edition $today is not out and $today_failed builds have failed today. Not trying again by itself. Read the failed runs, fix the cause, then press Run workflow."
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          if [ "${just_failed:-0}" -ge 1 ]; then
+            echo "A build failed within the last 50 minutes. Trying again at a later ring."
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          echo "No edition for $today yet. Building it."
 
       - uses: actions/setup-node@v7
         if: steps.guard.outputs.skip != 'true'
@@ -67,11 +103,13 @@ jobs:
       - run: npm ci
         if: steps.guard.outputs.skip != 'true'
 
-      # Weekly source health check (Mondays, and on every manual run).
+      # Weekly source health check (Mondays, and on every run started by a person).
       - name: Check feeds
-        if: steps.guard.outputs.skip != 'true' && (github.event_name == 'workflow_dispatch' || github.event.schedule != '')
+        if: steps.guard.outputs.skip != 'true'
+        env:
+          BY_HAND: ${{ github.event_name == 'workflow_dispatch' && !inputs.tick }}
         run: |
-          if [ "${{ github.event_name }}" = "workflow_dispatch" ] || [ "$(date -u +%u)" = "1" ]; then
+          if [ "$BY_HAND" = "true" ] || [ "$(date -u +%u)" = "1" ]; then
             npm run feeds:check
           fi
 
@@ -108,5 +146,33 @@ jobs:
           done
           echo "Could not publish the edition after three tries."
           exit 1
+
+      # Every run of this workflow, however it started and however it ended,
+      # makes sure both clocks in timer.yml are going, and starts any that is
+      # not. This is how the timer comes back if both clocks ever stop, and how
+      # it starts the first time. Clock b's first wait is 15 minutes, so the two
+      # do not ring together.
+      - name: Keep the timer running
+        if: always() && github.ref == 'refs/heads/main'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          going="$(gh api "repos/$GH_REPO/actions/workflows/timer.yml/runs?per_page=40" \
+            --jq '[.workflow_runs[] | select(.status != "completed") | .display_title] | join(",")')" || {
+            echo "Could not read the timer's runs. Leaving it as it is."
+            exit 0
+          }
+          for lane in a b; do
+            case ",$going," in
+              *",Timer $lane,"*) echo "Timer $lane is running." ;;
+              *)
+                echo "Timer $lane is not running. Starting it."
+                first=""
+                if [ "$lane" = "b" ]; then first="-f first=true"; fi
+                gh workflow run timer.yml --ref main -f lane="$lane" $first || echo "::warning::Could not start timer $lane."
+                ;;
+            esac
+          done
       # Private repo only: trigger the deploy explicitly
       # - run: curl -fsS -X POST "${{ secrets.VERCEL_DEPLOY_HOOK_URL }}"
