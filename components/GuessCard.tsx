@@ -1,0 +1,191 @@
+"use client";
+
+import { ArrowDown, ArrowRight, ArrowUp, Check, Share, Target } from "lucide-react";
+import { useState, type CSSProperties } from "react";
+import { toast } from "sonner";
+import { buzz } from "@/lib/buzz";
+import { GUESS_TRIES, guessPath, pick, useGuess, type Guess } from "@/lib/guess";
+import { APP_NAME } from "@/lib/share";
+import type { Story } from "@/lib/types";
+import { categoryVars } from "./CategoryChip";
+
+const WON = ["Spot on.", "Got it in two.", "Got it in three."];
+
+/**
+ * "Today's number": one screen in the feed, a few stories in. A story's number
+ * is blanked out of its headline; the reader picks it from four choices and a
+ * miss says whether the answer is higher or lower. Three picks, then the
+ * answer either way, and the story is one tap from there.
+ */
+export function GuessCard({
+  guess,
+  date,
+  dateLabel,
+  snap,
+  reached,
+  read,
+  onOpen,
+}: {
+  guess: Guess;
+  /** edition date, YYYY-MM-DD: one play per edition */
+  date: string;
+  /** "Fri, Dec 11", for the share text */
+  dateLabel: string;
+  /** position in the feed */
+  snap: number;
+  /** the reader has arrived at this screen at least once */
+  reached: boolean;
+  /** the story comes before this screen in this reader's feed, so they may know the answer */
+  read: boolean;
+  onOpen: (story: Story) => void;
+}) {
+  const state = useGuess(date);
+  const play = state?.play;
+  // The pick just made, for its one-time shake or pop (not replayed on return).
+  const [just, setJust] = useState<number | null>(null);
+
+  const answer = guess.answer;
+  const picks = play?.picks ?? [];
+  const done = play?.done ?? false;
+  const won = play?.won ?? false;
+  const left = GUESS_TRIES - picks.length;
+  const lastMiss = [...picks].reverse().find((p) => p !== answer);
+
+  // Every choice a miss has ruled out: the miss itself and everything on its far side.
+  const ruledOut = (i: number) => picks.some((p) => p !== answer && (p < answer ? i <= p : i >= p));
+
+  const choose = (i: number) => {
+    if (!play || done || ruledOut(i)) return;
+    const next = pick(date, i, answer);
+    setJust(i);
+    if (next.won) buzz([10, 60, 24]);
+    else buzz(14);
+  };
+
+  const share = async () => {
+    if (!play) return;
+    const path = guessPath(play, answer);
+    // The puzzle goes along, still blank, so the friend can have a go too.
+    const text = [
+      `${APP_NAME} · ${dateLabel}`,
+      won ? `🎯 Today's number: got it in ${picks.length} ${path}` : `🎯 Today's number ${path}`,
+      `"${guess.before}___${guess.after}"`,
+      `Your guess? ${window.location.origin}`,
+    ].join("\n");
+    if (typeof navigator.share === "function") {
+      try {
+        await navigator.share({ text });
+        return;
+      } catch (err) {
+        if ((err as DOMException)?.name === "AbortError") return;
+      }
+    }
+    try {
+      await navigator.clipboard.writeText(text);
+      toast("Copied", { description: "Paste it into any message." });
+    } catch {
+      toast("Could not copy it");
+    }
+  };
+
+  let hint: string;
+  if (!play || picks.length === 0) {
+    hint = read ? "Did you catch it? Three tries." : "Three tries. A miss tells you higher or lower.";
+  } else if (lastMiss !== undefined) {
+    hint = `${lastMiss < answer ? "Higher" : "Lower"} than ${guess.choices[lastMiss]}. ${left} ${left === 1 ? "try" : "tries"} left.`;
+  } else {
+    hint = "";
+  }
+
+  return (
+    <section
+      className="snap guess"
+      data-snap={snap}
+      data-game=""
+      data-active={reached ? "" : undefined}
+      data-done={done ? "" : undefined}
+      aria-labelledby="guess-title"
+      style={categoryVars(guess.story.category)}
+    >
+      <span className="guess-orb guess-orb-a" aria-hidden="true" />
+      <span className="guess-orb guess-orb-b" aria-hidden="true" />
+
+      <div className="guess-inner">
+        <h2 id="guess-title" className="guess-kicker" style={{ "--i": 0 } as CSSProperties}>
+          <Target aria-hidden="true" />
+          Today&rsquo;s number
+        </h2>
+
+        <p className="guess-line" style={{ "--i": 1 } as CSSProperties}>
+          {guess.before}
+          <span className="guess-blank" data-filled={done ? "" : undefined} data-just={done && just !== null ? "" : undefined}>
+            {done ? guess.choices[answer] : <span aria-label="blank">?</span>}
+          </span>
+          {guess.after}
+        </p>
+
+        <div className="guess-choices" role="group" aria-label="Pick the number" style={{ "--i": 2 } as CSSProperties}>
+          {guess.choices.map((choice, i) => {
+            const picked = picks.includes(i);
+            const right = picked && i === answer;
+            // Out of tries: the answer is shown among the choices too.
+            const shown = done && !picked && i === answer;
+            const out = !right && !shown && (ruledOut(i) || done);
+            return (
+              <button
+                key={choice}
+                type="button"
+                className="guess-choice"
+                data-state={right ? "right" : shown ? "answer" : picked ? "miss" : out ? "out" : undefined}
+                data-just={just === i ? "" : undefined}
+                disabled={!play || done || out || picked}
+                onClick={() => choose(i)}
+                onAnimationEnd={() => setJust((j) => (j === i && !done ? null : j))}
+              >
+                <span>{choice}</span>
+                {right && <Check aria-hidden="true" />}
+                {picked && !right && (i < answer ? <ArrowUp aria-hidden="true" /> : <ArrowDown aria-hidden="true" />)}
+                {picked && !right && <span className="sr-only">{i < answer ? ", too low" : ", too high"}</span>}
+              </button>
+            );
+          })}
+        </div>
+
+        <div className="guess-foot" style={{ "--i": 3 } as CSSProperties}>
+          {!done ? (
+            <>
+              <span className="guess-tries" aria-hidden="true">
+                {Array.from({ length: GUESS_TRIES }, (_, i) => (
+                  <i key={i} data-used={i < picks.length ? "" : undefined} />
+                ))}
+              </span>
+              <p className="guess-hint" aria-live="polite">
+                {hint}
+              </p>
+            </>
+          ) : (
+            <div className="guess-result" aria-live="polite">
+              <p className="guess-verdict">{won ? WON[picks.length - 1] : `It was ${guess.choices[answer]}.`}</p>
+              {/* The reveal should teach something: why the number matters, when the card says. */}
+              {guess.story.whyItMatters && <p className="guess-why">{guess.story.whyItMatters}</p>}
+              <p className="guess-source">
+                {won ? "" : "Now you know. "}From {guess.story.source.name}
+                {state && state.played >= 3 ? ` · ${state.won} of ${state.played} so far` : ""}
+              </p>
+              <div className="guess-actions">
+                <button type="button" className="btn btn-primary btn-small" onClick={() => onOpen(guess.story)}>
+                  <span>Read the story</span>
+                  <ArrowRight aria-hidden="true" />
+                </button>
+                <button type="button" className="btn btn-quiet btn-small" onClick={() => void share()}>
+                  <Share aria-hidden="true" />
+                  <span>Share</span>
+                </button>
+              </div>
+            </div>
+          )}
+        </div>
+      </div>
+    </section>
+  );
+}

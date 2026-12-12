@@ -4,10 +4,12 @@ import { Check, ChevronRight } from "lucide-react";
 import Link from "next/link";
 import { useId } from "react";
 import { CATEGORIES } from "@/lib/categories";
+import { openHabit } from "@/lib/habit";
 import {
   GOALS,
   TEXT_SIZES,
   setCategoryShown,
+  setGameShown,
   setGoal,
   setTextSize,
   showAllCategories,
@@ -108,6 +110,7 @@ export function SettingsPanel({
   const typesId = useId();
   const goalId = useId();
   const textId = useId();
+  const gameId = useId();
 
   return (
     <>
@@ -158,7 +161,29 @@ export function SettingsPanel({
         </div>
       </section>
 
+      <section className="settings-section" aria-labelledby={gameId}>
+        <div className="settings-head">
+          <Heading id={gameId}>Today&rsquo;s number</Heading>
+          <button
+            type="button"
+            role="switch"
+            aria-checked={prefs.game}
+            aria-labelledby={gameId}
+            className="switch"
+            data-on={prefs.game ? "" : undefined}
+            onClick={() => setGameShown(!prefs.game)}
+          >
+            <i aria-hidden="true" />
+          </button>
+        </div>
+        <p className="settings-help">A quick guessing game, a few stories into each day.</p>
+      </section>
+
       <nav className="settings-links" aria-label="More">
+        <button type="button" aria-haspopup="dialog" onClick={openHabit}>
+          <span>Home screen and morning reminder</span>
+          <ChevronRight aria-hidden="true" />
+        </button>
         <Link href="/editions" onClick={onNavigate}>
           <span>Earlier editions</span>
           <ChevronRight aria-hidden="true" />

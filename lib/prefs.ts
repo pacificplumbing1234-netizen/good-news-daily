@@ -32,9 +32,11 @@ export interface Prefs {
   setup: boolean;
   /** size of the words on stories and in the story sheet */
   text: TextSize;
+  /** show "Today's number", the daily game, in the feed */
+  game: boolean;
 }
 
-export const DEFAULT_PREFS: Prefs = { hidden: [], goal: 5, setup: false, text: 0 };
+export const DEFAULT_PREFS: Prefs = { hidden: [], goal: 5, setup: false, text: 0, game: true };
 
 function parse(raw: string | null): Prefs {
   if (!raw) return DEFAULT_PREFS;
@@ -51,6 +53,7 @@ function parse(raw: string | null): Prefs {
       goal,
       setup: p.setup === true,
       text,
+      game: p.game !== false,
     };
   } catch {
     return DEFAULT_PREFS;
@@ -91,6 +94,10 @@ export function setTextSize(text: TextSize): void {
   store.set({ ...store.get(), text });
   if (text > 0) document.documentElement.setAttribute("data-text", String(text));
   else document.documentElement.removeAttribute("data-text");
+}
+
+export function setGameShown(game: boolean): void {
+  store.set({ ...store.get(), game });
 }
 
 /** The choices made in "Make it yours", saved in one go. */

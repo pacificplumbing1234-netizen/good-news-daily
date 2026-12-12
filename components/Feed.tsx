@@ -10,12 +10,17 @@ import {
   useState,
   useSyncExternalStore,
 } from "react";
+import { toast } from "sonner";
 import { affirmationFor } from "@/lib/affirmations";
 import { buzz } from "@/lib/buzz";
+import { dayShareText } from "@/lib/day-share";
+import { GUESS_AFTER, guessFor, guessResult } from "@/lib/guess";
+import { useHabitOffer } from "@/lib/habit";
 import { daysBetween, formatEditionDate, formatLongDate, pacificToday } from "@/lib/format";
 import { addReadingTime, logReads } from "@/lib/journal";
 import { localDay } from "@/lib/local";
 import { MORE_SIZE, type MoreEdition, type MoreStory } from "@/lib/more";
+import { latestEditionDate, nextEditionAt, openLatestEdition } from "@/lib/next-edition";
 import {
   loadProgress,
   rememberSeen,
@@ -26,12 +31,14 @@ import {
 } from "@/lib/progress";
 import { getPrefs, needsSetup, usePrefs } from "@/lib/prefs";
 import { APP_NAME } from "@/lib/share";
-import { addStoryRead, countedDays, recordDay, setGoalProgress } from "@/lib/streak";
-import type { Edition, Story } from "@/lib/types";
+import { addStoryRead, countedDays, currentStreak, recordDay, setGoalProgress } from "@/lib/streak";
+import type { CategoryId, Edition, Story } from "@/lib/types";
 import { useTabs } from "./AppShell";
 import { Cover } from "./Cover";
 import { EndScreen, type EditionNumber } from "./EndScreen";
+import { GuessCard } from "./GuessCard";
 import { SetupSheet } from "./SetupSheet";
+import { ShareDay } from "./ShareDay";
 import { StoryCard } from "./StoryCard";
 import { StoryDrawer } from "./StoryDrawer";
 import { TodayList, type ListRow } from "./TodayList";
@@ -44,8 +51,8 @@ const ACTIVE_TICK_MS = 5000;
 const IDLE_AFTER_MS = 30_000;
 const RESUME_PILL_MS = 9000;
 
-/** One screen of the feed: a story, or an end screen. */
-type Slot = { kind: "story"; story: Story; n: number } | { kind: "end"; order: number };
+/** One screen of the feed: a story, the day's game, or an end screen. */
+type Slot = { kind: "story"; story: Story; n: number } | { kind: "game" } | { kind: "end"; order: number };
 
 export function Feed({
   edition,
@@ -99,19 +106,40 @@ export function Feed({
   const extraDates = useMemo(() => new Map(extra.map((x) => [x.story.id, x.date])), [extra]);
   const total = stories.length;
   const dateLabel = formatEditionDate(edition.date);
+  // "Today's number" (lib/guess.ts): the same puzzle for every reader, made
+  // from the whole edition. It sits a few stories in, before its own story.
+  const guess = useMemo(
+    () => (archive ? null : guessFor(edition.stories, lead?.id)),
+    [archive, edition.stories, lead],
+  );
+  const gameAt = guess && prefs.game && hydrated && baseStories.length > GUESS_AFTER ? GUESS_AFTER : -1;
+  /** where today's first end screen sits */
+  const endSlot = baseStories.length + (gameAt >= 0 ? 1 : 0);
+  // A reader who turned some story types off may meet the game's story before
+  // the game. Then it asks what they remember instead of what they guess.
+  const guessRead = useMemo(() => {
+    if (!guess) return false;
+    const at = baseStories.findIndex((s) => s.id === guess.story.id);
+    return at >= 0 && at < GUESS_AFTER;
+  }, [guess, baseStories]);
+  /** feed position of story number n (the game takes one place) */
+  const slotOfStory = useCallback((n: number) => (gameAt >= 0 && n >= gameAt ? n + 1 : n), [gameAt]);
   // The feed in order: today's stories, an end screen, then each added batch
   // with an end screen of its own. A slot's position is its scroll-snap index.
   const slots = useMemo(() => {
     const out: Slot[] = [];
     let n = 0;
-    for (const story of baseStories) out.push({ kind: "story", story, n: n++ });
+    for (const story of baseStories) {
+      if (n === gameAt) out.push({ kind: "game" });
+      out.push({ kind: "story", story, n: n++ });
+    }
     out.push({ kind: "end", order: 0 });
     batches.forEach((batch, i) => {
       for (const x of batch) out.push({ kind: "story", story: x.story, n: n++ });
       out.push({ kind: "end", order: i + 1 });
     });
     return out;
-  }, [baseStories, batches]);
+  }, [baseStories, batches, gameAt]);
   const lastSlot = slots.length - 1;
 
   const feedRef = useRef<HTMLDivElement>(null);
@@ -122,6 +150,8 @@ export function Feed({
   const [minutes, setMinutes] = useState(0);
   /** how many end screens the reader has reached so far */
   const [endsReached, setEndsReached] = useState(0);
+  /** the reader has arrived at the game's screen (its words come in then) */
+  const [gameReached, setGameReached] = useState(false);
   const [resume, setResume] = useState<{ index: number; leaving: boolean } | null>(null);
   // Cards up to this index are fully built. The rest are light shells until the
   // reader gets near them, which keeps the first load small.
@@ -140,6 +170,9 @@ export function Feed({
   const [drawerOpen, setDrawerOpen] = useState(false);
   const [drawerStory, setDrawerStory] = useState<Story | null>(null);
   const [setupOpen, setSetupOpen] = useState(false);
+  // "Make it a morning habit" on the end screen: not for readers already on
+  // the home screen, nor for two weeks after "Not now" (lib/habit.ts).
+  const habitOffer = useHabitOffer();
   // The list of every story, opened from a card's "6 / 32" counter.
   const [listOpen, setListOpen] = useState(false);
   const [listSeen, setListSeen] = useState<ReadonlySet<string>>(() => new Set());
@@ -147,6 +180,9 @@ export function Feed({
     setListSeen(new Set(progressRef.current?.seenIds ?? []));
     setListOpen(true);
   }, []);
+  // "Share my day": the text is put together at the moment the sheet opens.
+  const [dayOpen, setDayOpen] = useState(false);
+  const [dayText, setDayText] = useState("");
   // Earlier editions, fetched once the reader nears the end (for "Want more").
   const [recent, setRecent] = useState<MoreEdition[] | null>(null);
 
@@ -232,6 +268,10 @@ export function Feed({
           setActiveIndex(index);
           setLiveUpTo((upTo) => Math.max(upTo, index + 3));
           if (index > 0) dismissResume(); // the resume offer steps aside once the reader moves on
+          if (el.dataset.game !== undefined) {
+            setGameReached(true);
+            continue;
+          }
           const order = el.dataset.end;
           if (order !== undefined) {
             setEndsReached((n) => Math.max(n, Number(order) + 1));
@@ -287,13 +327,13 @@ export function Feed({
     const root = feedRef.current;
     if (!root) return;
     root.scrollTo({
-      top: atEnd.current ? baseStories.length * root.clientHeight : 0,
+      top: atEnd.current ? endSlot * root.clientHeight : 0,
       behavior: "instant",
     });
-  }, [baseStories]);
+  }, [baseStories, endSlot]);
 
   // "Want more" draws on the last few editions. Fetched only near the end.
-  const nearEnd = endsReached > 0 || activeIndex >= baseStories.length - 3;
+  const nearEnd = endsReached > 0 || activeIndex >= endSlot - 3;
   useEffect(() => {
     if (archive || !nearEnd || recent !== null) return;
     let cancelled = false;
@@ -427,7 +467,8 @@ export function Feed({
   // Computer keyboards: arrows, Page Up/Down, Space, Home and End move by one card.
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
-      if (!active || drawerOpen || setupOpen || listOpen || e.metaKey || e.ctrlKey || e.altKey) return;
+      if (!active || drawerOpen || setupOpen || listOpen || dayOpen) return;
+      if (e.metaKey || e.ctrlKey || e.altKey) return;
       const t = e.target as HTMLElement | null;
       if (t && (t.tagName === "INPUT" || t.tagName === "TEXTAREA" || t.isContentEditable)) return;
       const onControl = t?.tagName === "BUTTON" || t?.tagName === "A";
@@ -443,7 +484,7 @@ export function Feed({
     };
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
-  }, [active, drawerOpen, setupOpen, listOpen, goTo, step, lastSlot]);
+  }, [active, drawerOpen, setupOpen, listOpen, dayOpen, goTo, step, lastSlot]);
 
   // Tapping the Stories tab while already on it goes back to the first card.
   useEffect(() => {
@@ -519,6 +560,61 @@ export function Feed({
             ? "None of today's stories match your picks, so here is everything."
             : undefined;
 
+  const openShareDay = useCallback(() => {
+    const read: CategoryId[] = [];
+    for (const id of progressRef.current?.seenIds ?? []) {
+      const story = byId.get(id);
+      if (story) read.push(story.category);
+    }
+    setDayText(
+      dayShareText({
+        dateLabel,
+        read,
+        streak: currentStreak(),
+        guess: guess ? guessResult(edition.date, guess.answer) : null,
+        url: window.location.origin,
+      }),
+    );
+    setDayOpen(true);
+  }, [byId, dateLabel, guess, edition.date]);
+
+  // A page left open overnight (a home-screen app wakes up this way) still
+  // shows yesterday. Once the next edition is due, look for it whenever the
+  // page comes back into view: move straight to it if nothing has been read
+  // here, otherwise offer it.
+  useEffect(() => {
+    if (archive) return;
+    let asked = 0;
+    let found = false;
+    const look = () => {
+      if (found || document.visibilityState !== "visible") return;
+      const now = Date.now();
+      if (now < nextEditionAt(edition.date) || now - asked < 5 * 60_000) return;
+      asked = now;
+      void latestEditionDate().then((date) => {
+        if (found || date === null || date <= edition.date) return;
+        found = true;
+        const untouched = (progressRef.current?.seenIds.length ?? 0) === 0;
+        let reloaded = "";
+        try {
+          reloaded = window.sessionStorage.getItem("gnd:reloaded-for") ?? "";
+          if (untouched && !lead && reloaded !== date) window.sessionStorage.setItem("gnd:reloaded-for", date);
+        } catch {
+          reloaded = date; // no session storage: never reload by itself
+        }
+        if (untouched && !lead && reloaded !== date) return window.location.reload();
+        toast("Today’s edition is here", {
+          id: "fresh",
+          duration: 12_000,
+          action: { label: "Read it", onClick: openLatestEdition },
+        });
+      });
+    };
+    look();
+    document.addEventListener("visibilitychange", look);
+    return () => document.removeEventListener("visibilitychange", look);
+  }, [archive, edition.date, lead]);
+
   // The list behind the counter: every story in feed order, under "Today" or
   // the date of the earlier edition it came from ("Want more").
   const listRows = useMemo<ListRow[]>(() => {
@@ -566,7 +662,20 @@ export function Feed({
         inert={coverUp}
       >
         {slots.map((slot, i) =>
-          slot.kind === "story" ? (
+          slot.kind === "game" ? (
+            guess && (
+              <GuessCard
+                key="game"
+                guess={guess}
+                date={edition.date}
+                dateLabel={dateLabel}
+                snap={i}
+                reached={gameReached}
+                read={guessRead}
+                onOpen={openStory}
+              />
+            )
+          ) : slot.kind === "story" ? (
             <StoryCard
               key={slot.story.id}
               story={slot.story}
@@ -599,12 +708,15 @@ export function Feed({
               numbers={numbers}
               mode={archive ? "archive" : daysLate >= 1 ? "late" : "today"}
               dateLabel={dateLabel}
+              editionDate={edition.date}
               onRestart={() => jumpTo(0)}
+              onShareDay={archive ? undefined : openShareDay}
               below={slot.order < batches.length}
               more={slot.order === batches.length ? Math.min(morePool.length, MORE_SIZE) : 0}
               onMore={loadMore}
               setup={!hydrated || archive ? "hidden" : needsSetup(prefs) ? "offer" : "done"}
               onSetup={() => setSetupOpen(true)}
+              habit={habitOffer && !archive && slot.order === 0}
             />
           ),
         )}
@@ -627,7 +739,7 @@ export function Feed({
             className="resume glass"
             data-leaving={resume.leaving ? "" : undefined}
             onClick={() => {
-              jumpTo(resume.index);
+              jumpTo(slotOfStory(resume.index));
               dismissResume();
             }}
           >
@@ -669,6 +781,7 @@ export function Feed({
         onOpenChange={setDrawerOpen}
       />
       <SetupSheet open={setupOpen} onOpenChange={setSetupOpen} />
+      <ShareDay text={dayText} open={dayOpen} onOpenChange={setDayOpen} />
       <TodayList
         open={listOpen}
         onOpenChange={setListOpen}

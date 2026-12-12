@@ -11,5 +11,9 @@ export const PREFS_KEY = "gnd:prefs";
  * see lib/progress.ts), so the welcome tile can stay hidden for them from the
  * first paint (components/Cover.tsx). And it carries the reader's text size
  * (data-text) so the words never jump from standard to large.
+ *
+ * Last, it catches Android Chrome's offer to install the site
+ * ("beforeinstallprompt"), which can fire before the page's own code runs, and
+ * keeps it for the "Add to Home Screen" button (lib/habit.ts).
  */
-export const PREFS_HEAD_SCRIPT = `try{var p=JSON.parse(localStorage.getItem(${JSON.stringify(PREFS_KEY)})||"null");if(p&&p.hidden&&p.hidden.length)document.documentElement.setAttribute("data-filtered","");if(p&&(p.text===1||p.text===2))document.documentElement.setAttribute("data-text",String(p.text))}catch(e){}try{var g=JSON.parse(localStorage.getItem("gnd:progress")||"null");if(g&&g.date&&g.seenIds&&g.seenIds.length)document.documentElement.setAttribute("data-read",g.date)}catch(e){}`;
+export const PREFS_HEAD_SCRIPT = `try{var p=JSON.parse(localStorage.getItem(${JSON.stringify(PREFS_KEY)})||"null");if(p&&p.hidden&&p.hidden.length)document.documentElement.setAttribute("data-filtered","");if(p&&(p.text===1||p.text===2))document.documentElement.setAttribute("data-text",String(p.text))}catch(e){}try{var g=JSON.parse(localStorage.getItem("gnd:progress")||"null");if(g&&g.date&&g.seenIds&&g.seenIds.length)document.documentElement.setAttribute("data-read",g.date)}catch(e){}addEventListener("beforeinstallprompt",function(e){e.preventDefault();window.__gndInstall=e;dispatchEvent(new Event("gnd:installable"))});addEventListener("appinstalled",function(){window.__gndInstall=null});`;

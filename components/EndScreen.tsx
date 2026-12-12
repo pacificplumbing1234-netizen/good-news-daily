@@ -1,12 +1,13 @@
 "use client";
 
-import { Plus, SquarePlus, X } from "lucide-react";
+import { Plus, Share } from "lucide-react";
 import Link from "next/link";
-import { useEffect, useState, type CSSProperties } from "react";
+import type { CSSProperties } from "react";
 import { CATEGORIES } from "@/lib/categories";
-import { getFlag, setFlag } from "@/lib/progress";
+import { habitLater, openHabit } from "@/lib/habit";
 import { APP_NAME, APP_TAGLINE } from "@/lib/share";
 import type { CategoryId } from "@/lib/types";
+import { NextEdition } from "./NextEdition";
 import { ShareButton } from "./ShareButton";
 
 // Fixed values (no randomness) so the server and the browser render the same thing.
@@ -20,16 +21,6 @@ const MOTES: { x: string; s: string; c: CategoryId; d: string; delay: string; dx
   { x: "80%", s: "7px", c: "community", d: "2900ms", delay: "180ms", dx: "10px" },
   { x: "90%", s: "5px", c: "science", d: "3200ms", delay: "760ms", dx: "-12px" },
 ];
-
-function isIosSafariTab(): boolean {
-  const ua = navigator.userAgent;
-  const iOS = /iPhone|iPad|iPod/.test(ua) || (ua.includes("Macintosh") && navigator.maxTouchPoints > 1);
-  const safari = /Safari/.test(ua) && !/CriOS|FxiOS|EdgiOS|OPiOS|GSA/.test(ua);
-  const standalone =
-    (navigator as Navigator & { standalone?: boolean }).standalone === true ||
-    window.matchMedia("(display-mode: standalone)").matches;
-  return iOS && safari && !standalone;
-}
 
 export interface EditionNumber {
   /** what is being counted, lowercase: "good things", "countries" */
@@ -46,12 +37,15 @@ export function EndScreen({
   numbers,
   mode,
   dateLabel,
+  editionDate,
   onRestart,
+  onShareDay,
   more = 0,
   onMore,
   below = false,
   setup = "hidden",
   onSetup,
+  habit = false,
 }: {
   /** position in the feed (its scroll-snap slot) */
   index: number;
@@ -66,7 +60,11 @@ export function EndScreen({
   /** today's edition, an edition that is a day or more old, or one opened from the archive */
   mode: "today" | "late" | "archive";
   dateLabel: string;
+  /** the edition on screen, YYYY-MM-DD (the countdown to the next one starts from it) */
+  editionDate: string;
   onRestart: () => void;
+  /** "Share my day": the reader's day as a few lines of text. Without it, a plain share of the site. */
+  onShareDay?: () => void;
   /** unread stories that "Want more" would add (0 hides the button) */
   more?: number;
   onMore?: () => void;
@@ -75,19 +73,9 @@ export function EndScreen({
   /** "offer": story types not chosen yet. "done": chosen, and still one tap away. */
   setup?: "offer" | "done" | "hidden";
   onSetup?: () => void;
+  /** offer "Make it a morning habit" (home screen and reminder). Shown after the setup offer, never beside it. */
+  habit?: boolean;
 }) {
-  const [showTip, setShowTip] = useState(false);
-
-  // One-time "Add to Home Screen" tip, only in an iOS Safari tab.
-  useEffect(() => {
-    if (!active || mode === "archive" || getFlag("a2hs-tip")) return;
-    if (isIosSafariTab()) {
-      // eslint-disable-next-line react-hooks/set-state-in-effect -- reads browser-only state after reaching the end
-      setShowTip(true);
-      setFlag("a2hs-tip");
-    }
-  }, [active, mode]);
-
   let i = 0;
   const step = () => ({ "--i": i++ }) as CSSProperties;
 
@@ -140,17 +128,18 @@ export function EndScreen({
         )}
 
         <div style={step()}>
-          <p className="end-next">
-            {below
-              ? "More good news is just below."
-              : mode === "archive"
-                ? "Today has its own good news."
-                : mode === "late"
-                  ? "Today’s stories are on their way."
-                  : more > 0
-                    ? "New stories tomorrow morning."
-                    : "That’s all for today. Come back tomorrow morning for more."}
-          </p>
+          {below ? (
+            <p className="end-next">More good news is just below.</p>
+          ) : mode === "archive" ? (
+            <p className="end-next">Today has its own good news.</p>
+          ) : (
+            // A countdown on the reader's own clock, then the new edition the moment it is out.
+            <NextEdition
+              editionDate={editionDate}
+              active={active}
+              lead={mode === "today" && more === 0 ? "That’s all for today." : undefined}
+            />
+          )}
           {minutes >= 1 && mode !== "archive" && (
             <p className="end-small">
               {minutes} {minutes === 1 ? "minute" : "minutes"} well spent.
@@ -161,27 +150,38 @@ export function EndScreen({
         {/* After a day of stories, not before: the moment to choose what they want more of. */}
         {/* It stays once the picks are made. A free profile to keep them safe will
             be offered here when accounts exist (paused until the site has its own address). */}
-        {setup !== "hidden" && onSetup && (
-          <div className="end-setup" data-done={setup === "done" ? "" : undefined} style={step()}>
-            {setup === "offer" ? (
-              <>
-                <h3>Make it yours</h3>
-                <p>Pick the kinds of stories you want more of.</p>
-                <button type="button" className="btn btn-gold btn-small" onClick={onSetup}>
-                  Pick my story types
-                </button>
-              </>
-            ) : (
-              <>
-                <h3>Your picks are saved</h3>
-                <p>On this phone for now. Profiles that keep them safe everywhere are coming soon.</p>
-                <button type="button" className="btn btn-quiet btn-small" onClick={onSetup}>
-                  Change my picks
-                </button>
-              </>
-            )}
+        {/* One offer at a time: story types first, then the morning habit (home
+            screen and reminder), and after those the quiet note about the picks. */}
+        {setup === "offer" && onSetup ? (
+          <div className="end-setup" style={step()}>
+            <h3>Make it yours</h3>
+            <p>Pick the kinds of stories you want more of.</p>
+            <button type="button" className="btn btn-gold btn-small" onClick={onSetup}>
+              Pick my story types
+            </button>
           </div>
-        )}
+        ) : habit ? (
+          <div className="end-setup" style={step()}>
+            <h3>Make it a morning habit</h3>
+            <p>Put Good News on your home screen and get a nudge each morning.</p>
+            <div className="end-setup-row">
+              <button type="button" className="btn btn-gold btn-small" aria-haspopup="dialog" onClick={openHabit}>
+                Set it up
+              </button>
+              <button type="button" className="text-link" onClick={habitLater}>
+                Not now
+              </button>
+            </div>
+          </div>
+        ) : setup === "done" && onSetup ? (
+          <div className="end-setup" data-done="" style={step()}>
+            <h3>Your picks are saved</h3>
+            <p>On this phone for now. Profiles that keep them safe everywhere are coming soon.</p>
+            <button type="button" className="btn btn-quiet btn-small" onClick={onSetup}>
+              Change my picks
+            </button>
+          </div>
+        ) : null}
 
         <div className="end-actions" style={step()}>
           {more > 0 && onMore && (
@@ -197,29 +197,23 @@ export function EndScreen({
               Read today&rsquo;s edition
             </Link>
           )}
-          <ShareButton
-            className="btn btn-quiet btn-small"
-            label={`Share ${APP_NAME}`}
-            title={APP_NAME}
-            text={APP_TAGLINE}
-            path="/"
-          >
-            <span>Share</span>
-          </ShareButton>
-        </div>
-
-        {showTip && (
-          <div className="end-tip" style={step()}>
-            <SquarePlus aria-hidden="true" />
-            <span>
-              Add to Home Screen for a daily dose: tap Share in Safari, then &ldquo;Add to Home
-              Screen&rdquo;.
-            </span>
-            <button type="button" aria-label="Dismiss tip" onClick={() => setShowTip(false)}>
-              <X aria-hidden="true" />
+          {onShareDay ? (
+            <button type="button" className="btn btn-quiet btn-small" aria-haspopup="dialog" onClick={onShareDay}>
+              <Share aria-hidden="true" />
+              <span>Share my day</span>
             </button>
-          </div>
-        )}
+          ) : (
+            <ShareButton
+              className="btn btn-quiet btn-small"
+              label={`Share ${APP_NAME}`}
+              title={APP_NAME}
+              text={APP_TAGLINE}
+              path="/"
+            >
+              <span>Share</span>
+            </ShareButton>
+          )}
+        </div>
 
         <nav className="end-links" style={step()} aria-label="More">
           <button type="button" className="text-link" onClick={onRestart}>

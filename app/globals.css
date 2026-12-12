@@ -2558,7 +2558,10 @@ html[data-filtered] .feed:not([data-ready]) {
   border-top: 1px solid var(--color-line);
 }
 
-.settings-links a {
+.settings-links :is(a, button) {
+  width: 100%;
+  cursor: pointer;
+  text-align: left;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -4741,4 +4744,654 @@ button.week-card:active {
   button.week-card:active {
     transform: none;
   }
+}
+
+/* ---------------------------------------------- end screen: the next edition */
+
+.end-count-down {
+  font-weight: 650;
+  font-variant-numeric: tabular-nums;
+  color: var(--color-energy);
+}
+
+.end-fresh {
+  margin-top: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.end-fresh .end-next {
+  margin-top: 0;
+}
+
+.end-fresh .btn-primary {
+  flex: none;
+}
+
+/* ------------------------------------------------------------- share my day */
+
+.day-lede {
+  align-self: flex-start;
+  margin-top: 0.3rem;
+  font-size: 0.875rem;
+  color: var(--color-paper-faint);
+}
+
+/* The message as it will look in a chat: an outgoing bubble, tail at the bottom right. */
+.day-bubble {
+  align-self: flex-end;
+  max-width: 100%;
+  margin-top: 1.125rem;
+  padding: 0.8rem 1rem 0.85rem;
+  border-radius: 1.25rem 1.25rem 0.35rem 1.25rem;
+  background: var(--color-ink-3);
+  border: 1px solid rgb(246 239 228 / 0.12);
+  font-size: 0.9375rem;
+  line-height: 1.5;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  -webkit-user-select: text;
+  user-select: text;
+  opacity: 1;
+  transform: none;
+  transform-origin: 100% 100%;
+  transition:
+    opacity 260ms ease 120ms,
+    transform 420ms var(--ease-out) 120ms;
+
+  @starting-style {
+    opacity: 0;
+    transform: translateY(0.5rem) scale(0.96);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .day-bubble {
+    transform: none;
+    transition: opacity 200ms ease;
+
+    @starting-style {
+      transform: none;
+    }
+  }
+}
+
+/* ========================================================== today's number */
+
+/* One screen of the feed, a few stories in: the day's small game. */
+.guess {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: calc(env(safe-area-inset-top, 0px) + 2.5rem) 1.5rem calc(env(safe-area-inset-bottom, 0px) + 1.5rem);
+  overflow: hidden;
+  background:
+    radial-gradient(95% 55% at 12% 0%, color-mix(in oklab, var(--accent) 34%, transparent), transparent 72%),
+    radial-gradient(85% 50% at 100% 100%, color-mix(in oklab, var(--accent) 20%, transparent), transparent 72%),
+    linear-gradient(180deg, color-mix(in oklab, var(--deep) 80%, #000), color-mix(in oklab, var(--deep) 42%, var(--color-ink)));
+}
+
+.guess-orb {
+  position: absolute;
+  width: 85vmin;
+  max-width: 26rem;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: radial-gradient(circle, color-mix(in oklab, var(--accent) 26%, transparent), transparent 68%);
+  pointer-events: none;
+}
+
+.guess-orb-a {
+  top: -18%;
+  left: -34%;
+}
+
+.guess-orb-b {
+  right: -38%;
+  bottom: -16%;
+}
+
+.guess[data-active] .guess-orb-a {
+  animation: orb-a 12s ease-in-out infinite alternate;
+}
+
+.guess[data-active] .guess-orb-b {
+  animation: orb-b 14s ease-in-out infinite alternate;
+}
+
+.guess-inner {
+  position: relative;
+  width: 100%;
+  max-width: 24rem;
+  margin-inline: auto;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Kicker, sentence, choices and footer rise in, one after another, on arrival. */
+.guess-inner > * {
+  opacity: 0;
+  transform: translateY(1rem);
+  transition:
+    opacity 520ms var(--ease-out),
+    transform 520ms var(--ease-out);
+  transition-delay: calc(120ms + var(--i, 0) * 90ms);
+}
+
+.guess[data-active] .guess-inner > * {
+  opacity: 1;
+  transform: none;
+}
+
+.guess-kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-size: 0.8125rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+.guess-kicker svg {
+  width: 1.05rem;
+  height: 1.05rem;
+  stroke-width: 2.4;
+}
+
+.guess-line {
+  margin-top: 0.875rem;
+  font-family: var(--font-serif);
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-size: clamp(1.75rem, 7.8vw, 2.25rem);
+  line-height: 1.22; /* room for the blank's own box between lines */
+  letter-spacing: -0.018em;
+  text-wrap: pretty;
+}
+
+/* The hole in the sentence. It fills with the number once the game is over. */
+.guess-blank {
+  display: inline-block;
+  min-width: 3.25ch;
+  margin-inline: 0.08em;
+  padding: 0 0.32em;
+  border-radius: 0.32em;
+  border: 2px dashed color-mix(in oklab, var(--accent) 75%, transparent);
+  background: color-mix(in oklab, var(--accent) 14%, transparent);
+  color: var(--accent);
+  line-height: 1.12;
+  text-align: center;
+  white-space: nowrap;
+}
+
+.guess-blank[data-filled] {
+  border-style: solid;
+  border-color: var(--accent);
+  background: var(--accent);
+  color: var(--color-ink);
+}
+
+.guess-blank[data-just] {
+  animation: blank-fill 620ms var(--ease-out) both;
+}
+
+@keyframes blank-fill {
+  0% {
+    transform: scale(0.86);
+    filter: blur(4px);
+  }
+  55% {
+    transform: scale(1.06);
+    filter: none;
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+.guess-choices {
+  margin-top: 1.75rem;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.625rem;
+}
+
+.guess-choice {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  min-height: 4rem;
+  padding: 0.5rem 0.75rem;
+  border-radius: 1.125rem;
+  background: rgb(10 8 6 / 0.34);
+  border: 1px solid rgb(246 239 228 / 0.2);
+  color: var(--color-paper);
+  font-family: var(--font-serif);
+  font-optical-sizing: auto;
+  font-size: 1.3125rem;
+  font-weight: 500;
+  line-height: 1.1;
+  letter-spacing: -0.01em;
+  text-align: center;
+  cursor: pointer;
+  transition:
+    transform 140ms var(--ease-out),
+    background-color 200ms ease,
+    border-color 200ms ease,
+    color 200ms ease,
+    opacity 260ms ease;
+}
+
+.guess-choice:not(:disabled):active {
+  transform: scale(0.97);
+}
+
+.guess-choice:disabled {
+  cursor: default;
+}
+
+.guess-choice svg {
+  flex: none;
+  width: 1.1rem;
+  height: 1.1rem;
+  stroke-width: 2.6;
+}
+
+/* A miss keeps its arrow (which way the answer lies); what it rules out steps back. */
+.guess-choice[data-state="miss"] {
+  background: rgb(10 8 6 / 0.2);
+  border-color: rgb(246 239 228 / 0.1);
+  color: rgb(246 239 228 / 0.62);
+}
+
+.guess-choice[data-state="miss"] svg {
+  color: var(--accent);
+}
+
+.guess-choice[data-state="miss"][data-just] {
+  animation: choice-no 360ms var(--ease-out);
+}
+
+@keyframes choice-no {
+  0%,
+  100% {
+    transform: translateX(0);
+  }
+  25% {
+    transform: translateX(-5px);
+  }
+  55% {
+    transform: translateX(4px);
+  }
+  80% {
+    transform: translateX(-2px);
+  }
+}
+
+.guess-choice[data-state="out"] {
+  opacity: 0.32;
+}
+
+.guess-choice[data-state="right"],
+.guess-choice[data-state="answer"] {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--color-ink);
+}
+
+.guess-choice[data-state="right"][data-just] {
+  animation: choice-yes 520ms var(--ease-out);
+}
+
+@keyframes choice-yes {
+  0% {
+    transform: scale(0.95);
+  }
+  50% {
+    transform: scale(1.05);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+.guess-foot {
+  margin-top: 1.25rem;
+  min-height: 7.5rem; /* the result takes this room, so nothing jumps when the game ends */
+}
+
+.guess-tries {
+  display: flex;
+  gap: 0.4rem;
+}
+
+.guess-tries i {
+  width: 0.5rem;
+  height: 0.5rem;
+  border-radius: 50%;
+  background: var(--accent);
+  transition: opacity 200ms ease;
+}
+
+.guess-tries i[data-used] {
+  opacity: 0.25;
+}
+
+.guess-hint {
+  margin-top: 0.6rem;
+  font-size: 0.9375rem;
+  line-height: 1.4;
+  color: rgb(246 239 228 / 0.86);
+}
+
+.guess-result {
+  opacity: 1;
+  transform: none;
+  transition:
+    opacity 400ms var(--ease-out) 200ms,
+    transform 400ms var(--ease-out) 200ms;
+
+  @starting-style {
+    opacity: 0;
+    transform: translateY(0.625rem);
+  }
+}
+
+.guess-verdict {
+  font-family: var(--font-serif);
+  font-optical-sizing: auto;
+  font-size: 1.625rem;
+  font-weight: 500;
+  line-height: 1.1;
+  letter-spacing: -0.015em;
+}
+
+.guess-why {
+  margin-top: 0.4rem;
+  font-size: 0.9375rem;
+  line-height: 1.4;
+  color: rgb(246 239 228 / 0.9);
+  text-wrap: pretty;
+}
+
+.guess-source {
+  margin-top: 0.3rem;
+  font-size: 0.875rem;
+  color: rgb(246 239 228 / 0.76);
+}
+
+.guess-actions {
+  margin-top: 1rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.625rem;
+}
+
+.guess-actions .btn-primary {
+  flex: none;
+}
+
+@media (max-height: 40rem) {
+  .guess-line {
+    font-size: clamp(1.5rem, 6.8vw, 1.875rem);
+  }
+  .guess-choices {
+    margin-top: 1.25rem;
+  }
+  .guess-choice {
+    min-height: 3.5rem;
+  }
+}
+
+/* ------------------------------------------------------ settings: a switch */
+
+.switch {
+  position: relative;
+  flex: none;
+  width: 3rem;
+  height: 1.75rem;
+  border-radius: 999px;
+  background: rgb(246 239 228 / 0.16);
+  cursor: pointer;
+  transition: background-color 180ms ease;
+}
+
+/* 28px tall, 44px to the touch. */
+.switch::after {
+  content: "";
+  position: absolute;
+  inset: -0.5rem -0.25rem;
+}
+
+.switch i {
+  position: absolute;
+  top: 0.1875rem;
+  left: 0.1875rem;
+  width: 1.375rem;
+  height: 1.375rem;
+  border-radius: 50%;
+  background: var(--color-paper);
+  box-shadow: 0 1px 3px rgb(0 0 0 / 0.4);
+  transition: transform 220ms var(--ease-out);
+}
+
+.switch[data-on] {
+  background: var(--color-flame);
+}
+
+.switch[data-on] i {
+  transform: translateX(1.25rem);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .guess-inner > * {
+    transform: none;
+    transition: opacity 300ms ease;
+    transition-delay: 0ms;
+  }
+  .guess[data-active] .guess-orb-a,
+  .guess[data-active] .guess-orb-b,
+  .guess-blank[data-just],
+  .guess-choice[data-state="miss"][data-just],
+  .guess-choice[data-state="right"][data-just] {
+    animation: none;
+  }
+  .guess-choice:not(:disabled):active {
+    transform: none;
+  }
+  .guess-result {
+    transform: none;
+
+    @starting-style {
+      transform: none;
+    }
+  }
+  .switch i {
+    transition: none;
+  }
+}
+
+/* ================================================= make it a morning habit */
+
+/* The end screen's offer: its button and "Not now", side by side. */
+.end-setup-row {
+  margin-top: 0.75rem;
+  display: flex;
+  align-items: center;
+  gap: 1.125rem;
+}
+
+.end-setup-row .btn {
+  margin-top: 0;
+}
+
+/* The sheet: one card for the home screen, one for the reminder. */
+.habit-card {
+  margin-top: 1rem;
+  padding: 1rem 1rem 1.0625rem;
+  border-radius: 1.125rem;
+  background: rgb(246 239 228 / 0.04);
+  border: 1px solid rgb(246 239 228 / 0.1);
+}
+
+.habit-card h3 {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 1rem;
+  font-weight: 650;
+}
+
+.habit-card h3 svg {
+  width: 1.15rem;
+  height: 1.15rem;
+  color: var(--color-energy);
+}
+
+.habit-text {
+  margin-top: 0.4rem;
+  font-size: 0.9375rem;
+  line-height: 1.45;
+  color: var(--color-paper-dim);
+  text-wrap: pretty;
+}
+
+.habit-card > .btn,
+.habit-bring > .btn {
+  margin-top: 0.875rem;
+}
+
+.habit-card .btn svg {
+  width: 1rem;
+  height: 1rem;
+}
+
+/* Numbered steps, with the phone's own icons shown in line. */
+.habit-steps {
+  margin-top: 0.75rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+  counter-reset: step;
+}
+
+.habit-steps li {
+  position: relative;
+  padding-left: 2.125rem;
+  font-size: 0.9375rem;
+  line-height: 1.5;
+  counter-increment: step;
+}
+
+.habit-steps li::before {
+  content: counter(step);
+  position: absolute;
+  left: 0;
+  top: 0.05rem;
+  display: grid;
+  place-items: center;
+  width: 1.5rem;
+  height: 1.5rem;
+  border-radius: 50%;
+  background: rgb(255 198 77 / 0.16);
+  color: var(--color-energy);
+  font-size: 0.8125rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.habit-steps li > svg {
+  display: inline-block;
+  width: 1.15rem;
+  height: 1.15rem;
+  margin: 0 0.1rem;
+  vertical-align: -0.2rem;
+  color: var(--color-paper);
+}
+
+.habit-steps .btn {
+  display: flex;
+  margin-top: 0.5rem;
+}
+
+.habit-steps .btn[data-done] {
+  color: var(--color-planet);
+  border-color: rgb(127 216 143 / 0.4);
+}
+
+.habit-ok {
+  margin-top: 0.5rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.9375rem;
+  color: var(--color-planet);
+}
+
+.habit-ok svg {
+  flex: none;
+  width: 1.1rem;
+  height: 1.1rem;
+}
+
+.habit-bring {
+  margin-top: 0.875rem;
+  padding-top: 0.5rem;
+  border-top: 1px solid var(--color-line);
+}
+
+.habit-paste {
+  margin-top: 0.875rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  font-size: 0.8125rem;
+  color: var(--color-paper-faint);
+}
+
+.habit-paste input,
+.habit-time input {
+  min-height: 2.75rem;
+  padding: 0 0.875rem;
+  border-radius: 0.75rem;
+  background: rgb(246 239 228 / 0.06);
+  border: 1px solid rgb(246 239 228 / 0.16);
+  color: var(--color-paper);
+  font-size: 1rem; /* 16px: smaller makes iPhone zoom the page on focus */
+  color-scheme: dark;
+}
+
+.habit-time {
+  margin-top: 0.875rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  font-size: 0.9375rem;
+  font-weight: 600;
+}
+
+.habit-time input {
+  font-variant-numeric: tabular-nums;
+}
+
+.habit-actions {
+  margin-top: 0.875rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem 1.125rem;
+}
+
+.habit-note {
+  margin-top: 0.75rem;
+  font-size: 0.75rem;
+  line-height: 1.45;
+  color: var(--color-paper-faint);
 }

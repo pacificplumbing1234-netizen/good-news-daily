@@ -12,6 +12,9 @@ import {
   type ReactNode,
 } from "react";
 import { toast } from "sonner";
+import { hasSomethingToCarry } from "@/lib/carry";
+import { habitDone, openHabit, readDevice } from "@/lib/habit";
+import { getFlag, setFlag } from "@/lib/progress";
 import {
   askToPlayRecap,
   markRecapTold,
@@ -21,6 +24,7 @@ import {
 } from "@/lib/recap";
 import { settleStreak, useCelebratedDay, useStreak } from "@/lib/streak";
 import { SavedTab } from "./SavedTab";
+import { HabitHost } from "./HabitSheet";
 import { FlameIcon } from "./Streak";
 import { StreakTab } from "./StreakTab";
 
@@ -98,6 +102,27 @@ export function AppShell({ children }: { children: ReactNode }) {
     });
   }, [setTab]);
 
+  // Home screen. Android says when the site has been installed. An iPhone
+  // home-screen app starts with empty storage (Safari's does not come along),
+  // so its first launch offers to bring the streak over. Said once.
+  useEffect(() => {
+    const onInstalled = () => {
+      habitDone();
+      toast("Added to your home screen");
+    };
+    window.addEventListener("appinstalled", onInstalled);
+    const device = readDevice();
+    if (device.standalone && device.os === "ios" && !hasSomethingToCarry() && !getFlag("carry-asked")) {
+      setFlag("carry-asked");
+      toast("Had a streak in Safari?", {
+        id: "carry",
+        duration: 12_000,
+        action: { label: "Bring it over", onClick: openHabit },
+      });
+    }
+    return () => window.removeEventListener("appinstalled", onInstalled);
+  }, []);
+
   const value = useMemo<Tabs>(
     () => ({
       tab,
@@ -135,6 +160,7 @@ export function AppShell({ children }: { children: ReactNode }) {
         </div>
         <TabBar tab={tab} onChoose={choose} />
       </div>
+      <HabitHost />
     </TabsContext.Provider>
   );
 }
