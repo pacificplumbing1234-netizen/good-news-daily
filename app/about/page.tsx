@@ -26,7 +26,7 @@ export default function About() {
       <h1>A doom scroll, but good.</h1>
       <p className="lede">
         {APP_NAME} is a short daily feed of genuinely good news: real progress for people, animals,
-        and the planet, with a little wonder. About thirty stories each morning, one per swipe, and then it ends.
+        and the planet, with a little wonder. Thirty or more stories a day, one per swipe, and then it ends.
       </p>
       <p>
         It is not a replacement for the news. It sits alongside it, as a reminder that a great deal
@@ -40,6 +40,11 @@ export default function About() {
           <strong>Progress and wonder.</strong> Life getting better for people, animals, and the
           planet, plus the discoveries, records, and inventions that make the world feel bigger.
           The test is simple: would you be glad you read it, and might you tell a friend?
+        </li>
+        <li>
+          <strong>Big enough to matter.</strong> A story should reach many people, a whole species
+          or place, or change what we know. One person&rsquo;s good deed is lovely, and it is not
+          what this feed is for.
         </li>
         <li>
           <strong>Honest about how far along it is.</strong> Every card shows the stage of the
