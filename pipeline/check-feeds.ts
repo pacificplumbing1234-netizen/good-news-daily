@@ -6,7 +6,7 @@
  * re-enables them automatically.
  */
 import pLimit from "p-limit";
-import { fetchText } from "./fetch";
+import { fetchFeed } from "./fetch";
 import { parseFeed } from "./normalize";
 import { SOURCES, type Source } from "./sources";
 import {
@@ -33,7 +33,7 @@ async function checkOne(source: Source, previous?: FeedHealth): Promise<FeedHeal
     disabled: false,
   };
 
-  const res = await fetchText(source.url);
+  const res = await fetchFeed(source.url);
   base.status = res.status;
   if (!res.ok) {
     base.error = res.error;
@@ -73,7 +73,7 @@ async function checkOne(source: Source, previous?: FeedHealth): Promise<FeedHeal
 async function main() {
   const previous = loadFeedsHealth();
   const prevById = new Map((previous?.feeds ?? []).map((f) => [f.id, f]));
-  const limit = pLimit(8);
+  const limit = pLimit(16);
   const feeds = await Promise.all(
     // Sources switched off in sources.ts are not contacted at all.
     SOURCES.filter((s) => s.enabled).map((s) => limit(() => checkOne(s, prevById.get(s.id)))),

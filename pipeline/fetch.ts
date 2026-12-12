@@ -58,3 +58,52 @@ export async function fetchText(
     clearTimeout(timer);
   }
 }
+
+// ---- feeds, one publisher at a time ---------------------------------------
+
+/** Sites that are one network behind the scenes, and count our requests together. */
+const SAME_NETWORK: Record<string, string> = {
+  "phys.org": "science-x",
+  "medicalxpress.com": "science-x",
+  "techxplore.com": "science-x",
+};
+const SAME_SITE_GAP_MS = 1_000;
+const TOO_MANY_REQUESTS_PAUSE_MS = 8_000;
+
+const sleep = (ms: number) => new Promise<void>((resolve) => setTimeout(resolve, ms));
+const lastRequestTo = new Map<string, Promise<unknown>>();
+
+function siteOf(url: string): string {
+  try {
+    const host = new URL(url).hostname.replace(/^www\./, "");
+    return SAME_NETWORK[host] ?? host;
+  } catch {
+    return url;
+  }
+}
+
+/**
+ * Fetch a feed without crowding its publisher. We read up to a dozen feeds
+ * from some sites (Phys.org and its sister sites, ScienceDaily, The Guardian).
+ * Asking for them all at once got three answered "429 Too Many Requests" on
+ * 2026-12-12, so feeds from one site are asked for one at a time, a second
+ * apart. A 429 is a request to slow down, not a block: wait, ask once more,
+ * and if the answer is still no, do without that feed this time.
+ */
+export function fetchFeed(url: string): Promise<FetchResult> {
+  const site = siteOf(url);
+  const turn = (lastRequestTo.get(site) ?? Promise.resolve()).then(async () => {
+    let res = await fetchText(url);
+    if (res.status === 429) {
+      await sleep(TOO_MANY_REQUESTS_PAUSE_MS);
+      res = await fetchText(url);
+    }
+    await sleep(SAME_SITE_GAP_MS);
+    return res;
+  });
+  lastRequestTo.set(
+    site,
+    turn.catch(() => undefined),
+  );
+  return turn;
+}

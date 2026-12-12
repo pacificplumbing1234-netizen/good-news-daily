@@ -13,7 +13,7 @@ import { affirm } from "./affirm";
 import { writeHello } from "./hello";
 import { dedupe, dropRepeatHeadlines } from "./dedupe";
 import { enrich } from "./enrich";
-import { fetchText } from "./fetch";
+import { fetchFeed, fetchText } from "./fetch";
 import { resolveImages } from "./images";
 import { loadInbox, mergeInbox, saveInbox } from "./inbox";
 import { describeError, getUsage, MODEL } from "./llm";
@@ -95,7 +95,8 @@ async function main() {
   );
   const sources = SOURCES.filter((s) => s.enabled && !disabledByHealth.has(s.id));
   log(`fetching ${sources.length} feeds (window ${SINCE_HOURS}h)`);
-  const limit = pLimit(8);
+  // Many at once across sites; one at a time within a site (see fetchFeed).
+  const limit = pLimit(16);
   const failed: { id: string; error: string }[] = [];
   const staleRecovered: string[] = [];
   const STALE_RETRY_MS = 5 * 86_400_000;
@@ -104,7 +105,7 @@ async function main() {
     await Promise.all(
       sources.map((source) =>
         limit(async () => {
-          const res = await fetchText(source.url);
+          const res = await fetchFeed(source.url);
           if (!res.ok) {
             failed.push({ id: source.id, error: res.error ?? "unknown" });
             return [];

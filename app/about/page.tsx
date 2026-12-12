@@ -63,10 +63,11 @@ export default function About() {
 
       <h2>How it is made</h2>
       <p>
-        Each morning a small program reads the public news feeds of the publishers listed at the
-        bottom of this page. An AI editor (Claude, from Anthropic) picks the stories that clear the
-        bar and writes a short headline and summary in our own words, using only the text each
-        publisher puts in its own feed. We never copy full articles and never go around a paywall.
+        Through the day a small program reads the public news feeds of the publishers listed at the
+        bottom of this page. Each morning an AI editor (Claude, from Anthropic) picks the stories
+        that clear the bar, no more than two on any one subject, and writes a short headline and
+        summary in our own words, using only the text each publisher puts in its own feed. A good
+        story that does not fit one morning may run within the next few days. We never copy full articles and never go around a paywall.
         Every card credits its source and links to the original story, which is where the real
         reporting lives.
       </p>
@@ -124,7 +125,7 @@ export default function About() {
       )}
 
       <h2>Sources</h2>
-      <p>The {sources.length} publishers whose public feeds we read each morning.</p>
+      <p>The {sources.length} publishers whose public feeds we read.</p>
       <ul className="source-grid">
         {sources.map((s) => (
           <li key={s.name}>
