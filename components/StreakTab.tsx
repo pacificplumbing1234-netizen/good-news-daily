@@ -27,7 +27,6 @@ import { ShareStreak } from "./ShareStreak";
 import { KeepSafeRow } from "./Profile";
 import { FlameIcon, FlameLine } from "./Streak";
 import { WeekCard } from "./WeekCard";
-import { YearGoal } from "./YearGoal";
 
 // Sparks that burst out of the flame when the day is celebrated. Fixed values.
 const SPARKS: { a: string; r: string; c: CategoryId; s: string; delay: string }[] = [
@@ -135,7 +134,7 @@ function FreezeInvite({ sent }: { sent: number }) {
 /**
  * The Streak tab, kept to four things (2026-12-12, "less is more"): the day
  * count with today's progress, this month's calendar, a short list (streak
- * freeze, weekly recap, yearly goal, milestones) and three totals. The first
+ * freeze, weekly recap, milestones) and three totals. The first
  * visit after earning the day plays a small celebration (the flame lights,
  * the number rolls over).
  *
@@ -359,9 +358,8 @@ export function StreakTab() {
         </div>
         {(outOfFreezes || streak.repair) && <FreezeInvite sent={streak.invites} />}
 
-        {/* The weekly recap and the yearly goal: a line each, opening what they always opened. */}
+        {/* The weekly recap: one line, opening what it always opened. */}
         <WeekCard />
-        <YearGoal />
 
         <button
           type="button"

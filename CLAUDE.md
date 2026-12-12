@@ -335,11 +335,12 @@ Blake: the app has a lot of good features and needs to be more concise. His exam
 - **Streak tab** (`components/StreakTab.tsx`), from about 1,970px tall to about 1,070:
   - Hero: flame, number, one line, today's goal as a thin bar under that line, Share. A headline appears only when the day was just earned or a streak can be brought back.
   - The month calendar is the one picture of which days were read.
-  - A short list, a line each, text only (`.s-list`, `.s-row`): Streak freeze (with its two dots), the weekly recap, the yearly goal, Milestones (folds open; "5 of 10").
+  - A short list, a line each, text only (`.s-list`, `.s-row`): Streak freeze (with its two dots), the weekly recap, Milestones (folds open; "5 of 10").
   - Three totals.
   - Gone: the page title, the separate Today card and its "Daily goal ... Change" link (Settings has the goal; `SettingsSheet.tsx` was deleted), the week's seven flames (`WeekCard` is now a row, and shows nothing until a story has been read that week), the yearly goal's icon, sentence and bar, the note at the foot.
   - **The invitation to send the app to friends shows only when no freeze is left, or when a lost streak can be brought back.** The two invite milestones were removed with it (ten milestones now), since the button is usually not there to earn them.
 - **Styles**: 43 rules that nothing used any more were removed from `app/globals.css`.
 - **Checked** at phone size on the dev site: welcome tile, story card and sheet, Saved, Settings, Streak (with a freeze, and with none), Milestones folding open, the end screen's content. No console errors.
 - **Not checked**: a real phone; the recap's "New" tag on a Sunday; the yearly goal row once a goal is set.
-- **Put to Blake as his call, not done**: removing whole features. Candidates, weakest first: the yearly goal (overlaps the streak and milestones), Today's number, milestones, the text size setting, "Share my streak". The weekly recap, saving, sharing a story, the streak with freezes, story types and the morning habit sheet are the ones doing the work.
+- **The yearly goal is removed** (Blake said yes the same afternoon: it overlapped the streak and the milestones). Gone: `components/YearGoal.tsx`, `lib/year-goal.ts`, its row on the Streak tab, its toasts (quarters reached, the New Year invitation), its styles, and its mention on the About page. The fifteenth and sixteenth batches describe it as it was; do not rebuild it from those notes. A reader who had set a goal keeps a `gnd:year` entry in their browser that nothing reads. `.year-row` in the stylesheet is not a leftover: the profile's "keep your streak safe" row uses it.
+- **Other whole features he was told are candidates, not removed**: Today's number, milestones, the text size setting, "Share my streak". The weekly recap, saving, sharing a story, the streak with freezes, story types and the morning habit sheet are the ones doing the work.
