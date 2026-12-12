@@ -357,3 +357,17 @@ Blake, after seeing the slim version: "I think you took out a little too much. I
 - **Still out** (do not put these back without being asked): the day's line, label and story count on the welcome tile; the AI note on each story; the stage's explaining sentence; the date on today's card counters; "minutes well spent", the second countdown line, "Back to the top" and the leftover picks card on the end screen; the helper sentences in Settings; on the Streak tab the page title, the separate Today card, the sentence about when the recap arrives, the invitation while a freeze is left, the two invite badges, the note at the foot; and the yearly goal.
 - The Streak tab is about 1,550px tall at phone size: 1,970 before any of this, 1,000 at its slimmest.
 - **Checked** at phone size on the dev site: the Streak tab top to bottom and the Saved tab. **Not checked**: a real phone, and the recap's Sunday card.
+
+## Twenty-fourth batch (2026-12-12, later): week and month in one card, the recap on its own
+
+Blake: the month view repeats the week view, so unless it adds something, tie the two together ("like a week / month or something ... your week or your month so far"). The recap is "a really cool feature", so it has to be prominent and clear. He likes what was brought back.
+
+- **One card for the days** (`components/WeekCard.tsx`, `.days-card`): a Week / Month switch (`.seg`, the same pill as the picture-style switch in the share sheet). Week is the seven flames, titled "Your week so far" with the story count. Month is the calendar grid, titled "Your December so far" with the days read. It opens on Week every time. The Streak tab builds the month grid (it knows the streak) and hands it in.
+- **The recap is its own button, right under that card, in every state**, with the sunrise-colored edge and a play button:
+  - a finished week not yet watched: "Your week in good news", the dates and story count, a "New" tag, the whole button glowing;
+  - a finished week already watched: the same, "Watch again";
+  - no finished week yet but stories read: "Your weekly recap", "A sneak peek of this week so far";
+  - nothing read yet: "Your weekly recap", "Your first one arrives on Sunday" (not a button).
+  Do not fold the recap back into another card or reduce it to a text link.
+- The separate calendar card is gone (`.cal`); the Streak tab is about 1,300px tall on Week and 1,480 on Month.
+- **Checked** at phone size on the dev site: both views, the switch, and the recap button opening the player. **Not checked**: a real phone, and the Sunday "New" state.

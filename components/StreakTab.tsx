@@ -132,9 +132,9 @@ function FreezeInvite({ sent }: { sent: number }) {
 }
 
 /**
- * The Streak tab: the day count with today's progress, the week in flames
- * (and the way in to the weekly recap), this month's calendar, the streak
- * freeze, the milestone badges and three totals. The first visit after earning
+ * The Streak tab: the day count with today's progress, the days read (a week
+ * of flames or the month's calendar, one card with a switch), the weekly
+ * recap, the streak freeze, the milestone badges and three totals. The first visit after earning
  * the day plays a small celebration (the flame lights, the number rolls over).
  *
  * It was slimmed hard on 2026-12-12 ("less is more") and some of it came back
@@ -234,6 +234,7 @@ export function StreakTab() {
   }
 
   const cal = monthCalendar(streak);
+  const monthDays = cal.weeks.flat().filter((d) => d?.done).length;
 
   // Streak freezes. With one in hand the row says what it is for and no more.
   const next = streak.nextFreezeIn;
@@ -319,36 +320,38 @@ export function StreakTab() {
       {/* A streak worth losing is the moment a profile makes sense (only when profiles are on). */}
       <KeepSafeRow streak={n} />
 
-      <WeekCard />
-
-      <section className="cal" aria-labelledby="cal-title">
-        <h2 id="cal-title">{cal.title}</h2>
-        <div className="cal-grid">
-          {WEEKDAY_LETTERS.map((l, i) => (
-            <span key={i} className="cal-letter" aria-hidden="true">
-              {l}
-            </span>
-          ))}
-          {cal.weeks.flat().map((d, i) =>
-            d ? (
-              <span
-                key={d.day}
-                className="cal-day"
-                data-done={d.done ? "" : undefined}
-                data-frozen={d.frozen ? "" : undefined}
-                data-today={d.isToday ? "" : undefined}
-                data-future={d.isFuture ? "" : undefined}
-                data-celebrate={celebrate && d.isToday ? "" : undefined}
-                aria-label={`${cal.title.split(" ")[0]} ${d.n}${d.done ? ", read" : ""}${d.frozen ? ", covered by a streak freeze" : ""}${d.isToday ? ", today" : ""}`}
-              >
-                {d.n}
+      {/* The days, as a week of flames or the month's calendar, then the recap. */}
+      <WeekCard
+        monthName={cal.title.split(" ")[0]}
+        monthDays={monthDays}
+        month={
+          <div className="cal-grid" role="group" aria-label={cal.title}>
+            {WEEKDAY_LETTERS.map((l, i) => (
+              <span key={i} className="cal-letter" aria-hidden="true">
+                {l}
               </span>
-            ) : (
-              <span key={`blank-${i}`} className="cal-blank" aria-hidden="true" />
-            ),
-          )}
-        </div>
-      </section>
+            ))}
+            {cal.weeks.flat().map((d, i) =>
+              d ? (
+                <span
+                  key={d.day}
+                  className="cal-day"
+                  data-done={d.done ? "" : undefined}
+                  data-frozen={d.frozen ? "" : undefined}
+                  data-today={d.isToday ? "" : undefined}
+                  data-future={d.isFuture ? "" : undefined}
+                  data-celebrate={celebrate && d.isToday ? "" : undefined}
+                  aria-label={`${cal.title.split(" ")[0]} ${d.n}${d.done ? ", read" : ""}${d.frozen ? ", covered by a streak freeze" : ""}${d.isToday ? ", today" : ""}`}
+                >
+                  {d.n}
+                </span>
+              ) : (
+                <span key={`blank-${i}`} className="cal-blank" aria-hidden="true" />
+              ),
+            )}
+          </div>
+        }
+      />
 
       <div className="s-list">
         <div
