@@ -81,7 +81,7 @@ Blake's call after the research round (research/similar-apps.md, not pushed): pr
 - **End screen**: a hand-written affirmation that rotates by edition date (`lib/affirmations.ts`, 60 lines) replaces the pipeline's closing line. The pipeline still writes its `affirmation` field (`pipeline/affirm.ts`); that model call can be removed later. "New stories tomorrow morning." No streak here.
 - **Share as a picture** (`components/ShareStory.tsx`, `lib/story-image.ts`): Share opens a sheet with the story drawn as a 1080x1920 picture on a canvas in the browser (no server cost). Type only, no publisher photo, source always printed. "Share picture" sends the file through the phone's share sheet; browsers that cannot share files get "Save picture". "Share link" stays.
 - **AI note**: small print in the story sheet says the headline and summary were written by AI from the source's feed. Save and Share sit in their own labelled row under "Read the full story".
-- **Missed morning run**: GitHub never started the 2026-12-11 scheduled run. `daily.yml` has two backup times (12:47 and 14:17 UTC) that skip if today's edition already exists. Manual runs always build.
+- **Missed morning run**: GitHub never started the 2026-12-11 scheduled run. Two backup times were added that day; they were not enough (see the nineteenth batch). Manual runs always build.
 
 ## Fifth batch (2026-12-11, later): the filter is tuned to Blake's own picks
 
@@ -257,3 +257,17 @@ Blake asked for the color scheme, fonts and icons to be made consistent across t
 - **Also fixed in passing**: the end screen's three numbers now share a line when a label wraps; text selection and the typing cursor take the palette's gold.
 - **Checked**: a contrast scan of every text element on the feed, end screen, Saved, Settings, Streak and the habit sheet (only the calendar's future days are below 4.5:1, on purpose); the sign-up sheet's button still ends above the keyboard line on a 375 by 667 phone (361px). Share pictures and link previews are drawn on a canvas and keep their own copies of the palette (`lib/story-image.ts`, `app/opengraph-image.tsx`): change them together with the tokens.
 - **Left as they are, on purpose**: the gradient on the streak number, the recap's one sunrise gradient on the "New" week card, and the flame in the tab bar being the only colored icon there.
+
+## Nineteenth batch (2026-12-12): the morning run did not start again
+
+Blake, Saturday morning: the stories had not updated, and every day should update by itself.
+
+- **Cause**: GitHub's scheduler, not our code. In the repo's first three mornings it was due to start five runs and started one: the 2026-12-11 11:17 UTC run began at 04:16 UTC the next day, 17 hours late (it found that day's edition already out and stopped). On 2026-12-12 neither the 11:17 nor the 12:47 run had started by 14:00 UTC. GitHub's status page showed no incident on either day; its documentation says scheduled runs can be delayed or dropped. The workflow was active and correct throughout.
+- **Fix in `daily.yml`**:
+  - The schedule is every half hour, all day (`17,47 * * * *`), instead of three set times. A try is about ten seconds and does nothing unless it is past 3am Pacific and today's edition is missing; the first try GitHub actually starts after 3am builds it. Free on a public repo.
+  - Checkout takes the branch as it is when the job starts (`ref: github.ref`), so a try that queued behind another sees the edition that one published and does not build the day twice.
+  - The publish step replays the edition on top of the branch if it moved during the three-minute build (three tries), so a code push made in those minutes no longer costs the day's edition.
+- **The 2026-12-12 edition** was built by a manual run at 14:00 UTC (6am Pacific).
+- **Still a single point of failure**: every try depends on GitHub's scheduler. An independent second trigger would be a Vercel Cron job (reliable, once a day on the free plan) calling a small route that starts the workflow through GitHub's API with a `backup` input that uses the same guard. That needs a GitHub token (fine-grained, Actions read and write, this repo only) stored as a Vercel environment variable, which is Blake's to create and enter. Offered to him 2026-12-12.
+- **Do not push to main while a daily run is in progress** if you can avoid it; the publish step now survives it, but a rebuild of the site mid-run is wasted.
+- **How to check a morning**: `gh run list --workflow=daily.yml --event schedule --limit 20` shows which tries GitHub started and when; the one that took minutes rather than seconds built the edition.
