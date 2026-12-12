@@ -12,7 +12,11 @@ const CardSchema = z.object({
   insufficient: z.boolean(),
   headline: z.string(),
   summary: z.string(),
+  /** further sentences after the summary, one per item; often fewer than four, sometimes none */
+  more: z.array(z.string()),
   whyItMatters: z.string().nullable(),
+  /** search words, never shown */
+  keywords: z.array(z.string()),
   stage: z.enum(STAGES),
   location: z.object({
     label: z.string().nullable(),
@@ -31,7 +35,9 @@ export interface Enriched {
   category: CategoryId;
   headline: string;
   summary: string;
+  more?: string;
   whyItMatters?: string;
+  keywords?: string[];
   stage?: Stage;
   location: { label: string | null; countryCode?: string; isGlobal: boolean };
   imageQuery: string;
@@ -63,11 +69,12 @@ function sentenceCount(s: string): number {
 export function validateCard(card: {
   headline: string;
   summary: string;
+  more?: string;
   whyItMatters?: string;
   stage?: Stage;
 }): string[] {
   const issues: string[] = [];
-  const all = `${card.headline} ${card.summary} ${card.whyItMatters ?? ""}`;
+  const all = `${card.headline} ${card.summary} ${card.more ?? ""} ${card.whyItMatters ?? ""}`;
   if (words(card.headline) > 12) issues.push(`headline is ${words(card.headline)} words (max 12)`);
   if (words(card.headline) < 3) issues.push("headline is too short");
   if (/[!?]/.test(card.headline)) issues.push("headline has ! or ?");
@@ -81,6 +88,85 @@ export function validateCard(card: {
     issues.push('uses "cure" for something not approved');
   }
   return issues;
+}
+
+/** The longer summary: at most this many sentences after the two on the card. */
+export const MORE_MAX_SENTENCES = 4;
+const MORE_MAX_WORDS = 90;
+const MORE_SENTENCE_MAX_WORDS = 34;
+/**
+ * Our whole summary never runs past this share of the text it was written
+ * from. A publisher's 50-word teaser cannot honestly be turned into six
+ * sentences, so a short text gets a short summary.
+ */
+const MORE_SHARE = 0.75;
+
+/**
+ * The sentences shown after the card's two, when a reader opens it. The writer
+ * is asked for up to four; this keeps only what holds up, in order, and stops
+ * at the first sentence that does not: too long, a figure that is not in the
+ * source text (so none can be invented), "cure" for something not approved, or
+ * more words than the source text can honestly support. A sentence that only
+ * says again what the card already says is skipped. Nothing left means the
+ * card simply has its two sentences, as every card did before 2026-12-13.
+ */
+export function checkedMore(
+  sentences: string[],
+  card: { headline: string; summary: string; stage?: Stage },
+  sourceText: string,
+): string | undefined {
+  const haystack = `${sourceText} ${card.headline} ${card.summary}`.replace(/,/g, "");
+  const budget = Math.min(MORE_MAX_WORDS, Math.floor(words(sourceText) * MORE_SHARE) - words(card.summary));
+  const said = new Set([...titleTokens(card.headline), ...titleTokens(card.summary)]);
+  const kept: string[] = [];
+  let used = 0;
+  for (const raw of sentences.slice(0, MORE_MAX_SENTENCES)) {
+    let s = cleanCopy(raw).replace(/\s+/g, " ").trim();
+    if (!s) continue;
+    if (!/[.!?]["”')\]]?$/.test(s)) s += ".";
+    const n = words(s);
+    if (n < 4 || n > MORE_SENTENCE_MAX_WORDS || sentenceCount(s) > 2) break;
+    if (/\bcure[sd]?\b/i.test(s) && card.stage !== "approved") break;
+    const figures = s.replace(/,/g, "").match(/\d+(?:\.\d+)?/g) ?? [];
+    if (!figures.every((f) => haystack.includes(f))) break;
+    if (used + n > budget) break;
+    const tokens = titleTokens(s);
+    const repeated = [...tokens].filter((w) => said.has(w)).length;
+    if (tokens.size < 3 || repeated / tokens.size >= 0.8) continue;
+    for (const w of tokens) said.add(w);
+    kept.push(s);
+    used += n;
+  }
+  return kept.length > 0 ? kept.join(" ") : undefined;
+}
+
+/** Words nobody would search for, or that fit every story here. */
+const KEYWORD_NOISE = new Set([
+  "good news", "news", "story", "stories", "study", "studies", "research", "researchers", "scientists",
+  "science", "new", "report", "update", "world", "people", "progress", "positive news", "breakthrough",
+]);
+
+/**
+ * Search words for a story (lib/search.ts reads them; nothing shows them).
+ * Lowercase, no punctuation, at most three words each, no repeats, at most ten.
+ */
+export function cleanKeywords(list: string[], extra: string[] = []): string[] {
+  const out: string[] = [];
+  const seen = new Set<string>();
+  for (const raw of [...list, ...extra]) {
+    const k = raw
+      .toLowerCase()
+      .normalize("NFKC")
+      .replace(/[^\p{L}\p{N}' -]+/gu, " ")
+      .replace(/\s+/g, " ")
+      .trim();
+    if (k.length < 2 || k.length > 32 || k.split(" ").length > 3) continue;
+    if (KEYWORD_NOISE.has(k) || seen.has(k)) continue;
+    seen.add(k);
+    out.push(k);
+    if (out.length >= 10) break;
+  }
+  return out;
 }
 
 const WORN_OPENERS = /^(this\s+)?(shows?|signals?|means|offers?|helps?|highlights?|proves?|demonstrates?)\b/i;
@@ -130,12 +216,16 @@ function toEnriched(card: Card, triaged: Triaged): Enriched {
   const headline = cleanCopy(card.headline).replace(/[.]$/, "");
   const summary = cleanCopy(card.summary);
   const why = card.whyItMatters ? cleanCopy(card.whyItMatters) : "";
+  const sourceText = `${triaged.item.title} ${triaged.item.detail ?? triaged.item.description}`;
+  const keywords = cleanKeywords(card.keywords);
   return {
     triaged,
     category: triaged.category,
     headline,
     summary,
+    more: checkedMore(card.more, { headline, summary, stage: card.stage }, sourceText),
     whyItMatters: why && !isWeakWhy(why, headline, summary) ? why : undefined,
+    keywords: keywords.length > 0 ? keywords : undefined,
     stage: card.stage,
     location: {
       label,
@@ -146,7 +236,7 @@ function toEnriched(card: Card, triaged: Triaged): Enriched {
     keyNumber: checkedKeyNumber(
       card.keyNumber,
       card.keyNumberLabel,
-      `${triaged.item.title} ${triaged.item.detail ?? triaged.item.description} ${headline} ${summary}`,
+      `${sourceText} ${headline} ${summary}`,
     ),
   };
 }

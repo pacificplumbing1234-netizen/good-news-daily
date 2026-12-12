@@ -6,6 +6,8 @@
  * npm run pipeline -- --collect         gather new feed items into .inbox/ and stop (no model call)
  * npm run pipeline -- --append          add stories to today's edition (a top-up); what is there stays as it is
  * npm run pipeline -- --append --reread also judge again what was turned away today (after the rules changed)
+ * npm run pipeline -- --extend          give today's published stories the longer summary and search words they lack
+ * npm run pipeline -- --extend=all      the same for every edition (see pipeline/extend.ts)
  */
 import fs from "node:fs";
 import os from "node:os";
@@ -14,6 +16,7 @@ import pLimit from "p-limit";
 import { affirm } from "./affirm";
 import { dedupe, dropRepeatHeadlines } from "./dedupe";
 import { enrich } from "./enrich";
+import { extendEditions } from "./extend";
 import { fetchFeed, fetchText } from "./fetch";
 import { resolveImages } from "./images";
 import { loadInbox, mergeInbox, saveInbox } from "./inbox";
@@ -56,6 +59,8 @@ const DRY = args.includes("--dry");
 const COLLECT = args.includes("--collect");
 const APPEND = args.includes("--append");
 const REREAD = args.includes("--reread");
+const extendArg = args.find((a) => a === "--extend" || a.startsWith("--extend="));
+const EXTEND = extendArg ? (extendArg.split("=")[1] ?? "today") : null;
 const UNTIL = args.find((a) => a.startsWith("--until="))?.split("=")[1];
 const sinceArg = args.find((a) => a.startsWith("--since="))?.split("=")[1];
 // 48 hours by default: seen.json already stops repeats, and the extra half day
@@ -190,6 +195,14 @@ async function main() {
     const keep = prefilter(raw, { sinceHours: SINCE_HOURS, now, seen: seenOnDisk, hidden });
     saveInbox(keep.kept);
     log(`collected: ${keep.kept.length} items waiting for the next edition (${fetched.length} listed by ${sources.length} feeds, ${merged.added} carried from earlier looks)`);
+    return;
+  }
+
+  if (EXTEND) {
+    // Stories already out gain what they lack; nothing else about them changes.
+    await extendEditions(raw, { which: EXTEND === "today" ? date : EXTEND, dry: DRY, log });
+    const usage = getUsage();
+    log(`extend done: ${usage.inputTokens} in / ${usage.outputTokens} out tokens, about ${usage.estimatedCostUsd.toFixed(4)}`);
     return;
   }
 
@@ -367,6 +380,16 @@ async function main() {
   log(`enriched ${enr.counts.enriched} (dropped ${enr.counts.insufficient} thin, ${enr.counts.invalid} rule breaks)`);
   for (const title of enr.counts.thinTitles) log(`too thin to write up: ${title}`);
   // The figure each "big number" share picture leads with (checked against the source text).
+  // How long the summaries came out: the two sentences on the card, plus up to four.
+  const lengths = [0, 0, 0, 0, 0];
+  for (const s of enr.stories) lengths[Math.min(4, (s.more?.match(/[.!?](\s|$)/g) ?? []).length)]++;
+  report.summaryLengths = lengths;
+  log(`longer summaries: ${lengths.map((n, i) => `${n} cards with ${i + 2} sentences`).join(", ")}`);
+  if (DRY) {
+    for (const s of enr.stories.slice(0, 12)) {
+      log(`card: ${s.headline}\n    ${s.summary}\n    + ${s.more ?? "(nothing more: the source text was short)"}\n    keywords: ${(s.keywords ?? []).join(", ")}`);
+    }
+  }
   const numbered = enr.stories.filter((s) => s.keyNumber);
   log(`key numbers on ${numbered.length} of ${enr.stories.length} cards`);
   for (const s of numbered) log(`key number: ${s.keyNumber!.value} | ${s.keyNumber!.label} | ${s.headline}`);
@@ -472,6 +495,7 @@ async function main() {
       finalists,
       img.images,
       already.map((s) => s.slug),
+      topicOf,
     ),
   );
   const stories = [...already, ...added];

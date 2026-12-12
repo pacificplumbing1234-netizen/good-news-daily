@@ -1,6 +1,6 @@
 import path from "node:path";
 import { CATEGORY_IDS, type CategoryId, type Edition, type Story, type StoryImage } from "../lib/types";
-import type { Enriched } from "./enrich";
+import { cleanKeywords, type Enriched } from "./enrich";
 import {
   DATA_DIR,
   EDITIONS_DIR,
@@ -30,6 +30,8 @@ export function toStories(
   images: Map<string, StoryImage>,
   /** slugs already used by stories in the edition, when adding to one */
   taken: Iterable<string> = [],
+  /** the day's subject of each story ("space and astronomy"), added to its search words */
+  topicOf: Map<string, string> = new Map(),
 ): Story[] {
   const usedSlugs = new Set<string>(taken);
   return enriched.map((e) => {
@@ -37,13 +39,17 @@ export function toStories(
     let slug = slugify(e.headline) || item.id;
     if (usedSlugs.has(slug)) slug = `${slug.slice(0, 53)}-${item.id.slice(0, 6)}`;
     usedSlugs.add(slug);
+    const topic = topicOf.get(item.id);
+    const keywords = cleanKeywords(e.keywords ?? [], topic ? [topic] : []);
     return {
       id: item.id,
       slug,
       category: e.category,
       headline: e.headline,
       summary: e.summary,
+      ...(e.more ? { more: e.more } : {}),
       ...(e.whyItMatters ? { whyItMatters: e.whyItMatters } : {}),
+      ...(keywords.length > 0 ? { keywords } : {}),
       ...(e.stage ? { stage: e.stage } : {}),
       ...(e.keyNumber ? { keyNumber: e.keyNumber } : {}),
       location: e.location,

@@ -53,8 +53,20 @@ export interface Story {
   category: CategoryId;
   /** max 12 words, our words */
   headline: string;
-  /** 2 sentences, max 45 words, our words */
+  /** 2 sentences, max 45 words, our words. The preview on the card. */
   summary: string;
+  /**
+   * The rest of the summary: 1 to 4 more sentences that carry on from `summary`,
+   * shown when the card is opened. Written only when the publisher's feed text
+   * had the facts for them, so many stories have fewer than four and some have
+   * none. Editions from before 2026-12-13 have none unless they were extended.
+   */
+  more?: string;
+  /**
+   * Words a reader might type to find this story again (lowercase): the subject,
+   * the thing, the place, who did it. Never shown; the search page reads them.
+   */
+  keywords?: string[];
   /** max 15 words */
   whyItMatters?: string;
   /**

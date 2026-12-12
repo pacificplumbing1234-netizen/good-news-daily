@@ -1,5 +1,5 @@
 name: Daily edition
-run-name: ${{ inputs.topup && 'Daily edition (top-up)' || inputs.tick && 'Daily edition (timer)' || 'Daily edition' }}
+run-name: ${{ inputs.extend && 'Daily edition (extend)' || inputs.topup && 'Daily edition (top-up)' || inputs.tick && 'Daily edition (timer)' || 'Daily edition' }}
 
 # What starts this each morning: timer.yml, a clock of our own that rings every
 # half hour and starts this run (with "tick") once it is past 3am Pacific and
@@ -36,6 +36,10 @@ on:
         description: "With topup: also judge again what was turned away today. Use once after the picking rules change."
         type: boolean
         default: false
+      extend:
+        description: "Add the longer summary and search words to stories already out: today, all, or a date. Builds nothing new."
+        required: false
+        default: ""
 
 permissions: {}
 
@@ -118,7 +122,7 @@ jobs:
       - name: Check feeds
         if: steps.guard.outputs.skip != 'true'
         env:
-          BY_HAND: ${{ github.event_name == 'workflow_dispatch' && !inputs.tick && !inputs.topup }}
+          BY_HAND: ${{ github.event_name == 'workflow_dispatch' && !inputs.tick && !inputs.topup && !inputs.extend }}
         run: |
           if [ "$BY_HAND" = "true" ] || [ "$(date -u +%u)" = "1" ]; then
             npm run feeds:check
@@ -137,8 +141,10 @@ jobs:
 
       - name: Build today's edition
         if: steps.guard.outputs.skip != 'true'
-        run: npm run pipeline -- --since="$SINCE" $DRY $APPEND $REREAD
+        run: npm run pipeline -- --since="$SINCE" $DRY $APPEND $REREAD $EXTEND
         env:
+          # Stories already out gain a longer summary and search words (pipeline/extend.ts).
+          EXTEND: ${{ inputs.extend && format('--extend={0}', inputs.extend) || '' }}
           SINCE: ${{ inputs.since || '48h' }}
           # A top-up adds to today's edition and leaves what is in it alone.
           APPEND: ${{ inputs.topup && '--append' || '' }}
@@ -151,7 +157,7 @@ jobs:
       - name: Commit edition
         if: steps.guard.outputs.skip != 'true' && (github.event_name != 'workflow_dispatch' || inputs.publish)
         env:
-          NOTE: ${{ inputs.topup && ' (top-up)' || '' }}
+          NOTE: ${{ inputs.extend && ' (longer summaries and search words)' || inputs.topup && ' (top-up)' || '' }}
         run: |
           git config user.name "good-news-bot"
           git config user.email "github-actions[bot]@users.noreply.github.com"
@@ -177,7 +183,7 @@ jobs:
       # A published run has judged everything gathered so far and emptied the
       # inbox. Save that, so the next look starts from nothing.
       - name: Save the emptied inbox
-        if: steps.guard.outputs.skip != 'true' && (github.event_name != 'workflow_dispatch' || inputs.publish)
+        if: steps.guard.outputs.skip != 'true' && !inputs.extend && (github.event_name != 'workflow_dispatch' || inputs.publish)
         uses: actions/cache/save@v6
         with:
           path: .inbox
