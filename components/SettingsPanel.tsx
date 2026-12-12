@@ -184,7 +184,7 @@ export function SettingsPanel({
           <ChevronRight aria-hidden="true" />
         </button>
         <Link href="/editions" onClick={onNavigate}>
-          <span>Earlier editions</span>
+          <span>Search past stories</span>
           <ChevronRight aria-hidden="true" />
         </Link>
         <Link href="/about" onClick={onNavigate}>

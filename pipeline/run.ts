@@ -385,6 +385,7 @@ async function main() {
   for (const s of enr.stories) lengths[Math.min(4, (s.more?.match(/[.!?](\s|$)/g) ?? []).length)]++;
   report.summaryLengths = lengths;
   log(`longer summaries: ${lengths.map((n, i) => `${n} cards with ${i + 2} sentences`).join(", ")}`);
+  log(`the writer offered more for ${enr.counts.moreOffered} cards; ${enr.counts.moreKept} kept some of it (the rest had too little source text behind it)`);
   if (DRY) {
     for (const s of enr.stories.slice(0, 12)) {
       log(`card: ${s.headline}\n    ${s.summary}\n    + ${s.more ?? "(nothing more: the source text was short)"}\n    keywords: ${(s.keywords ?? []).join(", ")}`);

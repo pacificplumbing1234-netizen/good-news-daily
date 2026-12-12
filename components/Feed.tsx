@@ -171,6 +171,10 @@ export function Feed({
     [archive],
   );
 
+  // A story card opens in place: its whole summary comes up under a strip of
+  // its photo. One at a time, and it closes when the reader moves on.
+  const [openId, setOpenId] = useState<string | null>(null);
+  // The sheet is still how "Today's number" shows its story.
   const [drawerOpen, setDrawerOpen] = useState(false);
   const [drawerStory, setDrawerStory] = useState<Story | null>(null);
   const [setupOpen, setSetupOpen] = useState(false);
@@ -270,6 +274,7 @@ export function Feed({
           }
 
           setActiveIndex(index);
+          setOpenId((id) => (id !== null && id !== el.dataset.story ? null : id));
           setLiveUpTo((upTo) => Math.max(upTo, index + 3));
           if (index > 0) dismissResume(); // the resume offer steps aside once the reader moves on
           if (el.dataset.game !== undefined) {
@@ -476,7 +481,10 @@ export function Feed({
       if (t && (t.tagName === "INPUT" || t.tagName === "TEXTAREA" || t.isContentEditable)) return;
       const onControl = t?.tagName === "BUTTON" || t?.tagName === "A";
 
-      if (e.key === "ArrowDown" || e.key === "PageDown") step(1);
+      if (e.key === "Escape") {
+        if (openId === null) return;
+        setOpenId(null);
+      } else if (e.key === "ArrowDown" || e.key === "PageDown") step(1);
       else if (e.key === "ArrowUp" || e.key === "PageUp") step(-1);
       // Space still presses a focused button; anywhere else it pages like a browser.
       else if (e.key === " " && !onControl) step(e.shiftKey ? -1 : 1);
@@ -487,7 +495,7 @@ export function Feed({
     };
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
-  }, [active, drawerOpen, setupOpen, listOpen, dayOpen, goTo, step, lastSlot]);
+  }, [active, drawerOpen, setupOpen, listOpen, dayOpen, openId, goTo, step, lastSlot]);
 
   // Tapping the Stories tab while already on it goes back to the first card.
   useEffect(() => {
@@ -533,21 +541,25 @@ export function Feed({
     };
   }, [goTo, currentIndex]);
 
+  /** A card was tapped: open it, or close it if it is the open one. */
+  const toggleStory = useCallback((story: Story) => {
+    setOpenId((id) => (id === story.id ? null : story.id));
+  }, []);
+  /** "Today's number" shows its story in the sheet, without leaving the game. */
   const openStory = useCallback((story: Story) => {
     setDrawerStory(story);
     setDrawerOpen(true);
   }, []);
 
   // Shared links: the recipient came for this one story, so show its summary
-  // without making them discover the tap. The card appears first, then the sheet.
+  // without making them discover the tap. The card appears first, then opens.
   useEffect(() => {
     if (!lead) return;
     const t = window.setTimeout(() => {
-      setDrawerStory(lead);
-      setDrawerOpen(true);
+      if (currentIndex() === 0) setOpenId(lead.id);
     }, 650);
     return () => window.clearTimeout(t);
-  }, [lead]);
+  }, [lead, currentIndex]);
 
   // A line under the first card, only when something is out of the ordinary.
   // A normal day has none (Blake asked to drop "32 good things today, then it ends").
@@ -715,7 +727,8 @@ export function Feed({
               eager={i <= activeIndex + 2}
               live={i <= liveUpTo}
               hint={i === 0 ? firstHint : undefined}
-              onOpen={openStory}
+              open={openId === slot.story.id}
+              onOpen={toggleStory}
               onList={openList}
             />
           ) : (

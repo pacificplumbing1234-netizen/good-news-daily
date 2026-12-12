@@ -18,6 +18,13 @@ export function formatPublished(iso: string): string {
   return `${MONTHS[t.getUTCMonth()]} ${t.getUTCDate()}, ${t.getUTCFullYear()}`;
 }
 
+/** ISO timestamp -> "Dec 9" (UTC calendar day), for the opened card's small print */
+export function formatPublishedShort(iso: string): string {
+  const t = new Date(iso);
+  if (Number.isNaN(t.getTime())) return "";
+  return `${MONTHS[t.getUTCMonth()]} ${t.getUTCDate()}`;
+}
+
 /**
  * The opening sentence of a two-sentence summary, for the card face.
  * A sentence ends at . ! or ? followed by a space and a capital (or the end),

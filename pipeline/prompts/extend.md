@@ -8,7 +8,10 @@ more: up to 4 further sentences that carry on from the summary, one sentence per
   should leave that reader properly informed before deciding to visit the source.
   When the text has the facts, write 3 or 4: how it was done, the figures, who did it
   and where, what it changes, what happens next. Order them so they read as one short
-  piece after the summary, and never start two sentences the same way.
+  piece after the summary, the most interesting fact first, and never start two
+  sentences the same way. Where a study was published or presented goes last, if at all.
+  Write as a reporter would: never mention "the source", "the text", "the article" or
+  "the feed".
   Every sentence must add a fact from the text that the headline and summary have not
   given. Never pad, never repeat, never explain in general terms, never add background
   from your own knowledge, never add a number that is not in the text. A short text has

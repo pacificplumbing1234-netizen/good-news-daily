@@ -26,7 +26,7 @@ import { DATA_DIR, EDITIONS_DIR, readJson, writeJson } from "./store";
  * That is most of a same-day edition and very little of an older one.
  */
 
-const BATCH = 10;
+const BATCH = 6;
 
 const ExtendSchema = z.object({
   stories: z.array(z.object({ id: z.string(), more: z.array(z.string()), keywords: z.array(z.string()) })),

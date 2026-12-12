@@ -10,8 +10,10 @@ import { SaveButton } from "./SaveButton";
 import { ShareStory } from "./ShareStory";
 
 /**
- * Bottom sheet with the two-sentence summary and the link out. One instance
- * serves the whole feed; `story` stays set while the sheet animates closed.
+ * Bottom sheet with a story's whole summary and the link out, for the places
+ * that have no card to open: the Saved tab, search, and "Today's number". (In
+ * the feed a card opens in place instead: see OpenPanel in StoryCard.tsx.)
+ * `story` stays set while the sheet animates closed.
  */
 export function StoryDrawer({
   story,
@@ -52,6 +54,7 @@ export function StoryDrawer({
 
                 <Drawer.Title className="drawer-title mt-3.5">{story.headline}</Drawer.Title>
                 <Drawer.Description className="drawer-summary">{story.summary}</Drawer.Description>
+                {story.more && <p className="drawer-summary">{story.more}</p>}
 
                 {story.whyItMatters && (
                   <div className="drawer-why">

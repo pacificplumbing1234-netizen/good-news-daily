@@ -295,7 +295,9 @@ html[data-filtered] .feed:not([data-ready]) {
 /* Photos fade in over the category panel instead of popping into a blank box. */
 .card-photo {
   opacity: 0;
-  transition: opacity 320ms ease;
+  transition:
+    opacity 320ms ease,
+    transform 360ms var(--ease-drawer); /* the move into the strip when the card opens */
 }
 
 .card-photo[data-loaded] {
@@ -538,15 +540,20 @@ html[data-filtered] .feed:not([data-ready]) {
   background: var(--accent);
 }
 
-/* The summary's first sentence: the facts, on the card, without a tap. */
+/* The opening of the summary: the facts, on the card, without a tap. One
+   sentence, or two when the story has more to open (data-long). */
 .card-lede {
   font-size: 0.9375rem;
   line-height: 1.42;
   color: var(--color-paper-dim);
   display: -webkit-box;
   -webkit-box-orient: vertical;
-  -webkit-line-clamp: 4;
+  -webkit-line-clamp: var(--lede-lines, 4);
   overflow: hidden;
+}
+
+.card-lede[data-long] {
+  --lede-lines: 5;
 }
 
 /* Credit on the left, the card's buttons on the right. */
@@ -570,11 +577,15 @@ html[data-filtered] .feed:not([data-ready]) {
   gap: 0.25rem;
 }
 
-.card-credit > span {
+/* A long source name takes a second line rather than being cut short: the
+   credit is the one thing on the card that must always be readable. */
+.card-credit > span:not(.pin) {
   max-width: 100%;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
   overflow: hidden;
-  text-overflow: ellipsis;
-  white-space: nowrap;
+  line-height: 1.25;
 }
 
 .pin {
@@ -659,9 +670,9 @@ html[data-filtered] .feed:not([data-ready]) {
 .more-btn {
   display: inline-flex;
   align-items: center;
-  gap: 0.2rem;
   height: 2.75rem;
-  padding: 0 0.75rem 0 1rem;
+  padding: 0 0.95rem;
+  white-space: nowrap;
   border-radius: 999px;
   font-size: 0.875rem;
   font-weight: 600;
@@ -674,9 +685,214 @@ html[data-filtered] .feed:not([data-ready]) {
   transform: scale(0.96);
 }
 
-.more-btn svg {
-  width: 1rem;
-  height: 1rem;
+/* --------------------------------------------------------- the opened card */
+
+/* A tap opens a card where it stands: the photo stays as a strip along the top
+   and this panel comes up over the rest with the whole summary and the way to
+   the source. Only transforms and opacity move, so it holds up on a slow phone.
+   The reader can still swipe on; the card closes behind them (Feed.tsx). */
+.card-open {
+  /* the least of the photo that stays in view above the panel; a short story
+     leaves more, because the panel is only as tall as its words */
+  --strip: calc(env(safe-area-inset-top, 0px) * 0.5 + clamp(8rem, 26%, 11.875rem));
+  position: absolute;
+  z-index: 4;
+  inset: auto 0 0 0;
+  max-height: calc(100% - var(--strip));
+  display: flex;
+  flex-direction: column;
+  border-radius: var(--r-sheet) var(--r-sheet) 0 0;
+  border-top: 1px solid var(--color-line); /* light catching the edge, as on the sheets */
+  background: var(--color-ink-2);
+  box-shadow: 0 -1rem 2.5rem rgb(0 0 0 / 0.4);
+  transform: translateY(100%);
+  visibility: hidden;
+  /* leaving is quicker than arriving */
+  transition:
+    transform 240ms var(--ease-drawer),
+    visibility 0s linear 240ms;
+}
+
+/* The first card's strip also holds the name bar, so it is a little taller. */
+.card-lead .card-open {
+  --strip: calc(env(safe-area-inset-top, 0px) + clamp(9.5rem, 30%, 12.5rem));
+}
+
+.card[data-open] .card-open {
+  transform: none;
+  visibility: visible;
+  transition:
+    transform 360ms var(--ease-drawer),
+    visibility 0s;
+
+  @starting-style {
+    transform: translateY(100%);
+  }
+}
+
+/* The card's face steps back while the panel is up. */
+.card-body {
+  transition: opacity 220ms ease;
+}
+
+.card[data-open] .card-body {
+  opacity: 0;
+  transition-duration: 120ms;
+}
+
+/* The photo's middle moves into the strip, and a wide photo grows to fill it.
+   The three values are measured when the card opens (StoryCard.tsx). */
+.card-photo:not(.card-photo-backdrop),
+.card-fallback svg {
+  transform-origin: 50% var(--open-origin, 50%);
+}
+
+.card-fallback svg {
+  transition: transform 360ms var(--ease-drawer);
+}
+
+.card[data-open] .card-photo:not(.card-photo-backdrop),
+.card[data-open] .card-fallback svg {
+  transform: translateY(var(--open-shift, 0px)) scale(var(--open-zoom, 1));
+}
+
+/* Tap it, or pull it down, to close. */
+.open-handle {
+  position: relative;
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 100%;
+  height: 1.375rem;
+  cursor: pointer;
+  touch-action: none; /* a pull here closes the card; it does not scroll the feed */
+}
+
+/* a taller target than the bar it shows */
+.open-handle::before {
+  content: "";
+  position: absolute;
+  inset: -0.75rem 0 -0.5rem;
+}
+
+.open-handle:focus-visible {
+  outline-offset: -4px;
+}
+
+/* The words scroll if the screen is short; the buttons below never move. */
+.open-scroll {
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow-y: auto;
+  padding: 0.25rem 1.25rem 1.25rem;
+  scrollbar-width: none;
+  /* a soft edge where words run under the buttons (the padding above keeps the
+     last line clear of it once the reader reaches the end) */
+  -webkit-mask-image: linear-gradient(to bottom, #000 calc(100% - 1.25rem), transparent);
+  mask-image: linear-gradient(to bottom, #000 calc(100% - 1.25rem), transparent);
+}
+
+.open-scroll::-webkit-scrollbar {
+  display: none;
+}
+
+.open-headline {
+  font-family: var(--font-serif);
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-size: 1.5rem;
+  line-height: 1.12;
+  letter-spacing: -0.01em;
+  text-wrap: balance;
+}
+
+.open-text {
+  margin-top: 0.75rem;
+  font-size: 1rem;
+  line-height: 1.5;
+  color: var(--color-paper);
+}
+
+.open-text + .open-text {
+  margin-top: 0.625rem;
+}
+
+.open-why {
+  margin-top: 0.875rem;
+  padding: 0.625rem 0.75rem;
+  border-radius: var(--r-control);
+  background: color-mix(in oklab, var(--accent) 11%, var(--color-ink-2));
+  border: 1px solid color-mix(in oklab, var(--accent) 26%, transparent);
+  font-size: 0.9375rem;
+  line-height: 1.45;
+}
+
+.open-why strong {
+  display: block;
+  margin-bottom: 0.2rem;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+/* Source, date, stage and place on one quiet line. The source is the link. */
+.open-meta {
+  margin-top: 0.875rem;
+  font-size: 0.8125rem;
+  line-height: 1.5;
+  color: var(--color-paper-faint);
+}
+
+.open-meta > * + *::before {
+  content: "\00b7";
+  margin: 0 0.4em;
+}
+
+.open-meta a {
+  color: var(--color-paper-dim);
+  text-decoration: underline;
+  text-decoration-color: var(--color-underline);
+  text-underline-offset: 0.18em;
+}
+
+.open-actions {
+  flex: none;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 1.25rem calc(0.875rem + env(safe-area-inset-bottom, 0px));
+}
+
+.app .open-actions {
+  padding-bottom: 0.875rem; /* the tab bar is below, as for .card-body */
+}
+
+.open-actions .btn {
+  min-height: 3rem;
+}
+
+.open-icon {
+  flex: none;
+  width: 3rem;
+  height: 3rem;
+  background: var(--color-fill-strong);
+  border: 1px solid var(--color-line);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  /* nothing travels: the panel and the photo simply change places */
+  .card-open,
+  .card[data-open] .card-open {
+    transition: none;
+  }
+  .card-photo {
+    transition: opacity 320ms ease;
+  }
+  .card-fallback svg {
+    transition: none;
+  }
 }
 
 /* Same-day return: offer to jump to the first unread story. */
@@ -1004,12 +1220,21 @@ html[data-filtered] .feed:not([data-ready]) {
   border: 1px solid var(--color-line);
 }
 
-.drawer-handle {
+.drawer-handle,
+.open-handle span {
   width: 2.5rem;
   height: 0.3rem;
-  margin: 0 auto 1rem;
   border-radius: 999px;
   background: rgb(246 239 228 / 0.28);
+}
+
+.drawer-handle {
+  margin: 0 auto 1rem;
+}
+
+/* The longer summary's second paragraph sits closer than the first does to the title. */
+.drawer-summary + .drawer-summary {
+  margin-top: 0.7rem;
 }
 
 .drawer-title {
@@ -1641,6 +1866,183 @@ html[data-filtered] .feed:not([data-ready]) {
   font-size: 0.9375rem;
   line-height: 1.4;
   color: var(--color-paper-dim);
+}
+
+/* ------------------------------------------------------- search past stories */
+
+/* The magnifier beside "Saved  Settings". */
+.head-search {
+  flex: none;
+  margin-right: -0.375rem;
+  background: var(--color-fill);
+  border: 1px solid var(--color-line);
+  color: var(--color-paper-dim);
+}
+
+.head-search svg {
+  width: 1.125rem;
+  height: 1.125rem;
+}
+
+.search-box {
+  position: relative;
+  margin-top: 1.5rem;
+  display: flex;
+  align-items: center;
+}
+
+.search-box > svg {
+  position: absolute;
+  left: 1rem;
+  width: 1.125rem;
+  height: 1.125rem;
+  color: var(--color-paper-faint);
+  pointer-events: none;
+}
+
+.search-box input {
+  width: 100%;
+  height: 3.25rem;
+  padding: 0 3rem 0 2.75rem;
+  border-radius: 999px;
+  border: 1px solid var(--color-line-strong);
+  background: var(--color-fill);
+  color: var(--color-paper);
+  font-size: 1.0625rem; /* 16px or more, or iPhone zooms the page on focus */
+  outline: 0;
+  transition:
+    border-color 160ms ease,
+    background-color 160ms ease;
+}
+
+.search-box input::placeholder {
+  color: var(--color-paper-faint);
+}
+
+/* A focused field is the reader's own: gold, as everywhere else. */
+.search-box input:focus-visible {
+  border-color: var(--color-sun);
+  background: var(--color-fill-strong);
+}
+
+/* The browser's own clear button would sit beside ours. */
+.search-box input::-webkit-search-cancel-button {
+  display: none;
+}
+
+.search-clear {
+  position: absolute;
+  right: 0.25rem;
+  display: grid;
+  place-items: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  border-radius: 999px;
+  color: var(--color-paper-dim);
+  cursor: pointer;
+}
+
+.search-clear svg {
+  width: 1rem;
+  height: 1rem;
+}
+
+/* A few words to try, taken from what the stories are about. */
+.search-tries {
+  margin-top: 0.875rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.search-tries span {
+  margin-right: 0.125rem;
+  font-size: 0.8125rem;
+  color: var(--color-paper-faint);
+}
+
+.search-tries button {
+  height: 2.25rem;
+  padding: 0 0.875rem;
+  border-radius: 999px;
+  border: 1px solid var(--color-line);
+  background: var(--color-fill);
+  font-size: 0.875rem;
+  color: var(--color-paper-dim);
+  cursor: pointer;
+  transition: transform 140ms var(--ease-out);
+}
+
+.search-tries button:active {
+  transform: scale(0.96);
+}
+
+.page .search-count {
+  margin-top: 1.125rem;
+  font-size: 0.875rem;
+  line-height: 1.45;
+  color: var(--color-paper-faint);
+}
+
+.page .search-count:empty {
+  display: none;
+}
+
+.page .search-results {
+  margin-top: 0.625rem;
+  display: grid;
+  gap: 0;
+  border-top: 1px solid var(--color-line);
+}
+
+.search-results li {
+  border-bottom: 1px solid var(--color-line);
+}
+
+.search-results button {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.375rem;
+  padding: 0.875rem 0;
+  text-align: left;
+  cursor: pointer;
+  transition: opacity 160ms ease;
+}
+
+.search-results button:active,
+.search-results button[data-busy] {
+  opacity: 0.6;
+}
+
+.search-headline {
+  font-family: var(--font-serif);
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-size: 1.25rem;
+  line-height: 1.18;
+  letter-spacing: -0.01em;
+  color: var(--color-paper);
+  text-wrap: balance;
+}
+
+.search-meta {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.8125rem;
+  color: var(--color-paper-faint);
+}
+
+/* the story type's color, as a dot */
+.search-meta i {
+  flex: none;
+  width: 0.5rem;
+  height: 0.5rem;
+  border-radius: 999px;
+  background: var(--accent);
 }
 
 /* Two compact columns: a long list that should not push everything else away. */
@@ -3748,6 +4150,27 @@ html[data-text] .card-foot {
 
 html[data-text] .card-hint {
   font-size: calc(0.75rem * var(--ts));
+}
+
+html[data-text] .card-lede[data-long] {
+  --lede-lines: 4;
+  -webkit-line-clamp: var(--lede-lines);
+}
+
+html[data-text] .open-headline {
+  font-size: calc(1.5rem * var(--ts-h));
+}
+
+html[data-text] .open-text {
+  font-size: calc(1rem * var(--ts));
+}
+
+html[data-text] .open-why {
+  font-size: calc(0.9375rem * var(--ts));
+}
+
+html[data-text] .open-meta {
+  font-size: calc(0.8125rem * var(--ts));
 }
 
 html[data-text] .drawer-title {

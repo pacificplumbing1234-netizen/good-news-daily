@@ -31,7 +31,8 @@ export default function About() {
       <p>
         It is not a replacement for the news. It sits alongside it, as a reminder that a great deal
         is quietly getting better while the headlines are busy elsewhere. Missed a day?{" "}
-        <Link href="/editions">Earlier editions</Link> are kept.
+        <Link href="/editions">Earlier editions</Link> are kept, and every past story can be
+        searched.
       </p>
 
       <h2>The bar every story has to clear</h2>
@@ -58,7 +59,9 @@ export default function About() {
           and no story that starts with something sad to get to something nice.
         </li>
         <li>
-          <strong>Short.</strong> A headline of twelve words or fewer and a two-sentence summary.
+          <strong>Short.</strong> A headline of twelve words or fewer and two sentences on the
+          card. Open a story and there are up to four more, when the publisher&rsquo;s feed
+          gives us enough to write them honestly. Many stories have fewer.
         </li>
         <li>
           <strong>Finite.</strong> When you reach the end, you are caught up. There is no infinite
@@ -77,8 +80,7 @@ export default function About() {
         reporting lives.
       </p>
       <p>
-        Summaries, and the one line about the day on the welcome screen, are written by software
-        and can be wrong. If something looks off, the original
+        Summaries are written by software and can be wrong. If something looks off, the original
         story is one tap away, and we would like to hear about it.
       </p>
 
@@ -89,6 +91,7 @@ export default function About() {
         browser. We never receive them, and clearing your browser&rsquo;s data clears them too.
         A morning reminder, if you set one, lives in your own calendar; we keep no record of it.
         Your browser also keeps a copy of the day&rsquo;s edition so it opens without a connection.
+        Searching past stories happens in your browser too: what you type is never sent to us.
       </p>
       <p>
         We count page visits with a cookie-free counter (Vercel Web Analytics), so we can tell

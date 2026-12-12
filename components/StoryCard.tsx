@@ -1,12 +1,24 @@
 "use client";
 
-import { ChevronUp, Heart, Sunrise } from "lucide-react";
+import { ArrowUpRight, Heart, Sunrise } from "lucide-react";
 import { getImageProps } from "next/image";
 import Link from "next/link";
-import { memo, useCallback, useEffect, useRef, useState, type CSSProperties, type MouseEvent } from "react";
+import {
+  memo,
+  useCallback,
+  useEffect,
+  useLayoutEffect,
+  useRef,
+  useState,
+  type CSSProperties,
+  type MouseEvent,
+  type PointerEvent,
+  type RefObject,
+} from "react";
 import { toast } from "sonner";
 import { buzz } from "@/lib/buzz";
-import { firstSentence } from "@/lib/format";
+import { STAGE_LABELS } from "@/lib/categories";
+import { firstSentence, formatPublishedShort } from "@/lib/format";
 import { isSaved, toggleSaved } from "@/lib/saved";
 import { APP_NAME } from "@/lib/share";
 import type { Story } from "@/lib/types";
@@ -20,7 +32,7 @@ import { StageTag } from "./StageTag";
 
 /**
  * A second tap this soon after the first, and this close to it, is a double
- * tap: it saves the story. A lone tap opens the summary once this has passed.
+ * tap: it saves the story. A lone tap opens the card once this has passed.
  */
 const DOUBLE_TAP_MS = 240;
 const DOUBLE_TAP_PX = 48;
@@ -194,6 +206,128 @@ const Photo = memo(function Photo({
   );
 });
 
+/** A pull down on the open card's handle this far closes it. */
+const PULL_TO_CLOSE_PX = 28;
+/** Where a wide photo sits in its tall frame (object-position in globals.css). */
+const PHOTO_SITS_AT = 0.4;
+
+/**
+ * What the card shows before it is opened. A story with a longer summary shows
+ * its two opening sentences; one that only has those two shows the first, so
+ * that opening the card always gives the reader something more.
+ */
+function previewOf(story: Story): string {
+  return story.more ? story.summary : firstSentence(story.summary);
+}
+
+/**
+ * The opened card: the photo stays as a strip along the top and this panel
+ * comes up over the rest, with the whole summary and the way to the source.
+ * Built the first time a card is opened, never for cards that are only passed.
+ */
+function OpenPanel({
+  story,
+  shareDate,
+  open,
+  id,
+  panelRef,
+  onClose,
+}: {
+  story: Story;
+  shareDate: string;
+  open: boolean;
+  id: string;
+  panelRef: RefObject<HTMLDivElement | null>;
+  onClose: () => void;
+}) {
+  const pullFrom = useRef<number | null>(null);
+  const onPull = (e: PointerEvent<HTMLButtonElement>) => {
+    if (pullFrom.current !== null && e.clientY - pullFrom.current > PULL_TO_CLOSE_PX) {
+      pullFrom.current = null;
+      onClose();
+    }
+  };
+  // A publisher's own photo credit, when it is someone other than the source.
+  const photoCredit =
+    story.image.kind === "publisher" && story.image.credit
+      ? story.image.credit.replace(/^Photo:\s*/, "").trim()
+      : "";
+  const otherPhoto = photoCredit && photoCredit.toLowerCase() !== story.source.name.toLowerCase();
+  const place = story.location.isGlobal ? "Global" : story.location.label;
+  const published = formatPublishedShort(story.publishedAt);
+
+  return (
+    <div ref={panelRef} id={id} className="card-open" role="group" aria-label="The whole summary" inert={!open}>
+      <button
+        type="button"
+        className="open-handle"
+        aria-label="Close the summary"
+        onClick={onClose}
+        onPointerDown={(e) => {
+          pullFrom.current = e.clientY;
+        }}
+        onPointerMove={onPull}
+        onPointerUp={() => {
+          pullFrom.current = null;
+        }}
+        onPointerCancel={() => {
+          pullFrom.current = null;
+        }}
+      >
+        <span aria-hidden="true" />
+      </button>
+
+      <div className="open-scroll">
+        {/* The article is already named by its headline; this copy is for the eye. */}
+        <p className="open-headline" aria-hidden="true">
+          {story.headline}
+        </p>
+        <p className="open-text">{story.summary}</p>
+        {story.more && <p className="open-text">{story.more}</p>}
+        {/* A short story keeps its one line on why it matters; a long one has said it. */}
+        {!story.more && story.whyItMatters && (
+          <p className="open-why">
+            <strong>Why it matters</strong>
+            {story.whyItMatters}
+          </p>
+        )}
+        <p className="open-meta">
+          <a href={story.source.url} target="_blank" rel="noopener noreferrer">
+            {story.source.name}
+          </a>
+          {published && <span>{published}</span>}
+          {story.stage && <span>{STAGE_LABELS[story.stage]}</span>}
+          {place && <span>{place}</span>}
+          {otherPhoto && <span>Photo: {photoCredit}</span>}
+          {story.image.kind === "pexels" && story.image.credit && (
+            <span>
+              {/* Pexels asks for a link to the photographer and to Pexels. */}
+              Stock photo by{" "}
+              <a href={story.image.photographerUrl ?? story.image.creditUrl} target="_blank" rel="noopener noreferrer">
+                {story.image.credit.replace(/^Photo by\s*/, "").replace(/\s+on Pexels$/, "")}
+              </a>{" "}
+              on{" "}
+              <a href={story.image.creditUrl ?? "https://www.pexels.com"} target="_blank" rel="noopener noreferrer">
+                Pexels
+              </a>
+              , not from the story
+            </span>
+          )}
+        </p>
+      </div>
+
+      <div className="open-actions">
+        <a className="btn btn-primary" href={story.source.url} target="_blank" rel="noopener noreferrer">
+          <span>Read the full story</span>
+          <ArrowUpRight aria-hidden="true" />
+        </a>
+        <SaveButton story={story} date={shareDate} className="icon-btn open-icon" />
+        <ShareStory story={story} date={shareDate} className="icon-btn open-icon" />
+      </div>
+    </div>
+  );
+}
+
 /**
  * Memoized: the feed re-renders whenever the reader moves to another card, and
  * without this every card would re-render each time.
@@ -208,6 +342,7 @@ export const StoryCard = memo(function StoryCard({
   eager,
   live,
   hint,
+  open = false,
   onOpen,
   onList,
 }: {
@@ -231,15 +366,61 @@ export const StoryCard = memo(function StoryCard({
   live: boolean;
   /** first card only: a line of orientation under the card */
   hint?: string;
+  /** the card is opened: the whole summary shows in place, under a strip of the photo */
+  open?: boolean;
+  /** open this card, or close it if it is the open one */
   onOpen: (story: Story) => void;
   /** the "6 / 32" counter was tapped: show the list of stories */
   onList?: () => void;
 }) {
   const headingId = `story-${story.id}`;
+  const panelId = `open-${story.id}`;
   const lead = index === 0;
   const tabs = useTabs();
+  const cardRef = useRef<HTMLElement>(null);
+  const panelRef = useRef<HTMLDivElement>(null);
+  // The panel is built the first time the card is opened and then kept, so it
+  // can slide away again.
+  const [built, setBuilt] = useState(open);
+  if (open && !built) setBuilt(true);
+  const shown = open && live;
 
-  // One tap opens the summary; two quick taps save the story and a heart
+  // Opening leaves a strip of the photo above the panel. The photo is moved
+  // (never re-laid out) so that its middle sits in the strip, and a wide photo
+  // is enlarged just enough to fill it. Worked out here because it depends on
+  // the photo's real shape and the size of this screen.
+  useLayoutEffect(() => {
+    if (!shown) return;
+    const place = () => {
+      const card = cardRef.current;
+      const panel = panelRef.current;
+      const media = card?.querySelector<HTMLElement>(".card-media");
+      if (!card || !panel || !media) return;
+      const frameW = media.clientWidth;
+      const frameH = media.clientHeight;
+      const strip = panel.offsetTop;
+      if (frameW === 0 || frameH === 0 || strip === 0) return;
+      const under = card.querySelector<HTMLElement>(".masthead")?.offsetHeight ?? 0; // first card only
+      const img = media.querySelector<HTMLImageElement>(".card-photo:not(.card-photo-backdrop)");
+      let middle = frameH / 2;
+      let zoom = 1;
+      if (img && img.naturalWidth > 0 && media.dataset.fit === "contain") {
+        const shape = img.naturalWidth / img.naturalHeight;
+        const h = Math.min(frameH, frameW / shape);
+        const w = h * shape;
+        middle = PHOTO_SITS_AT * (frameH - h) + h / 2;
+        zoom = Math.max(1, frameW / w, (strip - under) / h);
+      }
+      card.style.setProperty("--open-shift", `${Math.round((under + strip) / 2 - middle)}px`);
+      card.style.setProperty("--open-zoom", zoom.toFixed(3));
+      card.style.setProperty("--open-origin", `${Math.round(middle)}px`);
+    };
+    place();
+    window.addEventListener("resize", place);
+    return () => window.removeEventListener("resize", place);
+  }, [shown]);
+
+  // One tap opens the card; two quick taps save the story and a heart
   // bursts where the finger landed (it never unsaves, as on Instagram).
   const openTimer = useRef<number | undefined>(undefined);
   const lastTap = useRef<{ at: number; x: number; y: number } | null>(null);
@@ -282,16 +463,20 @@ export const StoryCard = memo(function StoryCard({
 
   return (
     <article
+      ref={cardRef}
       className={lead ? "snap card card-lead" : "snap card"}
       data-snap={snap ?? index}
       data-story={story.id}
+      data-open={shown ? "" : undefined}
       aria-labelledby={headingId}
       style={categoryVars(story.category)}
     >
       <button
         type="button"
         className="card-hit"
-        aria-label={`Read the summary: ${story.headline}`}
+        aria-label={`${shown ? "Close the summary" : "Read the summary"}: ${story.headline}`}
+        aria-expanded={shown}
+        aria-controls={built ? panelId : undefined}
         onClick={onTap}
       />
 
@@ -335,7 +520,8 @@ export const StoryCard = memo(function StoryCard({
         </div>
       )}
 
-      <div className="card-body">
+      {/* The card's face. It steps back while the card is open. */}
+      <div className="card-body" inert={shown}>
         <h2 id={headingId} className="card-headline">
           {story.headline}
         </h2>
@@ -344,11 +530,13 @@ export const StoryCard = memo(function StoryCard({
           <>
             <div className="card-sub">
               {story.stage && <StageTag stage={story.stage} />}
-              {/* The facts first: the opening sentence of the summary. */}
-              <p className="card-lede">{firstSentence(story.summary)}</p>
+              {/* The facts first: the opening of the summary. */}
+              <p className="card-lede" data-long={story.more ? "" : undefined}>
+                {previewOf(story)}
+              </p>
             </div>
 
-            {/* Credit on the left; More, Save and Share on the right, low on the card. */}
+            {/* Credit on the left; Read more, Save and Share on the right, low on the card. */}
             <div className="card-foot">
               <div className="card-credit">
                 <span>via {story.source.name}</span>
@@ -364,8 +552,7 @@ export const StoryCard = memo(function StoryCard({
                   aria-hidden="true"
                   onClick={() => onOpen(story)}
                 >
-                  More
-                  <ChevronUp aria-hidden="true" />
+                  Read more
                 </button>
                 <SaveButton story={story} date={shareDate} className="icon-btn glass" />
                 <ShareStory story={story} date={shareDate} className="icon-btn glass" />
@@ -376,6 +563,17 @@ export const StoryCard = memo(function StoryCard({
 
         {hint && <p className="card-hint">{hint}</p>}
       </div>
+
+      {built && live && (
+        <OpenPanel
+          story={story}
+          shareDate={shareDate}
+          open={shown}
+          id={panelId}
+          panelRef={panelRef}
+          onClose={() => onOpen(story)}
+        />
+      )}
     </article>
   );
 });

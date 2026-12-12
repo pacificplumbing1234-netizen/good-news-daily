@@ -1,6 +1,7 @@
 "use client";
 
-import { ChevronRight, Heart } from "lucide-react";
+import { ChevronRight, Heart, Search } from "lucide-react";
+import Link from "next/link";
 import { getImageProps } from "next/image";
 import { useRef, useState, type KeyboardEvent } from "react";
 import { CATEGORIES } from "@/lib/categories";
@@ -198,6 +199,10 @@ export function SavedTab() {
             </button>
           ))}
         </div>
+        {/* Every past story, searchable (app/editions/page.tsx). */}
+        <Link href="/editions" className="icon-btn head-search" aria-label="Search past stories">
+          <Search aria-hidden="true" />
+        </Link>
       </header>
 
       {/* A welcome by name, or one short invitation (only when profiles are on). */}

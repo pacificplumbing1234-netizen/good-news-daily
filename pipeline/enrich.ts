@@ -5,7 +5,9 @@ import { titleTokens } from "./dedupe";
 import { callStructured, cleanCopy, describeError, isAuthError, loadPrompt } from "./llm";
 import type { Triaged } from "./triage";
 
-export const ENRICH_BATCH = 10;
+// Six at a time: with the longer summary a batch of ten sometimes ran out of
+// room for its reply (the model's thinking counts toward the same limit).
+export const ENRICH_BATCH = 6;
 
 const CardSchema = z.object({
   id: z.string(),
@@ -53,6 +55,9 @@ export interface EnrichCounts {
   problems: string[];
   /** feed titles of stories the writer judged too thin (or not good news on a closer read) */
   thinTitles: string[];
+  /** cards the writer offered further sentences for, and cards that kept at least one */
+  moreOffered: number;
+  moreKept: number;
 }
 
 const words = (s: string) => s.trim().split(/\s+/).filter(Boolean).length;
@@ -285,6 +290,8 @@ export async function enrich(
     enriched: 0,
     problems: [],
     thinTitles: [],
+    moreOffered: 0,
+    moreKept: 0,
   };
   const byId = new Map(picked.map((t) => [t.item.id, t]));
 
@@ -347,6 +354,8 @@ export async function enrich(
       if (issues.length === 0) {
         good.set(card.id, enriched);
         needsFix.delete(card.id);
+        if (card.more.some((s) => s.trim())) counts.moreOffered++;
+        if (enriched.more) counts.moreKept++;
       } else if (final) {
         counts.invalid++;
         counts.problems.push(`${card.id}: ${issues.join("; ")}`);
