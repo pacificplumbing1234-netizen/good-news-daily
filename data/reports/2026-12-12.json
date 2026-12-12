@@ -1,0 +1,284 @@
+{
+  "date": "2026-12-12",
+  "startedAt": "2026-12-12T14:00:59.275Z",
+  "dry": false,
+  "sinceHours": 48,
+  "model": "claude-haiku-5-5",
+  "fetch": {
+    "feeds": 112,
+    "failed": [
+      {
+        "id": "physorg-ecology",
+        "error": "fetch failed"
+      }
+    ],
+    "staleRecovered": [
+      "gnn"
+    ],
+    "items": 2526,
+    "perFeed": {
+      "mongabay-upbeat": 32,
+      "physorg": 30,
+      "oaklandside": 20,
+      "science-news": 20,
+      "medicalxpress": 30,
+      "optimist-daily": 10,
+      "sciencedaily-health": 40,
+      "sciencedaily-science": 40,
+      "reasons-to-be-cheerful": 10,
+      "sciencedaily-environment": 40,
+      "berkeleyside": 12,
+      "sciencedaily-society": 40,
+      "good-good-good": 40,
+      "un-news": 30,
+      "canary-media": 40,
+      "grist": 20,
+      "nasa": 10,
+      "next-city": 20,
+      "our-world-in-data": 10,
+      "human-progress": 10,
+      "progress-network": 12,
+      "better-india": 40,
+      "yale-e360": 40,
+      "yes-magazine": 40,
+      "anthropocene": 30,
+      "fda": 20,
+      "carbon-brief": 12,
+      "cancer-research-uk": 12,
+      "mit-news": 40,
+      "pv-magazine": 10,
+      "reneweconomy": 10,
+      "sf-standard": 10,
+      "vox-future-perfect": 10,
+      "harvard-gazette": 40,
+      "cleantechnica": 40,
+      "electrek": 40,
+      "sciencedaily-mind": 40,
+      "sciencedaily-medicine": 40,
+      "sciencedaily-climate": 40,
+      "psypost": 20,
+      "happy-eco-news": 20,
+      "sciencedaily-animals": 40,
+      "nice-news": 10,
+      "guardian-development": 40,
+      "smithsonian-smart-news": 40,
+      "yale-climate-connections": 10,
+      "news-medical": 10,
+      "mindful": 10,
+      "neuroscience-news": 12,
+      "sciencedaily-mental-health": 40,
+      "smart-cities-dive": 10,
+      "rewilding-europe": 10,
+      "csmonitor": 10,
+      "planetizen": 10,
+      "streetsblog-usa": 10,
+      "strong-towns": 40,
+      "guardian-wildlife": 20,
+      "mongabay-solutions": 32,
+      "oceana": 10,
+      "audubon": 25,
+      "civil-eats": 20,
+      "greater-good": 40,
+      "upworthy": 10,
+      "good-black-news": 10,
+      "chalkbeat": 40,
+      "physorg-plants-animals": 30,
+      "hechinger": 10,
+      "nature": 40,
+      "physorg-environment": 30,
+      "edsource": 15,
+      "guardian-womens-rights": 20,
+      "squirrel-news": 10,
+      "kqed": 30,
+      "energy-storage-news": 40,
+      "borgen-magazine": 10,
+      "givedirectly": 10,
+      "open-culture": 15,
+      "un-news-women": 30,
+      "un-news-sdgs": 30,
+      "how-we-made-it-in-africa": 20,
+      "un-news-development": 30,
+      "un-news-africa": 30,
+      "fuller-project": 15,
+      "care": 10,
+      "allafrica-women": 30,
+      "world-vision": 10,
+      "the-74": 25,
+      "givewell": 10,
+      "allafrica-water": 30,
+      "the-19th": 20,
+      "new-scientist": 10,
+      "ms-magazine": 10,
+      "days-for-girls": 10,
+      "lifewater": 25,
+      "women-for-women": 40,
+      "womens-enews": 10,
+      "habitat": 10,
+      "rotary": 40,
+      "womankind": 12,
+      "ips-news": 35,
+      "bridges-to-prosperity": 10,
+      "last-mile-health": 10,
+      "npr-goats-soda": 10,
+      "telegraph-global-health": 40,
+      "global-fund-for-women": 10,
+      "water-mission": 20,
+      "opportunity-intl": 20,
+      "girl-up": 10,
+      "global-voices": 15,
+      "gnn": 40,
+      "tostan": 10
+    }
+  },
+  "prefilter": {
+    "input": 2526,
+    "undated": 0,
+    "outsideWindow": 1938,
+    "seen": 347,
+    "hidden": 0,
+    "blockedCategory": 7,
+    "recurringColumn": 0,
+    "tooThin": 15,
+    "kept": 219
+  },
+  "dedupe": {
+    "input": 219,
+    "exactUrl": 18,
+    "nearDuplicate": 3,
+    "alreadyPublished": 0,
+    "kept": 198
+  },
+  "triage": {
+    "input": 198,
+    "batches": 8,
+    "failedBatches": 0,
+    "skippedItems": 0,
+    "triaged": 198,
+    "kept": 19
+  },
+  "keptByCategory": {
+    "science": 9,
+    "health": 1,
+    "animals": 1,
+    "learning": 1,
+    "wellbeing": 2,
+    "energy": 3,
+    "progress": 1,
+    "planet": 1
+  },
+  "topics": {
+    "nasa roman space telescope images": 3,
+    "electric car sales": 2
+  },
+  "select": {
+    "candidates": 19,
+    "selected": 18,
+    "toppedUp": 0,
+    "relaxedSourceCap": true,
+    "topicCapped": 1,
+    "perCategory": {
+      "energy": 3,
+      "progress": 1,
+      "health": 1,
+      "science": 8,
+      "animals": 1,
+      "wellbeing": 2,
+      "planet": 1,
+      "learning": 1
+    },
+    "perSource": {
+      "Electrek": 2,
+      "Canary Media": 1,
+      "Human Progress": 1,
+      "ScienceDaily": 4,
+      "Phys.org": 5,
+      "News-Medical": 2,
+      "Nice News": 1,
+      "Medical Xpress": 1,
+      "Smithsonian Magazine": 1
+    }
+  },
+  "enrich": {
+    "input": 18,
+    "insufficient": 1,
+    "invalid": 0,
+    "failedBatches": 0,
+    "enriched": 17,
+    "problems": [],
+    "thinTitles": [
+      "[science] Artificial synapses use light to guide a robot back on course (News-Medical)"
+    ]
+  },
+  "repeatHeadlines": [],
+  "returningStories": [
+    {
+      "headline": "Electric cars outsell pure petrol cars in the European Union",
+      "earlier": "Electric cars outsell petrol-only cars across the European Union"
+    },
+    {
+      "headline": "Nearly 4 million Syrians have returned home since transition",
+      "earlier": "Nearly 4 million Syrians return home after two years of transition"
+    },
+    {
+      "headline": "US teens keep abstaining from substance use at record-high rates",
+      "earlier": "US teens keep avoiding drugs at historically high levels, survey shows"
+    }
+  ],
+  "images": {
+    "feed": 9,
+    "ogImage": 5,
+    "pexels": 0,
+    "none": 0,
+    "robotsBlocked": 0,
+    "pexelsRequests": 0,
+    "rejected": 1
+  },
+  "affirmation": {
+    "affirmation": "About 600 young lake sturgeon have swum into Hubbard Lake, carrying the next generation with them.",
+    "source": "model"
+  },
+  "hello": {
+    "source": "none",
+    "note": "The second headline says 'About 600' sturgeon, but the sentence states exactly 600, dropping the approximation."
+  },
+  "final": {
+    "stories": 14,
+    "perCategory": {
+      "health": 1,
+      "science": 7,
+      "planet": 1,
+      "energy": 2,
+      "progress": 0,
+      "community": 0,
+      "wellbeing": 1,
+      "kindness": 0,
+      "animals": 1,
+      "learning": 1,
+      "women": 0,
+      "poverty": 0
+    },
+    "perSource": {
+      "Electrek": 2,
+      "ScienceDaily": 4,
+      "Phys.org": 5,
+      "Nice News": 1,
+      "Medical Xpress": 1,
+      "Smithsonian Magazine": 1
+    },
+    "withImage": 14
+  },
+  "usage": {
+    "calls": 20,
+    "inputTokens": 50214,
+    "outputTokens": 48126,
+    "cacheReadTokens": 22584,
+    "cacheWriteTokens": 25297,
+    "estimatedCostUsd": 0.0325
+  },
+  "warnings": [
+    "feed physorg-ecology failed: fetch failed",
+    "per-source cap was relaxed to 6 to reach the floor",
+    "only 14 stories today (published anyway)"
+  ],
+  "finishedAt": "2026-12-12T14:03:04.007Z"
+}

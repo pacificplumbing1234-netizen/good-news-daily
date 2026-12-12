@@ -1,13 +1,13 @@
 {
-  "date": "2026-12-11",
-  "generatedAt": "2026-12-11T18:22:50.661Z",
+  "date": "2026-12-12",
+  "generatedAt": "2026-12-12T14:03:04.002Z",
   "stories": [
     {
-      "id": "6508f9bb0316",
-      "slug": "chinese-fusion-reactor-sustains-plasma-for-over-three-hours",
-      "category": "science",
-      "headline": "Chinese fusion reactor sustains plasma for over three hours",
-      "summary": "Energy Singularity says its fusion reactor achieved a record-breaking plasma reaction lasting over three hours. The company says the result is a record for duration.",
+      "id": "e36f427991eb",
+      "slug": "electric-cars-outsell-gas-cars-in-china-over-12-months",
+      "category": "energy",
+      "headline": "Electric cars outsell gas cars in China over 12 months",
+      "summary": "For the first time, fully electric cars outsold gas cars, diesels, and conventional hybrids combined over a full 12 months in China. In November alone, more than half of new cars sold in the world's biggest auto market were fully electric.",
       "stage": "milestone",
       "location": {
         "label": "China",
@@ -15,42 +15,42 @@
         "isGlobal": false
       },
       "source": {
-        "name": "New Scientist",
-        "url": "https://www.newscientist.com/article/2603880-fusion-reactor-in-china-smashes-duration-power-record/"
+        "name": "Electrek",
+        "url": "https://electrek.co/2026/12/11/fully-electric-cars-just-outsold-ice-cars-in-china-over-12-months/"
       },
-      "publishedAt": "2026-12-11T15:32:05.000Z",
+      "publishedAt": "2026-12-11T22:48:30.000Z",
       "image": {
-        "url": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_323742661.jpg",
+        "url": "https://electrek.co/wp-content/uploads/sites/3/2026/11/BYD-Tang-EV-launch.jpeg?quality=82&strip=all&w=1400",
         "kind": "publisher",
-        "credit": "Photo: New Scientist",
-        "creditUrl": "https://www.newscientist.com/article/2603880-fusion-reactor-in-china-smashes-duration-power-record/",
-        "alt": "Photo from the New Scientist story",
-        "width": 1800,
-        "height": 1200
+        "credit": "Photo: Electrek",
+        "creditUrl": "https://electrek.co/2026/12/11/fully-electric-cars-just-outsold-ice-cars-in-china-over-12-months/",
+        "alt": "Photo from the Electrek story",
+        "width": 1400,
+        "height": 788
       },
       "score": 9
     },
     {
-      "id": "b95f0c82877b",
-      "slug": "intermittent-fasting-reverses-diabetes-in-mice-even-on-high",
-      "category": "health",
-      "headline": "Intermittent fasting reverses diabetes in mice, even on high-fat diet",
-      "summary": "Intermittent fasting completely reversed diabetes in mice, even while they kept eating a high-fat diet. Researchers at the University of Michigan found that longer breaks between meals let stressed pancreatic cells recover, with no extra calorie cut or weight loss.",
-      "stage": "early-research",
+      "id": "2fc80589fd40",
+      "slug": "nasa-s-roman-telescope-captures-wreckage-of-galactic-collisi",
+      "category": "science",
+      "headline": "NASA's Roman telescope captures wreckage of galactic collision",
+      "summary": "NASA's Roman Space Telescope imaged the remains of an ongoing galactic merger, showing streams of displaced stars, a torn-apart dwarf galaxy, and an active supermassive black hole. The image took just nine hours and lets astronomers reconstruct billions of years of cosmic history.",
+      "stage": "milestone",
       "location": {
         "label": null,
         "isGlobal": false
       },
       "source": {
         "name": "ScienceDaily",
-        "url": "https://www.sciencedaily.com/releases/2026/12/261209060235.htm"
+        "url": "https://www.sciencedaily.com/releases/2026/12/261212012815.htm"
       },
-      "publishedAt": "2026-12-11T12:32:24.000Z",
+      "publishedAt": "2026-12-12T13:10:49.000Z",
       "image": {
-        "url": "https://www.sciencedaily.com/images/1920/alarm-clock-intermittent-fasting.webp",
+        "url": "https://www.sciencedaily.com/images/1920/roman-fornax-a.webp",
         "kind": "publisher",
         "credit": "Photo: ScienceDaily",
-        "creditUrl": "https://www.sciencedaily.com/releases/2026/12/261209060235.htm",
+        "creditUrl": "https://www.sciencedaily.com/releases/2026/12/261212012815.htm",
         "alt": "Photo from the ScienceDaily story",
         "width": 1920,
         "height": 1080
@@ -58,148 +58,106 @@
       "score": 8
     },
     {
-      "id": "b4981ce0b015",
-      "slug": "researchers-report-possible-dark-matter-particle-at-lux-zepl",
-      "category": "science",
-      "headline": "Researchers report possible dark matter particle at LUX-ZEPLIN detector",
-      "summary": "Dark matter is one of the universe's most puzzling mysteries. In 2026, researchers at the LUX-ZEPLIN detector possibly found a particle of it, and the finding is not yet confirmed.",
-      "stage": "early-research",
-      "location": {
-        "label": null,
-        "isGlobal": false
-      },
-      "source": {
-        "name": "New Scientist",
-        "url": "https://www.newscientist.com/article/2593996-dark-matter-may-have-finally-been-detected-this-year/"
-      },
-      "publishedAt": "2026-12-11T07:00:00.000Z",
-      "image": {
-        "url": "https://www.newscientist.com/wp-content/uploads/2026/10/SEI_316577879.jpg",
-        "kind": "publisher",
-        "credit": "Photo: New Scientist",
-        "creditUrl": "https://www.newscientist.com/article/2593996-dark-matter-may-have-finally-been-detected-this-year/",
-        "alt": "Photo from the New Scientist story",
-        "width": 1350,
-        "height": 901
-      },
-      "score": 9
-    },
-    {
-      "id": "42e16196e261",
-      "slug": "south-korea-s-greenhouse-gas-emissions-fall-nearly-19-in-eig",
-      "category": "planet",
-      "headline": "South Korea's greenhouse gas emissions fall nearly 19% in eight years",
-      "summary": "Greenhouse gas emissions in South Korea fell by nearly 19 percent over eight years. The item appears in a daily roundup that also covers life expectancy gains in India and the UK.",
-      "stage": "happening-now",
-      "location": {
-        "label": "South Korea",
-        "countryCode": "KR",
-        "isGlobal": false
-      },
-      "source": {
-        "name": "Squirrel News",
-        "url": "https://squirrel-news.net/news/life-expectancy-rises-in-india-and-uk-south-koreas-emissions-drop-brazils-giant-new-jaguar-reserve/"
-      },
-      "publishedAt": "2026-12-11T13:56:27.000Z",
-      "image": {
-        "url": "https://squirrel-news.net/wp-content/uploads/2026/12/Indias-life-expectancy-at-birth-rises-to-72.5-year.jpg",
-        "kind": "publisher",
-        "credit": "Photo: Squirrel News",
-        "creditUrl": "https://squirrel-news.net/news/life-expectancy-rises-in-india-and-uk-south-koreas-emissions-drop-brazils-giant-new-jaguar-reserve/",
-        "alt": "Photo from the Squirrel News story",
-        "width": 1200,
-        "height": 800
-      },
-      "score": 8
-    },
-    {
-      "id": "2fc39fcabe38",
-      "slug": "head-stander-beetle-collects-water-from-fog-in-namib-desert",
-      "category": "science",
-      "headline": "Head-stander beetle collects water from fog in Namib desert",
-      "summary": "The toktokkie, also called the head-stander beetle, climbs sand dunes on foggy nights and stands on its forelegs. Tiny droplets collect on its back as they grow, and only two species in the region show this fog-basking behavior.",
-      "stage": "early-research",
-      "location": {
-        "label": "Coastal Namib desert",
-        "isGlobal": false
-      },
-      "source": {
-        "name": "The Guardian",
-        "url": "https://www.theguardian.com/news/2026/dec/10/meet-the-toktokkie-the-fog-basking-beetle-teaching-researchers-to-harvest-water"
-      },
-      "publishedAt": "2026-12-10T06:00:19.000Z",
-      "image": {
-        "url": "https://i.guim.co.uk/img/media/cbc0174f0c10125c307eef272d635cd6f20b07f2/1564_699_1647_1318/master/1647.jpg?width=700&quality=85&auto=format&fit=max&s=97265b8431a80dab57293c3e0361f039",
-        "kind": "publisher",
-        "credit": "Photo: The Guardian",
-        "creditUrl": "https://www.theguardian.com/news/2026/dec/10/meet-the-toktokkie-the-fog-basking-beetle-teaching-researchers-to-harvest-water",
-        "alt": "Photo from the The Guardian story",
-        "width": 700,
-        "height": 560
-      },
-      "score": 8
-    },
-    {
-      "id": "f01dea2751aa",
-      "slug": "modified-immune-cells-clear-nearly-90-of-plaques-in-alzheime",
+      "id": "a11e72a5a7c1",
+      "slug": "weight-loss-drug-mounjaro-linked-to-lower-infection-death-ri",
       "category": "health",
-      "headline": "Modified immune cells clear nearly 90% of plaques in Alzheimer's mice",
-      "summary": "Researchers dialed down the aggression of CAR-T cells, letting them cross into the brain. A single intravenous dose of engineered 4X3 CAR-T cells persisted for months and cleared nearly 90 percent of amyloid plaques in Alzheimer's mice.",
-      "whyItMatters": "The blood-brain barrier keeps out most cell therapies, which this study overcame.",
-      "stage": "early-research",
+      "headline": "Weight-loss drug Mounjaro linked to lower infection death risk",
+      "summary": "A large study linked tirzepatide, sold as Mounjaro, to lower risks of heart complications and serious infections. Patients on it had a 36% lower risk of infection-related hospital stays and a 60% lower risk of dying from infections than those on a diabetes treatment.",
+      "whyItMatters": "Points to benefits beyond weight loss, from a large patient study",
+      "stage": "happening-now",
+      "keyNumber": {
+        "value": "60%",
+        "label": "lower risk of dying from infections"
+      },
       "location": {
         "label": null,
         "isGlobal": false
       },
       "source": {
-        "name": "Neuroscience News",
-        "url": "https://neurosciencenews.com/car-t-bbb-alzhimers-plaques-32473/"
+        "name": "ScienceDaily",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261210215149.htm"
       },
-      "publishedAt": "2026-12-10T16:46:21.000Z",
+      "publishedAt": "2026-12-12T13:52:12.000Z",
       "image": {
-        "url": "https://neurosciencenews.com/files/2026/12/car-t-bbb-alzheimers-neuroscience-1155x770.jpg",
+        "url": "https://www.sciencedaily.com/images/1920/mounjaro-weight-loss-pen-stomach-injection.webp",
         "kind": "publisher",
-        "credit": "Photo: Neuroscience News",
-        "creditUrl": "https://neurosciencenews.com/car-t-bbb-alzhimers-plaques-32473/",
-        "alt": "Photo from the Neuroscience News story",
-        "width": 1155,
-        "height": 770
+        "credit": "Photo: ScienceDaily",
+        "creditUrl": "https://www.sciencedaily.com/releases/2026/12/261210215149.htm",
+        "alt": "Photo from the ScienceDaily story",
+        "width": 1920,
+        "height": 1080
       },
       "score": 8
     },
     {
-      "id": "0ef2d6df9559",
-      "slug": "state-requires-data-centres-to-supply-renewables-and-pay-for",
-      "category": "energy",
-      "headline": "State requires data centres to supply renewables and pay for grid upgrades",
-      "summary": "A state has taken the lead on strict new rules for data centres. The rules require them to supply their own renewables and storage and pay for grid upgrades.",
-      "stage": "approved",
-      "location": {
-        "label": null,
-        "isGlobal": false
-      },
-      "source": {
-        "name": "RenewEconomy",
-        "url": "https://reneweconomy.com.au/data-centres-required-to-source-own-renewables-and-pay-for-grid-upgrades-under-strict-new-rules/"
-      },
-      "publishedAt": "2026-12-10T19:45:08.000Z",
-      "image": {
-        "url": "https://reneweconomy.com.au/wp-content/uploads/2026/08/uugular-wind-turbine-delivery-1.jpg",
-        "kind": "publisher",
-        "credit": "Photo: RenewEconomy",
-        "creditUrl": "https://reneweconomy.com.au/data-centres-required-to-source-own-renewables-and-pay-for-grid-upgrades-under-strict-new-rules/",
-        "alt": "Photo from the RenewEconomy story",
-        "width": 1370,
-        "height": 926
-      },
-      "score": 8
-    },
-    {
-      "id": "ea196ac39a58",
-      "slug": "magnetic-storms-on-dying-star-mira-reveal-how-building-block",
+      "id": "7323f8f46344",
+      "slug": "nasa-s-roman-telescope-snaps-billion-pixel-image-of-2-millio",
       "category": "science",
-      "headline": "Magnetic storms on dying star Mira reveal how building blocks spread",
-      "summary": "Powerful magnetic storms and a huge eruption on the red giant Mira revealed a previously overlooked way that building blocks of stars, planets, and life spread across the galaxy. The finding challenges decades of astronomical thinking about our cosmic origins.",
+      "headline": "NASA's Roman telescope snaps billion-pixel image of 2 million stars",
+      "summary": "Roman captured a billion-pixel panorama of the Carina Nebula Complex, showing more than 2 million stars in fine detail. The image took nine hours, and the telescope could help scientists better understand how stars live and die.",
+      "stage": "milestone",
+      "keyNumber": {
+        "value": "2 million",
+        "label": "stars visible in one panorama"
+      },
+      "location": {
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "ScienceDaily",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261212012807.htm"
+      },
+      "publishedAt": "2026-12-12T12:54:50.000Z",
+      "image": {
+        "url": "https://www.sciencedaily.com/images/1920/roman-carina-nebula-complex.webp",
+        "kind": "publisher",
+        "credit": "Photo: ScienceDaily",
+        "creditUrl": "https://www.sciencedaily.com/releases/2026/12/261212012807.htm",
+        "alt": "Photo from the ScienceDaily story",
+        "width": 1920,
+        "height": 1080
+      },
+      "score": 8
+    },
+    {
+      "id": "36aebedf0ae8",
+      "slug": "windrose-electric-semi-logs-332-749-km-in-272-days",
+      "category": "energy",
+      "headline": "Windrose electric semi logs 332,749 km in 272 days",
+      "summary": "The Windrose E700 electric semi drove 332,749 kilometers in 272 days of operation over the past twelve months. That works out to 206,760 miles, or more than eight trips around the Earth, and the truck is still running.",
+      "stage": "milestone",
+      "keyNumber": {
+        "value": "206,760 miles",
+        "label": "driven in twelve months, and still rolling"
+      },
+      "location": {
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Electrek",
+        "url": "https://electrek.co/2026/12/12/this-windrose-electric-semi-drove-206760-miles-and-thats-just-this-year/"
+      },
+      "publishedAt": "2026-12-12T13:47:24.000Z",
+      "image": {
+        "url": "https://electrek.co/wp-content/uploads/sites/3/2026/12/windrose_e700.jpg?quality=82&strip=all&w=1408",
+        "kind": "publisher",
+        "credit": "Photo: Electrek",
+        "creditUrl": "https://electrek.co/2026/12/12/this-windrose-electric-semi-drove-206760-miles-and-thats-just-this-year/",
+        "alt": "Photo from the Electrek story",
+        "width": 1408,
+        "height": 704
+      },
+      "score": 8
+    },
+    {
+      "id": "615ebd96dfc0",
+      "slug": "physicists-find-strongest-evidence-yet-for-rare-higgs-boson",
+      "category": "science",
+      "headline": "Physicists find strongest evidence yet for rare Higgs boson decay",
+      "summary": "Physicists have found their strongest evidence yet for a Higgs boson decay that happens about one time in 5,000. The findings support the Standard Model of particle physics and bring scientists closer to confirming a long-sought prediction.",
+      "whyItMatters": "Connects to how fundamental particles get their mass",
       "stage": "early-research",
       "location": {
         "label": null,
@@ -207,14 +165,14 @@
       },
       "source": {
         "name": "ScienceDaily",
-        "url": "https://www.sciencedaily.com/releases/2026/12/261210215145.htm"
+        "url": "https://www.sciencedaily.com/releases/2026/12/261210215141.htm"
       },
-      "publishedAt": "2026-12-11T11:19:31.000Z",
+      "publishedAt": "2026-12-12T13:45:03.000Z",
       "image": {
-        "url": "https://www.sciencedaily.com/images/1920/massive-solar-eruptions-red-star.webp",
+        "url": "https://www.sciencedaily.com/images/1920/neutrino-quantum-particle.webp",
         "kind": "publisher",
         "credit": "Photo: ScienceDaily",
-        "creditUrl": "https://www.sciencedaily.com/releases/2026/12/261210215145.htm",
+        "creditUrl": "https://www.sciencedaily.com/releases/2026/12/261210215141.htm",
         "alt": "Photo from the ScienceDaily story",
         "width": 1920,
         "height": 1080
@@ -222,27 +180,31 @@
       "score": 7
     },
     {
-      "id": "d1e440e8bb9f",
-      "slug": "buried-loaves-reveal-indigenous-breadmaking-in-amazon-rainfo",
-      "category": "learning",
-      "headline": "Buried loaves reveal Indigenous breadmaking in Amazon rainforest",
-      "summary": "Loaves once mistaken for fungi have been found buried in the Amazon rainforest. A new study by an international team shows Indigenous peoples of the Americas have a long tradition of bread production.",
-      "whyItMatters": "Adds the Americas to a story usually tied to Levant and European grains.",
-      "stage": "early-research",
+      "id": "a7df302af287",
+      "slug": "about-600-young-lake-sturgeon-enter-michigan-s-hubbard-lake",
+      "category": "animals",
+      "headline": "About 600 young lake sturgeon enter Michigan's Hubbard Lake",
+      "summary": "On a September morning, about 600 young lake sturgeon were set to enter Hubbard Lake in northern Michigan. The fish were entering a world no sturgeon had occupied before.",
+      "stage": "happening-now",
+      "keyNumber": {
+        "value": "600",
+        "label": "young lake sturgeon entering a new habitat"
+      },
       "location": {
-        "label": "Amazon rainforest",
+        "label": "Michigan, United States",
+        "countryCode": "US",
         "isGlobal": false
       },
       "source": {
         "name": "Phys.org",
-        "url": "https://phys.org/news/2026-12-mistaken-fungi-loaves-reveal-indigenous.html"
+        "url": "https://phys.org/news/2026-12-remarkable-comeback-michigan-ancient-lake.html"
       },
-      "publishedAt": "2026-12-11T17:20:08.000Z",
+      "publishedAt": "2026-12-12T13:00:25.000Z",
       "image": {
-        "url": "https://scx1.b-cdn.net/csz/news/800a/2026/ancient-bread-technolo.jpg",
+        "url": "https://scx1.b-cdn.net/csz/news/800a/2026/young-lake-sturgeon-in.jpg",
         "kind": "publisher",
         "credit": "Photo: Phys.org",
-        "creditUrl": "https://phys.org/news/2026-12-mistaken-fungi-loaves-reveal-indigenous.html",
+        "creditUrl": "https://phys.org/news/2026-12-remarkable-comeback-michigan-ancient-lake.html",
         "alt": "Photo from the Phys.org story",
         "width": 800,
         "height": 530
@@ -250,655 +212,231 @@
       "score": 7
     },
     {
-      "id": "06082a7deb67",
-      "slug": "brazil-creates-new-jaguar-refuge-linking-protected-areas-wit",
-      "category": "planet",
-      "headline": "Brazil creates new jaguar refuge linking protected areas with Bolivia",
-      "summary": "Brazil created a new jaguar refuge in the Pantanal wetlands on Thursday. The zone, larger than Belgium, links protected areas across Brazil and Bolivia, according to a conservation group.",
-      "stage": "milestone",
-      "location": {
-        "label": "Pantanal, Brazil",
-        "countryCode": "BR",
-        "isGlobal": false
-      },
-      "source": {
-        "name": "Phys.org",
-        "url": "https://phys.org/news/2026-12-brazil-jaguar-reserve-key-wildlife.html"
-      },
-      "publishedAt": "2026-12-11T11:20:01.000Z",
-      "image": {
-        "url": "https://scx1.b-cdn.net/csz/news/800a/2026/the-pantanal-is-home-t.jpg",
-        "kind": "publisher",
-        "credit": "Photo: Phys.org",
-        "creditUrl": "https://phys.org/news/2026-12-brazil-jaguar-reserve-key-wildlife.html",
-        "alt": "Photo from the Phys.org story",
-        "width": 800,
-        "height": 552
-      },
-      "score": 8
-    },
-    {
-      "id": "7c0b62ccc950",
-      "slug": "eli-lilly-s-retatrutide-beats-zepbound-in-late-stage-obesity",
-      "category": "health",
-      "headline": "Eli Lilly's retatrutide beats Zepbound in late-stage obesity trial",
-      "summary": "Eli Lilly said its weight-loss drug retatrutide met its main goals in a Phase 3 study at 80 weeks. Participants without type 2 diabetes lost an average of 28.9% of body weight, versus 23.5% on Zepbound.",
-      "stage": "clinical-trial",
-      "location": {
-        "label": null,
-        "isGlobal": false
-      },
-      "source": {
-        "name": "Human Progress",
-        "url": "https://humanprogress.org/retatrutide-beats-zepbound-in-obesity-trial/"
-      },
-      "publishedAt": "2026-12-11T14:43:40.000Z",
-      "image": {
-        "url": "https://humanprogress.org/wp-content/uploads/2026/12/image-60.png",
-        "kind": "publisher",
-        "credit": "Photo: Human Progress",
-        "creditUrl": "https://humanprogress.org/retatrutide-beats-zepbound-in-obesity-trial/",
-        "alt": "Photo from the Human Progress story",
-        "width": 1024,
-        "height": 1024
-      },
-      "score": 7
-    },
-    {
-      "id": "d5214c494c87",
-      "slug": "us-wind-output-rose-9-4-over-the-first-nine-months-of-2026",
-      "category": "energy",
-      "headline": "US wind output rose 9.4% over the first nine months of 2026",
-      "summary": "Wind farms in the US generated 9.4% more electricity in the first nine months of 2026 than a year earlier. The Energy Information Administration expects nearly 10 gigawatts of new wind capacity in 2027, reaching 179 gigawatts by year-end.",
-      "whyItMatters": "That is about 20 GW more than the US had at the end of 2025.",
-      "stage": "happening-now",
-      "location": {
-        "label": "United States",
-        "countryCode": "US",
-        "isGlobal": false
-      },
-      "source": {
-        "name": "Electrek",
-        "url": "https://electrek.co/2026/12/10/us-wind-power-jumped-9-4-percent-what-to-expect-in-2027/"
-      },
-      "publishedAt": "2026-12-10T22:42:52.000Z",
-      "image": {
-        "url": "https://electrek.co/wp-content/uploads/sites/3/2026/12/SARENS_Onshore-Wind.jpg?quality=82&strip=all&w=1600",
-        "kind": "publisher",
-        "credit": "Photo: Electrek",
-        "creditUrl": "https://electrek.co/2026/12/10/us-wind-power-jumped-9-4-percent-what-to-expect-in-2027/",
-        "alt": "Photo from the Electrek story",
-        "width": 1600,
-        "height": 800
-      },
-      "score": 7
-    },
-    {
-      "id": "ab04d4b65d11",
-      "slug": "excavation-uncovers-tunnels-beneath-hagia-sophia-in-turkey",
-      "category": "learning",
-      "headline": "Excavation uncovers tunnels beneath Hagia Sophia in Turkey",
-      "summary": "Workers have so far removed debris from six chambers and nine tunnels at the Byzantine landmark. Rumors of tunnels beneath the building had circulated for centuries before this excavation.",
-      "stage": "happening-now",
-      "location": {
-        "label": "Turkey",
-        "countryCode": "TR",
-        "isGlobal": false
-      },
-      "source": {
-        "name": "Smithsonian Magazine",
-        "url": "https://www.smithsonianmag.com/smart-news/rumors-of-tunnels-under-hagia-sophia-circulated-for-centuries-archaeologists-are-uncovering-a-sprawling-subterranean-network-180990021/"
-      },
-      "publishedAt": "2026-12-11T16:19:43.000Z",
-      "image": {
-        "kind": "none",
-        "alt": ""
-      },
-      "score": 7
-    },
-    {
-      "id": "8e8824c7ae85",
-      "slug": "boston-s-straight-to-gate-pilot-carries-passengers-to-logan",
-      "category": "community",
-      "headline": "Boston's Straight to Gate pilot carries passengers to Logan by bus",
-      "summary": "Boston Logan International Airport's pilot program, Straight to Gate, has passengers check in at a remote terminal in Framingham and ride a secure bus to Logan. Almost 30,000 passengers have used it since June 1, averaging about 160 a day.",
-      "whyItMatters": "Passengers get an incentive to park miles away instead of driving to Logan.",
-      "stage": "happening-now",
-      "location": {
-        "label": "Boston, Massachusetts",
-        "countryCode": "US",
-        "isGlobal": false
-      },
-      "source": {
-        "name": "Streetsblog USA",
-        "url": "https://usa.streetsblog.org/2026/12/10/296777"
-      },
-      "publishedAt": "2026-12-10T05:02:00.000Z",
-      "image": {
-        "url": "https://usa.streetsblog.org/wp-content/uploads/sites/10/2026/12/Screenshot-2026-12-09-at-2.02.10-PM.png?w=1024",
-        "kind": "publisher",
-        "credit": "Photo: Streetsblog USA",
-        "creditUrl": "https://usa.streetsblog.org/2026/12/10/296777",
-        "alt": "Photo from the Streetsblog USA story",
-        "width": 1023,
-        "height": 500
-      },
-      "score": 7
-    },
-    {
-      "id": "6682ef59f478",
-      "slug": "waymo-s-self-driving-cars-had-fewer-claims-than-humans-in-fi",
+      "id": "b83688ee820c",
+      "slug": "europa-clipper-takes-calibration-images-of-earth-on-flyby",
       "category": "science",
-      "headline": "Waymo's self-driving cars had fewer claims than humans in five US metros",
-      "summary": "Swiss Re analyzed 220.7 million fully autonomous miles driven by Waymo in Atlanta, Austin, Los Angeles, Phoenix, and the San Francisco Bay Area. Compared with human drivers in the same zip codes, property damage claims were 93.7% lower and bodily injury claims 95.2% lower.",
-      "whyItMatters": "The reduction stays above 90% even against newer cars with driver assistance systems.",
+      "headline": "Europa Clipper takes calibration images of Earth on flyby",
+      "summary": "NASA's Europa Clipper spacecraft used its recent flyby of Earth to test and calibrate its instruments. Earth's well-understood properties make the planet an ideal target for checking spacecraft instruments.",
+      "whyItMatters": "Many spacecraft have used Earth for this same purpose.",
       "stage": "happening-now",
-      "location": {
-        "label": "United States",
-        "countryCode": "US",
-        "isGlobal": false
-      },
-      "source": {
-        "name": "Human Progress",
-        "url": "https://humanprogress.org/waymo-cars-had-fewer-claims-than-humans-in-5-us-metros/"
-      },
-      "publishedAt": "2026-12-11T15:57:53.000Z",
-      "image": {
-        "url": "https://humanprogress.org/wp-content/uploads/2026/12/image-61-680x680.png",
-        "kind": "publisher",
-        "credit": "Photo: Human Progress",
-        "creditUrl": "https://humanprogress.org/waymo-cars-had-fewer-claims-than-humans-in-5-us-metros/",
-        "alt": "Photo from the Human Progress story",
-        "width": 680,
-        "height": 680
-      },
-      "score": 6
-    },
-    {
-      "id": "16ff7417701d",
-      "slug": "andes-forest-restoration-brings-back-bears-birds-and-water",
-      "category": "planet",
-      "headline": "Andes forest restoration brings back bears, birds and water",
-      "summary": "Global Forest Generation and a Peruvian nonprofit are restoring Polylepis forests in the Andes, involving tens of thousands of community members. Acción Andina planted 1,528,969 native trees across 11 projects in Peru and Ecuador between 2024 and 2025.",
-      "whyItMatters": "Only about 500,000 hectares of these forests remain, 2 to 5 percent of their range.",
-      "stage": "happening-now",
-      "location": {
-        "label": null,
-        "isGlobal": false
-      },
-      "source": {
-        "name": "Happy Eco News",
-        "url": "https://happyeconews.com/restoring-forests-in-the-andes-mountains/"
-      },
-      "publishedAt": "2026-12-11T07:00:00.000Z",
-      "image": {
-        "url": "https://happyeconews.com/wp-content/uploads/2026/12/Aquia-38-1620x1080-1.jpg",
-        "kind": "publisher",
-        "credit": "Photo: Happy Eco News",
-        "creditUrl": "https://happyeconews.com/restoring-forests-in-the-andes-mountains/",
-        "alt": "Photo from the Happy Eco News story",
-        "width": 1620,
-        "height": 1080
-      },
-      "score": 8
-    },
-    {
-      "id": "2d54dd9fe978",
-      "slug": "edaravone-pill-helps-stroke-patients-recover-in-major-trial",
-      "category": "health",
-      "headline": "Edaravone pill helps stroke patients recover in major trial",
-      "summary": "A major trial found the oral drug edaravone significantly improved stroke recovery by protecting the brain from oxidative damage. Nearly two-thirds of treated patients had little or no disability after 90 days, versus under half of those given a placebo.",
-      "stage": "clinical-trial",
-      "location": {
-        "label": null,
-        "isGlobal": false
-      },
-      "source": {
-        "name": "ScienceDaily",
-        "url": "https://www.sciencedaily.com/releases/2026/12/261209060232.htm"
-      },
-      "publishedAt": "2026-12-11T12:20:30.000Z",
-      "image": {
-        "url": "https://www.sciencedaily.com/images/1920/man-headache-brain-stroke.webp",
-        "kind": "publisher",
-        "credit": "Photo: ScienceDaily",
-        "creditUrl": "https://www.sciencedaily.com/releases/2026/12/261209060232.htm",
-        "alt": "Photo from the ScienceDaily story",
-        "width": 1920,
-        "height": 1080
-      },
-      "score": 7
-    },
-    {
-      "id": "3c496f3f4401",
-      "slug": "worksport-begins-making-a-heat-pump-that-heats-without-pausi",
-      "category": "energy",
-      "headline": "Worksport begins making a heat pump that heats without pausing to defrost",
-      "summary": "Worksport is putting a cold-climate heat pump into production that keeps homes warm without pausing to defrost. It can heat homes down to -31F (-35C), and its subsidiary Terravis Energy will use the first units in a commercial pilot.",
-      "stage": "happening-now",
-      "location": {
-        "label": null,
-        "isGlobal": false
-      },
-      "source": {
-        "name": "Electrek",
-        "url": "https://electrek.co/2026/12/10/this-new-no-defrost-heat-pump-can-heat-down-to-%e2%88%9231f-%e2%88%9235c/"
-      },
-      "publishedAt": "2026-12-10T21:02:41.000Z",
-      "image": {
-        "url": "https://electrek.co/wp-content/uploads/sites/3/2026/12/aetherlux3-home-winter-street.jpg?quality=82&strip=all&w=1600",
-        "kind": "publisher",
-        "credit": "Photo: Electrek",
-        "creditUrl": "https://electrek.co/2026/12/10/this-new-no-defrost-heat-pump-can-heat-down-to-%e2%88%9231f-%e2%88%9235c/",
-        "alt": "Photo from the Electrek story",
-        "width": 1600,
-        "height": 800
-      },
-      "score": 7
-    },
-    {
-      "id": "eca4472b4454",
-      "slug": "durham-schools-give-every-kindergartner-10-free-new-books",
-      "category": "learning",
-      "headline": "Durham schools give every kindergartner 10 free new books",
-      "summary": "Durham Public Schools in North Carolina partnered with Book Harvest to give 10 new books to all 2,300 kindergartners this fall. Each book has a QR code linking parents to reading tips, and children pick their own from a large library.",
-      "whyItMatters": "Part of a growing national effort by Book Harvest to reach families.",
-      "stage": "happening-now",
-      "location": {
-        "label": "Durham, North Carolina",
-        "countryCode": "US",
-        "isGlobal": false
-      },
-      "source": {
-        "name": "The Hechinger Report",
-        "url": "https://hechingerreport.org/helping-parents-read-to-children/"
-      },
-      "publishedAt": "2026-12-11T15:22:16.000Z",
-      "image": {
-        "url": "https://i0.wp.com/hechingerreport.org/wp-content/uploads/2026/12/Adriane-Burnett-reads-to-her-son-Karter-FEAT-scaled-1.jpg?fit=1024%2C683&ssl=1",
-        "kind": "publisher",
-        "credit": "Photo: The Hechinger Report",
-        "creditUrl": "https://hechingerreport.org/helping-parents-read-to-children/",
-        "alt": "Photo from the The Hechinger Report story",
-        "width": 1024,
-        "height": 683
-      },
-      "score": 7
-    },
-    {
-      "id": "5f6cd670e2d6",
-      "slug": "mexico-s-lawmakers-approve-first-national-law-protecting-ani",
-      "category": "animals",
-      "headline": "Mexico's lawmakers approve first national law protecting animals",
-      "summary": "Mexico's Chamber of Deputies voted 470 to zero, with two abstentions, to pass the country's first national animal welfare law. The law defines animals as sentient beings, including animals raised for food, and takes effect 60 days after it is signed and published.",
-      "whyItMatters": "Unlike many Latin American laws focused on dogs and cats, it covers farm animals.",
-      "stage": "approved",
-      "location": {
-        "label": "Mexico",
-        "countryCode": "MX",
-        "isGlobal": false
-      },
-      "source": {
-        "name": "The Optimist Daily",
-        "url": "https://www.optimistdaily.com/2026/12/470-votes-to-zero-mexico-passes-its-first-national-animal-welfare-law/"
-      },
-      "publishedAt": "2026-12-11T00:00:39.000Z",
-      "image": {
-        "url": "https://www.optimistdaily.com/wp-content/uploads/selective-focus-grey-piglet-standing-Depositphotos_221396858_S.jpg",
-        "kind": "publisher",
-        "credit": "Photo: The Optimist Daily",
-        "creditUrl": "https://www.optimistdaily.com/2026/12/470-votes-to-zero-mexico-passes-its-first-national-animal-welfare-law/",
-        "alt": "Photo from the The Optimist Daily story",
-        "width": 1000,
-        "height": 667
-      },
-      "score": 7
-    },
-    {
-      "id": "efeb64150147",
-      "slug": "younger-australians-drink-up-to-100-fewer-standard-drinks-a",
-      "category": "wellbeing",
-      "headline": "Younger Australians drink up to 100 fewer standard drinks a year",
-      "summary": "Researchers analyzed data from 168,716 respondents in Australia's National Drug Strategy Household Survey, finding that people born since the mid-1990s consume up to 100 fewer standard drinks per year than older cohorts. Their drinking rises more rapidly with age, though.",
-      "stage": "happening-now",
-      "location": {
-        "label": "Australia",
-        "countryCode": "AU",
-        "isGlobal": false
-      },
-      "source": {
-        "name": "Neuroscience News",
-        "url": "https://neurosciencenews.com/gen-z-alcohol-aging-psychology-32468/"
-      },
-      "publishedAt": "2026-12-09T19:47:22.000Z",
-      "image": {
-        "url": "https://neurosciencenews.com/files/2026/12/Inside-the-Generational-Alcohol-Divide-1155x770.jpg",
-        "kind": "publisher",
-        "credit": "Photo: Neuroscience News",
-        "creditUrl": "https://neurosciencenews.com/gen-z-alcohol-aging-psychology-32468/",
-        "alt": "Photo from the Neuroscience News story",
-        "width": 1155,
-        "height": 770
-      },
-      "score": 7
-    },
-    {
-      "id": "b54fbd55716c",
-      "slug": "simulations-point-to-answer-for-x-ray-blips-from-galaxy-cent",
-      "category": "science",
-      "headline": "Simulations point to answer for X-ray blips from galaxy centers",
-      "summary": "Intermittent X-ray blips from galaxy centers have puzzled scientists for a long time. Advanced numerical simulations have likely solved the puzzle, pointing to a star crossing a black hole's gas disk.",
-      "stage": "early-research",
       "location": {
         "label": null,
         "isGlobal": false
       },
       "source": {
         "name": "Phys.org",
-        "url": "https://phys.org/news/2026-12-star-black-hole-gas-disk.html"
+        "url": "https://phys.org/news/2026-12-earth-goodbye-europa-clipper-shots.html"
       },
-      "publishedAt": "2026-12-11T14:20:04.000Z",
+      "publishedAt": "2026-12-11T21:40:02.000Z",
       "image": {
-        "url": "https://scx1.b-cdn.net/csz/news/800a/2026/astronomers-use-new-nu-1.jpg",
+        "url": "https://scx1.b-cdn.net/csz/news/800a/2026/europa-clipper-infrare.jpg",
         "kind": "publisher",
         "credit": "Photo: Phys.org",
-        "creditUrl": "https://phys.org/news/2026-12-star-black-hole-gas-disk.html",
+        "creditUrl": "https://phys.org/news/2026-12-earth-goodbye-europa-clipper-shots.html",
         "alt": "Photo from the Phys.org story",
-        "width": 768,
-        "height": 512
-      },
-      "score": 6
-    },
-    {
-      "id": "6867747086aa",
-      "slug": "portland-sets-record-for-largest-group-e-bike-ride-in-july",
-      "category": "community",
-      "headline": "Portland sets record for largest group e-bike ride in July",
-      "summary": "In July, more than 2,000 riders joined Portland's Biketown bike share for a Guinness World Record, the largest group e-bike ride. The first 1,000 participants rode free, and officials are hopeful cheaper rides will revive the program.",
-      "whyItMatters": "A city survey found 70% of respondents would ride more if trips were cheaper.",
-      "stage": "milestone",
-      "location": {
-        "label": "Portland, Oregon",
-        "countryCode": "US",
-        "isGlobal": false
-      },
-      "source": {
-        "name": "Planetizen",
-        "url": "https://www.planetizen.com/news/2026/12/139047-how-guinness-world-record-attempt-revived-portlands-bike-share-program"
-      },
-      "publishedAt": "2026-12-11T16:00:00.000Z",
-      "image": {
-        "url": "https://www.planetizen.com/files/styles/large/public/images/shutterstock_2461182305.jpg.webp?itok=H282HDpN",
-        "kind": "publisher",
-        "credit": "Photo: Planetizen",
-        "creditUrl": "https://www.planetizen.com/news/2026/12/139047-how-guinness-world-record-attempt-revived-portlands-bike-share-program",
-        "alt": "Photo from the Planetizen story",
-        "width": 851,
-        "height": 640
-      },
-      "score": 6
-    },
-    {
-      "id": "a63b39782b01",
-      "slug": "ethiopia-extends-safe-drinking-water-to-85-million-people",
-      "category": "poverty",
-      "headline": "Ethiopia extends safe drinking water to 85 million people",
-      "summary": "Ethiopia has raised safe drinking water coverage to approximately 70 percent, reaching more than 85 million people nationwide. President Taye Atske-Selassie announced the figure at the 2026 United Nations Water Conference in Abu Dhabi.",
-      "stage": "milestone",
-      "location": {
-        "label": "Ethiopia",
-        "countryCode": "ET",
-        "isGlobal": false
-      },
-      "source": {
-        "name": "AllAfrica",
-        "url": "https://allafrica.com/stories/202612110126.html"
-      },
-      "publishedAt": "2026-12-11T05:20:27.000Z",
-      "image": {
-        "kind": "none",
-        "alt": ""
-      },
-      "score": 9
-    },
-    {
-      "id": "a5ec775b6d64",
-      "slug": "mississippi-delta-landowners-are-paid-to-turn-flood-prone-fa",
-      "category": "planet",
-      "headline": "Mississippi Delta landowners are paid to turn flood-prone farms into forests",
-      "summary": "Conservation programs pay landowners to turn flood-prone farmland back into forests and other natural plant cover. The approach is a way to reduce flooding across the Mississippi Delta.",
-      "stage": "happening-now",
-      "location": {
-        "label": "Mississippi Delta, United States",
-        "countryCode": "US",
-        "isGlobal": false
-      },
-      "source": {
-        "name": "Yale Climate Connections",
-        "url": "https://yaleclimateconnections.org/2026/12/tree-planting-offers-a-way-to-reduce-flooding-in-the-mississippi-delta/"
-      },
-      "publishedAt": "2026-12-11T11:59:00.000Z",
-      "image": {
-        "url": "https://i0.wp.com/yaleclimateconnections.org/wp-content/uploads/2026/12/121126_flood_1600.jpg?fit=1024%2C576&ssl=1",
-        "kind": "publisher",
-        "credit": "Photo: Yale Climate Connections",
-        "creditUrl": "https://yaleclimateconnections.org/2026/12/tree-planting-offers-a-way-to-reduce-flooding-in-the-mississippi-delta/",
-        "alt": "Photo from the Yale Climate Connections story",
-        "width": 1024,
-        "height": 576
-      },
-      "score": 7
-    },
-    {
-      "id": "53a21e0d4f57",
-      "slug": "blocking-one-signal-turns-damaging-brain-cells-in-ms-back-to",
-      "category": "health",
-      "headline": "Blocking one signal turns damaging brain cells in MS back to normal",
-      "summary": "Researchers found that a growth factor turns healthy myelin-making brain cells into destructive cells that tear apart their own myelin. Blocking that signal flipped the cells back to normal.",
-      "whyItMatters": "It challenges the long view of MS as mainly an immune attack.",
-      "stage": "early-research",
-      "location": {
-        "label": null,
-        "isGlobal": false
-      },
-      "source": {
-        "name": "Neuroscience News",
-        "url": "https://neurosciencenews.com/myelin-multiple-sclerosis-reversable-neurology-32472/"
-      },
-      "publishedAt": "2026-12-09T23:25:21.000Z",
-      "image": {
-        "url": "https://neurosciencenews.com/files/2026/12/myelin-damage-reversable-neuroscience-1155x770.jpg",
-        "kind": "publisher",
-        "credit": "Photo: Neuroscience News",
-        "creditUrl": "https://neurosciencenews.com/myelin-multiple-sclerosis-reversable-neurology-32472/",
-        "alt": "Photo from the Neuroscience News story",
-        "width": 1155,
-        "height": 770
-      },
-      "score": 7
-    },
-    {
-      "id": "6dc8e6c2e88d",
-      "slug": "earliest-evidence-of-human-ancestors-butchering-an-elephant",
-      "category": "learning",
-      "headline": "Earliest evidence of human ancestors butchering an elephant found in Ethiopia",
-      "summary": "Fossilized bones with cut marks were found in Ethiopia, surrounded by hundreds of stone tools. Evidence also points to competition with prehistoric crocodiles and hyenas for the food.",
-      "stage": "milestone",
-      "location": {
-        "label": "Ethiopia",
-        "countryCode": "ET",
-        "isGlobal": false
-      },
-      "source": {
-        "name": "Smithsonian Magazine",
-        "url": "https://www.smithsonianmag.com/smart-news/researchers-in-ethiopia-unearthed-the-earliest-evidence-of-human-ancestors-butchering-an-elephant-2-millions-years-ago-180990020/"
-      },
-      "publishedAt": "2026-12-11T13:10:00.000Z",
-      "image": {
-        "url": "https://th-thumbnailer.cdn-si-edu.com/r1VPZA_vRIjMBkigczPp7R4myTo=/fit-in/1600x0/filters:focal(2016x1517:2017x1518)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/7a/81/7a81e4df-9726-4e60-9eb5-6c05591c9dbf/campisano_265.jpeg",
-        "kind": "publisher",
-        "credit": "Photo: Smithsonian Magazine",
-        "creditUrl": "https://www.smithsonianmag.com/smart-news/researchers-in-ethiopia-unearthed-the-earliest-evidence-of-human-ancestors-butchering-an-elephant-2-millions-years-ago-180990020/",
-        "alt": "Photo from the Smithsonian Magazine story",
-        "width": 1600,
-        "height": 1200
-      },
-      "score": 7
-    },
-    {
-      "id": "7f1b7ede76e3",
-      "slug": "sei-whales-are-recovering-after-gaining-international-protec",
-      "category": "animals",
-      "headline": "Sei whales are recovering after gaining international protection",
-      "summary": "The IUCN Red List update says the sei whale, one of the world's largest whales, is showing signs of recovery after gaining international protection. The Arabian oryx, once extinct in the wild, also keeps improving thanks to decades of breeding and reintroduction.",
-      "stage": "milestone",
-      "location": {
-        "label": "Global",
-        "isGlobal": true
-      },
-      "source": {
-        "name": "Human Progress",
-        "url": "https://humanprogress.org/sei-whales-show-signs-of-recovery/"
-      },
-      "publishedAt": "2026-12-10T20:56:21.000Z",
-      "image": {
-        "url": "https://humanprogress.org/wp-content/uploads/2026/12/image-39.png",
-        "kind": "publisher",
-        "credit": "Photo: Human Progress",
-        "creditUrl": "https://humanprogress.org/sei-whales-show-signs-of-recovery/",
-        "alt": "Photo from the Human Progress story",
-        "width": 1024,
-        "height": 1024
-      },
-      "score": 7
-    },
-    {
-      "id": "45498801eed1",
-      "slug": "ai-device-makes-custom-scents-from-requests-like-a-sister-s",
-      "category": "science",
-      "headline": "AI device makes custom scents from requests like a sister's hug",
-      "summary": "An AI model created custom scents for a participant who asked for smells like a beach honeymoon or a sister's hug. The scents were released from a companion device.",
-      "stage": "early-research",
-      "location": {
-        "label": null,
-        "isGlobal": false
-      },
-      "source": {
-        "name": "Science News",
-        "url": "https://www.sciencenews.org/article/ai-smellorator-scents"
-      },
-      "publishedAt": "2026-12-11T14:00:00.000Z",
-      "image": {
-        "url": "https://media.sciencenews.org/wp-content/uploads/sites/2/2026/12/120826_KH_smellerator_main.jpg?w=800",
-        "kind": "publisher",
-        "credit": "Photo: Science News",
-        "creditUrl": "https://www.sciencenews.org/article/ai-smellorator-scents",
-        "alt": "Photo from the Science News story",
         "width": 800,
         "height": 450
       },
       "score": 6
     },
     {
-      "id": "133287c7ea13",
-      "slug": "rooftop-solar-sets-new-output-record-in-australia-s-most-pop",
-      "category": "energy",
-      "headline": "Rooftop solar sets new output record in Australia's most-populous state",
-      "summary": "Another sunny day brought another record for solar energy output in Australia's most-populous state. The result adds to a run of solar generation records on the grid.",
+      "id": "91273c03d513",
+      "slug": "heavy-metal-nonprofit-s-new-single-will-fund-california-fore",
+      "category": "planet",
+      "headline": "Heavy metal nonprofit's new single will fund California forest protection",
+      "summary": "The nonprofit Savage Lands released the single Blind Architects on December 2, with funds supporting Pacific Forest Trust's effort to permanently protect Adanac Ranch. The nearly 13,500-acre property in Mendocino County, California, includes forests, rivers, and meadows.",
+      "whyItMatters": "The project donates 100% of its royalties to reforestation and wildlife conservation",
       "stage": "milestone",
+      "keyNumber": {
+        "value": "13,500 acres",
+        "label": "of forests, rivers, and meadows at Adanac Ranch"
+      },
       "location": {
-        "label": "Australia",
-        "countryCode": "AU",
+        "label": "Mendocino County, California",
+        "countryCode": "US",
         "isGlobal": false
       },
       "source": {
-        "name": "RenewEconomy",
-        "url": "https://reneweconomy.com.au/sunny-days-propel-rooftop-solar-to-fresh-generation-records-in-australias-biggest-state-grid/"
+        "name": "Nice News",
+        "url": "https://nicenews.com/environment/savage-lands-pacific-forest-trust-heavy-metal-music-nature/"
       },
-      "publishedAt": "2026-12-11T04:03:48.000Z",
+      "publishedAt": "2026-12-11T23:30:00.000Z",
       "image": {
-        "url": "https://reneweconomy.com.au/wp-content/uploads/2026/12/solar-nsw-dawn.jpg",
+        "url": "https://media.nicenews.com/s3:inbox-media-offload.nicenews.com/wp-content/uploads/2026/12/Adanac-Ranch-8-%E2%80%94-courtesy-of-Pacific-Forest-Trust.jpg",
         "kind": "publisher",
-        "credit": "Photo: RenewEconomy",
-        "creditUrl": "https://reneweconomy.com.au/sunny-days-propel-rooftop-solar-to-fresh-generation-records-in-australias-biggest-state-grid/",
-        "alt": "Photo from the RenewEconomy story",
-        "width": 1200,
-        "height": 900
+        "credit": "Photo: Nice News",
+        "creditUrl": "https://nicenews.com/environment/savage-lands-pacific-forest-trust-heavy-metal-music-nature/",
+        "alt": "Photo from the Nice News story",
+        "width": 1192,
+        "height": 796
+      },
+      "score": 7
+    },
+    {
+      "id": "5b1f67bb519e",
+      "slug": "swiss-lake-mud-helps-reveal-how-ancient-microbes-breathed",
+      "category": "science",
+      "headline": "Swiss lake mud helps reveal how ancient microbes breathed",
+      "summary": "Swiss lake mud is helping researchers read signs of microbial life from 2.7 billion years ago. Some microbes in oxygen-poor water use dissolved sulfate to breathe, leaving pyrite grains that can survive in rock for billions of years.",
+      "stage": "early-research",
+      "keyNumber": {
+        "value": "2.7 billion",
+        "label": "years ago, when oceans held little oxygen"
+      },
+      "location": {
+        "label": "Switzerland",
+        "countryCode": "CH",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Phys.org",
+        "url": "https://phys.org/news/2026-12-swiss-lake-mud-uncover-microbial.html"
+      },
+      "publishedAt": "2026-12-11T21:20:06.000Z",
+      "image": {
+        "url": "https://scx1.b-cdn.net/csz/news/800a/2026/tracing-ancient-microb.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Phys.org",
+        "creditUrl": "https://phys.org/news/2026-12-swiss-lake-mud-uncover-microbial.html",
+        "alt": "Photo from the Phys.org story",
+        "width": 800,
+        "height": 530
       },
       "score": 6
     },
     {
-      "id": "07ef0825c4ec",
-      "slug": "architect-builds-ladakh-homes-that-stay-warm-using-sunlight",
-      "category": "community",
-      "headline": "Architect builds Ladakh homes that stay warm using sunlight",
-      "summary": "Architect Shubham Ray builds Ladakh homes that he says will hold around 68°F during snowfall without electricity or fossil fuels. The design uses passive solar heating, letting walls, roof and windows absorb daytime sun and hold heat after sunset.",
-      "whyItMatters": "The region gets far more solar radiation than London or New York.",
-      "stage": "happening-now",
-      "location": {
-        "label": "Ladakh, India",
-        "countryCode": "IN",
-        "isGlobal": false
-      },
-      "source": {
-        "name": "Reasons to be Cheerful",
-        "url": "https://reasonstobecheerful.world/passive-solar-heating-ladakh/"
-      },
-      "publishedAt": "2026-12-11T08:00:28.000Z",
-      "image": {
-        "url": "https://reasonstobecheerful.world/wp-content/uploads/2026/12/The-southern-wall-of-a-PSH-building-Ray-is-building-Pic-courtesy-Shubham-Ray.jpeg",
-        "kind": "publisher",
-        "credit": "Photo: Reasons to be Cheerful",
-        "creditUrl": "https://reasonstobecheerful.world/passive-solar-heating-ladakh/",
-        "alt": "Photo from the Reasons to be Cheerful story",
-        "width": 2133,
-        "height": 1200
-      },
-      "score": 6
-    },
-    {
-      "id": "b78ea796a11d",
-      "slug": "us-teens-keep-avoiding-drugs-at-historically-high-levels-sur",
+      "id": "4a735f871b80",
+      "slug": "fewer-illinois-kids-end-up-in-ers-for-mental-health-crises",
       "category": "wellbeing",
-      "headline": "US teens keep avoiding drugs at historically high levels, survey shows",
-      "summary": "A nationally representative survey finds teens are still abstaining from substance use at historically high levels, a trend that has continued since 2021. The 2026 Monitoring the Future study has tracked eighth, 10th and 12th graders' drug use attitudes and beliefs annually since 1975.",
+      "headline": "Fewer Illinois kids end up in ERs for mental health crises",
+      "summary": "Acute mental health hospital visits among Illinois youth fell 13% between 2016 and 2024, according to a new Northwestern University study. The study was published in the Western Journal of Emergency Medicine.",
       "stage": "happening-now",
+      "keyNumber": {
+        "value": "13%",
+        "label": "fewer youth mental health hospital visits between 2016 and 2024"
+      },
       "location": {
-        "label": "United States",
+        "label": "Illinois, United States",
         "countryCode": "US",
         "isGlobal": false
       },
       "source": {
         "name": "Medical Xpress",
-        "url": "https://medicalxpress.com/news/2026-12-teens-abstain-drug-historically-high.html"
+        "url": "https://medicalxpress.com/news/2026-12-qa-illinois-kids-er-mental.html"
       },
-      "publishedAt": "2026-12-11T15:00:12.000Z",
+      "publishedAt": "2026-12-11T23:00:04.000Z",
       "image": {
-        "url": "https://scx1.b-cdn.net/csz/news/800a/2026/alcohol-use.jpg",
+        "url": "https://scx1.b-cdn.net/csz/news/800a/2026/city-kids.jpg",
         "kind": "publisher",
         "credit": "Photo: Medical Xpress",
-        "creditUrl": "https://medicalxpress.com/news/2026-12-teens-abstain-drug-historically-high.html",
+        "creditUrl": "https://medicalxpress.com/news/2026-12-qa-illinois-kids-er-mental.html",
         "alt": "Photo from the Medical Xpress story",
         "width": 800,
         "height": 530
       },
       "score": 6
+    },
+    {
+      "id": "29cf64ab36d0",
+      "slug": "esa-s-hera-images-show-two-asteroids-lined-up-as-one",
+      "category": "science",
+      "headline": "ESA's Hera images show two asteroids lined up as one",
+      "summary": "The European Space Agency's Hera mission captured images in which the small Dimorphos looks like a mound on the surface of the larger Didymos asteroid. The pair are actually about a kilometer (0.6 miles) apart in space.",
+      "whyItMatters": "Dimorphos spans 151 meters, while its partner Didymos spans 730 meters.",
+      "stage": "happening-now",
+      "keyNumber": {
+        "value": "1 kilometer",
+        "label": "between the two asteroids, though they look joined"
+      },
+      "location": {
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Phys.org",
+        "url": "https://phys.org/news/2026-12-hera-asteroids-glimpsed-alignment.html"
+      },
+      "publishedAt": "2026-12-11T21:20:04.000Z",
+      "image": {
+        "url": "https://scx1.b-cdn.net/csz/news/800a/2026/asteroids-in-alignment.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Phys.org",
+        "creditUrl": "https://phys.org/news/2026-12-hera-asteroids-glimpsed-alignment.html",
+        "alt": "Photo from the Phys.org story",
+        "width": 800,
+        "height": 530
+      },
+      "score": 6
+    },
+    {
+      "id": "aefebb634bc2",
+      "slug": "divers-find-submerged-parts-of-a-bronze-age-town-in-israel",
+      "category": "learning",
+      "headline": "Divers find submerged parts of a Bronze Age town in Israel",
+      "summary": "Divers and archaeologists are studying an ancient Bronze Age settlement that has been hidden beneath the Mediterranean off Israel for thousands of years. Shifting seabed sand has helped give a clearer picture of what was once a thriving maritime trading town.",
+      "stage": "early-research",
+      "location": {
+        "label": "Israel",
+        "countryCode": "IL",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Phys.org",
+        "url": "https://phys.org/news/2026-12-divers-uncover-submerged-bronze-age.html"
+      },
+      "publishedAt": "2026-12-11T22:40:04.000Z",
+      "image": {
+        "url": "https://scx1.b-cdn.net/csz/news/800a/2026/divers-uncover-submerg.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Phys.org",
+        "creditUrl": "https://phys.org/news/2026-12-divers-uncover-submerged-bronze-age.html",
+        "alt": "Photo from the Phys.org story",
+        "width": 800,
+        "height": 530
+      },
+      "score": 6
+    },
+    {
+      "id": "b11fa12f0392",
+      "slug": "twin-cyclones-spin-in-opposite-directions-near-the-equator",
+      "category": "science",
+      "headline": "Twin cyclones spin in opposite directions near the Equator",
+      "summary": "Two tropical storms, Bertrand and Kaani, swirled in opposite directions close to Earth's midline in the Indian Ocean. Scientists have never seen a cyclone cross the Equator, which makes this a rare sight.",
+      "stage": "milestone",
+      "location": {
+        "label": "Indian Ocean",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Smithsonian Magazine",
+        "url": "https://www.smithsonianmag.com/smart-news/these-strange-twin-cyclones-were-spinning-in-opposite-directions-next-to-each-other-on-either-side-of-the-equator-180990027/"
+      },
+      "publishedAt": "2026-12-11T21:00:37.000Z",
+      "image": {
+        "url": "https://th-thumbnailer.cdn-si-edu.com/_f9JJ0paJO4XYY1PYw3abCzkakI=/fit-in/1600x0/filters:focal(1080x802:1081x803)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/9e/ad/9ead86d2-38a8-4c89-bf7b-9a7d886a6bbc/twincyclones_vir_20261210.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Smithsonian Magazine",
+        "creditUrl": "https://www.smithsonianmag.com/smart-news/these-strange-twin-cyclones-were-spinning-in-opposite-directions-next-to-each-other-on-either-side-of-the-equator-180990027/",
+        "alt": "Photo from the Smithsonian Magazine story",
+        "width": 1600,
+        "height": 1185
+      },
+      "score": 6
     }
   ],
-  "affirmation": "Sei whales are recovering, and Mexico's lawmakers have given animals a national law to stand on.",
-  "hello": "Three hours of fusion, a refuge for jaguars, and safe water for 85 million.",
+  "affirmation": "About 600 young lake sturgeon have swum into Hubbard Lake, carrying the next generation with them.",
   "counts": {
-    "health": 5,
+    "health": 1,
     "science": 7,
-    "planet": 4,
-    "energy": 4,
+    "planet": 1,
+    "energy": 2,
     "progress": 0,
-    "community": 3,
-    "wellbeing": 2,
+    "community": 0,
+    "wellbeing": 1,
     "kindness": 0,
-    "animals": 2,
-    "learning": 4,
+    "animals": 1,
+    "learning": 1,
     "women": 0,
-    "poverty": 1
+    "poverty": 0
   }
 }

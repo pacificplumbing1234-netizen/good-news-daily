@@ -1,0 +1,442 @@
+{
+  "date": "2026-12-12",
+  "generatedAt": "2026-12-12T14:03:04.002Z",
+  "stories": [
+    {
+      "id": "e36f427991eb",
+      "slug": "electric-cars-outsell-gas-cars-in-china-over-12-months",
+      "category": "energy",
+      "headline": "Electric cars outsell gas cars in China over 12 months",
+      "summary": "For the first time, fully electric cars outsold gas cars, diesels, and conventional hybrids combined over a full 12 months in China. In November alone, more than half of new cars sold in the world's biggest auto market were fully electric.",
+      "stage": "milestone",
+      "location": {
+        "label": "China",
+        "countryCode": "CN",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Electrek",
+        "url": "https://electrek.co/2026/12/11/fully-electric-cars-just-outsold-ice-cars-in-china-over-12-months/"
+      },
+      "publishedAt": "2026-12-11T22:48:30.000Z",
+      "image": {
+        "url": "https://electrek.co/wp-content/uploads/sites/3/2026/11/BYD-Tang-EV-launch.jpeg?quality=82&strip=all&w=1400",
+        "kind": "publisher",
+        "credit": "Photo: Electrek",
+        "creditUrl": "https://electrek.co/2026/12/11/fully-electric-cars-just-outsold-ice-cars-in-china-over-12-months/",
+        "alt": "Photo from the Electrek story",
+        "width": 1400,
+        "height": 788
+      },
+      "score": 9
+    },
+    {
+      "id": "2fc80589fd40",
+      "slug": "nasa-s-roman-telescope-captures-wreckage-of-galactic-collisi",
+      "category": "science",
+      "headline": "NASA's Roman telescope captures wreckage of galactic collision",
+      "summary": "NASA's Roman Space Telescope imaged the remains of an ongoing galactic merger, showing streams of displaced stars, a torn-apart dwarf galaxy, and an active supermassive black hole. The image took just nine hours and lets astronomers reconstruct billions of years of cosmic history.",
+      "stage": "milestone",
+      "location": {
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "ScienceDaily",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261212012815.htm"
+      },
+      "publishedAt": "2026-12-12T13:10:49.000Z",
+      "image": {
+        "url": "https://www.sciencedaily.com/images/1920/roman-fornax-a.webp",
+        "kind": "publisher",
+        "credit": "Photo: ScienceDaily",
+        "creditUrl": "https://www.sciencedaily.com/releases/2026/12/261212012815.htm",
+        "alt": "Photo from the ScienceDaily story",
+        "width": 1920,
+        "height": 1080
+      },
+      "score": 8
+    },
+    {
+      "id": "a11e72a5a7c1",
+      "slug": "weight-loss-drug-mounjaro-linked-to-lower-infection-death-ri",
+      "category": "health",
+      "headline": "Weight-loss drug Mounjaro linked to lower infection death risk",
+      "summary": "A large study linked tirzepatide, sold as Mounjaro, to lower risks of heart complications and serious infections. Patients on it had a 36% lower risk of infection-related hospital stays and a 60% lower risk of dying from infections than those on a diabetes treatment.",
+      "whyItMatters": "Points to benefits beyond weight loss, from a large patient study",
+      "stage": "happening-now",
+      "keyNumber": {
+        "value": "60%",
+        "label": "lower risk of dying from infections"
+      },
+      "location": {
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "ScienceDaily",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261210215149.htm"
+      },
+      "publishedAt": "2026-12-12T13:52:12.000Z",
+      "image": {
+        "url": "https://www.sciencedaily.com/images/1920/mounjaro-weight-loss-pen-stomach-injection.webp",
+        "kind": "publisher",
+        "credit": "Photo: ScienceDaily",
+        "creditUrl": "https://www.sciencedaily.com/releases/2026/12/261210215149.htm",
+        "alt": "Photo from the ScienceDaily story",
+        "width": 1920,
+        "height": 1080
+      },
+      "score": 8
+    },
+    {
+      "id": "7323f8f46344",
+      "slug": "nasa-s-roman-telescope-snaps-billion-pixel-image-of-2-millio",
+      "category": "science",
+      "headline": "NASA's Roman telescope snaps billion-pixel image of 2 million stars",
+      "summary": "Roman captured a billion-pixel panorama of the Carina Nebula Complex, showing more than 2 million stars in fine detail. The image took nine hours, and the telescope could help scientists better understand how stars live and die.",
+      "stage": "milestone",
+      "keyNumber": {
+        "value": "2 million",
+        "label": "stars visible in one panorama"
+      },
+      "location": {
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "ScienceDaily",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261212012807.htm"
+      },
+      "publishedAt": "2026-12-12T12:54:50.000Z",
+      "image": {
+        "url": "https://www.sciencedaily.com/images/1920/roman-carina-nebula-complex.webp",
+        "kind": "publisher",
+        "credit": "Photo: ScienceDaily",
+        "creditUrl": "https://www.sciencedaily.com/releases/2026/12/261212012807.htm",
+        "alt": "Photo from the ScienceDaily story",
+        "width": 1920,
+        "height": 1080
+      },
+      "score": 8
+    },
+    {
+      "id": "36aebedf0ae8",
+      "slug": "windrose-electric-semi-logs-332-749-km-in-272-days",
+      "category": "energy",
+      "headline": "Windrose electric semi logs 332,749 km in 272 days",
+      "summary": "The Windrose E700 electric semi drove 332,749 kilometers in 272 days of operation over the past twelve months. That works out to 206,760 miles, or more than eight trips around the Earth, and the truck is still running.",
+      "stage": "milestone",
+      "keyNumber": {
+        "value": "206,760 miles",
+        "label": "driven in twelve months, and still rolling"
+      },
+      "location": {
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Electrek",
+        "url": "https://electrek.co/2026/12/12/this-windrose-electric-semi-drove-206760-miles-and-thats-just-this-year/"
+      },
+      "publishedAt": "2026-12-12T13:47:24.000Z",
+      "image": {
+        "url": "https://electrek.co/wp-content/uploads/sites/3/2026/12/windrose_e700.jpg?quality=82&strip=all&w=1408",
+        "kind": "publisher",
+        "credit": "Photo: Electrek",
+        "creditUrl": "https://electrek.co/2026/12/12/this-windrose-electric-semi-drove-206760-miles-and-thats-just-this-year/",
+        "alt": "Photo from the Electrek story",
+        "width": 1408,
+        "height": 704
+      },
+      "score": 8
+    },
+    {
+      "id": "615ebd96dfc0",
+      "slug": "physicists-find-strongest-evidence-yet-for-rare-higgs-boson",
+      "category": "science",
+      "headline": "Physicists find strongest evidence yet for rare Higgs boson decay",
+      "summary": "Physicists have found their strongest evidence yet for a Higgs boson decay that happens about one time in 5,000. The findings support the Standard Model of particle physics and bring scientists closer to confirming a long-sought prediction.",
+      "whyItMatters": "Connects to how fundamental particles get their mass",
+      "stage": "early-research",
+      "location": {
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "ScienceDaily",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261210215141.htm"
+      },
+      "publishedAt": "2026-12-12T13:45:03.000Z",
+      "image": {
+        "url": "https://www.sciencedaily.com/images/1920/neutrino-quantum-particle.webp",
+        "kind": "publisher",
+        "credit": "Photo: ScienceDaily",
+        "creditUrl": "https://www.sciencedaily.com/releases/2026/12/261210215141.htm",
+        "alt": "Photo from the ScienceDaily story",
+        "width": 1920,
+        "height": 1080
+      },
+      "score": 7
+    },
+    {
+      "id": "a7df302af287",
+      "slug": "about-600-young-lake-sturgeon-enter-michigan-s-hubbard-lake",
+      "category": "animals",
+      "headline": "About 600 young lake sturgeon enter Michigan's Hubbard Lake",
+      "summary": "On a September morning, about 600 young lake sturgeon were set to enter Hubbard Lake in northern Michigan. The fish were entering a world no sturgeon had occupied before.",
+      "stage": "happening-now",
+      "keyNumber": {
+        "value": "600",
+        "label": "young lake sturgeon entering a new habitat"
+      },
+      "location": {
+        "label": "Michigan, United States",
+        "countryCode": "US",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Phys.org",
+        "url": "https://phys.org/news/2026-12-remarkable-comeback-michigan-ancient-lake.html"
+      },
+      "publishedAt": "2026-12-12T13:00:25.000Z",
+      "image": {
+        "url": "https://scx1.b-cdn.net/csz/news/800a/2026/young-lake-sturgeon-in.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Phys.org",
+        "creditUrl": "https://phys.org/news/2026-12-remarkable-comeback-michigan-ancient-lake.html",
+        "alt": "Photo from the Phys.org story",
+        "width": 800,
+        "height": 530
+      },
+      "score": 7
+    },
+    {
+      "id": "b83688ee820c",
+      "slug": "europa-clipper-takes-calibration-images-of-earth-on-flyby",
+      "category": "science",
+      "headline": "Europa Clipper takes calibration images of Earth on flyby",
+      "summary": "NASA's Europa Clipper spacecraft used its recent flyby of Earth to test and calibrate its instruments. Earth's well-understood properties make the planet an ideal target for checking spacecraft instruments.",
+      "whyItMatters": "Many spacecraft have used Earth for this same purpose.",
+      "stage": "happening-now",
+      "location": {
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Phys.org",
+        "url": "https://phys.org/news/2026-12-earth-goodbye-europa-clipper-shots.html"
+      },
+      "publishedAt": "2026-12-11T21:40:02.000Z",
+      "image": {
+        "url": "https://scx1.b-cdn.net/csz/news/800a/2026/europa-clipper-infrare.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Phys.org",
+        "creditUrl": "https://phys.org/news/2026-12-earth-goodbye-europa-clipper-shots.html",
+        "alt": "Photo from the Phys.org story",
+        "width": 800,
+        "height": 450
+      },
+      "score": 6
+    },
+    {
+      "id": "91273c03d513",
+      "slug": "heavy-metal-nonprofit-s-new-single-will-fund-california-fore",
+      "category": "planet",
+      "headline": "Heavy metal nonprofit's new single will fund California forest protection",
+      "summary": "The nonprofit Savage Lands released the single Blind Architects on December 2, with funds supporting Pacific Forest Trust's effort to permanently protect Adanac Ranch. The nearly 13,500-acre property in Mendocino County, California, includes forests, rivers, and meadows.",
+      "whyItMatters": "The project donates 100% of its royalties to reforestation and wildlife conservation",
+      "stage": "milestone",
+      "keyNumber": {
+        "value": "13,500 acres",
+        "label": "of forests, rivers, and meadows at Adanac Ranch"
+      },
+      "location": {
+        "label": "Mendocino County, California",
+        "countryCode": "US",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Nice News",
+        "url": "https://nicenews.com/environment/savage-lands-pacific-forest-trust-heavy-metal-music-nature/"
+      },
+      "publishedAt": "2026-12-11T23:30:00.000Z",
+      "image": {
+        "url": "https://media.nicenews.com/s3:inbox-media-offload.nicenews.com/wp-content/uploads/2026/12/Adanac-Ranch-8-%E2%80%94-courtesy-of-Pacific-Forest-Trust.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Nice News",
+        "creditUrl": "https://nicenews.com/environment/savage-lands-pacific-forest-trust-heavy-metal-music-nature/",
+        "alt": "Photo from the Nice News story",
+        "width": 1192,
+        "height": 796
+      },
+      "score": 7
+    },
+    {
+      "id": "5b1f67bb519e",
+      "slug": "swiss-lake-mud-helps-reveal-how-ancient-microbes-breathed",
+      "category": "science",
+      "headline": "Swiss lake mud helps reveal how ancient microbes breathed",
+      "summary": "Swiss lake mud is helping researchers read signs of microbial life from 2.7 billion years ago. Some microbes in oxygen-poor water use dissolved sulfate to breathe, leaving pyrite grains that can survive in rock for billions of years.",
+      "stage": "early-research",
+      "keyNumber": {
+        "value": "2.7 billion",
+        "label": "years ago, when oceans held little oxygen"
+      },
+      "location": {
+        "label": "Switzerland",
+        "countryCode": "CH",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Phys.org",
+        "url": "https://phys.org/news/2026-12-swiss-lake-mud-uncover-microbial.html"
+      },
+      "publishedAt": "2026-12-11T21:20:06.000Z",
+      "image": {
+        "url": "https://scx1.b-cdn.net/csz/news/800a/2026/tracing-ancient-microb.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Phys.org",
+        "creditUrl": "https://phys.org/news/2026-12-swiss-lake-mud-uncover-microbial.html",
+        "alt": "Photo from the Phys.org story",
+        "width": 800,
+        "height": 530
+      },
+      "score": 6
+    },
+    {
+      "id": "4a735f871b80",
+      "slug": "fewer-illinois-kids-end-up-in-ers-for-mental-health-crises",
+      "category": "wellbeing",
+      "headline": "Fewer Illinois kids end up in ERs for mental health crises",
+      "summary": "Acute mental health hospital visits among Illinois youth fell 13% between 2016 and 2024, according to a new Northwestern University study. The study was published in the Western Journal of Emergency Medicine.",
+      "stage": "happening-now",
+      "keyNumber": {
+        "value": "13%",
+        "label": "fewer youth mental health hospital visits between 2016 and 2024"
+      },
+      "location": {
+        "label": "Illinois, United States",
+        "countryCode": "US",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Medical Xpress",
+        "url": "https://medicalxpress.com/news/2026-12-qa-illinois-kids-er-mental.html"
+      },
+      "publishedAt": "2026-12-11T23:00:04.000Z",
+      "image": {
+        "url": "https://scx1.b-cdn.net/csz/news/800a/2026/city-kids.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Medical Xpress",
+        "creditUrl": "https://medicalxpress.com/news/2026-12-qa-illinois-kids-er-mental.html",
+        "alt": "Photo from the Medical Xpress story",
+        "width": 800,
+        "height": 530
+      },
+      "score": 6
+    },
+    {
+      "id": "29cf64ab36d0",
+      "slug": "esa-s-hera-images-show-two-asteroids-lined-up-as-one",
+      "category": "science",
+      "headline": "ESA's Hera images show two asteroids lined up as one",
+      "summary": "The European Space Agency's Hera mission captured images in which the small Dimorphos looks like a mound on the surface of the larger Didymos asteroid. The pair are actually about a kilometer (0.6 miles) apart in space.",
+      "whyItMatters": "Dimorphos spans 151 meters, while its partner Didymos spans 730 meters.",
+      "stage": "happening-now",
+      "keyNumber": {
+        "value": "1 kilometer",
+        "label": "between the two asteroids, though they look joined"
+      },
+      "location": {
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Phys.org",
+        "url": "https://phys.org/news/2026-12-hera-asteroids-glimpsed-alignment.html"
+      },
+      "publishedAt": "2026-12-11T21:20:04.000Z",
+      "image": {
+        "url": "https://scx1.b-cdn.net/csz/news/800a/2026/asteroids-in-alignment.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Phys.org",
+        "creditUrl": "https://phys.org/news/2026-12-hera-asteroids-glimpsed-alignment.html",
+        "alt": "Photo from the Phys.org story",
+        "width": 800,
+        "height": 530
+      },
+      "score": 6
+    },
+    {
+      "id": "aefebb634bc2",
+      "slug": "divers-find-submerged-parts-of-a-bronze-age-town-in-israel",
+      "category": "learning",
+      "headline": "Divers find submerged parts of a Bronze Age town in Israel",
+      "summary": "Divers and archaeologists are studying an ancient Bronze Age settlement that has been hidden beneath the Mediterranean off Israel for thousands of years. Shifting seabed sand has helped give a clearer picture of what was once a thriving maritime trading town.",
+      "stage": "early-research",
+      "location": {
+        "label": "Israel",
+        "countryCode": "IL",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Phys.org",
+        "url": "https://phys.org/news/2026-12-divers-uncover-submerged-bronze-age.html"
+      },
+      "publishedAt": "2026-12-11T22:40:04.000Z",
+      "image": {
+        "url": "https://scx1.b-cdn.net/csz/news/800a/2026/divers-uncover-submerg.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Phys.org",
+        "creditUrl": "https://phys.org/news/2026-12-divers-uncover-submerged-bronze-age.html",
+        "alt": "Photo from the Phys.org story",
+        "width": 800,
+        "height": 530
+      },
+      "score": 6
+    },
+    {
+      "id": "b11fa12f0392",
+      "slug": "twin-cyclones-spin-in-opposite-directions-near-the-equator",
+      "category": "science",
+      "headline": "Twin cyclones spin in opposite directions near the Equator",
+      "summary": "Two tropical storms, Bertrand and Kaani, swirled in opposite directions close to Earth's midline in the Indian Ocean. Scientists have never seen a cyclone cross the Equator, which makes this a rare sight.",
+      "stage": "milestone",
+      "location": {
+        "label": "Indian Ocean",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Smithsonian Magazine",
+        "url": "https://www.smithsonianmag.com/smart-news/these-strange-twin-cyclones-were-spinning-in-opposite-directions-next-to-each-other-on-either-side-of-the-equator-180990027/"
+      },
+      "publishedAt": "2026-12-11T21:00:37.000Z",
+      "image": {
+        "url": "https://th-thumbnailer.cdn-si-edu.com/_f9JJ0paJO4XYY1PYw3abCzkakI=/fit-in/1600x0/filters:focal(1080x802:1081x803)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/9e/ad/9ead86d2-38a8-4c89-bf7b-9a7d886a6bbc/twincyclones_vir_20261210.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Smithsonian Magazine",
+        "creditUrl": "https://www.smithsonianmag.com/smart-news/these-strange-twin-cyclones-were-spinning-in-opposite-directions-next-to-each-other-on-either-side-of-the-equator-180990027/",
+        "alt": "Photo from the Smithsonian Magazine story",
+        "width": 1600,
+        "height": 1185
+      },
+      "score": 6
+    }
+  ],
+  "affirmation": "About 600 young lake sturgeon have swum into Hubbard Lake, carrying the next generation with them.",
+  "counts": {
+    "health": 1,
+    "science": 7,
+    "planet": 1,
+    "energy": 2,
+    "progress": 0,
+    "community": 0,
+    "wellbeing": 1,
+    "kindness": 0,
+    "animals": 1,
+    "learning": 1,
+    "women": 0,
+    "poverty": 0
+  }
+}
