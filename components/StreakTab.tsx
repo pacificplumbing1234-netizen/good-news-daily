@@ -1,6 +1,6 @@
 "use client";
 
-import { BookOpen, ChevronDown, Heart, Send, Snowflake, Target, type LucideIcon } from "lucide-react";
+import { BookOpen, Heart, Send, Snowflake, Target, type LucideIcon } from "lucide-react";
 import { useEffect, useRef, useState, type CSSProperties } from "react";
 import { toast } from "sonner";
 import { CATEGORIES } from "@/lib/categories";
@@ -132,16 +132,18 @@ function FreezeInvite({ sent }: { sent: number }) {
 }
 
 /**
- * The Streak tab, kept to four things (2026-12-12, "less is more"): the day
- * count with today's progress, this month's calendar, a short list (streak
- * freeze, weekly recap, milestones) and three totals. The first
- * visit after earning the day plays a small celebration (the flame lights,
- * the number rolls over).
+ * The Streak tab: the day count with today's progress, the week in flames
+ * (and the way in to the weekly recap), this month's calendar, the streak
+ * freeze, the milestone badges and three totals. The first visit after earning
+ * the day plays a small celebration (the flame lights, the number rolls over).
  *
- * What went: the page title, a second headline in the hero, the separate
- * "Today" card (its bar is in the hero), the week's seven flames (the calendar
- * shows the same days), the invitation while freezes are left, the always-open
- * grid of twelve badges, and the note at the foot.
+ * It was slimmed hard on 2026-12-12 ("less is more") and some of it came back
+ * the same day ("you took out a little too much ... bring back the icons and
+ * some of the personality, not all of it"). Back: the hero's headline, the
+ * week's seven flames, an icon on the freeze, the badges in view. Still out:
+ * the page title, the separate "Today" card (its bar is in the hero), the
+ * invitation while freezes are left, the yearly goal, the two invite badges,
+ * and the note at the foot.
  */
 export function StreakTab() {
   const streak = useStreak();
@@ -162,8 +164,7 @@ export function StreakTab() {
     const seen = getSeenBadges();
     return earned.filter((k) => !seen.includes(k));
   });
-  // The badges stay folded away unless there is a new one to unlock.
-  const [badgesOpen, setBadgesOpen] = useState(() => newBadges.length > 0);
+
   // The milestones sit low on the page. A new one waits, looking locked, until
   // the reader scrolls to it, then unlocks in front of them.
   const badgesRef = useRef<HTMLUListElement>(null);
@@ -180,7 +181,7 @@ export function StreakTab() {
     );
     observer.observe(el);
     return () => observer.disconnect();
-  }, [badgesShown, loaded, badgesOpen]);
+  }, [badgesShown, loaded]);
   useEffect(() => {
     if (badgesShown && earnedKey) markBadgesSeen(earnedKey.split(","));
   }, [badgesShown, earnedKey]);
@@ -209,9 +210,8 @@ export function StreakTab() {
 
   const friends = `Send ${APP_NAME} to ${INVITES_PER_FREEZE} friends`;
 
-  // One line under the number. A headline only for a moment that earns one:
-  // the day just done, or a streak that can still be brought back.
-  let title: string | null = null;
+  // A headline and one line under the number.
+  let title: string;
   let sub: string;
   if (streak.repair && !celebrate) {
     title = `Save your ${streak.repair.days} day streak`;
@@ -220,13 +220,17 @@ export function StreakTab() {
     title = milestoneTitle(n) ?? `Day ${n} done!`;
     sub = `Come back tomorrow to make it ${n + 1}.`;
   } else if (streak.doneToday) {
-    sub = `Done for today. Come back tomorrow to make it ${n + 1}.`;
+    title = "Today’s done.";
+    sub = `Come back tomorrow to make it ${n + 1}.`;
   } else if (n > 0) {
+    title = "Keep it going";
     sub = `Read ${plural(left, "more story", "more stories")} today to make it ${n + 1}.`;
   } else if (streak.total > 0) {
-    sub = `Read ${plural(goal, "story", "stories")} today to start a new streak.`;
+    title = "Start a new streak";
+    sub = `Read ${plural(goal, "story", "stories")} today to light the flame.`;
   } else {
-    sub = `Read ${plural(goal, "story", "stories")} in a day to start your streak.`;
+    title = "Start your streak";
+    sub = `Read ${plural(goal, "story", "stories")} in a day to light the flame.`;
   }
 
   const cal = monthCalendar(streak);
@@ -288,7 +292,7 @@ export function StreakTab() {
           <span className="sr-only">{n} </span>
           day streak
         </p>
-        {title && <h2 className="streak-hero-title">{title}</h2>}
+        <h2 className="streak-hero-title">{title}</h2>
         <p className="streak-hero-sub">{sub}</p>
         {/* Today's goal, as a thin bar under the line that states it. */}
         {!streak.doneToday && goal > 0 && (
@@ -314,6 +318,8 @@ export function StreakTab() {
 
       {/* A streak worth losing is the moment a profile makes sense (only when profiles are on). */}
       <KeepSafeRow streak={n} />
+
+      <WeekCard />
 
       <section className="cal" aria-labelledby="cal-title">
         <h2 id="cal-title">{cal.title}</h2>
@@ -345,7 +351,14 @@ export function StreakTab() {
       </section>
 
       <div className="s-list">
-        <div className="s-row" data-open={outOfFreezes || streak.repair ? "" : undefined}>
+        <div
+          className="s-row"
+          data-open={outOfFreezes || streak.repair ? "" : undefined}
+          data-empty={outOfFreezes ? "" : undefined}
+        >
+          <span className="s-row-icon" aria-hidden="true">
+            <Snowflake />
+          </span>
           <span className="s-row-text">
             <strong>Streak freeze</strong>
             <span>{freezeLine}</span>
@@ -358,54 +371,39 @@ export function StreakTab() {
         </div>
         {(outOfFreezes || streak.repair) && <FreezeInvite sent={streak.invites} />}
 
-        {/* The weekly recap: one line, opening what it always opened. */}
-        <WeekCard />
-
-        <button
-          type="button"
-          className="s-row"
-          aria-expanded={badgesOpen}
-          aria-controls="badges"
-          onClick={() => setBadgesOpen((open) => !open)}
-        >
+        <div className="s-row s-row-head">
           <span className="s-row-text">
-            <strong>
-              Milestones
-              {newBadges.length > 0 && !badgesShown && <em className="s-tag">New</em>}
-            </strong>
+            <strong>Milestones</strong>
           </span>
           <span className="s-row-go">
             {earned.length} of {all.length}
-            <ChevronDown aria-hidden="true" data-open={badgesOpen ? "" : undefined} />
           </span>
-        </button>
+        </div>
       </div>
 
-      {badgesOpen && (
-        <ul className="badges" id="badges" ref={badgesRef}>
-          {all.map((b) => {
-            const Icon = b.icon;
-            const fresh = newBadges.indexOf(b.key);
-            const earned = b.have >= b.need && (fresh < 0 || badgesShown);
-            return (
-              <li
-                key={b.key}
-                data-earned={earned ? "" : undefined}
-                data-new={fresh >= 0 && badgesShown ? "" : undefined}
-                style={{ "--badge": b.color, "--i": Math.max(0, fresh) } as CSSProperties}
-              >
-                <span className="badge-coin" aria-hidden="true">
-                  <Icon />
-                </span>
-                <span className="badge-title">{b.title}</span>
-                <span className="badge-progress">
-                  {earned ? "Earned" : `${Math.min(b.have, b.need)} of ${b.need}`}
-                </span>
-              </li>
-            );
-          })}
-        </ul>
-      )}
+      <ul className="badges" ref={badgesRef}>
+        {all.map((b) => {
+          const Icon = b.icon;
+          const fresh = newBadges.indexOf(b.key);
+          const earned = b.have >= b.need && (fresh < 0 || badgesShown);
+          return (
+            <li
+              key={b.key}
+              data-earned={earned ? "" : undefined}
+              data-new={fresh >= 0 && badgesShown ? "" : undefined}
+              style={{ "--badge": b.color, "--i": Math.max(0, fresh) } as CSSProperties}
+            >
+              <span className="badge-coin" aria-hidden="true">
+                <Icon />
+              </span>
+              <span className="badge-title">{b.title}</span>
+              <span className="badge-progress">
+                {earned ? "Earned" : `${Math.min(b.have, b.need)} of ${b.need}`}
+              </span>
+            </li>
+          );
+        })}
+      </ul>
 
       <dl className="streak-stats">
         <div>

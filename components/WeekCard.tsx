@@ -1,6 +1,6 @@
 "use client";
 
-import { ChevronRight } from "lucide-react";
+import { Play, Snowflake } from "lucide-react";
 import { useEffect, useMemo, useState } from "react";
 import { useJournal } from "@/lib/journal";
 import {
@@ -13,17 +13,19 @@ import {
 import { useSavedStories } from "@/lib/saved";
 import { useStreak } from "@/lib/streak";
 import { RecapPlayer } from "./Recap";
+import { FlameMark } from "./Streak";
 
 const plural = (n: number, one: string, many: string) => `${n} ${n === 1 ? one : many}`;
 
 /**
- * "Your week in good news" on the Streak tab: one row in the list. From Sunday
- * it offers last week's recap (marked New until it has been watched). Before a
- * first finished week exists it offers a sneak peek of the week in progress,
- * and with nothing read yet there is no row at all.
+ * "Your week in good news" on the Streak tab. From Sunday it offers last
+ * week's recap (bright until it has been watched). Before a first finished
+ * week exists it shows the week in progress as seven days of flames, with a
+ * sneak peek.
  *
- * Until 2026-12-12 this was a card with the week's seven days as flames. The
- * calendar above it shows the same days.
+ * It was cut to a single text row on 2026-12-12 and put back the same day:
+ * Blake missed the icons and the character. What stayed out is the sentence
+ * saying when the recap arrives.
  */
 export function WeekCard() {
   const journal = useJournal();
@@ -70,28 +72,64 @@ export function WeekCard() {
   return (
     <>
       {ready ? (
-        <button type="button" className="s-row" aria-haspopup="dialog" onClick={() => play("ready")}>
-          <span className="s-row-text">
-            <strong>
-              Your week in good news
-              {fresh && <em className="s-tag">New</em>}
-            </strong>
-            <span>{ready.label}</span>
+        <button
+          type="button"
+          className="week-card"
+          data-fresh={fresh ? "" : undefined}
+          aria-haspopup="dialog"
+          onClick={() => play("ready")}
+        >
+          <span className="week-card-text">
+            {fresh && <span className="week-new">New</span>}
+            <strong>Your week in good news</strong>
+            <span>
+              {fresh ? `${ready.label} · ${plural(ready.stories, "story", "stories")}` : `${ready.label} · Watch again`}
+            </span>
           </span>
-          <ChevronRight aria-hidden="true" />
-        </button>
-      ) : soFar.stories > 0 ? (
-        <button type="button" className="s-row" aria-haspopup="dialog" onClick={() => play("soFar")}>
-          <span className="s-row-text">
-            <strong>Your week so far</strong>
-            <span>{plural(soFar.stories, "story", "stories")}</span>
-          </span>
-          <span className="s-row-go">
-            Sneak peek
-            <ChevronRight aria-hidden="true" />
+          <span className="week-play" aria-hidden="true">
+            <Play />
           </span>
         </button>
-      ) : null}
+      ) : (
+        <section className="week-card week-card-soon" aria-labelledby="week-title">
+          <div className="week-card-text">
+            <strong id="week-title">{soFar.stories > 0 ? "Your week so far" : "Your week in good news"}</strong>
+            <span>
+              {soFar.stories > 0
+                ? `${plural(soFar.stories, "story", "stories")}${
+                    soFar.countries.length >= 2 ? ` from ${soFar.countries.length} countries` : ""
+                  }`
+                : "Your first recap arrives on Sunday."}
+            </span>
+          </div>
+          <div className="week-dots" aria-hidden="true">
+            {soFar.days.map((d) => (
+              <span
+                key={d.day}
+                data-read={d.read ? "" : undefined}
+                data-frozen={d.frozen ? "" : undefined}
+                data-today={d.isToday ? "" : undefined}
+              >
+                <b>{d.read ? <FlameMark /> : d.frozen ? <Snowflake /> : null}</b>
+                {d.letter}
+              </span>
+            ))}
+          </div>
+          {soFar.stories > 0 && (
+            <div className="week-foot">
+              <button
+                type="button"
+                className="btn btn-quiet btn-small"
+                aria-haspopup="dialog"
+                onClick={() => play("soFar")}
+              >
+                <Play aria-hidden="true" />
+                Sneak peek
+              </button>
+            </div>
+          )}
+        </section>
+      )}
 
       <RecapPlayer recap={recap} open={open} onOpenChange={setOpen} />
     </>

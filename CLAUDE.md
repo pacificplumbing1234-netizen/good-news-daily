@@ -344,3 +344,16 @@ Blake: the app has a lot of good features and needs to be more concise. His exam
 - **Not checked**: a real phone; the recap's "New" tag on a Sunday; the yearly goal row once a goal is set.
 - **The yearly goal is removed** (Blake said yes the same afternoon: it overlapped the streak and the milestones). Gone: `components/YearGoal.tsx`, `lib/year-goal.ts`, its row on the Streak tab, its toasts (quarters reached, the New Year invitation), its styles, and its mention on the About page. The fifteenth and sixteenth batches describe it as it was; do not rebuild it from those notes. A reader who had set a goal keeps a `gnd:year` entry in their browser that nothing reads. `.year-row` in the stylesheet is not a leftover: the profile's "keep your streak safe" row uses it.
 - **Other whole features he was told are candidates, not removed**: Today's number, milestones, the text size setting, "Share my streak". The weekly recap, saving, sharing a story, the streak with freezes, story types and the morning habit sheet are the ones doing the work.
+
+## Twenty-third batch (2026-12-12, later): some of it back
+
+Blake, after seeing the slim version: "I think you took out a little too much. I did like our preferences, how it had the little icons, and I think the streak page could use a little bit more ... bring back the icons and some of the personality, not all of it, but tasteful."
+
+**What this corrects in the twenty-second batch: words were the clutter, not the icons.** Cutting sentences, repeated facts and leftover boxes was right and stays. Cutting the small colored icons and the flames took the character with it. When trimming again, cut text first and leave the things that make the app look like itself.
+
+- **Back**:
+  - Saved tab: the "Your feed" card with the twelve story-type icons (lit when on), as it was.
+  - Streak tab: the hero's headline ("Keep it going", "Today's done."), the week in seven flames with "Sneak peek" (and the bright "New" card on a Sunday), a snowflake on the streak freeze line, and the milestone badges in view under a heading with the count ("5 of 10").
+- **Still out** (do not put these back without being asked): the day's line, label and story count on the welcome tile; the AI note on each story; the stage's explaining sentence; the date on today's card counters; "minutes well spent", the second countdown line, "Back to the top" and the leftover picks card on the end screen; the helper sentences in Settings; on the Streak tab the page title, the separate Today card, the sentence about when the recap arrives, the invitation while a freeze is left, the two invite badges, the note at the foot; and the yearly goal.
+- The Streak tab is about 1,550px tall at phone size: 1,970 before any of this, 1,000 at its slimmest.
+- **Checked** at phone size on the dev site: the Streak tab top to bottom and the Saved tab. **Not checked**: a real phone, and the recap's Sunday card.

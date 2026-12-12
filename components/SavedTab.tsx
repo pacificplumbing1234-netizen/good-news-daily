@@ -98,9 +98,8 @@ function Tile({ story, onOpen }: { story: Story; onOpen: () => void }) {
 }
 
 /**
- * The reader's settings in one line on the Saved view: how many story types
- * are on, and the daily goal. Tapping it opens the Settings view. (Until
- * 2026-12-12 it was a card with twelve lit circles: more icons than it earned.)
+ * The reader's settings at a glance, on the Saved view: which story types are
+ * on (a lit circle each) and the daily goal. Tapping it opens the Settings view.
  */
 function FeedCard({ onChange }: { onChange: () => void }) {
   const prefs = usePrefs();
@@ -116,12 +115,30 @@ function FeedCard({ onChange }: { onChange: () => void }) {
       aria-label={`Your feed: ${types}, goal ${prefs.goal} stories a day. Change in Settings`}
       onClick={onChange}
     >
-      <span className="feed-card-sum" aria-hidden="true">
-        {types} · {prefs.goal} a day
+      <span className="feed-card-head" aria-hidden="true">
+        <span>Your feed</span>
+        <span className="feed-card-change">
+          Change
+          <ChevronRight />
+        </span>
       </span>
-      <span className="feed-card-change" aria-hidden="true">
-        Change
-        <ChevronRight />
+      <span className="feed-dots" aria-hidden="true">
+        {CATEGORY_IDS.map((id) => {
+          const Icon = CATEGORY_ICONS[id];
+          return (
+            <span
+              key={id}
+              className="feed-dot"
+              style={categoryVars(id)}
+              data-on={hidden.has(id) ? undefined : ""}
+            >
+              <Icon />
+            </span>
+          );
+        })}
+      </span>
+      <span className="feed-card-sum" aria-hidden="true">
+        {types} · Goal: {prefs.goal} a day
       </span>
     </button>
   );
