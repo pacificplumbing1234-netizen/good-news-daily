@@ -11,8 +11,8 @@ const FLICK_PX_PER_MS = 0.35;
 
 /**
  * The welcome tile: what a visitor sees first on the home page, before they
- * have read anything today. Name, one line on what this is, and what to do
- * next. It sits over the feed like a curtain and lifts away on a swipe up, a
+ * have read anything today. Name, one line on what this is, a fresh line on
+ * what is in today's edition, and what to do next. It sits over the feed like a curtain and lifts away on a swipe up, a
  * scroll, a tap on the cue, or a key, leaving the first story underneath.
  *
  * Readers who already started today's edition never see it: a line of CSS
@@ -23,6 +23,7 @@ export function Cover({
   date,
   dateLabel,
   total,
+  hello,
   enabled,
   onDone,
 }: {
@@ -31,6 +32,8 @@ export function Cover({
   /** "Friday, December 11" */
   dateLabel: string;
   total: number;
+  /** the day's opening line, naming two or three of its stories (not every edition has one) */
+  hello?: string;
   /** false while another tab covers the feed, so keys are left alone */
   enabled: boolean;
   onDone: () => void;
@@ -127,9 +130,21 @@ export function Cover({
         <Sunrise className="cover-mark" aria-hidden="true" />
         <h2>{APP_NAME}</h2>
         <p className="cover-line">Positive stories from around the world, fresh every morning.</p>
-        <p className="cover-meta">
-          {dateLabel} · {total} stories
-        </p>
+        {/* The slogan says what this is. The day's line says why to look today:
+            specific things, never adjectives (pipeline/hello.ts). */}
+        {hello ? (
+          <div className="cover-today">
+            <p className="cover-today-label">
+              Today <span>· {dateLabel}</span>
+            </p>
+            <p className="cover-today-line">{hello}</p>
+            <p className="cover-meta">{total} stories</p>
+          </div>
+        ) : (
+          <p className="cover-meta">
+            {dateLabel} · {total} stories
+          </p>
+        )}
       </div>
 
       <button type="button" className="cover-cue" onClick={leave}>

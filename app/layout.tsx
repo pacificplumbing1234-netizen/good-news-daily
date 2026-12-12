@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import { Newsreader } from "next/font/google";
 import Script from "next/script";
 import { Toaster } from "sonner";
+import { Offline } from "@/components/Offline";
 import { VisitCounts } from "@/components/VisitCounts";
 import { PREFS_HEAD_SCRIPT } from "@/lib/prefs-script";
 import { APP_NAME, APP_TAGLINE } from "@/lib/share";
@@ -55,6 +56,8 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         {/* Cookie-free visit counts (Vercel Web Analytics). No cookies, no ids; home-page
             visits carry one word: new, returning or daily. See components/VisitCounts.tsx. */}
         <VisitCounts />
+        {/* Offline reading: keeps the day's edition on the phone (public/sw.js). */}
+        <Offline />
         <Toaster
           theme="dark"
           position="top-center"

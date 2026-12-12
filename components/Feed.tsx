@@ -15,7 +15,7 @@ import { affirmationFor } from "@/lib/affirmations";
 import { buzz } from "@/lib/buzz";
 import { dayShareText } from "@/lib/day-share";
 import { GUESS_AFTER, guessFor, guessResult } from "@/lib/guess";
-import { useHabitOffer } from "@/lib/habit";
+import { readDevice, useHabitOffer } from "@/lib/habit";
 import { daysBetween, formatEditionDate, formatLongDate, pacificToday } from "@/lib/format";
 import { addReadingTime, logReads } from "@/lib/journal";
 import { localDay } from "@/lib/local";
@@ -39,7 +39,7 @@ import { EndScreen, type EditionNumber } from "./EndScreen";
 import { GuessCard } from "./GuessCard";
 import { SetupSheet } from "./SetupSheet";
 import { ShareDay } from "./ShareDay";
-import { StoryCard } from "./StoryCard";
+import { StoryCard, photoUrl } from "./StoryCard";
 import { StoryDrawer } from "./StoryDrawer";
 import { TodayList, type ListRow } from "./TodayList";
 
@@ -578,6 +578,22 @@ export function Feed({
     setDayOpen(true);
   }, [byId, dateLabel, guess, edition.date]);
 
+  // On the home-screen app, save the whole day's photos once the page is
+  // quiet, so the edition reads complete with no signal. Browser tabs keep
+  // only what was looked at, and a phone asking to save data is left alone.
+  useEffect(() => {
+    if (archive || !("serviceWorker" in navigator) || !readDevice().standalone) return;
+    if ((navigator as Navigator & { connection?: { saveData?: boolean } }).connection?.saveData) return;
+    const timer = window.setTimeout(() => {
+      const urls = edition.stories.map(photoUrl).filter((u): u is string => u !== null);
+      if (urls.length === 0) return;
+      void navigator.serviceWorker.ready
+        .then((registration) => registration.active?.postMessage({ type: "warm", urls }))
+        .catch(() => undefined);
+    }, 4000);
+    return () => window.clearTimeout(timer);
+  }, [archive, edition.stories]);
+
   // A page left open overnight (a home-screen app wakes up this way) still
   // shows yesterday. Once the next edition is due, look for it whenever the
   // page comes back into view: move straight to it if nothing has been read
@@ -727,6 +743,7 @@ export function Feed({
           date={edition.date}
           dateLabel={formatLongDate(edition.date)}
           total={total}
+          hello={edition.hello}
           enabled={storiesShowing}
           onDone={liftCover}
         />

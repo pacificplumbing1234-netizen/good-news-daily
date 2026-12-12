@@ -683,6 +683,46 @@ html[data-filtered] .feed:not([data-ready]) {
   text-wrap: balance;
 }
 
+/* The day's line: set apart under a hairline, a size up from the slogan. */
+.cover-today {
+  margin-top: 1.5rem;
+  padding-top: 1.375rem;
+  max-width: 19rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border-top: 1px solid rgb(246 239 228 / 0.14);
+}
+
+.cover-today-label {
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--color-energy);
+}
+
+.cover-today-label span {
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  color: var(--color-paper-faint);
+}
+
+.cover-today-line {
+  margin-top: 0.6rem;
+  font-family: var(--font-serif);
+  font-optical-sizing: auto;
+  font-size: clamp(1.375rem, 6.2vw, 1.625rem);
+  font-weight: 500;
+  line-height: 1.2;
+  letter-spacing: -0.012em;
+  text-wrap: balance;
+}
+
+.cover-today .cover-meta {
+  margin-top: 0.875rem;
+}
+
 .cover-meta {
   margin-top: 1.25rem;
   font-size: 0.8125rem;
@@ -2953,6 +2993,21 @@ html[data-filtered] .feed:not([data-ready]) {
   padding-left: 0.25rem;
   font-size: 0.9375rem;
   font-weight: 650;
+}
+
+/* The month's name, and how many days of it were read. */
+.cal-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-right: 0.25rem;
+}
+
+.cal-head span {
+  font-size: 0.8125rem;
+  font-variant-numeric: tabular-nums;
+  color: var(--color-paper-faint);
 }
 
 .cal-grid {
@@ -5394,4 +5449,267 @@ button.week-card:active {
   font-size: 0.75rem;
   line-height: 1.45;
   color: var(--color-paper-faint);
+}
+
+/* ============================================================== yearly goal */
+
+/* One slim line under the streak. The detail lives in its sheet. */
+.year-row {
+  position: relative;
+  margin-top: 0.75rem;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  min-height: 3.75rem;
+  padding: 0.625rem 0.75rem 0.7rem 0.875rem;
+  border-radius: 1.125rem;
+  background: var(--color-ink-2);
+  border: 1px solid var(--color-line);
+  text-align: left;
+  overflow: hidden;
+  cursor: pointer;
+  transition: transform 160ms var(--ease-out);
+}
+
+.year-row:active {
+  transform: scale(0.985);
+}
+
+.year-row-icon {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 2.25rem;
+  height: 2.25rem;
+  border-radius: 50%;
+  background: rgb(255 198 77 / 0.14);
+  color: var(--color-energy);
+}
+
+.year-row-icon svg {
+  width: 1.15rem;
+  height: 1.15rem;
+}
+
+.year-row-text {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.1rem;
+}
+
+.year-row-text strong {
+  font-size: 0.9375rem;
+  font-weight: 650;
+  font-variant-numeric: tabular-nums;
+}
+
+.year-row-text span {
+  font-size: 0.8125rem;
+  line-height: 1.35;
+  color: var(--color-paper-faint);
+}
+
+.year-row > svg {
+  flex: none;
+  width: 1rem;
+  height: 1rem;
+  color: var(--color-paper-faint);
+}
+
+/* A hairline of progress along the bottom edge. */
+.year-row-bar {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 3px;
+  background: rgb(246 239 228 / 0.06);
+}
+
+.year-row-bar i,
+.year-bar i {
+  display: block;
+  width: var(--w);
+  height: 100%;
+  background: linear-gradient(90deg, #ffc64d, #ff7a2f);
+}
+
+/* Choosing a goal: three plans, each a range. */
+.plans {
+  margin-top: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.plan {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  min-height: 4rem;
+  padding: 0.75rem 0.875rem 0.75rem 1rem;
+  border-radius: 1rem;
+  background: rgb(246 239 228 / 0.04);
+  border: 1px solid rgb(246 239 228 / 0.1);
+  text-align: left;
+  cursor: pointer;
+  transition:
+    background-color 160ms ease,
+    border-color 160ms ease,
+    transform 140ms var(--ease-out);
+}
+
+.plan:active {
+  transform: scale(0.985);
+}
+
+.plan[data-on] {
+  background: rgb(255 154 60 / 0.12);
+  border-color: rgb(255 154 60 / 0.55);
+}
+
+.plan-text {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+}
+
+.plan-text strong {
+  font-family: var(--font-serif);
+  font-optical-sizing: auto;
+  font-size: 1.25rem;
+  font-weight: 500;
+  line-height: 1.15;
+  letter-spacing: -0.01em;
+}
+
+.plan-text span {
+  font-size: 0.875rem;
+  font-variant-numeric: tabular-nums;
+  color: var(--color-paper-dim);
+}
+
+.plan-check {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 1.5rem;
+  height: 1.5rem;
+  border-radius: 50%;
+  border: 1.5px solid rgb(246 239 228 / 0.25);
+  color: var(--color-ink);
+}
+
+.plan[data-on] .plan-check {
+  border-color: var(--color-flame);
+  background: var(--color-flame);
+}
+
+.plan-check svg {
+  width: 0.9rem;
+  height: 0.9rem;
+  stroke-width: 3;
+}
+
+.plan-note {
+  margin-top: 0.875rem;
+  font-size: 0.8125rem;
+  line-height: 1.5;
+  color: var(--color-paper-faint);
+  text-wrap: pretty;
+}
+
+/* How the year is going. */
+.year-big {
+  margin-top: 1.5rem;
+  display: flex;
+  align-items: baseline;
+  gap: 0.6rem;
+}
+
+.year-big strong {
+  font-family: var(--font-serif);
+  font-optical-sizing: auto;
+  font-size: 4.5rem;
+  font-weight: 500;
+  line-height: 0.9;
+  letter-spacing: -0.035em;
+  font-variant-numeric: tabular-nums;
+  background: linear-gradient(180deg, #ffd25e, #ff7a2f);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.year-big span {
+  font-size: 1rem;
+  color: var(--color-paper-dim);
+}
+
+.year-bar {
+  margin-top: 1.125rem;
+  height: 0.625rem;
+  border-radius: 999px;
+  background: rgb(246 239 228 / 0.08);
+  overflow: hidden;
+}
+
+.year-bar i {
+  border-radius: inherit;
+  min-width: 0.625rem;
+}
+
+.year-ends {
+  margin-top: 0.5rem;
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  font-size: 0.8125rem;
+  font-variant-numeric: tabular-nums;
+  color: var(--color-paper-faint);
+}
+
+/* Before the year starts: ten places for the head start. */
+.year-head {
+  margin-top: 1.125rem;
+  display: flex;
+  gap: 0.375rem;
+}
+
+.year-head i {
+  flex: 1;
+  max-width: 1.75rem;
+  height: 0.625rem;
+  border-radius: 999px;
+  background: rgb(246 239 228 / 0.1);
+}
+
+.year-head i[data-on] {
+  background: linear-gradient(90deg, #ffc64d, #ff7a2f);
+}
+
+.year-pace {
+  margin-top: 1.125rem;
+  font-size: 1.0625rem;
+  line-height: 1.45;
+  text-wrap: pretty;
+}
+
+.year-actions {
+  margin-top: 1.375rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem 1.25rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .year-row:active,
+  .plan:active {
+    transform: none;
+  }
 }

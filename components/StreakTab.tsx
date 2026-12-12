@@ -24,6 +24,7 @@ import { SettingsSheet } from "./SettingsSheet";
 import { ShareStreak } from "./ShareStreak";
 import { FlameIcon } from "./Streak";
 import { WeekCard } from "./WeekCard";
+import { YearGoal } from "./YearGoal";
 
 // Sparks that burst out of the flame when the day is celebrated. Fixed values.
 const SPARKS: { a: string; r: string; c: CategoryId; s: string; delay: string }[] = [
@@ -181,6 +182,7 @@ export function StreakTab() {
   }
 
   const cal = monthCalendar(streak);
+  const monthDays = cal.weeks.flat().filter((d) => d?.done).length;
 
   // Streak freezes: how many are ready, and how to earn the next.
   const next = streak.nextFreezeIn;
@@ -247,6 +249,9 @@ export function StreakTab() {
         {n >= 1 && <ShareStreak days={n} />}
       </div>
 
+      {/* The long view, kept to one line: the yearly goal (lib/year-goal.ts). */}
+      <YearGoal />
+
       <WeekCard />
 
       <div className="goal-card">
@@ -290,7 +295,14 @@ export function StreakTab() {
       </div>
 
       <section className="cal" aria-labelledby="cal-title">
-        <h2 id="cal-title">{cal.title}</h2>
+        <div className="cal-head">
+          <h2 id="cal-title">{cal.title}</h2>
+          {monthDays > 0 && (
+            <span>
+              {monthDays} {monthDays === 1 ? "day" : "days"} read
+            </span>
+          )}
+        </div>
         <div className="cal-grid">
           {WEEKDAY_LETTERS.map((l, i) => (
             <span key={i} className="cal-letter" aria-hidden="true">

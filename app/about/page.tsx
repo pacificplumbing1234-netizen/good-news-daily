@@ -71,17 +71,19 @@ export default function About() {
         reporting lives.
       </p>
       <p>
-        Summaries are written by software and can be wrong. If something looks off, the original
+        Summaries, and the one line about the day on the welcome screen, are written by software
+        and can be wrong. If something looks off, the original
         story is one tap away, and we would like to hear about it.
       </p>
 
       <h2>Privacy</h2>
       <p>
-        No accounts, no login, no cookies, and no ads. Your reading progress, your streak, the
-        stories you save, and the tally behind your weekly recap (how many stories of each kind
+        No accounts, no login, no cookies, and no ads. Your reading progress, your streak, your
+        yearly goal, the stories you save, and the tally behind your weekly recap (how many stories of each kind
         you read, which countries they came from, and at what hour) are kept only in your own
         browser. We never receive them, and clearing your browser&rsquo;s data clears them too.
         A morning reminder, if you set one, lives in your own calendar; we keep no record of it.
+        Your browser also keeps a copy of the day&rsquo;s edition so it opens without a connection.
       </p>
       <p>
         We count page visits with a cookie-free counter (Vercel Web Analytics), so we can tell

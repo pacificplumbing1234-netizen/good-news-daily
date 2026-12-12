@@ -34,6 +34,8 @@ export interface PastEdition {
   date: string;
   affirmation: string;
   headlines: string[];
+  /** that day's opening line, when it had one */
+  hello: string;
 }
 
 /** The last few published editions before `today`, newest first. */
@@ -53,7 +55,7 @@ export function loadRecentEditions(today: string, days: number): PastEdition[] {
   }
   const out: PastEdition[] = [];
   for (const date of files) {
-    const e = readJson<{ affirmation?: string; stories?: { headline?: string }[] } | null>(
+    const e = readJson<{ affirmation?: string; hello?: string; stories?: { headline?: string }[] } | null>(
       path.join(EDITIONS_DIR, `${date}.json`),
       null,
     );
@@ -61,6 +63,7 @@ export function loadRecentEditions(today: string, days: number): PastEdition[] {
     out.push({
       date,
       affirmation: e.affirmation ?? "",
+      hello: e.hello ?? "",
       headlines: (e.stories ?? []).map((s) => s.headline ?? "").filter(Boolean),
     });
   }

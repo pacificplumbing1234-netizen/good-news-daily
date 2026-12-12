@@ -9,6 +9,7 @@ import os from "node:os";
 import path from "node:path";
 import pLimit from "p-limit";
 import { affirm } from "./affirm";
+import { writeHello } from "./hello";
 import { dedupe, dropRepeatHeadlines } from "./dedupe";
 import { enrich } from "./enrich";
 import { fetchText } from "./fetch";
@@ -275,8 +276,12 @@ async function main() {
   );
   report.affirmation = aff;
 
+  // 10b. The opening line for the welcome tile. A day without one is fine.
+  const hello = await writeHello(stories, log, recent.map((p) => p.hello).filter(Boolean));
+  report.hello = hello;
+
   // 11. Write
-  const edition = buildEdition(date, stories, aff.affirmation);
+  const edition = buildEdition(date, stories, aff.affirmation, hello.hello);
 
   // 12. Safety valves
   if (stories.length < 20) warn(`only ${stories.length} stories today (published anyway)`);
@@ -315,6 +320,7 @@ async function main() {
     console.log(`${String(i + 1).padStart(2)}. [${s.category}] ${s.headline} (${s.source.name})`),
   );
   console.log(`\nAffirmation: ${edition.affirmation}`);
+  console.log(`Opening line: ${edition.hello ?? `(none: ${hello.note ?? "no line passed the checks"})`}`);
 }
 
 main().catch((err) => {

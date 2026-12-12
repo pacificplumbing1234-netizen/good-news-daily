@@ -68,6 +68,19 @@ const nextConfig: NextConfig = {
     // An edition's photos never change, so keep the resized copies for a month.
     minimumCacheTTL: 2_678_400,
   },
+  // The offline worker must never be served from a cache, or a faulty copy
+  // could not be replaced.
+  async headers() {
+    return [
+      {
+        source: "/sw.js",
+        headers: [
+          { key: "Content-Type", value: "application/javascript; charset=utf-8" },
+          { key: "Cache-Control", value: "no-cache, no-store, must-revalidate" },
+        ],
+      },
+    ];
+  },
   turbopack: {
     rules: {
       "*.css": {

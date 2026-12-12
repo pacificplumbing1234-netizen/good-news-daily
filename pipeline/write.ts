@@ -48,10 +48,17 @@ export function toStories(enriched: Enriched[], images: Map<string, StoryImage>)
   });
 }
 
-export function buildEdition(date: string, stories: Story[], affirmation: string): Edition {
+export function buildEdition(date: string, stories: Story[], affirmation: string, hello?: string): Edition {
   const counts = Object.fromEntries(CATEGORY_IDS.map((c) => [c, 0])) as Record<CategoryId, number>;
   for (const s of stories) counts[s.category]++;
-  return { date, generatedAt: new Date().toISOString(), stories, affirmation, counts };
+  return {
+    date,
+    generatedAt: new Date().toISOString(),
+    stories,
+    affirmation,
+    ...(hello ? { hello } : {}),
+    counts,
+  };
 }
 
 export function writeEdition(edition: Edition): void {

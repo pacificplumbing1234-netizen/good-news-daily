@@ -79,5 +79,11 @@ export interface Edition {
   generatedAt: string;
   stories: Story[];
   affirmation: string;
+  /**
+   * The day's opening line for the welcome tile: one sentence naming two or
+   * three of the day's stories (pipeline/hello.ts). Editions from before
+   * 2026-12-12, and days when no line passed the checks, have none.
+   */
+  hello?: string;
   counts: Record<CategoryId, number>;
 }

@@ -23,6 +23,7 @@ import {
   useRecapWaiting,
 } from "@/lib/recap";
 import { settleStreak, useCelebratedDay, useStreak } from "@/lib/streak";
+import { askOpenYearGoal, takeCheer, takeNewYearAsk } from "@/lib/year-goal";
 import { SavedTab } from "./SavedTab";
 import { HabitHost } from "./HabitSheet";
 import { FlameIcon } from "./Streak";
@@ -101,6 +102,44 @@ export function AppShell({ children }: { children: ReactNode }) {
       },
     });
   }, [setTab]);
+
+  // The yearly goal: a quiet cheer at each quarter of it, and around New Year
+  // (once, right after a day's reading is done) an invitation to set one.
+  const streak = useStreak();
+  useEffect(() => {
+    if (!streak) return;
+    const cheer = takeCheer(streak.today, streak.days);
+    if (cheer) {
+      const title =
+        cheer.quarter === 100
+          ? `You reached your ${cheer.year} goal`
+          : cheer.quarter === 75
+            ? `Three quarters of your ${cheer.year} goal`
+            : cheer.quarter === 50
+              ? `Halfway to your ${cheer.year} goal`
+              : `A quarter of your ${cheer.year} goal`;
+      toast(title, {
+        id: "year",
+        duration: 6000,
+        description: `${cheer.done} good-news days${cheer.quarter === 100 ? ". Everything from here is a bonus." : " so far."}`,
+      });
+    }
+    if (!streak.doneToday) return;
+    const year = takeNewYearAsk(streak.today);
+    if (year) {
+      toast(`Set a goal for ${year}?`, {
+        id: "year",
+        duration: 10_000,
+        action: {
+          label: "Pick one",
+          onClick: () => {
+            askOpenYearGoal();
+            setTab("streak");
+          },
+        },
+      });
+    }
+  }, [streak, setTab]);
 
   // Home screen. Android says when the site has been installed. An iPhone
   // home-screen app starts with empty storage (Safari's does not come along),

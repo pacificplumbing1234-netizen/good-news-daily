@@ -30,6 +30,34 @@ type Burst = { key: number; x: number; y: number; tilt: number };
 /** The card column is at most 30rem wide; on phones the photo spans the screen. */
 const PHOTO_SIZES = "(min-width: 30rem) 30rem, 100vw";
 
+/**
+ * The resized photo a card will ask for on this screen (the same address the
+ * browser picks from the card's own list), or null when the story has no photo
+ * or its host is not allowed. Used to save the day's photos ahead of time for
+ * readers on the home-screen app (see the offline worker, public/sw.js).
+ */
+export function photoUrl(story: Story): string | null {
+  const url = story.image.kind !== "none" ? story.image.url : undefined;
+  if (!url) return null;
+  try {
+    const { srcSet } = getImageProps({ src: url, alt: "", fill: true, sizes: PHOTO_SIZES, quality: 70 }).props;
+    const choices = (srcSet ?? "")
+      .split(",")
+      .map((part) => {
+        const [address, width] = part.trim().split(/\s+/);
+        return { address, width: parseInt(width ?? "", 10) };
+      })
+      .filter((c) => c.address && c.width > 0)
+      .sort((a, b) => a.width - b.width);
+    // The card is as wide as the screen, up to 30rem, times the screen's density.
+    const need = Math.min(window.innerWidth, 480) * (window.devicePixelRatio || 1);
+    const pick = choices.find((c) => c.width >= need) ?? choices[choices.length - 1];
+    return pick ? new URL(pick.address, window.location.origin).href : null;
+  } catch {
+    return null;
+  }
+}
+
 type Fit = "contain" | "cover";
 
 /**
