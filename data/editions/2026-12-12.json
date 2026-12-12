@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "generatedAt": "2026-12-12T14:03:04.002Z",
+  "generatedAt": "2026-12-12T18:00:23.274Z",
   "stories": [
     {
       "id": "e36f427991eb",
@@ -422,21 +422,522 @@
         "height": 1185
       },
       "score": 6
+    },
+    {
+      "id": "3f0170016a01",
+      "slug": "physicists-send-a-message-through-a-brick-wall-using-gravity",
+      "category": "science",
+      "headline": "Physicists send a message through a brick wall using gravity",
+      "summary": "Physicists at the University of Queensland used gravity to send a one-word message through a brick wall. A gravity sensor on the other side decoded the word \"gravity\" after an old elevator's counterweight moved up and down.",
+      "whyItMatters": "Gravity cannot be blocked by ordinary materials, unlike radio waves and light.",
+      "stage": "milestone",
+      "keyNumber": {
+        "value": "4,000 pounds",
+        "label": "elevator counterweight moved to spell one word"
+      },
+      "location": {
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Live Science",
+        "url": "https://www.livescience.com/physics-mathematics/physicists-just-sent-a-message-through-a-brick-wall-using-only-gravity-and-a-1950s-elevator"
+      },
+      "publishedAt": "2026-12-12T15:00:00.000Z",
+      "image": {
+        "url": "https://cdn.mos.cms.futurecdn.net/QF4243W3T7aAkgG8DXGM4G-1920-80.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Live Science",
+        "creditUrl": "https://www.livescience.com/physics-mathematics/physicists-just-sent-a-message-through-a-brick-wall-using-only-gravity-and-a-1950s-elevator",
+        "alt": "Photo from the Live Science story",
+        "width": 1920,
+        "height": 1080
+      },
+      "score": 7
+    },
+    {
+      "id": "506955fc25c3",
+      "slug": "freezing-breast-tumors-succeeds-in-phase-iii-trial",
+      "category": "health",
+      "headline": "Freezing breast tumors succeeds in phase III trial",
+      "summary": "A less invasive outpatient procedure freezes breast cancer tumors, depriving cells of oxygen and destroying them. A new phase III trial of the procedure reports a 100% success rate.",
+      "whyItMatters": "A less invasive outpatient alternative to surgery for early-stage breast cancer.",
+      "stage": "clinical-trial",
+      "keyNumber": {
+        "value": "100%",
+        "label": "success in the phase III trial"
+      },
+      "location": {
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Good News Network",
+        "url": "https://www.goodnewsnetwork.org/instead-of-breast-cancer-surgery-tumors-can-be-frozen-phase-iii-trial-is-100-successful/"
+      },
+      "publishedAt": "2026-12-12T13:00:14.000Z",
+      "image": {
+        "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Breast-exam-mammogram-National-Cancer-Institute-0izFVmwJ5pw-unsplash.jpeg",
+        "kind": "publisher",
+        "credit": "Photo: Good News Network",
+        "creditUrl": "https://www.goodnewsnetwork.org/instead-of-breast-cancer-surgery-tumors-can-be-frozen-phase-iii-trial-is-100-successful/",
+        "alt": "Photo from the Good News Network story",
+        "width": 1400,
+        "height": 750
+      },
+      "score": 7
+    },
+    {
+      "id": "c55c70071f06",
+      "slug": "a-7-000-year-old-stone-wall-lies-under-the-atlantic-off-brit",
+      "category": "learning",
+      "headline": "A 7,000-year-old stone wall lies under the Atlantic off Brittany",
+      "summary": "An underwater find off Brittany, France, reveals a massive stone wall about 7,000 years old. It shows how ancient people faced a rising sea.",
+      "whyItMatters": "Reported to rewrite how experts understand European prehistory.",
+      "stage": "early-research",
+      "keyNumber": {
+        "value": "7,000 years",
+        "label": "old stone wall found beneath the Atlantic"
+      },
+      "location": {
+        "label": "Brittany, France",
+        "countryCode": "FR",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "ZME Science",
+        "url": "https://www.zmescience.com/science/archaeology/submerged-wall-archaeology-rep/"
+      },
+      "publishedAt": "2026-12-11T10:11:25.000Z",
+      "image": {
+        "url": "https://cdn.zmescience.com/wp-content/uploads/2025/12/undersea-wall-off-the-french-coast-1.webp",
+        "kind": "publisher",
+        "credit": "Photo: ZME Science",
+        "creditUrl": "https://www.zmescience.com/science/archaeology/submerged-wall-archaeology-rep/",
+        "alt": "Photo from the ZME Science story",
+        "width": 1200,
+        "height": 800
+      },
+      "score": 7
+    },
+    {
+      "id": "386f11b8ca9a",
+      "slug": "chemo-free-treatment-beats-standard-chemo-for-mantle-cell-ly",
+      "category": "health",
+      "headline": "Chemo-free treatment beats standard chemo for mantle cell lymphoma",
+      "summary": "Mantle cell lymphoma patients on a chemotherapy-free zanubrutinib and rituximab combination stayed alive without progression more often than those on standard chemotherapy. The phase 3 trial met its main goal, and the results were published in the New England Journal of Medicine.",
+      "whyItMatters": "Tested as a first-line option against standard chemotherapy.",
+      "stage": "clinical-trial",
+      "location": {
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Medical Xpress",
+        "url": "https://medicalxpress.com/news/2026-12-chemotherapy-free-regimen-outperforms-standard.html"
+      },
+      "publishedAt": "2026-12-12T13:00:27.000Z",
+      "image": {
+        "url": "https://scx1.b-cdn.net/csz/news/800a/2026/medical-trial.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Medical Xpress",
+        "creditUrl": "https://medicalxpress.com/news/2026-12-chemotherapy-free-regimen-outperforms-standard.html",
+        "alt": "Photo from the Medical Xpress story",
+        "width": 800,
+        "height": 530
+      },
+      "score": 6
+    },
+    {
+      "id": "9b1efb492b05",
+      "slug": "china-s-c919-jet-passes-10-million-passenger-trips",
+      "category": "progress",
+      "headline": "China's C919 jet passes 10 million passenger trips",
+      "summary": "China's domestically built C919 narrow-body jet has safely surpassed 10 million cumulative passenger trips, flying across more than 70 routes linking 27 cities. On the opening day of Airshow China, COMAC announced agreements for 210 C919 aircraft.",
+      "whyItMatters": "Beijing is working to build a domestic rival to Airbus and Boeing.",
+      "stage": "milestone",
+      "keyNumber": {
+        "value": "10 million",
+        "label": "cumulative passenger trips, just over three years after launch"
+      },
+      "location": {
+        "label": "China",
+        "countryCode": "CN",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Interesting Engineering",
+        "url": "https://interestingengineering.com/transportation/c919-hits-10-million-passenger-milestone"
+      },
+      "publishedAt": "2026-12-12T17:34:59.000Z",
+      "image": {
+        "url": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/China-Homegrown-Aircraft-1.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Interesting Engineering",
+        "creditUrl": "https://interestingengineering.com/transportation/c919-hits-10-million-passenger-milestone",
+        "alt": "Photo from the Interesting Engineering story",
+        "width": 1920,
+        "height": 1080
+      },
+      "score": 6
+    },
+    {
+      "id": "e4ee2b022bbc",
+      "slug": "drug-pair-keeps-lymphoma-under-control-longer-than-standard",
+      "category": "health",
+      "headline": "Drug pair keeps lymphoma under control longer than standard chemo",
+      "summary": "Loncastuximab tesirine-lpyl plus rituximab outperformed standard chemoimmunotherapy for diffuse large B-cell lymphoma that did not respond to first treatment or relapsed after it. The phase 3 LOTIS-5 trial results will be presented at the 68th ASH Annual Meeting.",
+      "stage": "clinical-trial",
+      "location": {
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Medical Xpress",
+        "url": "https://medicalxpress.com/news/2026-12-drug-combination-longer-disease-patients.html"
+      },
+      "publishedAt": "2026-12-12T13:00:07.000Z",
+      "image": {
+        "url": "https://scx1.b-cdn.net/csz/news/800a/2024/medical-trial.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Medical Xpress",
+        "creditUrl": "https://medicalxpress.com/news/2026-12-drug-combination-longer-disease-patients.html",
+        "alt": "Photo from the Medical Xpress story",
+        "width": 800,
+        "height": 530
+      },
+      "score": 6
+    },
+    {
+      "id": "979d7781b73f",
+      "slug": "greek-parliament-approves-rules-for-sharing-renewable-electr",
+      "category": "energy",
+      "headline": "Greek parliament approves rules for sharing renewable electricity locally",
+      "summary": "Greece's parliament passed a law allowing households, councils, and businesses to generate and share renewable electricity. The law caps shared capacity per scheme at 6 MW and urges councils to dedicate at least 10% of shared energy to low-income households.",
+      "whyItMatters": "Members can also export surplus electricity to the grid",
+      "stage": "approved",
+      "keyNumber": {
+        "value": "6 MW",
+        "label": "of renewable capacity shared per scheme"
+      },
+      "location": {
+        "label": "Greece",
+        "countryCode": "GR",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "pv magazine",
+        "url": "https://www.pv-magazine.com/2026/12/12/greece-passes-law-letting-households-businesses-share-renewable-power/"
+      },
+      "publishedAt": "2026-12-12T09:00:00.000Z",
+      "image": {
+        "url": "https://www.pv-magazine.com/wp-content/uploads/2026/07/sander-crombach-OQr38nR9DDs-unsplash.jpg",
+        "kind": "publisher",
+        "credit": "Photo: pv magazine",
+        "creditUrl": "https://www.pv-magazine.com/2026/12/12/greece-passes-law-letting-households-businesses-share-renewable-power/",
+        "alt": "Photo from the pv magazine story",
+        "width": 1920,
+        "height": 1080
+      },
+      "score": 6
+    },
+    {
+      "id": "7e414b371742",
+      "slug": "surgery-patients-can-now-sip-water-right-up-until-their-oper",
+      "category": "health",
+      "headline": "Surgery patients can now sip water right up until their operation",
+      "summary": "The NHS has scrapped its old rule of stopping all fluids two hours before surgery, under new guidelines. Most patients can now sip water right up to going under the knife.",
+      "stage": "happening-now",
+      "location": {
+        "label": "United Kingdom",
+        "countryCode": "GB",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "BBC News",
+        "url": "https://www.bbc.co.uk/news/articles/c8zx9qzlpwk9o"
+      },
+      "publishedAt": "2026-12-12T00:11:39.000Z",
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/11eb/live/570f6140-f55f-11f1-a67a-55122d942ca0.jpg",
+        "kind": "publisher",
+        "credit": "Photo: BBC News",
+        "creditUrl": "https://www.bbc.co.uk/news/articles/c8zx9qzlpwk9o",
+        "alt": "Photo from the BBC News story",
+        "width": 1200,
+        "height": 675
+      },
+      "score": 6
+    },
+    {
+      "id": "24603daddc2b",
+      "slug": "neanderthals-used-red-ocher-to-process-animal-hides-in-germa",
+      "category": "learning",
+      "headline": "Neanderthals used red ocher to process animal hides in Germany",
+      "summary": "Researchers found red ocher residue on three horse rib tools uncovered at the Salzgitter-Lebenstedt site in the 1950s. The findings link the mineral to hide processing some 51,000 years ago.",
+      "whyItMatters": "Researchers say pelts were indispensable for hunter-gatherers on cold northern plains.",
+      "stage": "early-research",
+      "keyNumber": {
+        "value": "51,000",
+        "label": "years ago when Neanderthals worked animal hides"
+      },
+      "location": {
+        "label": "Salzgitter-Lebenstedt, Germany",
+        "countryCode": "DE",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Archaeology Magazine",
+        "url": "https://archaeology.org/news/2026/12/10/neanderthals-processed-hides-with-red-ocher/"
+      },
+      "publishedAt": "2026-12-10T18:30:00.000Z",
+      "image": {
+        "url": "https://archaeology.org/wp-content/uploads/2026/12/News-20261210-Germany-Tool-Ocher.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Archaeology Magazine",
+        "creditUrl": "https://archaeology.org/news/2026/12/10/neanderthals-processed-hides-with-red-ocher/",
+        "alt": "Photo from the Archaeology Magazine story",
+        "width": 808,
+        "height": 1088
+      },
+      "score": 6
+    },
+    {
+      "id": "9b32fcad8788",
+      "slug": "fda-approves-first-treatment-for-rare-life-threatening-enzym",
+      "category": "health",
+      "headline": "FDA approves first treatment for rare, life-threatening enzyme disorder",
+      "summary": "The FDA approved Kindosys, a sodium dichloroacetate drug, to treat primary pyruvate dehydrogenase complex deficiency. It is the first approved therapy for this rare, life-threatening disease.",
+      "stage": "approved",
+      "location": {
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "FDA",
+        "url": "http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-primary-pyruvate-dehydrogenase-complex-deficiency"
+      },
+      "publishedAt": "2026-12-11T22:29:40.000Z",
+      "image": {
+        "url": "https://www.fda.gov/themes/custom/preview/img/FDA-Social-Graphic.png",
+        "kind": "publisher",
+        "credit": "Photo: FDA",
+        "creditUrl": "http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-primary-pyruvate-dehydrogenase-complex-deficiency",
+        "alt": "Photo from the FDA story",
+        "width": 1200,
+        "height": 675
+      },
+      "score": 6
+    },
+    {
+      "id": "65d57f61978d",
+      "slug": "no-indiana-families-remain-waiting-for-childcare-vouchers",
+      "category": "progress",
+      "headline": "No Indiana families remain waiting for childcare vouchers",
+      "summary": "The state's childcare voucher waitlist fell from 41,000 children seven months ago to zero, after new state funding and removal of ineligible children. About 49,000 children now participate, and the state is ready to process new enrollments.",
+      "whyItMatters": "Eligibility cutoff is 135% of federal poverty level, about $44,000 for a family of four.",
+      "stage": "milestone",
+      "keyNumber": {
+        "value": "41,000",
+        "label": "children waitlisted for vouchers seven months earlier"
+      },
+      "location": {
+        "label": "Indiana, United States",
+        "countryCode": "US",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "The 74",
+        "url": "https://www.the74million.org/zero2eight/indiana-eliminates-childcare-voucher-waitlist/"
+      },
+      "publishedAt": "2026-12-12T17:30:00.000Z",
+      "image": {
+        "url": "https://www.the74million.org/wp-content/uploads/2026/12/Indiana-childcare-voucher-825x495.jpg?cb=1043512",
+        "kind": "publisher",
+        "credit": "Photo: The 74",
+        "creditUrl": "https://www.the74million.org/zero2eight/indiana-eliminates-childcare-voucher-waitlist/",
+        "alt": "Photo from the The 74 story",
+        "width": 825,
+        "height": 495
+      },
+      "score": 6
+    },
+    {
+      "id": "b920e38e1006",
+      "slug": "rapid-dna-test-finds-epilepsy-cause-in-nearly-half-of-babies",
+      "category": "health",
+      "headline": "Rapid DNA test finds epilepsy cause in nearly half of babies",
+      "summary": "Researchers in the Gene-STEPS study used rapid genome sequencing on blood samples from 622 babies under age 1. The test identified the genetic cause in nearly half of babies with unexplained epilepsy within three weeks or less.",
+      "whyItMatters": "Once a cause is found, doctors can choose which seizure medicines fit.",
+      "stage": "clinical-trial",
+      "keyNumber": {
+        "value": "622",
+        "label": "babies under age 1 in the study"
+      },
+      "location": {
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Live Science",
+        "url": "https://www.livescience.com/health/genetics/special-dna-test-could-help-find-cause-of-epilepsy-in-many-babies-with-the-disorder-study-finds"
+      },
+      "publishedAt": "2026-12-10T21:00:00.000Z",
+      "image": {
+        "url": "https://cdn.mos.cms.futurecdn.net/9oAjqcBTahnBbyGs67nyR3-1920-80.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Live Science",
+        "creditUrl": "https://www.livescience.com/health/genetics/special-dna-test-could-help-find-cause-of-epilepsy-in-many-babies-with-the-disorder-study-finds",
+        "alt": "Photo from the Live Science story",
+        "width": 1920,
+        "height": 1080
+      },
+      "score": 6
+    },
+    {
+      "id": "e660bbe3baa2",
+      "slug": "scientists-build-a-tree-shaped-molecule-smaller-than-a-hair",
+      "category": "science",
+      "headline": "Scientists build a tree-shaped molecule smaller than a hair's width",
+      "summary": "Scientists have built a fir tree-shaped molecule from 39 carbon atoms and 17 hydrogen atoms. It is 1/50,000th the width of a human hair and can only be seen with specialist microscopes.",
+      "stage": "early-research",
+      "keyNumber": {
+        "value": "1/50,000th",
+        "label": "the width of a human hair"
+      },
+      "location": {
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "The Guardian",
+        "url": "https://www.theguardian.com/science/2026/dec/12/worlds-tiniest-christmas-tree-created"
+      },
+      "publishedAt": "2026-12-12T12:00:37.000Z",
+      "image": {
+        "url": "https://i.guim.co.uk/img/media/3c8c1cbb7ef453b6a20fa6c4b28e565de65383d2/787_0_3600_2880/master/3600.jpg?width=700&quality=85&auto=format&fit=max&s=a5d9bf34cd6d4e89c28a9c812063cd59",
+        "kind": "publisher",
+        "credit": "Photo: The Guardian",
+        "creditUrl": "https://www.theguardian.com/science/2026/dec/12/worlds-tiniest-christmas-tree-created",
+        "alt": "Photo from the The Guardian story",
+        "width": 700,
+        "height": 560
+      },
+      "score": 6
+    },
+    {
+      "id": "0aca9c6acf4f",
+      "slug": "spain-closes-funding-round-backing-722-renewable-energy-proj",
+      "category": "energy",
+      "headline": "Spain closes funding round backing 722 renewable energy projects",
+      "summary": "Spain's ecological transition ministry has closed both rounds of its RENOINN program, granting €581.2 million. The projects add more than 1,500 MW of renewable capacity and 2,600 MWh of storage, with nearly €1.5 billion invested.",
+      "whyItMatters": "Agrivoltaic projects, covering crops and orchards, received over half the funding",
+      "stage": "happening-now",
+      "keyNumber": {
+        "value": "€581.2 million",
+        "label": "in grants across 722 renewable energy projects"
+      },
+      "location": {
+        "label": "Spain",
+        "countryCode": "ES",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "pv magazine",
+        "url": "https://www.pv-magazine.com/2026/12/12/spain-allocates-e581-million-to-722-renewable-energy-projects/"
+      },
+      "publishedAt": "2026-12-12T06:00:00.000Z",
+      "image": {
+        "url": "https://www.pv-magazine.com/wp-content/uploads/2026/12/Screenshot-2026-11-25-at-09.06.05.jpeg",
+        "kind": "publisher",
+        "credit": "Photo: pv magazine",
+        "creditUrl": "https://www.pv-magazine.com/2026/12/12/spain-allocates-e581-million-to-722-renewable-energy-projects/",
+        "alt": "Photo from the pv magazine story",
+        "width": 1650,
+        "height": 1054
+      },
+      "score": 6
+    },
+    {
+      "id": "b6c1bf57992d",
+      "slug": "portland-chefs-turn-rescued-food-into-restaurant-quality-mea",
+      "category": "poverty",
+      "headline": "Portland chefs turn rescued food into restaurant-quality meals",
+      "summary": "Chefs, volunteers, and nonprofits in Portland turn gleaned kale and backyard apples into meals for tens of thousands facing hunger. Groups including Urban Gleaners and Lift UP are involved, as SNAP cuts removed benefits from over 94,000 Oregonians in the past year.",
+      "whyItMatters": "The problem is not scarcity but food in the wrong places, says chef Bradley Cohen",
+      "stage": "happening-now",
+      "keyNumber": {
+        "value": "94,000",
+        "label": "Oregonians stripped of SNAP benefits in the past year"
+      },
+      "location": {
+        "label": "Portland, Oregon",
+        "countryCode": "US",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "DailyGood",
+        "url": "https://www.dailygood.org/view.php?qid=10917"
+      },
+      "publishedAt": "2026-12-12T08:00:00.000Z",
+      "image": {
+        "url": "https://www.dailygood.org/qp_images/social/10917-6b10602c63550.jpg",
+        "kind": "publisher",
+        "credit": "Photo: DailyGood",
+        "creditUrl": "https://www.dailygood.org/view.php?qid=10917",
+        "alt": "Photo from the DailyGood story",
+        "width": 1015,
+        "height": 675
+      },
+      "score": 6
+    },
+    {
+      "id": "70b0b03c592b",
+      "slug": "scientists-map-62-566-cells-in-the-immortal-jellyfish",
+      "category": "animals",
+      "headline": "Scientists map 62,566 cells in the immortal jellyfish",
+      "summary": "Researchers mapped the cells of the immortal jellyfish to learn how it turns back its age. The jellyfish can also rebuild itself into a brand-new body, according to the report.",
+      "stage": "early-research",
+      "keyNumber": {
+        "value": "62,566",
+        "label": "cells mapped to reveal how it regrows youth"
+      },
+      "location": {
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "ZME Science",
+        "url": "https://www.zmescience.com/science/news-science/how-the-immortal-jellyfish-rewinds-its-age-and-builds-a-brand-new-body/"
+      },
+      "publishedAt": "2026-12-11T14:20:43.000Z",
+      "image": {
+        "url": "https://cdn.zmescience.com/wp-content/uploads/2026/12/turritopsis-immortal-jellyfish.jpeg",
+        "kind": "publisher",
+        "credit": "Photo: ZME Science",
+        "creditUrl": "https://www.zmescience.com/science/news-science/how-the-immortal-jellyfish-rewinds-its-age-and-builds-a-brand-new-body/",
+        "alt": "Photo from the ZME Science story",
+        "width": 2720,
+        "height": 1530
+      },
+      "score": 6
     }
   ],
   "affirmation": "About 600 young lake sturgeon have swum into Hubbard Lake, carrying the next generation with them.",
+  "hello": "Windrose semi logs 332,749 km, and Spain backs 722 renewable energy projects.",
+  "firstCount": 14,
   "counts": {
-    "health": 1,
-    "science": 7,
+    "health": 7,
+    "science": 9,
     "planet": 1,
-    "energy": 2,
-    "progress": 0,
+    "energy": 4,
+    "progress": 2,
     "community": 0,
     "wellbeing": 1,
     "kindness": 0,
-    "animals": 1,
-    "learning": 1,
+    "animals": 2,
+    "learning": 3,
     "women": 0,
-    "poverty": 0
+    "poverty": 1
   }
 }
