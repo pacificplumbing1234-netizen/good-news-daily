@@ -25,8 +25,13 @@ export function slugify(headline: string): string {
     .replace(/-+$/g, "");
 }
 
-export function toStories(enriched: Enriched[], images: Map<string, StoryImage>): Story[] {
-  const usedSlugs = new Set<string>();
+export function toStories(
+  enriched: Enriched[],
+  images: Map<string, StoryImage>,
+  /** slugs already used by stories in the edition, when adding to one */
+  taken: Iterable<string> = [],
+): Story[] {
+  const usedSlugs = new Set<string>(taken);
   return enriched.map((e) => {
     const { item, score } = e.triaged;
     let slug = slugify(e.headline) || item.id;
@@ -50,7 +55,14 @@ export function toStories(enriched: Enriched[], images: Map<string, StoryImage>)
   });
 }
 
-export function buildEdition(date: string, stories: Story[], affirmation: string, hello?: string): Edition {
+export function buildEdition(
+  date: string,
+  stories: Story[],
+  affirmation: string,
+  hello?: string,
+  /** stories the edition first went out with, when more were added later */
+  firstCount?: number,
+): Edition {
   const counts = Object.fromEntries(CATEGORY_IDS.map((c) => [c, 0])) as Record<CategoryId, number>;
   for (const s of stories) counts[s.category]++;
   return {
@@ -59,6 +71,7 @@ export function buildEdition(date: string, stories: Story[], affirmation: string
     stories,
     affirmation,
     ...(hello ? { hello } : {}),
+    ...(firstCount ? { firstCount } : {}),
     counts,
   };
 }

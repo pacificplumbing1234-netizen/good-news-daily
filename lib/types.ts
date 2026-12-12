@@ -85,5 +85,12 @@ export interface Edition {
    * 2026-12-12, and days when no line passed the checks, have none.
    */
   hello?: string;
+  /**
+   * How many stories the edition had when it first went out, on a day when more
+   * were added later (the pipeline's top-up). The first `firstCount` stories are
+   * the morning's, in their original order. "Today's number" is made from those
+   * only, so the puzzle does not change under a reader who already played.
+   */
+  firstCount?: number;
   counts: Record<CategoryId, number>;
 }

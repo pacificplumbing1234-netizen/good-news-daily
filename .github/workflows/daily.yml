@@ -1,5 +1,5 @@
 name: Daily edition
-run-name: ${{ inputs.tick && 'Daily edition (timer)' || 'Daily edition' }}
+run-name: ${{ inputs.topup && 'Daily edition (top-up)' || inputs.tick && 'Daily edition (timer)' || 'Daily edition' }}
 
 # What starts this each morning: timer.yml, a clock of our own that rings every
 # half hour and starts this run (with "tick") once it is past 3am Pacific and
@@ -25,7 +25,15 @@ on:
         type: boolean
         default: true
       tick:
-        description: "Set by the timer (timer.yml): build only if today's edition is due and missing. Leave unticked."
+        description: "Set by the timer (timer.yml): run only if there is something to do. Leave unticked."
+        type: boolean
+        default: false
+      topup:
+        description: "Add stories to today's edition instead of building it. The stories already in it are not changed."
+        type: boolean
+        default: false
+      reread:
+        description: "With topup: also judge again what was turned away today. Use once after the picking rules change."
         type: boolean
         default: false
 
@@ -61,20 +69,28 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           GH_REPO: ${{ github.repository }}
+          TOPUP: ${{ inputs.topup }}
         run: |
+          skip() {
+            echo "$1"
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+            exit 0
+          }
           today="$(TZ=America/Los_Angeles date +%F)"
           hour="$(TZ=America/Los_Angeles date +%-H)"
-          if [ -f "data/editions/$today.json" ]; then
-            echo "Edition $today is already published. Nothing to do."
-            echo "skip=true" >> "$GITHUB_OUTPUT"
-            exit 0
+          if [ "$TOPUP" = "true" ]; then
+            # A top-up adds to an edition that is out and short. 30 is
+            # MIN_EDITION in pipeline/select.ts: keep the two in step.
+            [ -f "data/editions/$today.json" ] || skip "There is no edition for $today yet, so there is nothing to add to."
+            count="$(jq '.stories | length' "data/editions/$today.json")"
+            [ "$count" -lt 30 ] || skip "Edition $today has $count stories. Nothing to add."
+            what="Edition $today has $count stories, under the minimum of 30. Adding to it."
+          else
+            [ ! -f "data/editions/$today.json" ] || skip "Edition $today is already published. Nothing to do."
+            [ "$hour" -ge 3 ] || skip "It is before 3am Pacific. Edition $today is built later this morning."
+            what="No edition for $today yet. Building it."
           fi
-          if [ "$hour" -lt 3 ]; then
-            echo "It is before 3am Pacific. Edition $today is built later this morning."
-            echo "skip=true" >> "$GITHUB_OUTPUT"
-            exit 0
-          fi
-          # A failed build is tried again, but not at every ring and not all
+          # A failed run is tried again, but not at every ring and not all
           # day: each try can cost a few cents of model calls. One try in any 50
           # minutes, six in a day (enough to outlast an outage of a few hours),
           # then it waits for a person.
@@ -84,16 +100,11 @@ jobs:
           today_failed="$(failures_since '20 hours ago')"
           just_failed="$(failures_since '50 minutes ago')"
           if [ "${today_failed:-0}" -ge 6 ]; then
-            echo "::error::Edition $today is not out and $today_failed builds have failed today. Not trying again by itself. Read the failed runs, fix the cause, then press Run workflow."
-            echo "skip=true" >> "$GITHUB_OUTPUT"
-            exit 0
+            echo "::error::$today_failed runs have failed today. Not trying again by itself. Read the failed runs, fix the cause, then press Run workflow."
+            skip "Waiting for a person."
           fi
-          if [ "${just_failed:-0}" -ge 1 ]; then
-            echo "A build failed within the last 50 minutes. Trying again at a later ring."
-            echo "skip=true" >> "$GITHUB_OUTPUT"
-            exit 0
-          fi
-          echo "No edition for $today yet. Building it."
+          [ "${just_failed:-0}" -lt 1 ] || skip "A run failed within the last 50 minutes. Trying again at a later ring."
+          echo "$what"
 
       - uses: actions/setup-node@v7
         if: steps.guard.outputs.skip != 'true'
@@ -107,7 +118,7 @@ jobs:
       - name: Check feeds
         if: steps.guard.outputs.skip != 'true'
         env:
-          BY_HAND: ${{ github.event_name == 'workflow_dispatch' && !inputs.tick }}
+          BY_HAND: ${{ github.event_name == 'workflow_dispatch' && !inputs.tick && !inputs.topup }}
         run: |
           if [ "$BY_HAND" = "true" ] || [ "$(date -u +%u)" = "1" ]; then
             npm run feeds:check
@@ -126,9 +137,12 @@ jobs:
 
       - name: Build today's edition
         if: steps.guard.outputs.skip != 'true'
-        run: npm run pipeline -- --since="$SINCE" $DRY
+        run: npm run pipeline -- --since="$SINCE" $DRY $APPEND $REREAD
         env:
           SINCE: ${{ inputs.since || '48h' }}
+          # A top-up adds to today's edition and leaves what is in it alone.
+          APPEND: ${{ inputs.topup && '--append' || '' }}
+          REREAD: ${{ inputs.topup && inputs.reread && '--reread' || '' }}
           # A manual run with "publish" unticked builds everything and commits nothing.
           DRY: ${{ github.event_name == 'workflow_dispatch' && !inputs.publish && '--dry' || '' }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
@@ -136,6 +150,8 @@ jobs:
 
       - name: Commit edition
         if: steps.guard.outputs.skip != 'true' && (github.event_name != 'workflow_dispatch' || inputs.publish)
+        env:
+          NOTE: ${{ inputs.topup && ' (top-up)' || '' }}
         run: |
           git config user.name "good-news-bot"
           git config user.email "github-actions[bot]@users.noreply.github.com"
@@ -144,7 +160,7 @@ jobs:
             echo "Nothing new to publish."
             exit 0
           fi
-          git commit -m "edition: $(TZ=America/Los_Angeles date +%F)"
+          git commit -m "edition: $(TZ=America/Los_Angeles date +%F)$NOTE"
           # The branch may have moved while the edition was being built (a code
           # change pushed in those three minutes). Replay the edition on top of
           # it rather than lose the day to a rejected push.

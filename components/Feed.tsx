@@ -108,9 +108,14 @@ export function Feed({
   const dateLabel = formatEditionDate(edition.date);
   // "Today's number" (lib/guess.ts): the same puzzle for every reader, made
   // from the whole edition. It sits a few stories in, before its own story.
+  // Only the morning's stories count on a day that was added to later, so the
+  // puzzle stays the same all day.
   const guess = useMemo(
-    () => (archive ? null : guessFor(edition.stories, lead?.id)),
-    [archive, edition.stories, lead],
+    () =>
+      archive
+        ? null
+        : guessFor(edition.firstCount ? edition.stories.slice(0, edition.firstCount) : edition.stories, lead?.id),
+    [archive, edition.stories, edition.firstCount, lead],
   );
   const gameAt = guess && prefs.game && hydrated && baseStories.length > GUESS_AFTER ? GUESS_AFTER : -1;
   /** where today's first end screen sits */

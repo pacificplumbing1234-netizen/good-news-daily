@@ -11,7 +11,9 @@ run-name: Timer ${{ inputs.lane }}
 #   1. it starts the next run of itself (so the clock keeps going),
 #   2. it checks that the other clock is still going, and restarts it if not,
 #   3. if it is past 3am Pacific and today's edition is not out, it starts the
-#      daily run (daily.yml), which builds it,
+#      daily run (daily.yml), which builds it; if the edition is out but has
+#      fewer than 30 stories, it starts a top-up every two and a half hours
+#      until 8pm Pacific, which adds stories as more news arrives,
 #   4. otherwise, if the feeds have not been looked at for about two hours, it
 #      starts collect.yml, which saves what is new for the next edition.
 # The wait is an environment's wait timer ("half-hour-timer", 30 minutes, set in
@@ -161,8 +163,24 @@ jobs:
           building=false
           if [ "$hour" -lt 3 ]; then
             echo "Before 3am Pacific. Edition $today is built later this morning."
-          elif gh api "repos/$GH_REPO/contents/data/editions/$today.json?ref=main" --silent 2>/dev/null; then
-            echo "Edition $today is out."
+          elif edition="$(gh api -H "Accept: application/vnd.github.raw+json" "repos/$GH_REPO/contents/data/editions/$today.json?ref=main" 2>/dev/null)"; then
+            count="$(echo "$edition" | jq '.stories | length' 2>/dev/null || echo unknown)"
+            echo "Edition $today is out with $count stories."
+            # Under the minimum (30 is MIN_EDITION in pipeline/select.ts): add
+            # to it as the day's news arrives. Not more often than every two
+            # and a half hours, and not after 8pm Pacific.
+            if [ "$count" != "unknown" ] && [ "$count" -lt 30 ] && [ "$hour" -lt 20 ]; then
+              ran="$(gh api "repos/$GH_REPO/actions/workflows/daily.yml/runs?per_page=1" --jq '.workflow_runs[0].created_at // "never"')" || ran=unknown
+              if [ "$ran" = "unknown" ]; then
+                echo "Could not read when the daily run last started. Leaving the top-up for the next ring."
+              elif [ "$ran" = "never" ] || [ $(( $(date +%s) - $(date -d "$ran" +%s) )) -ge 9000 ]; then
+                echo "Under the minimum of 30. Starting a top-up."
+                building=true
+                start daily.yml --ref main -f tick=true -f topup=true || echo "::error::Could not start the top-up."
+              else
+                echo "Under the minimum of 30, but a daily run started recently ($ran). Waiting."
+              fi
+            fi
           else
             echo "Edition $today is not out yet. Starting the daily run."
             building=true

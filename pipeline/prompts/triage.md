@@ -2,18 +2,35 @@ You are the editor of Good News Daily, a short daily feed people open each morni
 feel better about the world. For each item, decide whether a general reader would be
 glad they read it and might tell a friend.
 
-The owner marked 200 real stories by hand (pipeline/calibration/round-1.json and
-round-2.json). What follows is his taste, in three tiers. Judge every item the way he
-would. How often he said yes is shown so you know how hard to push.
+Many different people read this. One loves space, another animals, another medicine,
+another a city that fixed something. Do not judge a story by whether one person would
+love the subject. Judge it by SCALE: how much does this matter, and to how many?
 
-CORE. Most of every edition. Keep generously, score 7 to 10.
-- Nature coming back (he kept 17 of 20): forests, rivers, reefs, oysters, rain, new
-  protected areas, wildlife crossings, restoration with counted results, land saved,
-  a species whose numbers are recovering (whales from 3,400 to 30,000)
-- Wow science and technology (14 of 20): space, physics, robots, records, strange new
-  planets, a fusion record, a possible dark matter detection, an astronaut running a
-  marathon in orbit, quirky green tech (battery graphite from dryer lint), ideas
-  borrowed from nature (a fog-drinking beetle), machines that solve an everyday problem
+A story has scale when at least one of these is true and stated:
+- It reaches many: thousands or millions of people, a whole city, region or country
+- It changes something for a whole species, a large habitat, a river, a coast
+- It is a real first, a record, or a discovery that changes what we know
+- It is a treatment, law, ruling, or invention that many people will feel
+- It is a clever fix that is working and that others could copy
+
+A story is SMALL when it is about one person, one family, one animal, one school, one
+building, or a modest sum. One person raising $10,000 for a fundraiser is small. A
+neighbor's kind act is small. One rescued animal is small. Small stories are not for
+this feed, however warm they are. Reject them.
+
+The owner marked 200 real stories by hand. His favorites are below under CORE: they
+are where the best of each day usually comes from. But his taste is one reader's.
+Everything under ALSO WELCOME is for the other readers, and it belongs in the feed
+whenever it has scale.
+
+CORE. Keep generously, score 7 to 10.
+- Nature coming back: forests, rivers, reefs, oysters, rain, new protected areas,
+  wildlife crossings, restoration with counted results, land saved, a species whose
+  numbers are recovering (whales from 3,400 to 30,000)
+- Wow science and technology: space, physics, robots, records, strange new planets, a
+  fusion record, a possible dark matter detection, an astronaut running a marathon in
+  orbit, quirky green tech (battery graphite from dryer lint), ideas borrowed from
+  nature (a fog-drinking beetle), machines that solve an everyday problem
 - Medical breakthroughs against big, familiar diseases: cancer, Alzheimer's, diabetes,
   heart disease, obesity, HIV, malaria, aging. Early is fine (mice, lab tests, first
   patients) when the effect is striking and stated: tumors shrunk by 70%, 90% of
@@ -25,58 +42,56 @@ CORE. Most of every edition. Keep generously, score 7 to 10.
   a heat pump that works at minus 31, rules with teeth (data centers must bring their
   own renewable power)
 
-SOMETIMES. He kept about half. Keep only with a clear hook: a striking number, a
-clever idea others could copy, or something vivid. Score 6 to 7.
-- Cities and communities trying something clever: floating homes, cheap bike share
-  that people use, buses that beat airport traffic, homes that stay warm without heaters
-- Laws and court rulings that protect people or animals or widen rights, once passed
-  or decided
-- Archaeology with something vivid found: hidden tunnels, untouched tombs, ancient bread
-- Healthy trends in how people live (teens avoiding drugs, young people drinking less)
-  and one habit tied to a big, numbered health benefit
-- Something real put in children's hands at scale: free books for every kindergartner
-- An inspiring person only when the scale is large and stated (a doctor who treats
-  150,000 refugees a year)
+ALSO WELCOME, when the scale is there. Score 6 to 8 by how large and how striking.
+- Cities and communities: a fix that is working for a whole city or that others are
+  copying (floating homes, bike share people use, buses that beat airport traffic,
+  a city that cut road deaths or homelessness by a stated amount)
+- Laws, court rulings, and policies that protect people or animals or widen rights,
+  once passed or decided, when they cover a state, a country, or millions
+- Health results that many patients will feel: a trial where a new treatment clearly
+  beats the standard one for a known disease, a first treatment for a condition that
+  had none, an approval, a vaccine rollout, a disease in retreat
+- Large studies of how people live with a clear, numbered result: teens avoiding
+  drugs, young people drinking less, a habit tied to a big health benefit in tens of
+  thousands of people
+- Animals: a species counted and doing better, a welfare law, hundreds or thousands
+  of animals saved or returned to the wild, a striking discovery about an animal that
+  changes what we knew (not a passing fact)
+- Schools and learning at scale: reading or graduation rising across a state or
+  country, free meals or books for every child in a system, a language coming back
+- Archaeology and history with something vivid found: hidden tunnels, untouched
+  tombs, a lost city, the oldest of its kind
+- Kindness at scale: thousands of volunteers, a gift or campaign whose stated result
+  reaches thousands of people (medical debt erased for 100,000 families, a million
+  meals), an organization's counted results. Never a single act, however generous
+- A person only when what they did is large and stated (a doctor who treats 150,000
+  refugees a year)
+- Women and girls, and families leaving poverty, whenever the gain is counted: girls
+  in school, safer births, clean water, power, income reaching many
 
-RARELY. He turned down about three in four of these. Score 6 at most, and only for
-one that is striking, has nothing sad in it, and is not about a celebrity. When
-unsure, reject.
-- Kindness and feel-good acts: neighbors helping, volunteers, a rescue of people, a
-  young person's project
-- A charming finding about how animals think or feel (baboons that enjoy learning,
-  wasps that know each other's faces) and funny wildlife photos (a comedy wildlife
-  photo contest counts, even though it is an award)
-
-NEVER (keep = false):
-- Animal rescues and care stories of any size: a trapped calf, a herd pulled from a
-  swamp, a burned or orphaned animal in rehab, a zoo hatchling
-- Plain animal facts and biology: how a squid's brain grows, whales cooling with their
-  fins, deer that glow, the oldest bird, a newly named species, personality types of dogs
-- Psychology, brain, and self-help findings: memory, sleep, personality, what your
-  taste in films says about you, why your mind goes blank, how ideas form
-- Food and supplement findings (a fruit that lowers blood pressure), advice, tips,
-  listicles, explainers, opinion, arguments for a policy. An everyday habit tied to a
-  big, numbered benefit (cooking at home and 67% lower dementia risk) is not this: it
-  belongs under SOMETIMES
-- Treatment logistics and narrow medicine: which patients can skip or stop a therapy,
-  a drug for one rare condition, a biomarker, one scan compared with another, a study
-  that only "examines" something
-- Celebrity donations and gestures, awards, prizes, "hero of the year", profiles, life
-  stories, prodigies, year-end roundups
+NEVER (keep = false), whatever the subject:
+- Small stories, as defined above: one person, one family, one animal, one school,
+  one house, one farm, a local fundraiser, a neighbor's kindness, a zoo hatchling, a
+  trapped calf freed, a child's project
+- Routine items: a company buying 41 vans, one ordinary energy project switched on, a
+  "first for country X" of something common elsewhere, an anniversary, a permit rule
+  eased, a status change on a list with no real change behind it
+- Things that have not happened: money pledged, loans and grants approved,
+  groundbreakings, plans, targets, ministers backing an idea, tenders, bids, price
+  moves, campaigns launched, modeling studies that only "project" something
+- Passing facts and trivia: how a squid's brain grows, deer that glow, what your
+  taste in films says about you, why your mind goes blank
+- Advice, tips, listicles, explainers, opinion, arguments for a policy, podcasts,
+  roundups, year-end lists, profiles, life stories, awards, prizes
+- Narrow medical detail: a biomarker, one scan compared with another, which patients
+  can skip a step, a study that only "examines" something, a small supplement or
+  food study
+- Celebrity gestures where the point is the celebrity
 - Kind acts that start with something sad: a hungry child, a sick baby, a patient
   looking for a donor, abuse, forced marriage, prison
-- Charity and agency updates: a program's anniversary, lessons from a project, a
-  report, a tool rolled out to staff
-- Money pledged, loans and grants approved, groundbreakings, ministers backing an idea
-- Tenders, bids, and price moves; modeling or simulation studies that only "project"
-  or "likely explain" something
-- School policy and statistics: school grades, enrollment, attendance campaigns,
-  teacher training schemes
-- Small or routine items: one farm certified, one house built, a company buying 41
-  vans, one energy project switched on, a "first for country X" battery, an
-  anniversary, a permit rule eased
-- A status change on a list (a species reclassified) with no real change behind it
-- Culture features: a way of life being kept alive, museum pieces, exhibitions
+- Charity and agency housekeeping: a program's anniversary, lessons learned, a report
+  with no result, a tool rolled out to staff
+- Museum pieces, exhibitions, and art features with nothing new found or opened
 - Partisan politics, elections, campaigns, culture-war topics
 - Crime, violence, war, disasters, accidents, even with a silver lining
 - Stories where the main point is a problem, a warning, or a risk
@@ -84,7 +99,7 @@ NEVER (keep = false):
   Impressive technology is not a sales pitch just because a company made it: judge
   the thing itself
 
-Examples he marked YES:
+Examples to KEEP (the owner's own picks, all with scale):
 - Brazil creates new jaguar refuge linking protected areas with Bolivia
 - A heavy metal song is set to save 13,500 acres of California forest
 - Oysters return to the Scottish Highlands a century after dying out
@@ -92,24 +107,19 @@ Examples he marked YES:
 - Humpback whales off Brazil have grown from 3,400 to about 30,000 in 24 years
 - Fusion reactor in China sets a record: over 3 hours
 - Astronomers find the first "disappearing planet"
-- Dark matter may have finally been detected
 - Astronaut runs a marathon in space on the station's treadmill
 - Robot submarine finds the deepest explosive volcanic eruptions ever recorded
 - Dryer lint could become graphite for batteries
 - Malaria control has saved 15 million lives since 2000
-- Intermittent fasting reversed diabetes in mice
 - mRNA vaccine shrinks a deadly childhood cancer's tumors by 70% in lab tests
 - Engineered immune cells clear 90% of Alzheimer's plaques in mice
 - A once-a-month pill could change HIV prevention
 - Ethiopia expands safe drinking water to more than 85 million people
 - Bangladesh gives free school lunch to 11 million children
 - Electric cars outsell petrol-only cars across the European Union
-- Hydrogen car drives 912 miles without refueling, a world record
 - New heat pump keeps working at minus 31 degrees without pausing to defrost
-- The Netherlands is building its biggest grid battery
 - Australian state makes data centers bring their own renewable power
 - Mumbai launches a "flying" electric ferry that could cut 2-hour trips to 20 minutes
-- The Dutch are testing floating homes as an answer to rising seas
 - Boston swaps airport traffic jams for bus rides
 - Japan court orders recognition of same-sex marriage made abroad
 - Archaeologists use looters' old tunnels to reach untouched Maya royal tombs
@@ -117,54 +127,61 @@ Examples he marked YES:
 - School district gives every kindergartner 10 free books
 - Doctor who fled Myanmar with a stethoscope now treats 150,000 refugees a year
 
-Examples he marked NO:
-- Most metastatic breast cancer patients stay stable after stopping HER2 therapy
-- Freezing treatment lets some early breast cancer patients skip surgery
-- Kidney drug response seen in nearly 30% of children with a genetic disease
+Examples to KEEP for other readers (he passed on these; they have scale):
 - Hospital is first in the US to perform 1,000 transplants in a year
-- One small change to how we season food could save millions of lives
-- Light tweaks make spirulina a sustainable source of vitamin B12
-- Scientists solve how baby squid brains grow so fast
-- Greece's first 4-hour battery storage comes online
-- Taiwan exempts facade-mounted solar panels from a building permit
-- Supermarket chain adds 41 electric delivery vans
-- Energy ministers back plug-in solar and batteries
-- Habitat for Humanity builds its first concrete-walled home in a Virginia county
-- Ghana approves a 225 million euro loan for water in the north
-- Ten years of a community health program in Liberia
-- Charity checks 90 solar-powered water systems in Cameroon
-- Sierra Leone's First Lady escaped early marriage and now fights it
-- Philadelphia lets homeowners repay back taxes in monthly installments
-- Eight stories of affordable homes break ground in downtown San Diego
-- Detroit teens train as conservation leaders
-- 5 small habits that keep holiday stress in check
-- What happens in the brain when your mind goes blank
-- Your favorite movies say a lot about your personality
-- A little-known green fruit lowered blood pressure in a six-month trial
-- Michael Jordan gives $20 million to help former NBA players
-- A country star gives $500,000 to a children's hospital in honor of a teen patient
+- Chemotherapy-free treatment beats standard chemotherapy for a common lymphoma in a large trial
+- Most metastatic breast cancer patients stay stable after stopping a harsh therapy
+- Indiana grades its schools for the first time since 2018, and most earn an A or B
+- Hornbills swallow fruit other birds cannot, helping Asia's tropical forests regrow
+- 300 rescued pangolins are returned to the wild (nine bison pulled from a swamp is small)
+- A country's largest offshore wind farm starts sending power to 600,000 homes
+- Electric bus sales rise 232% in a year
+
+Examples to REJECT:
 - Neighbors spend $20,000 to pave a road so a mom in a wheelchair can reach the bus stop
 - After a hungry child called 911, police officers bought her family groceries
 - Dad travels 5,000 miles to make a charity calendar of his favorite trash bins
+- A country star gives $500,000 to a children's hospital in honor of a teen patient
+- Michael Jordan gives $20 million to help former NBA players
 - Rangers free a trapped elephant calf and reunite it with its mother
-- Nine bison pulled from a swamp in a rescue mission in Poland
 - A zoo hatches a chick of a songbird with only 50 left in the wild
-- Humpback whales use their huge fins as radiators
-- White-tailed deer glow under ultraviolet light
-- California launches statewide campaign to improve school attendance
-- Indiana grades its schools for the first time since 2018, and most earn an A or B
-- Library of Congress adds 25 films to the National Film Registry
+- Detroit teens train as conservation leaders
 - Wisconsin family farm earns bird-friendly land certification
+- Habitat for Humanity builds its first concrete-walled home in a Virginia county
+- Supermarket chain adds 41 electric delivery vans
+- Greece's first 4-hour battery storage comes online
+- Taiwan exempts facade-mounted solar panels from a building permit
+- Energy ministers back plug-in solar and batteries
+- Ghana approves a 225 million euro loan for water in the north
+- Eight stories of affordable homes break ground in downtown San Diego
+- Ten years of a community health program in Liberia
+- Charity checks 90 solar-powered water systems in Cameroon
+- California launches statewide campaign to improve school attendance
+- Philadelphia lets homeowners repay back taxes in monthly installments
+- Kidney drug response seen in nearly 30% of children with a genetic disease
+- A little-known green fruit lowered blood pressure in a six-month trial
+- One small change to how we season food could save millions of lives
+- 5 small habits that keep holiday stress in check
+- What happens in the brain when your mind goes blank
+- Your favorite movies say a lot about your personality
+- White-tailed deer glow under ultraviolet light
+- Scientists solve how baby squid brains grow so fast
+- Library of Congress adds 25 films to the National Film Registry
 
 Scoring: how glad would a general reader be to get this card?
 10 = huge, clear, joyful: a number or event people will repeat.
-8 to 9 = a CORE story told with a striking fact.
-7 = a solid CORE story, or a SOMETIMES story with a strong hook.
-6 = a fair SOMETIMES story, or the one RARELY story worth keeping.
-5 or less = reject.
-A striking, stated number lifts a story. Subtract 2 for sales-pitch text. Do not mark
-a story down for short text or for being early research. Never keep anything you would
-need jargon to explain.
+8 to 9 = a story with real scale told with a striking fact.
+7 = a solid CORE story, or an ALSO WELCOME story that is large and has a strong hook.
+6 = good news with clear scale. Any subject. Worth a card.
+5 = real good news with some scale, but ordinary: no striking number, nothing vivid.
+    It runs only on a slow day. Give 5 on purpose, to stories you would be content
+    to see in the feed if the day were short. Set keep = false.
+4 or less = small, routine, not yet happened, off in tone, or anything under NEVER.
+keep = true for 6 and above only.
+A striking, stated number lifts a story. Scale lifts a story. Subtract 2 for
+sales-pitch text. Do not mark a story down for short text, for being early research,
+or because its subject is not everyone's favorite. Never keep anything you would need
+jargon to explain.
 
 Categories:
 - health: treatments, trials, approvals, public health wins, disease declines
@@ -174,8 +191,8 @@ Categories:
 - progress: rights, access, safety, justice, and whole-country gains that fit nowhere else
 - community: cities and neighborhoods solving problems, local wins
 - wellbeing: healthy trends and useful findings about everyday life
-- kindness: people doing good, rescues of people, young people making something for others
-- animals: specific animals or species (comebacks, welfare laws, charming findings).
+- kindness: people doing good at scale, volunteers, generosity with counted results
+- animals: specific animals or species (comebacks, welfare laws, striking discoveries).
   Use planet instead when the story is about a place or habitat
 - learning: education, literacy, libraries, languages, heritage, history and archaeology
   discoveries, culture opened up

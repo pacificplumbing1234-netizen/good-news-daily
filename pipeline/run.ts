@@ -4,6 +4,8 @@
  * npm run pipeline -- --since=72h       widen the time window (first run)
  * npm run pipeline -- --until=dedupe    stop before any model call and print counts
  * npm run pipeline -- --collect         gather new feed items into .inbox/ and stop (no model call)
+ * npm run pipeline -- --append          add stories to today's edition (a top-up); what is there stays as it is
+ * npm run pipeline -- --append --reread also judge again what was turned away today (after the rules changed)
  */
 import fs from "node:fs";
 import os from "node:os";
@@ -20,11 +22,13 @@ import { describeError, getUsage, MODEL } from "./llm";
 import { parseFeed, type RawItem } from "./normalize";
 import { prefilter } from "./prefilter";
 import { findRepeatIds, findReturningIds } from "./repeats";
-import { EDITION_SIZE, FINAL_CATEGORY_CAP, FLOOR, finalCut, orderFeed, select } from "./select";
+import { EDITION_SIZE, MIN_EDITION, finalCut, orderFeed, select, type Seed } from "./select";
 import { SOURCES } from "./sources";
 import { findTopics } from "./topics";
+import type { Edition } from "../lib/types";
 import {
   DATA_DIR,
+  EDITIONS_DIR,
   RESERVE_DAYS,
   RESERVE_MAX,
   daysBetween,
@@ -34,6 +38,7 @@ import {
   loadReserve,
   loadSeen,
   pacificDate,
+  readJson,
   writeJson,
   type ReserveEntry,
   type SeenFile,
@@ -50,6 +55,8 @@ try {
 const args = process.argv.slice(2);
 const DRY = args.includes("--dry");
 const COLLECT = args.includes("--collect");
+const APPEND = args.includes("--append");
+const REREAD = args.includes("--reread");
 const UNTIL = args.find((a) => a.startsWith("--until="))?.split("=")[1];
 const sinceArg = args.find((a) => a.startsWith("--since="))?.split("=")[1];
 // 48 hours by default: seen.json already stops repeats, and the extra half day
@@ -78,10 +85,34 @@ async function main() {
     model: MODEL,
   };
 
-  // Re-running a day rebuilds it from scratch, so today's own entries are ignored.
+  // A top-up (--append) adds to the edition that is already out. The stories in
+  // it are not touched: their headlines make their links, and readers have them.
+  const existing = APPEND ? readJson<Edition | null>(path.join(EDITIONS_DIR, `${date}.json`), null) : null;
+  if (APPEND && !COLLECT) {
+    if (!existing || !Array.isArray(existing.stories) || existing.stories.length === 0) {
+      log(`top-up: there is no edition for ${date} yet, so there is nothing to add to`);
+      return;
+    }
+    if (existing.stories.length >= EDITION_SIZE) {
+      log(`top-up: the edition already has ${existing.stories.length} stories, which is full`);
+      return;
+    }
+    log(`top-up: the edition has ${existing.stories.length} stories; the minimum is ${MIN_EDITION}`);
+  }
+  const already = existing?.stories ?? [];
+  const room = EDITION_SIZE - already.length;
+  const need = Math.max(0, MIN_EDITION - already.length);
+
+  // Re-running a day rebuilds it from scratch, so today's own entries are
+  // ignored. A top-up keeps them (what was judged this morning stays judged),
+  // unless it is asked to read today's turned-away stories again.
   const seenOnDisk = loadSeen();
   const seen: SeenFile = {
-    items: Object.fromEntries(Object.entries(seenOnDisk.items).filter(([, e]) => e.date !== date)),
+    items: Object.fromEntries(
+      Object.entries(seenOnDisk.items).filter(([, e]) =>
+        APPEND ? !(REREAD && e.date === date && e.r === "rejected") : e.date !== date,
+      ),
+    ),
   };
   const hidden = loadHidden();
 
@@ -180,7 +211,7 @@ async function main() {
     log("stopped before triage (--until=dedupe). Candidates written to .cache/candidates.json");
     return;
   }
-  if (dd.kept.length === 0) throw new Error("nothing left to triage after prefilter and dedupe");
+  if (dd.kept.length === 0 && !APPEND) throw new Error("nothing left to triage after prefilter and dedupe");
 
   // Fail early and plainly when the model cannot be reached at all.
   const hasCredentials =
@@ -196,7 +227,14 @@ async function main() {
   }
 
   // 6. Triage
-  const tri = await triage(dd.kept, log);
+  // (A top-up with nothing new to read still looks at the reserve.)
+  const tri =
+    dd.kept.length > 0
+      ? await triage(dd.kept, log)
+      : {
+          results: [] as Triaged[],
+          counts: { input: 0, batches: 0, failedBatches: 0, skippedItems: 0, triaged: 0, kept: 0 },
+        };
   report.triage = tri.counts;
   log(`triage kept ${tri.counts.kept} of ${tri.counts.triaged}`);
   const keptByCategory: Record<string, number> = {};
@@ -217,7 +255,7 @@ async function main() {
       log(`${category}: ${all.length} items judged, ${all.filter((t) => t.keep).length} kept`);
     }
   }
-  if (tri.counts.triaged === 0) throw new Error("every triage batch failed (see the log above)");
+  if (tri.counts.triaged === 0 && dd.kept.length > 0) throw new Error("every triage batch failed (see the log above)");
   if (tri.counts.failedBatches > 0) warn(`${tri.counts.failedBatches} triage batches were skipped`);
 
   // The reserve: stories that cleared the bar on an earlier day and did not run
@@ -228,7 +266,7 @@ async function main() {
   const hiddenUrls = new Set(hidden.urls);
   const reserveIn = loadReserve().items.filter(
     (e) =>
-      e.keptOn !== date && // a rebuild of today starts from scratch
+      (APPEND || e.keptOn !== date) && // a rebuild of today starts from scratch
       daysBetween(e.keptOn, date) <= RESERVE_DAYS &&
       !freshIds.has(e.item.id) &&
       !hiddenIds.has(e.item.id) &&
@@ -241,10 +279,61 @@ async function main() {
   ];
   if (reserveIn.length > 0) log(`${reserveIn.length} stories waiting in the reserve join today's ${tri.counts.kept}`);
 
+  const toReserve = (list: Triaged[]): ReserveEntry[] =>
+    list
+      .map((t) => ({
+        item: t.item,
+        score: t.score,
+        category: t.category,
+        reason: t.reason,
+        keptOn: keptOnOf.get(t.item.id) ?? date,
+      }))
+      // still usable tomorrow
+      .filter((e) => daysBetween(e.keptOn, date) < RESERVE_DAYS)
+      .sort((a, b) => b.score - a.score || (b.item.publishedAt ?? "").localeCompare(a.item.publishedAt ?? ""))
+      .slice(0, RESERVE_MAX);
+  /** Remember what was judged, bank what cleared the bar, empty the inbox. */
+  const remember = (edition: Edition, leftover: Triaged[], rejected: Map<string, string>) => {
+    if (DRY) return;
+    const titles = new Map(pool.map((t) => [t.item.id, t.item.title]));
+    updateSeen(seenOnDisk, date, edition, tri.results, titles, {
+      reserved: new Map(
+        leftover.map((t) => [t.item.id, { url: t.item.url, keptOn: keptOnOf.get(t.item.id) ?? date }]),
+      ),
+      rejected,
+    });
+    writeReserve(toReserve(leftover));
+    // Everything gathered so far has now been judged.
+    saveInbox([]);
+  };
+  /** A top-up that found nothing to add ends quietly: the edition is as it was. */
+  const nothingToAdd = (why: string) => {
+    log(`top-up: ${why}. The edition stays at ${already.length} stories.`);
+    remember(existing!, pool.filter((t) => t.keep && t.score >= 6), new Map());
+  };
+
   // 7. Select
-  // Group the keepers by subject so none shows up more than twice.
+  // Group by subject so none shows up more than twice. Runner-up stories are
+  // grouped too (they may be needed on a thin day), and so are the stories
+  // already in the edition when this is a top-up, so their subjects count.
+  const alreadyAsItems: Triaged[] = already.map((s) => ({
+    item: {
+      id: s.id,
+      title: s.headline,
+      url: s.source.url,
+      sourceId: s.source.name,
+      sourceName: s.source.name,
+      rssCategories: [],
+      publishedAt: s.publishedAt,
+      description: "",
+    },
+    keep: true,
+    score: s.score,
+    category: s.category,
+    reason: "",
+  }));
   const topicOf = await findTopics(
-    pool.filter((t) => t.keep),
+    [...alreadyAsItems, ...pool.filter((t) => t.keep || t.score === 5)],
     log,
   );
   const topicSizes: Record<string, number> = {};
@@ -252,15 +341,26 @@ async function main() {
   report.topics = topicSizes;
   log(`subjects: ${JSON.stringify(topicSizes)}`);
 
-  const sel = select(pool, topicOf);
+  const seed: Seed | undefined = existing
+    ? {
+        categories: already.map((s) => s.category),
+        topics: already.map((s) => topicOf.get(s.id)).filter((t): t is string => Boolean(t)),
+        sources: already.map((s) => s.source.name),
+      }
+    : undefined;
+  const sel = select(pool, topicOf, { seed, room, need });
   report.select = sel.counts;
   log(
-    `selected ${sel.counts.selected} of ${sel.counts.candidates} candidates` +
+    `selected ${sel.counts.selected} for the card writer: ${sel.counts.candidates} cleared the bar, ${sel.counts.runnerUps} runner-ups` +
       (sel.counts.topicCapped ? ` (${sel.counts.topicCapped} passed over: their subject was full)` : ""),
   );
-  if (sel.counts.relaxedSourceCap) warn("per-source cap was relaxed to 6 to reach the floor");
+  if (sel.counts.relaxedSourceCap) log("thin day: more than four stories from one publisher were allowed");
   if (sel.counts.thinDay) log("thin day: a story type was let past its usual room before the cards were written");
-  if (sel.picked.length === 0) throw new Error("triage found no stories that clear the bar");
+  if (sel.counts.runnerUpsPicked > 0) log(`thin day: ${sel.counts.runnerUpsPicked} runner-up stories sent to the card writer`);
+  if (sel.picked.length === 0) {
+    if (APPEND) return nothingToAdd("nothing new clears the bar");
+    throw new Error("triage found no stories that clear the bar");
+  }
 
   // 8. Enrich
   const enr = await enrich(sel.picked, log);
@@ -274,8 +374,16 @@ async function main() {
 
   // Hold the ceiling, keeping the strongest.
   const strongestFirst = [...enr.stories].sort((a, b) => b.triaged.score - a.triaged.score);
-  // The same event from two outlets, caught by comparing our own headlines.
-  const repeats = dropRepeatHeadlines(strongestFirst);
+  // The same event from two outlets, caught by comparing our own headlines
+  // (and, in a top-up, the headlines already in the edition, which win).
+  const repeatsAll = dropRepeatHeadlines([
+    ...already.map((s) => ({ headline: s.headline, e: null as (typeof strongestFirst)[number] | null })),
+    ...strongestFirst.map((e) => ({ headline: e.headline, e: e as (typeof strongestFirst)[number] | null })),
+  ]);
+  const repeats = {
+    kept: repeatsAll.kept.flatMap((x) => (x.e ? [x.e] : [])),
+    dropped: repeatsAll.dropped.flatMap((x) => (x.e ? [x.e] : [])),
+  };
   if (repeats.dropped.length > 0) {
     log(`dropped ${repeats.dropped.length} repeat stories: ${repeats.dropped.map((d) => d.headline).join(" | ")}`);
   }
@@ -295,7 +403,10 @@ async function main() {
   const recent = loadRecentEditions(date, 5);
   const returning = await findReturningIds(
     fresh.map((e) => ({ id: e.triaged.item.id, headline: e.headline, summary: e.summary })),
-    recent.flatMap((p) => p.headlines.map((headline) => ({ date: p.date, headline }))),
+    [
+      ...already.map((s) => ({ date, headline: s.headline })),
+      ...recent.flatMap((p) => p.headlines.map((headline) => ({ date: p.date, headline }))),
+    ],
     log,
   );
   if (returning.size > 0) {
@@ -310,29 +421,14 @@ async function main() {
   report.returningStories = fresh
     .filter((e) => returning.has(e.triaged.item.id))
     .map((e) => ({ headline: e.headline, earlier: returning.get(e.triaged.item.id) }));
-  // The cut to the edition: the strongest, no story type over its share, no
-  // subject more than twice. (`fresh` is still strongest first.)
+  // The cut to the edition (see finalCut): the strongest, no story type over
+  // its share, no subject more than twice; and if that is under the minimum,
+  // one limit loosened at a time until it is reached. (`fresh` is strongest first.)
   const eligible = fresh.filter((e) => !returning.has(e.triaged.item.id));
-  const cut = finalCut(eligible, topicOf, EDITION_SIZE);
+  const cut = finalCut(eligible, topicOf, { seed, room, need });
   const finalists = cut.kept;
-  report.finalCut = {
-    eligible: eligible.length,
-    kept: finalists.length,
-    overCategory: cut.overCategory,
-    overTopic: cut.overTopic,
-    overSize: cut.overSize,
-    filled: cut.filled,
-  };
-  if (cut.filled > 0) {
-    log(`thin day: ${cut.filled} stories past their type's usual share were let in to reach ${finalists.length}`);
-  }
-  if (cut.overCategory + cut.overTopic + cut.overSize > 0) {
-    log(
-      `held back: ${cut.overCategory} over their type's share (${FINAL_CATEGORY_CAP} a type), ` +
-        `${cut.overTopic} a third on one subject, ${cut.overSize} past ${EDITION_SIZE} stories`,
-    );
-  }
-  if (finalists.length === 0) throw new Error("no stories survived enrichment");
+  report.finalCut = { eligible: eligible.length, kept: finalists.length, left: cut.left, rungs: cut.rungs };
+  log(`the cut: ${finalists.length} of ${eligible.length} written cards` + (APPEND ? ` join the ${already.length} already out` : "") + ` ${JSON.stringify(cut.rungs)}`);
 
   // What cleared the bar and did not run today waits in the reserve. What was
   // dropped for a reason that will not change (too thin to write up, a repeat
@@ -352,48 +448,66 @@ async function main() {
   const leftover = pool.filter(
     (t) => t.keep && t.score >= 6 && !finalIds.has(t.item.id) && !droppedForGood.has(t.item.id),
   );
-  const nextReserve: ReserveEntry[] = leftover
-    .map((t) => ({
-      item: t.item,
-      score: t.score,
-      category: t.category,
-      reason: t.reason,
-      keptOn: keptOnOf.get(t.item.id) ?? date,
-    }))
-    // still usable tomorrow
-    .filter((e) => daysBetween(e.keptOn, date) < RESERVE_DAYS)
-    .sort((a, b) => b.score - a.score || (b.item.publishedAt ?? "").localeCompare(a.item.publishedAt ?? ""))
-    .slice(0, RESERVE_MAX);
+  const nextReserve = toReserve(leftover);
   const fromReserve = finalists.filter((e) => keptOnOf.has(e.triaged.item.id)).length;
   report.reserve = { waiting: reserveIn.length, used: fromReserve, saved: nextReserve.length };
   log(`reserve: ${fromReserve} of today's stories came from it, ${nextReserve.length} wait for another day`);
+
+  if (finalists.length === 0) {
+    if (APPEND) {
+      log(`top-up: no written card made the cut. The edition stays at ${already.length} stories.`);
+      remember(existing!, leftover, droppedForGood);
+      return;
+    }
+    throw new Error("no stories survived enrichment");
+  }
 
   // 9. Images
   const img = await resolveImages(finalists, log);
   report.images = img.counts;
 
-  // Order the feed.
-  const stories = orderFeed(toStories(finalists, img.images));
-
-  // 10. Affirmation
-  const aff = await affirm(
-    stories.map((s) => s.headline),
-    date,
-    log,
-    recent.map((p) => p.affirmation).filter(Boolean),
+  // Order the feed. In a top-up the morning's stories keep their places and
+  // the new ones follow, in an order of their own.
+  const added = orderFeed(
+    toStories(
+      finalists,
+      img.images,
+      already.map((s) => s.slug),
+    ),
   );
+  const stories = [...already, ...added];
+
+  // 10. Affirmation (a top-up keeps the morning's)
+  const aff: { affirmation: string } = existing
+    ? { affirmation: existing.affirmation }
+    : await affirm(
+        stories.map((s) => s.headline),
+        date,
+        log,
+        recent.map((p) => p.affirmation).filter(Boolean),
+      );
   report.affirmation = aff;
 
-  // 10b. The opening line for the welcome tile. A day without one is fine.
-  const hello = await writeHello(stories, log, recent.map((p) => p.hello).filter(Boolean));
+  // 10b. The opening line for the welcome tile. A day without one is fine, and
+  // a top-up keeps the morning's if it had one.
+  const hello: { hello?: string; note?: string } = existing?.hello
+    ? { hello: existing.hello }
+    : await writeHello(stories, log, recent.map((p) => p.hello).filter(Boolean));
   report.hello = hello;
 
   // 11. Write
-  const edition = buildEdition(date, stories, aff.affirmation, hello.hello);
+  const edition = buildEdition(
+    date,
+    stories,
+    aff.affirmation,
+    hello.hello,
+    existing ? (existing.firstCount ?? already.length) : undefined,
+  );
 
   // 12. Safety valves
-  if (stories.length < 20) warn(`only ${stories.length} stories today (published anyway)`);
-  else if (stories.length < FLOOR) warn(`${stories.length} stories, under the floor of ${FLOOR}`);
+  if (stories.length < MIN_EDITION) {
+    warn(`${stories.length} stories, under the minimum of ${MIN_EDITION}: a top-up will try again later today`);
+  }
   const activeCategories = Object.values(edition.counts).filter((n) => n > 0).length;
   if (activeCategories < 6) warn(`only ${activeCategories} categories represented`);
 
@@ -401,18 +515,7 @@ async function main() {
   for (const s of stories) perSource[s.source.name] = (perSource[s.source.name] ?? 0) + 1;
 
   writeEdition(edition);
-  if (!DRY) {
-    const titles = new Map(pool.map((t) => [t.item.id, t.item.title]));
-    updateSeen(seenOnDisk, date, edition, tri.results, titles, {
-      reserved: new Map(
-        leftover.map((t) => [t.item.id, { url: t.item.url, keptOn: keptOnOf.get(t.item.id) ?? date }]),
-      ),
-      rejected: droppedForGood,
-    });
-    writeReserve(nextReserve);
-    // Everything gathered so far has now been judged.
-    saveInbox([]);
-  }
+  remember(edition, leftover, droppedForGood);
 
   report.final = {
     stories: stories.length,
@@ -423,7 +526,8 @@ async function main() {
   report.usage = getUsage();
   report.warnings = warnings;
   report.finishedAt = new Date().toISOString();
-  writeReport(date, report);
+  if (APPEND) report.topUp = { before: already.length, added: added.length };
+  writeReport(APPEND ? `${date}-topup` : date, report);
 
   const usage = getUsage();
   log(
@@ -431,7 +535,7 @@ async function main() {
       `${usage.inputTokens} in / ${usage.outputTokens} out tokens, about $${usage.estimatedCostUsd.toFixed(4)}` +
       (DRY ? " (dry run: seen.json untouched)" : ""),
   );
-  console.log("\nToday's headlines:");
+  console.log(APPEND ? `\nToday's headlines (${added.length} added, from number ${already.length + 1}):` : "\nToday's headlines:");
   stories.forEach((s, i) =>
     console.log(`${String(i + 1).padStart(2)}. [${s.category}] ${s.headline} (${s.source.name})`),
   );

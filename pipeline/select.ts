@@ -1,72 +1,97 @@
 import { CATEGORY_IDS, type CategoryId, type Story } from "../lib/types";
 import type { Triaged } from "./triage";
 
-export const TARGET = 45; // over-select ~20% so enrichment can reject some
-export const FLOOR = 30;
-export const FLOOR_WITH_BUFFER = 36;
-export const CEILING = 50;
+/** The most stories in a published edition (a rich day). */
+export const EDITION_SIZE = 36;
 /**
- * Stories in a published edition: the strongest by score. Blake wants about 30.
- * The triage rubric (round 1, 2026-12-11) keeps more candidates than this on most
- * days, so the cut is what makes the edition picky.
+ * The fewest. Blake, 2026-12-12: "a minimum of 30 stories per day", on every
+ * day. Most of this file exists to reach it without filling the day with one
+ * thing: the reserve of earlier days' unused stories (run.ts), room for a story
+ * type to pass its usual share, and, last, runner-up stories (RUNNER_UP_SCORE).
+ * If a morning still comes up short, the timer starts a top-up later in the day
+ * (`--append` in run.ts), which adds to the edition as more news arrives.
  */
-export const EDITION_SIZE = 32;
+export const MIN_EDITION = 30;
+/** Cards written for each place to fill, so the card writer can reject some. */
+const OVERSELECT = 1.35;
+
 export const MAX_PER_SOURCE = 4;
 export const RELAXED_MAX_PER_SOURCE = 6;
-/** Before the cards are written: a little over the final share, so the writer can reject some. */
-export const MAX_PER_CATEGORY = 9;
+const LAST_RESORT_PER_SOURCE = 8;
+
 /**
- * In the published edition no story type has more than about a fifth of a full
- * day: 7 of 32. The number is not scaled down on a thin day. What read as
- * lopsided on 2026-12-12 (14 stories, 7 of them Discovery) was four of those
- * being about space, which the subject cap below handles; cutting Discovery to
- * three would only have made a short day shorter.
+ * No story type has more than about a fifth of a full edition: 8 of 36. On a
+ * thin day a type may pass that (see the rungs in `finalCut`), because most of
+ * what clears the bar on any day is Discovery (27 of 44 on 2026-12-12) and on a
+ * weekend the other types can be down to one or two stories each.
  */
 export const MAX_CATEGORY_SHARE = 0.22;
+export const FINAL_CATEGORY_CAP = Math.round(EDITION_SIZE * MAX_CATEGORY_SHARE);
+export const THIN_DAY_CATEGORY_CAP = 14;
+export const LAST_RESORT_CATEGORY_CAP = 18;
 /**
- * A thin day. Most days most of what clears the bar is Discovery (27 of 44 on
- * 2026-12-12), and on a weekend the other types can be down to one or two
- * stories each. Holding Discovery to 7 then leaves an edition of 17. So when
- * the edition would be under THIN_DAY stories, a type may go past its share, up
- * to THIN_DAY_CATEGORY_CAP, until the edition reaches THIN_DAY. The subject cap
- * still holds, so the extra Discovery stories are about different things.
- * Types Blake picks least (CATEGORY_CAPS) keep their own smaller caps.
- */
-export const THIN_DAY = 24;
-export const THIN_DAY_CATEGORY_CAP = 12;
-/**
- * Less room for the categories Blake picked from least often when he marked 200
- * stories (pipeline/calibration): kindness 5 of 20, wellbeing 6, learning 7,
- * animals 7, community 10; against planet 17, discovery 14, energy 12, health 11.
+ * Two types keep a smaller cap whatever the day: feel-good items and everyday
+ * findings are easy to have too many of. Until 2026-12-12 animals, learning and
+ * community were capped too, because Blake picked them least when he marked 200
+ * stories. He then said other readers have other tastes, so they now have the
+ * same room as everything else.
  */
 export const CATEGORY_CAPS: Partial<Record<CategoryId, number>> = {
-  kindness: 2,
-  wellbeing: 2,
-  animals: 4,
-  learning: 4,
-  community: 4,
+  kindness: 3,
+  wellbeing: 4,
 };
-/** A capped category is not topped up past its cap. */
 export const MIN_PER_CATEGORY = 2;
+
 /**
  * At most two stories on one subject in an edition: two about space, two about
- * electric cars, two cancer trials (subjects come from pipeline/topics.ts).
- * One more is let through before the cards are written, in case one is dropped.
+ * electric cars, two cancer trials (subjects come from pipeline/topics.ts). A
+ * third only as the very last resort to reach MIN_EDITION.
  */
 export const MAX_PER_TOPIC = 2;
-export const MAX_PER_TOPIC_BEFORE_WRITING = 3;
+export const LAST_RESORT_PER_TOPIC = 3;
 
-function categoryCap(category: CategoryId): number {
-  return CATEGORY_CAPS[category] ?? MAX_PER_CATEGORY;
+/**
+ * The triage prompt gives 5 to "real good news with some scale, but ordinary:
+ * it runs only on a slow day". Those are the runner-ups. They are used only
+ * when stories that scored 6 or more cannot fill MIN_EDITION.
+ */
+export const RUNNER_UP_SCORE = 5;
+
+/** What is already in the edition, when adding to one (`--append`). One entry per story. */
+export interface Seed {
+  categories: CategoryId[];
+  topics: string[];
+  sources: string[];
 }
 
+export interface CutOptions {
+  seed?: Seed;
+  /** places left before the edition is full (EDITION_SIZE on a fresh day) */
+  room?: number;
+  /** places left before the edition reaches its minimum (MIN_EDITION on a fresh day) */
+  need?: number;
+}
+
+function tally<K>(keys: K[] = []): Map<K, number> {
+  const m = new Map<K, number>();
+  for (const k of keys) m.set(k, (m.get(k) ?? 0) + 1);
+  return m;
+}
+
+const typeCap = (category: CategoryId, cap: number) => Math.min(CATEGORY_CAPS[category] ?? Infinity, cap);
+
 export interface SelectCounts {
+  /** stories that scored 6 or more */
   candidates: number;
+  /** stories that scored exactly 5 */
+  runnerUps: number;
   selected: number;
   toppedUp: number;
   relaxedSourceCap: boolean;
   /** a type was let past its usual room because the day was thin */
   thinDay: boolean;
+  /** runner-up stories sent to the card writer because the day was thin */
+  runnerUpsPicked: number;
   /** candidates passed over because their subject was already full */
   topicCapped: number;
   perCategory: Record<string, number>;
@@ -74,36 +99,29 @@ export interface SelectCounts {
 }
 
 /**
- * Per-source caps count by publisher name, so the four ScienceDaily feeds
- * share one allowance rather than getting four each.
+ * Which stories go to the card writer: more than the edition needs, because
+ * the writer rejects some. Per-source caps count by publisher name, so the
+ * ScienceDaily feeds share one allowance.
  */
 export function select(
   triaged: Triaged[],
-  /** item id -> narrow topic label, from pipeline/topics.ts (optional) */
+  /** item id -> subject label, from pipeline/topics.ts (optional) */
   topicOf: Map<string, string> = new Map(),
+  opts: CutOptions = {},
 ): { picked: Triaged[]; counts: SelectCounts } {
-  const candidates = triaged
-    .filter((t) => t.keep && t.score >= 6)
-    .sort(
-      (a, b) =>
-        b.score - a.score ||
-        (b.item.publishedAt ?? "").localeCompare(a.item.publishedAt ?? ""),
-    );
+  const room = Math.max(0, opts.room ?? EDITION_SIZE);
+  const need = Math.max(0, opts.need ?? MIN_EDITION);
+  const byStrength = (a: Triaged, b: Triaged) =>
+    b.score - a.score || (b.item.publishedAt ?? "").localeCompare(a.item.publishedAt ?? "");
+  const candidates = triaged.filter((t) => t.keep && t.score >= 6).sort(byStrength);
+  const runnerUps = triaged.filter((t) => !t.keep && t.score === RUNNER_UP_SCORE).sort(byStrength);
 
   const picked: Triaged[] = [];
   const pickedIds = new Set<string>();
-  const perSource = new Map<string, number>();
-  const perCategory = new Map<CategoryId, number>();
-  const perTopic = new Map<string, number>();
+  const perSource = tally(opts.seed?.sources);
+  const perCategory = tally(opts.seed?.categories);
+  const perTopic = tally(opts.seed?.topics);
   const topicCappedIds = new Set<string>();
-
-  /** True when this candidate's topic is already full. Never relaxed: variety is the point. */
-  const topicFull = (t: Triaged) => {
-    const topic = topicOf.get(t.item.id);
-    if (!topic || (perTopic.get(topic) ?? 0) < MAX_PER_TOPIC_BEFORE_WRITING) return false;
-    topicCappedIds.add(t.item.id);
-    return true;
-  };
 
   const take = (t: Triaged) => {
     picked.push(t);
@@ -114,64 +132,100 @@ export function select(
     perCategory.set(t.category, (perCategory.get(t.category) ?? 0) + 1);
   };
 
-  const greedy = (sourceCap: number, stopAt: number, thinDay = false) => {
-    for (const t of candidates) {
-      if (picked.length >= stopAt) break;
+  /** One pass over a list under one set of limits. Returns how many it took. */
+  const pass = (
+    list: Triaged[],
+    limits: { source: number; type: number; topic: number; stopAt: number },
+  ): number => {
+    let took = 0;
+    for (const t of list) {
+      if (picked.length >= limits.stopAt) break;
       if (pickedIds.has(t.item.id)) continue;
-      if ((perSource.get(t.item.sourceName) ?? 0) >= sourceCap) continue;
-      // On a thin day a type may go past its usual room (see THIN_DAY), a
-      // little over the published cap so the card writer can reject some.
-      const cap = thinDay
-        ? Math.min(CATEGORY_CAPS[t.category] ?? Infinity, THIN_DAY_CATEGORY_CAP + 2)
-        : categoryCap(t.category);
-      if ((perCategory.get(t.category) ?? 0) >= cap) continue;
-      if (topicFull(t)) continue;
+      if ((perSource.get(t.item.sourceName) ?? 0) >= limits.source) continue;
+      if ((perCategory.get(t.category) ?? 0) >= typeCap(t.category, limits.type)) continue;
+      const topic = topicOf.get(t.item.id);
+      if (topic && (perTopic.get(topic) ?? 0) >= limits.topic) {
+        topicCappedIds.add(t.item.id);
+        continue;
+      }
       take(t);
+      took++;
     }
+    return took;
   };
 
-  // 1. Greedy pick with caps.
-  greedy(MAX_PER_SOURCE, TARGET);
+  // Limits before the cards are written sit a little above the published ones.
+  const usual = { type: FINAL_CATEGORY_CAP + 2, topic: MAX_PER_TOPIC + 1 };
+  const full = Math.ceil(room * OVERSELECT);
+  const enough = need > 0 ? Math.ceil(need * OVERSELECT) + 2 : 0;
 
-  // 2. Top up each category to a minimum of 2 when strong candidates exist.
+  // 1. The strongest, under the usual limits.
+  pass(candidates, { source: MAX_PER_SOURCE, ...usual, stopAt: full });
+
+  // 2. Top up each type to a minimum of 2 when strong candidates exist.
   let toppedUp = 0;
   for (const category of CATEGORY_IDS) {
     for (const t of candidates) {
       if ((perCategory.get(category) ?? 0) >= MIN_PER_CATEGORY) break;
-      if (picked.length >= CEILING) break;
+      if (picked.length >= full + 5) break;
       if (t.category !== category || pickedIds.has(t.item.id)) continue;
       if ((perSource.get(t.item.sourceName) ?? 0) >= RELAXED_MAX_PER_SOURCE) continue;
-      if (topicFull(t)) continue;
+      const topic = topicOf.get(t.item.id);
+      if (topic && (perTopic.get(topic) ?? 0) >= usual.topic) continue;
       take(t);
       toppedUp++;
     }
   }
 
-  // 3. Short of the floor (plus room for enrichment to reject a few): loosen
-  //    the diversity cap, never the quality bar, and only as far as the floor.
-  let relaxedSourceCap = false;
-  if (picked.length < FLOOR_WITH_BUFFER && candidates.length > picked.length) {
-    const before = picked.length;
-    greedy(RELAXED_MAX_PER_SOURCE, FLOOR_WITH_BUFFER);
-    relaxedSourceCap = picked.length > before;
+  // Short of the minimum (plus room for the writer to reject a few): loosen
+  // one thing at a time, in the order that costs the least.
+  // 3. More from one publisher.
+  const relaxedSourceCap =
+    picked.length < enough && pass(candidates, { source: RELAXED_MAX_PER_SOURCE, ...usual, stopAt: enough }) > 0;
+  // 4. A story type past its usual share.
+  const thinDay =
+    picked.length < enough &&
+    pass(candidates, {
+      source: RELAXED_MAX_PER_SOURCE,
+      type: THIN_DAY_CATEGORY_CAP + 2,
+      topic: usual.topic,
+      stopAt: enough,
+    }) > 0;
+  // 5. Runner-up stories, under the usual limits, then with a type past its share.
+  let runnerUpsPicked = 0;
+  if (picked.length < enough) {
+    runnerUpsPicked += pass(runnerUps, { source: RELAXED_MAX_PER_SOURCE, ...usual, stopAt: enough });
   }
-
-  // 4. Still short of a thin day's worth: let a type past its usual room.
-  let thinDay = false;
-  if (picked.length < THIN_DAY + 6 && candidates.length > picked.length) {
-    const before = picked.length;
-    greedy(RELAXED_MAX_PER_SOURCE, THIN_DAY + 6, true);
-    thinDay = picked.length > before;
+  if (picked.length < enough) {
+    runnerUpsPicked += pass(runnerUps, {
+      source: RELAXED_MAX_PER_SOURCE,
+      type: THIN_DAY_CATEGORY_CAP + 2,
+      topic: usual.topic,
+      stopAt: enough,
+    });
+  }
+  // 6. Last resort: anything that scored 5 or more, with every limit at its loosest.
+  if (picked.length < enough) {
+    const loosest = {
+      source: LAST_RESORT_PER_SOURCE,
+      type: LAST_RESORT_CATEGORY_CAP + 2,
+      topic: LAST_RESORT_PER_TOPIC + 1,
+      stopAt: enough,
+    };
+    pass(candidates, loosest);
+    runnerUpsPicked += pass(runnerUps, loosest);
   }
 
   return {
     picked,
     counts: {
       candidates: candidates.length,
+      runnerUps: runnerUps.length,
       selected: picked.length,
       toppedUp,
       relaxedSourceCap,
       thinDay,
+      runnerUpsPicked,
       topicCapped: topicCappedIds.size,
       perCategory: Object.fromEntries(perCategory),
       perSource: Object.fromEntries(perSource),
@@ -179,65 +233,60 @@ export function select(
   };
 }
 
-/** The most stories one type may have in the published edition. */
-export const FINAL_CATEGORY_CAP = Math.round(EDITION_SIZE * MAX_CATEGORY_SHARE);
+/** The rungs of `finalCut`, in order. Each one loosens a single thing. */
+const RUNGS = [
+  { name: "usual", minScore: 6, type: FINAL_CATEGORY_CAP, topic: MAX_PER_TOPIC, fill: "room" },
+  { name: "type past its share", minScore: 6, type: THIN_DAY_CATEGORY_CAP, topic: MAX_PER_TOPIC, fill: "need" },
+  { name: "runner-up", minScore: RUNNER_UP_SCORE, type: FINAL_CATEGORY_CAP, topic: MAX_PER_TOPIC, fill: "need" },
+  { name: "runner-up, type past its share", minScore: RUNNER_UP_SCORE, type: THIN_DAY_CATEGORY_CAP, topic: MAX_PER_TOPIC, fill: "need" },
+  { name: "last resort", minScore: RUNNER_UP_SCORE, type: LAST_RESORT_CATEGORY_CAP, topic: LAST_RESORT_PER_TOPIC, fill: "need" },
+] as const;
 
 /**
- * The cut from written cards to the published edition: the strongest stories,
- * with no story type over its share and no subject more than twice. Pass the
- * cards strongest first. What is left over is not thrown away: the caller banks
- * it for a thinner day (data/reserve.json).
+ * The cut from written cards to the published edition. Pass the cards
+ * strongest first.
+ *
+ * The first rung is the edition as it should be: stories that scored 6 or more,
+ * no type over its share, no subject more than twice, up to EDITION_SIZE. If
+ * that leaves the edition under MIN_EDITION, each later rung loosens one thing
+ * and fills only as far as the minimum: a type past its share, then runner-up
+ * stories, then both, then a third story on a subject.
+ *
+ * What is left over is not thrown away: the caller banks the stories that
+ * scored 6 or more for a thinner day (data/reserve.json).
  */
 export function finalCut<T extends { triaged: Triaged; category: CategoryId }>(
   strongestFirst: T[],
   topicOf: Map<string, string> = new Map(),
-  size: number = EDITION_SIZE,
-): { kept: T[]; overCategory: number; overTopic: number; overSize: number; filled: number } {
+  opts: CutOptions = {},
+): { kept: T[]; rungs: Record<string, number>; left: number } {
+  const room = Math.max(0, opts.room ?? EDITION_SIZE);
+  const need = Math.min(room, Math.max(0, opts.need ?? MIN_EDITION));
   const kept: T[] = [];
-  const passedOver: T[] = [];
-  const perCategory = new Map<CategoryId, number>();
-  const perTopic = new Map<string, number>();
-  let overCategory = 0;
-  let overTopic = 0;
-  let overSize = 0;
-  for (const e of strongestFirst) {
-    if (kept.length >= size) {
-      overSize++;
-      continue;
-    }
-    const limit = Math.min(CATEGORY_CAPS[e.category] ?? Infinity, FINAL_CATEGORY_CAP);
-    if ((perCategory.get(e.category) ?? 0) >= limit) {
-      overCategory++;
-      passedOver.push(e);
-      continue;
-    }
-    const topic = topicOf.get(e.triaged.item.id);
-    if (topic && (perTopic.get(topic) ?? 0) >= MAX_PER_TOPIC) {
-      overTopic++;
-      continue;
-    }
-    kept.push(e);
-    perCategory.set(e.category, (perCategory.get(e.category) ?? 0) + 1);
-    if (topic) perTopic.set(topic, (perTopic.get(topic) ?? 0) + 1);
-  }
+  const keptIds = new Set<string>();
+  const perCategory = tally(opts.seed?.categories);
+  const perTopic = tally(opts.seed?.topics);
+  const rungs: Record<string, number> = {};
 
-  // A thin day: fill toward THIN_DAY with stories held back only by their
-  // type's share. Never a third story on one subject.
-  let filled = 0;
-  const floor = Math.min(THIN_DAY, size);
-  for (const e of passedOver) {
-    if (kept.length >= floor) break;
-    const limit = Math.min(CATEGORY_CAPS[e.category] ?? Infinity, THIN_DAY_CATEGORY_CAP);
-    if ((perCategory.get(e.category) ?? 0) >= limit) continue;
-    const topic = topicOf.get(e.triaged.item.id);
-    if (topic && (perTopic.get(topic) ?? 0) >= MAX_PER_TOPIC) continue;
-    kept.push(e);
-    filled++;
-    overCategory--;
-    perCategory.set(e.category, (perCategory.get(e.category) ?? 0) + 1);
-    if (topic) perTopic.set(topic, (perTopic.get(topic) ?? 0) + 1);
+  for (const rung of RUNGS) {
+    const stopAt = rung.fill === "room" ? room : need;
+    let took = 0;
+    for (const e of strongestFirst) {
+      if (kept.length >= stopAt) break;
+      const id = e.triaged.item.id;
+      if (keptIds.has(id) || e.triaged.score < rung.minScore) continue;
+      if ((perCategory.get(e.category) ?? 0) >= typeCap(e.category, rung.type)) continue;
+      const topic = topicOf.get(id);
+      if (topic && (perTopic.get(topic) ?? 0) >= rung.topic) continue;
+      kept.push(e);
+      keptIds.add(id);
+      took++;
+      perCategory.set(e.category, (perCategory.get(e.category) ?? 0) + 1);
+      if (topic) perTopic.set(topic, (perTopic.get(topic) ?? 0) + 1);
+    }
+    if (took > 0) rungs[rung.name] = took;
   }
-  return { kept, overCategory, overTopic, overSize, filled };
+  return { kept, rungs, left: strongestFirst.length - kept.length };
 }
 
 /**
