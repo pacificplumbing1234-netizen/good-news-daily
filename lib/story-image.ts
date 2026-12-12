@@ -174,6 +174,31 @@ function drawMark(
   ctx.fillText(o.line, PAD, MARK_Y + 52);
 }
 
+/**
+ * The app's name inside the picture's text block: at the right of its first
+ * row, or centered. The mark at the bottom alone is easy to trim off before a
+ * picture is reposted; this one cannot go without cutting into the story.
+ */
+function drawBrandTag(
+  ctx: CanvasRenderingContext2D,
+  o: { serif: string; icon: HTMLImageElement | null; y: number; h: number; color: string; align: "right" | "center"; clearLeft?: number },
+) {
+  const iconSize = 40;
+  ctx.font = `500 40px ${o.serif}`;
+  setSpacing(ctx, -0.3);
+  const textW = Math.ceil(ctx.measureText(APP_NAME).width);
+  const total = textW + (o.icon ? iconSize + 12 : 0);
+  const x = o.align === "right" ? W - PAD - total : Math.round((W - total) / 2);
+  // No room beside a long first label: leave it out instead of crowding it.
+  if (o.clearLeft !== undefined && x < o.clearLeft + 32) return;
+  const before = ctx.textAlign;
+  ctx.textAlign = "left";
+  if (o.icon) ctx.drawImage(o.icon, x, o.y + (o.h - iconSize) / 2, iconSize, iconSize);
+  ctx.fillStyle = o.color;
+  ctx.fillText(APP_NAME, x + (o.icon ? iconSize + 12 : 0), o.y + o.h / 2 + 14);
+  ctx.textAlign = before;
+}
+
 async function ready(serif: string, sample: string) {
   // Make sure the serif is loaded, or the first picture would fall back to Georgia.
   await Promise.all([
@@ -245,6 +270,7 @@ async function drawHeadline(input: StoryImageInput): Promise<Blob> {
   }
   ctx.fillStyle = INK;
   ctx.fillText(meta.label, cx, y + CHIP_H / 2 + 13);
+  drawBrandTag(ctx, { serif, icon: appIcon, y, h: CHIP_H, color: "rgba(246, 239, 228, 0.9)", align: "right", clearLeft: PAD + chipW });
   y += CHIP_H + 56;
 
   // headline
@@ -365,6 +391,7 @@ async function drawNumber(input: StoryImageInput, key: KeyNumber): Promise<Blob>
   }
   ctx.fillStyle = meta.accent;
   ctx.fillText(meta.label, cx, y + CHIP_H / 2 + 13);
+  drawBrandTag(ctx, { serif, icon: appIcon, y, h: CHIP_H, color: INK, align: "right", clearLeft: PAD + chipW });
   y += CHIP_H + 40;
 
   // number
@@ -426,6 +453,8 @@ export async function drawStreakImage(input: { days: number; line: string; host:
   glow.addColorStop(1, "rgba(255, 154, 60, 0)");
   ctx.fillStyle = glow;
   ctx.fillRect(0, 0, W, H);
+
+  drawBrandTag(ctx, { serif, icon: appIcon, y: 262, h: 60, color: "rgba(246, 239, 228, 0.9)", align: "center" });
 
   // flame, 336px tall, centered
   const scale = 14;
@@ -517,10 +546,13 @@ export async function drawRecapImage(input: {
   ctx.fillStyle = glow;
   ctx.fillRect(0, 0, W, H);
 
+  // First row: whose week this is, with the app's name beside it (inside the
+  // text block, so it survives cropping).
   ctx.font = `700 36px ${SANS}`;
   setSpacing(ctx, 6);
   ctx.fillStyle = input.accent;
-  ctx.fillText("MY WEEK IN GOOD NEWS", PAD, SAFE_TOP + 40);
+  ctx.fillText("MY WEEK", PAD, SAFE_TOP + 40);
+  drawBrandTag(ctx, { serif, icon: appIcon, y: SAFE_TOP - 4, h: 60, color: "rgba(246, 239, 228, 0.9)", align: "right", clearLeft: PAD + 220 });
   ctx.font = `400 36px ${SANS}`;
   setSpacing(ctx, 0.2);
   ctx.fillStyle = PAPER_DIM;

@@ -1,15 +1,18 @@
 "use client";
 
-import { BookOpen, Flame, Heart, Send, Snowflake, type LucideIcon } from "lucide-react";
-import { useEffect, useState, type CSSProperties } from "react";
+import { BookOpen, Flame, Heart, Send, Snowflake, Target, type LucideIcon } from "lucide-react";
+import { useEffect, useRef, useState, type CSSProperties } from "react";
 import { toast } from "sonner";
 import { CATEGORIES } from "@/lib/categories";
+import { useGuessWins } from "@/lib/guess";
 import { usePrefs } from "@/lib/prefs";
 import { useSavedStories } from "@/lib/saved";
 import { APP_NAME } from "@/lib/share";
 import {
   INVITES_PER_FREEZE,
   MAX_FREEZES,
+  getSeenBadges,
+  markBadgesSeen,
   markCelebrated,
   milestoneTitle,
   monthCalendar,
@@ -51,10 +54,12 @@ interface Badge {
   need: number;
 }
 
-function badges(streak: Streak, saved: number): Badge[] {
+function badges(streak: Streak, saved: number, wins: number): Badge[] {
   const flame = "#ff8a3d";
   const book = CATEGORIES.science.accent;
   const heart = "#ff6b8b";
+  const ice = "#8fd3ff";
+  const game = CATEGORIES.poverty.accent;
   return [
     { key: "s3", icon: Flame, color: flame, title: "3 day streak", have: streak.best, need: 3 },
     { key: "s7", icon: Flame, color: flame, title: "One week", have: streak.best, need: 7 },
@@ -64,6 +69,10 @@ function badges(streak: Streak, saved: number): Badge[] {
     { key: "r100", icon: BookOpen, color: book, title: "100 stories", have: streak.stories, need: 100 },
     { key: "r500", icon: BookOpen, color: book, title: "500 stories", have: streak.stories, need: 500 },
     { key: "h1", icon: Heart, color: heart, title: "First save", have: saved, need: 1 },
+    { key: "h10", icon: Heart, color: heart, title: "10 saves", have: saved, need: 10 },
+    { key: "i1", icon: Send, color: ice, title: "First invite", have: streak.invited, need: 1 },
+    { key: "i5", icon: Send, color: ice, title: "5 invites", have: streak.invited, need: 5 },
+    { key: "g10", icon: Target, color: game, title: "10 numbers guessed", have: wins, need: 10 },
   ];
 }
 
@@ -76,7 +85,7 @@ const INVITE_TEXT = "Positive stories from around the world, fresh every morning
  * A send counts when the phone's share sheet completes (or, without one, when
  * the invitation is copied). Nothing checks who received it.
  */
-function FreezeInvite({ sent }: { sent: number }) {
+function FreezeInvite({ sent, invited, full }: { sent: number; invited: number; full: boolean }) {
   const send = async () => {
     const url = `${window.location.origin}/`;
     let done = false;
@@ -116,7 +125,11 @@ function FreezeInvite({ sent }: { sent: number }) {
         Send to a friend
       </button>
       <span>
-        {sent} of {INVITES_PER_FREEZE} sent
+        {full
+          ? invited > 0
+            ? `${plural(invited, "friend", "friends")} invited`
+            : "Know someone who would like it?"
+          : `${sent} of ${INVITES_PER_FREEZE} sent toward a freeze`}
       </span>
     </div>
   );
@@ -133,7 +146,40 @@ export function StreakTab() {
   const progress = useGoalProgress();
   const prefs = usePrefs();
   const saved = useSavedStories();
+  const wins = useGuessWins();
   const [settingsOpen, setSettingsOpen] = useState(false);
+
+  // Milestones earned since the reader last looked pop once, in turn.
+  const earned = streak
+    ? badges(streak, saved?.length ?? 0, wins)
+        .filter((b) => b.have >= b.need)
+        .map((b) => b.key)
+    : [];
+  const earnedKey = earned.join(",");
+  const [newBadges] = useState(() => {
+    const seen = getSeenBadges();
+    return earned.filter((k) => !seen.includes(k));
+  });
+  // The milestones sit low on the page. A new one waits, looking locked, until
+  // the reader scrolls to it, then unlocks in front of them.
+  const badgesRef = useRef<HTMLUListElement>(null);
+  const [badgesShown, setBadgesShown] = useState(false);
+  const loaded = streak !== null; // the list is on the page only once the streak is known
+  useEffect(() => {
+    const el = badgesRef.current;
+    if (!el || badgesShown) return;
+    const observer = new IntersectionObserver(
+      (entries) => {
+        if (entries.some((e) => e.isIntersecting)) setBadgesShown(true);
+      },
+      { threshold: 0.35 },
+    );
+    observer.observe(el);
+    return () => observer.disconnect();
+  }, [badgesShown, loaded]);
+  useEffect(() => {
+    if (badgesShown && earnedKey) markBadgesSeen(earnedKey.split(","));
+  }, [badgesShown, earnedKey]);
 
   // Decided once, on arrival: celebrate if today is earned and not yet celebrated.
   const [celebrate] = useState(
@@ -187,8 +233,6 @@ export function StreakTab() {
   // Streak freezes: how many are ready, and how to earn the next.
   const next = streak.nextFreezeIn;
   const earn = next === null ? "" : `Read ${plural(next, "more day", "more days")} to earn ${streak.freezes > 0 ? "another" : "one"}.`;
-  // Out of freezes, or one short of saving a streak just missed: two sends earn one now.
-  const canInvite = streak.freezes === 0 || streak.repair !== null;
   const freezeLine = streak.repair
     ? `${friends} today to bring back your ${streak.repair.days} day streak.`
     : streak.freezes > 0
@@ -291,7 +335,9 @@ export function StreakTab() {
             ))}
           </span>
         </div>
-        {canInvite && <FreezeInvite sent={streak.invites} />}
+        {/* Always there: sending the app on is how it grows. Two sends earn a
+            freeze while there is room for one; every send counts toward a badge. */}
+        <FreezeInvite sent={streak.invites} invited={streak.invited} full={streak.freezes >= MAX_FREEZES} />
       </div>
 
       <section className="cal" aria-labelledby="cal-title">
@@ -346,12 +392,18 @@ export function StreakTab() {
       </dl>
 
       <h2 className="tab-section-title">Milestones</h2>
-      <ul className="badges">
-        {badges(streak, saved?.length ?? 0).map((b) => {
-          const earned = b.have >= b.need;
+      <ul className="badges" ref={badgesRef}>
+        {badges(streak, saved?.length ?? 0, wins).map((b) => {
           const Icon = b.icon;
+          const fresh = newBadges.indexOf(b.key);
+          const earned = b.have >= b.need && (fresh < 0 || badgesShown);
           return (
-            <li key={b.key} data-earned={earned ? "" : undefined} style={{ "--badge": b.color } as CSSProperties}>
+            <li
+              key={b.key}
+              data-earned={earned ? "" : undefined}
+              data-new={fresh >= 0 && badgesShown ? "" : undefined}
+              style={{ "--badge": b.color, "--i": Math.max(0, fresh) } as CSSProperties}
+            >
               <span className="badge-coin" aria-hidden="true">
                 <Icon />
               </span>

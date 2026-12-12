@@ -11,6 +11,18 @@ import { categoryVars } from "./CategoryChip";
 
 const WON = ["Spot on.", "Got it in two.", "Got it in three."];
 
+// Sparks that fly from the number when it is guessed first time. Fixed values.
+const SPARKS = [
+  { a: "-70deg", r: "3.25rem", s: "6px" },
+  { a: "-25deg", r: "4rem", s: "5px" },
+  { a: "20deg", r: "3.5rem", s: "7px" },
+  { a: "65deg", r: "3rem", s: "5px" },
+  { a: "115deg", r: "3.25rem", s: "6px" },
+  { a: "160deg", r: "4rem", s: "5px" },
+  { a: "205deg", r: "3.5rem", s: "7px" },
+  { a: "250deg", r: "3rem", s: "5px" },
+];
+
 /**
  * "Today's number": one screen in the feed, a few stories in. A story's number
  * is blanked out of its headline; the reader picks it from four choices and a
@@ -120,6 +132,14 @@ export function GuessCard({
           {guess.before}
           <span className="guess-blank" data-filled={done ? "" : undefined} data-just={done && just !== null ? "" : undefined}>
             {done ? guess.choices[answer] : <span aria-label="blank">?</span>}
+            {/* First try, just now: the one moment in the game that earns a little fuss. */}
+            {won && picks.length === 1 && just !== null && (
+              <span className="guess-sparks" aria-hidden="true">
+                {SPARKS.map((s, i) => (
+                  <i key={s.a} style={{ "--a": s.a, "--r": s.r, "--s": s.s, "--i": i } as CSSProperties} />
+                ))}
+              </span>
+            )}
           </span>
           {guess.after}
         </p>

@@ -5,6 +5,7 @@ import { Check, ChevronRight, Target, X } from "lucide-react";
 import { useEffect, useState, type CSSProperties } from "react";
 import { usePrefs } from "@/lib/prefs";
 import { useStreak } from "@/lib/streak";
+import { CountUp } from "./CountUp";
 import {
   HEAD_START_MAX,
   OPEN_YEAR_EVENT,
@@ -195,26 +196,28 @@ function YearBody({
       : `good-news ${progress.done === 1 ? "day" : "days"} so far`;
 
   return (
-    <>
+    <div className="year-view">
       <Drawer.Title className="settings-title">Your {p.year} goal</Drawer.Title>
       <Drawer.Description className="setup-lede">
         {p.low} to {p.high} days of good news. {PLANS.find((x) => x.id === p.plan)?.label}.
       </Drawer.Description>
 
       <div className="year-big" data-reached={progress.pace === "reached" ? "" : undefined}>
-        <strong>{big}</strong>
+        <strong>
+          <CountUp to={big} delay={420} />
+        </strong>
         <span>{unit}</span>
       </div>
 
       {before ? (
         <div className="year-head" role="img" aria-label={`Head start: ${progress.headStart} of ${HEAD_START_MAX} days`}>
           {Array.from({ length: HEAD_START_MAX }, (_, i) => (
-            <i key={i} data-on={i < progress.headStart ? "" : undefined} />
+            <i key={i} data-on={i < progress.headStart ? "" : undefined} style={{ "--i": i } as CSSProperties} />
           ))}
         </div>
       ) : (
         <div className="year-bar" role="img" aria-label={`${progress.done} of ${p.low} days`}>
-          <i style={{ "--w": `${progress.fraction * 100}%` } as CSSProperties} />
+          <i style={{ "--f": Math.max(0.03, progress.fraction) } as CSSProperties} />
         </div>
       )}
       {!before && (
@@ -247,6 +250,6 @@ function YearBody({
           Remove my goal
         </button>
       </div>
-    </>
+    </div>
   );
 }

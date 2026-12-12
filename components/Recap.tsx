@@ -25,6 +25,7 @@ import { APP_NAME, sharePicture } from "@/lib/share";
 import { drawRecapImage } from "@/lib/story-image";
 import type { CategoryId } from "@/lib/types";
 import { CATEGORY_ICONS, categoryVars } from "./CategoryChip";
+import { CountUp } from "./CountUp";
 
 type Kind = "intro" | "stories" | "days" | "types" | "persona" | "places" | "number" | "hour" | "summary";
 
@@ -90,37 +91,6 @@ function personaIcon(recap: Recap): LucideIcon {
 }
 
 const delay = (ms: number) => ({ "--d": `${ms}ms` }) as CSSProperties;
-
-/** A number that counts up from zero when its screen comes on. */
-function CountUp({ to, active, still }: { to: number; active: boolean; still: boolean }) {
-  const ref = useRef<HTMLSpanElement>(null);
-  useEffect(() => {
-    const el = ref.current;
-    if (!el) return;
-    if (!active || still) {
-      el.textContent = String(to);
-      return;
-    }
-    const wait = 380;
-    const length = Math.min(1500, 700 + to * 12);
-    const from = performance.now() + wait;
-    let frame = 0;
-    el.textContent = "0";
-    const tick = (now: number) => {
-      const p = Math.max(0, Math.min(1, (now - from) / length));
-      el.textContent = String(Math.round(to * (1 - Math.pow(1 - p, 3))));
-      if (p < 1) frame = requestAnimationFrame(tick);
-    };
-    frame = requestAnimationFrame(tick);
-    return () => cancelAnimationFrame(frame);
-  }, [to, active, still]);
-  return (
-    <>
-      <span ref={ref} aria-hidden="true" />
-      <span className="sr-only">{to}</span>
-    </>
-  );
-}
 
 // Story-type icons that drift up behind the story count. Fixed values.
 const FLOATERS = [
@@ -330,7 +300,7 @@ function RecapBody({
               {recap.partial ? "So far this week you read" : "This week you read"}
             </p>
             <p className="recap-num pop" style={delay(300)}>
-              <CountUp to={recap.stories} active={active} still={still} />
+              <CountUp to={recap.stories} active={active} />
             </p>
             <p className="recap-unit rise" style={delay(700)}>
               good news {recap.stories === 1 ? "story" : "stories"}
@@ -447,7 +417,7 @@ function RecapBody({
               Your good news came from
             </p>
             <p className="recap-num pop" style={delay(300)}>
-              <CountUp to={recap.countries.length} active={active} still={still} />
+              <CountUp to={recap.countries.length} active={active} />
             </p>
             <p className="recap-unit rise" style={delay(700)}>
               countries

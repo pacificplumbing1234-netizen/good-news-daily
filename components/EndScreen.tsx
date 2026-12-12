@@ -7,6 +7,7 @@ import { CATEGORIES } from "@/lib/categories";
 import { habitLater, openHabit } from "@/lib/habit";
 import { APP_NAME, APP_TAGLINE } from "@/lib/share";
 import type { CategoryId } from "@/lib/types";
+import { CountUp } from "./CountUp";
 import { NextEdition } from "./NextEdition";
 import { ShareButton } from "./ShareButton";
 
@@ -118,10 +119,13 @@ export function EndScreen({
 
         {numbers.length > 0 && (
           <dl className="end-numbers" style={step()} aria-label="This edition in numbers">
-            {numbers.map((item) => (
+            {numbers.map((item, n) => (
               <div key={item.label}>
                 <dt>{item.label}</dt>
-                <dd>{item.value}</dd>
+                <dd>
+                  {/* Counted up once, on arrival: the day's small payoff. */}
+                  <CountUp to={item.value} active={active} delay={320 + n * 140} />
+                </dd>
               </div>
             ))}
           </dl>

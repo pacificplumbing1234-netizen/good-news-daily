@@ -46,6 +46,8 @@ interface StreakData {
   toward: number;
   /** invitations sent toward the next freeze, 0 to INVITES_PER_FREEZE - 1 */
   invites: number;
+  /** all invitations sent, ever (for the milestone badges) */
+  invited: number;
 }
 
 const DAY_RE = /^\d{4}-\d{2}-\d{2}$/;
@@ -60,6 +62,7 @@ function parse(raw: string | null): StreakData {
     freezes: START_FREEZES,
     toward: 0,
     invites: 0,
+    invited: 0,
   };
   if (!raw) return empty;
   try {
@@ -86,6 +89,7 @@ function parse(raw: string | null): StreakData {
       freezes: typeof p.freezes === "number" ? Math.min(MAX_FREEZES, num(p.freezes)) : START_FREEZES,
       toward: Math.min(EARN_EVERY - 1, num(p.toward)),
       invites: Math.min(INVITES_PER_FREEZE - 1, num(p.invites)),
+      invited: Math.max(num(p.invited), num(p.invites)),
     };
   } catch {
     return empty;
@@ -166,6 +170,8 @@ export interface Streak {
   justFrozen: number;
   /** invitations sent toward a freeze */
   invites: number;
+  /** all invitations sent, ever */
+  invited: number;
   /** a streak a miss just ended, which one more freeze would restore today */
   repair: { days: number } | null;
   today: string;
@@ -193,6 +199,7 @@ export function viewStreak(stored: StreakData, today: string = localDay()): Stre
     nextFreezeIn: data.freezes >= MAX_FREEZES ? null : EARN_EVERY - data.toward,
     justFrozen,
     invites: data.invites,
+    invited: data.invited,
     repair: repairable(data, today),
     today,
   };
@@ -246,14 +253,19 @@ export function recordDay(now: Date = new Date()): boolean {
  */
 export function recordInvite(now: Date = new Date()): { granted: boolean; streak: number } {
   const data = store.get();
-  if (data.freezes >= MAX_FREEZES) return { granted: false, streak: 0 };
+  const invited = data.invited + 1;
+  // Holding the most freezes allowed: the send still counts toward the badges.
+  if (data.freezes >= MAX_FREEZES) {
+    store.set({ ...data, invited });
+    return { granted: false, streak: 0 };
+  }
   const invites = data.invites + 1;
   if (invites < INVITES_PER_FREEZE) {
-    store.set({ ...data, invites });
+    store.set({ ...data, invites, invited });
     return { granted: false, streak: 0 };
   }
   const today = localDay(now);
-  const next = settle({ ...data, invites: 0, freezes: data.freezes + 1 }, today);
+  const next = settle({ ...data, invites: 0, invited, freezes: data.freezes + 1 }, today);
   store.set(next);
   return { granted: true, streak: viewStreak(next, today).current };
 }
@@ -328,6 +340,27 @@ export function useCelebratedDay(): string | null {
 
 export function markCelebrated(day: string): void {
   celebrated.set(day);
+}
+
+// Milestone badges the reader has already seen as earned, so a badge pops
+// once, the first time the Streak tab shows it earned.
+const seenBadges = createLocalStore<string[]>("gnd:badges", (raw) => {
+  try {
+    const v = JSON.parse(raw ?? "[]") as unknown;
+    return Array.isArray(v) ? v.filter((x): x is string => typeof x === "string") : [];
+  } catch {
+    return [];
+  }
+});
+
+export function getSeenBadges(): string[] {
+  return seenBadges.get();
+}
+
+export function markBadgesSeen(keys: string[]): void {
+  const have = seenBadges.get();
+  const add = keys.filter((k) => !have.includes(k));
+  if (add.length > 0) seenBadges.set([...have, ...add]);
 }
 
 /** Words for a streak length worth celebrating more than usual. */

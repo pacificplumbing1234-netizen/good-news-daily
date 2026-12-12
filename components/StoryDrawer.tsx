@@ -117,7 +117,9 @@ export function StoryDrawer({
                   )}
                 </dl>
 
-                <div className="drawer-actions">
+                {/* Stays at the bottom of the sheet while the details scroll, so the
+                    way to the original is always one tap away, even on a small phone. */}
+                <div className="drawer-cta">
                   <a
                     className="btn btn-primary"
                     href={story.source.url}
@@ -127,6 +129,8 @@ export function StoryDrawer({
                     <span>Read the full story at {story.source.name}</span>
                     <ArrowUpRight aria-hidden="true" />
                   </a>
+                </div>
+                <div className="drawer-actions">
                   <div className="drawer-actions-row">
                     <SaveButton story={story} date={shareDate} className="btn btn-quiet" showLabel />
                     <ShareStory

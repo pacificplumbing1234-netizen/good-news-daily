@@ -289,6 +289,11 @@ export function useGuess(date: string): GuessState | null {
   return data ? { play: playFor(data, date), played: data.played, won: data.won } : null;
 }
 
+/** How many numbers this reader has got right, ever (0 before the page has hydrated). */
+export function useGuessWins(): number {
+  return useSyncExternalStore(store.subscribe, () => store.get().won, () => 0);
+}
+
 /**
  * The play as a row of symbols for sharing: an arrow for each miss (which way
  * the answer lay), then a tick. Gives nothing away.
