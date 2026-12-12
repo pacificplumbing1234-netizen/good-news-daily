@@ -556,7 +556,9 @@ export function Feed({
   useEffect(() => {
     if (!lead) return;
     const t = window.setTimeout(() => {
-      if (currentIndex() === 0) setOpenId(lead.id);
+      // Unless the reader has already swiped on. (A page that loads while it is
+      // not on screen has no height yet, and then there is no position to read.)
+      if (!(currentIndex() > 0)) setOpenId(lead.id);
     }, 650);
     return () => window.clearTimeout(t);
   }, [lead, currentIndex]);
