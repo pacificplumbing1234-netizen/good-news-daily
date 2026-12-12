@@ -10,9 +10,20 @@
   --color-paper: #f6efe4;
   --color-paper-dim: #cdc4b5;
   --color-paper-faint: #958c7f; /* 5.2:1 on ink, the lowest contrast used for text */
+  /* Cream at four strengths is every hairline and quiet fill in the app.
+     Lines: a card or row edge, then a control's outline (a check, a chip).
+     Fills: a resting control, a quiet button, the same button pressed. */
   --color-line: rgb(246 239 228 / 0.12);
+  --color-line-strong: rgb(246 239 228 / 0.2);
+  --color-fill: rgb(246 239 228 / 0.06);
+  --color-fill-strong: rgb(246 239 228 / 0.1);
+  --color-fill-hi: rgb(246 239 228 / 0.16);
+  /* Text over a full-color screen (the recap, today's number): cream, never gray. */
+  --color-over: rgb(246 239 228 / 0.9);
+  --color-over-dim: rgb(246 239 228 / 0.72);
 
-  /* Category accents (lib/categories.ts mirrors these). */
+  /* Category accents (lib/categories.ts mirrors these). They mean a story type
+     and nothing else: the app's own accents are the role colors below. */
   --color-health: #ff8f78;
   --color-science: #b9a2ff;
   --color-planet: #7fd88f;
@@ -26,10 +37,20 @@
   --color-women: #f0d48a;
   --color-poverty: #74d4f7;
 
-  /* Saved hearts, and the streak flame's warm orange. */
-  --color-heart: #ff6b8b;
+  /* Role colors. One meaning each, wherever it appears:
+     sun    the brand and anything that is the reader's own: the mark, invitations,
+            the chosen option, a focused field, the countdown
+     flame  the streak, and only the streak (hi and deep are the ends of its gradient)
+     ice    streak freezes     heart  saved stories
+     good   a confirmation     warn   a field that needs fixing (never an alarm red) */
+  --color-sun: #ffc64d;
+  --color-flame-hi: #ffd25e;
   --color-flame: #ff9a3c;
+  --color-flame-deep: #ff7a2f;
   --color-ice: #8fd3ff;
+  --color-heart: #ff6b8b;
+  --color-good: #7fd88f;
+  --color-warn: #ff8f78;
 
   --font-serif: var(--font-newsreader), ui-serif, "New York", Georgia, serif;
   --font-sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
@@ -38,6 +59,41 @@
   --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
   --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
   --ease-drawer: cubic-bezier(0.32, 0.72, 0, 1);
+}
+
+/* The rest of the system. Kept out of @theme so no utility classes are made for it.
+
+   Corners: three sizes for rectangles, by what the thing is. Pills and circles are 999px.
+   Type: Newsreader (always 500) for headlines, titles and figures; the system font for
+     everything else at 400, 600 for emphasis, 700 for small capital labels and badges.
+     Sizes step 11, 12, 13, 14, 15, 16, 17, 18px for text; serif titles are 20 (a card),
+     24 (a sheet or section), 26 (a story), 32 (a tab). Serif tracking tightens with size:
+     -0.01em to 24px, -0.02em to 36px, -0.03em above, -0.04em for the giant figures.
+     Small capital labels are 12px, 700, 0.08em.
+   Icons: Lucide, drawn at 14, 16, 18, 20, 22 or 26px. Line weight 2; 2.5 for a small icon
+     beside bold text or on a color; 3 for a tick inside a small circle; 1.75 for display
+     sizes. The streak flame is our own drawing (components/Streak.tsx), never Lucide's. */
+:root {
+  --r-control: 0.875rem; /* options, toggles, fields, tiles, a block inside a card */
+  --r-card: 1.25rem; /* a card standing on the page or in a sheet */
+  --r-sheet: 1.5rem; /* sheets, the streak hero, the recap's card */
+
+  --color-sun-wash: color-mix(in oklab, var(--color-sun) 16%, transparent);
+  --color-sun-line: color-mix(in oklab, var(--color-sun) 28%, transparent);
+  --color-ice-wash: color-mix(in oklab, var(--color-ice) 14%, transparent);
+  --color-underline: rgb(246 239 228 / 0.35);
+}
+
+/* The parts the browser draws belong to the palette too. */
+::selection {
+  background: color-mix(in oklab, var(--color-sun) 34%, transparent);
+  color: var(--color-paper);
+}
+
+input,
+textarea {
+  caret-color: var(--color-sun);
+  accent-color: var(--color-sun);
 }
 
 /* ------------------------------------------------------------- base layer */
@@ -327,7 +383,7 @@ html[data-filtered] .feed:not([data-ready]) {
   background: rgb(20 17 14 / 0.78);
   -webkit-backdrop-filter: blur(14px) saturate(150%);
   backdrop-filter: blur(14px) saturate(150%);
-  border-bottom: 1px solid rgb(246 239 228 / 0.1);
+  border-bottom: 1px solid var(--color-line);
   pointer-events: none;
 }
 
@@ -339,15 +395,15 @@ html[data-filtered] .feed:not([data-ready]) {
   font-optical-sizing: auto;
   font-size: 1.0625rem;
   font-weight: 500;
-  letter-spacing: -0.005em;
+  letter-spacing: -0.01em;
   color: var(--color-paper);
   white-space: nowrap;
 }
 
 .masthead-name svg {
-  width: 1.05rem;
-  height: 1.05rem;
-  color: var(--color-energy);
+  width: 1rem;
+  height: 1rem;
+  color: var(--color-sun);
 }
 
 .masthead-link {
@@ -387,15 +443,15 @@ html[data-filtered] .feed:not([data-ready]) {
   background: var(--accent);
   color: var(--color-ink);
   font-size: 0.8125rem;
-  font-weight: 650;
-  letter-spacing: 0.01em;
+  font-weight: 600;
+  letter-spacing: 0.02em;
   white-space: nowrap;
 }
 
 .chip svg {
-  width: 0.95rem;
-  height: 0.95rem;
-  stroke-width: 2.4;
+  width: 1rem;
+  height: 1rem;
+  stroke-width: 2.5;
 }
 
 /* Translucent material: dark enough that cream text holds AA over a white photo. */
@@ -403,7 +459,7 @@ html[data-filtered] .feed:not([data-ready]) {
   background: rgb(20 17 14 / 0.72);
   -webkit-backdrop-filter: blur(14px) saturate(150%);
   backdrop-filter: blur(14px) saturate(150%);
-  border: 1px solid rgb(246 239 228 / 0.14);
+  border: 1px solid var(--color-line);
 }
 
 .count {
@@ -442,7 +498,7 @@ html[data-filtered] .feed:not([data-ready]) {
   font-weight: 500;
   font-size: clamp(1.625rem, 7.2vw, 1.9375rem); /* 26 to 31px */
   line-height: 1.1; /* tight leading for large text */
-  letter-spacing: -0.015em; /* large type wants negative tracking */
+  letter-spacing: -0.02em; /* large type wants negative tracking */
   text-wrap: balance;
   display: -webkit-box;
   -webkit-box-orient: vertical;
@@ -467,7 +523,7 @@ html[data-filtered] .feed:not([data-ready]) {
   height: 1.5rem;
   padding: 0 0.6rem 0 0.5rem;
   border-radius: 999px;
-  border: 1px solid rgb(246 239 228 / 0.2);
+  border: 1px solid var(--color-line-strong);
   font-size: 0.75rem;
   letter-spacing: 0.02em;
   color: var(--color-paper-dim);
@@ -532,8 +588,8 @@ html[data-filtered] .feed:not([data-ready]) {
 
 .pin svg {
   flex: none;
-  width: 0.9rem;
-  height: 0.9rem;
+  width: 0.875rem;
+  height: 0.875rem;
   color: var(--accent);
 }
 
@@ -583,8 +639,8 @@ html[data-filtered] .feed:not([data-ready]) {
 }
 
 .icon-btn svg {
-  width: 1.15rem;
-  height: 1.15rem;
+  width: 1.125rem;
+  height: 1.125rem;
 }
 
 /* More, Save and Share, at the bottom right of the card beside the credit. */
@@ -638,7 +694,7 @@ html[data-filtered] .feed:not([data-ready]) {
   padding: calc(env(safe-area-inset-top, 0px) + 2rem) 1.75rem 7rem;
   text-align: center;
   background:
-    radial-gradient(135% 52% at 50% 108%, rgb(255 154 60 / 0.46) 0%, rgb(255 198 77 / 0.16) 44%, transparent 72%),
+    radial-gradient(135% 52% at 50% 108%, color-mix(in oklab, var(--color-flame) 46%, transparent) 0%, var(--color-sun-wash) 44%, transparent 72%),
     var(--color-ink);
   box-shadow: 0 1.5rem 3rem rgb(0 0 0 / 0.5);
   touch-action: none; /* the swipe belongs to the cover, not the page */
@@ -661,7 +717,7 @@ html[data-filtered] .feed:not([data-ready]) {
 .cover-mark {
   width: 2.75rem;
   height: 2.75rem;
-  color: var(--color-energy);
+  color: var(--color-sun);
 }
 
 .cover h2 {
@@ -671,7 +727,7 @@ html[data-filtered] .feed:not([data-ready]) {
   font-size: clamp(2.5rem, 12vw, 3.25rem);
   font-weight: 500;
   line-height: 1;
-  letter-spacing: -0.025em;
+  letter-spacing: -0.03em;
 }
 
 .cover-line {
@@ -691,20 +747,20 @@ html[data-filtered] .feed:not([data-ready]) {
   display: flex;
   flex-direction: column;
   align-items: center;
-  border-top: 1px solid rgb(246 239 228 / 0.14);
+  border-top: 1px solid var(--color-line);
 }
 
 .cover-today-label {
   font-size: 0.75rem;
   font-weight: 700;
-  letter-spacing: 0.1em;
+  letter-spacing: 0.08em;
   text-transform: uppercase;
-  color: var(--color-energy);
+  color: var(--color-sun);
 }
 
 .cover-today-label span {
   font-weight: 500;
-  letter-spacing: 0.04em;
+  letter-spacing: 0.02em;
   color: var(--color-paper-faint);
 }
 
@@ -715,7 +771,7 @@ html[data-filtered] .feed:not([data-ready]) {
   font-size: clamp(1.375rem, 6.2vw, 1.625rem);
   font-weight: 500;
   line-height: 1.2;
-  letter-spacing: -0.012em;
+  letter-spacing: -0.01em;
   text-wrap: balance;
 }
 
@@ -726,7 +782,7 @@ html[data-filtered] .feed:not([data-ready]) {
 .cover-meta {
   margin-top: 1.25rem;
   font-size: 0.8125rem;
-  letter-spacing: 0.03em;
+  letter-spacing: 0.02em;
   color: var(--color-paper-faint);
 }
 
@@ -755,7 +811,7 @@ html[data-filtered] .feed:not([data-ready]) {
 .cover-cue svg {
   width: 1.625rem;
   height: 1.625rem;
-  color: var(--color-energy);
+  color: var(--color-sun);
   animation: cue-bob 1.6s var(--ease-in-out) infinite;
 }
 
@@ -827,7 +883,7 @@ html[data-filtered] .feed:not([data-ready]) {
   padding: 0 0.9rem;
   border-radius: 999px;
   font-size: 0.8125rem;
-  font-weight: 550;
+  font-weight: 600;
   color: var(--color-paper);
   cursor: pointer;
   white-space: nowrap;
@@ -855,8 +911,8 @@ html[data-filtered] .feed:not([data-ready]) {
 }
 
 .resume svg {
-  width: 0.9rem;
-  height: 0.9rem;
+  width: 0.875rem;
+  height: 0.875rem;
 }
 
 /* Computers: previous / next buttons beside the column. A mouse has no swipe,
@@ -885,7 +941,7 @@ html[data-filtered] .feed:not([data-ready]) {
   }
 
   .desk-nav .icon-btn:hover:not(:disabled) {
-    background: rgb(246 239 228 / 0.16);
+    background: var(--color-fill-hi);
   }
 
   .desk-nav .icon-btn:disabled {
@@ -944,10 +1000,10 @@ html[data-filtered] .feed:not([data-ready]) {
   max-height: calc(88dvh + var(--bleed));
   margin-bottom: calc(-1 * var(--bleed));
   padding: 0.625rem 1.25rem calc(1.25rem + env(safe-area-inset-bottom, 0px) + var(--bleed));
-  border-radius: 1.5rem 1.5rem 0 0;
+  border-radius: var(--r-sheet) var(--r-sheet) 0 0;
   background: var(--color-ink-2);
   color: var(--color-paper);
-  border-top: 1px solid rgb(246 239 228 / 0.14); /* bright top edge: light catching the sheet */
+  border-top: 1px solid var(--color-line); /* bright top edge: light catching the sheet */
   box-shadow: 0 -1.5rem 4rem rgb(0 0 0 / 0.45);
   outline: 0;
   overflow-y: auto;
@@ -985,7 +1041,7 @@ html[data-filtered] .feed:not([data-ready]) {
 .drawer-close {
   margin: -0.125rem -0.5rem 0 0;
   background: var(--color-ink-3);
-  border: 1px solid rgb(246 239 228 / 0.14);
+  border: 1px solid var(--color-line);
 }
 
 .drawer-handle {
@@ -1002,7 +1058,7 @@ html[data-filtered] .feed:not([data-ready]) {
   font-weight: 500;
   font-size: 1.625rem;
   line-height: 1.12;
-  letter-spacing: -0.012em;
+  letter-spacing: -0.01em;
   text-wrap: balance;
 }
 
@@ -1016,14 +1072,14 @@ html[data-filtered] .feed:not([data-ready]) {
 .drawer-why {
   margin-top: 1rem;
   padding: 0.75rem 0.875rem;
-  border-radius: 0.875rem;
+  border-radius: var(--r-control);
   background: color-mix(in oklab, var(--accent) 11%, var(--color-ink-2));
   border: 1px solid color-mix(in oklab, var(--accent) 26%, transparent);
 }
 
 .drawer-why h3 {
-  font-size: 0.6875rem;
-  font-weight: 650;
+  font-size: 0.75rem;
+  font-weight: 700;
   letter-spacing: 0.08em; /* small caps-style label wants positive tracking */
   text-transform: uppercase;
   color: var(--accent);
@@ -1061,7 +1117,7 @@ html[data-filtered] .feed:not([data-ready]) {
 
 .facts a {
   text-decoration: underline;
-  text-decoration-color: rgb(246 239 228 / 0.35);
+  text-decoration-color: var(--color-underline);
   text-underline-offset: 0.18em;
 }
 
@@ -1092,8 +1148,8 @@ html[data-filtered] .feed:not([data-ready]) {
 }
 
 .btn svg {
-  width: 1.1rem;
-  height: 1.1rem;
+  width: 1.125rem;
+  height: 1.125rem;
   flex: none;
 }
 
@@ -1114,9 +1170,9 @@ html[data-filtered] .feed:not([data-ready]) {
 }
 
 .btn-quiet {
-  background: rgb(246 239 228 / 0.1);
+  background: var(--color-fill-strong);
   color: var(--color-paper);
-  border: 1px solid rgb(246 239 228 / 0.14);
+  border: 1px solid var(--color-line);
 }
 
 .btn-square {
@@ -1130,7 +1186,7 @@ html[data-filtered] .feed:not([data-ready]) {
     background: #fff;
   }
   .btn-quiet:hover {
-    background: rgb(246 239 228 / 0.16);
+    background: var(--color-fill-hi);
   }
   .text-link:hover {
     color: var(--color-paper);
@@ -1158,9 +1214,9 @@ html[data-filtered] .feed:not([data-ready]) {
   inset: -10% -30% auto -30%;
   height: 70%;
   background:
-    radial-gradient(50% 55% at 50% 42%, rgb(255 198 77 / 0.2), transparent 70%),
-    radial-gradient(38% 42% at 32% 50%, rgb(255 143 120 / 0.14), transparent 72%),
-    radial-gradient(38% 42% at 70% 52%, rgb(98 214 198 / 0.1), transparent 72%);
+    radial-gradient(50% 55% at 50% 42%, color-mix(in oklab, var(--color-sun) 20%, transparent), transparent 70%),
+    radial-gradient(38% 42% at 32% 50%, color-mix(in oklab, var(--color-warn) 14%, transparent), transparent 72%),
+    radial-gradient(38% 42% at 70% 52%, color-mix(in oklab, var(--color-wellbeing) 10%, transparent), transparent 72%);
   opacity: 0;
   transition: opacity 1200ms ease;
   pointer-events: none;
@@ -1199,8 +1255,8 @@ html[data-filtered] .feed:not([data-ready]) {
 /* "You're all caught up" is the quiet label; the day's closing line is the moment. */
 .end-title {
   font-size: 0.75rem;
-  font-weight: 650;
-  letter-spacing: 0.1em;
+  font-weight: 700;
+  letter-spacing: 0.08em;
   text-transform: uppercase;
   color: var(--color-paper-dim);
 }
@@ -1212,7 +1268,7 @@ html[data-filtered] .feed:not([data-ready]) {
   font-weight: 500;
   font-size: clamp(1.75rem, 7.6vw, 2.125rem);
   line-height: 1.14;
-  letter-spacing: -0.018em;
+  letter-spacing: -0.02em;
   text-wrap: balance;
 }
 
@@ -1225,7 +1281,7 @@ html[data-filtered] .feed:not([data-ready]) {
 
 .end-count strong {
   color: var(--color-paper);
-  font-weight: 650;
+  font-weight: 600;
   font-variant-numeric: tabular-nums;
 }
 
@@ -1243,6 +1299,7 @@ html[data-filtered] .feed:not([data-ready]) {
 .end-numbers div {
   display: flex;
   flex-direction: column-reverse; /* number above its label, label first for screen readers */
+  justify-content: flex-end; /* reversed, so this is the top: the three numbers share a line even when a label wraps */
   align-items: center;
   gap: 0.2rem;
   min-width: 0;
@@ -1291,9 +1348,19 @@ html[data-filtered] .feed:not([data-ready]) {
   font-size: 0.875rem;
 }
 
+/* Which filled button: cream (.btn-primary) is the main action wherever the reader
+   already is. Gold is only ever an invitation, the button on a card that opens
+   something of the reader's own (story types, a profile, the morning habit). Ice
+   belongs to streak freezes. Everything else is quiet. */
 .btn-gold {
-  background: var(--color-energy);
+  background: var(--color-sun);
   color: var(--color-ink);
+}
+
+/* A main action sitting in a row beside a link keeps its own width. */
+.habit-actions .btn-primary,
+.year-actions .btn-primary {
+  flex: none;
 }
 
 /* "Make it yours", offered once a reader has finished an edition. */
@@ -1304,11 +1371,11 @@ html[data-filtered] .feed:not([data-ready]) {
   flex-direction: column;
   align-items: center;
   padding: 1rem 1.125rem 1.0625rem;
-  border-radius: 1.125rem;
+  border-radius: var(--r-card);
   background:
-    radial-gradient(22rem 9rem at 50% 0%, rgb(255 198 77 / 0.16), transparent 72%),
+    radial-gradient(22rem 9rem at 50% 0%, var(--color-sun-wash), transparent 72%),
     var(--color-ink-2);
-  border: 1px solid rgb(255 198 77 / 0.28);
+  border: 1px solid var(--color-sun-line);
 }
 
 /* Once the picks are made the card stays, quieter. */
@@ -1320,10 +1387,10 @@ html[data-filtered] .feed:not([data-ready]) {
 .end-setup h3 {
   font-family: var(--font-serif);
   font-optical-sizing: auto;
-  font-size: 1.3125rem;
+  font-size: 1.25rem;
   font-weight: 500;
   line-height: 1.1;
-  letter-spacing: -0.012em;
+  letter-spacing: -0.01em;
 }
 
 .end-setup p {
@@ -1376,8 +1443,8 @@ html[data-filtered] .feed:not([data-ready]) {
   display: grid;
   place-items: center;
   border-radius: 999px;
-  background: rgb(255 198 77 / 0.16);
-  color: var(--color-energy);
+  background: var(--color-sun-wash);
+  color: var(--color-sun);
 }
 
 .setup-check svg {
@@ -1391,12 +1458,12 @@ html[data-filtered] .feed:not([data-ready]) {
   align-items: center;
   gap: 0.6rem;
   padding: 0.7rem 0.75rem 0.7rem 0.9rem;
-  border-radius: 0.875rem;
+  border-radius: var(--r-control);
   font-size: 0.8125rem;
   line-height: 1.35;
   text-align: left;
   color: var(--color-paper-dim);
-  background: rgb(246 239 228 / 0.06);
+  background: var(--color-fill);
   border: 1px solid var(--color-line);
 }
 
@@ -1435,7 +1502,7 @@ html[data-filtered] .feed:not([data-ready]) {
 .text-link {
   color: var(--color-paper-faint);
   text-decoration: underline;
-  text-decoration-color: rgb(246 239 228 / 0.25);
+  text-decoration-color: var(--color-underline);
   text-underline-offset: 0.2em;
   transition: color 160ms ease;
 }
@@ -1489,7 +1556,7 @@ html[data-filtered] .feed:not([data-ready]) {
   font-weight: 500;
   font-size: clamp(2.25rem, 9vw, 3rem);
   line-height: 1.04;
-  letter-spacing: -0.022em;
+  letter-spacing: -0.02em;
   text-wrap: balance;
 }
 
@@ -1499,7 +1566,7 @@ html[data-filtered] .feed:not([data-ready]) {
   font-weight: 500;
   font-size: 1.5rem;
   line-height: 1.15;
-  letter-spacing: -0.012em;
+  letter-spacing: -0.01em;
 }
 
 .page p,
@@ -1515,7 +1582,7 @@ html[data-filtered] .feed:not([data-ready]) {
 
 .page .lede {
   margin-top: 1.25rem;
-  font-size: 1.1875rem;
+  font-size: 1.125rem;
   line-height: 1.5;
   color: var(--color-paper);
 }
@@ -1547,7 +1614,7 @@ html[data-filtered] .feed:not([data-ready]) {
   display: grid;
   place-items: center;
   border-radius: 999px;
-  border: 1px solid rgb(246 239 228 / 0.22);
+  border: 1px solid var(--color-line-strong);
   font-size: 0.75rem;
   font-variant-numeric: tabular-nums;
   color: var(--color-paper-dim);
@@ -1561,7 +1628,7 @@ html[data-filtered] .feed:not([data-ready]) {
 .page a {
   color: var(--color-paper);
   text-decoration: underline;
-  text-decoration-color: rgb(246 239 228 / 0.35);
+  text-decoration-color: var(--color-underline);
   text-underline-offset: 0.2em;
 }
 
@@ -1604,6 +1671,7 @@ html[data-filtered] .feed:not([data-ready]) {
 
 .edition-list .edition-date {
   font-family: var(--font-serif);
+  font-weight: 500;
   font-size: 1.25rem;
   letter-spacing: -0.01em;
   color: var(--color-paper);
@@ -1793,7 +1861,7 @@ html[data-filtered] .feed:not([data-ready]) {
   align-self: flex-start;
   font-family: var(--font-serif);
   font-optical-sizing: auto;
-  font-size: 1.375rem;
+  font-size: 1.5rem;
   font-weight: 500;
   letter-spacing: -0.01em;
 }
@@ -1803,12 +1871,12 @@ html[data-filtered] .feed:not([data-ready]) {
   margin-top: 1rem;
   height: min(50dvh, 26rem);
   aspect-ratio: 9 / 16;
-  border-radius: 1rem;
+  border-radius: var(--r-card);
   overflow: hidden;
   background:
     radial-gradient(90% 60% at 50% 28%, color-mix(in oklab, var(--accent) 30%, transparent), transparent 70%),
     var(--color-ink);
-  border: 1px solid rgb(246 239 228 / 0.12);
+  border: 1px solid var(--color-line);
   box-shadow: 0 1rem 2.5rem rgb(0 0 0 / 0.45);
 }
 
@@ -1828,7 +1896,7 @@ html[data-filtered] .feed:not([data-ready]) {
 .share-loading {
   position: absolute;
   inset: 0;
-  background: linear-gradient(100deg, transparent 30%, rgb(246 239 228 / 0.07) 50%, transparent 70%);
+  background: linear-gradient(100deg, transparent 30%, var(--color-fill) 50%, transparent 70%);
   background-size: 250% 100%;
   animation: sheen 1.2s ease-in-out infinite;
 }
@@ -1873,8 +1941,8 @@ html[data-filtered] .feed:not([data-ready]) {
   grid-auto-columns: 1fr;
   padding: 0.1875rem;
   border-radius: 999px;
-  background: rgb(246 239 228 / 0.08);
-  border: 1px solid rgb(246 239 228 / 0.1);
+  background: var(--color-fill);
+  border: 1px solid var(--color-line);
 }
 
 .share-styles button {
@@ -1945,7 +2013,7 @@ html[data-filtered] .feed:not([data-ready]) {
   background: rgb(20 17 14 / 0.94);
   -webkit-backdrop-filter: blur(16px) saturate(150%);
   backdrop-filter: blur(16px) saturate(150%);
-  border-top: 1px solid rgb(246 239 228 / 0.1);
+  border-top: 1px solid var(--color-line);
 }
 
 .tab {
@@ -1958,7 +2026,7 @@ html[data-filtered] .feed:not([data-ready]) {
   height: 3.25rem;
   font-size: 0.6875rem;
   font-weight: 600;
-  letter-spacing: 0.01em;
+  letter-spacing: 0.02em;
   color: var(--color-paper-faint);
   cursor: pointer;
   transition: color 160ms ease;
@@ -1992,7 +2060,7 @@ html[data-filtered] .feed:not([data-ready]) {
 }
 
 .tab-streak[aria-current] .tab-flame {
-  color: rgb(246 239 228 / 0.7);
+  color: var(--color-over-dim);
 }
 
 .tab-count {
@@ -2003,11 +2071,11 @@ html[data-filtered] .feed:not([data-ready]) {
 }
 
 .tab-streak[data-lit] .tab-count {
-  color: #ffc27a;
+  color: var(--color-flame);
 }
 
 .tab-streak[data-lit] .tab-flame svg {
-  filter: drop-shadow(0 0 0.35rem rgb(255 140 50 / 0.5));
+  filter: drop-shadow(0 0 0.35rem color-mix(in oklab, var(--color-flame-deep) 50%, transparent));
 }
 
 /* Earned today and not yet seen: the flame pops once and a dot waits. */
@@ -2023,7 +2091,7 @@ html[data-filtered] .feed:not([data-ready]) {
   width: 0.5rem;
   height: 0.5rem;
   border-radius: 999px;
-  background: #ff7a2f;
+  background: var(--color-flame-deep);
   box-shadow: 0 0 0 2px var(--color-ink);
 }
 
@@ -2152,7 +2220,7 @@ html[data-filtered] .feed:not([data-ready]) {
   margin-top: 2.25rem;
   font-family: var(--font-serif);
   font-optical-sizing: auto;
-  font-size: 1.375rem;
+  font-size: 1.5rem;
   font-weight: 500;
   letter-spacing: -0.01em;
 }
@@ -2179,7 +2247,7 @@ html[data-filtered] .feed:not([data-ready]) {
   display: block;
   width: 100%;
   aspect-ratio: 4 / 5;
-  border-radius: 0.875rem;
+  border-radius: var(--r-control);
   overflow: hidden;
   background: var(--color-ink-2);
   text-align: left;
@@ -2247,9 +2315,9 @@ html[data-filtered] .feed:not([data-ready]) {
   border-radius: 999px;
   background: var(--accent);
   color: var(--color-ink);
-  font-size: 0.625rem;
+  font-size: 0.6875rem;
   font-weight: 700;
-  letter-spacing: 0.03em;
+  letter-spacing: 0.02em;
 }
 
 .tile-headline {
@@ -2279,19 +2347,19 @@ html[data-filtered] .feed:not([data-ready]) {
   display: grid;
   place-items: center;
   border-radius: 999px;
-  border: 1.5px solid rgb(246 239 228 / 0.2);
+  border: 1.5px solid var(--color-line-strong);
   color: var(--color-heart);
 }
 
 .saved-empty-icon svg {
-  width: 1.9rem;
-  height: 1.9rem;
+  width: 2rem;
+  height: 2rem;
 }
 
 .saved-empty h2 {
   margin-top: 1.25rem;
   font-family: var(--font-serif);
-  font-size: 1.375rem;
+  font-size: 1.5rem;
   font-weight: 500;
 }
 
@@ -2320,7 +2388,7 @@ html[data-filtered] .feed:not([data-ready]) {
   flex-direction: column;
   gap: 0.6875rem;
   padding: 0.875rem 1rem 0.9375rem;
-  border-radius: 1rem;
+  border-radius: var(--r-card);
   background: var(--color-ink-2);
   border: 1px solid var(--color-line);
   text-align: left;
@@ -2356,8 +2424,8 @@ html[data-filtered] .feed:not([data-ready]) {
 }
 
 .feed-card-change svg {
-  width: 0.9375rem;
-  height: 0.9375rem;
+  width: 0.875rem;
+  height: 0.875rem;
   color: var(--color-paper-faint);
 }
 
@@ -2405,7 +2473,7 @@ html[data-filtered] .feed:not([data-ready]) {
   font-optical-sizing: auto;
   font-size: 1.5rem;
   font-weight: 500;
-  letter-spacing: -0.012em;
+  letter-spacing: -0.01em;
 }
 
 .settings-section {
@@ -2442,7 +2510,7 @@ html[data-filtered] .feed:not([data-ready]) {
   font-weight: 600;
   color: var(--color-paper);
   text-decoration: underline;
-  text-decoration-color: rgb(246 239 228 / 0.3);
+  text-decoration-color: var(--color-underline);
   text-underline-offset: 0.2em;
   cursor: pointer;
 }
@@ -2460,9 +2528,9 @@ html[data-filtered] .feed:not([data-ready]) {
   gap: 0.55rem;
   min-height: 3rem;
   padding: 0.5rem 0.6rem 0.5rem 0.5rem;
-  border-radius: 0.875rem;
-  background: rgb(246 239 228 / 0.04);
-  border: 1px solid rgb(246 239 228 / 0.1);
+  border-radius: var(--r-control);
+  background: var(--color-fill);
+  border: 1px solid var(--color-line);
   text-align: left;
   color: var(--color-paper-faint);
   cursor: pointer;
@@ -2494,7 +2562,7 @@ html[data-filtered] .feed:not([data-ready]) {
   display: grid;
   place-items: center;
   border-radius: 999px;
-  background: rgb(246 239 228 / 0.08);
+  background: var(--color-fill);
   color: var(--color-paper-faint);
   transition:
     background-color 160ms ease,
@@ -2526,7 +2594,7 @@ html[data-filtered] .feed:not([data-ready]) {
   display: grid;
   place-items: center;
   border-radius: 999px;
-  border: 1.5px solid rgb(246 239 228 / 0.2);
+  border: 1.5px solid var(--color-line-strong);
 }
 
 .type-toggle[data-on] .type-check {
@@ -2536,8 +2604,8 @@ html[data-filtered] .feed:not([data-ready]) {
 }
 
 .type-check svg {
-  width: 0.8rem;
-  height: 0.8rem;
+  width: 0.75rem;
+  height: 0.75rem;
   stroke-width: 3;
 }
 
@@ -2554,9 +2622,9 @@ html[data-filtered] .feed:not([data-ready]) {
   align-items: center;
   gap: 0.1rem;
   padding: 0.7rem 0.5rem;
-  border-radius: 0.875rem;
-  background: rgb(246 239 228 / 0.04);
-  border: 1px solid rgb(246 239 228 / 0.1);
+  border-radius: var(--r-control);
+  background: var(--color-fill);
+  border: 1px solid var(--color-line);
   color: var(--color-paper-faint);
   cursor: pointer;
   transition:
@@ -2584,9 +2652,9 @@ html[data-filtered] .feed:not([data-ready]) {
 }
 
 .goal-option[data-on] {
-  background: rgb(255 154 60 / 0.12);
-  border-color: rgb(255 154 60 / 0.55);
-  color: #ffc27a;
+  background: color-mix(in oklab, var(--color-sun) 12%, transparent);
+  border-color: color-mix(in oklab, var(--color-sun) 55%, transparent);
+  color: var(--color-sun);
 }
 
 .goal-option[data-on] strong {
@@ -2631,7 +2699,7 @@ html[data-filtered] .feed:not([data-ready]) {
   position: relative;
   margin-top: 0.75rem;
   padding: 1.75rem 1.25rem 1.5rem;
-  border-radius: 1.5rem;
+  border-radius: var(--r-sheet);
   background: var(--color-ink-2);
   border: 1px solid var(--color-line);
   display: flex;
@@ -2645,13 +2713,13 @@ html[data-filtered] .feed:not([data-ready]) {
   position: absolute;
   inset: -40% -25% auto;
   height: 80%;
-  background: radial-gradient(50% 50% at 50% 50%, rgb(255 154 60 / 0.1), transparent 70%);
+  background: radial-gradient(50% 50% at 50% 50%, color-mix(in oklab, var(--color-flame) 10%, transparent), transparent 70%);
   pointer-events: none;
   transition: opacity 600ms ease;
 }
 
 .streak-hero[data-lit] .streak-hero-glow {
-  background: radial-gradient(50% 50% at 50% 50%, rgb(255 154 60 / 0.3), transparent 70%);
+  background: radial-gradient(50% 50% at 50% 50%, color-mix(in oklab, var(--color-flame) 30%, transparent), transparent 70%);
 }
 
 .streak-hero-flame {
@@ -2670,7 +2738,7 @@ html[data-filtered] .feed:not([data-ready]) {
 }
 
 .streak-hero[data-lit] .streak-hero-icon {
-  filter: drop-shadow(0 0.5rem 1.5rem rgb(255 120 40 / 0.45));
+  filter: drop-shadow(0 0.5rem 1.5rem color-mix(in oklab, var(--color-flame-deep) 45%, transparent));
 }
 
 .streak-hero[data-celebrate] .streak-hero-icon {
@@ -2761,7 +2829,7 @@ html[data-filtered] .feed:not([data-ready]) {
 }
 
 .streak-hero[data-lit] .num-new {
-  background: linear-gradient(180deg, #ffd25e, #ff7a2f);
+  background: linear-gradient(180deg, var(--color-flame-hi), var(--color-flame-deep));
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
@@ -2797,13 +2865,13 @@ html[data-filtered] .feed:not([data-ready]) {
 .streak-hero-unit {
   font-size: 0.75rem;
   font-weight: 700;
-  letter-spacing: 0.12em;
+  letter-spacing: 0.08em;
   text-transform: uppercase;
   color: var(--color-paper-faint);
 }
 
 .streak-hero[data-lit] .streak-hero-unit {
-  color: #ffb86b;
+  color: var(--color-flame);
 }
 
 .streak-hero-title {
@@ -2813,7 +2881,7 @@ html[data-filtered] .feed:not([data-ready]) {
   font-size: 1.5rem;
   font-weight: 500;
   line-height: 1.15;
-  letter-spacing: -0.012em;
+  letter-spacing: -0.01em;
   text-wrap: balance;
 }
 
@@ -2834,21 +2902,21 @@ html[data-filtered] .feed:not([data-ready]) {
   gap: 0.375rem;
   padding: 0.3rem 0.75rem;
   border-radius: 999px;
-  background: rgb(143 211 255 / 0.12);
+  background: var(--color-ice-wash);
   color: var(--color-ice);
   font-size: 0.8125rem;
   font-weight: 600;
 }
 
 .freeze-note svg {
-  width: 0.9rem;
-  height: 0.9rem;
+  width: 0.875rem;
+  height: 0.875rem;
 }
 
 .freeze-card {
   margin-top: 0.75rem;
   padding: 0.875rem 1rem;
-  border-radius: 1.25rem;
+  border-radius: var(--r-card);
   background: var(--color-ink-2);
   border: 1px solid var(--color-line);
 }
@@ -2886,7 +2954,7 @@ html[data-filtered] .feed:not([data-ready]) {
   display: grid;
   place-items: center;
   border-radius: 999px;
-  background: rgb(143 211 255 / 0.14);
+  background: var(--color-ice-wash);
   color: var(--color-ice);
 }
 
@@ -2896,7 +2964,7 @@ html[data-filtered] .feed:not([data-ready]) {
 }
 
 .freeze-card[data-empty] .freeze-icon {
-  background: rgb(246 239 228 / 0.06);
+  background: var(--color-fill);
   color: var(--color-paper-faint);
 }
 
@@ -2928,7 +2996,7 @@ html[data-filtered] .feed:not([data-ready]) {
   width: 0.625rem;
   height: 0.625rem;
   border-radius: 999px;
-  border: 1.5px solid rgb(143 211 255 / 0.45);
+  border: 1.5px solid color-mix(in oklab, var(--color-ice) 50%, transparent);
 }
 
 .freeze-pips i[data-on] {
@@ -2939,7 +3007,7 @@ html[data-filtered] .feed:not([data-ready]) {
 .goal-card {
   margin-top: 0.75rem;
   padding: 1rem 1rem 0.25rem;
-  border-radius: 1.25rem;
+  border-radius: var(--r-card);
   background: var(--color-ink-2);
   border: 1px solid var(--color-line);
 }
@@ -2962,7 +3030,7 @@ html[data-filtered] .feed:not([data-ready]) {
   margin-top: 0.6rem;
   height: 0.5rem;
   border-radius: 999px;
-  background: rgb(246 239 228 / 0.08);
+  background: var(--color-fill);
   overflow: hidden;
 }
 
@@ -2971,7 +3039,7 @@ html[data-filtered] .feed:not([data-ready]) {
   width: var(--w);
   height: 100%;
   border-radius: inherit;
-  background: linear-gradient(90deg, #ffc64d, #ff7a2f);
+  background: linear-gradient(90deg, var(--color-flame-hi), var(--color-flame-deep));
   transition: width 600ms var(--ease-out);
 }
 
@@ -2984,7 +3052,7 @@ html[data-filtered] .feed:not([data-ready]) {
 .cal {
   margin-top: 0.75rem;
   padding: 1rem 0.75rem 0.875rem;
-  border-radius: 1.25rem;
+  border-radius: var(--r-card);
   background: var(--color-ink-2);
   border: 1px solid var(--color-line);
 }
@@ -2992,7 +3060,7 @@ html[data-filtered] .feed:not([data-ready]) {
 .cal h2 {
   padding-left: 0.25rem;
   font-size: 0.9375rem;
-  font-weight: 650;
+  font-weight: 600;
 }
 
 /* The month's name, and how many days of it were read. */
@@ -3044,22 +3112,22 @@ html[data-filtered] .feed:not([data-ready]) {
 }
 
 .cal-day[data-today] {
-  box-shadow: inset 0 0 0 1.5px rgb(255 170 90 / 0.8);
+  box-shadow: inset 0 0 0 1.5px color-mix(in oklab, var(--color-flame) 80%, transparent);
   color: var(--color-paper);
   font-weight: 700;
 }
 
 .cal-day[data-done] {
-  background: linear-gradient(160deg, #ffcf5c, #ff6a2b);
+  background: linear-gradient(160deg, var(--color-flame-hi), var(--color-flame-deep));
   color: var(--color-ink);
   font-weight: 700;
-  box-shadow: 0 0.2rem 0.6rem rgb(255 106 43 / 0.25);
+  box-shadow: 0 0.2rem 0.6rem color-mix(in oklab, var(--color-flame-deep) 25%, transparent);
 }
 
 /* A missed day that a streak freeze covered. */
 .cal-day[data-frozen] {
-  background: rgb(143 211 255 / 0.16);
-  box-shadow: inset 0 0 0 1.5px rgb(143 211 255 / 0.55);
+  background: var(--color-ice-wash);
+  box-shadow: inset 0 0 0 1.5px color-mix(in oklab, var(--color-ice) 50%, transparent);
   color: var(--color-ice);
   font-weight: 700;
 }
@@ -3092,7 +3160,7 @@ html[data-filtered] .feed:not([data-ready]) {
   align-items: center;
   gap: 0.3rem;
   padding: 0.875rem 0.25rem 0.75rem;
-  border-radius: 1rem;
+  border-radius: var(--r-control);
   background: var(--color-ink-2);
   border: 1px solid var(--color-line);
 }
@@ -3135,14 +3203,14 @@ html[data-filtered] .feed:not([data-ready]) {
   border-radius: 999px;
   display: grid;
   place-items: center;
-  background: rgb(246 239 228 / 0.05);
-  border: 1.5px dashed rgb(246 239 228 / 0.18);
+  background: var(--color-fill);
+  border: 1.5px dashed var(--color-line-strong);
   color: rgb(246 239 228 / 0.3);
 }
 
 .badge-coin svg {
-  width: 1.4rem;
-  height: 1.4rem;
+  width: 1.375rem;
+  height: 1.375rem;
 }
 
 .badges li[data-earned] .badge-coin {
@@ -3354,8 +3422,8 @@ html[data-filtered] .feed:not([data-ready]) {
 
 .list-group {
   margin: 1.25rem 0 0.25rem 0.5rem;
-  font-size: 0.6875rem;
-  font-weight: 650;
+  font-size: 0.75rem;
+  font-weight: 700;
   letter-spacing: 0.08em;
   text-transform: uppercase;
   color: var(--color-paper-faint);
@@ -3380,7 +3448,7 @@ html[data-filtered] .feed:not([data-ready]) {
   width: 100%;
   min-height: 3.5rem;
   padding: 0.5rem 0.625rem 0.5rem 0.5rem;
-  border-radius: 0.875rem;
+  border-radius: var(--r-control);
   text-align: left;
   cursor: pointer;
   transition:
@@ -3390,7 +3458,7 @@ html[data-filtered] .feed:not([data-ready]) {
 
 .list-row:active {
   transform: scale(0.985);
-  background: rgb(246 239 228 / 0.06);
+  background: var(--color-fill);
 }
 
 .list-row[data-here] {
@@ -3406,7 +3474,7 @@ html[data-filtered] .feed:not([data-ready]) {
 
 .list-row[data-here] .list-n {
   color: var(--accent);
-  font-weight: 650;
+  font-weight: 600;
 }
 
 .list-icon {
@@ -3422,15 +3490,16 @@ html[data-filtered] .feed:not([data-ready]) {
 .list-icon svg {
   width: 1rem;
   height: 1rem;
-  stroke-width: 2.2;
+  stroke-width: 2;
 }
 
 .list-headline {
   font-family: var(--font-serif);
+  font-weight: 500;
   font-optical-sizing: auto;
   font-size: calc(1rem * var(--ts, 1));
   line-height: 1.22;
-  letter-spacing: -0.005em;
+  letter-spacing: -0.01em;
   color: var(--color-paper);
   display: -webkit-box;
   -webkit-box-orient: vertical;
@@ -3471,7 +3540,7 @@ html[data-filtered] .feed:not([data-ready]) {
 
 @media (hover: hover) and (pointer: fine) {
   .list-row:hover {
-    background: rgb(246 239 228 / 0.06);
+    background: var(--color-fill);
   }
   .list-row[data-here]:hover {
     background: color-mix(in oklab, var(--accent) 16%, transparent);
@@ -3580,11 +3649,11 @@ html[data-text] .drawer-note {
   justify-content: space-between;
   gap: 1rem;
   padding: 1rem 1rem 1rem 1.125rem;
-  border-radius: 1.25rem;
+  border-radius: var(--r-card);
   /* a thin sunrise-colored edge once watched; the whole card glows while new */
   background:
     linear-gradient(var(--color-ink-2), var(--color-ink-2)) padding-box,
-    linear-gradient(120deg, #ff8a3d, #ff6b8b 55%, #b9a2ff) border-box;
+    linear-gradient(120deg, var(--color-flame), var(--color-heart) 55%, var(--color-science)) border-box;
   border: 1px solid transparent;
   color: var(--color-paper);
   text-align: left;
@@ -3637,9 +3706,9 @@ button.week-card:active {
   font-family: var(--font-serif);
   font-optical-sizing: auto;
   font-weight: 500;
-  font-size: 1.375rem;
+  font-size: 1.25rem;
   line-height: 1.1;
-  letter-spacing: -0.012em;
+  letter-spacing: -0.01em;
 }
 
 .week-card-text > span:not(.week-new) {
@@ -3650,7 +3719,7 @@ button.week-card:active {
 
 .week-card[data-fresh] .week-card-text > span:not(.week-new) {
   color: rgb(20 17 14 / 0.78);
-  font-weight: 550;
+  font-weight: 600;
 }
 
 .week-new {
@@ -3661,7 +3730,7 @@ button.week-card:active {
   background: var(--color-ink);
   color: var(--color-paper);
   font-size: 0.6875rem;
-  font-weight: 750;
+  font-weight: 700;
   letter-spacing: 0.08em;
   text-transform: uppercase;
 }
@@ -3683,8 +3752,8 @@ button.week-card:active {
 }
 
 .week-play svg {
-  width: 1.15rem;
-  height: 1.15rem;
+  width: 1.125rem;
+  height: 1.125rem;
   margin-left: 0.12rem; /* a play triangle looks centered a touch right of center */
   fill: currentColor;
 }
@@ -3710,7 +3779,7 @@ button.week-card:active {
   align-items: center;
   gap: 0.3rem;
   font-size: 0.6875rem;
-  font-weight: 650;
+  font-weight: 600;
   color: var(--color-paper-faint);
 }
 
@@ -3721,18 +3790,18 @@ button.week-card:active {
   max-width: 2.125rem;
   aspect-ratio: 1;
   border-radius: 999px;
-  border: 1.5px solid rgb(246 239 228 / 0.14);
+  border: 1.5px solid var(--color-line);
 }
 
 .week-dots [data-read] b {
   border: 0;
-  background: linear-gradient(160deg, #ffd25e, #ff7a2f);
+  background: linear-gradient(160deg, var(--color-flame-hi), var(--color-flame-deep));
   color: var(--color-ink);
 }
 
 .week-dots [data-frozen] b {
   border-color: var(--color-ice);
-  background: rgb(143 211 255 / 0.1);
+  background: var(--color-ice-wash);
   color: var(--color-ice);
 }
 
@@ -3767,8 +3836,8 @@ button.week-card:active {
 }
 
 .week-foot .btn svg {
-  width: 0.8rem;
-  height: 0.8rem;
+  width: 0.75rem;
+  height: 0.75rem;
   fill: currentColor;
 }
 
@@ -3900,13 +3969,13 @@ button.week-card:active {
   font-family: var(--font-serif);
   font-size: 1rem;
   font-weight: 500;
-  color: rgb(246 239 228 / 0.92);
+  color: var(--color-over);
 }
 
 .recap-brand svg {
-  width: 1.1rem;
-  height: 1.1rem;
-  color: var(--color-energy);
+  width: 1.125rem;
+  height: 1.125rem;
+  color: var(--color-sun);
 }
 
 .recap-close {
@@ -4075,7 +4144,7 @@ button.week-card:active {
 .rk {
   font-size: 0.8125rem;
   font-weight: 700;
-  letter-spacing: 0.1em;
+  letter-spacing: 0.08em;
   text-transform: uppercase;
   color: var(--accent);
 }
@@ -4087,7 +4156,7 @@ button.week-card:active {
   font-weight: 500;
   font-size: clamp(2.75rem, 13.5vw, 3.875rem);
   line-height: 1;
-  letter-spacing: -0.028em;
+  letter-spacing: -0.03em;
   text-wrap: balance;
 }
 
@@ -4098,7 +4167,7 @@ button.week-card:active {
   font-weight: 500;
   font-size: clamp(6.5rem, 38vw, 10.5rem);
   line-height: 0.92;
-  letter-spacing: -0.045em;
+  letter-spacing: -0.04em;
   font-variant-numeric: tabular-nums;
 }
 
@@ -4109,7 +4178,7 @@ button.week-card:active {
   font-weight: 500;
   font-size: clamp(1.75rem, 8.2vw, 2.375rem);
   line-height: 1.08;
-  letter-spacing: -0.018em;
+  letter-spacing: -0.02em;
   color: var(--accent);
 }
 
@@ -4118,7 +4187,7 @@ button.week-card:active {
   max-width: 21rem;
   font-size: 1.0625rem;
   line-height: 1.45;
-  color: rgb(246 239 228 / 0.88);
+  color: var(--color-over);
   text-wrap: pretty;
 }
 
@@ -4130,11 +4199,11 @@ button.week-card:active {
   height: 5.5rem;
   margin-bottom: 1.75rem;
   border-radius: 50%;
-  background: radial-gradient(circle at 50% 62%, #ffd25e, #ff7a2f);
+  background: radial-gradient(circle at 50% 62%, var(--color-flame-hi), var(--color-flame-deep));
   color: var(--color-ink);
   box-shadow:
-    0 0 0 0.75rem rgb(255 154 60 / 0.16),
-    0 0 5rem rgb(255 154 60 / 0.5);
+    0 0 0 0.75rem color-mix(in oklab, var(--color-flame) 16%, transparent),
+    0 0 5rem color-mix(in oklab, var(--color-flame) 50%, transparent);
   opacity: 0;
 }
 
@@ -4165,7 +4234,7 @@ button.week-card:active {
   left: 0;
   font-size: 0.8125rem;
   letter-spacing: 0.02em;
-  color: rgb(246 239 228 / 0.7);
+  color: var(--color-over-dim);
   opacity: 0;
 }
 
@@ -4241,8 +4310,8 @@ button.week-card:active {
   align-items: center;
   gap: 0.45rem;
   font-size: 0.75rem;
-  font-weight: 650;
-  color: rgb(246 239 228 / 0.72);
+  font-weight: 600;
+  color: var(--color-over-dim);
 }
 
 .recap-day b {
@@ -4258,20 +4327,20 @@ button.week-card:active {
 
 .recap-day[data-read] b {
   border: 0;
-  background: linear-gradient(160deg, #ffe07a, #ff7a2f);
+  background: linear-gradient(160deg, var(--color-flame-hi), var(--color-flame-deep));
   color: var(--color-ink);
-  box-shadow: 0 0 1.25rem rgb(255 170 70 / 0.5);
+  box-shadow: 0 0 1.25rem color-mix(in oklab, var(--color-flame) 50%, transparent);
 }
 
 .recap-day[data-frozen] b {
   border-color: var(--color-ice);
-  background: rgb(143 211 255 / 0.14);
+  background: var(--color-ice-wash);
   color: var(--color-ice);
 }
 
 .recap-day[data-future] b {
   border-style: dashed;
-  border-color: rgb(246 239 228 / 0.2);
+  border-color: var(--color-line-strong);
 }
 
 .recap-day svg {
@@ -4306,7 +4375,7 @@ button.week-card:active {
   font-weight: 500;
   font-size: clamp(2.375rem, 11vw, 3.125rem);
   line-height: 1.04;
-  letter-spacing: -0.022em;
+  letter-spacing: -0.02em;
 }
 
 .recap-big strong {
@@ -4327,14 +4396,14 @@ button.week-card:active {
   padding: 0 0.9rem 0 0.7rem;
   border-radius: 999px;
   background: rgb(0 0 0 / 0.3);
-  border: 1px solid rgb(246 239 228 / 0.16);
+  border: 1px solid var(--color-line-strong);
   font-size: 0.9375rem;
-  font-weight: 650;
+  font-weight: 600;
 }
 
 .recap-chip svg {
-  width: 1.05rem;
-  height: 1.05rem;
+  width: 1rem;
+  height: 1rem;
   color: var(--color-flame);
   fill: currentColor;
 }
@@ -4368,14 +4437,14 @@ button.week-card:active {
 }
 
 .recap-type-icon svg {
-  width: 1.3rem;
-  height: 1.3rem;
-  stroke-width: 2.2;
+  width: 1.25rem;
+  height: 1.25rem;
+  stroke-width: 2;
 }
 
 .recap-type-name {
   font-size: 1.0625rem;
-  font-weight: 650;
+  font-weight: 600;
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
@@ -4385,6 +4454,7 @@ button.week-card:active {
   grid-row: span 2;
   min-width: 1.5rem;
   font-family: var(--font-serif);
+  font-weight: 500;
   font-size: 1.75rem;
   font-variant-numeric: tabular-nums;
   text-align: right;
@@ -4395,7 +4465,7 @@ button.week-card:active {
   height: 0.5rem;
   margin-top: 0.35rem;
   border-radius: 999px;
-  background: rgb(246 239 228 / 0.12);
+  background: var(--color-fill-strong);
   overflow: hidden;
 }
 
@@ -4517,7 +4587,7 @@ button.week-card:active {
   font-weight: 500;
   font-size: clamp(2.5rem, 12.5vw, 3.625rem);
   line-height: 1;
-  letter-spacing: -0.028em;
+  letter-spacing: -0.03em;
   text-wrap: balance;
 }
 
@@ -4541,7 +4611,7 @@ button.week-card:active {
   height: 2.75rem;
   border-radius: 50%;
   background: rgb(0 0 0 / 0.28);
-  border: 1px solid rgb(246 239 228 / 0.16);
+  border: 1px solid var(--color-line-strong);
   font-size: 1.375rem;
   line-height: 1;
   opacity: 0;
@@ -4582,6 +4652,7 @@ button.week-card:active {
   margin-top: 1rem;
   max-width: 21rem;
   font-family: var(--font-serif);
+  font-weight: 500;
   font-optical-sizing: auto;
   font-size: clamp(1.375rem, 6.4vw, 1.75rem);
   line-height: 1.2;
@@ -4606,7 +4677,7 @@ button.week-card:active {
 .recap-sky svg {
   width: 100%;
   height: 100%;
-  stroke-width: 1.6;
+  stroke-width: 1.75;
 }
 
 .recap-slide[data-active] .recap-sky {
@@ -4638,9 +4709,9 @@ button.week-card:active {
 
 .recap-card {
   padding: 1.375rem 1.375rem 1.5rem;
-  border-radius: 1.5rem;
+  border-radius: var(--r-sheet);
   background: rgb(10 8 6 / 0.42);
-  border: 1px solid rgb(246 239 228 / 0.16);
+  border: 1px solid var(--color-line-strong);
 }
 
 .recap-card-range {
@@ -4655,6 +4726,7 @@ button.week-card:active {
   align-items: center;
   gap: 0.8rem;
   font-family: var(--font-serif);
+  font-weight: 500;
   font-optical-sizing: auto;
   font-size: clamp(1.75rem, 8.4vw, 2.25rem);
   line-height: 1.02;
@@ -4673,15 +4745,15 @@ button.week-card:active {
 }
 
 .recap-card-who svg {
-  width: 1.6rem;
-  height: 1.6rem;
+  width: 1.625rem;
+  height: 1.625rem;
   stroke-width: 2;
 }
 
 .recap-stats {
   margin-top: 1.375rem;
   padding-top: 1.25rem;
-  border-top: 1px solid rgb(246 239 228 / 0.14);
+  border-top: 1px solid var(--color-line);
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 1.125rem 0.75rem;
@@ -4695,10 +4767,11 @@ button.week-card:active {
 
 .recap-stats dd {
   font-family: var(--font-serif);
+  font-weight: 500;
   font-optical-sizing: auto;
   font-size: 2.5rem;
   line-height: 1;
-  letter-spacing: -0.025em;
+  letter-spacing: -0.03em;
   font-variant-numeric: tabular-nums;
   color: var(--accent);
 }
@@ -4804,9 +4877,9 @@ button.week-card:active {
 /* ---------------------------------------------- end screen: the next edition */
 
 .end-count-down {
-  font-weight: 650;
+  font-weight: 600;
   font-variant-numeric: tabular-nums;
-  color: var(--color-energy);
+  color: var(--color-sun);
 }
 
 .end-fresh {
@@ -4842,7 +4915,7 @@ button.week-card:active {
   padding: 0.8rem 1rem 0.85rem;
   border-radius: 1.25rem 1.25rem 0.35rem 1.25rem;
   background: var(--color-ink-3);
-  border: 1px solid rgb(246 239 228 / 0.12);
+  border: 1px solid var(--color-line);
   font-size: 0.9375rem;
   line-height: 1.5;
   white-space: pre-wrap;
@@ -4946,15 +5019,15 @@ button.week-card:active {
   gap: 0.45rem;
   font-size: 0.8125rem;
   font-weight: 700;
-  letter-spacing: 0.1em;
+  letter-spacing: 0.08em;
   text-transform: uppercase;
   color: var(--accent);
 }
 
 .guess-kicker svg {
-  width: 1.05rem;
-  height: 1.05rem;
-  stroke-width: 2.4;
+  width: 1rem;
+  height: 1rem;
+  stroke-width: 2.5;
 }
 
 .guess-line {
@@ -4964,7 +5037,7 @@ button.week-card:active {
   font-weight: 500;
   font-size: clamp(1.75rem, 7.8vw, 2.25rem);
   line-height: 1.22; /* room for the blank's own box between lines */
-  letter-spacing: -0.018em;
+  letter-spacing: -0.02em;
   text-wrap: pretty;
 }
 
@@ -5023,13 +5096,13 @@ button.week-card:active {
   gap: 0.4rem;
   min-height: 4rem;
   padding: 0.5rem 0.75rem;
-  border-radius: 1.125rem;
+  border-radius: var(--r-control);
   background: rgb(10 8 6 / 0.34);
-  border: 1px solid rgb(246 239 228 / 0.2);
+  border: 1px solid var(--color-line-strong);
   color: var(--color-paper);
   font-family: var(--font-serif);
   font-optical-sizing: auto;
-  font-size: 1.3125rem;
+  font-size: 1.25rem;
   font-weight: 500;
   line-height: 1.1;
   letter-spacing: -0.01em;
@@ -5053,16 +5126,16 @@ button.week-card:active {
 
 .guess-choice svg {
   flex: none;
-  width: 1.1rem;
-  height: 1.1rem;
-  stroke-width: 2.6;
+  width: 1.125rem;
+  height: 1.125rem;
+  stroke-width: 2.5;
 }
 
 /* A miss keeps its arrow (which way the answer lies); what it rules out steps back. */
 .guess-choice[data-state="miss"] {
   background: rgb(10 8 6 / 0.2);
-  border-color: rgb(246 239 228 / 0.1);
-  color: rgb(246 239 228 / 0.62);
+  border-color: var(--color-line);
+  color: var(--color-over-dim);
 }
 
 .guess-choice[data-state="miss"] svg {
@@ -5142,7 +5215,7 @@ button.week-card:active {
   margin-top: 0.6rem;
   font-size: 0.9375rem;
   line-height: 1.4;
-  color: rgb(246 239 228 / 0.86);
+  color: var(--color-over);
 }
 
 .guess-result {
@@ -5164,21 +5237,21 @@ button.week-card:active {
   font-size: 1.625rem;
   font-weight: 500;
   line-height: 1.1;
-  letter-spacing: -0.015em;
+  letter-spacing: -0.02em;
 }
 
 .guess-why {
   margin-top: 0.4rem;
   font-size: 0.9375rem;
   line-height: 1.4;
-  color: rgb(246 239 228 / 0.9);
+  color: var(--color-over);
   text-wrap: pretty;
 }
 
 .guess-source {
   margin-top: 0.3rem;
   font-size: 0.875rem;
-  color: rgb(246 239 228 / 0.76);
+  color: var(--color-over-dim);
 }
 
 .guess-actions {
@@ -5212,7 +5285,7 @@ button.week-card:active {
   width: 3rem;
   height: 1.75rem;
   border-radius: 999px;
-  background: rgb(246 239 228 / 0.16);
+  background: var(--color-fill-hi);
   cursor: pointer;
   transition: background-color 180ms ease;
 }
@@ -5233,15 +5306,19 @@ button.week-card:active {
   border-radius: 50%;
   background: var(--color-paper);
   box-shadow: 0 1px 3px rgb(0 0 0 / 0.4);
-  transition: transform 220ms var(--ease-out);
+  transition:
+    transform 220ms var(--ease-out),
+    background-color 180ms ease;
 }
 
+/* On is the sun color, like every chosen option; the knob turns dark so it reads on gold. */
 .switch[data-on] {
-  background: var(--color-flame);
+  background: var(--color-sun);
 }
 
 .switch[data-on] i {
   transform: translateX(1.25rem);
+  background: var(--color-ink);
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -5290,9 +5367,9 @@ button.week-card:active {
 .habit-card {
   margin-top: 1rem;
   padding: 1rem 1rem 1.0625rem;
-  border-radius: 1.125rem;
-  background: rgb(246 239 228 / 0.04);
-  border: 1px solid rgb(246 239 228 / 0.1);
+  border-radius: var(--r-card);
+  background: var(--color-fill);
+  border: 1px solid var(--color-line);
 }
 
 .habit-card h3 {
@@ -5300,13 +5377,13 @@ button.week-card:active {
   align-items: center;
   gap: 0.5rem;
   font-size: 1rem;
-  font-weight: 650;
+  font-weight: 600;
 }
 
 .habit-card h3 svg {
-  width: 1.15rem;
-  height: 1.15rem;
-  color: var(--color-energy);
+  width: 1.125rem;
+  height: 1.125rem;
+  color: var(--color-sun);
 }
 
 .habit-text {
@@ -5354,8 +5431,8 @@ button.week-card:active {
   width: 1.5rem;
   height: 1.5rem;
   border-radius: 50%;
-  background: rgb(255 198 77 / 0.16);
-  color: var(--color-energy);
+  background: var(--color-sun-wash);
+  color: var(--color-sun);
   font-size: 0.8125rem;
   font-weight: 700;
   font-variant-numeric: tabular-nums;
@@ -5363,8 +5440,8 @@ button.week-card:active {
 
 .habit-steps li > svg {
   display: inline-block;
-  width: 1.15rem;
-  height: 1.15rem;
+  width: 1.125rem;
+  height: 1.125rem;
   margin: 0 0.1rem;
   vertical-align: -0.2rem;
   color: var(--color-paper);
@@ -5376,8 +5453,8 @@ button.week-card:active {
 }
 
 .habit-steps .btn[data-done] {
-  color: var(--color-planet);
-  border-color: rgb(127 216 143 / 0.4);
+  color: var(--color-good);
+  border-color: color-mix(in oklab, var(--color-good) 40%, transparent);
 }
 
 .habit-ok {
@@ -5386,13 +5463,13 @@ button.week-card:active {
   align-items: center;
   gap: 0.5rem;
   font-size: 0.9375rem;
-  color: var(--color-planet);
+  color: var(--color-good);
 }
 
 .habit-ok svg {
   flex: none;
-  width: 1.1rem;
-  height: 1.1rem;
+  width: 1.125rem;
+  height: 1.125rem;
 }
 
 .habit-bring {
@@ -5414,9 +5491,9 @@ button.week-card:active {
 .habit-time input {
   min-height: 2.75rem;
   padding: 0 0.875rem;
-  border-radius: 0.75rem;
-  background: rgb(246 239 228 / 0.06);
-  border: 1px solid rgb(246 239 228 / 0.16);
+  border-radius: var(--r-control);
+  background: var(--color-fill);
+  border: 1px solid var(--color-line-strong);
   color: var(--color-paper);
   font-size: 1rem; /* 16px: smaller makes iPhone zoom the page on focus */
   color-scheme: dark;
@@ -5463,7 +5540,7 @@ button.week-card:active {
   gap: 0.75rem;
   min-height: 3.75rem;
   padding: 0.625rem 0.75rem 0.7rem 0.875rem;
-  border-radius: 1.125rem;
+  border-radius: var(--r-card);
   background: var(--color-ink-2);
   border: 1px solid var(--color-line);
   text-align: left;
@@ -5480,16 +5557,16 @@ button.week-card:active {
   flex: none;
   display: grid;
   place-items: center;
-  width: 2.25rem;
-  height: 2.25rem;
+  width: 2.5rem; /* the same coin as the freeze card and the profile row beside it */
+  height: 2.5rem;
   border-radius: 50%;
-  background: rgb(255 198 77 / 0.14);
-  color: var(--color-energy);
+  background: var(--color-sun-wash);
+  color: var(--color-sun);
 }
 
 .year-row-icon svg {
-  width: 1.15rem;
-  height: 1.15rem;
+  width: 1.25rem;
+  height: 1.25rem;
 }
 
 .year-row-text {
@@ -5502,7 +5579,7 @@ button.week-card:active {
 
 .year-row-text strong {
   font-size: 0.9375rem;
-  font-weight: 650;
+  font-weight: 600;
   font-variant-numeric: tabular-nums;
 }
 
@@ -5526,7 +5603,7 @@ button.week-card:active {
   right: 0;
   bottom: 0;
   height: 3px;
-  background: rgb(246 239 228 / 0.06);
+  background: var(--color-fill);
 }
 
 .year-row-bar i,
@@ -5534,7 +5611,7 @@ button.week-card:active {
   display: block;
   width: var(--w);
   height: 100%;
-  background: linear-gradient(90deg, #ffc64d, #ff7a2f);
+  background: linear-gradient(90deg, var(--color-flame-hi), var(--color-flame-deep));
 }
 
 /* Choosing a goal: three plans, each a range. */
@@ -5552,9 +5629,9 @@ button.week-card:active {
   gap: 1rem;
   min-height: 4rem;
   padding: 0.75rem 0.875rem 0.75rem 1rem;
-  border-radius: 1rem;
-  background: rgb(246 239 228 / 0.04);
-  border: 1px solid rgb(246 239 228 / 0.1);
+  border-radius: var(--r-control);
+  background: var(--color-fill);
+  border: 1px solid var(--color-line);
   text-align: left;
   cursor: pointer;
   transition:
@@ -5568,8 +5645,8 @@ button.week-card:active {
 }
 
 .plan[data-on] {
-  background: rgb(255 154 60 / 0.12);
-  border-color: rgb(255 154 60 / 0.55);
+  background: color-mix(in oklab, var(--color-sun) 12%, transparent);
+  border-color: color-mix(in oklab, var(--color-sun) 55%, transparent);
 }
 
 .plan-text {
@@ -5600,18 +5677,18 @@ button.week-card:active {
   width: 1.5rem;
   height: 1.5rem;
   border-radius: 50%;
-  border: 1.5px solid rgb(246 239 228 / 0.25);
+  border: 1.5px solid var(--color-line-strong);
   color: var(--color-ink);
 }
 
 .plan[data-on] .plan-check {
-  border-color: var(--color-flame);
-  background: var(--color-flame);
+  border-color: var(--color-sun);
+  background: var(--color-sun);
 }
 
 .plan-check svg {
-  width: 0.9rem;
-  height: 0.9rem;
+  width: 0.875rem;
+  height: 0.875rem;
   stroke-width: 3;
 }
 
@@ -5637,9 +5714,9 @@ button.week-card:active {
   font-size: 4.5rem;
   font-weight: 500;
   line-height: 0.9;
-  letter-spacing: -0.035em;
+  letter-spacing: -0.03em;
   font-variant-numeric: tabular-nums;
-  background: linear-gradient(180deg, #ffd25e, #ff7a2f);
+  background: linear-gradient(180deg, var(--color-flame-hi), var(--color-flame-deep));
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
@@ -5655,7 +5732,7 @@ button.week-card:active {
   margin-top: 1.125rem;
   height: 0.625rem;
   border-radius: 999px;
-  background: rgb(246 239 228 / 0.08);
+  background: var(--color-fill);
   overflow: hidden;
 }
 
@@ -5686,11 +5763,11 @@ button.week-card:active {
   max-width: 1.75rem;
   height: 0.625rem;
   border-radius: 999px;
-  background: rgb(246 239 228 / 0.1);
+  background: var(--color-fill-strong);
 }
 
 .year-head i[data-on] {
-  background: linear-gradient(90deg, #ffc64d, #ff7a2f);
+  background: linear-gradient(90deg, var(--color-flame-hi), var(--color-flame-deep));
 }
 
 .year-pace {
@@ -5731,7 +5808,7 @@ button.week-card:active {
   content: "";
   position: absolute;
   inset: 0;
-  background: radial-gradient(135% 52% at 50% 108%, rgb(255 154 60 / 0.46) 0%, rgb(255 198 77 / 0.16) 44%, transparent 72%);
+  background: radial-gradient(135% 52% at 50% 108%, color-mix(in oklab, var(--color-flame) 46%, transparent) 0%, var(--color-sun-wash) 44%, transparent 72%);
   pointer-events: none;
   animation: cover-dawn 1600ms var(--ease-out) backwards;
 }
@@ -6009,8 +6086,8 @@ button.week-card:active {
 }
 
 .profile-back svg {
-  width: 1.4rem;
-  height: 1.4rem;
+  width: 1.375rem;
+  height: 1.375rem;
 }
 
 .profile-preview {
@@ -6036,19 +6113,19 @@ button.week-card:active {
   gap: 0.35rem;
   font-size: 0.75rem;
   font-weight: 700;
-  letter-spacing: 0.1em;
+  letter-spacing: 0.08em;
   text-transform: uppercase;
-  color: var(--color-energy);
+  color: var(--color-sun);
 }
 
 .profile-count svg {
-  width: 0.95rem;
-  height: 0.95rem;
+  width: 1rem;
+  height: 1rem;
   stroke-width: 3;
 }
 
 .profile-in {
-  color: var(--color-planet);
+  color: var(--color-good);
 }
 
 .profile-title {
@@ -6097,8 +6174,8 @@ button.week-card:active {
   width: 2.5rem;
   height: 2.5rem;
   border-radius: 50%;
-  background: rgb(255 198 77 / 0.14);
-  color: var(--color-energy);
+  background: var(--color-sun-wash);
+  color: var(--color-sun);
 }
 
 .profile-benefits svg {
@@ -6109,7 +6186,7 @@ button.week-card:active {
 .profile-benefits strong {
   display: block;
   font-size: 1rem;
-  font-weight: 650;
+  font-weight: 600;
   line-height: 1.3;
 }
 
@@ -6158,9 +6235,9 @@ button.week-card:active {
   width: 100%;
   height: 3.75rem;
   padding: 0 1.125rem;
-  border-radius: 1rem;
-  background: rgb(246 239 228 / 0.06);
-  border: 1.5px solid rgb(246 239 228 / 0.18);
+  border-radius: var(--r-control);
+  background: var(--color-fill);
+  border: 1.5px solid var(--color-line-strong);
   color: var(--color-paper);
   font-size: 1.1875rem;
   outline: 0;
@@ -6174,12 +6251,12 @@ button.week-card:active {
 }
 
 .profile-input:focus {
-  border-color: var(--color-energy);
-  background: rgb(255 198 77 / 0.06);
+  border-color: var(--color-sun);
+  background: color-mix(in oklab, var(--color-sun) 6%, transparent);
 }
 
 .profile-input[aria-invalid] {
-  border-color: var(--color-health);
+  border-color: var(--color-warn);
 }
 
 .profile-input:disabled {
@@ -6203,7 +6280,7 @@ button.week-card:active {
 }
 
 .profile-error {
-  color: var(--color-health);
+  color: var(--color-warn);
 }
 
 .profile-note {
@@ -6221,7 +6298,7 @@ button.week-card:active {
 .profile-fix {
   padding: 0.35rem 0.75rem;
   border-radius: 999px;
-  background: rgb(255 198 77 / 0.14);
+  background: var(--color-sun-wash);
   color: var(--color-paper);
   font-size: 0.875rem;
   text-align: left;
@@ -6230,8 +6307,8 @@ button.week-card:active {
 }
 
 .profile-fix strong {
-  color: var(--color-energy);
-  font-weight: 650;
+  color: var(--color-sun);
+  font-weight: 600;
 }
 
 .profile-help + .profile-go {
@@ -6241,7 +6318,7 @@ button.week-card:active {
 .profile-link {
   color: var(--color-paper);
   text-decoration: underline;
-  text-decoration-color: rgb(246 239 228 / 0.4);
+  text-decoration-color: var(--color-underline);
   text-underline-offset: 0.18em;
   cursor: pointer;
 }
@@ -6284,8 +6361,8 @@ button.week-card:active {
   height: 3.5rem;
   margin-bottom: 0.75rem;
   border-radius: 50%;
-  background: rgb(255 198 77 / 0.16);
-  color: var(--color-energy);
+  background: var(--color-sun-wash);
+  color: var(--color-sun);
 }
 
 .profile-coin svg {
@@ -6304,16 +6381,16 @@ button.week-card:active {
 .profile-coin-done {
   width: 4.5rem;
   height: 4.5rem;
-  background: linear-gradient(160deg, #ffd25e, #ff7a2f);
+  background: linear-gradient(160deg, var(--color-flame-hi), var(--color-flame-deep));
   color: var(--color-ink);
-  box-shadow: 0 0 3rem rgb(255 154 60 / 0.45);
+  box-shadow: 0 0 3rem color-mix(in oklab, var(--color-flame) 45%, transparent);
   animation: coin-in 800ms var(--ease-out) 120ms backwards;
 }
 
 .profile-coin-done svg {
   width: 2.25rem;
   height: 2.25rem;
-  stroke-width: 2.6;
+  stroke-width: 2.5;
 }
 
 /* --- Saved tab: the welcome, or the invitation */
@@ -6323,9 +6400,10 @@ button.week-card:active {
   align-items: center;
   gap: 0.625rem;
   font-family: var(--font-serif);
+  font-weight: 500;
   font-optical-sizing: auto;
-  font-size: 1.375rem;
-  letter-spacing: -0.012em;
+  font-size: 1.5rem;
+  letter-spacing: -0.01em;
 }
 
 .hello-coin {
@@ -6335,7 +6413,7 @@ button.week-card:active {
   width: 2.25rem;
   height: 2.25rem;
   border-radius: 50%;
-  background: linear-gradient(160deg, #ffd25e, #ff7a2f);
+  background: linear-gradient(160deg, var(--color-flame-hi), var(--color-flame-deep));
   color: var(--color-ink);
   font-family: var(--font-sans);
   font-size: 1rem;
@@ -6343,27 +6421,27 @@ button.week-card:active {
 }
 
 .hello-coin svg {
-  width: 1.15rem;
-  height: 1.15rem;
+  width: 1.125rem;
+  height: 1.125rem;
 }
 
 .invite {
   margin-top: 0.75rem;
   padding: 1rem 1.125rem 1.0625rem;
-  border-radius: 1.125rem;
+  border-radius: var(--r-card);
   background:
-    radial-gradient(22rem 9rem at 50% 0%, rgb(255 198 77 / 0.16), transparent 72%),
+    radial-gradient(22rem 9rem at 50% 0%, var(--color-sun-wash), transparent 72%),
     var(--color-ink-2);
-  border: 1px solid rgb(255 198 77 / 0.28);
+  border: 1px solid var(--color-sun-line);
 }
 
 .invite h2 {
   font-family: var(--font-serif);
   font-optical-sizing: auto;
-  font-size: 1.3125rem;
+  font-size: 1.25rem;
   font-weight: 500;
   line-height: 1.1;
-  letter-spacing: -0.012em;
+  letter-spacing: -0.01em;
 }
 
 .invite p {
@@ -6388,11 +6466,11 @@ button.week-card:active {
   gap: 0.75rem;
   min-height: 4rem;
   padding: 0.7rem 0.75rem 0.7rem 0.875rem;
-  border-radius: 1.125rem;
+  border-radius: var(--r-card);
   background:
-    radial-gradient(22rem 9rem at 0% 0%, rgb(255 198 77 / 0.14), transparent 72%),
+    radial-gradient(22rem 9rem at 0% 0%, var(--color-sun-wash), transparent 72%),
     var(--color-ink-2);
-  border: 1px solid rgb(255 198 77 / 0.28);
+  border: 1px solid var(--color-sun-line);
   text-align: left;
   cursor: pointer;
   transition: transform 160ms var(--ease-out);
@@ -6409,8 +6487,8 @@ button.week-card:active {
   width: 2.5rem;
   height: 2.5rem;
   border-radius: 50%;
-  background: rgb(255 198 77 / 0.16);
-  color: var(--color-energy);
+  background: var(--color-sun-wash);
+  color: var(--color-sun);
 }
 
 .profile-row-icon svg {
@@ -6428,7 +6506,7 @@ button.week-card:active {
 
 .profile-row-text strong {
   font-size: 1rem;
-  font-weight: 650;
+  font-weight: 600;
 }
 
 .profile-row-text span {
@@ -6446,7 +6524,7 @@ button.week-card:active {
 
 .profile-card {
   padding: 1rem;
-  border-radius: 1.125rem;
+  border-radius: var(--r-card);
   background: var(--color-ink-2);
   border: 1px solid var(--color-line);
 }
@@ -6474,7 +6552,7 @@ button.week-card:active {
 .profile-who strong,
 .profile-toggle strong {
   font-size: 1rem;
-  font-weight: 650;
+  font-weight: 600;
 }
 
 .profile-who span:not(.hello-coin),
@@ -6520,8 +6598,8 @@ button.week-card:active {
 }
 
 .profile-shield {
-  background: rgb(127 216 143 / 0.14);
-  color: var(--color-planet);
+  background: color-mix(in oklab, var(--color-good) 14%, transparent);
+  color: var(--color-good);
 }
 
 .setup-second {

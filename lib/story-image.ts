@@ -465,7 +465,7 @@ export async function drawStreakImage(input: { days: number; line: string; host:
   ctx.scale(scale, scale);
   const outer = ctx.createLinearGradient(0, 1.75, 0, 22.35);
   outer.addColorStop(0, "#ffd25e");
-  outer.addColorStop(1, "#ff6a2b");
+  outer.addColorStop(1, "#ff7a2f");
   ctx.fillStyle = outer;
   ctx.fill(new Path2D(FLAME_OUTER));
   const inner = ctx.createLinearGradient(0, 12.1, 0, 21.3);

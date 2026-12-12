@@ -234,7 +234,7 @@ function YearBody({
       <div className="year-actions">
         <button
           type="button"
-          className={progress.pace === "far" ? "btn btn-gold btn-small" : "btn btn-quiet btn-small"}
+          className={progress.pace === "far" ? "btn btn-primary btn-small" : "btn btn-quiet btn-small"}
           onClick={() => setChoosing(true)}
         >
           {progress.pace === "far" ? "Pick a goal that fits" : "Change my goal"}

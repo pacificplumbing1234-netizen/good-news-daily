@@ -1,7 +1,7 @@
 "use client";
 
 import { Dialog } from "@base-ui/react/dialog";
-import { Flame, Moon, Share, Snowflake, Sparkles, Sun, Sunrise, X, type LucideIcon } from "lucide-react";
+import { Moon, Share, Snowflake, Sparkles, Sun, Sunrise, X, type LucideIcon } from "lucide-react";
 import {
   useCallback,
   useEffect,
@@ -26,6 +26,7 @@ import { drawRecapImage } from "@/lib/story-image";
 import type { CategoryId } from "@/lib/types";
 import { CATEGORY_ICONS, categoryVars } from "./CategoryChip";
 import { CountUp } from "./CountUp";
+import { FlameMark } from "./Streak";
 
 type Kind = "intro" | "stories" | "days" | "types" | "persona" | "places" | "number" | "hour" | "summary";
 
@@ -326,7 +327,7 @@ function RecapBody({
                   data-future={d.isFuture ? "" : undefined}
                   style={{ "--i": i } as CSSProperties}
                 >
-                  <b>{d.read ? <Flame /> : d.frozen ? <Snowflake /> : null}</b>
+                  <b>{d.read ? <FlameMark /> : d.frozen ? <Snowflake /> : null}</b>
                   {d.letter}
                 </span>
               ))}
@@ -340,7 +341,7 @@ function RecapBody({
             </p>
             {recap.streak >= 2 && (
               <p className="recap-chip rise" style={delay(2100)}>
-                <Flame aria-hidden="true" />
+                <FlameMark />
                 {recap.streak} day streak
               </p>
             )}

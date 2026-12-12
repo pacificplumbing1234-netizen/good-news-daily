@@ -1,6 +1,6 @@
 "use client";
 
-import { Flame, Play, Snowflake } from "lucide-react";
+import { Play, Snowflake } from "lucide-react";
 import { useEffect, useMemo, useState } from "react";
 import { useJournal } from "@/lib/journal";
 import {
@@ -13,6 +13,7 @@ import {
 import { useSavedStories } from "@/lib/saved";
 import { useStreak } from "@/lib/streak";
 import { RecapPlayer } from "./Recap";
+import { FlameMark } from "./Streak";
 
 const plural = (n: number, one: string, many: string) => `${n} ${n === 1 ? one : many}`;
 
@@ -104,7 +105,7 @@ export function WeekCard() {
                 data-frozen={d.frozen ? "" : undefined}
                 data-today={d.isToday ? "" : undefined}
               >
-                <b>{d.read ? <Flame /> : d.frozen ? <Snowflake /> : null}</b>
+                <b>{d.read ? <FlameMark /> : d.frozen ? <Snowflake /> : null}</b>
                 {d.letter}
               </span>
             ))}

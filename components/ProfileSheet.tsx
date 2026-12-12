@@ -202,7 +202,7 @@ function Why({
         </li>
       </ul>
 
-      <button type="button" className="btn btn-gold profile-go" onClick={onNext}>
+      <button type="button" className="btn btn-primary profile-go" onClick={onNext}>
         <Mail aria-hidden="true" />
         Continue with email
       </button>
@@ -279,7 +279,7 @@ function EmailStep({ email, onSent }: { email: string; onSent: (email: string) =
         ) : null}
       </div>
 
-      <button type="submit" className="btn btn-gold profile-go" data-busy={busy ? "" : undefined} aria-busy={busy}>
+      <button type="submit" className="btn btn-primary profile-go" data-busy={busy ? "" : undefined} aria-busy={busy}>
         {busy ? <span className="profile-spin" aria-hidden="true" /> : null}
         {busy ? "Sending" : "Email me a code"}
       </button>
@@ -396,7 +396,7 @@ function CodeStep({
         ) : null}
       </div>
 
-      <button type="submit" className="btn btn-gold profile-go" disabled={code.length !== 6 || busy}>
+      <button type="submit" className="btn btn-primary profile-go" disabled={code.length !== 6 || busy}>
         Confirm
       </button>
 
@@ -450,7 +450,7 @@ function NameStep({ onNext }: { onNext: (name: string) => void }) {
         onChange={(e) => setValue(e.target.value)}
       />
       <div className="profile-pair">
-        <button type="submit" className="btn btn-gold">
+        <button type="submit" className="btn btn-primary">
           Continue
         </button>
         <button type="button" className="btn btn-quiet" onClick={() => onNext("")}>
@@ -473,7 +473,7 @@ function MorningStep({ email, onNext }: { email: string; onNext: (yes: boolean) 
         One email each morning with the day&rsquo;s stories, sent to {email}. Turn it off in one tap, any time.
       </Drawer.Description>
       <div className="profile-pair">
-        <button type="button" className="btn btn-gold" onClick={() => onNext(true)}>
+        <button type="button" className="btn btn-primary" onClick={() => onNext(true)}>
           Yes, send it
         </button>
         <button type="button" className="btn btn-quiet" onClick={() => onNext(false)}>

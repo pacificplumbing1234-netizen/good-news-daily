@@ -1,6 +1,6 @@
 "use client";
 
-import { BookOpen, Flame, Heart, Send, Snowflake, Target, type LucideIcon } from "lucide-react";
+import { BookOpen, Heart, Send, Snowflake, Target, type LucideIcon } from "lucide-react";
 import { useEffect, useRef, useState, type CSSProperties } from "react";
 import { toast } from "sonner";
 import { CATEGORIES } from "@/lib/categories";
@@ -26,7 +26,7 @@ import type { CategoryId } from "@/lib/types";
 import { SettingsSheet } from "./SettingsSheet";
 import { ShareStreak } from "./ShareStreak";
 import { KeepSafeRow, StreakKept } from "./Profile";
-import { FlameIcon } from "./Streak";
+import { FlameIcon, FlameLine } from "./Streak";
 import { WeekCard } from "./WeekCard";
 import { YearGoal } from "./YearGoal";
 
@@ -48,7 +48,7 @@ const WEEKDAY_LETTERS = ["S", "M", "T", "W", "T", "F", "S"];
 
 interface Badge {
   key: string;
-  icon: LucideIcon;
+  icon: LucideIcon | typeof FlameLine;
   color: string;
   title: string;
   have: number;
@@ -56,16 +56,17 @@ interface Badge {
 }
 
 function badges(streak: Streak, saved: number, wins: number): Badge[] {
-  const flame = "#ff8a3d";
+  // palette names, not copies of their values (app/globals.css)
+  const flame = "var(--color-flame)";
   const book = CATEGORIES.science.accent;
-  const heart = "#ff6b8b";
-  const ice = "#8fd3ff";
+  const heart = "var(--color-heart)";
+  const ice = "var(--color-ice)";
   const game = CATEGORIES.poverty.accent;
   return [
-    { key: "s3", icon: Flame, color: flame, title: "3 day streak", have: streak.best, need: 3 },
-    { key: "s7", icon: Flame, color: flame, title: "One week", have: streak.best, need: 7 },
-    { key: "s30", icon: Flame, color: flame, title: "One month", have: streak.best, need: 30 },
-    { key: "s100", icon: Flame, color: flame, title: "100 days", have: streak.best, need: 100 },
+    { key: "s3", icon: FlameLine, color: flame, title: "3 day streak", have: streak.best, need: 3 },
+    { key: "s7", icon: FlameLine, color: flame, title: "One week", have: streak.best, need: 7 },
+    { key: "s30", icon: FlameLine, color: flame, title: "One month", have: streak.best, need: 30 },
+    { key: "s100", icon: FlameLine, color: flame, title: "100 days", have: streak.best, need: 100 },
     { key: "r10", icon: BookOpen, color: book, title: "10 stories", have: streak.stories, need: 10 },
     { key: "r100", icon: BookOpen, color: book, title: "100 stories", have: streak.stories, need: 100 },
     { key: "r500", icon: BookOpen, color: book, title: "500 stories", have: streak.stories, need: 500 },

@@ -144,7 +144,7 @@ function HomeScreen({ device }: { device: Device }) {
         <p className="habit-text">One tap each morning, no searching for the link.</p>
         <button
           type="button"
-          className="btn btn-gold btn-small"
+          className="btn btn-primary btn-small"
           onClick={() =>
             void askToInstall().then((yes) => {
               if (yes) habitDone();
@@ -288,14 +288,14 @@ function Reminder({ device }: { device: Device }) {
   const fileFirst = device.os === "ios" && (device.iosSafari || device.standalone);
 
   const file = (
-    <a className={fileFirst ? "btn btn-gold btn-small" : "text-link"} href={calendarFileHref(time)} onClick={() => habitDone(time)}>
+    <a className={fileFirst ? "btn btn-primary btn-small" : "text-link"} href={calendarFileHref(time)} onClick={() => habitDone(time)}>
       {fileFirst && <CalendarPlus aria-hidden="true" />}
       {fileFirst ? "Add to Calendar" : "Use another calendar"}
     </a>
   );
   const google = (
     <a
-      className={fileFirst ? "text-link" : "btn btn-gold btn-small"}
+      className={fileFirst ? "text-link" : "btn btn-primary btn-small"}
       href={googleCalendarHref(time)}
       target="_blank"
       rel="noopener noreferrer"
