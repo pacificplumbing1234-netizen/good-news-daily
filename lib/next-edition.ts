@@ -1,11 +1,11 @@
 // When the next edition is due, and whether a newer one is already out.
 //
-// The daily workflow (.github/workflows/daily.yml) tries every half hour and
-// builds at the first try after 3am Pacific (11:17 UTC in winter), and the site
-// is rebuilt a few minutes later, so an edition dated D is promised for noon
-// UTC on D: 4am in California, 7am in New York (an hour later in summer).
-// GitHub sometimes starts its tries late; the page then says the stories are
-// on their way instead of counting below zero.
+// Our own timer (.github/workflows/timer.yml) rings about every 15 minutes and
+// starts the daily build at the first ring after 3am Pacific (11:00 UTC in
+// winter); the site is rebuilt a few minutes later, so an edition dated D is
+// promised for noon UTC on D: 4am in California, 7am in New York (an hour
+// later in summer). If the build is late for any reason, the page says the
+// stories are on their way instead of counting below zero.
 
 import { useSyncExternalStore } from "react";
 import { addDays } from "./local";
