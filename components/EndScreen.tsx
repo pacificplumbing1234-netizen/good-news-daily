@@ -5,6 +5,7 @@ import Link from "next/link";
 import type { CSSProperties } from "react";
 import { CATEGORIES } from "@/lib/categories";
 import { habitLater, openHabit } from "@/lib/habit";
+import { openProfile, profileLater, useProfile } from "@/lib/profile";
 import { APP_NAME, APP_TAGLINE } from "@/lib/share";
 import type { CategoryId } from "@/lib/types";
 import { CountUp } from "./CountUp";
@@ -77,6 +78,10 @@ export function EndScreen({
   /** offer "Make it a morning habit" (home screen and reminder). Shown after the setup offer, never beside it. */
   habit?: boolean;
 }) {
+  // Profiles, when they are on: offered here after a day's reading, once the
+  // story types are chosen (Blake: "natural place to do account sign up").
+  const profile = useProfile();
+  const askProfile = profile.invite && mode !== "archive" && order === 0;
   let i = 0;
   const step = () => ({ "--i": i++ }) as CSSProperties;
 
@@ -164,6 +169,24 @@ export function EndScreen({
               Pick my story types
             </button>
           </div>
+        ) : askProfile ? (
+          <div className="end-setup" style={step()}>
+            <h3>Keep what you have built</h3>
+            <p>A free profile saves your streak, saved stories and picks. No password.</p>
+            <div className="end-setup-row">
+              <button
+                type="button"
+                className="btn btn-gold btn-small"
+                aria-haspopup="dialog"
+                onClick={() => openProfile("streak")}
+              >
+                Create my profile
+              </button>
+              <button type="button" className="text-link" onClick={profileLater}>
+                Not now
+              </button>
+            </div>
+          </div>
         ) : habit ? (
           <div className="end-setup" style={step()}>
             <h3>Make it a morning habit</h3>
@@ -180,10 +203,32 @@ export function EndScreen({
         ) : setup === "done" && onSetup ? (
           <div className="end-setup" data-done="" style={step()}>
             <h3>Your picks are saved</h3>
-            <p>On this phone for now. Profiles that keep them safe everywhere are coming soon.</p>
-            <button type="button" className="btn btn-quiet btn-small" onClick={onSetup}>
-              Change my picks
-            </button>
+            <p>
+              {profile.profile
+                ? "Safe with your profile, on every device."
+                : profile.on
+                  ? "On this phone for now. A free profile keeps them safe everywhere."
+                  : "On this phone for now. Profiles that keep them safe everywhere are coming soon."}
+            </p>
+            <div className="end-setup-row">
+              {profile.on && !profile.profile && (
+                <button
+                  type="button"
+                  className="btn btn-quiet btn-small"
+                  aria-haspopup="dialog"
+                  onClick={() => openProfile("picks")}
+                >
+                  Create my profile
+                </button>
+              )}
+              <button
+                type="button"
+                className={profile.on && !profile.profile ? "text-link" : "btn btn-quiet btn-small"}
+                onClick={onSetup}
+              >
+                Change my picks
+              </button>
+            </div>
           </div>
         ) : null}
 

@@ -9,6 +9,7 @@ import { useSavedStories } from "@/lib/saved";
 import { CATEGORY_IDS, type Story } from "@/lib/types";
 import { useTabs } from "./AppShell";
 import { CATEGORY_ICONS, categoryVars } from "./CategoryChip";
+import { ProfileHeader } from "./Profile";
 import { SettingsPanel } from "./SettingsPanel";
 import { StoryDrawer } from "./StoryDrawer";
 
@@ -198,6 +199,9 @@ export function SavedTab() {
           ))}
         </div>
       </header>
+
+      {/* A welcome by name, or one short invitation (only when profiles are on). */}
+      {view === "saved" && <ProfileHeader saved={saved?.length ?? 0} />}
 
       <div
         key={view}

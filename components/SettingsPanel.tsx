@@ -18,6 +18,7 @@ import {
 } from "@/lib/prefs";
 import { CATEGORY_IDS, type CategoryId } from "@/lib/types";
 import { CATEGORY_ICONS, categoryVars } from "./CategoryChip";
+import { ProfileSettings } from "./Profile";
 
 /** The twelve story types as on/off chips. At least one always stays on. */
 export function TypeGrid({
@@ -114,6 +115,8 @@ export function SettingsPanel({
 
   return (
     <>
+      <ProfileSettings />
+
       <section className="settings-section" aria-labelledby={typesId}>
         <div className="settings-head">
           <Heading id={typesId}>Story types</Heading>

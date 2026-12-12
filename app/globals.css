@@ -5971,3 +5971,571 @@ button.week-card:active {
     }
   }
 }
+
+/* ================================================================= profiles */
+
+/* --- the sign-up sheet: tall, with everything at the top.
+   A phone's keyboard covers the bottom half of the screen, and on iPhone the
+   page is not told. A short sheet at the bottom would put the field under the
+   keys; a tall one keeps the field and its button in the top half, in view. */
+.profile-sheet {
+  /* Nearly the whole screen. On a small phone the keyboard and its suggestion
+     bar leave about 360px, and the field AND its button must fit in that. */
+  height: calc(100dvh - env(safe-area-inset-top, 0px) - 1.25rem + var(--bleed));
+  max-height: none;
+}
+
+.profile-flow {
+  position: relative;
+  padding-top: 0.25rem;
+}
+
+.profile-back {
+  position: absolute;
+  top: -0.6rem;
+  left: -0.625rem;
+  display: grid;
+  place-items: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  border-radius: 50%;
+  color: var(--color-paper-dim);
+  cursor: pointer;
+  transition: transform 140ms var(--ease-out);
+}
+
+.profile-back:active {
+  transform: scale(0.92);
+}
+
+.profile-back svg {
+  width: 1.4rem;
+  height: 1.4rem;
+}
+
+.profile-preview {
+  width: fit-content;
+  margin: 0 auto 0.25rem;
+  padding: 0.2rem 0.65rem;
+  border-radius: 999px;
+  border: 1px dashed rgb(246 239 228 / 0.28);
+  font-size: 0.6875rem;
+  letter-spacing: 0.02em;
+  color: var(--color-paper-faint);
+}
+
+/* Each screen rises in as the last one leaves. */
+.profile-step {
+  padding-top: 0.875rem;
+  animation: sheet-rise 380ms var(--ease-out) backwards;
+}
+
+.profile-count {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--color-energy);
+}
+
+.profile-count svg {
+  width: 0.95rem;
+  height: 0.95rem;
+  stroke-width: 3;
+}
+
+.profile-in {
+  color: var(--color-planet);
+}
+
+.profile-title {
+  margin-top: 0.4rem;
+  font-family: var(--font-serif);
+  font-optical-sizing: auto;
+  font-size: clamp(1.75rem, 7.6vw, 2.125rem);
+  font-weight: 500;
+  line-height: 1.08;
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+}
+
+.profile-sub {
+  margin-top: 0.5rem;
+  font-size: 1rem;
+  line-height: 1.45;
+  color: var(--color-paper-dim);
+  text-wrap: pretty;
+}
+
+.profile-sub strong {
+  color: var(--color-paper);
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+/* What it is for: three things, each with its own small proof. */
+.profile-benefits {
+  margin-top: 1.375rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.profile-benefits li {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.875rem;
+}
+
+.profile-benefits li > span {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 50%;
+  background: rgb(255 198 77 / 0.14);
+  color: var(--color-energy);
+}
+
+.profile-benefits svg {
+  width: 1.25rem;
+  height: 1.25rem;
+}
+
+.profile-benefits strong {
+  display: block;
+  font-size: 1rem;
+  font-weight: 650;
+  line-height: 1.3;
+}
+
+.profile-benefits p {
+  margin-top: 0.15rem;
+  font-size: 0.875rem;
+  line-height: 1.4;
+  color: var(--color-paper-dim);
+}
+
+.profile-benefits li {
+  animation: sheet-rise 420ms var(--ease-out) backwards;
+}
+
+.profile-benefits li:nth-child(1) {
+  animation-delay: 120ms;
+}
+
+.profile-benefits li:nth-child(2) {
+  animation-delay: 190ms;
+}
+
+.profile-benefits li:nth-child(3) {
+  animation-delay: 260ms;
+}
+
+.profile-go {
+  margin-top: 1.375rem;
+  width: 100%;
+}
+
+.profile-go[data-busy] {
+  opacity: 0.85;
+}
+
+.profile-fine {
+  margin-top: 0.875rem;
+  font-size: 0.8125rem;
+  text-align: center;
+  color: var(--color-paper-faint);
+}
+
+/* The field: big, calm, and 16px or more so iPhone does not zoom the page. */
+.profile-input {
+  margin-top: 1rem;
+  width: 100%;
+  height: 3.75rem;
+  padding: 0 1.125rem;
+  border-radius: 1rem;
+  background: rgb(246 239 228 / 0.06);
+  border: 1.5px solid rgb(246 239 228 / 0.18);
+  color: var(--color-paper);
+  font-size: 1.1875rem;
+  outline: 0;
+  transition:
+    border-color 160ms ease,
+    background-color 160ms ease;
+}
+
+.profile-input::placeholder {
+  color: rgb(246 239 228 / 0.32);
+}
+
+.profile-input:focus {
+  border-color: var(--color-energy);
+  background: rgb(255 198 77 / 0.06);
+}
+
+.profile-input[aria-invalid] {
+  border-color: var(--color-health);
+}
+
+.profile-input:disabled {
+  opacity: 0.6;
+}
+
+/* The code: six wide-set digits. */
+.profile-code {
+  padding-left: calc(1.125rem + 0.45em); /* letter-spacing trails each digit: recentre */
+  font-size: 1.875rem;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.45em;
+  text-align: center;
+}
+
+.profile-help {
+  min-height: 2.375rem; /* room kept, so a message never pushes the button down mid-tap */
+  padding-top: 0.5rem;
+  font-size: 0.875rem;
+  line-height: 1.4;
+}
+
+.profile-error {
+  color: var(--color-health);
+}
+
+.profile-note {
+  color: var(--color-paper-faint);
+}
+
+.profile-checking {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--color-paper-dim);
+}
+
+/* "Did you mean …?": one tap fixes it. */
+.profile-fix {
+  padding: 0.35rem 0.75rem;
+  border-radius: 999px;
+  background: rgb(255 198 77 / 0.14);
+  color: var(--color-paper);
+  font-size: 0.875rem;
+  text-align: left;
+  cursor: pointer;
+  overflow-wrap: anywhere;
+}
+
+.profile-fix strong {
+  color: var(--color-energy);
+  font-weight: 650;
+}
+
+.profile-help + .profile-go {
+  margin-top: 0.25rem;
+}
+
+.profile-link {
+  color: var(--color-paper);
+  text-decoration: underline;
+  text-decoration-color: rgb(246 239 228 / 0.4);
+  text-underline-offset: 0.18em;
+  cursor: pointer;
+}
+
+.profile-resend {
+  margin-top: 0.875rem;
+  text-align: center;
+  font-size: 0.875rem;
+  font-variant-numeric: tabular-nums;
+  color: var(--color-paper-faint);
+}
+
+.profile-pair {
+  margin-top: 1.375rem;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.625rem;
+}
+
+/* Quick, so waiting feels short. */
+.profile-spin {
+  width: 1rem;
+  height: 1rem;
+  border-radius: 50%;
+  border: 2px solid currentColor;
+  border-right-color: transparent;
+  animation: profile-spin 600ms linear infinite;
+}
+
+@keyframes profile-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.profile-coin {
+  display: grid;
+  place-items: center;
+  width: 3.5rem;
+  height: 3.5rem;
+  margin-bottom: 0.75rem;
+  border-radius: 50%;
+  background: rgb(255 198 77 / 0.16);
+  color: var(--color-energy);
+}
+
+.profile-coin svg {
+  width: 1.625rem;
+  height: 1.625rem;
+}
+
+.profile-done {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 1.5rem;
+  text-align: center;
+}
+
+.profile-coin-done {
+  width: 4.5rem;
+  height: 4.5rem;
+  background: linear-gradient(160deg, #ffd25e, #ff7a2f);
+  color: var(--color-ink);
+  box-shadow: 0 0 3rem rgb(255 154 60 / 0.45);
+  animation: coin-in 800ms var(--ease-out) 120ms backwards;
+}
+
+.profile-coin-done svg {
+  width: 2.25rem;
+  height: 2.25rem;
+  stroke-width: 2.6;
+}
+
+/* --- Saved tab: the welcome, or the invitation */
+.hello {
+  margin-top: 0.5rem;
+  display: flex;
+  align-items: center;
+  gap: 0.625rem;
+  font-family: var(--font-serif);
+  font-optical-sizing: auto;
+  font-size: 1.375rem;
+  letter-spacing: -0.012em;
+}
+
+.hello-coin {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 2.25rem;
+  height: 2.25rem;
+  border-radius: 50%;
+  background: linear-gradient(160deg, #ffd25e, #ff7a2f);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.hello-coin svg {
+  width: 1.15rem;
+  height: 1.15rem;
+}
+
+.invite {
+  margin-top: 0.75rem;
+  padding: 1rem 1.125rem 1.0625rem;
+  border-radius: 1.125rem;
+  background:
+    radial-gradient(22rem 9rem at 50% 0%, rgb(255 198 77 / 0.16), transparent 72%),
+    var(--color-ink-2);
+  border: 1px solid rgb(255 198 77 / 0.28);
+}
+
+.invite h2 {
+  font-family: var(--font-serif);
+  font-optical-sizing: auto;
+  font-size: 1.3125rem;
+  font-weight: 500;
+  line-height: 1.1;
+  letter-spacing: -0.012em;
+}
+
+.invite p {
+  margin-top: 0.3rem;
+  font-size: 0.875rem;
+  line-height: 1.45;
+  color: var(--color-paper-dim);
+}
+
+.invite-actions {
+  margin-top: 0.75rem;
+  display: flex;
+  align-items: center;
+  gap: 1.125rem;
+}
+
+/* --- Settings: the way in, and the profile once there is one */
+.profile-row {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  min-height: 4rem;
+  padding: 0.7rem 0.75rem 0.7rem 0.875rem;
+  border-radius: 1.125rem;
+  background:
+    radial-gradient(22rem 9rem at 0% 0%, rgb(255 198 77 / 0.14), transparent 72%),
+    var(--color-ink-2);
+  border: 1px solid rgb(255 198 77 / 0.28);
+  text-align: left;
+  cursor: pointer;
+  transition: transform 160ms var(--ease-out);
+}
+
+.profile-row:active {
+  transform: scale(0.985);
+}
+
+.profile-row-icon {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 50%;
+  background: rgb(255 198 77 / 0.16);
+  color: var(--color-energy);
+}
+
+.profile-row-icon svg {
+  width: 1.25rem;
+  height: 1.25rem;
+}
+
+.profile-row-text {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.1rem;
+}
+
+.profile-row-text strong {
+  font-size: 1rem;
+  font-weight: 650;
+}
+
+.profile-row-text span {
+  font-size: 0.8125rem;
+  line-height: 1.35;
+  color: var(--color-paper-dim);
+}
+
+.profile-row > svg {
+  flex: none;
+  width: 1rem;
+  height: 1rem;
+  color: var(--color-paper-faint);
+}
+
+.profile-card {
+  padding: 1rem;
+  border-radius: 1.125rem;
+  background: var(--color-ink-2);
+  border: 1px solid var(--color-line);
+}
+
+.profile-who {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.profile-who .hello-coin {
+  width: 2.75rem;
+  height: 2.75rem;
+  font-size: 1.125rem;
+}
+
+.profile-who div,
+.profile-toggle div {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.1rem;
+}
+
+.profile-who strong,
+.profile-toggle strong {
+  font-size: 1rem;
+  font-weight: 650;
+}
+
+.profile-who span:not(.hello-coin),
+.profile-toggle span {
+  font-size: 0.8125rem;
+  color: var(--color-paper-dim);
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.profile-toggle {
+  margin-top: 1rem;
+  padding-top: 0.875rem;
+  border-top: 1px solid var(--color-line);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.profile-ends {
+  margin-top: 0.875rem;
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  font-size: 0.875rem;
+}
+
+.profile-confirm {
+  margin-top: 0.875rem;
+  padding-top: 0.875rem;
+  border-top: 1px solid var(--color-line);
+  font-size: 0.875rem;
+  line-height: 1.45;
+  color: var(--color-paper-dim);
+}
+
+.profile-confirm div {
+  margin-top: 0.625rem;
+  display: flex;
+  align-items: center;
+  gap: 1.125rem;
+}
+
+.profile-shield {
+  background: rgb(127 216 143 / 0.14);
+  color: var(--color-planet);
+}
+
+.setup-second {
+  margin-top: 0.625rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .profile-step,
+  .profile-benefits li,
+  .profile-coin-done {
+    animation: recap-fade 250ms ease backwards;
+  }
+  .profile-back:active,
+  .profile-row:active {
+    transform: none;
+  }
+}

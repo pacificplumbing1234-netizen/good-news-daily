@@ -25,6 +25,7 @@ import {
 import type { CategoryId } from "@/lib/types";
 import { SettingsSheet } from "./SettingsSheet";
 import { ShareStreak } from "./ShareStreak";
+import { KeepSafeRow, StreakKept } from "./Profile";
 import { FlameIcon } from "./Streak";
 import { WeekCard } from "./WeekCard";
 import { YearGoal } from "./YearGoal";
@@ -293,6 +294,9 @@ export function StreakTab() {
         {n >= 1 && <ShareStreak days={n} />}
       </div>
 
+      {/* A streak worth losing is the moment a profile makes sense (only when profiles are on). */}
+      <KeepSafeRow streak={n} />
+
       {/* The long view, kept to one line: the yearly goal (lib/year-goal.ts). */}
       <YearGoal />
 
@@ -416,7 +420,7 @@ export function StreakTab() {
         })}
       </ul>
 
-      <p className="tab-note">Your streak lives on this phone. Clearing your browser&rsquo;s data resets it.</p>
+      <StreakKept />
 
       <SettingsSheet open={settingsOpen} onOpenChange={setSettingsOpen} />
     </section>

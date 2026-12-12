@@ -14,6 +14,7 @@ import {
 import { toast } from "sonner";
 import { hasSomethingToCarry } from "@/lib/carry";
 import { habitDone, openHabit, readDevice } from "@/lib/habit";
+import { readPreviewSwitch } from "@/lib/profile";
 import { getFlag, setFlag } from "@/lib/progress";
 import {
   askToPlayRecap,
@@ -26,6 +27,7 @@ import { settleStreak, useCelebratedDay, useStreak } from "@/lib/streak";
 import { askOpenYearGoal, takeCheer, takeNewYearAsk } from "@/lib/year-goal";
 import { SavedTab } from "./SavedTab";
 import { HabitHost } from "./HabitSheet";
+import { ProfileHost } from "./ProfileSheet";
 import { FlameIcon } from "./Streak";
 import { StreakTab } from "./StreakTab";
 
@@ -61,6 +63,8 @@ export function AppShell({ children }: { children: ReactNode }) {
   const pageRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
+    // Profiles are a design preview for now: ?profile=preview shows them on this device.
+    readPreviewSwitch();
     const t = new URLSearchParams(window.location.search).get("tab");
     // eslint-disable-next-line react-hooks/set-state-in-effect -- the address is only readable in the browser
     if (isTab(t) && t !== "stories") setTabState(t);
@@ -200,6 +204,7 @@ export function AppShell({ children }: { children: ReactNode }) {
         <TabBar tab={tab} onChoose={choose} />
       </div>
       <HabitHost />
+      <ProfileHost />
     </TabsContext.Provider>
   );
 }

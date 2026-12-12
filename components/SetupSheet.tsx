@@ -4,6 +4,7 @@ import { Drawer } from "@base-ui/react/drawer";
 import { Check, X } from "lucide-react";
 import { useId, useState } from "react";
 import { getPrefs, savePicks, type Goal } from "@/lib/prefs";
+import { openProfile, useProfile } from "@/lib/profile";
 import type { CategoryId } from "@/lib/types";
 import { GoalPicker, TypeGrid } from "./SettingsPanel";
 
@@ -47,6 +48,7 @@ function SetupBody({ onClose }: { onClose: () => void }) {
   const [hidden, setHidden] = useState<Set<CategoryId>>(() => new Set(getPrefs().hidden));
   const [goal, setGoal] = useState<Goal>(() => getPrefs().goal);
   const [done, setDone] = useState(false);
+  const profile = useProfile();
   const typesId = useId();
   const goalId = useId();
 
@@ -69,12 +71,29 @@ function SetupBody({ onClose }: { onClose: () => void }) {
           Your feed shows your picks from now on. They are saved on this phone, and you can change
           them any time under Saved, then Settings.
         </Drawer.Description>
-        {/* Accounts (paused): the invitation to keep these picks safe with a free
-            profile belongs here, right after they are made. See components/Profile.tsx
-            on the feature/profile branch. */}
-        <button type="button" className="btn btn-primary setup-save" onClick={onClose}>
-          Done
-        </button>
+        {/* Right after the picks are made is the natural moment to offer to keep
+            them safe (only when profiles are on; see lib/profile.ts). */}
+        {profile.on && !profile.profile ? (
+          <>
+            <button
+              type="button"
+              className="btn btn-gold setup-save"
+              onClick={() => {
+                onClose();
+                openProfile("picks");
+              }}
+            >
+              Keep these safe
+            </button>
+            <button type="button" className="btn btn-quiet setup-save setup-second" onClick={onClose}>
+              Done
+            </button>
+          </>
+        ) : (
+          <button type="button" className="btn btn-primary setup-save" onClick={onClose}>
+            Done
+          </button>
+        )}
       </div>
     );
   }
