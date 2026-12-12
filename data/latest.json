@@ -8,6 +8,15 @@
       "category": "energy",
       "headline": "Electric cars outsell gas cars in China over 12 months",
       "summary": "For the first time, fully electric cars outsold gas cars, diesels, and conventional hybrids combined over a full 12 months in China. In November alone, more than half of new cars sold in the world's biggest auto market were fully electric.",
+      "keywords": [
+        "electric cars",
+        "china",
+        "ev sales",
+        "gas cars",
+        "car sales",
+        "auto market",
+        "hybrid cars"
+      ],
       "stage": "milestone",
       "location": {
         "label": "China",
@@ -36,6 +45,15 @@
       "category": "science",
       "headline": "NASA's Roman telescope captures wreckage of galactic collision",
       "summary": "NASA's Roman Space Telescope imaged the remains of an ongoing galactic merger, showing streams of displaced stars, a torn-apart dwarf galaxy, and an active supermassive black hole. The image took just nine hours and lets astronomers reconstruct billions of years of cosmic history.",
+      "keywords": [
+        "nasa",
+        "roman space telescope",
+        "galactic merger",
+        "galaxy collision",
+        "black hole",
+        "astronomy",
+        "space"
+      ],
       "stage": "milestone",
       "location": {
         "label": null,
@@ -64,6 +82,15 @@
       "headline": "Weight-loss drug Mounjaro linked to lower infection death risk",
       "summary": "A large study linked tirzepatide, sold as Mounjaro, to lower risks of heart complications and serious infections. Patients on it had a 36% lower risk of infection-related hospital stays and a 60% lower risk of dying from infections than those on a diabetes treatment.",
       "whyItMatters": "Points to benefits beyond weight loss, from a large patient study",
+      "keywords": [
+        "mounjaro",
+        "tirzepatide",
+        "weight loss drug",
+        "infection risk",
+        "diabetes drug",
+        "heart health",
+        "health"
+      ],
       "stage": "happening-now",
       "keyNumber": {
         "value": "60%",
@@ -95,6 +122,15 @@
       "category": "science",
       "headline": "NASA's Roman telescope snaps billion-pixel image of 2 million stars",
       "summary": "Roman captured a billion-pixel panorama of the Carina Nebula Complex, showing more than 2 million stars in fine detail. The image took nine hours, and the telescope could help scientists better understand how stars live and die.",
+      "keywords": [
+        "nasa",
+        "roman space telescope",
+        "carina nebula",
+        "stars",
+        "telescope image",
+        "astronomy",
+        "space"
+      ],
       "stage": "milestone",
       "keyNumber": {
         "value": "2 million",
@@ -126,6 +162,15 @@
       "category": "energy",
       "headline": "Windrose electric semi logs 332,749 km in 272 days",
       "summary": "The Windrose E700 electric semi drove 332,749 kilometers in 272 days of operation over the past twelve months. That works out to 206,760 miles, or more than eight trips around the Earth, and the truck is still running.",
+      "more": "Each trip in that count covered 1,223 km (760 miles).",
+      "keywords": [
+        "windrose",
+        "electric semi",
+        "electric truck",
+        "e700",
+        "long distance trucking",
+        "electric trucks"
+      ],
       "stage": "milestone",
       "keyNumber": {
         "value": "206,760 miles",
@@ -158,6 +203,14 @@
       "headline": "Physicists find strongest evidence yet for rare Higgs boson decay",
       "summary": "Physicists have found their strongest evidence yet for a Higgs boson decay that happens about one time in 5,000. The findings support the Standard Model of particle physics and bring scientists closer to confirming a long-sought prediction.",
       "whyItMatters": "Connects to how fundamental particles get their mass",
+      "keywords": [
+        "higgs boson",
+        "particle physics",
+        "standard model",
+        "rare decay",
+        "physics",
+        "particle mass"
+      ],
       "stage": "early-research",
       "location": {
         "label": null,
@@ -185,6 +238,15 @@
       "category": "animals",
       "headline": "About 600 young lake sturgeon enter Michigan's Hubbard Lake",
       "summary": "On a September morning, about 600 young lake sturgeon were set to enter Hubbard Lake in northern Michigan. The fish were entering a world no sturgeon had occupied before.",
+      "keywords": [
+        "lake sturgeon",
+        "michigan",
+        "hubbard lake",
+        "sturgeon",
+        "fish recovery",
+        "northern michigan",
+        "fish"
+      ],
       "stage": "happening-now",
       "keyNumber": {
         "value": "600",
@@ -218,6 +280,14 @@
       "headline": "Europa Clipper takes calibration images of Earth on flyby",
       "summary": "NASA's Europa Clipper spacecraft used its recent flyby of Earth to test and calibrate its instruments. Earth's well-understood properties make the planet an ideal target for checking spacecraft instruments.",
       "whyItMatters": "Many spacecraft have used Earth for this same purpose.",
+      "keywords": [
+        "europa clipper",
+        "nasa",
+        "earth flyby",
+        "spacecraft instruments",
+        "calibration images",
+        "space"
+      ],
       "stage": "happening-now",
       "location": {
         "label": null,
@@ -245,7 +315,18 @@
       "category": "planet",
       "headline": "Heavy metal nonprofit's new single will fund California forest protection",
       "summary": "The nonprofit Savage Lands released the single Blind Architects on December 2, with funds supporting Pacific Forest Trust's effort to permanently protect Adanac Ranch. The nearly 13,500-acre property in Mendocino County, California, includes forests, rivers, and meadows.",
+      "more": "Pacific Forest Trust has set up a working forest conservation easement with the owners of Adanac Ranch. The nonprofit was co-founded by Megadeth drummer Dirk Verbeuren and activist guitarist Sylvain Demercastel, and it gives 100% of its royalties to reforestation and wildlife projects. Earlier projects backed by the group were in Costa Rica, France and Burundi, and this single marks its first partnership in the US. The song was written with Sébastien Gobert, Etienne Treton and audio engineer Adair Daufembach, and it features Fernanda Lira of Crypta.",
       "whyItMatters": "The project donates 100% of its royalties to reforestation and wildlife conservation",
+      "keywords": [
+        "heavy metal",
+        "savage lands",
+        "adanac ranch",
+        "mendocino county",
+        "pacific forest trust",
+        "music charity",
+        "megadeth drummer",
+        "forest conservation"
+      ],
       "stage": "milestone",
       "keyNumber": {
         "value": "13,500 acres",
@@ -278,6 +359,16 @@
       "category": "science",
       "headline": "Swiss lake mud helps reveal how ancient microbes breathed",
       "summary": "Swiss lake mud is helping researchers read signs of microbial life from 2.7 billion years ago. Some microbes in oxygen-poor water use dissolved sulfate to breathe, leaving pyrite grains that can survive in rock for billions of years.",
+      "more": "Microbes that use sulfate to respire release reduced sulfur, which reacts with iron to form tiny pyrite grains.",
+      "keywords": [
+        "lake mud",
+        "ancient microbes",
+        "microbial life",
+        "pyrite",
+        "sulfate",
+        "switzerland",
+        "early earth oxygen"
+      ],
       "stage": "early-research",
       "keyNumber": {
         "value": "2.7 billion",
@@ -310,6 +401,15 @@
       "category": "wellbeing",
       "headline": "Fewer Illinois kids end up in ERs for mental health crises",
       "summary": "Acute mental health hospital visits among Illinois youth fell 13% between 2016 and 2024, according to a new Northwestern University study. The study was published in the Western Journal of Emergency Medicine.",
+      "keywords": [
+        "illinois kids",
+        "youth mental health",
+        "emergency room visits",
+        "mental health crises",
+        "northwestern university",
+        "teen mental health",
+        "emergency medicine"
+      ],
       "stage": "happening-now",
       "keyNumber": {
         "value": "13%",
@@ -343,6 +443,15 @@
       "headline": "ESA's Hera images show two asteroids lined up as one",
       "summary": "The European Space Agency's Hera mission captured images in which the small Dimorphos looks like a mound on the surface of the larger Didymos asteroid. The pair are actually about a kilometer (0.6 miles) apart in space.",
       "whyItMatters": "Dimorphos spans 151 meters, while its partner Didymos spans 730 meters.",
+      "keywords": [
+        "hera mission",
+        "dimorphos",
+        "didymos",
+        "asteroid images",
+        "european space agency",
+        "asteroids",
+        "space"
+      ],
       "stage": "happening-now",
       "keyNumber": {
         "value": "1 kilometer",
@@ -374,6 +483,15 @@
       "category": "learning",
       "headline": "Divers find submerged parts of a Bronze Age town in Israel",
       "summary": "Divers and archaeologists are studying an ancient Bronze Age settlement that has been hidden beneath the Mediterranean off Israel for thousands of years. Shifting seabed sand has helped give a clearer picture of what was once a thriving maritime trading town.",
+      "keywords": [
+        "bronze age",
+        "israel",
+        "submerged settlement",
+        "underwater archaeology",
+        "mediterranean",
+        "ancient town",
+        "seabed sand"
+      ],
       "stage": "early-research",
       "location": {
         "label": "Israel",
@@ -402,6 +520,15 @@
       "category": "science",
       "headline": "Twin cyclones spin in opposite directions near the Equator",
       "summary": "Two tropical storms, Bertrand and Kaani, swirled in opposite directions close to Earth's midline in the Indian Ocean. Scientists have never seen a cyclone cross the Equator, which makes this a rare sight.",
+      "keywords": [
+        "cyclones",
+        "twin cyclones",
+        "indian ocean",
+        "equator",
+        "tropical storms",
+        "bertrand",
+        "kaani"
+      ],
       "stage": "milestone",
       "location": {
         "label": "Indian Ocean",
@@ -429,7 +556,17 @@
       "category": "science",
       "headline": "Physicists send a message through a brick wall using gravity",
       "summary": "Physicists at the University of Queensland used gravity to send a one-word message through a brick wall. A gravity sensor on the other side decoded the word \"gravity\" after an old elevator's counterweight moved up and down.",
+      "more": "The 4,000-pound (1,800 kilogram) counterweight was moved up and down to spell out the word, while the sensor sat behind the wall. Wireless technologies such as cellphones and Wi-Fi rely on electromagnetic signals, which some barriers weaken or block completely. Ordinary material in a gravitational signal's path cannot screen it out, making gravity an unblockable means of communication. Matthew Davis, a theoretical physicist at UQ, began the idea as a side project from his work on ultracold quantum gases.",
       "whyItMatters": "Gravity cannot be blocked by ordinary materials, unlike radio waves and light.",
+      "keywords": [
+        "gravity communication",
+        "brick wall",
+        "university of queensland",
+        "gravity sensor",
+        "physics",
+        "quantum gases",
+        "elevator counterweight"
+      ],
       "stage": "milestone",
       "keyNumber": {
         "value": "4,000 pounds",
@@ -461,7 +598,16 @@
       "category": "health",
       "headline": "Freezing breast tumors succeeds in phase III trial",
       "summary": "A less invasive outpatient procedure freezes breast cancer tumors, depriving cells of oxygen and destroying them. A new phase III trial of the procedure reports a 100% success rate.",
+      "more": "Surgery has long been the standard treatment for early-stage breast cancer, but it can carry risks and require anesthesia and recovery.",
       "whyItMatters": "A less invasive outpatient alternative to surgery for early-stage breast cancer.",
+      "keywords": [
+        "breast cancer",
+        "freezing tumors",
+        "breast cancer surgery",
+        "cancer treatment",
+        "outpatient procedure",
+        "phase iii trial"
+      ],
       "stage": "clinical-trial",
       "keyNumber": {
         "value": "100%",
@@ -494,6 +640,15 @@
       "headline": "A 7,000-year-old stone wall lies under the Atlantic off Brittany",
       "summary": "An underwater find off Brittany, France, reveals a massive stone wall about 7,000 years old. It shows how ancient people faced a rising sea.",
       "whyItMatters": "Reported to rewrite how experts understand European prehistory.",
+      "keywords": [
+        "brittany",
+        "france",
+        "stone wall",
+        "atlantic ocean",
+        "rising sea",
+        "prehistoric",
+        "underwater archaeology"
+      ],
       "stage": "early-research",
       "keyNumber": {
         "value": "7,000 years",
@@ -526,7 +681,17 @@
       "category": "health",
       "headline": "Chemo-free treatment beats standard chemo for mantle cell lymphoma",
       "summary": "Mantle cell lymphoma patients on a chemotherapy-free zanubrutinib and rituximab combination stayed alive without progression more often than those on standard chemotherapy. The phase 3 trial met its main goal, and the results were published in the New England Journal of Medicine.",
+      "more": "Patients were compared against those given standard bendamustine-based chemotherapy.",
       "whyItMatters": "Tested as a first-line option against standard chemotherapy.",
+      "keywords": [
+        "mantle cell lymphoma",
+        "zanubrutinib",
+        "rituximab",
+        "lymphoma treatment",
+        "chemo free",
+        "blood cancer",
+        "bendamustine"
+      ],
       "stage": "clinical-trial",
       "location": {
         "label": null,
@@ -555,6 +720,15 @@
       "headline": "China's C919 jet passes 10 million passenger trips",
       "summary": "China's domestically built C919 narrow-body jet has safely surpassed 10 million cumulative passenger trips, flying across more than 70 routes linking 27 cities. On the opening day of Airshow China, COMAC announced agreements for 210 C919 aircraft.",
       "whyItMatters": "Beijing is working to build a domestic rival to Airbus and Boeing.",
+      "keywords": [
+        "c919 jet",
+        "china passenger jet",
+        "comac",
+        "airshow china",
+        "narrow body jet",
+        "china aviation",
+        "domestic airliner"
+      ],
       "stage": "milestone",
       "keyNumber": {
         "value": "10 million",
@@ -587,6 +761,15 @@
       "category": "health",
       "headline": "Drug pair keeps lymphoma under control longer than standard chemo",
       "summary": "Loncastuximab tesirine-lpyl plus rituximab outperformed standard chemoimmunotherapy for diffuse large B-cell lymphoma that did not respond to first treatment or relapsed after it. The phase 3 LOTIS-5 trial results will be presented at the 68th ASH Annual Meeting.",
+      "keywords": [
+        "lymphoma",
+        "loncastuximab tesirine",
+        "rituximab",
+        "lotis 5 trial",
+        "dlbcl",
+        "blood cancer",
+        "hematology meeting"
+      ],
       "stage": "clinical-trial",
       "location": {
         "label": null,
@@ -614,7 +797,17 @@
       "category": "energy",
       "headline": "Greek parliament approves rules for sharing renewable electricity locally",
       "summary": "Greece's parliament passed a law allowing households, councils, and businesses to generate and share renewable electricity. The law caps shared capacity per scheme at 6 MW and urges councils to dedicate at least 10% of shared energy to low-income households.",
+      "more": "Participants can sign a private agreement and run the shared energy themselves, or hire a private company to manage it. Disputes go to the energy regulator, which has two months to resolve them, so members do not need to go to court. Surplus electricity can be exported to the grid and is deducted from members' energy consumption. The Ministry of Environment and Energy must still set how much capacity individual households and businesses can install.",
       "whyItMatters": "Members can also export surplus electricity to the grid",
+      "keywords": [
+        "greece",
+        "renewable electricity",
+        "electricity sharing",
+        "greek parliament",
+        "local councils",
+        "energy poverty",
+        "eu directive"
+      ],
       "stage": "approved",
       "keyNumber": {
         "value": "6 MW",
@@ -647,6 +840,14 @@
       "category": "health",
       "headline": "Surgery patients can now sip water right up until their operation",
       "summary": "The NHS has scrapped its old rule of stopping all fluids two hours before surgery, under new guidelines. Most patients can now sip water right up to going under the knife.",
+      "keywords": [
+        "surgery fasting",
+        "nhs",
+        "surgery guidelines",
+        "pre operation water",
+        "anaesthesia fasting",
+        "hospital patients"
+      ],
       "stage": "happening-now",
       "location": {
         "label": "United Kingdom",
@@ -675,7 +876,17 @@
       "category": "learning",
       "headline": "Neanderthals used red ocher to process animal hides in Germany",
       "summary": "Researchers found red ocher residue on three horse rib tools uncovered at the Salzgitter-Lebenstedt site in the 1950s. The findings link the mineral to hide processing some 51,000 years ago.",
+      "more": "Among flint artifacts, the tools were identified alongside butchered bones of more than 80 reindeer and eight horses. Microscopy showed rounded working edges, polished surfaces and striations, and electron microscopy detected reddish mineral residues on one tool. Horse ribs were likely picked because they are longer and stronger than reindeer ribs. Pelts were indispensable for hunter-gatherers on these cold northern plains, Gaudzinski-Windheuser said.",
       "whyItMatters": "Researchers say pelts were indispensable for hunter-gatherers on cold northern plains.",
+      "keywords": [
+        "neanderthals",
+        "red ocher",
+        "animal hides",
+        "germany",
+        "salzgitter",
+        "archaeology",
+        "prehistoric tools"
+      ],
       "stage": "early-research",
       "keyNumber": {
         "value": "51,000",
@@ -708,6 +919,14 @@
       "category": "health",
       "headline": "FDA approves first treatment for rare, life-threatening enzyme disorder",
       "summary": "The FDA approved Kindosys, a sodium dichloroacetate drug, to treat primary pyruvate dehydrogenase complex deficiency. It is the first approved therapy for this rare, life-threatening disease.",
+      "keywords": [
+        "fda approval",
+        "kindosys",
+        "sodium dichloroacetate",
+        "pyruvate dehydrogenase",
+        "rare disease",
+        "enzyme disorder"
+      ],
       "stage": "approved",
       "location": {
         "label": null,
@@ -735,7 +954,17 @@
       "category": "progress",
       "headline": "No Indiana families remain waiting for childcare vouchers",
       "summary": "The state's childcare voucher waitlist fell from 41,000 children seven months ago to zero, after new state funding and removal of ineligible children. About 49,000 children now participate, and the state is ready to process new enrollments.",
+      "more": "Braun asked the State Budget Committee in April to move $200 million into the Child Care and Development Fund, a federal voucher program run by the state. The waitlist shrank to 9,000 children by the end of October, and the money left covers about 10,000 more children. Since May, 20,794 Hoosier children have been approved for a voucher, and enrollment peaked at 69,000 in December 2024. Qualifying requires earnings at or below 135% of the federal poverty level, about $44,000 a year for a family of four.",
       "whyItMatters": "Eligibility cutoff is 135% of federal poverty level, about $44,000 for a family of four.",
+      "keywords": [
+        "indiana childcare",
+        "childcare vouchers",
+        "childcare waitlist",
+        "child care subsidy",
+        "preschool vouchers",
+        "mike braun",
+        "state budget"
+      ],
       "stage": "milestone",
       "keyNumber": {
         "value": "41,000",
@@ -768,7 +997,17 @@
       "category": "health",
       "headline": "Rapid DNA test finds epilepsy cause in nearly half of babies",
       "summary": "Researchers in the Gene-STEPS study used rapid genome sequencing on blood samples from 622 babies under age 1. The test identified the genetic cause in nearly half of babies with unexplained epilepsy within three weeks or less.",
+      "more": "The test scans all of a baby's DNA at once, where finding the cause often takes several genetic tests and months or years of waiting. Hospitals in Australia, Canada, the UK and the US collected blood samples from 622 babies under age 1 for the study. Amy McTague, a pediatric neurologist at University College London, said a diagnosis helps doctors choose the right anti-seizure medications. Findings were presented on Dec. 4 at the American Epilepsy Society's annual meeting in Denver and have not yet been published in a peer-reviewed journal.",
       "whyItMatters": "Once a cause is found, doctors can choose which seizure medicines fit.",
+      "keywords": [
+        "epilepsy babies",
+        "rapid dna test",
+        "genome sequencing",
+        "infant seizures",
+        "gene steps study",
+        "genetic testing",
+        "neurology"
+      ],
       "stage": "clinical-trial",
       "keyNumber": {
         "value": "622",
@@ -800,6 +1039,15 @@
       "category": "science",
       "headline": "Scientists build a tree-shaped molecule smaller than a hair's width",
       "summary": "Scientists have built a fir tree-shaped molecule from 39 carbon atoms and 17 hydrogen atoms. It is 1/50,000th the width of a human hair and can only be seen with specialist microscopes.",
+      "keywords": [
+        "tiny christmas tree",
+        "fir tree molecule",
+        "molecule",
+        "carbon atoms",
+        "chemistry",
+        "microscope",
+        "smallest molecule"
+      ],
       "stage": "early-research",
       "keyNumber": {
         "value": "1/50,000th",
@@ -831,7 +1079,17 @@
       "category": "energy",
       "headline": "Spain closes funding round backing 722 renewable energy projects",
       "summary": "Spain's ecological transition ministry has closed both rounds of its RENOINN program, granting €581.2 million. The projects add more than 1,500 MW of renewable capacity and 2,600 MWh of storage, with nearly €1.5 billion invested.",
+      "more": "Demand was strong, with 882 applications in the second round compared with 308 in the first, prompting a budget increase from €202.5 million to €433.5 million. Agrivoltaics took more than half of the funding, with 62 projects receiving €77.1 million in the first round and 118 receiving €234 million in the second. The program is funded by EU NextGenerationEU recovery money through Spain's Recovery, Transformation and Resilience Plan. Five areas qualified, including floating photovoltaics, renewable heat pumps and collective self-consumption for vulnerable consumers.",
       "whyItMatters": "Agrivoltaic projects, covering crops and orchards, received over half the funding",
+      "keywords": [
+        "spain renewable energy",
+        "renoinn program",
+        "agrivoltaics",
+        "solar farms",
+        "energy storage",
+        "heat pumps",
+        "spain grants"
+      ],
       "stage": "happening-now",
       "keyNumber": {
         "value": "€581.2 million",
@@ -864,7 +1122,17 @@
       "category": "poverty",
       "headline": "Portland chefs turn rescued food into restaurant-quality meals",
       "summary": "Chefs, volunteers, and nonprofits in Portland turn gleaned kale and backyard apples into meals for tens of thousands facing hunger. Groups including Urban Gleaners and Lift UP are involved, as SNAP cuts removed benefits from over 94,000 Oregonians in the past year.",
+      "more": "Chef Bradley Cohen says there is enough food, but it is in the wrong places. Cohen improvises a gochujang dish from whatever he finds in the walk-in cooler. The Portland Fruit Tree Project is one of the groups that has given gleaning organized infrastructure.",
       "whyItMatters": "The problem is not scarcity but food in the wrong places, says chef Bradley Cohen",
+      "keywords": [
+        "portland chefs",
+        "food rescue",
+        "gleaning",
+        "food waste",
+        "snap cuts",
+        "urban gleaners",
+        "lift up"
+      ],
       "stage": "happening-now",
       "keyNumber": {
         "value": "94,000",
@@ -897,6 +1165,15 @@
       "category": "animals",
       "headline": "Scientists map 62,566 cells in the immortal jellyfish",
       "summary": "Researchers mapped the cells of the immortal jellyfish to learn how it turns back its age. The jellyfish can also rebuild itself into a brand-new body, according to the report.",
+      "keywords": [
+        "immortal jellyfish",
+        "jellyfish cells",
+        "cell mapping",
+        "aging biology",
+        "regeneration",
+        "jellyfish aging",
+        "marine biology"
+      ],
       "stage": "early-research",
       "keyNumber": {
         "value": "62,566",

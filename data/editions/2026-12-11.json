@@ -8,6 +8,15 @@
       "category": "science",
       "headline": "Chinese fusion reactor sustains plasma for over three hours",
       "summary": "Energy Singularity says its fusion reactor achieved a record-breaking plasma reaction lasting over three hours. The company says the result is a record for duration.",
+      "keywords": [
+        "fusion reactor",
+        "china",
+        "plasma",
+        "energy singularity",
+        "fusion energy",
+        "clean energy",
+        "plasma record"
+      ],
       "stage": "milestone",
       "location": {
         "label": "China",
@@ -36,6 +45,15 @@
       "category": "health",
       "headline": "Intermittent fasting reverses diabetes in mice, even on high-fat diet",
       "summary": "Intermittent fasting completely reversed diabetes in mice, even while they kept eating a high-fat diet. Researchers at the University of Michigan found that longer breaks between meals let stressed pancreatic cells recover, with no extra calorie cut or weight loss.",
+      "keywords": [
+        "intermittent fasting",
+        "diabetes",
+        "mice",
+        "high fat diet",
+        "university of michigan",
+        "pancreatic cells",
+        "insulin"
+      ],
       "stage": "early-research",
       "location": {
         "label": null,
@@ -63,6 +81,15 @@
       "category": "science",
       "headline": "Researchers report possible dark matter particle at LUX-ZEPLIN detector",
       "summary": "Dark matter is one of the universe's most puzzling mysteries. In 2026, researchers at the LUX-ZEPLIN detector possibly found a particle of it, and the finding is not yet confirmed.",
+      "keywords": [
+        "dark matter",
+        "lux zeplin detector",
+        "particle detector",
+        "universe",
+        "physics",
+        "astrophysics",
+        "dark matter particle"
+      ],
       "stage": "early-research",
       "location": {
         "label": null,
@@ -90,6 +117,15 @@
       "category": "planet",
       "headline": "South Korea's greenhouse gas emissions fall nearly 19% in eight years",
       "summary": "Greenhouse gas emissions in South Korea fell by nearly 19 percent over eight years. The item appears in a daily roundup that also covers life expectancy gains in India and the UK.",
+      "keywords": [
+        "south korea",
+        "greenhouse gas emissions",
+        "emissions cut",
+        "climate",
+        "daily roundup",
+        "life expectancy",
+        "jaguar reserve brazil"
+      ],
       "stage": "happening-now",
       "location": {
         "label": "South Korea",
@@ -118,6 +154,16 @@
       "category": "science",
       "headline": "Head-stander beetle collects water from fog in Namib desert",
       "summary": "The toktokkie, also called the head-stander beetle, climbs sand dunes on foggy nights and stands on its forelegs. Tiny droplets collect on its back as they grow, and only two species in the region show this fog-basking behavior.",
+      "more": "The insect is found in the coastal Namib desert of south-western Africa. Each night it gets its water by immersing itself in the fog.",
+      "keywords": [
+        "toktokkie",
+        "head stander beetle",
+        "namib desert",
+        "south africa",
+        "fog basking",
+        "desert beetle",
+        "water harvesting"
+      ],
       "stage": "early-research",
       "location": {
         "label": "Coastal Namib desert",
@@ -146,6 +192,15 @@
       "headline": "Modified immune cells clear nearly 90% of plaques in Alzheimer's mice",
       "summary": "Researchers dialed down the aggression of CAR-T cells, letting them cross into the brain. A single intravenous dose of engineered 4X3 CAR-T cells persisted for months and cleared nearly 90 percent of amyloid plaques in Alzheimer's mice.",
       "whyItMatters": "The blood-brain barrier keeps out most cell therapies, which this study overcame.",
+      "keywords": [
+        "alzheimers",
+        "car t cells",
+        "amyloid plaques",
+        "blood brain barrier",
+        "cell therapy",
+        "alzheimers mice",
+        "immunotherapy"
+      ],
       "stage": "early-research",
       "location": {
         "label": null,
@@ -173,6 +228,15 @@
       "category": "energy",
       "headline": "State requires data centres to supply renewables and pay for grid upgrades",
       "summary": "A state has taken the lead on strict new rules for data centres. The rules require them to supply their own renewables and storage and pay for grid upgrades.",
+      "keywords": [
+        "data centres",
+        "renewable energy",
+        "grid upgrades",
+        "energy storage",
+        "power grid",
+        "electricity demand",
+        "data centre rules"
+      ],
       "stage": "approved",
       "location": {
         "label": null,
@@ -200,6 +264,15 @@
       "category": "science",
       "headline": "Magnetic storms on dying star Mira reveal how building blocks spread",
       "summary": "Powerful magnetic storms and a huge eruption on the red giant Mira revealed a previously overlooked way that building blocks of stars, planets, and life spread across the galaxy. The finding challenges decades of astronomical thinking about our cosmic origins.",
+      "keywords": [
+        "mira star",
+        "red giant",
+        "magnetic storms",
+        "star eruption",
+        "cosmic origins",
+        "galaxy building blocks",
+        "astronomy"
+      ],
       "stage": "early-research",
       "location": {
         "label": null,
@@ -228,6 +301,15 @@
       "headline": "Buried loaves reveal Indigenous breadmaking in Amazon rainforest",
       "summary": "Loaves once mistaken for fungi have been found buried in the Amazon rainforest. A new study by an international team shows Indigenous peoples of the Americas have a long tradition of bread production.",
       "whyItMatters": "Adds the Americas to a story usually tied to Levant and European grains.",
+      "keywords": [
+        "amazon bread",
+        "indigenous breadmaking",
+        "buried loaves",
+        "ancient bread",
+        "amazon rainforest",
+        "indigenous peoples",
+        "archaeology"
+      ],
       "stage": "early-research",
       "location": {
         "label": "Amazon rainforest",
@@ -255,6 +337,15 @@
       "category": "planet",
       "headline": "Brazil creates new jaguar refuge linking protected areas with Bolivia",
       "summary": "Brazil created a new jaguar refuge in the Pantanal wetlands on Thursday. The zone, larger than Belgium, links protected areas across Brazil and Bolivia, according to a conservation group.",
+      "keywords": [
+        "jaguar refuge",
+        "pantanal wetlands",
+        "jaguar reserve",
+        "brazil bolivia",
+        "wildlife corridor",
+        "protected areas",
+        "jaguars"
+      ],
       "stage": "milestone",
       "location": {
         "label": "Pantanal, Brazil",
@@ -283,6 +374,16 @@
       "category": "health",
       "headline": "Eli Lilly's retatrutide beats Zepbound in late-stage obesity trial",
       "summary": "Eli Lilly said its weight-loss drug retatrutide met its main goals in a Phase 3 study at 80 weeks. Participants without type 2 diabetes lost an average of 28.9% of body weight, versus 23.5% on Zepbound.",
+      "more": "Adults with type 2 diabetes lost an average of 22.8% of body weight on retatrutide, compared with 17.3% on Zepbound. Eli Lilly, based in Indianapolis, said on Monday that the Phase 3 trial met its primary and all key secondary goals.",
+      "keywords": [
+        "retatrutide",
+        "eli lilly",
+        "zepbound",
+        "weight loss drug",
+        "obesity trial",
+        "type 2 diabetes",
+        "phase 3 trial"
+      ],
       "stage": "clinical-trial",
       "location": {
         "label": null,
@@ -311,6 +412,15 @@
       "headline": "US wind output rose 9.4% over the first nine months of 2026",
       "summary": "Wind farms in the US generated 9.4% more electricity in the first nine months of 2026 than a year earlier. The Energy Information Administration expects nearly 10 gigawatts of new wind capacity in 2027, reaching 179 gigawatts by year-end.",
       "whyItMatters": "That is about 20 GW more than the US had at the end of 2025.",
+      "keywords": [
+        "wind power",
+        "wind capacity",
+        "renewable energy",
+        "wind farms",
+        "us electricity",
+        "gigawatts",
+        "eia forecast"
+      ],
       "stage": "happening-now",
       "location": {
         "label": "United States",
@@ -339,6 +449,15 @@
       "category": "learning",
       "headline": "Excavation uncovers tunnels beneath Hagia Sophia in Turkey",
       "summary": "Workers have so far removed debris from six chambers and nine tunnels at the Byzantine landmark. Rumors of tunnels beneath the building had circulated for centuries before this excavation.",
+      "keywords": [
+        "hagia sophia",
+        "turkey",
+        "byzantine",
+        "underground tunnels",
+        "archaeology",
+        "excavation",
+        "istanbul landmark"
+      ],
       "stage": "happening-now",
       "location": {
         "label": "Turkey",
@@ -362,7 +481,17 @@
       "category": "community",
       "headline": "Boston's Straight to Gate pilot carries passengers to Logan by bus",
       "summary": "Boston Logan International Airport's pilot program, Straight to Gate, has passengers check in at a remote terminal in Framingham and ride a secure bus to Logan. Almost 30,000 passengers have used it since June 1, averaging about 160 a day.",
+      "more": "The Framingham terminal sits about 20 miles west of Logan's busy terminals. JetBlue and Delta passengers can drop off luggage and clear TSA screening there, while bags go into Logan's baggage system.",
       "whyItMatters": "Passengers get an incentive to park miles away instead of driving to Logan.",
+      "keywords": [
+        "boston logan airport",
+        "straight to gate",
+        "airport bus",
+        "framingham",
+        "airport traffic",
+        "massport",
+        "airport check in"
+      ],
       "stage": "happening-now",
       "location": {
         "label": "Boston, Massachusetts",
@@ -391,7 +520,17 @@
       "category": "science",
       "headline": "Waymo's self-driving cars had fewer claims than humans in five US metros",
       "summary": "Swiss Re analyzed 220.7 million fully autonomous miles driven by Waymo in Atlanta, Austin, Los Angeles, Phoenix, and the San Francisco Bay Area. Compared with human drivers in the same zip codes, property damage claims were 93.7% lower and bodily injury claims 95.2% lower.",
+      "more": "Swiss Re's third study of the Waymo Driver is more than eight times the size of its last one. Reductions stay above 90% against 2020-or-newer cars with driver assistance systems and the lowest-risk human drivers, aged 35 to 65. Waymo's safety advantage sharpened as its operations expanded.",
       "whyItMatters": "The reduction stays above 90% even against newer cars with driver assistance systems.",
+      "keywords": [
+        "waymo",
+        "self-driving cars",
+        "autonomous vehicles",
+        "car insurance claims",
+        "swiss re",
+        "robotaxi",
+        "driverless cars"
+      ],
       "stage": "happening-now",
       "location": {
         "label": "United States",
@@ -420,7 +559,18 @@
       "category": "planet",
       "headline": "Andes forest restoration brings back bears, birds and water",
       "summary": "Global Forest Generation and a Peruvian nonprofit are restoring Polylepis forests in the Andes, involving tens of thousands of community members. Acción Andina planted 1,528,969 native trees across 11 projects in Peru and Ecuador between 2024 and 2025.",
+      "more": "Only about 500,000 hectares of Polylepis forest remain, just 2 to 5 percent of their historical range. These forests capture cloud mist and meltwater from glaciers, releasing it slowly to recharge watersheds. The Black-breasted Puffleg, a hummingbird found only in northwest Ecuador, has fewer than 300 individuals. Priceless Planet Coalition, backed by Mastercard, supports the planting.",
       "whyItMatters": "Only about 500,000 hectares of these forests remain, 2 to 5 percent of their range.",
+      "keywords": [
+        "andes forest restoration",
+        "polylepis trees",
+        "andean bears",
+        "andes mountains",
+        "peru",
+        "ecuador",
+        "reforestation",
+        "water security"
+      ],
       "stage": "happening-now",
       "location": {
         "label": null,
@@ -448,6 +598,15 @@
       "category": "health",
       "headline": "Edaravone pill helps stroke patients recover in major trial",
       "summary": "A major trial found the oral drug edaravone significantly improved stroke recovery by protecting the brain from oxidative damage. Nearly two-thirds of treated patients had little or no disability after 90 days, versus under half of those given a placebo.",
+      "keywords": [
+        "edaravone",
+        "stroke recovery",
+        "stroke pill",
+        "oral drug",
+        "brain damage",
+        "stroke treatment",
+        "oxidative damage"
+      ],
       "stage": "clinical-trial",
       "location": {
         "label": null,
@@ -475,6 +634,14 @@
       "category": "energy",
       "headline": "Worksport begins making a heat pump that heats without pausing to defrost",
       "summary": "Worksport is putting a cold-climate heat pump into production that keeps homes warm without pausing to defrost. It can heat homes down to -31F (-35C), and its subsidiary Terravis Energy will use the first units in a commercial pilot.",
+      "keywords": [
+        "worksport",
+        "heat pump",
+        "cold climate heating",
+        "aetherlux",
+        "terravis energy",
+        "home heating"
+      ],
       "stage": "happening-now",
       "location": {
         "label": null,
@@ -502,7 +669,17 @@
       "category": "learning",
       "headline": "Durham schools give every kindergartner 10 free new books",
       "summary": "Durham Public Schools in North Carolina partnered with Book Harvest to give 10 new books to all 2,300 kindergartners this fall. Each book has a QR code linking parents to reading tips, and children pick their own from a large library.",
+      "more": "Anthony S. Lewis, superintendent of the 29,000-student district, says kindergarten teachers can tell which children have been exposed to books at home. Book Harvest also works with eight hospitals that give starter libraries of 10 board books to families with newborns. A Scholastic survey found the share of preschoolers read to at least three times a week fell from 85 percent in 2019 to under 75 percent in 2024.",
       "whyItMatters": "Part of a growing national effort by Book Harvest to reach families.",
+      "keywords": [
+        "book giveaway",
+        "kindergarten books",
+        "durham schools",
+        "north carolina",
+        "book harvest",
+        "early literacy",
+        "reading to children"
+      ],
       "stage": "happening-now",
       "location": {
         "label": "Durham, North Carolina",
@@ -531,7 +708,17 @@
       "category": "animals",
       "headline": "Mexico's lawmakers approve first national law protecting animals",
       "summary": "Mexico's Chamber of Deputies voted 470 to zero, with two abstentions, to pass the country's first national animal welfare law. The law defines animals as sentient beings, including animals raised for food, and takes effect 60 days after it is signed and published.",
+      "more": "Senators had already approved the same text 115 to one on September 29. The 125-article law assesses animal welfare across five areas: nutrition, environment, health, behavior and mental state. Published summaries do not include a ban on cages for laying hens, an explicit stunning requirement or transition periods for existing farms.",
       "whyItMatters": "Unlike many Latin American laws focused on dogs and cats, it covers farm animals.",
+      "keywords": [
+        "animal welfare",
+        "mexico",
+        "animal law",
+        "farm animals",
+        "sentient beings",
+        "chamber of deputies",
+        "laying hens"
+      ],
       "stage": "approved",
       "location": {
         "label": "Mexico",
@@ -560,6 +747,15 @@
       "category": "wellbeing",
       "headline": "Younger Australians drink up to 100 fewer standard drinks a year",
       "summary": "Researchers analyzed data from 168,716 respondents in Australia's National Drug Strategy Household Survey, finding that people born since the mid-1990s consume up to 100 fewer standard drinks per year than older cohorts. Their drinking rises more rapidly with age, though.",
+      "keywords": [
+        "alcohol",
+        "drinking habits",
+        "australia",
+        "young australians",
+        "standard drinks",
+        "national drug strategy",
+        "alcohol survey"
+      ],
       "stage": "happening-now",
       "location": {
         "label": "Australia",
@@ -588,6 +784,15 @@
       "category": "science",
       "headline": "Simulations point to answer for X-ray blips from galaxy centers",
       "summary": "Intermittent X-ray blips from galaxy centers have puzzled scientists for a long time. Advanced numerical simulations have likely solved the puzzle, pointing to a star crossing a black hole's gas disk.",
+      "keywords": [
+        "x-ray blips",
+        "galaxy centers",
+        "black hole",
+        "space",
+        "astronomy",
+        "star black hole",
+        "numerical simulations"
+      ],
       "stage": "early-research",
       "location": {
         "label": null,
@@ -615,7 +820,17 @@
       "category": "community",
       "headline": "Portland sets record for largest group e-bike ride in July",
       "summary": "In July, more than 2,000 riders joined Portland's Biketown bike share for a Guinness World Record, the largest group e-bike ride. The first 1,000 participants rode free, and officials are hopeful cheaper rides will revive the program.",
+      "more": "Member surveys show 78% of Biketown riders use the e-bikes to connect to public transit. Biketown for All, the reduced-cost membership for low-income residents, had 4,270 members at one point. Rides through that program fell 31% in 2025 after the city raised its price in 2024. The city takes full control of the system in 2028, when its partners' contracts expire.",
       "whyItMatters": "A city survey found 70% of respondents would ride more if trips were cheaper.",
+      "keywords": [
+        "portland bike share",
+        "biketown",
+        "e-bikes",
+        "guinness world record",
+        "bike share",
+        "portland oregon",
+        "e-bike ride"
+      ],
       "stage": "milestone",
       "location": {
         "label": "Portland, Oregon",
@@ -644,6 +859,15 @@
       "category": "poverty",
       "headline": "Ethiopia extends safe drinking water to 85 million people",
       "summary": "Ethiopia has raised safe drinking water coverage to approximately 70 percent, reaching more than 85 million people nationwide. President Taye Atske-Selassie announced the figure at the 2026 United Nations Water Conference in Abu Dhabi.",
+      "keywords": [
+        "ethiopia",
+        "safe drinking water",
+        "clean water",
+        "water access",
+        "taye atske-selassie",
+        "un water conference",
+        "abu dhabi"
+      ],
       "stage": "milestone",
       "location": {
         "label": "Ethiopia",
@@ -667,6 +891,16 @@
       "category": "planet",
       "headline": "Mississippi Delta landowners are paid to turn flood-prone farms into forests",
       "summary": "Conservation programs pay landowners to turn flood-prone farmland back into forests and other natural plant cover. The approach is a way to reduce flooding across the Mississippi Delta.",
+      "keywords": [
+        "mississippi delta",
+        "flooding",
+        "flood control",
+        "farmland",
+        "conservation programs",
+        "tree planting",
+        "forests",
+        "landowners"
+      ],
       "stage": "happening-now",
       "location": {
         "label": "Mississippi Delta, United States",
@@ -696,6 +930,15 @@
       "headline": "Blocking one signal turns damaging brain cells in MS back to normal",
       "summary": "Researchers found that a growth factor turns healthy myelin-making brain cells into destructive cells that tear apart their own myelin. Blocking that signal flipped the cells back to normal.",
       "whyItMatters": "It challenges the long view of MS as mainly an immune attack.",
+      "keywords": [
+        "multiple sclerosis",
+        "ms",
+        "myelin",
+        "brain cells",
+        "growth factor",
+        "brain health",
+        "nerve damage"
+      ],
       "stage": "early-research",
       "location": {
         "label": null,
@@ -723,6 +966,16 @@
       "category": "learning",
       "headline": "Earliest evidence of human ancestors butchering an elephant found in Ethiopia",
       "summary": "Fossilized bones with cut marks were found in Ethiopia, surrounded by hundreds of stone tools. Evidence also points to competition with prehistoric crocodiles and hyenas for the food.",
+      "keywords": [
+        "human ancestors",
+        "elephant butchering",
+        "ethiopia",
+        "stone tools",
+        "fossils",
+        "hominins",
+        "prehistoric hunting",
+        "archaeology"
+      ],
       "stage": "milestone",
       "location": {
         "label": "Ethiopia",
@@ -751,6 +1004,16 @@
       "category": "animals",
       "headline": "Sei whales are recovering after gaining international protection",
       "summary": "The IUCN Red List update says the sei whale, one of the world's largest whales, is showing signs of recovery after gaining international protection. The Arabian oryx, once extinct in the wild, also keeps improving thanks to decades of breeding and reintroduction.",
+      "keywords": [
+        "sei whales",
+        "whales",
+        "iucn red list",
+        "endangered species",
+        "arabian oryx",
+        "whale recovery",
+        "conservation",
+        "cetaceans"
+      ],
       "stage": "milestone",
       "location": {
         "label": "Global",
@@ -778,6 +1041,15 @@
       "category": "science",
       "headline": "AI device makes custom scents from requests like a sister's hug",
       "summary": "An AI model created custom scents for a participant who asked for smells like a beach honeymoon or a sister's hug. The scents were released from a companion device.",
+      "keywords": [
+        "ai scents",
+        "smellorator",
+        "artificial intelligence",
+        "custom fragrance",
+        "smell device",
+        "scent technology",
+        "ai model"
+      ],
       "stage": "early-research",
       "location": {
         "label": null,
@@ -805,6 +1077,15 @@
       "category": "energy",
       "headline": "Rooftop solar sets new output record in Australia's most-populous state",
       "summary": "Another sunny day brought another record for solar energy output in Australia's most-populous state. The result adds to a run of solar generation records on the grid.",
+      "keywords": [
+        "rooftop solar",
+        "australia solar",
+        "solar records",
+        "solar power",
+        "sunny days",
+        "solar output",
+        "power grid"
+      ],
       "stage": "milestone",
       "location": {
         "label": "Australia",
@@ -833,7 +1114,18 @@
       "category": "community",
       "headline": "Architect builds Ladakh homes that stay warm using sunlight",
       "summary": "Architect Shubham Ray builds Ladakh homes that he says will hold around 68°F during snowfall without electricity or fossil fuels. The design uses passive solar heating, letting walls, roof and windows absorb daytime sun and hold heat after sunset.",
+      "more": "The Ladakh region gets around 325 sunny days a year, with solar radiation of 5.5 to 7.5 kilowatt-hours per square meter daily. London receives half that solar radiation, and New York receives 60 percent of it. Sonam Wangchuk adapted the approach to Indian conditions and local architectural styles at the Himalayan Institute of Alternatives, Ladakh, in the 1990s. Trombe walls, glazed double walls that collect and store solar energy, are among the designs that drew renewed attention after the oil crises of 1973 and 1979.",
       "whyItMatters": "The region gets far more solar radiation than London or New York.",
+      "keywords": [
+        "passive solar heating",
+        "ladakh",
+        "solar homes",
+        "shubham ray",
+        "sonam wangchuk",
+        "trombe walls",
+        "himalayan architecture",
+        "india"
+      ],
       "stage": "happening-now",
       "location": {
         "label": "Ladakh, India",
@@ -862,6 +1154,14 @@
       "category": "wellbeing",
       "headline": "US teens keep avoiding drugs at historically high levels, survey shows",
       "summary": "A nationally representative survey finds teens are still abstaining from substance use at historically high levels, a trend that has continued since 2021. The 2026 Monitoring the Future study has tracked eighth, 10th and 12th graders' drug use attitudes and beliefs annually since 1975.",
+      "keywords": [
+        "teen drug use",
+        "us teens",
+        "substance use",
+        "drug survey",
+        "monitoring the future",
+        "teen abstinence"
+      ],
       "stage": "happening-now",
       "location": {
         "label": "United States",

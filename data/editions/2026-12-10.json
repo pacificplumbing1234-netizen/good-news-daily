@@ -9,6 +9,15 @@
       "headline": "Deaths from unsafe water and sanitation nearly halved since 2000",
       "summary": "WHO estimates better water, sanitation and hygiene saved 3.8 million lives since 2000, including 285,000 in 2023. Deaths linked to unsafe water and sanitation nearly halved between 2000 and 2023.",
       "whyItMatters": "Fewer people are dying from unsafe water and poor sanitation.",
+      "keywords": [
+        "safe water",
+        "sanitation",
+        "hygiene",
+        "who",
+        "water deaths",
+        "global health",
+        "unsafe water"
+      ],
       "stage": "milestone",
       "location": {
         "label": "Global",
@@ -37,6 +46,15 @@
       "headline": "Otters found at 93% of surveyed sites across Wales",
       "summary": "A survey found otters at 93% of sites across Wales, capping nearly 50 years of monitoring. The Otter Survey of Wales, run by Natural Resources Wales and Cardiff University, charted the species' recovery and spread.",
       "whyItMatters": "Shows a wildlife species has recovered and spread across Wales.",
+      "keywords": [
+        "otters",
+        "wales otters",
+        "otter survey",
+        "natural resources wales",
+        "cardiff university",
+        "wildlife recovery",
+        "uk wildlife"
+      ],
       "stage": "milestone",
       "location": {
         "label": "Wales, United Kingdom",
@@ -65,6 +83,15 @@
       "category": "health",
       "headline": "Some early breast cancer patients skipped surgery without cancer spreading in trial",
       "summary": "In a phase 3 trial, 98.5% of women with early HER2-positive breast cancer were free of distant spread after a median of 4.3 years. These women had no detectable disease after chemotherapy and anti-HER2 therapy and skipped surgery.",
+      "keywords": [
+        "breast cancer",
+        "her2 breast cancer",
+        "cancer surgery",
+        "chemotherapy",
+        "clinical trial",
+        "anti-her2 therapy",
+        "skipped surgery"
+      ],
       "stage": "clinical-trial",
       "location": {
         "label": null,
@@ -93,6 +120,16 @@
       "headline": "Activists save Lithuanian old-growth oak forest from logging through fundraiser",
       "summary": "Activists raised funds to acquire one of the few remaining old-growth woodlands in Lithuania, protecting oaks aged 130 to 140 years. The forest also shelters wildlife including the Ural owl, capercaillie and grey-headed woodpecker.",
       "whyItMatters": "Keeps habitat intact for owls, woodpeckers and mature oaks.",
+      "keywords": [
+        "lithuania",
+        "old-growth forest",
+        "oak forest",
+        "fundraiser",
+        "forest protection",
+        "ural owl",
+        "capercaillie",
+        "woodland conservation"
+      ],
       "stage": "milestone",
       "location": {
         "label": "Lithuania",
@@ -122,6 +159,15 @@
       "headline": "Electric cars outsell petrol-only cars across the European Union",
       "summary": "More people bought fully electric cars than petrol-only cars in the European Union over the past year. The shift marks a threshold in the region's move away from petrol.",
       "whyItMatters": "Signals a shift away from petrol-powered driving across the region.",
+      "keywords": [
+        "electric cars",
+        "european union",
+        "petrol cars",
+        "ev sales",
+        "electric vehicles",
+        "car sales",
+        "europe"
+      ],
       "stage": "happening-now",
       "location": {
         "label": "European Union",
@@ -149,7 +195,18 @@
       "category": "planet",
       "headline": "Singapore has recycled nearly all its wastewater since 2002",
       "summary": "Since 2002, nearly every drop of Singapore's used water, including toilet water, has been treated and reused. Treated, it tastes like any other water, according to a microbiologist who studies water reuse.",
+      "more": "Singapore now uses NEWater for about 40 percent of its supply, and by 2060 the majority of its water will come from sewage. In the 1970s, Orange County became the first city in the world to make wastewater drinkable, using reverse osmosis. Joan Rose, a microbiologist at Michigan State University, began working with Singapore on NEWater in 1998.",
       "whyItMatters": "Reusing wastewater means less demand on other freshwater sources.",
+      "keywords": [
+        "singapore water",
+        "newater",
+        "wastewater recycling",
+        "toilet to tap",
+        "water reuse",
+        "joan rose",
+        "orange county",
+        "reverse osmosis"
+      ],
       "stage": "happening-now",
       "location": {
         "label": "Singapore",
@@ -178,7 +235,17 @@
       "category": "health",
       "headline": "Emory hospital first in US to perform 1,000 transplants in a year",
       "summary": "Emory University Hospital's Transplant Center performed 1,000 successful organ transplants in a single year, a first in US history. The 1,000th transplant patient received a new kidney.",
+      "more": "Jarquavis Goober smiled and whispered \"I love you momma\" as he received his new kidney. Goober was diagnosed at age 31.",
       "whyItMatters": "Means more patients are getting lifesaving organ transplants.",
+      "keywords": [
+        "emory university hospital",
+        "organ transplants",
+        "kidney transplant",
+        "transplant center",
+        "atlanta",
+        "transplant record",
+        "us hospitals"
+      ],
       "stage": "milestone",
       "location": {
         "label": "Atlanta, Georgia",
@@ -207,7 +274,18 @@
       "category": "science",
       "headline": "Sparks from microwaved carbon fibers make cement in 20 seconds",
       "summary": "Researchers replaced an hour of kiln heating with sparks from microwaved carbon fibers. The method turned demolition waste into fresh cement in 20 seconds.",
+      "more": "Using renewable electricity and cement paste from recycled concrete, the method is designed to cut carbon emissions by about 90%. The team mixes limestone with hardened cement paste, grinds the mix to fine powder, and adds short carbon fibers. Cement production accounts for about 8% of global carbon emissions, and up to 40% of that comes from fossil fuels burned to heat kilns. Paulo Monteiro, a professor at the University of California, Berkeley, says the work opens a path toward a circular cement industry.",
       "whyItMatters": "Replacing fossil-fuel kilns could reduce the carbon cost of making cement.",
+      "keywords": [
+        "cement",
+        "concrete",
+        "carbon emissions",
+        "microwave cement",
+        "recycled concrete",
+        "clinker",
+        "berkeley",
+        "building materials"
+      ],
       "stage": "early-research",
       "location": {
         "label": null,
@@ -236,6 +314,15 @@
       "headline": "Fire management cuts late-season savanna fires in Australia",
       "summary": "A study found sustained fire management reduced late-dry-season fires in Australia's tropical savannas by more than two-thirds. The projects covered 17 million hectares, roughly the size of Cambodia.",
       "whyItMatters": "Less late-season burning helps protect the savanna ecosystem.",
+      "keywords": [
+        "savanna fires",
+        "australia",
+        "fire management",
+        "bushfires",
+        "tropical savanna",
+        "wildfires",
+        "land management"
+      ],
       "stage": "happening-now",
       "location": {
         "label": "Australia",
@@ -264,7 +351,17 @@
       "category": "energy",
       "headline": "Global electric car sales reach 2026 high as plug-in hybrids fall",
       "summary": "Global EV sales reached 2.26 million in November, the best month of 2026 so far. Fully electric sales rose more than 20% year on year, while plug-in hybrid sales fell 13%.",
+      "more": "Total sales rose 11% from a year earlier and 8% from October, according to Benchmark Mineral Intelligence.",
       "whyItMatters": "Shows fully electric cars gaining ground worldwide, even as hybrids slow.",
+      "keywords": [
+        "electric cars",
+        "ev sales",
+        "plug-in hybrids",
+        "benchmark mineral intelligence",
+        "global ev sales",
+        "battery electric",
+        "2026 sales"
+      ],
       "stage": "happening-now",
       "location": {
         "label": "Global",
@@ -293,6 +390,15 @@
       "headline": "Malaria control has saved 15 million lives since 2000",
       "summary": "Global malaria efforts are estimated to have prevented 2.5 billion cases and saved 15 million lives since 2000, according to WHO. The agency said progress is slowing.",
       "whyItMatters": "Fewer people getting sick or dying from a disease spread by mosquitoes.",
+      "keywords": [
+        "malaria",
+        "world health organization",
+        "malaria prevention",
+        "global health",
+        "disease prevention",
+        "lives saved",
+        "who report"
+      ],
       "stage": "milestone",
       "location": {
         "label": "Global",
@@ -321,6 +427,15 @@
       "headline": "Peacebuilding training helps reduce state repression in Sudanese villages",
       "summary": "A new study in Nature Human Behaviour found that training in nonviolent action and peacebuilding helped reduce state repression in Sudan. The training took place in small, rural, war-torn villages.",
       "whyItMatters": "Shows nonviolent training can ease pressure on people in war-hit villages.",
+      "keywords": [
+        "sudan",
+        "nonviolent action",
+        "peacebuilding",
+        "state repression",
+        "nature human behaviour",
+        "rural villages",
+        "conflict"
+      ],
       "stage": "happening-now",
       "location": {
         "label": "Sudan",
@@ -350,6 +465,15 @@
       "headline": "Light tweaks make spirulina a sustainable source of vitamin B12",
       "summary": "Scientists changed light conditions so spirulina produces biologically active vitamin B12 that rivals beef. It is presented as a way to tackle a deficiency affecting over a billion people, with less reliance on meat and dairy.",
       "whyItMatters": "Over a billion people face the deficiency this finding could help address.",
+      "keywords": [
+        "spirulina",
+        "vitamin b12",
+        "b12 deficiency",
+        "superfood",
+        "light conditions",
+        "sustainable protein",
+        "vegan vitamin"
+      ],
       "stage": "early-research",
       "location": {
         "label": null,
@@ -377,7 +501,18 @@
       "category": "energy",
       "headline": "US solar capacity passes 300 gigawatts, a major milestone",
       "summary": "The United States passed 300 gigawatts of cumulative solar capacity in the third quarter of 2026. Solar and storage made up 76% of new grid capacity added in 2026.",
+      "more": "Bipartisan permitting reform, recently passed, is set to cut development delays and push down electricity prices.",
       "whyItMatters": "Shows solar growing fast as a source of new electricity across the country.",
+      "keywords": [
+        "solar power",
+        "solar capacity",
+        "gigawatts",
+        "united states",
+        "us solar",
+        "permitting reform",
+        "electricity prices",
+        "battery storage"
+      ],
       "stage": "milestone",
       "location": {
         "label": "United States",
@@ -407,6 +542,16 @@
       "headline": "Northern Cheyenne tribe powers bison ranch with solar and batteries",
       "summary": "The Northern Cheyenne tribe in Montana is using a solar and battery system on its remote ranch. The system supports tribal efforts to bring bison back.",
       "whyItMatters": "Shows solar power supporting efforts to bring bison back.",
+      "keywords": [
+        "northern cheyenne",
+        "bison ranch",
+        "solar power",
+        "battery storage",
+        "montana",
+        "tribal land",
+        "bison restoration",
+        "native american tribe"
+      ],
       "stage": "happening-now",
       "location": {
         "label": "Montana, United States",
@@ -435,7 +580,18 @@
       "category": "health",
       "headline": "Kidney drug response seen in nearly 30% of children with genetic disease",
       "summary": "A large international study with 37 pediatric kidney centers found nearly 30% of children with genetic kidney conditions responded to calcineurin inhibitors. The drugs reduced protein in the urine of those children, a key sign of kidney function.",
+      "more": "The Chinese University of Hong Kong's Faculty of Medicine worked with the 37 centers across several countries and regions.",
       "whyItMatters": "Gives families and doctors more information on a treatment for children's kidney disease.",
+      "keywords": [
+        "kidney drug",
+        "calcineurin inhibitors",
+        "nephrotic syndrome",
+        "genetic kidney disease",
+        "children kidney",
+        "proteinuria",
+        "hong kong",
+        "chinese university"
+      ],
       "stage": "clinical-trial",
       "location": {
         "label": null,
@@ -464,6 +620,16 @@
       "headline": "Nearly 4 million Syrians return home after two years of transition",
       "summary": "The UN refugee agency says nearly 4 million Syrian refugees and displaced people have gone home since the political transition. It urges continued international support because humanitarian funding is falling short.",
       "whyItMatters": "Families who fled can return home, though aid funding remains short.",
+      "keywords": [
+        "syria",
+        "syrian refugees",
+        "syrian returns",
+        "unhcr",
+        "displaced people",
+        "humanitarian aid",
+        "political transition",
+        "syrians going home"
+      ],
       "stage": "milestone",
       "location": {
         "label": "Syria",
@@ -490,7 +656,18 @@
       "category": "science",
       "headline": "Sound Forest Lab records 36 intact forests for a full year",
       "summary": "Scientists at the Sound Forest Lab recorded sounds from 36 intact forests over a full year. The recordings create baselines that conservation projects can use to measure their success.",
+      "more": "Zuzana Burivalova, a tropical forest ecologist, leads the lab at the University of Wisconsin-Madison. Many tropical forest conservation efforts do not measure how well they protect biodiversity. Tropical forests cover about 12% of Earth's land but hold more than half of its terrestrial species. Recordings run around the clock, creating what the team calls time capsules of biodiversity.",
       "whyItMatters": "Helps protect forest biodiversity by showing whether conservation efforts work.",
+      "keywords": [
+        "sound forest lab",
+        "tropical forests",
+        "forest sounds",
+        "biodiversity",
+        "conservation benchmarks",
+        "university of wisconsin",
+        "zuzana burivalova",
+        "forest ecology"
+      ],
       "stage": "early-research",
       "location": {
         "label": null,
@@ -519,6 +696,16 @@
       "headline": "England's rivers and estuaries host more fish species than two decades ago",
       "summary": "Fish biodiversity in England's rivers and estuaries increased over the past two decades, according to a new study led by Queen Mary University of London. Migratory species such as Atlantic salmon and European eel have continued to decline.",
       "whyItMatters": "Shows rivers and estuaries supporting a wider range of fish species.",
+      "keywords": [
+        "england rivers",
+        "estuaries",
+        "fish species",
+        "fish biodiversity",
+        "atlantic salmon",
+        "european eel",
+        "queen mary university",
+        "migratory fish"
+      ],
       "stage": "happening-now",
       "location": {
         "label": "England, United Kingdom",
@@ -548,6 +735,15 @@
       "headline": "America's first offshore wind project marks ten years of power",
       "summary": "Environmental advocates are celebrating ten years of offshore wind power in the US. December 12 marks a decade since America's first offshore wind project, which advocates say provides clean, affordable, and reliable power.",
       "whyItMatters": "Communities gain clean, affordable, and reliable electricity from offshore wind.",
+      "keywords": [
+        "offshore wind",
+        "wind power",
+        "clean energy",
+        "us wind farm",
+        "environmental advocates",
+        "renewable energy",
+        "washington dc"
+      ],
       "stage": "milestone",
       "location": {
         "label": "United States",
@@ -577,6 +773,14 @@
       "headline": "MRI identifies early breast cancer patients who can skip radiotherapy",
       "summary": "Preoperative MRI identified stage 1 breast cancer patients who could safely skip radiotherapy after breast-conserving surgery. Ten-year follow-up data, presented at the San Antonio Breast Cancer Symposium in December 2026, showed this.",
       "whyItMatters": "Helps spare some patients a course of radiotherapy after surgery.",
+      "keywords": [
+        "breast cancer",
+        "mri scan",
+        "radiotherapy",
+        "breast surgery",
+        "early breast cancer",
+        "san antonio symposium"
+      ],
       "stage": "clinical-trial",
       "location": {
         "label": null,
@@ -604,6 +808,17 @@
       "category": "progress",
       "headline": "Japan court orders recognition of same-sex marriage made abroad",
       "summary": "A family court in Japan ordered the city of Amagasaki to register a marriage between two women who wed in France. It is the first known Japanese ruling to recognize a same-sex couple married abroad as legally married at home.",
+      "more": "On December 1, presiding judge Yasuhiro Kurachi ruled the couple's marriage valid under Article 24 of Japan's constitution, which guarantees freedom of marriage. The mayor refused to accept the couple's marriage certificate when Rei Watanabe submitted it in Hyogo Prefecture. Rather than join lawsuits seeking a change to national law, the couple petitioned a family court last year. Japan is the only G7 nation that does not legally recognize same sex marriage, though hundreds of local governments issue partnership certificates.",
+      "keywords": [
+        "same sex marriage",
+        "japan court",
+        "amagasaki city",
+        "hyogo prefecture",
+        "marriage abroad",
+        "marriage equality",
+        "japan lgbt rights",
+        "france wedding"
+      ],
       "stage": "approved",
       "location": {
         "label": "Amagasaki, Japan",
@@ -632,7 +847,18 @@
       "category": "kindness",
       "headline": "Teen sells chicken eggs to fund school supplies in Zimbabwe",
       "summary": "A 14-year-old from Fort Worth has spent two years raising chickens and selling eggs. The money goes to a nonprofit that buys school supplies for students in Zimbabwe, where his family has roots.",
+      "more": "Masimba Nathan Masenda started the project simply to provide eggs for his own household.",
       "whyItMatters": "Students in Zimbabwe gain school supplies through a teenager's egg sales.",
+      "keywords": [
+        "fort worth",
+        "zimbabwe schools",
+        "school supplies",
+        "egg business",
+        "teen entrepreneur",
+        "backyard chickens",
+        "masimba masenda",
+        "school nonprofit"
+      ],
       "stage": "happening-now",
       "location": {
         "label": "Fort Worth, Texas",
@@ -662,6 +888,16 @@
       "headline": "Drone collects humpback whale DNA from blows without disturbing the animals",
       "summary": "Researchers flew a drone through the blows of humpback whales foraging off British Columbia, Canada, and collected genetic material. The method avoids the usual approach of pulling a tiny skin and blubber sample from the animals.",
       "whyItMatters": "Lets scientists study whale DNA without bothering the animals.",
+      "keywords": [
+        "humpback whales",
+        "whale dna",
+        "drone sampling",
+        "british columbia",
+        "whale blow",
+        "marine mammals",
+        "wildlife genetics",
+        "whale tissue sampling"
+      ],
       "stage": "early-research",
       "location": {
         "label": "British Columbia, Canada",
@@ -690,7 +926,17 @@
       "category": "community",
       "headline": "Bristol adds wetland features to roofs, roads, and harbors",
       "summary": "The city is letting rainwater collect in wetlands on rooftops, streets, and harbors instead of rushing into drains. This matters because heavy storms can overwhelm pipes and spill sewage into rivers.",
+      "more": "Some projects are as small as household rain ponds, while others reconnect rivers with the floodplains they once spilled into. The first floating wetlands went in this September at three spots in the city-centre harbour. Peter Lee, programs lead at the Wildfowl and Wetlands Trust, said dragonflies appeared within minutes. The trust hopes the work will earn Bristol accreditation as a wetland city under the Ramsar Convention, the international treaty on wetland conservation.",
       "whyItMatters": "Fewer sewage spills could mean cleaner rivers for people and wildlife.",
+      "keywords": [
+        "bristol",
+        "wetland city",
+        "rain gardens",
+        "floating wetlands",
+        "ramsar convention",
+        "urban flooding",
+        "england"
+      ],
       "stage": "happening-now",
       "location": {
         "label": "Bristol, United Kingdom",
@@ -719,7 +965,18 @@
       "category": "planet",
       "headline": "Rainfall returns to Sahel, reviving farms and endangered wildlife",
       "summary": "Decades of higher annual rainfall have refilled rivers, lakes, and underground water across the Sahel region. Farmers and endangered wildlife are benefiting from the revival.",
+      "more": "Stretching across Africa along the southern edge of the Sahara, the region has long been linked with drought, famine, and advancing desert sands.",
       "whyItMatters": "Farmers and endangered animals gain water after decades of drought.",
+      "keywords": [
+        "sahel",
+        "sahel rainfall",
+        "africa",
+        "sahara",
+        "drought",
+        "desert",
+        "farming",
+        "endangered wildlife"
+      ],
       "stage": "happening-now",
       "location": {
         "label": null,
@@ -748,6 +1005,15 @@
       "headline": "Some breast cancer patients can safely skip lymph node surgery",
       "summary": "In the NEONOD2 clinical trial, skipping axillary lymph node dissection was not linked to worse cancer outcomes in patients with small cancer spread after neoadjuvant therapy. Results were presented at the San Antonio Breast Cancer Symposium, held in December 2026.",
       "whyItMatters": "Offers a way to avoid lymph node surgery for some patients.",
+      "keywords": [
+        "breast cancer",
+        "lymph node surgery",
+        "neonod2 trial",
+        "axillary dissection",
+        "neoadjuvant therapy",
+        "san antonio symposium",
+        "cancer surgery"
+      ],
       "stage": "clinical-trial",
       "location": {
         "label": null,
@@ -776,6 +1042,16 @@
       "headline": "Dozens of Queensland farmers volunteer to harvest injured firefighter's barley",
       "summary": "Dozens of farmers in Queensland, Australia, have volunteered to harvest the barley of a firefighter who was hurt battling blazes in his hometown. He is a farmer, firefighter, and father of four, and he had responded to a major crop fire in the region.",
       "whyItMatters": "Shows neighbors stepping up to support a community member after an injury.",
+      "keywords": [
+        "queensland",
+        "barley harvest",
+        "firefighter",
+        "farmers",
+        "phil down",
+        "crop fire",
+        "australia",
+        "kindness"
+      ],
       "stage": "happening-now",
       "location": {
         "label": "Queensland, Australia",
@@ -805,6 +1081,14 @@
       "headline": "San José requires data centers to use renewable energy",
       "summary": "San José approved new standards for data centers, bucking a wider trend of moratoriums. Under the rules, data centers must use renewable energy and either recycled water or low-water systems.",
       "whyItMatters": "Cuts water use and pushes data centers toward cleaner power.",
+      "keywords": [
+        "san jose",
+        "data centers",
+        "renewable energy",
+        "data center rules",
+        "recycled water",
+        "moratorium"
+      ],
       "stage": "approved",
       "location": {
         "label": "San José, California",
@@ -834,6 +1118,15 @@
       "headline": "Supreme Court upholds wage and safety rules for detained people",
       "summary": "The US Supreme Court turned down appeals from Geo Group, leaving in place protections for people in civil confinement. The decisions confirm that states can apply minimum wage standards to them and check on their health and safety.",
       "whyItMatters": "People held in civil confinement stay covered by wage and safety protections.",
+      "keywords": [
+        "supreme court",
+        "geo group",
+        "civil confinement",
+        "detainee wages",
+        "minimum wage",
+        "detainee safety",
+        "us law"
+      ],
       "stage": "approved",
       "location": {
         "label": "United States",
@@ -862,6 +1155,16 @@
       "category": "science",
       "headline": "NASA's Roman telescope shares first images while still en route",
       "summary": "NASA's Nancy Grace Roman Space Telescope has taken its first images, though it is still traveling to its final destination. Over the next several years it will capture fine detail across vast areas of space, hunting exoplanets and probing dark matter.",
+      "keywords": [
+        "nasa",
+        "roman space telescope",
+        "space telescope",
+        "first images",
+        "exoplanets",
+        "dark energy",
+        "galaxies",
+        "space"
+      ],
       "stage": "milestone",
       "location": {
         "label": null,
@@ -885,6 +1188,15 @@
       "headline": "Detroit food network's two decades of work builds a farmer community",
       "summary": "The Detroit Black Community Food Sovereignty Network has spent two decades organizing, helping build a resilient community of farmers in Detroit. The work is credited with helping make the city a leader in urban agriculture.",
       "whyItMatters": "Supports local farmers and community-led food growing in the city.",
+      "keywords": [
+        "detroit",
+        "food sovereignty network",
+        "urban agriculture",
+        "urban farming",
+        "farmers",
+        "food network",
+        "community farmers"
+      ],
       "stage": "happening-now",
       "location": {
         "label": "Detroit, Michigan",
