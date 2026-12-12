@@ -217,7 +217,8 @@ export const StoryCard = memo(function StoryCard({
   /** position in the feed, which also holds end screens; defaults to `index` */
   snap?: number;
   total: number;
-  dateLabel: string;
+  /** shown on the counter when the story is not simply today's */
+  dateLabel?: string;
   /** edition date this story belongs to (for its share link) */
   shareDate: string;
   /** load the photo now instead of lazily (the current card and the next two) */

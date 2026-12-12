@@ -1,8 +1,10 @@
 import { List } from "lucide-react";
 
 /**
- * "6 / 32  Fri, Dec 11" at the top of a card. With `onOpen` it is a button
- * that opens the list of every story in the feed (components/TodayList.tsx).
+ * "6 / 32" at the top of a card. With `onOpen` it is a button that opens the
+ * list of every story in the feed (components/TodayList.tsx). The date is
+ * shown only when it tells the reader something: an earlier edition, or a
+ * "Want more" story from another day. On today's stories it was noise.
  */
 export function ProgressCount({
   index,
@@ -12,16 +14,16 @@ export function ProgressCount({
 }: {
   index: number;
   total: number;
-  dateLabel: string;
+  dateLabel?: string;
   onOpen?: () => void;
 }) {
-  const label = `Story ${index + 1} of ${total}, ${dateLabel}`;
+  const label = `Story ${index + 1} of ${total}${dateLabel ? `, ${dateLabel}` : ""}`;
   const inner = (
     <>
       <span aria-hidden="true">
         {index + 1} / {total}
       </span>
-      <span aria-hidden="true">{dateLabel}</span>
+      {dateLabel && <span aria-hidden="true">{dateLabel}</span>}
     </>
   );
 

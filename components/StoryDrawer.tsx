@@ -2,7 +2,7 @@
 
 import { Drawer } from "@base-ui/react/drawer";
 import { ArrowUpRight, X } from "lucide-react";
-import { STAGE_HINTS, STAGE_LABELS } from "@/lib/categories";
+import { STAGE_LABELS } from "@/lib/categories";
 import { formatPublished } from "@/lib/format";
 import type { Story } from "@/lib/types";
 import { CategoryChip, categoryVars } from "./CategoryChip";
@@ -64,10 +64,7 @@ export function StoryDrawer({
                   {story.stage && (
                     <>
                       <dt>Stage</dt>
-                      <dd>
-                        <strong className="font-semibold text-paper">{STAGE_LABELS[story.stage]}.</strong>{" "}
-                        {STAGE_HINTS[story.stage]}
-                      </dd>
+                      <dd>{STAGE_LABELS[story.stage]}</dd>
                     </>
                   )}
                   {(story.location.isGlobal || story.location.label) && (
@@ -126,7 +123,7 @@ export function StoryDrawer({
                     target="_blank"
                     rel="noopener noreferrer"
                   >
-                    <span>Read the full story at {story.source.name}</span>
+                    <span>Read the full story</span>
                     <ArrowUpRight aria-hidden="true" />
                   </a>
                 </div>
@@ -143,11 +140,6 @@ export function StoryDrawer({
                   </div>
                 </div>
 
-                {/* Plain disclosure where people read, not only on About. */}
-                <p className="drawer-note">
-                  Headline and summary written by AI from {story.source.name}&rsquo;s feed, so they
-                  can make mistakes. The original story has the full details.
-                </p>
               </Drawer.Content>
             )}
           </Drawer.Popup>

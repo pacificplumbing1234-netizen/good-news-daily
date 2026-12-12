@@ -34,13 +34,11 @@ export function EndScreen({
   index,
   order = 0,
   active,
-  minutes,
   affirmation,
   numbers,
   mode,
   dateLabel,
   editionDate,
-  onRestart,
   onShareDay,
   more = 0,
   onMore,
@@ -55,7 +53,6 @@ export function EndScreen({
   order?: number;
   /** true once the reader has reached this screen */
   active: boolean;
-  minutes: number;
   affirmation: string;
   /** "today in numbers": up to three plain facts about the edition */
   numbers: EditionNumber[];
@@ -64,7 +61,6 @@ export function EndScreen({
   dateLabel: string;
   /** the edition on screen, YYYY-MM-DD (the countdown to the next one starts from it) */
   editionDate: string;
-  onRestart: () => void;
   /** "Share my day": the reader's day as a few lines of text. Without it, a plain share of the site. */
   onShareDay?: () => void;
   /** unread stories that "Want more" would add (0 hides the button) */
@@ -149,11 +145,6 @@ export function EndScreen({
               lead={mode === "today" && more === 0 ? "That’s all for today." : undefined}
             />
           )}
-          {minutes >= 1 && mode !== "archive" && (
-            <p className="end-small">
-              {minutes} {minutes === 1 ? "minute" : "minutes"} well spent.
-            </p>
-          )}
         </div>
 
         {/* After a day of stories, not before: the moment to choose what they want more of. */}
@@ -200,36 +191,6 @@ export function EndScreen({
               </button>
             </div>
           </div>
-        ) : setup === "done" && onSetup ? (
-          <div className="end-setup" data-done="" style={step()}>
-            <h3>Your picks are saved</h3>
-            <p>
-              {profile.profile
-                ? "Safe with your profile, on every device."
-                : profile.on
-                  ? "On this phone for now. A free profile keeps them safe everywhere."
-                  : "On this phone for now. Profiles that keep them safe everywhere are coming soon."}
-            </p>
-            <div className="end-setup-row">
-              {profile.on && !profile.profile && (
-                <button
-                  type="button"
-                  className="btn btn-quiet btn-small"
-                  aria-haspopup="dialog"
-                  onClick={() => openProfile("picks")}
-                >
-                  Create my profile
-                </button>
-              )}
-              <button
-                type="button"
-                className={profile.on && !profile.profile ? "text-link" : "btn btn-quiet btn-small"}
-                onClick={onSetup}
-              >
-                Change my picks
-              </button>
-            </div>
-          </div>
         ) : null}
 
         <div className="end-actions" style={step()}>
@@ -265,9 +226,6 @@ export function EndScreen({
         </div>
 
         <nav className="end-links" style={step()} aria-label="More">
-          <button type="button" className="text-link" onClick={onRestart}>
-            Back to the top
-          </button>
           <Link className="text-link" href="/editions">
             Earlier editions
           </Link>

@@ -22,8 +22,6 @@ const FLICK_PX_PER_MS = 0.35;
 export function Cover({
   date,
   dateLabel,
-  total,
-  hello,
   enabled,
   onDone,
 }: {
@@ -31,9 +29,6 @@ export function Cover({
   date: string;
   /** "Friday, December 11" */
   dateLabel: string;
-  total: number;
-  /** the day's opening line, naming two or three of its stories (not every edition has one) */
-  hello?: string;
   /** false while another tab covers the feed, so keys are left alone */
   enabled: boolean;
   onDone: () => void;
@@ -129,22 +124,10 @@ export function Cover({
       <div className="cover-body">
         <Sunrise className="cover-mark" aria-hidden="true" />
         <h2>{APP_NAME}</h2>
+        {/* Three things and no more: what it is called, what it is, and that it
+            is today's. Blake, 2026-12-12: "too much wording on the title card". */}
         <p className="cover-line">Positive stories from around the world, fresh every morning.</p>
-        {/* The slogan says what this is. The day's line says why to look today:
-            specific things, never adjectives (pipeline/hello.ts). */}
-        {hello ? (
-          <div className="cover-today">
-            <p className="cover-today-label">
-              Today <span>· {dateLabel}</span>
-            </p>
-            <p className="cover-today-line">{hello}</p>
-            <p className="cover-meta">{total} stories</p>
-          </div>
-        ) : (
-          <p className="cover-meta">
-            {dateLabel} · {total} stories
-          </p>
-        )}
+        <p className="cover-meta">{dateLabel}</p>
       </div>
 
       <button type="button" className="cover-cue" onClick={leave}>

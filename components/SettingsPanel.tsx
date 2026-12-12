@@ -126,9 +126,6 @@ export function SettingsPanel({
             </button>
           )}
         </div>
-        <p className="settings-help">
-          Turn off anything you&rsquo;d rather skip. Your feed shows the rest.
-        </p>
         <TypeGrid hidden={hidden} onToggle={setCategoryShown} />
       </section>
 
@@ -136,7 +133,7 @@ export function SettingsPanel({
         <div className="settings-head">
           <Heading id={goalId}>Daily goal</Heading>
         </div>
-        <p className="settings-help">Stories to read each day to keep your streak going.</p>
+        <p className="settings-help">Stories a day to keep your streak.</p>
         <GoalPicker value={prefs.goal} onChange={setGoal} labelledBy={goalId} />
       </section>
 
@@ -144,7 +141,6 @@ export function SettingsPanel({
         <div className="settings-head">
           <Heading id={textId}>Text size</Heading>
         </div>
-        <p className="settings-help">Bigger words on the stories and their summaries.</p>
         <div className="goal-picker text-picker" role="radiogroup" aria-labelledby={textId}>
           {TEXT_SIZES.map((t) => (
             <button
@@ -179,7 +175,7 @@ export function SettingsPanel({
             <i aria-hidden="true" />
           </button>
         </div>
-        <p className="settings-help">A quick guessing game, a few stories into each day.</p>
+        <p className="settings-help">A guessing game in each day&rsquo;s stories.</p>
       </section>
 
       <nav className="settings-links" aria-label="More">
@@ -198,8 +194,7 @@ export function SettingsPanel({
       </nav>
 
       <p className="settings-note">
-        Your settings, streak, weekly recap, and saved stories stay on this phone. No account.
-        We only count visits, with no names or IDs.
+        Everything stays on this phone. No account. We only count visits, never who you are.
       </p>
     </>
   );

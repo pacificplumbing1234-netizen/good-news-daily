@@ -319,3 +319,27 @@ Blake, the same day: "I'd like you to make a minimum of 30 stories per day, so a
 - **Tested**: a preview top-up of 2026-12-12 on a test branch (publishes nothing): 383 items judged under the new rules, 32 cleared the bar (health 7, science 11, energy 4, learning 4, progress 2 and others: far less lopsided than 27 of 44 Discovery under the old rules), 37 runner-ups. 16 joined the 14 already out, none about space or electric cars (both subjects were full), no runner-up needed. Simulated days: a slow Saturday reaches 30 using 7 runner-ups; a weekday fills 36 with none; a day with only 9 keepers and 9 runner-ups reaches 16 and waits for top-ups.
 - **Honest limits**: 30 is a floor the pipeline works toward, not a guarantee it can make alone. A day with very little news starts under 30 and is topped up as news arrives; if the news never arrives it stays short. On a thin day the 30 can include runner-ups and one type well past its share.
 - **Not checked**: a top-up started by the timer (first chance is a morning that builds under 30), and how the new rules behave on a weekday.
+
+## Twenty-second batch (2026-12-12, afternoon): less is more
+
+Blake: the app has a lot of good features and needs to be more concise. His examples: the "written by AI" sentences at the foot of each story, too much wording on the title card ("we don't need to say 30+ stories a day"), the refer-a-friend section showing while freezes are still available, and "a lot of icons and graphs" on the Streak page. He asked for an audit through a less-is-more lens: what to keep, what to shorten, what to remove.
+
+**The rule this batch sets: say a thing once, in the place it is needed. Before adding a line, an icon or a card, ask what it replaces.**
+
+- **Welcome tile** (`components/Cover.tsx`): the mark, the name, the slogan, the date, the cue. Gone: the day's opening line, the "Today" label, the divider and the story count. The pipeline no longer writes the opening line (`pipeline/hello.ts` and its prompt are kept for a future morning email; nothing calls them).
+- **Story sheet** (`components/StoryDrawer.tsx`): the AI note is gone from every story (the About page still says how stories are written, and must keep saying it). The stage is the label alone ("Milestone"), without its explaining sentence. The button is "Read the full story".
+- **Card counter** (`ProgressCount`): "6 / 30". The date shows only when it tells the reader something (an earlier edition, a late one, a "Want more" story from another day).
+- **End screen**: gone are "N minutes well spent", the second countdown line ("A fresh edition every day at 4:00 am"), "Back to the top", and the card that stayed after picks were saved ("Your picks are saved ... coming soon"). One offer card at a time still shows until it is answered.
+- **Saved tab**: "Your feed" is one line ("All 12 story types · 5 a day · Change"), not a card with twelve icons.
+- **Settings**: helper sentences under Story types and Text size are gone; the others are shorter; the foot note is one line.
+- **Streak tab** (`components/StreakTab.tsx`), from about 1,970px tall to about 1,070:
+  - Hero: flame, number, one line, today's goal as a thin bar under that line, Share. A headline appears only when the day was just earned or a streak can be brought back.
+  - The month calendar is the one picture of which days were read.
+  - A short list, a line each, text only (`.s-list`, `.s-row`): Streak freeze (with its two dots), the weekly recap, the yearly goal, Milestones (folds open; "5 of 10").
+  - Three totals.
+  - Gone: the page title, the separate Today card and its "Daily goal ... Change" link (Settings has the goal; `SettingsSheet.tsx` was deleted), the week's seven flames (`WeekCard` is now a row, and shows nothing until a story has been read that week), the yearly goal's icon, sentence and bar, the note at the foot.
+  - **The invitation to send the app to friends shows only when no freeze is left, or when a lost streak can be brought back.** The two invite milestones were removed with it (ten milestones now), since the button is usually not there to earn them.
+- **Styles**: 43 rules that nothing used any more were removed from `app/globals.css`.
+- **Checked** at phone size on the dev site: welcome tile, story card and sheet, Saved, Settings, Streak (with a freeze, and with none), Milestones folding open, the end screen's content. No console errors.
+- **Not checked**: a real phone; the recap's "New" tag on a Sunday; the yearly goal row once a goal is set.
+- **Put to Blake as his call, not done**: removing whole features. Candidates, weakest first: the yearly goal (overlaps the streak and milestones), Today's number, milestones, the text size setting, "Share my streak". The weekly recap, saving, sharing a story, the streak with freezes, story types and the morning habit sheet are the ones doing the work.

@@ -152,7 +152,6 @@ export function Feed({
   const lastInteraction = useRef(0);
 
   const [activeIndex, setActiveIndex] = useState(0);
-  const [minutes, setMinutes] = useState(0);
   /** how many end screens the reader has reached so far */
   const [endsReached, setEndsReached] = useState(0);
   /** the reader has arrived at the game's screen (its words come in then) */
@@ -280,7 +279,6 @@ export function Feed({
           const order = el.dataset.end;
           if (order !== undefined) {
             setEndsReached((n) => Math.max(n, Number(order) + 1));
-            setMinutes(Math.round((progressRef.current?.activeMs ?? 0) / 60_000));
             reachGoal(progressRef.current?.seenIds.length ?? 0, true);
             continue;
           }
@@ -706,7 +704,9 @@ export function Feed({
               dateLabel={
                 extraDates.has(slot.story.id)
                   ? formatEditionDate(extraDates.get(slot.story.id)!)
-                  : dateLabel
+                  : archive || daysLate >= 1
+                    ? dateLabel
+                    : undefined
               }
               shareDate={
                 extraDates.get(slot.story.id) ??
@@ -724,13 +724,11 @@ export function Feed({
               index={i}
               order={slot.order}
               active={endsReached > slot.order}
-              minutes={minutes}
               affirmation={affirmationFor(edition.date)}
               numbers={numbers}
               mode={archive ? "archive" : daysLate >= 1 ? "late" : "today"}
               dateLabel={dateLabel}
               editionDate={edition.date}
-              onRestart={() => jumpTo(0)}
               onShareDay={archive ? undefined : openShareDay}
               below={slot.order < batches.length}
               more={slot.order === batches.length ? Math.min(morePool.length, MORE_SIZE) : 0}
@@ -747,8 +745,6 @@ export function Feed({
         <Cover
           date={edition.date}
           dateLabel={formatLongDate(edition.date)}
-          total={total}
-          hello={edition.hello}
           enabled={storiesShowing}
           onDone={liftCover}
         />

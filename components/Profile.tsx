@@ -177,22 +177,3 @@ export function KeepSafeRow({ streak }: { streak: number }) {
     </button>
   );
 }
-
-/** The note at the foot of the Streak tab about where the streak is kept. */
-export function StreakKept() {
-  const state = useProfile();
-  if (state.profile) return <p className="tab-note">Your streak is kept safe with your profile.</p>;
-  return (
-    <p className="tab-note">
-      Your streak lives on this phone. Clearing your browser&rsquo;s data resets it.
-      {state.on && (
-        <>
-          {" "}
-          <button type="button" className="profile-link" onClick={() => openProfile("streak")}>
-            Keep it safe
-          </button>
-        </>
-      )}
-    </p>
-  );
-}

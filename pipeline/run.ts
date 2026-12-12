@@ -12,7 +12,6 @@ import os from "node:os";
 import path from "node:path";
 import pLimit from "p-limit";
 import { affirm } from "./affirm";
-import { writeHello } from "./hello";
 import { dedupe, dropRepeatHeadlines } from "./dedupe";
 import { enrich } from "./enrich";
 import { fetchFeed, fetchText } from "./fetch";
@@ -488,12 +487,11 @@ async function main() {
       );
   report.affirmation = aff;
 
-  // 10b. The opening line for the welcome tile. A day without one is fine, and
-  // a top-up keeps the morning's if it had one.
-  const hello: { hello?: string; note?: string } = existing?.hello
-    ? { hello: existing.hello }
-    : await writeHello(stories, log, recent.map((p) => p.hello).filter(Boolean));
-  report.hello = hello;
+  // The day's opening line (pipeline/hello.ts) is no longer written: the
+  // welcome tile stopped showing it on 2026-12-12 ("too much wording on the
+  // title card"). The module and its prompt are kept for a morning email, which
+  // would want exactly that sentence. An edition that already has one keeps it.
+  const hello: { hello?: string } = { hello: existing?.hello };
 
   // 11. Write
   const edition = buildEdition(
@@ -540,7 +538,6 @@ async function main() {
     console.log(`${String(i + 1).padStart(2)}. [${s.category}] ${s.headline} (${s.source.name})`),
   );
   console.log(`\nAffirmation: ${edition.affirmation}`);
-  console.log(`Opening line: ${edition.hello ?? `(none: ${hello.note ?? "no line passed the checks"})`}`);
 }
 
 main().catch((err) => {

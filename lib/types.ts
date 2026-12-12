@@ -80,9 +80,10 @@ export interface Edition {
   stories: Story[];
   affirmation: string;
   /**
-   * The day's opening line for the welcome tile: one sentence naming two or
-   * three of the day's stories (pipeline/hello.ts). Editions from before
-   * 2026-12-12, and days when no line passed the checks, have none.
+   * A one-sentence opening line naming two or three of the day's stories
+   * (pipeline/hello.ts). Written only for the 2026-12-11 and 2026-12-12
+   * editions: the welcome tile showed it for a day and was then slimmed down.
+   * Nothing displays it now.
    */
   hello?: string;
   /**

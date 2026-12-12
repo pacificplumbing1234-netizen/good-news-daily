@@ -1,7 +1,7 @@
 "use client";
 
 import { Drawer } from "@base-ui/react/drawer";
-import { Check, ChevronRight, Target, X } from "lucide-react";
+import { Check, ChevronRight, X } from "lucide-react";
 import { useEffect, useState, type CSSProperties } from "react";
 import { usePrefs } from "@/lib/prefs";
 import { useStreak } from "@/lib/streak";
@@ -50,11 +50,8 @@ export function YearGoal() {
 
   return (
     <>
-      <button type="button" className="year-row" aria-haspopup="dialog" onClick={() => setOpen(true)}>
-        <span className="year-row-icon" aria-hidden="true">
-          <Target />
-        </span>
-        <span className="year-row-text">
+      <button type="button" className="s-row" aria-haspopup="dialog" onClick={() => setOpen(true)}>
+        <span className="s-row-text">
           {progress ? (
             <>
               <strong>
@@ -65,18 +62,10 @@ export function YearGoal() {
               {short && <span>{short}</span>}
             </>
           ) : (
-            <>
-              <strong>Set a {goal.year} goal</strong>
-              <span>How often do you want good news in your year?</span>
-            </>
+            <strong>Set a {goal.year} goal</strong>
           )}
         </span>
         <ChevronRight aria-hidden="true" />
-        {progress && progress.pace !== "before" && (
-          <span className="year-row-bar" aria-hidden="true">
-            <i style={{ "--w": `${progress.fraction * 100}%` } as CSSProperties} />
-          </span>
-        )}
       </button>
 
       <Drawer.Root open={open} onOpenChange={setOpen}>

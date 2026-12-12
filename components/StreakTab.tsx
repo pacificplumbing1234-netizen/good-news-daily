@@ -1,6 +1,6 @@
 "use client";
 
-import { BookOpen, Heart, Send, Snowflake, Target, type LucideIcon } from "lucide-react";
+import { BookOpen, ChevronDown, Heart, Send, Snowflake, Target, type LucideIcon } from "lucide-react";
 import { useEffect, useRef, useState, type CSSProperties } from "react";
 import { toast } from "sonner";
 import { CATEGORIES } from "@/lib/categories";
@@ -23,9 +23,8 @@ import {
   type Streak,
 } from "@/lib/streak";
 import type { CategoryId } from "@/lib/types";
-import { SettingsSheet } from "./SettingsSheet";
 import { ShareStreak } from "./ShareStreak";
-import { KeepSafeRow, StreakKept } from "./Profile";
+import { KeepSafeRow } from "./Profile";
 import { FlameIcon, FlameLine } from "./Streak";
 import { WeekCard } from "./WeekCard";
 import { YearGoal } from "./YearGoal";
@@ -60,7 +59,6 @@ function badges(streak: Streak, saved: number, wins: number): Badge[] {
   const flame = "var(--color-flame)";
   const book = CATEGORIES.science.accent;
   const heart = "var(--color-heart)";
-  const ice = "var(--color-ice)";
   const game = CATEGORIES.poverty.accent;
   return [
     { key: "s3", icon: FlameLine, color: flame, title: "3 day streak", have: streak.best, need: 3 },
@@ -72,8 +70,6 @@ function badges(streak: Streak, saved: number, wins: number): Badge[] {
     { key: "r500", icon: BookOpen, color: book, title: "500 stories", have: streak.stories, need: 500 },
     { key: "h1", icon: Heart, color: heart, title: "First save", have: saved, need: 1 },
     { key: "h10", icon: Heart, color: heart, title: "10 saves", have: saved, need: 10 },
-    { key: "i1", icon: Send, color: ice, title: "First invite", have: streak.invited, need: 1 },
-    { key: "i5", icon: Send, color: ice, title: "5 invites", have: streak.invited, need: 5 },
     { key: "g10", icon: Target, color: game, title: "10 numbers guessed", have: wins, need: 10 },
   ];
 }
@@ -86,8 +82,11 @@ const INVITE_TEXT = "Positive stories from around the world, fresh every morning
  * Out of freezes: send the app to two friends and one is earned on the spot.
  * A send counts when the phone's share sheet completes (or, without one, when
  * the invitation is copied). Nothing checks who received it.
+ *
+ * Shown only when the reader has no freeze left (or a streak to bring back).
+ * Blake, 2026-12-12: no refer-a-friend section while freezes are available.
  */
-function FreezeInvite({ sent, invited, full }: { sent: number; invited: number; full: boolean }) {
+function FreezeInvite({ sent }: { sent: number }) {
   const send = async () => {
     const url = `${window.location.origin}/`;
     let done = false;
@@ -127,20 +126,23 @@ function FreezeInvite({ sent, invited, full }: { sent: number; invited: number; 
         Send to a friend
       </button>
       <span>
-        {full
-          ? invited > 0
-            ? `${plural(invited, "friend", "friends")} invited`
-            : "Know someone who would like it?"
-          : `${sent} of ${INVITES_PER_FREEZE} sent toward a freeze`}
+        {sent} of {INVITES_PER_FREEZE} sent
       </span>
     </div>
   );
 }
 
 /**
- * The Streak tab: the day count, the weekly recap, today's goal, streak
- * freezes, this month's calendar, totals and milestones. The first visit after earning the day plays a small
- * celebration (the flame lights, the number rolls over).
+ * The Streak tab, kept to four things (2026-12-12, "less is more"): the day
+ * count with today's progress, this month's calendar, a short list (streak
+ * freeze, weekly recap, yearly goal, milestones) and three totals. The first
+ * visit after earning the day plays a small celebration (the flame lights,
+ * the number rolls over).
+ *
+ * What went: the page title, a second headline in the hero, the separate
+ * "Today" card (its bar is in the hero), the week's seven flames (the calendar
+ * shows the same days), the invitation while freezes are left, the always-open
+ * grid of twelve badges, and the note at the foot.
  */
 export function StreakTab() {
   const streak = useStreak();
@@ -149,7 +151,6 @@ export function StreakTab() {
   const prefs = usePrefs();
   const saved = useSavedStories();
   const wins = useGuessWins();
-  const [settingsOpen, setSettingsOpen] = useState(false);
 
   // Milestones earned since the reader last looked pop once, in turn.
   const earned = streak
@@ -162,6 +163,8 @@ export function StreakTab() {
     const seen = getSeenBadges();
     return earned.filter((k) => !seen.includes(k));
   });
+  // The badges stay folded away unless there is a new one to unlock.
+  const [badgesOpen, setBadgesOpen] = useState(() => newBadges.length > 0);
   // The milestones sit low on the page. A new one waits, looking locked, until
   // the reader scrolls to it, then unlocks in front of them.
   const badgesRef = useRef<HTMLUListElement>(null);
@@ -178,7 +181,7 @@ export function StreakTab() {
     );
     observer.observe(el);
     return () => observer.disconnect();
-  }, [badgesShown, loaded]);
+  }, [badgesShown, loaded, badgesOpen]);
   useEffect(() => {
     if (badgesShown && earnedKey) markBadgesSeen(earnedKey.split(","));
   }, [badgesShown, earnedKey]);
@@ -207,7 +210,9 @@ export function StreakTab() {
 
   const friends = `Send ${APP_NAME} to ${INVITES_PER_FREEZE} friends`;
 
-  let title: string;
+  // One line under the number. A headline only for a moment that earns one:
+  // the day just done, or a streak that can still be brought back.
+  let title: string | null = null;
   let sub: string;
   if (streak.repair && !celebrate) {
     title = `Save your ${streak.repair.days} day streak`;
@@ -216,36 +221,36 @@ export function StreakTab() {
     title = milestoneTitle(n) ?? `Day ${n} done!`;
     sub = `Come back tomorrow to make it ${n + 1}.`;
   } else if (streak.doneToday) {
-    title = "Today’s done.";
-    sub = `Come back tomorrow to make it ${n + 1}.`;
+    sub = `Done for today. Come back tomorrow to make it ${n + 1}.`;
   } else if (n > 0) {
-    title = "Keep it going";
     sub = `Read ${plural(left, "more story", "more stories")} today to make it ${n + 1}.`;
   } else if (streak.total > 0) {
-    title = "Start a new streak";
-    sub = `Read ${plural(goal, "story", "stories")} today to light the flame.`;
+    sub = `Read ${plural(goal, "story", "stories")} today to start a new streak.`;
   } else {
-    title = "Start your streak";
-    sub = `Read ${plural(goal, "story", "stories")} in a day to light the flame.`;
+    sub = `Read ${plural(goal, "story", "stories")} in a day to start your streak.`;
   }
 
   const cal = monthCalendar(streak);
-  const monthDays = cal.weeks.flat().filter((d) => d?.done).length;
 
-  // Streak freezes: how many are ready, and how to earn the next.
+  // Streak freezes. With one in hand the row says what it is for and no more.
   const next = streak.nextFreezeIn;
-  const earn = next === null ? "" : `Read ${plural(next, "more day", "more days")} to earn ${streak.freezes > 0 ? "another" : "one"}.`;
-  const freezeLine = streak.repair
-    ? `${friends} today to bring back your ${streak.repair.days} day streak.`
-    : streak.freezes > 0
-      ? `${streak.freezes} ready. Miss a day and your streak stays safe.${earn ? ` ${earn}` : ""}`
-      : `None left. ${friends} to get one now, or ${earn.charAt(0).toLowerCase()}${earn.slice(1)}`;
+  const outOfFreezes = streak.freezes === 0;
+  let freezeLine = "Covers a day you miss.";
+  if (streak.repair) {
+    freezeLine = `${friends} today to bring your streak back.`;
+  } else if (outOfFreezes) {
+    freezeLine =
+      next === null
+        ? `None left. Send to ${INVITES_PER_FREEZE} friends for one now.`
+        : `None left. Read ${plural(next, "more day", "more days")} to earn one, or send to ${INVITES_PER_FREEZE} friends for one now.`;
+  }
+  const all = badges(streak, saved?.length ?? 0, wins);
 
   return (
-    <section className="tab-page" aria-labelledby="streak-title">
-      <header className="tab-head">
-        <h1 id="streak-title">Streak</h1>
-      </header>
+    <section className="tab-page streak-page" aria-labelledby="streak-title">
+      <h1 id="streak-title" className="sr-only">
+        Streak
+      </h1>
 
       <div
         className="streak-hero"
@@ -284,8 +289,21 @@ export function StreakTab() {
           <span className="sr-only">{n} </span>
           day streak
         </p>
-        <h2 className="streak-hero-title">{title}</h2>
+        {title && <h2 className="streak-hero-title">{title}</h2>}
         <p className="streak-hero-sub">{sub}</p>
+        {/* Today's goal, as a thin bar under the line that states it. */}
+        {!streak.doneToday && goal > 0 && (
+          <div
+            className="goal-bar"
+            role="progressbar"
+            aria-label="Today's goal"
+            aria-valuemin={0}
+            aria-valuemax={goal}
+            aria-valuenow={seen}
+          >
+            <i style={{ "--w": `${(seen / goal) * 100}%` } as CSSProperties} />
+          </div>
+        )}
         {streak.justFrozen > 0 && (
           <p className="freeze-note">
             <Snowflake aria-hidden="true" />
@@ -298,62 +316,8 @@ export function StreakTab() {
       {/* A streak worth losing is the moment a profile makes sense (only when profiles are on). */}
       <KeepSafeRow streak={n} />
 
-      {/* The long view, kept to one line: the yearly goal (lib/year-goal.ts). */}
-      <YearGoal />
-
-      <WeekCard />
-
-      <div className="goal-card">
-        <div className="goal-row">
-          <span>Today</span>
-          <span>
-            {streak.doneToday ? "Goal reached" : `${seen} of ${plural(goal, "story", "stories")}`}
-          </span>
-        </div>
-        <div
-          className="goal-bar"
-          role="progressbar"
-          aria-label="Today's goal"
-          aria-valuemin={0}
-          aria-valuemax={goal}
-          aria-valuenow={seen}
-        >
-          <i style={{ "--w": `${goal > 0 ? (seen / goal) * 100 : 0}%` } as CSSProperties} />
-        </div>
-        <button type="button" className="settings-link goal-change" onClick={() => setSettingsOpen(true)}>
-          Daily goal: {plural(prefs.goal, "story", "stories")}. Change
-        </button>
-      </div>
-
-      <div className="freeze-card" data-empty={streak.freezes === 0 ? "" : undefined}>
-        <div className="freeze-row">
-          <span className="freeze-icon" aria-hidden="true">
-            <Snowflake />
-          </span>
-          <div className="freeze-text">
-            <h2>Streak freeze</h2>
-            <p>{freezeLine}</p>
-          </div>
-          <span className="freeze-pips" role="img" aria-label={`${streak.freezes} of ${MAX_FREEZES} ready`}>
-            {Array.from({ length: MAX_FREEZES }, (_, i) => (
-              <i key={i} data-on={i < streak.freezes ? "" : undefined} />
-            ))}
-          </span>
-        </div>
-        {/* Always there: sending the app on is how it grows. Two sends earn a
-            freeze while there is room for one; every send counts toward a badge. */}
-        <FreezeInvite sent={streak.invites} invited={streak.invited} full={streak.freezes >= MAX_FREEZES} />
-      </div>
-
       <section className="cal" aria-labelledby="cal-title">
-        <div className="cal-head">
-          <h2 id="cal-title">{cal.title}</h2>
-          {monthDays > 0 && (
-            <span>
-              {monthDays} {monthDays === 1 ? "day" : "days"} read
-            </span>
-          )}
-        </div>
+        <h2 id="cal-title">{cal.title}</h2>
         <div className="cal-grid">
           {WEEKDAY_LETTERS.map((l, i) => (
             <span key={i} className="cal-letter" aria-hidden="true">
@@ -381,6 +345,70 @@ export function StreakTab() {
         </div>
       </section>
 
+      <div className="s-list">
+        <div className="s-row" data-open={outOfFreezes || streak.repair ? "" : undefined}>
+          <span className="s-row-text">
+            <strong>Streak freeze</strong>
+            <span>{freezeLine}</span>
+          </span>
+          <span className="freeze-pips" role="img" aria-label={`${streak.freezes} of ${MAX_FREEZES} ready`}>
+            {Array.from({ length: MAX_FREEZES }, (_, i) => (
+              <i key={i} data-on={i < streak.freezes ? "" : undefined} />
+            ))}
+          </span>
+        </div>
+        {(outOfFreezes || streak.repair) && <FreezeInvite sent={streak.invites} />}
+
+        {/* The weekly recap and the yearly goal: a line each, opening what they always opened. */}
+        <WeekCard />
+        <YearGoal />
+
+        <button
+          type="button"
+          className="s-row"
+          aria-expanded={badgesOpen}
+          aria-controls="badges"
+          onClick={() => setBadgesOpen((open) => !open)}
+        >
+          <span className="s-row-text">
+            <strong>
+              Milestones
+              {newBadges.length > 0 && !badgesShown && <em className="s-tag">New</em>}
+            </strong>
+          </span>
+          <span className="s-row-go">
+            {earned.length} of {all.length}
+            <ChevronDown aria-hidden="true" data-open={badgesOpen ? "" : undefined} />
+          </span>
+        </button>
+      </div>
+
+      {badgesOpen && (
+        <ul className="badges" id="badges" ref={badgesRef}>
+          {all.map((b) => {
+            const Icon = b.icon;
+            const fresh = newBadges.indexOf(b.key);
+            const earned = b.have >= b.need && (fresh < 0 || badgesShown);
+            return (
+              <li
+                key={b.key}
+                data-earned={earned ? "" : undefined}
+                data-new={fresh >= 0 && badgesShown ? "" : undefined}
+                style={{ "--badge": b.color, "--i": Math.max(0, fresh) } as CSSProperties}
+              >
+                <span className="badge-coin" aria-hidden="true">
+                  <Icon />
+                </span>
+                <span className="badge-title">{b.title}</span>
+                <span className="badge-progress">
+                  {earned ? "Earned" : `${Math.min(b.have, b.need)} of ${b.need}`}
+                </span>
+              </li>
+            );
+          })}
+        </ul>
+      )}
+
       <dl className="streak-stats">
         <div>
           <dt>Best streak</dt>
@@ -395,35 +423,6 @@ export function StreakTab() {
           <dd>{streak.stories}</dd>
         </div>
       </dl>
-
-      <h2 className="tab-section-title">Milestones</h2>
-      <ul className="badges" ref={badgesRef}>
-        {badges(streak, saved?.length ?? 0, wins).map((b) => {
-          const Icon = b.icon;
-          const fresh = newBadges.indexOf(b.key);
-          const earned = b.have >= b.need && (fresh < 0 || badgesShown);
-          return (
-            <li
-              key={b.key}
-              data-earned={earned ? "" : undefined}
-              data-new={fresh >= 0 && badgesShown ? "" : undefined}
-              style={{ "--badge": b.color, "--i": Math.max(0, fresh) } as CSSProperties}
-            >
-              <span className="badge-coin" aria-hidden="true">
-                <Icon />
-              </span>
-              <span className="badge-title">{b.title}</span>
-              <span className="badge-progress">
-                {earned ? "Earned" : `${Math.min(b.have, b.need)} of ${b.need}`}
-              </span>
-            </li>
-          );
-        })}
-      </ul>
-
-      <StreakKept />
-
-      <SettingsSheet open={settingsOpen} onOpenChange={setSettingsOpen} />
     </section>
   );
 }

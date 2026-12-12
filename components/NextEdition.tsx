@@ -3,7 +3,6 @@
 import { ArrowRight } from "lucide-react";
 import { useEffect, useState } from "react";
 import {
-  dueClock,
   latestEditionDate,
   nextEditionAt,
   openLatestEdition,
@@ -76,15 +75,12 @@ export function NextEdition({
   }
 
   return (
-    <>
-      <p className="end-next">
-        {lead ? `${lead} ` : ""}New stories in{" "}
-        {/* role="timer": screen readers read it when asked, not every minute. */}
-        <strong className="end-count-down" role="timer">
-          {untilLabel(left)}
-        </strong>
-      </p>
-      <p className="end-small">A fresh edition every day at {dueClock(due)}.</p>
-    </>
+    <p className="end-next">
+      {lead ? `${lead} ` : ""}New stories in{" "}
+      {/* role="timer": screen readers read it when asked, not every minute. */}
+      <strong className="end-count-down" role="timer">
+        {untilLabel(left)}
+      </strong>
+    </p>
   );
 }
