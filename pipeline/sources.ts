@@ -2276,8 +2276,8 @@ export const SOURCES: Source[] = [
     homepage: "https://news.ncsu.edu/",
     categories: ["science", "planet", "animals"],
     originality: 3,
-    enabled: true,
-    notes: "Added 2026-12-13: its feed carries the article, or its page may be read, so its stories can run at full length. Probed that day with our own reader.",
+    enabled: false,
+    notes: "Tried 2026-12-13: the feed answers from a home connection but gives HTTP 410 to GitHub's machines, where the pipeline runs. Left off.",
   },
   {
     id: "vanderbilt-news",

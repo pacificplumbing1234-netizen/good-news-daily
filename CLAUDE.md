@@ -435,7 +435,8 @@ Blake asked for an audit of the app against everything asked for so far.
 
 - **Proven by a real day (these were "not checked" in the nineteenth to twenty-first batches)**: the timer built the 2026-12-13 edition by itself at 3:11am Pacific; it started a top-up by itself when the edition was under 30; `collect.yml` ran about every two hours on main and its inbox reached the build; no run failed in three days. The Sunday "New" recap card and its player were looked at on the dev site and work.
 - **Trial runs delay the day's top-up.** The timer starts a top-up only when no `daily.yml` run of any kind has started in the last two and a half hours, and trial runs on a branch count. After a session of trial runs on a day that is under 30, start one by hand (`gh workflow run daily.yml --ref main -f topup=true`).
-- **Open, told to Blake, waiting for his pick**:
+- **His answer the same day: "Do 1, 2, 6 and 5, skip 3 entirely and explain 4 better."** Items 1, 2, 5 and 6 are done (twenty-eighth batch, below). **Item 3 is dropped: do not add another way into search.** Item 4 was explained with a before and after picture and waits for his yes or no.
+- **The list as it was put to him**:
   1. Weekends fall short of 30 (Sunday 2026-12-13 reached 21 by mid-morning; the top-up found 4 keepers in 45 new items). The About page says "Thirty or more stories a day". Levers: bank more weekday stories for the weekend (a longer reserve, a lower weekday ceiling), and soften the About wording until a full week proves it.
   2. About a quarter of stories stay at two sentences because their publishers turn AI readers away. Phys.org and Medical Xpress were 20 of the first 113 stories. Lever: add sources whose pages may be read (university and press-release feeds) and lean less on those two.
   3. Search can only be reached from the Saved tab and Settings.
@@ -444,3 +445,22 @@ Blake asked for an audit of the app against everything asked for so far.
   6. The text size setting does not reach the game's story text or the search results.
 - **Waiting on Blake, as before**: the Pexels key (5 of 113 stories had no photo), a contact address (the About page still says "Tell us on GitHub", and publishers are now told they can ask for their pages to be left unread), a pass on a real phone. Parked at his request: the web address and accounts.
 - The feed health file lists 113 feeds, from before the 38 added on 2026-12-12; Monday's run refreshes it.
+
+## Twenty-eighth batch (2026-12-13, later): weekends, full-length stories, saved stories, text size
+
+Blake picked four of the audit's six items.
+
+- **Weekends (item 1).** Sunday's and Monday's editions are built from weekend news and run short. Three changes, all in `pipeline/select.ts`, `pipeline/store.ts` and `pipeline/run.ts`:
+  - **The reserve also banks runner-ups** (score 5), the best 30 (`RESERVE_RUNNER_UPS`). A weekday turns away two or three dozen it has no use for; a weekend needs them. A banked runner-up is still a runner-up when read back (`keep` is false under 6), so it runs only on the rungs that fill a short day. In `seen.json` only what is actually banked is marked `reserved`.
+  - **Entries keep five days** (`RESERVE_DAYS`, was four), so Wednesday's leftovers reach Monday.
+  - **Friday's and Saturday's editions stop at 32** (`WEEKEND_SAVING_SIZE`, `editionSizeFor`), not 36: they are built from weekday news and the surplus waits for the two thin days.
+  - The About page says "About thirty stories a day" (it said "Thirty or more"). Put the stronger wording back only after a full week of 30s.
+- **Full-length stories (item 2).**
+  - Before selection the pipeline asks, of the site's rules alone, whether each candidate's page could be read (`canRead` in `pipeline/page.ts`; no page is fetched). A candidate with a short feed text and a page that may not be read is "short only": it can never be more than two sentences.
+  - **Between equal scores, selection takes a story that can be told in full first**, and a publisher's short-only stories get **two places on a normal day** (`MAX_SHORT_ONLY_PER_SOURCE`) instead of four. The limit lifts with the others when a day is short: a strong two-sentence story still beats a runner-up. The final cut also prefers, at the same score, a card that got its longer summary.
+  - **24 sources added, 23 on** (174 enabled; NC State's feed answers 410 to GitHub's machines). All have a feed that carries the article or a page that may be read: Futurity, EPFL, Caltech, ESO, ESA, bioGraphic, Utility Dive, Health Policy Watch, Earth.com, IEEE Spectrum, Universe Today, Science News Explores, Woods Hole, MBARI, Scripps Oceanography, Wetlands International, and the news desks of Michigan, Washington, UT Austin, Wisconsin, Vanderbilt, UC Riverside and British Columbia. About 105 were probed in two rounds; the rest had no feed, refused our reader, were stale, or turn AI readers away with a short feed (SciTechDaily, ScienceAlert, Sci.News, PV Tech, electrive, InsideEVs, Discover).
+  - **When probing a source from now on, check readability too**: feed text of 200 words or more, or `canRead` true and a page that gives an article. A source that is neither only adds two-sentence stories.
+- **Trial on the same Sunday** (rebuilt from scratch, nothing published): 27 stories across 9 types, against 22 across 7 that morning without these changes; 21 of 32 written cards had five sentences and 5 had two; short-only publishers took 5 of the 27. Earth.com supplied 5 (a new source with full feed text): watch that it does not crowd a normal day (the usual limit of four per publisher applies then). Cost 7 cents, because 13 runner-ups were written to fill the day. The weekday bank was empty, so this is the floor: next weekend should do better.
+- **Saved stories (item 5)** (`refreshSaved` in `lib/saved.ts`): when the Saved tab opens, each saved copy is replaced once by its edition's current version of the story (`/editions/<date>/stories.json`), on a day after the edition's own, and marked `fresh`. Up to eight editions are asked for per visit. A story no longer in its edition keeps its copy.
+- **Text size (item 6)** now also scales the story in Today's number and the search results.
+- **Not checked**: a weekend with a full weekday bank behind it (first chance 2026-12-20), and Friday's ceiling of 32 in a real build (2026-12-18).
