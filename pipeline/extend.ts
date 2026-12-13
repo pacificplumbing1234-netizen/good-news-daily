@@ -27,7 +27,8 @@ import { DATA_DIR, EDITIONS_DIR, readJson, writeJson } from "./store";
  * be read (pipeline/page.ts, the same rules as the daily run).
  */
 
-const BATCH = 5;
+// Small batches under a 16,000 token reply limit: see ENRICH_BATCH in enrich.ts.
+const BATCH = 4;
 
 const ExtendSchema = z.object({
   stories: z.array(z.object({ id: z.string(), more: z.array(z.string()), keywords: z.array(z.string()) })),
@@ -117,7 +118,7 @@ export async function extendEditions(
                 system,
                 user: `Add to these ${batch.length} stories.\n\n${JSON.stringify(payload, null, 1)}`,
                 schema: ExtendSchema,
-                maxTokens: 24000,
+                maxTokens: 16000,
               });
               for (const a of result.stories) answers.set(a.id, a);
               return;

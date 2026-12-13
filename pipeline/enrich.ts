@@ -5,11 +5,15 @@ import { titleTokens } from "./dedupe";
 import { callStructured, cleanCopy, describeError, isAuthError, loadPrompt } from "./llm";
 import type { Triaged } from "./triage";
 
-// Five at a time, with room for a long reply: the model's thinking counts
-// toward the same limit, and with a story's own page to read a batch of six
-// ran out of room once in the 2026-12-13 trial (ten did before the pages).
-export const ENRICH_BATCH = 5;
-const ENRICH_MAX_TOKENS = 24_000;
+// Four at a time. The model's thinking counts toward the reply limit, and with
+// a story's own page to read a batch of six ran out of room once in the
+// 2026-12-13 trial (ten did before the pages). The limit itself cannot simply
+// be raised: above 16,000 the SDK refuses a request that is not streamed
+// ("Streaming is required for operations that may take longer than 10
+// minutes"), which a trial with 24,000 found the hard way. Smaller batches
+// cost almost nothing extra, since the instructions are cached.
+export const ENRICH_BATCH = 4;
+const ENRICH_MAX_TOKENS = 16_000;
 /** The reason checkedMore gives for a sentence that repeats the source's wording. */
 const LIFTED = "lifted from the source";
 
