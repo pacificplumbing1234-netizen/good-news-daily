@@ -1,6 +1,6 @@
 {
   "date": "2026-12-13",
-  "generatedAt": "2026-12-13T13:45:07.032Z",
+  "generatedAt": "2026-12-13T16:55:23.336Z",
   "stories": [
     {
       "id": "78c9c63f3aa8",
@@ -748,14 +748,101 @@
         "alt": ""
       },
       "score": 5
+    },
+    {
+      "id": "d817455f0429",
+      "slug": "california-opens-world-s-largest-wildlife-overpass-for-mount",
+      "category": "planet",
+      "headline": "California opens world's largest wildlife overpass for mountain lions",
+      "summary": "Los Angeles County's new overpass carries wildlife across 10 lanes of Highway 101, the largest of its kind in the world. The bridge lets mountain lions move between the Santa Monica Mountains and open land to the north, where their habitat had been split.",
+      "more": "Vehicle strikes have killed 34 mountain lions here since 2002, on a road that sees over 170,000 cars daily. Wildlife began using the overpass for weeks before its December 2 opening, with a camera catching coyote pups playing on it at night. Native plants such as California poppies and white sage have taken root on the span, drawing birds, butterflies and bees.",
+      "whyItMatters": "A Colorado crossing saw 91% fewer collisions with bears, elk and moose in 10 months.",
+      "keywords": [
+        "wildlife crossing",
+        "mountain lions",
+        "california",
+        "los angeles",
+        "highway 101",
+        "wildlife overpass",
+        "santa monica mountains",
+        "animal migration"
+      ],
+      "stage": "milestone",
+      "keyNumber": {
+        "value": "34",
+        "label": "mountain lions killed by vehicles here since 2002"
+      },
+      "location": {
+        "label": "Los Angeles County, California",
+        "countryCode": "US",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Good News Network",
+        "url": "https://www.goodnewsnetwork.org/ca-opens-worlds-largest-wildlife-crossing-over-10-lane-highway/"
+      },
+      "publishedAt": "2026-12-13T15:00:18.000Z",
+      "image": {
+        "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Wallis-Annenberg-Wildlife-Crossing-CA-governors-office.jpeg",
+        "kind": "publisher",
+        "credit": "Photo: Good News Network",
+        "creditUrl": "https://www.goodnewsnetwork.org/ca-opens-worlds-largest-wildlife-crossing-over-10-lane-highway/",
+        "alt": "Photo from the Good News Network story",
+        "width": 1400,
+        "height": 770
+      },
+      "score": 9
+    },
+    {
+      "id": "16bd1fc1a8e1",
+      "slug": "wheeled-camera-system-objectively-scores-parkinson-s-symptom",
+      "category": "health",
+      "headline": "Wheeled camera system objectively scores Parkinson's symptoms in trials",
+      "summary": "A new system called PRIMS scores Parkinson's symptoms by analyzing video of a patient's movements, rather than relying on a clinician's subjective judgment. One session takes 10 to 12 minutes, and the software returns a 0 to 4 score within seconds.",
+      "more": "Co-founder Gord Genge waited four years for a diagnosis from a movement disorder specialist. The cart's cameras film patients doing standard tasks, including finger tapping, walking and speaking, which the software scores. It is awaiting FDA approval, and commercial use is possible by late 2028.",
+      "whyItMatters": "Gives clinicians a consistent score, so changes in a patient's condition are easier to track.",
+      "keywords": [
+        "parkinson disease",
+        "prims",
+        "parkinson diagnosis",
+        "artificial intelligence",
+        "computer vision",
+        "medical cameras",
+        "pragmaclin",
+        "fda approval"
+      ],
+      "stage": "clinical-trial",
+      "keyNumber": {
+        "value": "35 tasks",
+        "label": "standardized motor tasks filmed for each patient"
+      },
+      "location": {
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "New Atlas",
+        "url": "https://newatlas.com/medical-tech/prims-parkinsons-assessment-system/"
+      },
+      "publishedAt": "2026-12-13T15:03:00.000Z",
+      "image": {
+        "url": "https://assets.newatlas.com/dims4/default/82543ab/2147483647/strip/true/crop/5760x3840+0+0/resize/1440x960!/format/webp/quality/85/?url=https%3A%2F%2Fnewatlas-brightspot.s3.ap-southeast-2.amazonaws.com%2F0b%2F13%2F2dffc75d4400a96aa4254f0bd4a7%2Ffemale-doctor-working-senior-man-depositphotos-348323856-xl.jpg",
+        "kind": "publisher",
+        "credit": "Photo: New Atlas",
+        "creditUrl": "https://newatlas.com/medical-tech/prims-parkinsons-assessment-system/",
+        "alt": "Photo from the New Atlas story",
+        "width": 1440,
+        "height": 960
+      },
+      "score": 5
     }
   ],
   "affirmation": "New species hid in plain sight: a cat on a Bolivian road, a gecko on an Assam wall.",
   "firstCount": 14,
   "counts": {
-    "health": 5,
+    "health": 6,
     "science": 4,
-    "planet": 1,
+    "planet": 2,
     "energy": 4,
     "progress": 0,
     "community": 0,
