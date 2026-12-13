@@ -45,6 +45,7 @@
       "category": "science",
       "headline": "NASA's Roman telescope captures wreckage of galactic collision",
       "summary": "NASA's Roman Space Telescope imaged the remains of an ongoing galactic merger, showing streams of displaced stars, a torn-apart dwarf galaxy, and an active supermassive black hole. The image took just nine hours and lets astronomers reconstruct billions of years of cosmic history.",
+      "more": "Fornax A, on the edge of the Fornax Cluster, is about 3 billion years into a merger that continues today. Before, matching that detail meant piecing together over 100 separate frames. Gravity tore apart a smaller companion galaxy, and its stars now form a large ring reaching out from Fornax A.",
       "keywords": [
         "nasa",
         "roman space telescope",
@@ -81,6 +82,7 @@
       "category": "health",
       "headline": "Weight-loss drug Mounjaro linked to lower infection death risk",
       "summary": "A large study linked tirzepatide, sold as Mounjaro, to lower risks of heart complications and serious infections. Patients on it had a 36% lower risk of infection-related hospital stays and a 60% lower risk of dying from infections than those on a diabetes treatment.",
+      "more": "A team from the Technical University of Munich and Harvard Medical School mined US insurance records for patients with diabetes and obesity. Over a year, tirzepatide users had heart attacks, strokes or deaths at a 2.9 percent rate, against 4.4 percent for sitagliptin users. Excess body fat appears to fuel inflammation that can weaken immune defenses, and whether that benefit holds without weight loss remains untested.",
       "whyItMatters": "Points to benefits beyond weight loss, from a large patient study",
       "keywords": [
         "mounjaro",
@@ -122,6 +124,7 @@
       "category": "science",
       "headline": "NASA's Roman telescope snaps billion-pixel image of 2 million stars",
       "summary": "Roman captured a billion-pixel panorama of the Carina Nebula Complex, showing more than 2 million stars in fine detail. The image took nine hours, and the telescope could help scientists better understand how stars live and die.",
+      "more": "Roughly 7,500 light-years away lies the Carina Nebula, an active patch of the Milky Way where new stars form as others die. Older instruments would have needed over a month to cover this much sky at such sharpness. Roman's planned Galactic Plane Survey will chart billions of stars across the Milky Way, including some hidden behind dense dust.",
       "keywords": [
         "nasa",
         "roman space telescope",
@@ -202,6 +205,7 @@
       "category": "science",
       "headline": "Physicists find strongest evidence yet for rare Higgs boson decay",
       "summary": "Physicists have found their strongest evidence yet for a Higgs boson decay that happens about one time in 5,000. The findings support the Standard Model of particle physics and bring scientists closer to confirming a long-sought prediction.",
+      "more": "Adding older Run 2 data lifted the signal to 4.3 standard deviations, while 3.0 was expected. The team sorted events into 23 groups by how each Higgs was likely made, then checked the background against nine billion simulated Drell-Yan events. Compared with the Standard Model, the measured decay rate is 1.45 times the prediction, consistent with it within uncertainty.",
       "whyItMatters": "Connects to how fundamental particles get their mass",
       "keywords": [
         "higgs boson",
@@ -520,6 +524,7 @@
       "category": "science",
       "headline": "Twin cyclones spin in opposite directions near the Equator",
       "summary": "Two tropical storms, Bertrand and Kaani, swirled in opposite directions close to Earth's midline in the Indian Ocean. Scientists have never seen a cyclone cross the Equator, which makes this a rare sight.",
+      "more": "Kaani hit the Maldives, the first storm to make landfall there since 1878, though no major damage was reported. Westerly winds along the facing edges of the two storms let each one feed the other's strength, a meteorologist said. The Coriolis effect, from Earth's rotation, fades to zero at the Equator, so storms there are hard to start.",
       "keywords": [
         "cyclones",
         "twin cyclones",
@@ -598,7 +603,7 @@
       "category": "health",
       "headline": "Freezing breast tumors succeeds in phase III trial",
       "summary": "A less invasive outpatient procedure freezes breast cancer tumors, depriving cells of oxygen and destroying them. A new phase III trial of the procedure reports a 100% success rate.",
-      "more": "Surgery has long been the standard treatment for early-stage breast cancer, but it can carry risks and require anesthesia and recovery.",
+      "more": "Across 15 centers in Brazil, chance decided which of 163 patients got freezing and which got surgery. After an average of 7.3 months, doctors found no returning tumors and no leftover cancer on imaging. Patients who had the freezing treatment went home the same day and were back to their usual routines by the next day.",
       "whyItMatters": "A less invasive outpatient alternative to surgery for early-stage breast cancer.",
       "keywords": [
         "breast cancer",
@@ -639,6 +644,7 @@
       "category": "learning",
       "headline": "A 7,000-year-old stone wall lies under the Atlantic off Brittany",
       "summary": "An underwater find off Brittany, France, reveals a massive stone wall about 7,000 years old. It shows how ancient people faced a rising sea.",
+      "more": "A retired geologist, Yves Fouquet, spotted a straight line on seabed charts in 2017 that made no geological sense. Divers confirmed it is 120 meters long and up to two meters high, with large standing stones rising along its crest. Its purpose is still debated, with one idea being a fish trap and another a barrier holding back the sea.",
       "whyItMatters": "Reported to rewrite how experts understand European prehistory.",
       "keywords": [
         "brittany",
@@ -919,6 +925,7 @@
       "category": "health",
       "headline": "FDA approves first treatment for rare, life-threatening enzyme disorder",
       "summary": "The FDA approved Kindosys, a sodium dichloroacetate drug, to treat primary pyruvate dehydrogenase complex deficiency. It is the first approved therapy for this rare, life-threatening disease.",
+      "more": "In a comparison with matched untreated patients, those given the drug had about an 83% lower risk of death over 3.5 years. Before starting, a genetic test shows how each patient processes the drug, which sets the dose. Reported serious risks include peripheral nerve damage and ketoacidosis, a dangerous acid buildup in the blood.",
       "keywords": [
         "fda approval",
         "kindosys",
@@ -1039,6 +1046,7 @@
       "category": "science",
       "headline": "Scientists build a tree-shaped molecule smaller than a hair's width",
       "summary": "Scientists have built a fir tree-shaped molecule from 39 carbon atoms and 17 hydrogen atoms. It is 1/50,000th the width of a human hair and can only be seen with specialist microscopes.",
+      "more": "The team also made the molecule twinkle, a playful nod to the giant festive trees that capital cities compete to light.",
       "keywords": [
         "tiny christmas tree",
         "fir tree molecule",
@@ -1165,6 +1173,7 @@
       "category": "animals",
       "headline": "Scientists map 62,566 cells in the immortal jellyfish",
       "summary": "Researchers mapped the cells of the immortal jellyfish to learn how it turns back its age. The jellyfish can also rebuild itself into a brand-new body, according to the report.",
+      "more": "Surviving stem cells supply only about 11% of the cyst, and most new tissue comes from adult muscle, skin and gut cells switching into a different cell type. A master gene called Nuclear Factor I surges during the change, and aging jellyfish that failed to switch it on died instead of rebuilding. Sequencing found no new DNA mutations between original and rebuilt polyps, and the protective chromosome caps stayed full length.",
       "keywords": [
         "immortal jellyfish",
         "jellyfish cells",

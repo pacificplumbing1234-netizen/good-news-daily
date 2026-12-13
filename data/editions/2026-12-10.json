@@ -119,6 +119,7 @@
       "category": "planet",
       "headline": "Activists save Lithuanian old-growth oak forest from logging through fundraiser",
       "summary": "Activists raised funds to acquire one of the few remaining old-growth woodlands in Lithuania, protecting oaks aged 130 to 140 years. The forest also shelters wildlife including the Ural owl, capercaillie and grey-headed woodpecker.",
+      "more": "Donations from 1,398 people and businesses paid €150,000 for the land within a single month. The plot, known as Balbieriškis forest, is under 40 acres, yet it also carries wartime history as a ground for Lithuanian partisans. Founded in 2020, the Primeval Forests Fund now protects 1,174 acres across 49 plots after six years of work.",
       "whyItMatters": "Keeps habitat intact for owls, woodpeckers and mature oaks.",
       "keywords": [
         "lithuania",
@@ -158,6 +159,7 @@
       "category": "energy",
       "headline": "Electric cars outsell petrol-only cars across the European Union",
       "summary": "More people bought fully electric cars than petrol-only cars in the European Union over the past year. The shift marks a threshold in the region's move away from petrol.",
+      "more": "Over the year to October, battery-electric models took 23 percent of new sales, narrowly ahead of gasoline at 22 percent. Electric models now outsell gasoline-only cars in 12 of the bloc's 27 countries, according to the energy think tank Ember. Germany's new grants and France's renewed leasing scheme together account for 61 percent of the bloc's sales growth.",
       "whyItMatters": "Signals a shift away from petrol-powered driving across the region.",
       "keywords": [
         "electric cars",
@@ -313,6 +315,7 @@
       "category": "planet",
       "headline": "Fire management cuts late-season savanna fires in Australia",
       "summary": "A study found sustained fire management reduced late-dry-season fires in Australia's tropical savannas by more than two-thirds. The projects covered 17 million hectares, roughly the size of Cambodia.",
+      "more": "Researchers checked 30 years of satellite fire records across 41 long-running projects, from the Kimberley to Cape York. Late-season burning fell 71 percent, while early-season fire almost tripled, yet the total area burned dropped 17 percent. Projects earn carbon credits by setting fires early, and they have prevented over 13 million metric tons of carbon dioxide equivalent emissions.",
       "whyItMatters": "Less late-season burning helps protect the savanna ecosystem.",
       "keywords": [
         "savanna fires",
@@ -389,6 +392,7 @@
       "category": "health",
       "headline": "Malaria control has saved 15 million lives since 2000",
       "summary": "Global malaria efforts are estimated to have prevented 2.5 billion cases and saved 15 million lives since 2000, according to WHO. The agency said progress is slowing.",
+      "more": "Children under five account for nearly three in four of the roughly 634,000 deaths recorded last year. Malaria funding reached only $3.55 billion in 2025, about 38 per cent of what control efforts needed. The invasive mosquito Anopheles stephensi, which thrives in cities as well as villages, has been found in nine African countries since 2015.",
       "whyItMatters": "Fewer people getting sick or dying from a disease spread by mosquitoes.",
       "keywords": [
         "malaria",
@@ -464,6 +468,7 @@
       "category": "science",
       "headline": "Light tweaks make spirulina a sustainable source of vitamin B12",
       "summary": "Scientists changed light conditions so spirulina produces biologically active vitamin B12 that rivals beef. It is presented as a way to tackle a deficiency affecting over a billion people, with less reliance on meat and dairy.",
+      "more": "Ordinary spirulina mostly holds a look-alike form of B12 that the human body cannot use. Over 98% of the B12 in the specially grown spirulina was the active form that the body can use. The grow system runs on geothermal power at Iceland's Hellisheiði park, and its B12 level held steady across nine months.",
       "whyItMatters": "Over a billion people face the deficiency this finding could help address.",
       "keywords": [
         "spirulina",
@@ -501,7 +506,7 @@
       "category": "energy",
       "headline": "US solar capacity passes 300 gigawatts, a major milestone",
       "summary": "The United States passed 300 gigawatts of cumulative solar capacity in the third quarter of 2026. Solar and storage made up 76% of new grid capacity added in 2026.",
-      "more": "Bipartisan permitting reform, recently passed, is set to cut development delays and push down electricity prices.",
+      "more": "The industry installed 10.4 GW of new capacity in the third quarter, and near-term forecasts rose 5.4% from the previous quarter. Texas overtook California as the state with the most installed solar, and Arizona logged its largest quarter on record. Home installations fell to their lowest quarterly level in six years, though a modest recovery is expected from 2027.",
       "whyItMatters": "Shows solar growing fast as a source of new electricity across the country.",
       "keywords": [
         "solar power",
@@ -619,6 +624,7 @@
       "category": "progress",
       "headline": "Nearly 4 million Syrians return home after two years of transition",
       "summary": "The UN refugee agency says nearly 4 million Syrian refugees and displaced people have gone home since the political transition. It urges continued international support because humanitarian funding is falling short.",
+      "more": "About 1.86 million of those came back from abroad, while 2.11 million moved home within Syria.",
       "whyItMatters": "Families who fled can return home, though aid funding remains short.",
       "keywords": [
         "syria",
@@ -695,6 +701,7 @@
       "category": "planet",
       "headline": "England's rivers and estuaries host more fish species than two decades ago",
       "summary": "Fish biodiversity in England's rivers and estuaries increased over the past two decades, according to a new study led by Queen Mary University of London. Migratory species such as Atlantic salmon and European eel have continued to decline.",
+      "more": "The team examined more than 25,000 fish surveys that the Environment Agency carried out at 2,590 sites between 2000 and 2023. Resident freshwater and coastal species mostly increased, led by herring, minnow and common goby, while invasive non-native fish fell overall. Lead author Professor Iwan Jones, a freshwater ecologist at Queen Mary, argues English rivers are probably cleaner now than in the past, despite sewage stories.",
       "whyItMatters": "Shows rivers and estuaries supporting a wider range of fish species.",
       "keywords": [
         "england rivers",
@@ -734,6 +741,7 @@
       "category": "energy",
       "headline": "America's first offshore wind project marks ten years of power",
       "summary": "Environmental advocates are celebrating ten years of offshore wind power in the US. December 12 marks a decade since America's first offshore wind project, which advocates say provides clean, affordable, and reliable power.",
+      "more": "Block Island's five turbines initially ran at just 10% capacity, sending surplus power to the mainland and retiring the island's diesel generators. Since then, more than 200 turbines have gone up along the East Coast, with Vineyard Wind 1 and Revolution Wind now producing power. Advocates across eleven states are holding more than 15 events from December 8 to 17 to promote the sector's gains.",
       "whyItMatters": "Communities gain clean, affordable, and reliable electricity from offshore wind.",
       "keywords": [
         "offshore wind",
@@ -847,7 +855,7 @@
       "category": "kindness",
       "headline": "Teen sells chicken eggs to fund school supplies in Zimbabwe",
       "summary": "A 14-year-old from Fort Worth has spent two years raising chickens and selling eggs. The money goes to a nonprofit that buys school supplies for students in Zimbabwe, where his family has roots.",
-      "more": "Masimba Nathan Masenda started the project simply to provide eggs for his own household.",
+      "more": "He started out only to supply eggs for his household, then began selling them to people at his church. In summer 2024 he travelled to Zimbabwe and taught mathematics to elementary pupils there. Through his church's monthly REVIVE program, he also helps give food and supplies to homeless people in downtown Fort Worth.",
       "whyItMatters": "Students in Zimbabwe gain school supplies through a teenager's egg sales.",
       "keywords": [
         "fort worth",
@@ -887,6 +895,7 @@
       "category": "science",
       "headline": "Drone collects humpback whale DNA from blows without disturbing the animals",
       "summary": "Researchers flew a drone through the blows of humpback whales foraging off British Columbia, Canada, and collected genetic material. The method avoids the usual approach of pulling a tiny skin and blubber sample from the animals.",
+      "more": "Only 22 of the 58 blow samples were good enough to yield whole genomes, a first for drone collection. About 84 percent of the DNA came from the whales, with the rest from microbes in their airways. Blow samples from two whales matched skin and blubber samples from the same animals, and they correctly showed each whale's sex.",
       "whyItMatters": "Lets scientists study whale DNA without bothering the animals.",
       "keywords": [
         "humpback whales",
@@ -965,7 +974,7 @@
       "category": "planet",
       "headline": "Rainfall returns to Sahel, reviving farms and endangered wildlife",
       "summary": "Decades of higher annual rainfall have refilled rivers, lakes, and underground water across the Sahel region. Farmers and endangered wildlife are benefiting from the revival.",
-      "more": "Stretching across Africa along the southern edge of the Sahara, the region has long been linked with drought, famine, and advancing desert sands.",
+      "more": "In 2024, Lake Chad grew past 9,000 square miles, close to its 1960s size and about ten times its mid-1980s extent. Farmers in southern Niger have helped roughly 200 million trees regenerate on cropland. Water tables in parts of Niger have climbed roughly 13 feet, and wells over a larger area are filling back up.",
       "whyItMatters": "Farmers and endangered animals gain water after decades of drought.",
       "keywords": [
         "sahel",
@@ -1041,6 +1050,7 @@
       "category": "kindness",
       "headline": "Dozens of Queensland farmers volunteer to harvest injured firefighter's barley",
       "summary": "Dozens of farmers in Queensland, Australia, have volunteered to harvest the barley of a firefighter who was hurt battling blazes in his hometown. He is a farmer, firefighter, and father of four, and he had responded to a major crop fire in the region.",
+      "more": "More than 30 vehicles joined a convoy that brought in the crop in a few hours, work that would normally take days. Matt Brady and Mark Roberts, two local farmers, organized the help, which brought trucks, headers and chaser bins. His middle name became 'Slow' in support of road and workplace safety.",
       "whyItMatters": "Shows neighbors stepping up to support a community member after an injury.",
       "keywords": [
         "queensland",
@@ -1080,6 +1090,7 @@
       "category": "energy",
       "headline": "San José requires data centers to use renewable energy",
       "summary": "San José approved new standards for data centers, bucking a wider trend of moratoriums. Under the rules, data centers must use renewable energy and either recycled water or low-water systems.",
+      "more": "City staff estimate a 99-megawatt data center would bring in $7 million a year in utility and property taxes. Developers must also pay fees for affordable housing and for the extra grid load their projects add. Councilmember Pamela Campos alone voted no, having sought a 45-day pause to study health impacts; the vote was 10 to 1.",
       "whyItMatters": "Cuts water use and pushes data centers toward cleaner power.",
       "keywords": [
         "san jose",
@@ -1117,6 +1128,7 @@
       "category": "progress",
       "headline": "Supreme Court upholds wage and safety rules for detained people",
       "summary": "The US Supreme Court turned down appeals from Geo Group, leaving in place protections for people in civil confinement. The decisions confirm that states can apply minimum wage standards to them and check on their health and safety.",
+      "more": "Washington sued the company in 2017, arguing that detainees earning $1 a day at its Tacoma facility broke state wage law. Geo Group argued it was entitled to the federal government's immunities, so state pay and safety rules did not apply. Immigrant advocates in California, who have similar cases pending, welcomed the decision and hope their own cases can move forward.",
       "whyItMatters": "People held in civil confinement stay covered by wage and safety protections.",
       "keywords": [
         "supreme court",
@@ -1155,6 +1167,7 @@
       "category": "science",
       "headline": "NASA's Roman telescope shares first images while still en route",
       "summary": "NASA's Nancy Grace Roman Space Telescope has taken its first images, though it is still traveling to its final destination. Over the next several years it will capture fine detail across vast areas of space, hunting exoplanets and probing dark matter.",
+      "more": "Its 300-megapixel Wide Field camera sees in infrared and can survey the sky about 1,000 times faster than Hubble. A coronagraph blocks starlight so the telescope can view faint planets orbiting them, much like noise-cancelling headphones. Planned for five years, the mission now has fuel for 22 years of data collection.",
       "keywords": [
         "nasa",
         "roman space telescope",

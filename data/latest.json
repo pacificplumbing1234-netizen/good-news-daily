@@ -8,6 +8,7 @@
       "category": "science",
       "headline": "BepiColombo deploys two spacecraft into orbit around Mercury",
       "summary": "BepiColombo has successfully deployed two independent spacecraft into orbit around Mercury after an eight-year journey. The mission will study the planet in unprecedented detail, including its magnetic field, hidden water ice, and the origins of rocky planets.",
+      "more": "Teams in Darmstadt, Germany, tracked the release from about 200 million kilometers away, reading a small shift in the radio signal as the first hint that it had worked. Mio, the Japanese orbiter, will fly a wider path and study how the Sun shapes Mercury's unusual magnetic field, plus gas escaping the planet and nearby dust. Science work begins in April 2027, with the European orbiter first settling into a closer orbit around March.",
       "keywords": [
         "bepicolombo",
         "mercury",
@@ -79,6 +80,7 @@
       "category": "energy",
       "headline": "New York's largest offshore wind project generates its first electricity",
       "summary": "Sunrise Wind, New York's largest offshore wind project, has generated its first electricity, according to developer Orsted. Construction is still ongoing and is due to finish in late 2027, when the project will have 924 megawatts of capacity.",
+      "more": "When complete, it should power nearly 600,000 homes in New York and cover about a fifth of Long Island's present electricity needs. So far 38 of the 84 turbines are up, and work on the offshore substation and transmission link continues. A 25-year fixed-price contract with New York State will hold power prices steady for customers.",
       "keywords": [
         "offshore wind",
         "sunrise wind",
@@ -157,6 +159,7 @@
       "category": "health",
       "headline": "Scientists engineer tobacco plants to make a cancer drug",
       "summary": "Scientists have worked out the complete biological recipe for taxol, a powerful cancer drug, and engineered tobacco plants to produce it. The breakthrough offers a route to lower costs and wider access to this lifesaving treatment.",
+      "more": "Taxol first came from yew trees, whose bark makes it, yet the exact chain of reactions behind that process had never been fully mapped. The team moved more than twenty yew genes into a tobacco species, Nicotiana benthamiana, and the plants made taxol at levels close to natural yew bark. Next, the yew genes must be built permanently into the plants so growers in greenhouses do not have to add them each time.",
       "keywords": [
         "taxol",
         "cancer drug",
@@ -193,6 +196,7 @@
       "category": "energy",
       "headline": "BYD's electric bus deliveries jump 93.3% in November",
       "summary": "BYD delivered 1,160 electric buses in November, a 93.3% jump on the previous month. The month before, BYD delivered 600 electric buses, so sales rose sharply in a single month.",
+      "more": "Compared with November 2025, when BYD delivered 349 buses, this year's figure is up 232.4%. Non-bus commercial electric vehicles fell 8.1% from October but still rose 20.5% on a year earlier. Taken together, all of BYD's commercial vehicles rose 0.6% on October and 34.5% on a year earlier.",
       "keywords": [
         "byd",
         "electric buses",
@@ -275,6 +279,7 @@
       "category": "energy",
       "headline": "Australian solar and battery hybrid finishes installing 600,000 panels",
       "summary": "All 600,000 panels are now installed at one of Australia's biggest solar-battery hybrids. The final panel was screwed on by the project's farmer founders.",
+      "more": "The site pairs 300 megawatts of solar with a battery storing 486 megawatt-hours, near Bungendore in New South Wales. Flow Power agreed an offtake deal about a week after work began in March, helping secure financing for the $900 million project. Next come fencing, water supply and grass sowing, after which about 6,000 lambs a year are expected to graze the site.",
       "keywords": [
         "solar panels",
         "battery storage",
@@ -359,6 +364,7 @@
       "category": "health",
       "headline": "Largest sleep apnea genetics study links over 140 DNA regions",
       "summary": "An international study led by QIMR Berghofer researchers has found more than 140 regions of DNA newly linked to obstructive sleep apnea. The study is the largest genetic study of the sleep disorder ever, which is often undiagnosed.",
+      "more": "The findings were published in Nature Genetics.",
       "keywords": [
         "sleep apnea",
         "genetics",
@@ -517,6 +523,7 @@
       "category": "energy",
       "headline": "Michigan engineers study dolphin-like fins for wave-powered sea robots",
       "summary": "Engineers at the University of Michigan found wave-powered sea robots would get much more from each wave if their fins were allowed to bend like a dolphin's tail. The robots can stay at sea for months without a drop of fuel, using sun and waves.",
+      "more": "In the lab, a fully flexible tail squeezed out as much as 164% extra push per unit of power compared with a stiff fin. Faster strokes favored a tail that bends only at the rear, which delivered up to 66% more push than the stiff fin. Tests so far used still water and a single small fin on a rig, so real seas remain untested.",
       "keywords": [
         "wave power",
         "sea robots",
@@ -553,6 +560,7 @@
       "category": "science",
       "headline": "NASA's Roman telescope captures 10 million stars in a neighboring galaxy",
       "summary": "NASA's Roman Space Telescope has captured an unusually detailed view of more than 10 million stars in a neighboring galaxy. By tracking stars that brighten and dim in a steady rhythm, the telescope aims to help measure the universe more precisely.",
+      "more": "The Large Magellanic Cloud is a Milky Way satellite about a tenth its size, and tugs from its neighbors have warped its shape. By timing how often paired stars dim as they pass each other, astronomers can learn how fast they orbit and how far away they lie. Henrietta Swan Leavitt showed that brighter Cepheid stars pulse more slowly, so timing a pulse reveals a star's true brightness.",
       "keywords": [
         "nasa",
         "roman space telescope",
@@ -673,6 +681,7 @@
       "category": "planet",
       "headline": "Restoring Britain's rainforests projected to cut flood peaks by up to 40%",
       "summary": "Pioneering research from the University of Leeds estimates a cut of up to 40% in downstream flood peaks from restoring temperate rainforests. Their layers of mosses, ferns, and lichens act like giant natural sponges against extreme rainfall.",
+      "more": "Modeling of the River Duddon catchment in the Lake District found that each 10% rise in rainforest cover cut the highest river flow by 4.44% on average. Plain woodland lacking the dense mosses, ferns and lichens delivers only about half that flood benefit. Next, scientists are installing stream monitors in catchments where restoration is already under way, to measure flows in real conditions.",
       "keywords": [
         "temperate rainforest",
         "flood peaks",
