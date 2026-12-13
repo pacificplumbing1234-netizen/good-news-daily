@@ -5640,18 +5640,116 @@ html[data-text] .facts {
   letter-spacing: -0.02em;
 }
 
-.guess-why {
-  margin-top: 0.4rem;
-  font-size: 0.9375rem;
-  line-height: 1.4;
-  color: var(--color-over);
-  text-wrap: pretty;
+/* the running tally beside the verdict, when there is one */
+.guess-verdict small {
+  margin-left: 0.625rem;
+  font-family: var(--font-sans);
+  font-size: 0.8125rem;
+  letter-spacing: 0;
+  color: var(--color-over-dim);
+  white-space: nowrap;
 }
 
-.guess-source {
-  margin-top: 0.3rem;
-  font-size: 0.875rem;
+/* ---- the story, once the game is over */
+
+/* The last pick has its moment, then the choices step back for the story. */
+.guess-choices[data-leaving] {
+  animation: choices-out 220ms ease 600ms both;
+}
+
+@keyframes choices-out {
+  to {
+    opacity: 0;
+    transform: scale(0.98);
+  }
+}
+
+/* The story comes up where the choices were: its photo, then its two sentences.
+   Seen once a day, so it is allowed to arrive: a rise with a little blur, as in
+   the weekly recap. */
+.guess-story {
+  margin-top: 1.25rem;
+  overflow: hidden;
+  border-radius: var(--r-card);
+  background: rgb(10 8 6 / 0.34);
+  border: 1px solid var(--color-line-strong);
+}
+
+.guess[data-active] .guess-inner > .guess-story {
+  transition:
+    opacity 520ms var(--ease-out),
+    transform 520ms var(--ease-out),
+    filter 520ms var(--ease-out);
+  transition-delay: 0ms;
+
+  @starting-style {
+    opacity: 0;
+    transform: translateY(1.25rem);
+    filter: blur(6px);
+  }
+}
+
+.guess-photo {
+  position: relative;
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  max-height: 26dvh;
+  background: color-mix(in oklab, var(--deep) 70%, var(--color-ink));
+  cursor: pointer;
+}
+
+.guess-photo img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0;
+  transition: opacity 320ms ease;
+}
+
+.guess-photo img[data-loaded] {
+  opacity: 1;
+}
+
+.guess-story-text {
+  padding: 0.75rem 1rem 0.875rem;
+}
+
+.guess-story-text p {
+  font-size: 0.9375rem;
+  line-height: 1.45;
+  color: var(--color-over);
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 6;
+  overflow: hidden;
+}
+
+.guess-story-text small {
+  display: block;
+  margin-top: 0.4rem;
+  font-size: 0.8125rem;
   color: var(--color-over-dim);
+}
+
+/* With the story on the screen the sentence and the verdict take less room. */
+.guess[data-story] .guess-line {
+  font-size: clamp(1.375rem, 6.2vw, 1.75rem);
+}
+
+.guess[data-story] .guess-foot {
+  margin-top: 1rem;
+  min-height: 0;
+}
+
+.guess[data-story] .guess-verdict {
+  font-size: 1.375rem;
+}
+
+.guess[data-story] .guess-actions {
+  margin-top: 0.75rem;
 }
 
 .guess-actions {
@@ -5668,6 +5766,18 @@ html[data-text] .facts {
 @media (max-height: 40rem) {
   .guess-line {
     font-size: clamp(1.5rem, 6.8vw, 1.875rem);
+  }
+  .guess[data-story] .guess-line {
+    font-size: clamp(1.25rem, 5.6vw, 1.5rem);
+  }
+  .guess-story {
+    margin-top: 0.875rem;
+  }
+  .guess-photo {
+    max-height: 21dvh;
+  }
+  .guess-story-text p {
+    -webkit-line-clamp: 4;
   }
   .guess-choices {
     margin-top: 1.25rem;
@@ -5736,6 +5846,18 @@ html[data-text] .facts {
   }
   .guess-choice:not(:disabled):active {
     transform: none;
+  }
+  /* the story simply fades in where the choices were */
+  .guess-choices[data-leaving] {
+    animation: none;
+  }
+  .guess[data-active] .guess-inner > .guess-story {
+    transition: opacity 300ms ease;
+
+    @starting-style {
+      transform: none;
+      filter: none;
+    }
   }
   .guess-result {
     transform: none;

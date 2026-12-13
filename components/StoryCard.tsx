@@ -39,8 +39,12 @@ const DOUBLE_TAP_PX = 48;
 
 type Burst = { key: number; x: number; y: number; tilt: number };
 
-/** The card column is at most 30rem wide; on phones the photo spans the screen. */
-const PHOTO_SIZES = "(min-width: 30rem) 30rem, 100vw";
+/**
+ * The card column is at most 30rem wide; on phones the photo spans the screen.
+ * Today's number shows its story's photo with the same sizes, so it is the same
+ * resized file as the story's own card uses, not a second one.
+ */
+export const PHOTO_SIZES = "(min-width: 30rem) 30rem, 100vw";
 
 /**
  * The resized photo a card will ask for on this screen (the same address the

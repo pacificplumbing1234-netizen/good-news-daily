@@ -417,3 +417,14 @@ Blake, the morning after the longer summaries went live: "I don't see the longer
 - **Stories that already had a sentence or two** are brought up to length by `extend` when their page can be read, and what they had is replaced only by something fuller.
 - **To switch it off**: `READ_PAGES` in `pipeline/page.ts`, or `--no-pages` for one run. Everything then works from feed text as before.
 - **Not checked**: a weekday's volume (about 40 cards), and how the copy checks behave on publishers not seen yet.
+
+## Twenty-seventh batch (2026-12-13, later): Today's number shows its story
+
+Blake: "With the guess game we have, I'd still like a way after you guess it for the picture and summary to come up, not just read full story link."
+
+- **After the game ends the story comes up where the four choices were** (`components/GuessCard.tsx`, "the story, once the game is over" in `app/globals.css`): its photo, its two-sentence summary and its source, in one card. Under it the verdict ("Got it in two."), then "Read more" (the sheet with the whole summary and the link out) and Share. Tapping the photo does the same as "Read more".
+- The last pick has the screen to itself for a moment (`REVEAL_AFTER_MS`: its pop, the number filling in, the sparks on a first-try win), then the choices fade and the story rises in with a little blur, as things do in the weekly recap. A reader who comes back to a finished game sees the story at once. With reduced motion it simply fades in.
+- The photo is the same resized file the story's own card uses (`PHOTO_SIZES`, exported from `StoryCard.tsx`), so it costs no extra image work, and it is fetched while the reader is still guessing. No photo, or one that fails: the summary stands alone.
+- Gone from the result: the "Why it matters" line and "Now you know." (the summary says more). The running tally ("3 of 5 so far") sits beside the verdict.
+- On a short screen the photo is lower and the summary stops at four lines; "Read more" has the rest.
+- **Checked** at 375 by 812 and 375 by 600 on the dev site: a miss then a hit, the reveal, coming back to a finished game, "Read more" opening the sheet. **Not checked**: a real phone, and a first-try win's sparks followed by the reveal.
