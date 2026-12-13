@@ -8050,8 +8050,7 @@
     "16bd1fc1a8e1": {
       "url": "https://newatlas.com/medical-tech/prims-parkinsons-assessment-system/",
       "date": "2026-12-13",
-      "r": "published",
-      "t": "Standalone system gives an instant, objective assessment of Parkinson's"
+      "r": "published"
     },
     "1830b8862f5a": {
       "url": "https://interestingengineering.com/culture/7-major-engineering-disasters-past-decade",
@@ -8121,8 +8120,183 @@
     "d817455f0429": {
       "url": "https://www.goodnewsnetwork.org/ca-opens-worlds-largest-wildlife-crossing-over-10-lane-highway/",
       "date": "2026-12-13",
+      "r": "published"
+    },
+    "a384c266d120": {
+      "url": "https://phys.org/news/2026-12-climate-impact-systematically-underestimates-role.html",
+      "date": "2026-12-13",
+      "r": "rejected"
+    },
+    "f393cae4c9f2": {
+      "url": "https://www.psypost.org/psychology-reveals-why-parents-who-ran-a-tight-ship-often-turn-into-calmer-warmer-grandparents-what-brain-scans-and-aging-studies-show/",
+      "date": "2026-12-13",
+      "r": "rejected"
+    },
+    "0a8d8ffc779b": {
+      "url": "https://actu.epfl.ch/news/knowledge-carousel-exploring-new-ideas-for-the-fut",
+      "date": "2026-12-13",
+      "r": "rejected"
+    },
+    "a007d4fb2d76": {
+      "url": "https://actu.epfl.ch/news/a-photonic-device-that-can-be-programmed-with-ligh",
+      "date": "2026-12-13",
+      "r": "rejected"
+    },
+    "61f5fe8a8b3b": {
+      "url": "https://www.caltech.edu/about/news/rethinking-how-to-use-ai-tools-in-math",
+      "date": "2026-12-13",
+      "r": "rejected"
+    },
+    "20b3638e2a2c": {
+      "url": "https://healthpolicy-watch.news/under-half-of-the-worlds-countries-attend-global-antimicrobial-resistance-summit/",
+      "date": "2026-12-13",
+      "r": "rejected"
+    },
+    "cb090b92bea1": {
+      "url": "https://www.earth.com/animals/in-red-squirrels-a-hard-first-year-can-change-a-lifetime-of-breeding/",
+      "date": "2026-12-13",
+      "r": "rejected"
+    },
+    "a738f9ee3922": {
+      "url": "https://www.earth.com/earth-science/hundreds-of-islands-dot-the-colorful-coastline-of-south-korea/",
+      "date": "2026-12-13",
+      "r": "rejected"
+    },
+    "c307d6de4d2b": {
+      "url": "https://www.earth.com/animals/frozen-sperm-fertilizes-an-endangered-okinawa-rail-egg-for-the-first-time/",
+      "date": "2026-12-13",
+      "r": "rejected"
+    },
+    "762ca189d6a4": {
+      "url": "https://www.earth.com/climate/sea-breezes-do-more-than-cool-the-coast-during-a-heatwave/",
+      "date": "2026-12-13",
+      "r": "rejected"
+    },
+    "54ef5f633b75": {
+      "url": "https://www.earth.com/animals/preventing-bat-borne-diseases-may-start-with-protecting-the-bats-themselves/",
+      "date": "2026-12-13",
+      "r": "rejected"
+    },
+    "124c06194cb7": {
+      "url": "https://www.earth.com/science/a-dinosaur-fossil-may-have-preserved-traces-of-its-own-blood/",
+      "date": "2026-12-13",
       "r": "published",
-      "t": "California Opens World’s Largest Wildlife Crossing Over 10-Lane Highway to Make Way for Lions"
+      "t": "A dinosaur fossil may have preserved traces of its own blood"
+    },
+    "057c8fbcdd45": {
+      "url": "https://www.earth.com/lifestyle/two-forever-chemicals-are-linked-to-a-more-aggressive-form-of-breast-cancer/",
+      "date": "2026-12-13",
+      "r": "rejected"
+    },
+    "f70ee20d131e": {
+      "url": "https://www.earth.com/science/who-shot-the-archaeologist-excavating-a-biblical-city-and-why/",
+      "date": "2026-12-13",
+      "r": "rejected"
+    },
+    "a8e3fd5fb839": {
+      "url": "https://www.earth.com/earth-science/a-man-stumbled-on-the-worlds-largest-cave-in-1990-then-couldnt-find-it-again-for-years/",
+      "date": "2026-12-13",
+      "r": "published",
+      "t": "A man stumbled on the world’s largest cave in 1990, then couldn’t find it again for years"
+    },
+    "e09344c5e935": {
+      "url": "https://www.earth.com/environment/two-lakes-hold-a-record-of-mercury-pollution-from-the-ancient-maya/",
+      "date": "2026-12-13",
+      "r": "rejected"
+    },
+    "2e0740b79c10": {
+      "url": "https://www.earth.com/animals/ants-may-have-been-farming-fungi-ever-since-the-asteroid-that-killed-the-dinosaurs-struck-earth-66-million-years-ago/",
+      "date": "2026-12-13",
+      "r": "rejected"
+    },
+    "a2ae2b19f752": {
+      "url": "https://www.earth.com/lifestyle/better-sleep-is-linked-to-better-brain-health-in-adults-with-diabetes-or-heart-disease/",
+      "date": "2026-12-13",
+      "r": "rejected"
+    },
+    "9841547d6dd4": {
+      "url": "https://www.earth.com/space/the-milky-way-may-send-giant-planets-spiraling-toward-their-stars/",
+      "date": "2026-12-13",
+      "r": "rejected"
+    },
+    "5317710fb239": {
+      "url": "https://www.earth.com/plants/crops-can-reclaim-nitrogen-that-would-otherwise-drift-away/",
+      "date": "2026-12-13",
+      "r": "rejected"
+    },
+    "32bfc86092ce": {
+      "url": "https://www.earth.com/science/human-cells-tune-in-to-stress-signals-like-a-radio/",
+      "date": "2026-12-13",
+      "r": "rejected"
+    },
+    "c4eb1f12d661": {
+      "url": "https://www.earth.com/earth-science/lake-manly-returns-death-valley-badwater-basin/",
+      "date": "2026-12-13",
+      "r": "published",
+      "t": "Lake Manly is back on the salt flats of Death Valley’s Badwater Basin after 1.73 inches of rain, but the lake is only a few inches deep"
+    },
+    "51d71e5b9594": {
+      "url": "https://www.earth.com/lifestyle/harry-truman-christmas-exhibit-handkerchief-collection-independence/",
+      "date": "2026-12-13",
+      "r": "rejected"
+    },
+    "1a2c5ddba0f7": {
+      "url": "https://www.earth.com/science/guglielmo-marconi-signal-hill-first-transatlantic-wireless-signal-125-years/",
+      "date": "2026-12-13",
+      "r": "rejected"
+    },
+    "949789f541de": {
+      "url": "https://www.universetoday.com/articles/could-a-spacecraft-surf-its-own-gravitational-waves",
+      "date": "2026-12-13",
+      "r": "rejected"
+    },
+    "4b197bc6803b": {
+      "url": "https://www.universetoday.com/articles/ai-spots-ancient-quasars-hidden-in-deep-sky-surveys",
+      "date": "2026-12-13",
+      "r": "rejected"
+    },
+    "d84de6f59e1a": {
+      "url": "https://www.universetoday.com/articles/alma-data-suggests-black-holes-may-not-supress-star-formation-after-all",
+      "date": "2026-12-13",
+      "r": "reserved"
+    },
+    "efd3ea80be09": {
+      "url": "https://news.utexas.edu/2026/12/11/longhorns-turn-lessons-from-abroad-into-projects-back-home/",
+      "date": "2026-12-13",
+      "r": "rejected"
+    },
+    "0a45f62cc178": {
+      "url": "https://news.utexas.edu/2026/12/11/12-days-of-winter-research/",
+      "date": "2026-12-13",
+      "r": "rejected"
+    },
+    "2dd4d198ed70": {
+      "url": "https://www.universetoday.com/articles/chinese-probe-collects-sample-from-rocky-asteroid-so-whats-next",
+      "date": "2026-12-13",
+      "r": "reserved"
+    },
+    "b6447720b876": {
+      "url": "https://www.earth.com/space/millions-of-tomato-seeds-spent-nearly-six-years-circling-earth-then-went-to-schools-to-be-planted/",
+      "date": "2026-12-13",
+      "r": "reserved"
+    },
+    "74ff8ec8ad02": {
+      "url": "https://www.earth.com/science/archaeologists-pulled-22-huge-blocks-of-the-lighthouse-of-alexandria-from-the-sea-some-weighing-up-to-80-tons/",
+      "date": "2026-12-13",
+      "r": "published",
+      "t": "Archaeologists pulled 22 huge blocks of the Lighthouse of Alexandria from the sea, some weighing up to 80 tons"
+    },
+    "4f7511747e43": {
+      "url": "https://www.news-medical.net/news/20261212/Experimental-gene-therapy-prevents-severe-pain-episodes-in-sickle-cell-disease.aspx",
+      "date": "2026-12-13",
+      "r": "published",
+      "t": "Experimental gene therapy prevents severe pain episodes in sickle cell disease"
+    },
+    "28ca923624da": {
+      "url": "https://spectrum.ieee.org/ieee-smart-village-minigrid-nigeria",
+      "date": "2026-12-13",
+      "r": "published",
+      "t": "A One-Page Concept Plan Sketched Out Nigeria’s Minigrid Boom"
     }
   }
 }

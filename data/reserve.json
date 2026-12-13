@@ -15,6 +15,60 @@
       "category": "science",
       "reason": "Closest known supermassive black hole pair from early universe, a",
       "keptOn": "2026-12-13"
+    },
+    {
+      "item": {
+        "id": "2dd4d198ed70",
+        "title": "Chinese Probe Collects Sample From Rocky Asteroid — So What's Next?",
+        "url": "https://www.universetoday.com/articles/chinese-probe-collects-sample-from-rocky-asteroid-so-whats-next",
+        "sourceId": "universe-today",
+        "sourceName": "Universe Today",
+        "rssCategories": [],
+        "publishedAt": "2026-12-12T02:05:59.000Z",
+        "description": "China has become the third nation to collect samples from an asteroid, thanks to the Tianwen-2 spacecraft's rendezvous with a space rock called Kamoʻoalewa — but there's much, much more to come.",
+        "imageUrl": "https://www.universetoday.com/article_images/tianwen2_20261211_234918.jpg"
+      },
+      "score": 7,
+      "category": "science",
+      "reason": "China becomes third nation to collect asteroid samples, a space",
+      "keptOn": "2026-12-13"
+    },
+    {
+      "item": {
+        "id": "b6447720b876",
+        "title": "Millions of tomato seeds spent nearly six years circling Earth, then went to schools to be planted",
+        "url": "https://www.earth.com/space/millions-of-tomato-seeds-spent-nearly-six-years-circling-earth-then-went-to-schools-to-be-planted/",
+        "sourceId": "earth-com",
+        "sourceName": "Earth.com",
+        "rssCategories": [
+          "Space"
+        ],
+        "publishedAt": "2026-12-13T12:00:00.000Z",
+        "description": "After nearly six years in space, millions of tomato seeds returned to Earth, where students discovered they could still germinate and grow.",
+        "detail": "In April 1984, the space shuttle Challenger set a large satellite loose in orbit. Packed inside were 12.5 million tomato seeds. The seeds were supposed to come back within a year. Instead, they stayed in space for almost six years before a shuttle crew brought them home. Then the seeds were mailed to schools, where millions of students planted them to see whether space had changed them. A 12-sided satellite They rode aboard NASA’s Long Duration Exposure Facility , or LDEF. The 12-sided spacecraft was 30 feet (9.1 meters) long and 14 feet (4.3 meters) wide. It carried 57 experiments in 86 bays. Most tested how spacecraft materials hold up to radiation, tiny meteoroids, space debris and atomic oxygen. Challenger launched on April 6, 1984, on mission STS-41C, and the crew released LDEF the next day. Another shuttle was meant to retrieve it about a year later. Fully loaded, it weighed about 21,400 pounds (9,700 kilograms) at launch, according to NASA. Its results later helped engineers choose materials for the International Space Station and Mars rovers. Stranded by delays and disaster A shuttle retrieval was first postponed in March 1985. Then the loss of Challenger in January 1986 grounded the shuttle fleet and delayed the pickup indefinitely. Meanwhile, LDEF kept sinking. Its altitude dropped from about 250 miles (400 kilometers) at deployment to about 179 miles (286 kilometers) by the time it was retrieved. On Jan. 20, 1990, the crew of the space shuttle Columbia caught the drifting satellite and brought it back on mission STS-32. In all, LDEF’s materials had been exposed to space for 5.7 years, far longer than planned. LDEF’s tomatoes were not the first seeds to leave Earth. In 1971, Apollo 14 carried tree seeds around the Moon, and no one recorded at first where the trees were planted . Seeds stacked in canisters The tomato seeds came from the George W. Park Seed Company in Greenwood, South Carolina. The company chose the Rutgers California Supreme variety for...",
+        "imageUrl": "https://cff2.earth.com/media-2026/2026/12/11073235/Space-experiments-aboard-the-ISS-%C2%A9-NASA_ESA_DLR.jpg"
+      },
+      "score": 6,
+      "category": "science",
+      "reason": "Millions of space-flown tomato seeds grow, shared with schools",
+      "keptOn": "2026-12-13"
+    },
+    {
+      "item": {
+        "id": "d84de6f59e1a",
+        "title": "ALMA Data Suggests Black Holes May Not Supress Star Formation After All",
+        "url": "https://www.universetoday.com/articles/alma-data-suggests-black-holes-may-not-supress-star-formation-after-all",
+        "sourceId": "universe-today",
+        "sourceName": "Universe Today",
+        "rssCategories": [],
+        "publishedAt": "2026-12-12T22:33:34.000Z",
+        "description": "Reanalysis of 13 years of ALMA archive data shows that active black holes do not systematically drain the central ~6,500 light-years of their host galaxies, narrowing the search for how galaxies shut down star formation.",
+        "imageUrl": "https://www.universetoday.com/article_images/STScI-01FMN264HYQDPA4QV6T8T17G98_20250910_182442_20261212_221748.jpg"
+      },
+      "score": 5,
+      "category": "science",
+      "reason": "Specialized reanalysis of galaxy data; real but narrow and technical",
+      "keptOn": "2026-12-13"
     }
   ]
 }

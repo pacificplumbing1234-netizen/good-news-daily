@@ -1,6 +1,6 @@
 {
   "date": "2026-12-13",
-  "generatedAt": "2026-12-13T16:55:23.336Z",
+  "generatedAt": "2026-12-13T17:20:49.318Z",
   "stories": [
     {
       "id": "78c9c63f3aa8",
@@ -835,22 +835,265 @@
         "height": 960
       },
       "score": 5
+    },
+    {
+      "id": "74ff8ec8ad02",
+      "slug": "archaeologists-raise-22-stone-blocks-of-ancient-alexandria-l",
+      "category": "learning",
+      "headline": "Archaeologists raise 22 stone blocks of ancient Alexandria lighthouse",
+      "summary": "Archaeologists in Alexandria, Egypt, hauled 22 stone pieces from the Mediterranean that once belonged to the Lighthouse of Alexandria. The doorway pieces weigh 70 to 80 metric tons, and their scans will feed a virtual model meant to show why the wonder fell.",
+      "more": "Built under Ptolemy I on the island of Pharos, the tower stood about 330 feet (100 meters) tall. It survived 18 earthquakes, and after it stopped working in 1303, its stone was carted away as a quarry. Many more blocks still lie scattered on the seabed nearby.",
+      "keywords": [
+        "lighthouse of alexandria",
+        "seven wonders",
+        "underwater archaeology",
+        "alexandria egypt",
+        "ancient lighthouse",
+        "mediterranean sea",
+        "virtual model",
+        "archaeology"
+      ],
+      "stage": "milestone",
+      "keyNumber": {
+        "value": "22",
+        "label": "stone blocks raised from the sea"
+      },
+      "location": {
+        "label": "Alexandria, Egypt",
+        "countryCode": "EG",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Earth.com",
+        "url": "https://www.earth.com/science/archaeologists-pulled-22-huge-blocks-of-the-lighthouse-of-alexandria-from-the-sea-some-weighing-up-to-80-tons/"
+      },
+      "publishedAt": "2026-12-12T23:00:00.000Z",
+      "image": {
+        "url": "https://cff2.earth.com/media-2026/2026/12/11072519/Alexandria-Lighthouse-%E2%80%93-Ancient-blocks-%C2%A9-tfoxfoto.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Earth.com",
+        "creditUrl": "https://www.earth.com/science/archaeologists-pulled-22-huge-blocks-of-the-lighthouse-of-alexandria-from-the-sea-some-weighing-up-to-80-tons/",
+        "alt": "Photo from the Earth.com story",
+        "width": 2000,
+        "height": 1200
+      },
+      "score": 7
+    },
+    {
+      "id": "4f7511747e43",
+      "slug": "experimental-gene-therapy-ends-severe-pain-attacks-in-sickle",
+      "category": "health",
+      "headline": "Experimental gene therapy ends severe pain attacks in sickle cell patients",
+      "summary": "People with sickle cell disease who had repeated severe pain episodes over two years had none after a single dose of an experimental gene therapy. The findings were presented at the 68th American Society of Hematology Annual Meeting and Exposition.",
+      "keywords": [
+        "sickle cell disease",
+        "gene therapy",
+        "pain episodes",
+        "blood disorder",
+        "hematology",
+        "investigational treatment"
+      ],
+      "stage": "clinical-trial",
+      "location": {
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "News-Medical",
+        "url": "https://www.news-medical.net/news/20261212/Experimental-gene-therapy-prevents-severe-pain-episodes-in-sickle-cell-disease.aspx"
+      },
+      "publishedAt": "2026-12-12T15:50:00.000Z",
+      "image": {
+        "kind": "none",
+        "alt": ""
+      },
+      "score": 7
+    },
+    {
+      "id": "28ca923624da",
+      "slug": "nigerian-minigrid-firms-among-five-sharing-83-2-million-fina",
+      "category": "poverty",
+      "headline": "Nigerian minigrid firms among five sharing $83.2 million financing",
+      "summary": "Green Village Electricity and Darway Coast are two of five renewable energy firms chosen for a joint financing package. Backed by the International Finance Corporation and Norfund, the US $83.2 million package supports plans for 315 solar hybrid minigrid sites.",
+      "more": "They plan to connect nearly 500,000 households and businesses, roughly 3 million people, some of them never before having dependable power. Ifeanyi Orajaka, Chuka Eze and Ikechukwu Onyekwelu cofounded Green Village Electricity to build minigrids for rural communities. Both firms began with seed funding from IEEE Smart Village, which has backed more than 190 projects since 2009.",
+      "whyItMatters": "Its aim reaches nearly 800 million underserved people worldwide.",
+      "keywords": [
+        "nigeria minigrids",
+        "solar minigrid",
+        "rural electricity",
+        "ieee smart village",
+        "green village electricity",
+        "darway coast",
+        "renewable energy financing"
+      ],
+      "stage": "milestone",
+      "keyNumber": {
+        "value": "$83.2 million",
+        "label": "joint financing for 315 solar minigrid sites"
+      },
+      "location": {
+        "label": "Nigeria",
+        "countryCode": "NG",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "IEEE Spectrum",
+        "url": "https://spectrum.ieee.org/ieee-smart-village-minigrid-nigeria"
+      },
+      "publishedAt": "2026-12-11T19:00:01.000Z",
+      "image": {
+        "url": "https://spectrum.ieee.org/media-library/a-group-of-black-adults-most-of-whom-are-wearing-nigerian-garb-posing-on-either-side-of-an-older-white-man.jpg?id=68899089&width=980",
+        "kind": "publisher",
+        "credit": "Photo: IEEE Spectrum",
+        "creditUrl": "https://spectrum.ieee.org/ieee-smart-village-minigrid-nigeria",
+        "alt": "Photo from the IEEE Spectrum story",
+        "width": 980,
+        "height": 612
+      },
+      "score": 6
+    },
+    {
+      "id": "124c06194cb7",
+      "slug": "dinosaur-fossil-from-brazil-holds-structures-researchers-rea",
+      "category": "science",
+      "headline": "Dinosaur fossil from Brazil holds structures researchers read as red blood cells",
+      "summary": "Researchers found heme, the iron-bearing part of hemoglobin, in a 115-million-year-old Aratasaurus leg bone from Brazil. Tiny rounded structures in the blood channels were read as mineralized red blood cells, a finding led by Kliti Grice at Curtin University.",
+      "more": "Only one young animal, about four years old at death, supplied the bone, so the finding rests on a single specimen. Aratasaurus was a two-legged dinosaur roughly 10 feet long and about 75 pounds, related to the group that later gave rise to birds. The team ruled out look-alikes such as pyrite crystals, sediment grains and fungus, which can mimic cells in fossils.",
+      "keywords": [
+        "dinosaur fossil",
+        "red blood cells",
+        "heme",
+        "brazil",
+        "aratasaurus",
+        "paleontology",
+        "curtin university",
+        "fossil blood"
+      ],
+      "stage": "early-research",
+      "keyNumber": {
+        "value": "115 million",
+        "label": "years since this dinosaur died in Brazil"
+      },
+      "location": {
+        "label": "Santana do Cariri, Brazil",
+        "countryCode": "BR",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Earth.com",
+        "url": "https://www.earth.com/science/a-dinosaur-fossil-may-have-preserved-traces-of-its-own-blood/"
+      },
+      "publishedAt": "2026-12-13T13:15:00.000Z",
+      "image": {
+        "url": "https://cff2.earth.com/media-2026/2026/12/13091851/dinosaur-blood-cells.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Earth.com",
+        "creditUrl": "https://www.earth.com/science/a-dinosaur-fossil-may-have-preserved-traces-of-its-own-blood/",
+        "alt": "Photo from the Earth.com story",
+        "width": 2500,
+        "height": 1808
+      },
+      "score": 5
+    },
+    {
+      "id": "a8e3fd5fb839",
+      "slug": "lost-cave-entrance-in-vietnam-leads-to-world-s-largest-passa",
+      "category": "learning",
+      "headline": "Lost cave entrance in Vietnam leads to world's largest passage",
+      "summary": "A Vietnamese man who sheltered from a 1990 storm spotted a cave opening he could not relocate for years. Explorers later followed his directions to Hang Son Doong, now considered the world's largest cave passage.",
+      "more": "Khanh had gone into the jungle searching for rare wood when the storm hit, and he heard a river far below the opening. The team mapped about 8,950 meters (5.6 miles) of passage, with the main tunnel reaching 175 meters high in places. A British-Vietnamese team, guided by Khanh, needed a few attempts to find the entrance again in 2009.",
+      "keywords": [
+        "vietnam",
+        "hang son doong",
+        "world's largest cave",
+        "cave exploration",
+        "phong nha-ke bang",
+        "quang tri",
+        "caving"
+      ],
+      "stage": "milestone",
+      "keyNumber": {
+        "value": "8,950 meters",
+        "label": "of passage surveyed in the world's largest cave"
+      },
+      "location": {
+        "label": "Quang Tri Province, Vietnam",
+        "countryCode": "VN",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Earth.com",
+        "url": "https://www.earth.com/earth-science/a-man-stumbled-on-the-worlds-largest-cave-in-1990-then-couldnt-find-it-again-for-years/"
+      },
+      "publishedAt": "2026-12-13T13:00:00.000Z",
+      "image": {
+        "url": "https://cff2.earth.com/media-2026/2026/12/11075832/A-cave-entrance-surrounded-by-tropical-forest-%C2%A9-ecuadorplanet.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Earth.com",
+        "creditUrl": "https://www.earth.com/earth-science/a-man-stumbled-on-the-worlds-largest-cave-in-1990-then-couldnt-find-it-again-for-years/",
+        "alt": "Photo from the Earth.com story",
+        "width": 2000,
+        "height": 1200
+      },
+      "score": 5
+    },
+    {
+      "id": "c4eb1f12d661",
+      "slug": "lake-manly-returns-to-death-valley-s-badwater-basin-after-st",
+      "category": "planet",
+      "headline": "Lake Manly returns to Death Valley's Badwater Basin after storm",
+      "summary": "Rain from a storm in early December filled Lake Manly again on Death Valley's salt flats, though the lake is only a few inches deep. The park has reopened the first 17 miles of Badwater Road, restoring access to the basin.",
+      "more": "The storm brought 1.73 inches of rain, while the 2023 storm that last formed the lake produced 2.2 inches. Visitors are asked not to drag kayaks or paddleboards across the salt flats, since the marks can last long after the water evaporates. Snow now covers Telescope Peak, while mud and debris still litter many roads, and dirt tracks may take weeks to dry.",
+      "keywords": [
+        "death valley",
+        "lake manly",
+        "badwater basin",
+        "salt flats",
+        "desert lake",
+        "national park",
+        "desert rain"
+      ],
+      "stage": "happening-now",
+      "keyNumber": {
+        "value": "1.73 inches",
+        "label": "of rain brought by the December storm"
+      },
+      "location": {
+        "label": "Death Valley National Park, United States",
+        "countryCode": "US",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Earth.com",
+        "url": "https://www.earth.com/earth-science/lake-manly-returns-death-valley-badwater-basin/"
+      },
+      "publishedAt": "2026-12-12T18:44:48.000Z",
+      "image": {
+        "url": "https://cff2.earth.com/media-2026/2026/12/11071302/lake-manly-badwater-basin-december-2026.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Earth.com",
+        "creditUrl": "https://www.earth.com/earth-science/lake-manly-returns-death-valley-badwater-basin/",
+        "alt": "Photo from the Earth.com story",
+        "width": 1800,
+        "height": 1013
+      },
+      "score": 5
     }
   ],
   "affirmation": "New species hid in plain sight: a cat on a Bolivian road, a gecko on an Assam wall.",
   "firstCount": 14,
   "counts": {
-    "health": 6,
-    "science": 4,
-    "planet": 2,
+    "health": 7,
+    "science": 5,
+    "planet": 3,
     "energy": 4,
     "progress": 0,
     "community": 0,
     "wellbeing": 0,
     "kindness": 1,
     "animals": 3,
-    "learning": 1,
+    "learning": 3,
     "women": 0,
-    "poverty": 0
+    "poverty": 1
   }
 }
