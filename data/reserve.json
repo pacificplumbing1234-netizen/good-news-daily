@@ -18,6 +18,40 @@
     },
     {
       "item": {
+        "id": "e6fb0bf2ba63",
+        "title": "Monthly exchange transfusions reduce complications in high-risk sickle cell patients",
+        "url": "https://www.news-medical.net/news/20261212/Monthly-exchange-transfusions-reduce-complications-in-high-risk-sickle-cell-patients.aspx",
+        "sourceId": "news-medical",
+        "sourceName": "News-Medical",
+        "rssCategories": [],
+        "publishedAt": "2026-12-12T16:07:00.000Z",
+        "description": "Adults living with sickle cell disease at high risk of poor outcomes were significantly less likely to experience unplanned hospitalizations, emergency visits, infusion center visits, or death if they received monthly exchange transfusions, according to the results of a phase III trial presented at the 68th American Society of Hematology (ASH) Annual Meeting and Exposition.",
+        "imageUrl": "https://www.news-medical.net/image-handler/picture/2017/1/Red_blood_cells_of_sickle_cell_anaemia_disease_and_normal_cells-extender_01_0d9c43794bdf4739a4b36572e609f2c7-620x480.jpg"
+      },
+      "score": 7,
+      "category": "health",
+      "reason": "Phase III trial shows monthly transfusions cut sickle cell hospitalizations",
+      "keptOn": "2026-12-13"
+    },
+    {
+      "item": {
+        "id": "6701f3425b65",
+        "title": "Dual immunotherapy cuts multiple myeloma progression or death risk by 89%",
+        "url": "https://www.news-medical.net/news/20261212/Dual-immunotherapy-cuts-multiple-myeloma-progression-or-death-risk-by-8925.aspx",
+        "sourceId": "news-medical",
+        "sourceName": "News-Medical",
+        "rssCategories": [],
+        "publishedAt": "2026-12-12T15:57:00.000Z",
+        "description": "Patients with difficult-to-treat multiple myeloma who received a combination of two novel immunotherapy agents had an 89% reduced risk of dying or disease progression, compared with similar patients who were treated with a combination of three s­tandard chemotherapy drugs, according to the results of a new trial presented at the 68th American Society of Hematology (ASH) Annual Meeting and Exposition.",
+        "imageUrl": "https://www.news-medical.net/image-handler/picture/2014/7/Antibody-620x480.jpg"
+      },
+      "score": 7,
+      "category": "health",
+      "reason": "Trial shows 89% lower progression or death risk in myeloma",
+      "keptOn": "2026-12-13"
+    },
+    {
+      "item": {
         "id": "2dd4d198ed70",
         "title": "Chinese Probe Collects Sample From Rocky Asteroid — So What's Next?",
         "url": "https://www.universetoday.com/articles/chinese-probe-collects-sample-from-rocky-asteroid-so-whats-next",
@@ -31,6 +65,67 @@
       "score": 7,
       "category": "science",
       "reason": "China becomes third nation to collect asteroid samples, a space",
+      "keptOn": "2026-12-13"
+    },
+    {
+      "item": {
+        "id": "8c14f76ca57f",
+        "title": "ESA’s Hera performs first 90-degree deep-space maneuver without commands from Earth",
+        "url": "https://interestingengineering.com/space/esa-hera-spacecraft-onboard-cameras-navigation",
+        "sourceId": "interesting-engineering",
+        "sourceName": "Interesting Engineering",
+        "rssCategories": [
+          "Space"
+        ],
+        "publishedAt": "2026-12-13T18:08:00.000Z",
+        "description": "For the first time, the European Space Agency’s Hera spacecraft has performed a self-directed space...",
+        "detail": "For the first time, the European Space Agency’s Hera spacecraft has performed a self-directed space maneuver – without receiving directions from Earth. Hera analyzed images taken by its onboard cameras and used these to direct itself. ESA announced on Dec. 9 that autonomously changed its trajectory by 90 degrees as it orbited the larger Didymos asteroid and its small moonlet Dimorphos. Hera is orbiting at a distance of 15.5 to 18.6 miles (25 to 30 kilometers) from Didymos. Every three to four days, it performs a 90-degree rotation. Rather than receiving instructions from Earth (as typically happens), Hera performed the self-directed rotation. Hera points its antenna away from Earth while carrying out the rotations. “We were confident this would work,” said Michael Mueller, an ESA flight dynamics specialist. “But we could only confirm success a few hours later, when we resumed our scheduled communication with the spacecraft.” Hera is analyzing data on NASA’s Double Asteroid Redirection Test, or DART, mission. In 2022, DART impacted Dimorphos to assess whether it was possible to change an asteroid’s trajectory by hitting it. Hera’s images revealed that Dimorphos had a stadium-sized crater and there were hundreds of rocks surrounding both asteroids. Spacecraft executes maneuvers without ground instructions As Hera rotates its antenna to communicate with Earth, Didymos moves out of sight of the spacecraft’s cameras. Once communication has finished, Hera repoints its cameras to face Didymos again. The spacecraft maintains Didymos in its central field of view. “Hera is the first deep-space mission with this level of autonomy,” explains ESA’s GNC engineer Jesus Gil Fernandez. “We were able to perform early brief tests after launch using the Earth and Moon as an equivalent to the Didymos-Dimorphos binary system and then also during Hera’s Mars flyby, when the system autonomously locked onto dozens of surface features of the Red Planet and tracked them throughout the...",
+        "imageUrl": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/IE-ABxKK-20.jpg"
+      },
+      "score": 6,
+      "category": "science",
+      "reason": "Spacecraft's first autonomous deep-space maneuver without Earth commands",
+      "keptOn": "2026-12-13"
+    },
+    {
+      "item": {
+        "id": "e2128a874387",
+        "title": "A fossil skull dug up in Texas in 1989 holds the earliest evidence of land animals hearing through the air",
+        "url": "https://www.earth.com/animals/smithsonian-drawer-fossil-skull-earliest-airborne-hearing/",
+        "sourceId": "earth-com",
+        "sourceName": "Earth.com",
+        "rssCategories": [
+          "Animals"
+        ],
+        "publishedAt": "2026-12-13T18:01:49.000Z",
+        "description": "A fossil skull found in Texas in 1989 and held in the Smithsonian's collection for decades shows the earliest evidence of airborne hearing in land animals, from more than 270 million years ago.",
+        "detail": "A fossil skull about the size of a strawberry spent decades in the collections of the Smithsonian’s National Museum of Natural History. Now it has turned out to hold the earliest evidence of airborne hearing among land animals. The skull belonged to a lizard-like reptile relative that lived more than 270 million years ago. The findings were published on Dec. 10 in the journal Palaeontology. Found in Texas in 1989 The fossil was discovered in Texas in 1989 by Nicholas Hotton III. He was a curator in the museum’s paleobiology department for nearly 40 years and died in 1999. Hotton dug thousands of fossils out of an outcrop in north central Texas known as the Red Beds. The brick-colored rocks contain ancient reptile and mammal ancestors as well as proto-amphibians. Pulled from a drawer Paleontologist Kelsey Jenkins, a Peter Buck postdoctoral fellow at the museum and lead author of the study, came across the skull during her first week at the museum. She was opening drawers in search of specimens to study during her fellowship. Her first look through the museum’s Permian collection turned up few promising candidates. So she went to the office of her advisor, Hans Sues, a longtime curator of vertebrate paleontology at the museum. Sues quickly produced a specimen from a drawer that he had identified for further study. It was a rust-tinted skull missing the tip of its snout. Otherwise it was in remarkable condition, with egg-shaped eye sockets and a mouth full of tiny teeth, according to the museum. An ear ahead of its time The skull belonged to Araeoscelis, a reptile relative about the size of a large gecko. It lived during the Early Permian. Jenkins scanned it with a micro-CT machine at the museum. The device took nearly 2,300 images, which let her build a digital model and take the skull apart bone by bone. The scans revealed the ear bones. According to Jenkins, other reptile ancestors had large ear bones that were completely fused to the skull and could register only...",
+        "imageUrl": "https://cff2.earth.com/media-2026/2026/12/12114403/araeoscelis-fossil-skull-smithsonian.jpg"
+      },
+      "score": 6,
+      "category": "science",
+      "reason": "Oldest evidence of airborne land-animal hearing, 270 million years old",
+      "keptOn": "2026-12-13"
+    },
+    {
+      "item": {
+        "id": "4965e00c215b",
+        "title": "Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year",
+        "url": "https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year/",
+        "sourceId": "nasa",
+        "sourceName": "NASA",
+        "rssCategories": [
+          "Artemis Accords",
+          "Office of International and Interagency Relations (OIIR)"
+        ],
+        "publishedAt": "2026-12-13T16:59:26.000Z",
+        "description": "The Republic of Kazakhstan became the 79th signatory to the Artemis Accords Sunday, expanding the coalition of like-minded nations working alongside the United States to advance safe and transparent space exploration. This signature brought the number of countries joining the Artemis Accords in 2026 to a record 20, the most in a single year. Kazakhstan...",
+        "detail": "NASA Administrator Jared Isaacman, right, President Kassym-Jomart Tokayev of the Republic of Kazakhstan, center left, and Zhaslan Madiyev, Deputy Prime Minister and Minister of Artificial Intelligence and Digital Development of the Republic of Kazakhstan, upper left, are seen during a bilateral meeting during the G20 following the signing of the Artemis Accords, Sunday, Dec. 13, 2026, in Miami Beach, Fla. NASA/Joel Kowsky The Republic of Kazakhstan became the 79th signatory to the Artemis Accords Sunday, expanding the coalition of like-minded nations working alongside the United States to advance safe and transparent space exploration. This signature brought the number of countries joining the Artemis Accords in 2026 to a record 20, the most in a single year. Kazakhstan Deputy Prime Minister and Minister of Artificial Intelligence and Digital Development Zhaslan Madiyev signed the accords in Miami Beach on the sidelines of the Group of 20 Leaders’ Summit. NASA Administrator Jared Isaacman and State Department Assistant Secretary for South and Central Asian Affairs S. Paul Kapur were also present. “Kazakhstan has been at the center of humanity’s journey into space from the very beginning, and today we are proud to welcome them to the Artemis Accords and the growing coalition helping shape the future of exploration,” said Isaacman. “As we return astronauts to the Moon, establish an enduring presence there, and prepare for Mars, we have an extraordinary opportunity to build upon that legacy. It is fitting that a nation with such a remarkable place in the history of human spaceflight will now help write its next great chapter.” The signing was an official G20 deliverable for the United States and Kazakhstan, underscoring their shared efforts to promote safer, more transparent, and better-coordinated activities in space. It took place prior to a meeting between Kazakhstan President Kassym-Jomart Tokayev and Isaacman, with the historic accession formally announced in...",
+        "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/nhq202612130004-14b767.jpg?w=2048"
+      },
+      "score": 6,
+      "category": "science",
+      "reason": "Record 20 countries joined Artemis Accords in one year",
       "keptOn": "2026-12-13"
     },
     {
@@ -55,6 +150,129 @@
     },
     {
       "item": {
+        "id": "1542ebc1a564",
+        "title": "Fully furnished tomb of 17th Dynasty official found in Luxor",
+        "url": "https://www.thehistoryblog.com/archives/77557",
+        "sourceId": "the-history-blog",
+        "sourceName": "The History Blog",
+        "rssCategories": [
+          "Ancient"
+        ],
+        "publishedAt": "2026-12-13T05:47:32.000Z",
+        "description": "The tomb of a 17th Dynasty official has been found intact with all its furnishings near the Temple of Hatshepsut in Luxor. The rare collection of objects is about 3,600 years old, dating to one of the most tumultuous times in Egyptian history, when the pharaohs who ruled Upper Egypt fought against the Hyksos rulers … Read the full post →\"Fully furnished tomb of 17th Dynasty official found in Luxor\"",
+        "detail": "The tomb of a 17th Dynasty official has been found intact with all its furnishings near the Temple of Hatshepsut in Luxor. The rare collection of objects is about 3,600 years old, dating to one of the most tumultuous times in Egyptian history, when the pharaohs who ruled Upper Egypt fought against the Hyksos rulers of Lower and Middle Egypt, ultimately defeating them, reuniting the country and establishing the first dynasty of the New Kingdom. Artifacts from this period are scarce, and a complete set of funerary furnishings found in the original archaeological context from the 17th Dynasty is of exceptional significance. The joint mission of the Supreme Council of Antiquities and the Zahi Hawass Foundation discovered the tomb during ongoing excavations at East Asasif on the west bank of Luxor. It is a rock-cut tomb with a deep entrance shaft leading to a square chamber where the furnishings for funerary ceremonies were placed. Hieroglyphic inscriptions on the coffin and canopic jar box name the deceased as Teti-Nefer. His title, Hati-a, indicates he was a local government official of high rank. They include rare wooden pieces in pristine condition. One of the rarest finds is a wood ablution stool with a u-shaped seat. Another is a finely crafted wooden chair with an angled back and woven reed seat. It was paired with a matching offering table topped with a thick, intricately-woven mat. A full set of dishes that would have been used for the offerings was also found in the chamber. Scenes of the deceased seated on a chair in front of an table, making his final offerings to the gods are frequently depicted on the walls of Egyptian tombs. This discovery brings that depiction into three dimensions. The burial chamber was found on the other side of the west wall of the furnishings chamber. It contained the remains of a mummy in a Rischi coffin (named after the Arabic word for “feather” because of its painted feather decoration). These remains are not in good condition...",
+        "imageUrl": "https://www.thehistoryblog.com/wp-content/uploads/2026/12/Chair-and-offering-table.jpg"
+      },
+      "score": 6,
+      "category": "learning",
+      "reason": "Intact furnished tomb from a tumultuous era; vivid archaeological find",
+      "keptOn": "2026-12-13"
+    },
+    {
+      "item": {
+        "id": "889be1a637b2",
+        "title": "Red Wave: New Study Shows Blood Exchange Benefits Adults with Sickle Cell Disease",
+        "url": "https://www.genengnews.com/topics/genome-editing/red-wave-new-study-shows-blood-exchange-benefits-adults-with-sickle-cell-disease/",
+        "sourceId": "gen",
+        "sourceName": "GEN",
+        "rssCategories": [
+          "Genome Editing",
+          "News",
+          "Topics"
+        ],
+        "publishedAt": "2026-12-12T15:00:05.000Z",
+        "description": "About one-third of adults with SCD develop pulmonary hypertension, chronic kidney disease, or both, which puts them at higher risk of hospitalization and death. Led by investigators at the University of Maryland School of Medicine, the study reports a 34% reduction in hospitalizations, deaths, and emergency care among seriously ill SCD adults with lung conditions or kidney disease.",
+        "detail": "Results of a new international clinical trial demonstrate significant health benefits of regular red blood cell (RBC) exchanges in adults with sickle cell disease (SCD). Led by investigators at the University of Maryland School of Medicine (UMSOM), the study reports a 34% reduction in hospitalizations, deaths, and emergency care among seriously ill SCD adults with lung conditions or kidney disease. The new Phase III clinical findings are being presented tomorrow at the American Society of Hematology (ASH) conference in New Orleans and published in a report in the New England Journal of Medicine , entitled “ Long-Term Red-Cell Exchange in High-Risk Adults with Sickle Cell Disease . ” The randomized controlled trial is the first to show that monthly RBC exchanges prevent unplanned hospitalizations, emergency room visits due to pain crises, and death in SCD patients with early chronic kidney disease or pulmonary hypertension. “I think our results will be practice changing,” said Mark T. Gladwin, MD, Dean of UMSOM and first author of the NEJM report, who is presenting the results today at ASH. “This is scalable everywhere in high-resource settings and can be implemented wherever there is a good blood banking system and donor capacity.” An estimated 100,000 Americans and more than 7.5 million people worldwide suffer from SCD, a recessive genetic disorder, experiencing debilitating pain crises, organ dysfunction, and a two-decade shorter life expectancy. The goal of the Sickle Cell Disease and Cardiovascular Risk-Red Cell Exchange (SCD-CARRE) study was to determine whether regular removal of sickled RBCs could prevent the repeated pain crises and progressive organ injury that place adult patients at high risk. Researchers at UMSOM and the University of Pittsburgh found that monthly RBC exchanges experienced 34% fewer unplanned SCD-related health care encounters and deaths than patients receiving standard care alone. They also had about half the rate of hospitalizations..."
+      },
+      "score": 6,
+      "category": "health",
+      "reason": "Trial cuts sickle cell hospitalizations and deaths by 34%",
+      "keptOn": "2026-12-13"
+    },
+    {
+      "item": {
+        "id": "be560e498137",
+        "title": "TU Wien researchers use quantum entanglement to produce ghost images",
+        "url": "https://interestingengineering.com/science/tu-wien-quantum-entanglement-ghost-images",
+        "sourceId": "interesting-engineering",
+        "sourceName": "Interesting Engineering",
+        "rssCategories": [
+          "Science"
+        ],
+        "publishedAt": "2026-12-13T18:30:00.000Z",
+        "description": "Scientists at TU Wien have created images of objects without having electrons come into contact...",
+        "detail": "Scientists at TU Wien have created images of objects without having electrons come into contact with them. They used quantum entanglement to correlate electrons and light particles (photons) to create an image from data collected about just one particle. Normally, an electron microscope works by firing electrons at objects. Scattered electrons are then analyzed to create an image. In the TU Wien work, photons were made to interact with objects. Meanwhile, electrons (which were entangled with the photons) were analyzed. The image generated in this way is referred to by the scientists as a “ghost image.” As electrons traveled through a lightweight sheet of silicon, they occasionally produced a photon. The movement of these electrons and photons was correlated according to conservation of momentum. “The total momentum of the electron and photon is conserved,” said Alexander Preimesberger, lead author on the paper. “If the photon subsequently travels diagonally to the right, the electron travels diagonally to the left, or vice versa.” Using quantum mechanics, the scientists could entangle the electrons and photons. Neither particle had a defined direction until analyzed. Quantum entanglement creates ghost images of objects without electrons touching them The scientists created entangled electron-photon pairs. They directed photons at a two-dimensional mask, which allowed some photons to pass through parts of the mask while absorbing others. Rather than analyzing where photons went, a single-pixel detector was used to analyze when photons arrived. During this period, electrons, which did not come into contact with the mask, were analyzed by a camera allowing scientists recreate an image of the mask. Correlations between photon and electron movement (in opposite manners) made this possible. To confirm that these correlations arose because of quantum entanglement (rather than normal particle interactions), the scientists, in collaboration with theoretical physicist Phila...",
+        "imageUrl": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/IE-ABxKK-21.jpg"
+      },
+      "score": 5,
+      "category": "science",
+      "reason": "Interesting lab method, but limited scale and early research",
+      "keptOn": "2026-12-13"
+    },
+    {
+      "item": {
+        "id": "ab10fbc7f711",
+        "title": "NASA reveals shocking new details about the force field that protects our solar system",
+        "url": "https://www.scientificamerican.com/article/nasa-reveals-shocking-new-details-about-the-force-field-that-protects-our-solar-system/",
+        "sourceId": "scientific-american",
+        "sourceName": "Scientific American",
+        "rssCategories": [],
+        "publishedAt": "2026-12-13T12:00:00.000Z",
+        "description": "The heliosphere is all around us—but scientists still don’t know very much about it"
+      },
+      "score": 5,
+      "category": "science",
+      "reason": "Heliosphere update with vague findings; ordinary and unclear",
+      "keptOn": "2026-12-13"
+    },
+    {
+      "item": {
+        "id": "b520dbcb9a80",
+        "title": "Surgery May Be Avoidable in Select Patients with HER2-Positive Breast Cancer",
+        "url": "https://www.insideprecisionmedicine.com/topics/oncology/surgery-may-be-avoidable-in-select-patients-with-her2-positive-breast-cancer/",
+        "sourceId": "inside-precision-medicine",
+        "sourceName": "Inside Precision Medicine",
+        "rssCategories": [
+          "News & Features",
+          "Oncology",
+          "Patient Care",
+          "Topics"
+        ],
+        "publishedAt": "2026-12-13T11:09:14.000Z",
+        "description": "A multicenter clinical trial suggests that individual responses to HER2-targeted therapy could guide surgical de-escalation, challenging the routine use of surgery in selected patients with early-stage breast cancer.",
+        "detail": "As targeted therapies become increasingly effective at eliminating tumors, researchers are reconsidering whether some patients with breast cancer still require surgery. Findings from a multicenter clinical trial in Japan suggest that women with early-stage HER2-positive breast cancer who achieve a complete clinical response to systemic therapy may be able to forgo both breast and axillary surgery. The results of the AMATERAS-BC trial, presented at the 2026 San Antonio Breast Cancer Symposium and published in the Journal of Clinical Oncology , highlight the potential for extending precision oncology beyond drug selection to individualizing local treatment. Although modern chemotherapy combined with HER2-targeted therapies can eliminate detectable cancer cells in more than half of patients with HER2-positive breast cancer , surgery remains the standard of care, even when patients are predicted to have achieved a complete pathological response. “This trial opens the door to eliminating surgery in selected patients with cCR,” wrote Kathy D. Miller, MD, senior deputy editor of the Journal of Clinical Oncology , in an accompanying editorial comment. Guiding surgery by treatment response Led by Hideo Shigematsu, MD, PhD, from Hiroshima University, the researchers enrolled 353 women with early-stage, node-negative HER2-positive breast cancer across 47 institutions in Japan. Patients received chemotherapy alongside the HER2-targeting antibodies trastuzumab and pertuzumab. Treatment response was subsequently assessed using physical examination, breast imaging, and, where indicated by hormone receptor status or imaging findings, tumor bed biopsies. Among patients who completed systemic therapy, 195 achieved a protocol-defined complete clinical response and were selected for surgery omission. Instead, the treatment strategy comprised whole-breast radiotherapy with an additional dose directed at the original tumor site and continued HER2-targeted therapy. At a median follow-up..."
+      },
+      "score": 5,
+      "category": "health",
+      "reason": "Early trial suggestion limited to selected breast cancer patients",
+      "keptOn": "2026-12-13"
+    },
+    {
+      "item": {
+        "id": "c6db366bb297",
+        "title": "Irrigation gets smarter – and increasingly autonomous",
+        "url": "https://www.futurefarming.com/crop-solutions/irigation/irrigation-gets-smarter-and-increasingly-autonomous/",
+        "sourceId": "future-farming",
+        "sourceName": "Future Farming",
+        "rssCategories": [
+          "Irrigation",
+          "autonomous machinery",
+          "drip irrigation",
+          "irrigation",
+          "precision irrigation"
+        ],
+        "publishedAt": "2026-12-13T06:00:00.000Z",
+        "description": "From GPS-controlled hose reels and variable-rate irrigation to self-driving irrigation robots, watering crops is becoming more precise and less labour-intensive.",
+        "detail": "From GPS-controlled hose reels and variable-rate irrigation to self-driving irrigation robots, watering crops is becoming more precise and less labour-intensive. As dry periods and hot summers become more frequent, growers face increasing pressure to produce more with less water and energy. Future Farming explores the technologies making irrigation smarter – and increasingly autonomous. Irrigation is becoming an increasingly important part of crop production. But water, labour and energy are costly, and water availability is not unlimited. For arable growers, the challenge is to achieve the highest possible crop yield with the least amount of water. Not only the volume applied matters, but also when and where that water is delivered. Technology is helping growers improve all three. GPS-controlled irrigation guns, variable-rate hose reels, soil moisture sensors, drip irrigation and autonomous machines are gradually changing the way crops are watered. GPS improves irrigation accuracy For hose-reel irrigation, growers generally choose between a large irrigation gun and a sprinkler boom. The irrigation gun requires the lowest initial investment but generally consumes more energy and provides less uniform water distribution. GPS-controlled sector adjustment can improve accuracy by preventing unnecessary spraying beyond field boundaries. On irregularly shaped fields, water savings of 10–15% are reported in practice. Technology is also available to control hose-reel retraction speed using prescription maps. This allows growers to maintain a consistent application rate or vary the amount of water according to conditions within the field. Drip irrigation can deliver water more directly to the crop’s root zone. However, the economic benefits depend on crop type, soil conditions, water availability and the cost of installing the system. Deciding when to irrigate remains equally important. During prolonged dry periods, additional irrigation does not necessarily produce a...",
+        "imageUrl": "https://www.futurefarming.com/crop-solutions/irigation/irrigation-gets-smarter-and-increasingly-autonomous/https%3A%2F%2Fwww.futurefarming.com%2Fapp%2Fuploads%2F2026%2F12%2Ftkf187832h-resize-2000-300x200.jpeg"
+      },
+      "score": 5,
+      "category": "science",
+      "reason": "Useful irrigation tech, but no stated scale or result yet",
+      "keptOn": "2026-12-13"
+    },
+    {
+      "item": {
         "id": "d84de6f59e1a",
         "title": "ALMA Data Suggests Black Holes May Not Supress Star Formation After All",
         "url": "https://www.universetoday.com/articles/alma-data-suggests-black-holes-may-not-supress-star-formation-after-all",
@@ -68,6 +286,204 @@
       "score": 5,
       "category": "science",
       "reason": "Specialized reanalysis of galaxy data; real but narrow and technical",
+      "keptOn": "2026-12-13"
+    },
+    {
+      "item": {
+        "id": "c0f0526fc9b4",
+        "title": "Short-Course Immunotherapy Shows Durable Response in Multiple Myeloma",
+        "url": "https://news.med.miami.edu/american-society-hematology-immunoplant-landgren/",
+        "sourceId": "university-of-miami-health",
+        "sourceName": "University of Miami Health",
+        "rssCategories": [
+          "Research and Innovation",
+          "ASH 2026",
+          "Dr. C. Ola Landgren",
+          "Dr. Dickran Kazandjian",
+          "immunotherapy",
+          "multiple myeloma",
+          "myeloma",
+          "Sylvester Comprehensive Cancer Center"
+        ],
+        "publishedAt": "2026-12-12T22:00:00.000Z",
+        "description": "In the University of Miami-led IMMUNOPLANT study, all 10 patients reaching one year after short-course linvoseltamab remained MRD negative.",
+        "detail": "In a University of Miami-led study, patients who received a short course of an immune-boosting drug called linvoseltamab still had no detectable cancer cells a year later. Key Takeaways Sylvester Comprehensive Cancer Center researchers reported that all 10 patients who reached the one-year assessment in the IMMUNOPLANT phase 2 trial remained negative for minimal residual disease, or MRD. Among 37 patients who completed four cycles of linvoseltamab, 86.5% became MRD negative by next-generation sequencing. The rate rose to approximately 92% after up to six cycles. The early results include encouraging safety findings, but longer follow-up is needed to determine how long responses persist and how the strategy compares with autologous stem cell transplantation. In a phase 2 clinical trial, a short course of immunotherapy eliminated detectable traces of multiple myeloma in most patients. Early follow-up suggests those deep responses can last after treatment ends. Researchers at Sylvester Comprehensive Cancer Center, part of the University of Miami Miller School of Medicine, reported that all 10 patients who reached the one-year follow-up milestone in the IMMUNOPLANT study remained negative for minimal residual disease, or MRD. The findings were presented at the American Society of Hematology Annual Meeting and Exposition. The results offer early evidence that patients with residual multiple myeloma after initial combination therapy may achieve deep, durable responses with a short course of linvoseltamab. The option that could stand alongside autologous stem cell transplantation, which these patients might otherwise undergo. “This is a practice-changing study,” said senior author C. Ola Landgren, M.D., Ph.D., director of the Sylvester Myeloma Institute and professor and chief of the Myeloma Division at the Miller School. “What is particularly important is that we are not only seeing patients become MRD negative. We are beginning to see durability after a short, fixed...",
+        "imageUrl": "https://i0.wp.com/news.med.miami.edu/wp-content/uploads/2026/12/img-dickran-Kazandjian-office-monitor.jpg?fit=1024%2C682&ssl=1"
+      },
+      "score": 5,
+      "category": "health",
+      "reason": "Promising myeloma therapy, but only ten patients reported",
+      "keptOn": "2026-12-13"
+    },
+    {
+      "item": {
+        "id": "a4fc19783649",
+        "title": "More lean muscle mass may reduce the risk of diabetes and stroke",
+        "url": "https://www.thebrighterside.news/post/more-lean-muscle-mass-may-reduce-the-risk-of-diabetes-and-stroke/",
+        "sourceId": "the-brighter-side-of-news",
+        "sourceName": "The Brighter Side of News",
+        "rssCategories": [
+          "Discoveries",
+          "Global Good",
+          "Good News",
+          "Health",
+          "BMI",
+          "body composition",
+          "Cardiovascular Disease",
+          "fat-free mass",
+          "GLP-1 drugs",
+          "Health News",
+          "Heart Attack",
+          "insulin sensitivity",
+          "Medical Good News",
+          "Mendelian randomization",
+          "muscle mass",
+          "polygenic score",
+          "Research",
+          "Science",
+          "stroke risk",
+          "Type 2 Diabetes",
+          "University of Copenhagen",
+          "Weight Loss"
+        ],
+        "publishedAt": "2026-12-12T17:07:00.000Z",
+        "description": "A 1.8-million-person genetic analysis suggests lean tissue protects against diabetes and stroke, but the findings do not replace clinical trials.",
+        "detail": "BMI can hide important differences because it combines fat, muscle, bone, organs, and water into one number. Genetic analyses of about 1.8 million people linked higher fat-free mass with lower risks of type 2 diabetes and stroke, plus better post-meal glucose control. The study supports preserving lean tissue during weight loss, but it does not prove that adding muscle through exercise will produce the same effects. Body mass index is easy to calculate, but it can flatten a complicated health question into one number. Two people with the same BMI may carry very different amounts of fat and muscle, and those differences can matter for diabetes and cardiovascular disease. That limitation is becoming more important as weight-loss medicines reduce body fat, sometimes with a parallel loss of lean tissue. Doctors still need evidence about whether that change affects long-term health. A new genetic study from the University of Copenhagen offers evidence that fat-free mass may protect against several cardiometabolic problems. The researchers analyzed genetic and health data from roughly 1.8 million people. Their results, published in the European Heart Journal , link predicted fat-free mass with lower risks of type 2 diabetes and stroke after accounting for body fat, fat distribution, and height. The question is timely because weight-loss drugs can change fat and lean tissue together. Structured graphical abstract of the study. (CREDIT: Tuomas Kilpeläinen et al, European Heart Journal 2026) The finding adds to research on muscle and blood sugar and the question of whether preserving muscle during weight loss matters. Why BMI misses part of the picture BMI divides weight in kilograms by height in metres squared. It can help describe population-level patterns, but it cannot tell whether weight comes from skeletal muscle, fat, bone, organs, or body water. An athlete and a sedentary person can therefore share a BMI while having different metabolic profiles. Fat-free mass is...",
+        "imageUrl": "https://www.thebrighterside.news/uploads/2026/12/lean-body-mass.png?auto=webp"
+      },
+      "score": 5,
+      "category": "wellbeing",
+      "reason": "Large genetic study, but a passing association, not a treatment",
+      "keptOn": "2026-12-13"
+    },
+    {
+      "item": {
+        "id": "e6c88376c5df",
+        "title": "Nuremberg: Trams return to the Stadtpark terminus",
+        "url": "https://www.urban-transport-magazine.com/en/nuremberg-trams-return-to-the-stadtpark-terminus/",
+        "sourceId": "urban-transport-magazine",
+        "sourceName": "Urban Transport Magazine",
+        "rssCategories": [
+          "Cover story",
+          "Historical",
+          "News",
+          "Avenio",
+          "Bavaria",
+          "Germany",
+          "Light Rail",
+          "Nuremberg",
+          "Streetcar",
+          "Tram",
+          "Tramway",
+          "VAG Nürnberg"
+        ],
+        "publishedAt": "2026-12-12T16:45:21.000Z",
+        "description": "Nuremberg’s tram network continues to grow! The official opening ceremony took place today, 12 December 2026, and from tomorrow the resumption of scheduled services on the tram line to Stadtpark will restore a connection that existed in the past. After … Der Beitrag Nuremberg: Trams return to the Stadtpark terminus erschien zuerst auf Urban Transport Magazine."
+      },
+      "score": 5,
+      "category": "community",
+      "reason": "Local tram line reopens; real but ordinary, one city",
+      "keptOn": "2026-12-13"
+    },
+    {
+      "item": {
+        "id": "80af36a1a134",
+        "title": "Record-breaking quasar challenges ideas about ancient black hole growth",
+        "url": "https://www.thebrighterside.news/post/record-breaking-quasar-challenges-ideas-about-ancient-black-hole-growth/",
+        "sourceId": "the-brighter-side-of-news",
+        "sourceName": "The Brighter Side of News",
+        "rssCategories": [
+          "Discoveries",
+          "Global Good",
+          "Good News",
+          "Space",
+          "accretion",
+          "black hole seeds",
+          "cosmic dawn",
+          "direct collapse",
+          "Dún Aonghasa",
+          "early universe",
+          "Eddington limit",
+          "Euclid",
+          "Global Good News",
+          "J1504+6252",
+          "James Webb Space Telescope",
+          "Julien Wolf",
+          "Max Planck Institute for Astronomy",
+          "New Discoveries",
+          "primordial black holes",
+          "Quasars",
+          "Research",
+          "Science",
+          "Space News",
+          "supermassive black holes"
+        ],
+        "publishedAt": "2026-12-12T15:07:00.000Z",
+        "description": "Dún Aonghasa hosts a huge black hole just 630 million years after the Big Bang, constraining its possible seeds and growth history.",
+        "detail": "A black hole already hundreds of millions of times the Sun’s mass appears to be feeding at a comparatively restrained pace. The puzzle is its age: astronomers see it only 630 million years after the Big Bang. Its present activity leaves an important part of its growth history unexplained. The object powers Dún Aonghasa, the most distant confirmed quasar, formally called J1504+6252. Julien Wolf led its discovery while at the Max Planck Institute for Astronomy , before moving to the European Southern Observatory . The study, published in Astronomy & Astrophysics , uses the discovery to test ideas about early black hole seeds. The observations establish the quasar’s distance and help estimate its black hole’s mass. They do not show its birth or reconstruct every feeding episode. Instead, researchers calculate which starting conditions could plausibly produce the object within the available time. This artist’s impression shows a quasar: a brief period of life for a big, bright galaxy during which large quantities of material spiral into its central supermassive black hole, releasing energetic light as it does so. Quasars are the most luminous objects in the cosmos, shining hundreds to thousands of times more brightly than entire galaxies. AI generated. (CREDIT: ESA) A cosmic clock moves closer to the Big Bang Quasars are luminous galactic nuclei powered by accretion, the flow of material toward a supermassive black hole. The surrounding gas heats and radiates intensely before falling inward. That brightness makes quasars useful probes of the early universe , even when their host galaxies are difficult to study. Dún Aonghasa has a measured redshift of 8.129, with an uncertainty of 0.005. Redshift describes how cosmic expansion stretches emitted light to longer wavelengths. Translating that measurement into cosmic time places the observed object about 39 million years earlier than the previous quasar record. The difference is roughly 6% of the universe’s age at that...",
+        "imageUrl": "https://www.thebrighterside.news/uploads/2026/11/bh-1-scaled.jpg?auto=webp"
+      },
+      "score": 5,
+      "category": "science",
+      "reason": "Record black hole finding, but too technical for a general",
+      "keptOn": "2026-12-13"
+    },
+    {
+      "item": {
+        "id": "cec9afd32a02",
+        "title": "Scientists discover a hidden world inside Pacific seafloor rocks",
+        "url": "https://www.thebrighterside.news/post/scientists-discover-a-hidden-world-inside-pacific-seafloor-rocks/",
+        "sourceId": "the-brighter-side-of-news",
+        "sourceName": "The Brighter Side of News",
+        "rssCategories": [
+          "Discoveries",
+          "Global Good",
+          "Good News",
+          "Global Good News",
+          "hidden organisms",
+          "microscopic",
+          "Mineral",
+          "New Discoveries",
+          "ocean",
+          "ocean exploration",
+          "Research",
+          "Science",
+          "seafloor",
+          "seafloor life"
+        ],
+        "publishedAt": "2026-12-12T12:51:00.000Z",
+        "description": "Life inside polymetallic nodules differs from nearby seabed communities, revealing habitat that mining would remove.",
+        "detail": "Cracks inside Pacific polymetallic nodules shelter microscopic communities distinct from those in nearby seafloor mud. Researchers recovered 4,139 organisms from 244 nodules and combined microscopy with DNA comparisons to characterize the habitat. Mining would remove this slow-forming habitat on timescales far beyond human recovery efforts, but species-level extinction risks remain unresolved. One mineral nodule from the Pacific seafloor held 245 organisms inside its cracks. Across 244 nodules, scientists recovered 4,139 individuals, revealing a hidden dimension of deep-sea biodiversity. These metal-rich lumps provide living space within their interiors, extending their ecological importance beyond their exposed surfaces. The findings appeared in Scientific Reports . An international team including Coral Diaz-Recio Lorenzo and Sabine Gollner at the Royal Netherlands Institute for Sea Research examined nodules from the Clarion-Clipperton Zone. Stretching between Hawaii and Mexico, this Pacific region contains mineral resources alongside poorly documented marine life . Their central finding concerns habitat: nodule interiors supported communities that differed from those in nearby mud. Extracting the rocks would therefore remove living spaces that surrounding sediment cannot simply replace. Whether that loss would eliminate entire species depends on distributions and habitat requirements that scientists still need to establish. Sampling locations in the Clarion Clipperton Zone highlighting the BGR and GSR polymetallic nodule exploration contract areas, and the box core sampling locations within each area during the SO268 expedition in 2019. (CREDIT: Scientific Reports) Mineral lumps with room inside Polymetallic nodules consist mainly of iron and manganese oxides, with nickel, copper and cobalt attracting mining interest. At depths around 4,000 to 6,000 meters, they supply rare hard surfaces across muddy abyssal plains. Understanding these small structures adds...",
+        "imageUrl": "https://www.thebrighterside.news/uploads/2026/11/hi-1.webp?auto=webp"
+      },
+      "score": 5,
+      "category": "planet",
+      "reason": "Interesting seabed habitat finding; ordinary, with no counted result",
+      "keptOn": "2026-12-13"
+    },
+    {
+      "item": {
+        "id": "5636c3feff11",
+        "title": "Analyzing the Afterglow from the Longest Known Gamma-Ray Burst",
+        "url": "https://aasnova.org/2026/12/11/analyzing-the-afterglow-from-the-longest-known-gamma-ray-burst/",
+        "sourceId": "aas-nova",
+        "sourceName": "AAS Nova",
+        "rssCategories": [
+          "Features",
+          "Highlights",
+          "gamma-ray bursts",
+          "JWST",
+          "supernovae",
+          "tidal disruption"
+        ],
+        "publishedAt": "2026-12-11T19:00:31.000Z",
+        "description": "The origin of the longest gamma-ray burst to date has baffled astronomers. In a new study, researchers attempt to better understand its origins by hunting for its faint afterglow in JWST imagery.",
+        "detail": "Since its discovery in 2025, GRB 250702B has baffled astronomers with its extremely long duration, enormous energy output, and massive host galaxy. New research looks to uncover its secrets by studying the faint glow it may have left behind. A Notorious GRB GRB afterglow brightness over time measured in different wavelengths by various telescopes. The power-law decay across all bands is indicative of jet-driven synchrotron radiation, but new measurements in the infrared (triangles) sit above the expected late-time brightness levels. [Sears et al. 2026] Gamma-ray bursts (GRBs) are transient surges of gamma-ray emission driven by a variety of astrophysical processes. For short GRBs lasting less than 2 seconds, a common progenitor scenario involves the merging of two neutron stars, while GRBs lasting several seconds or minutes are more commonly associated with stellar core collapse. More recently, an even longer-lasting GRB category has emerged: the “ultra-long” GRB, which can persist for tens of minutes or several hours. In July 2025, the Fermi Gamma-ray Space Telescope detected GRB 250702B, the most exceptional of these events to date with a burst duration of over six hours. X-ray observations from the Einstein Probe suggest the emission may have started the previous day, putting the total event duration at upward of 30 hours. The exact physical origin of these long events is still up for debate. One explanation is a jetted tidal disruption event (TDE), in which a star gets shredded by a nearby black hole, forming a bright accretion disk and driving a relativistic jet that shocks nearby gas. Another explanation involves a “collapsar,” in which the core of a massive and rapidly rotating star forms a black hole with an accretion disk and jet, ultimately blowing the star apart in a supernova. Basking in the Afterglow Predictions about the light curves of different progenitors diverge as time goes on, so measuring this event’s late-time emission is essential to making...",
+        "imageUrl": "https://aasnova.org/wp-content/uploads/2026/12/apjaeb87ff1_hr.jpg"
+      },
+      "score": 5,
+      "category": "science",
+      "reason": "Astronomy study hunting an afterglow, no firm finding",
       "keptOn": "2026-12-13"
     }
   ]

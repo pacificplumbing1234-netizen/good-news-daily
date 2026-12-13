@@ -8180,8 +8180,7 @@
     "124c06194cb7": {
       "url": "https://www.earth.com/science/a-dinosaur-fossil-may-have-preserved-traces-of-its-own-blood/",
       "date": "2026-12-13",
-      "r": "published",
-      "t": "A dinosaur fossil may have preserved traces of its own blood"
+      "r": "published"
     },
     "057c8fbcdd45": {
       "url": "https://www.earth.com/lifestyle/two-forever-chemicals-are-linked-to-a-more-aggressive-form-of-breast-cancer/",
@@ -8196,8 +8195,7 @@
     "a8e3fd5fb839": {
       "url": "https://www.earth.com/earth-science/a-man-stumbled-on-the-worlds-largest-cave-in-1990-then-couldnt-find-it-again-for-years/",
       "date": "2026-12-13",
-      "r": "published",
-      "t": "A man stumbled on the world’s largest cave in 1990, then couldn’t find it again for years"
+      "r": "published"
     },
     "e09344c5e935": {
       "url": "https://www.earth.com/environment/two-lakes-hold-a-record-of-mercury-pollution-from-the-ancient-maya/",
@@ -8232,8 +8230,7 @@
     "c4eb1f12d661": {
       "url": "https://www.earth.com/earth-science/lake-manly-returns-death-valley-badwater-basin/",
       "date": "2026-12-13",
-      "r": "published",
-      "t": "Lake Manly is back on the salt flats of Death Valley’s Badwater Basin after 1.73 inches of rain, but the lake is only a few inches deep"
+      "r": "published"
     },
     "51d71e5b9594": {
       "url": "https://www.earth.com/lifestyle/harry-truman-christmas-exhibit-handkerchief-collection-independence/",
@@ -8283,20 +8280,476 @@
     "74ff8ec8ad02": {
       "url": "https://www.earth.com/science/archaeologists-pulled-22-huge-blocks-of-the-lighthouse-of-alexandria-from-the-sea-some-weighing-up-to-80-tons/",
       "date": "2026-12-13",
-      "r": "published",
-      "t": "Archaeologists pulled 22 huge blocks of the Lighthouse of Alexandria from the sea, some weighing up to 80 tons"
+      "r": "published"
     },
     "4f7511747e43": {
       "url": "https://www.news-medical.net/news/20261212/Experimental-gene-therapy-prevents-severe-pain-episodes-in-sickle-cell-disease.aspx",
       "date": "2026-12-13",
-      "r": "published",
-      "t": "Experimental gene therapy prevents severe pain episodes in sickle cell disease"
+      "r": "published"
     },
     "28ca923624da": {
       "url": "https://spectrum.ieee.org/ieee-smart-village-minigrid-nigeria",
       "date": "2026-12-13",
+      "r": "published"
+    },
+    "a06e1e30f3a3": {
+      "url": "https://www.goodnewsnetwork.org/she-planted-a-front-yard-garden-and-ended-up-growing-a-community/",
+      "date": "2026-12-13",
+      "r": "rejected"
+    },
+    "263a22f02478": {
+      "url": "https://neurosciencenews.com/holiday-memory-loss-aging-32486/",
+      "date": "2026-12-13",
+      "r": "rejected"
+    },
+    "2f3ce6218388": {
+      "url": "https://www.planetizen.com/news/2026/12/139056-wmata-staring-down-117-million-budget-deficit-planning-initiative-could-save-it",
+      "date": "2026-12-13",
+      "r": "rejected"
+    },
+    "6a197bc23444": {
+      "url": "https://www.upworthy.com/5-year-old-spots-discrepancy-southwest-training-manual-ex1/",
+      "date": "2026-12-13",
+      "r": "rejected"
+    },
+    "3761246351d0": {
+      "url": "https://www.the74million.org/article/oscar-of-teaching-ne-educator-surprised-by-national-award-and-25000-prize/",
+      "date": "2026-12-13",
+      "r": "rejected"
+    },
+    "86a589e68a85": {
+      "url": "https://newatlas.com/tiny-houses/nest-mint/",
+      "date": "2026-12-13",
+      "r": "rejected"
+    },
+    "be560e498137": {
+      "url": "https://interestingengineering.com/science/tu-wien-quantum-entanglement-ghost-images",
+      "date": "2026-12-13",
+      "r": "reserved"
+    },
+    "ce7e0714c5a0": {
+      "url": "https://www.popsci.com/diy/how-to-turn-off-tv-motion-smoothing-and-save-movie-night-tech-tips/",
+      "date": "2026-12-13",
+      "r": "rejected"
+    },
+    "ab10fbc7f711": {
+      "url": "https://www.scientificamerican.com/article/nasa-reveals-shocking-new-details-about-the-force-field-that-protects-our-solar-system/",
+      "date": "2026-12-13",
+      "r": "reserved"
+    },
+    "6ced937800b7": {
+      "url": "https://www.australiangeographic.com.au/australian-geographic-adventure/2026/12/akubra-ultimate-traveller-tested/",
+      "date": "2026-12-13",
+      "r": "rejected"
+    },
+    "4556aab1771f": {
+      "url": "https://www.earth.com/animals/michigan-trail-camera-cougar-cub-upper-peninsula/",
+      "date": "2026-12-13",
+      "r": "rejected"
+    },
+    "5d8f266c03cd": {
+      "url": "https://www.earth.com/animals/a-lizards-droppings-could-help-shape-forests-in-madagascar/",
+      "date": "2026-12-13",
+      "r": "rejected"
+    },
+    "a32d2a688b4d": {
+      "url": "https://www.earth.com/climate/warmer-oceans-are-rewriting-the-forecast-for-ozone-pollution/",
+      "date": "2026-12-13",
+      "r": "rejected"
+    },
+    "9ff86456c0ae": {
+      "url": "https://www.solarpowerworldonline.com/2026/12/hyperstrong-targets-the-next-energy-frontier/",
+      "date": "2026-12-13",
+      "r": "rejected"
+    },
+    "c8f12db127b7": {
+      "url": "https://www.solarpowerworldonline.com/2026/12/turning-a-landfill-into-local-clean-energy/",
+      "date": "2026-12-13",
+      "r": "rejected"
+    },
+    "89d070c1028d": {
+      "url": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/indias-russian-crude-imports-plunge-41-in-value-in-november-rils-europe-bound-fuel-shipments-hit-peak/136694842",
+      "date": "2026-12-13",
+      "r": "rejected"
+    },
+    "de22d0b59060": {
+      "url": "https://energy.economictimes.indiatimes.com/news/renewable/ntpc-commissions-fifth-tranche-of-gujarat-wind-project-capacity-rises-to-91-67-gw/136677359",
+      "date": "2026-12-13",
+      "r": "rejected"
+    },
+    "99a8e8677d03": {
+      "url": "https://energy.economictimes.indiatimes.com/news/power/gqg-partners-pares-1-stake-in-jsw-energy-for-713-crore/136673631",
+      "date": "2026-12-13",
+      "r": "rejected"
+    },
+    "45d3cad85fd9": {
+      "url": "https://energy.economictimes.indiatimes.com/news/coal/nabard-aiib-sign-200-million-loan-pact-to-fund-indias-green-transition/136673228",
+      "date": "2026-12-13",
+      "r": "rejected"
+    },
+    "cab4aecda438": {
+      "url": "https://cities-today.com/valencias-citywide-sandbox-earns-european-innovation-title/",
+      "date": "2026-12-13",
+      "r": "rejected"
+    },
+    "3eb0b87a9493": {
+      "url": "https://cities-today.com/philadelphia-shifts-tech-strategy-with-in-house-311-redesign/",
+      "date": "2026-12-13",
+      "r": "rejected"
+    },
+    "ba6e5119b3aa": {
+      "url": "https://cities-today.com/why-cities-should-celebrate-failed-technology-pilots/",
+      "date": "2026-12-13",
+      "r": "rejected"
+    },
+    "ca29108015af": {
+      "url": "https://metrorailnews.in/bengaluru-metro-blue-line-drdo-substation/",
+      "date": "2026-12-13",
+      "r": "rejected"
+    },
+    "f91aee0b6e7f": {
+      "url": "https://metrorailnews.in/beml-bullet-train-prototype-february-dispatch/",
+      "date": "2026-12-13",
+      "r": "rejected"
+    },
+    "447845dc1207": {
+      "url": "https://metrorailnews.in/mumbai-metro-line-4-opening-early-2027/",
+      "date": "2026-12-13",
+      "r": "rejected"
+    },
+    "e6607773d65d": {
+      "url": "https://metrorailnews.in/mmrda-shahad-rob-contract-aakshya-infra/",
+      "date": "2026-12-13",
+      "r": "rejected"
+    },
+    "011178cf2f73": {
+      "url": "https://metrorailnews.in/indore-metro-lifts-and-escalators-l1/",
+      "date": "2026-12-13",
+      "r": "rejected"
+    },
+    "6c9f3f2f63e4": {
+      "url": "https://metrorailnews.in/indore-metro-underground-stations-efkon-l1/",
+      "date": "2026-12-13",
+      "r": "rejected"
+    },
+    "32286080ef2c": {
+      "url": "https://metrorailnews.in/delhi-panipat-karnal-namo-bharat-corridor-lines/",
+      "date": "2026-12-13",
+      "r": "rejected"
+    },
+    "4faaf87139e3": {
+      "url": "https://metrorailnews.in/mahindra-worli-metro-station-aqua-line/",
+      "date": "2026-12-13",
+      "r": "rejected"
+    },
+    "fbcf7e3a95cb": {
+      "url": "https://metrorailnews.in/nagpur-metro-phase-2-hingna-151-pier-foundations/",
+      "date": "2026-12-13",
+      "r": "rejected"
+    },
+    "427784af2dab": {
+      "url": "https://metrorailnews.in/patna-water-metro-routes-ganga-terminals/",
+      "date": "2026-12-13",
+      "r": "rejected"
+    },
+    "a48e4317b78b": {
+      "url": "https://www.metro-magazine.com/news/wmatas-proposed-fy-2028-budget-outlines-funding-fare-and-service-trade-offs",
+      "date": "2026-12-13",
+      "r": "rejected"
+    },
+    "f2a2c8e5f20b": {
+      "url": "https://www.metro-magazine.com/blogposts/the-cost-of-unexpressed-gratitude",
+      "date": "2026-12-13",
+      "r": "rejected"
+    },
+    "e6c88376c5df": {
+      "url": "https://www.urban-transport-magazine.com/en/nuremberg-trams-return-to-the-stadtpark-terminus/",
+      "date": "2026-12-13",
+      "r": "reserved"
+    },
+    "4e940a472044": {
+      "url": "https://www.railadvent.co.uk/2026/12/55-zero-emission-locomotives-to-cut-swiss-freight-emissions.html",
+      "date": "2026-12-13",
+      "r": "rejected"
+    },
+    "7fa4bb943702": {
+      "url": "https://www.railadvent.co.uk/2026/12/appenzeller-bahnen-and-stadler-unveil-new-vehicle-for-fully-automated-operation.html",
+      "date": "2026-12-13",
+      "r": "rejected"
+    },
+    "83107d7673a1": {
+      "url": "https://www.railadvent.co.uk/2026/12/hampshire-firm-solves-class-150-2-issues.html",
+      "date": "2026-12-13",
+      "r": "rejected"
+    },
+    "9542fed15c20": {
+      "url": "https://www.railadvent.co.uk/2026/12/avanti-west-coast-recognised-for-its-commitment-to-safety.html",
+      "date": "2026-12-13",
+      "r": "rejected"
+    },
+    "22d18fb4e114": {
+      "url": "https://www.railadvent.co.uk/2026/12/celebrating-our-farming-community-a-generous-donation-from-only-pets-and-horses-of-llandysul.html",
+      "date": "2026-12-13",
+      "r": "rejected"
+    },
+    "6df7bebeabef": {
+      "url": "https://www.railadvent.co.uk/2026/12/greater-anglia-and-good-journey-team-up-to-inspire-ten-new-walks-from-railway-stations-across-the-region.html",
+      "date": "2026-12-13",
+      "r": "rejected"
+    },
+    "049cf79e02d7": {
+      "url": "https://www.watercanada.net/gifts-that-dont-suck-a-canadian-holiday-guide-for-water-nerds/",
+      "date": "2026-12-13",
+      "r": "rejected"
+    },
+    "8f23f2a12ea7": {
+      "url": "https://www.wwdmag.com/wastewater-treatment/article/55422716/best-practices-for-wastewater-coating-systems",
+      "date": "2026-12-13",
+      "r": "rejected"
+    },
+    "c6db366bb297": {
+      "url": "https://www.futurefarming.com/crop-solutions/irigation/irrigation-gets-smarter-and-increasingly-autonomous/",
+      "date": "2026-12-13",
+      "r": "reserved"
+    },
+    "00ca9744558b": {
+      "url": "https://www.seedworld.com/europe/2026/12/12/new-genomic-techniques-spain-plant-research/",
+      "date": "2026-12-13",
+      "r": "rejected"
+    },
+    "6ca3970bcda5": {
+      "url": "https://news.vumc.org/2026/12/11/a-wonderful-run-at-flexner-lecture-gathering-jeff-balser-recounts-vanderbilt-healths-amazing-trajectory/",
+      "date": "2026-12-13",
+      "r": "rejected"
+    },
+    "7341c970c269": {
+      "url": "https://news.vumc.org/2026/12/11/terrell-smith-lecture-highlights-social-capitals-role-in-health-care-excellence/",
+      "date": "2026-12-13",
+      "r": "rejected"
+    },
+    "02b8ef553f3d": {
+      "url": "https://news.vumc.org/2026/12/11/lori-deitte-receives-prestigious-award-from-american-association-for-women-in-radiology/",
+      "date": "2026-12-13",
+      "r": "rejected"
+    },
+    "1dcb4c14f74f": {
+      "url": "https://news.vumc.org/2026/12/11/lebanon-tullahoma-hospitals-earn-national-maternity-care-recognitions/",
+      "date": "2026-12-13",
+      "r": "rejected"
+    },
+    "46123fe4b86e": {
+      "url": "https://gladstone.org/news/announcing-afars-2026-mcknight-brain-research-foundation-innovator-awards-in-cognitive-aging-and-memory-loss-recipients/",
+      "date": "2026-12-13",
+      "r": "rejected"
+    },
+    "c0f0526fc9b4": {
+      "url": "https://news.med.miami.edu/american-society-hematology-immunoplant-landgren/",
+      "date": "2026-12-13",
+      "r": "reserved"
+    },
+    "25173f5158b6": {
+      "url": "https://news.med.miami.edu/agent-orange-exposure-higher-risk-myelodysplastic-syndromes-vietnam-veterans/",
+      "date": "2026-12-13",
+      "r": "rejected"
+    },
+    "94c75e20207b": {
+      "url": "https://news.med.miami.edu/targeted-rna-islet-transplantation-blood-supply/",
+      "date": "2026-12-13",
+      "r": "rejected"
+    },
+    "64643d2cabf1": {
+      "url": "https://www.directrelief.org/2026/12/direct-relief-medical-aid-ukraine-uganda-nepal/",
+      "date": "2026-12-13",
+      "r": "rejected"
+    },
+    "b520dbcb9a80": {
+      "url": "https://www.insideprecisionmedicine.com/topics/oncology/surgery-may-be-avoidable-in-select-patients-with-her2-positive-breast-cancer/",
+      "date": "2026-12-13",
+      "r": "reserved"
+    },
+    "4dc4417c070e": {
+      "url": "https://www.insideprecisionmedicine.com/topics/translational-research/gene-variants-controlling-response-to-epstein-barr-virus-linked-to-ms/",
+      "date": "2026-12-13",
+      "r": "rejected"
+    },
+    "56f7d02d34f8": {
+      "url": "https://www.cancertodaymag.org/cancer-talk/can-some-people-with-metastatic-her2-positive-breast-cancer-stop-treatment/",
+      "date": "2026-12-13",
+      "r": "rejected"
+    },
+    "5fae1d0dc02b": {
+      "url": "https://news.uci.edu/2026/12/11/fostering-a-better-future/",
+      "date": "2026-12-13",
+      "r": "rejected"
+    },
+    "62fb60a6c522": {
+      "url": "https://stories.tamu.edu/news/2026/12/11/how-lyme-disease-evades-the-immune-system-and-why-it-matters/",
+      "date": "2026-12-13",
+      "r": "rejected"
+    },
+    "daab77d77284": {
+      "url": "https://news.uga.edu/one-path-ends-another-begins-for-uga-graduates/",
+      "date": "2026-12-13",
+      "r": "rejected"
+    },
+    "ed78ff6cd1a1": {
+      "url": "https://news.exeter.ac.uk/alumni-news/former-royal-marine-commando-triple-amputee-and-para-athlete-jon-white-honoured-by-the-university-of-exeter/",
+      "date": "2026-12-13",
+      "r": "rejected"
+    },
+    "7508c80241c8": {
+      "url": "https://news.exeter.ac.uk/faculty-of-humanities-arts-and-social-sciences/university-of-exeter-experts-take-part-in-un-discussions-on-protecting-critical-infrastructure/",
+      "date": "2026-12-13",
+      "r": "rejected"
+    },
+    "b345d9b39e7e": {
+      "url": "https://news.westernu.ca/2026/12/apurva-narayan-defence-ai-sensor-data-fusion/",
+      "date": "2026-12-13",
+      "r": "rejected"
+    },
+    "5636c3feff11": {
+      "url": "https://aasnova.org/2026/12/11/analyzing-the-afterglow-from-the-longest-known-gamma-ray-burst/",
+      "date": "2026-12-13",
+      "r": "reserved"
+    },
+    "7564541424a5": {
+      "url": "https://scienceblog.com/men-often-guess-wrong-about-what-women-find-attractive-overrating-muscles-and-toughness-and-underrating-warmth-embarrassment-and-care-studies-suggest/",
+      "date": "2026-12-13",
+      "r": "rejected"
+    },
+    "e882ee825187": {
+      "url": "https://www.thehistoryblog.com/archives/77549",
+      "date": "2026-12-13",
+      "r": "rejected"
+    },
+    "b81ced2b5301": {
+      "url": "https://www.thebrighterside.news/post/experimental-peptide-could-help-prevent-diabetes-related-vision-loss/",
+      "date": "2026-12-13",
+      "r": "rejected"
+    },
+    "83c1b526a288": {
+      "url": "https://www.thebrighterside.news/post/new-ai-tool-could-make-large-molecule-medicines-easier-to-deliver/",
+      "date": "2026-12-13",
+      "r": "rejected"
+    },
+    "91b4ccd8c2e2": {
+      "url": "https://www.thebrighterside.news/post/jwst-finds-new-clues-to-how-hot-jupiters-formed/",
+      "date": "2026-12-13",
+      "r": "rejected"
+    },
+    "f64838df4c8d": {
+      "url": "https://www.thebrighterside.news/post/venomous-snakes-tend-to-stand-out-against-their-surroundings-while-others-blend-in/",
+      "date": "2026-12-13",
+      "r": "rejected"
+    },
+    "a4fc19783649": {
+      "url": "https://www.thebrighterside.news/post/more-lean-muscle-mass-may-reduce-the-risk-of-diabetes-and-stroke/",
+      "date": "2026-12-13",
+      "r": "reserved"
+    },
+    "80af36a1a134": {
+      "url": "https://www.thebrighterside.news/post/record-breaking-quasar-challenges-ideas-about-ancient-black-hole-growth/",
+      "date": "2026-12-13",
+      "r": "reserved"
+    },
+    "cec9afd32a02": {
+      "url": "https://www.thebrighterside.news/post/scientists-discover-a-hidden-world-inside-pacific-seafloor-rocks/",
+      "date": "2026-12-13",
+      "r": "reserved"
+    },
+    "54147d921f1e": {
+      "url": "https://www.thebrighterside.news/post/orangutan-mothers-go-the-extra-distance-to-give-their-young-a-chance-to-play/",
+      "date": "2026-12-13",
+      "r": "rejected"
+    },
+    "e436b48903ad": {
+      "url": "https://nigeriahealthwatch.com/articles/thought-leadership/ppfn-chanchaga-expands-access-to-free-maternal-and-child-healthcare-in-niger-state-but-other-gaps-persistent/",
+      "date": "2026-12-13",
+      "r": "rejected"
+    },
+    "6a59ffcf5d6b": {
+      "url": "https://nigeriahealthwatch.com/articles/thought-leadership-africa/what-nigeria-can-learn-from-burkina-fasos-mobile-clinics-in-the-fight-against-cervical-cancer/",
+      "date": "2026-12-13",
+      "r": "rejected"
+    },
+    "4c6802e94af7": {
+      "url": "https://roundglasssustain.com/mixed-media/bat-immersive",
+      "date": "2026-12-13",
+      "r": "rejected"
+    },
+    "d243778b1640": {
+      "url": "https://geographical.co.uk/quizzes/quiz-physical-geography-trivia-41",
+      "date": "2026-12-13",
+      "r": "rejected"
+    },
+    "3c8041a5011a": {
+      "url": "https://www.botany.one/science-shared-december-12/",
+      "date": "2026-12-13",
+      "r": "rejected"
+    },
+    "3ff711f2465e": {
+      "url": "https://www.insideprecisionmedicine.com/topics/oncology/short-immunotherapy-course-clears-residual-disease-in-92-of-myeloma-patients/",
+      "date": "2026-12-13",
+      "r": "rejected"
+    },
+    "e6fb0bf2ba63": {
+      "url": "https://www.news-medical.net/news/20261212/Monthly-exchange-transfusions-reduce-complications-in-high-risk-sickle-cell-patients.aspx",
+      "date": "2026-12-13",
+      "r": "reserved"
+    },
+    "6701f3425b65": {
+      "url": "https://www.news-medical.net/news/20261212/Dual-immunotherapy-cuts-multiple-myeloma-progression-or-death-risk-by-8925.aspx",
+      "date": "2026-12-13",
+      "r": "reserved"
+    },
+    "8c14f76ca57f": {
+      "url": "https://interestingengineering.com/space/esa-hera-spacecraft-onboard-cameras-navigation",
+      "date": "2026-12-13",
+      "r": "reserved"
+    },
+    "e2128a874387": {
+      "url": "https://www.earth.com/animals/smithsonian-drawer-fossil-skull-earliest-airborne-hearing/",
+      "date": "2026-12-13",
+      "r": "reserved"
+    },
+    "4965e00c215b": {
+      "url": "https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year/",
+      "date": "2026-12-13",
+      "r": "reserved"
+    },
+    "1542ebc1a564": {
+      "url": "https://www.thehistoryblog.com/archives/77557",
+      "date": "2026-12-13",
+      "r": "reserved"
+    },
+    "889be1a637b2": {
+      "url": "https://www.genengnews.com/topics/genome-editing/red-wave-new-study-shows-blood-exchange-benefits-adults-with-sickle-cell-disease/",
+      "date": "2026-12-13",
+      "r": "reserved"
+    },
+    "43e45db7abf9": {
+      "url": "https://phys.org/news/2026-12-marine-threaten-coral-reefs-years.html",
+      "date": "2026-12-13",
       "r": "published",
-      "t": "A One-Page Concept Plan Sketched Out Nigeria’s Minigrid Boom"
+      "t": "Marine heat waves that threaten some coral reefs can be forecast years in advance"
+    },
+    "45526b80712d": {
+      "url": "https://www.earth.com/earth-science/cape-cod-herring-river-dike-1909-salt-marsh-restoration/",
+      "date": "2026-12-13",
+      "r": "published",
+      "t": "A 1909 dike drained a Cape Cod salt marsh that had lasted 2,000 years, and now crews are clearing the way for the tides"
+    },
+    "458b1efd8d6b": {
+      "url": "https://news.med.miami.edu/four-drug-multiple-myeloma-treatment-advance-trial/",
+      "date": "2026-12-13",
+      "r": "published",
+      "t": "Four-Drug Treatment Reduces Risk of Myeloma Progression or Death, Clinical Trial Finds"
+    },
+    "b73462d28463": {
+      "url": "https://www.hawaii.edu/news/2026/12/11/humpback-whales-fins-radiators/",
+      "date": "2026-12-13",
+      "r": "published",
+      "t": "Humpback whales use massive fins as radiators to avoid overheating in Hawaiʻi"
     }
   }
 }

@@ -1,6 +1,6 @@
 {
   "date": "2026-12-13",
-  "generatedAt": "2026-12-13T17:20:49.318Z",
+  "generatedAt": "2026-12-13T18:47:42.572Z",
   "stories": [
     {
       "id": "78c9c63f3aa8",
@@ -1078,20 +1078,185 @@
         "height": 1013
       },
       "score": 5
+    },
+    {
+      "id": "43e45db7abf9",
+      "slug": "coral-reef-heat-waves-can-be-forecast-years-ahead",
+      "category": "science",
+      "headline": "Coral reef heat waves can be forecast years ahead",
+      "summary": "Researchers from South Korea report that sea heat waves endangering coral reefs can be foreseen well before they strike. The work, published in Nature Communications, was shaped by researchers from Pusan National University and the IBS Center for Climate Physics.",
+      "keywords": [
+        "coral reefs",
+        "marine heat waves",
+        "south korea",
+        "ocean forecasting",
+        "pusan national university",
+        "climate physics",
+        "sea temperature"
+      ],
+      "stage": "early-research",
+      "location": {
+        "label": "South Korea",
+        "countryCode": "KR",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Phys.org",
+        "url": "https://phys.org/news/2026-12-marine-threaten-coral-reefs-years.html"
+      },
+      "publishedAt": "2026-12-13T18:40:01.000Z",
+      "image": {
+        "url": "https://scx1.b-cdn.net/csz/news/800a/2026/improved-multiyear-mar.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Phys.org",
+        "creditUrl": "https://phys.org/news/2026-12-marine-threaten-coral-reefs-years.html",
+        "alt": "Photo from the Phys.org story",
+        "width": 800,
+        "height": 413
+      },
+      "score": 7
+    },
+    {
+      "id": "45526b80712d",
+      "slug": "crews-clear-invasive-reeds-to-restore-tides-in-a-cape-cod-ma",
+      "category": "planet",
+      "headline": "Crews clear invasive reeds to restore tides in a Cape Cod marsh",
+      "summary": "Crews are clearing 15 to 20 acres of the lower Herring River where invasive reeds have taken hold, so tides can return. A dike built across the river's mouth in 1909 choked off the tides that had kept the marsh stable for roughly 2,000 years.",
+      "more": "Records dating to the 1800s show a yearly catch of over 200,000 river herring. Parts of the marsh have sunk as much as three feet below comparable marshes on Cape Cod Bay. Since 1909, the park reckons the damaged marsh has released roughly 730,000 metric tons of CO2.",
+      "whyItMatters": "Crews expected to finish the reed work in winter 2026 to 2027",
+      "keywords": [
+        "cape cod",
+        "salt marsh",
+        "herring river",
+        "invasive reeds",
+        "river herring",
+        "carbon emissions",
+        "wetland restoration",
+        "wetlands"
+      ],
+      "stage": "happening-now",
+      "keyNumber": {
+        "value": "730,000",
+        "label": "metric tons of CO2 released since 1909"
+      },
+      "location": {
+        "label": "Wellfleet, Massachusetts",
+        "countryCode": "US",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Earth.com",
+        "url": "https://www.earth.com/earth-science/cape-cod-herring-river-dike-1909-salt-marsh-restoration/"
+      },
+      "publishedAt": "2026-12-13T18:03:16.000Z",
+      "image": {
+        "url": "https://cff2.earth.com/media-2026/2026/12/12114449/herring-river-cape-cod-aerial.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Earth.com",
+        "creditUrl": "https://www.earth.com/earth-science/cape-cod-herring-river-dike-1909-salt-marsh-restoration/",
+        "alt": "Photo from the Earth.com story",
+        "width": 1800,
+        "height": 1013
+      },
+      "score": 7
+    },
+    {
+      "id": "458b1efd8d6b",
+      "slug": "four-drug-treatment-cuts-myeloma-progression-or-death-risk-i",
+      "category": "health",
+      "headline": "Four-drug treatment cuts myeloma progression or death risk in trial",
+      "summary": "A fourth drug added to a standard treatment helped newly diagnosed multiple myeloma patients stay free of progression for longer. In a randomized trial of 288 patients, the four-drug mix cut the risk of progression or death by 65% compared with three drugs.",
+      "more": "Four-drug treatment nearly doubled the share of patients reaching a deep response with no detectable residual cancer. The trial ran at seven US academic medical centers and was led by C. Ola Landgren of the Sylvester Comprehensive Cancer Center at the University of Miami. The results were earlier presented at ASCO and EHA meetings, and most recently at the 2026 ASH meeting, before publication in JAMA Oncology.",
+      "keywords": [
+        "multiple myeloma",
+        "four drug treatment",
+        "clinical trial",
+        "blood cancer",
+        "myeloma treatment",
+        "miami",
+        "cancer treatment"
+      ],
+      "stage": "clinical-trial",
+      "keyNumber": {
+        "value": "65%",
+        "label": "lower risk of progression or death than three drugs"
+      },
+      "location": {
+        "label": "United States",
+        "countryCode": "US",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "University of Miami Health",
+        "url": "https://news.med.miami.edu/four-drug-multiple-myeloma-treatment-advance-trial/"
+      },
+      "publishedAt": "2026-12-12T23:30:00.000Z",
+      "image": {
+        "url": "https://i0.wp.com/news.med.miami.edu/wp-content/uploads/2026/12/img-multiple-myeloma-four-drug-treatment.png?fit=1024%2C683&ssl=1",
+        "kind": "publisher",
+        "credit": "Photo: University of Miami Health",
+        "creditUrl": "https://news.med.miami.edu/four-drug-multiple-myeloma-treatment-advance-trial/",
+        "alt": "Photo from the University of Miami Health story",
+        "width": 1024,
+        "height": 683
+      },
+      "score": 6
+    },
+    {
+      "id": "b73462d28463",
+      "slug": "humpback-whales-cool-off-using-their-huge-flippers-in-hawai",
+      "category": "animals",
+      "headline": "Humpback whales cool off using their huge flippers in Hawaiʻi",
+      "summary": "Researchers report that humpback whales use their oversized flippers to dump excess heat while in the tropical waters of Hawaiʻi. A team led from the University of Hawaiʻi at Mānoa calculated heat loss through the flippers of whales from Hawaiʻi and Southeast Alaska.",
+      "more": "They travel from cold Alaskan seas to warmer Hawaiian waters, where they give birth. Measurements came from almost 6,000 drone images of whales taken around Hawaiʻi and Southeast Alaska. The study was published December 10 in the Journal of Experimental Biology.",
+      "keywords": [
+        "humpback whales",
+        "whale flippers",
+        "hawaiʻi",
+        "southeast alaska",
+        "whale heat loss",
+        "marine mammals",
+        "university of hawaiʻi"
+      ],
+      "stage": "early-research",
+      "keyNumber": {
+        "value": "Almost 6,000",
+        "label": "drone images of whales measured"
+      },
+      "location": {
+        "label": "Hawaiʻi, United States",
+        "countryCode": "US",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "University of Hawaiʻi",
+        "url": "https://www.hawaii.edu/news/2026/12/11/humpback-whales-fins-radiators/"
+      },
+      "publishedAt": "2026-12-11T21:13:04.000Z",
+      "image": {
+        "url": "https://www.hawaii.edu/news/wp-content/uploads/2026/12/manoa-soest-humpback-whale-fin-radiators.jpg",
+        "kind": "publisher",
+        "credit": "Photo: University of Hawaiʻi",
+        "creditUrl": "https://www.hawaii.edu/news/2026/12/11/humpback-whales-fins-radiators/",
+        "alt": "Photo from the University of Hawaiʻi story",
+        "width": 676,
+        "height": 381
+      },
+      "score": 6
     }
   ],
   "affirmation": "New species hid in plain sight: a cat on a Bolivian road, a gecko on an Assam wall.",
   "firstCount": 14,
   "counts": {
-    "health": 7,
-    "science": 5,
-    "planet": 3,
+    "health": 8,
+    "science": 6,
+    "planet": 4,
     "energy": 4,
     "progress": 0,
     "community": 0,
     "wellbeing": 0,
     "kindness": 1,
-    "animals": 3,
+    "animals": 4,
     "learning": 3,
     "women": 0,
     "poverty": 1
