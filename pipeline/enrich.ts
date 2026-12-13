@@ -58,6 +58,10 @@ export interface EnrichCounts {
   /** cards the writer offered further sentences for, and cards that kept at least one */
   moreOffered: number;
   moreKept: number;
+  /** why further sentences were cut, by reason (see checkedMore) */
+  moreCut: Record<string, number>;
+  /** cards written with the story's own page as well as its feed text */
+  withPage: number;
 }
 
 const words = (s: string) => s.trim().split(/\s+/).filter(Boolean).length;
@@ -71,14 +75,21 @@ function sentenceCount(s: string): number {
 }
 
 /** Returns a list of rule breaks, empty when the card is publishable. */
-export function validateCard(card: {
-  headline: string;
-  summary: string;
-  more?: string;
-  whyItMatters?: string;
-  stage?: Stage;
-}): string[] {
+export function validateCard(
+  card: {
+    headline: string;
+    summary: string;
+    more?: string;
+    whyItMatters?: string;
+    stage?: Stage;
+  },
+  /** the title and text the card was written from, to check the summary is not lifted from it */
+  sourceText?: string,
+): string[] {
   const issues: string[] = [];
+  if (sourceText && copiesSource(card.summary, sourceRuns(sourceText, SUMMARY_COPY_RUN), SUMMARY_COPY_RUN)) {
+    issues.push(`summary repeats ${SUMMARY_COPY_RUN} words in a row from the source: write it in your own words`);
+  }
   const all = `${card.headline} ${card.summary} ${card.more ?? ""} ${card.whyItMatters ?? ""}`;
   if (words(card.headline) > 12) issues.push(`headline is ${words(card.headline)} words (max 12)`);
   if (words(card.headline) < 3) issues.push("headline is too short");
@@ -93,6 +104,84 @@ export function validateCard(card: {
     issues.push('uses "cure" for something not approved');
   }
   return issues;
+}
+
+/** Lowercase words with accents and punctuation removed, for comparing wording. */
+function plainWords(text: string): string[] {
+  return text
+    .toLowerCase()
+    .normalize("NFKD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .replace(/[^a-z0-9\s]/g, " ")
+    .split(/\s+/)
+    .filter(Boolean);
+}
+
+/**
+ * "Our own words" is a promise on the About page, so it is checked: nothing we
+ * publish may repeat this many words in a row from what it was written from.
+ * A further sentence that does is cut; a summary that does is sent back.
+ */
+const MORE_COPY_RUN = 10;
+const SUMMARY_COPY_RUN = 12;
+
+/** Every run of `length` words in the source. */
+export function sourceRuns(sourceText: string, length: number): Set<string> {
+  const w = plainWords(sourceText);
+  const runs = new Set<string>();
+  for (let i = 0; i + length <= w.length; i++) runs.add(w.slice(i, i + length).join(" "));
+  return runs;
+}
+
+export function copiesSource(text: string, runs: Set<string>, length: number): boolean {
+  const w = plainWords(text);
+  for (let i = 0; i + length <= w.length; i++) if (runs.has(w.slice(i, i + length).join(" "))) return true;
+  return false;
+}
+
+/** Capitalized words that are not anyone's name, or that a source may spell another way. */
+const NOT_A_NAME = new Set([
+  "january", "february", "march", "april", "may", "june", "july", "august", "september", "october",
+  "november", "december", "monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday",
+  "united", "states", "kingdom", "european", "union", "nations",
+]);
+
+/**
+ * A name the source never mentions. Two or more capitalized words in a row
+ * ("Mike Braun", "Science Advances", "Johannes Gutenberg University") are
+ * someone or something's name, and each word of it has to be in the source
+ * (compared on its first five letters, so "American" passes for "America").
+ * The word that opens the sentence is capitalized anyway and is not checked.
+ */
+function unknownName(sentence: string, sourceText: string): string | null {
+  const known = new Set<string>();
+  for (const w of plainWords(sourceText)) known.add(w.length < 5 ? w : w.slice(0, 5));
+  const tokens = sentence.split(/\s+/).filter(Boolean);
+  let run: { word: string; first: boolean }[] = [];
+  const bad = (): string | null => {
+    if (run.length >= 2) {
+      for (const { word, first } of run) {
+        if (first) continue;
+        for (const part of plainWords(word.replace(/['’]s$/i, ""))) {
+          if (part.length < 3 || NOT_A_NAME.has(part)) continue;
+          if (!known.has(part.length < 5 ? part : part.slice(0, 5))) return word;
+        }
+      }
+    }
+    run = [];
+    return null;
+  };
+  for (let i = 0; i < tokens.length; i++) {
+    const bare = tokens[i].replace(/^[^\p{L}\p{N}]+|[^\p{L}\p{N}]+$/gu, "");
+    const capital = /^\p{Lu}/u.test(bare);
+    if (capital) run.push({ word: bare, first: i === 0 });
+    // A name ends at the first lowercase word, and at a comma or a full stop.
+    if (!capital || /[,.;:!?)]$/.test(tokens[i])) {
+      const found = bad();
+      if (found) return found;
+    }
+  }
+  return bad();
 }
 
 /** The longer summary: at most this many sentences after the two on the card. */
@@ -110,16 +199,24 @@ const MORE_SHARE = 0.75;
  * The sentences shown after the card's two, when a reader opens it. The writer
  * is asked for up to four; this keeps only what holds up, in order, and stops
  * at the first sentence that does not: too long, a figure that is not in the
- * source text (so none can be invented), "cure" for something not approved, or
- * more words than the source text can honestly support. A sentence that only
- * says again what the card already says is skipped. Nothing left means the
- * card simply has its two sentences, as every card did before 2026-12-13.
+ * source text (so none can be invented), a name the source never mentions,
+ * ten words in a row lifted from the source, "cure" for something not
+ * approved, or more words than the source text can honestly support. A
+ * sentence that only says again what the card already says is skipped. Nothing
+ * left means the card simply has its two sentences, as every card did before
+ * 2026-12-13. `cut` collects the reasons, for the run's log.
  */
 export function checkedMore(
   sentences: string[],
   card: { headline: string; summary: string; stage?: Stage },
   sourceText: string,
+  cut: Record<string, number> = {},
 ): string | undefined {
+  const stop = (why: string) => {
+    cut[why] = (cut[why] ?? 0) + 1;
+  };
+  const runs = sourceRuns(sourceText, MORE_COPY_RUN);
+  const namesFrom = `${sourceText} ${card.headline} ${card.summary}`;
   const haystack = `${sourceText} ${card.headline} ${card.summary}`.replace(/,/g, "");
   const budget = Math.min(MORE_MAX_WORDS, Math.floor(words(sourceText) * MORE_SHARE) - words(card.summary));
   const said = new Set([...titleTokens(card.headline), ...titleTokens(card.summary)]);
@@ -130,14 +227,37 @@ export function checkedMore(
     if (!s) continue;
     if (!/[.!?]["”')\]]?$/.test(s)) s += ".";
     const n = words(s);
-    if (n < 4 || n > MORE_SENTENCE_MAX_WORDS || sentenceCount(s) > 2) break;
-    if (/\bcure[sd]?\b/i.test(s) && card.stage !== "approved") break;
+    if (n < 4 || n > MORE_SENTENCE_MAX_WORDS || sentenceCount(s) > 2) {
+      stop("too long or not one sentence");
+      break;
+    }
+    if (/\bcure[sd]?\b/i.test(s) && card.stage !== "approved") {
+      stop("says cure");
+      break;
+    }
     const figures = s.replace(/,/g, "").match(/\d+(?:\.\d+)?/g) ?? [];
-    if (!figures.every((f) => haystack.includes(f))) break;
-    if (used + n > budget) break;
+    if (!figures.every((f) => haystack.includes(f))) {
+      stop("a figure not in the source");
+      break;
+    }
+    if (unknownName(s, namesFrom)) {
+      stop("a name not in the source");
+      break;
+    }
+    if (copiesSource(s, runs, MORE_COPY_RUN)) {
+      stop("lifted from the source");
+      break;
+    }
+    if (used + n > budget) {
+      stop("more than the source supports");
+      break;
+    }
     const tokens = titleTokens(s);
     const repeated = [...tokens].filter((w) => said.has(w)).length;
-    if (tokens.size < 3 || repeated / tokens.size >= 0.8) continue;
+    if (tokens.size < 3 || repeated / tokens.size >= 0.8) {
+      stop("says the card again");
+      continue;
+    }
     for (const w of tokens) said.add(w);
     kept.push(s);
     used += n;
@@ -214,21 +334,25 @@ export function checkedKeyNumber(
   return { value: v.charAt(0).toUpperCase() + v.slice(1), label: l };
 }
 
-function toEnriched(card: Card, triaged: Triaged): Enriched {
+/** What a card was written from: the feed's title and text, and the story's own page when it was read. */
+const sourceOf = (triaged: Triaged, page?: string) =>
+  `${triaged.item.title} ${triaged.item.detail ?? triaged.item.description}${page ? ` ${page}` : ""}`;
+
+function toEnriched(card: Card, triaged: Triaged, page?: string, cut?: Record<string, number>): Enriched {
   const isGlobal = card.location.isGlobal || /^(global|worldwide)$/i.test(card.location.label ?? "");
   const label = isGlobal ? "Global" : card.location.label ? cleanCopy(card.location.label) : null;
   const code = card.location.countryCode?.trim().toUpperCase();
   const headline = cleanCopy(card.headline).replace(/[.]$/, "");
   const summary = cleanCopy(card.summary);
   const why = card.whyItMatters ? cleanCopy(card.whyItMatters) : "";
-  const sourceText = `${triaged.item.title} ${triaged.item.detail ?? triaged.item.description}`;
+  const sourceText = sourceOf(triaged, page);
   const keywords = cleanKeywords(card.keywords);
   return {
     triaged,
     category: triaged.category,
     headline,
     summary,
-    more: checkedMore(card.more, { headline, summary, stage: card.stage }, sourceText),
+    more: checkedMore(card.more, { headline, summary, stage: card.stage }, sourceText, cut),
     whyItMatters: why && !isWeakWhy(why, headline, summary) ? why : undefined,
     keywords: keywords.length > 0 ? keywords : undefined,
     stage: card.stage,
@@ -249,6 +373,7 @@ function toEnriched(card: Card, triaged: Triaged): Enriched {
 async function enrichBatch(
   system: string,
   batch: Triaged[],
+  pages: Map<string, string>,
   fixes?: Map<string, string[]>,
 ): Promise<Card[]> {
   const payload = batch.map((t) => ({
@@ -257,6 +382,9 @@ async function enrichBatch(
     category: t.category,
     title: t.item.title,
     text: t.item.detail ?? t.item.description,
+    // The story's own page, when it was read (pipeline/page.ts). Sent to the
+    // writer and nowhere else.
+    ...(pages.has(t.item.id) ? { page: pages.get(t.item.id) } : {}),
     ...(fixes?.get(t.item.id)
       ? { fixThese: fixes.get(t.item.id), note: "Your previous card broke the rules listed in fixThese. Write it again." }
       : {}),
@@ -279,6 +407,8 @@ function chunk<T>(arr: T[], size: number): T[][] {
 export async function enrich(
   picked: Triaged[],
   log: (msg: string) => void,
+  /** story id to the text of its own page, for the stories whose page was read */
+  pages: Map<string, string> = new Map(),
 ): Promise<{ stories: Enriched[]; counts: EnrichCounts; droppedIds: string[] }> {
   const system = loadPrompt("enrich");
   const limit = pLimit(4);
@@ -292,6 +422,8 @@ export async function enrich(
     thinTitles: [],
     moreOffered: 0,
     moreKept: 0,
+    moreCut: {},
+    withPage: 0,
   };
   const byId = new Map(picked.map((t) => [t.item.id, t]));
 
@@ -302,7 +434,7 @@ export async function enrich(
         limit(async () => {
           for (let attempt = 1; attempt <= 2; attempt++) {
             try {
-              return await enrichBatch(system, batch, fixes);
+              return await enrichBatch(system, batch, pages, fixes);
             } catch (err) {
               if (isAuthError(err)) throw err;
               log(`enrich batch ${index + 1}/${batches.length} attempt ${attempt} failed: ${describeError(err)}`);
@@ -316,7 +448,7 @@ export async function enrich(
             const rescued: Card[] = [];
             for (const half of halves) {
               try {
-                rescued.push(...(await enrichBatch(system, half, fixes)));
+                rescued.push(...(await enrichBatch(system, half, pages, fixes)));
               } catch (err) {
                 if (isAuthError(err)) throw err;
                 counts.failedBatches++;
@@ -349,13 +481,18 @@ export async function enrich(
         needsFix.delete(card.id);
         continue;
       }
-      const enriched = toEnriched(card, triaged);
-      const issues = validateCard(enriched);
+      const page = pages.get(card.id);
+      // Reasons are only counted for the version of the card that is kept.
+      const cut: Record<string, number> = {};
+      const enriched = toEnriched(card, triaged, page, cut);
+      const issues = validateCard(enriched, sourceOf(triaged, page));
       if (issues.length === 0) {
         good.set(card.id, enriched);
         needsFix.delete(card.id);
         if (card.more.some((s) => s.trim())) counts.moreOffered++;
         if (enriched.more) counts.moreKept++;
+        if (page) counts.withPage++;
+        for (const [why, n] of Object.entries(cut)) counts.moreCut[why] = (counts.moreCut[why] ?? 0) + n;
       } else if (final) {
         counts.invalid++;
         counts.problems.push(`${card.id}: ${issues.join("; ")}`);

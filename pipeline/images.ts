@@ -4,7 +4,8 @@ import type { Enriched } from "./enrich";
 import { fetchText } from "./fetch";
 import { probePhoto, type Dimensions } from "./image-size";
 import { decodeEntities } from "./normalize";
-import { ROBOTS_TOKEN, USER_AGENT } from "./sources";
+import { fetchedPage, robotsAllows } from "./page";
+import { USER_AGENT } from "./sources";
 
 export interface ImageCounts {
   feed: number;
@@ -15,80 +16,6 @@ export interface ImageCounts {
   pexelsRequests: number;
   /** photos that failed the size bar and were passed over */
   rejected: number;
-}
-
-// ---- robots.txt ------------------------------------------------------------
-
-interface RobotsRules {
-  allow: string[];
-  disallow: string[];
-}
-
-const robotsCache = new Map<string, Promise<RobotsRules | "unavailable">>();
-
-function parseRobots(text: string): RobotsRules {
-  // Collect rules for the group that names us, else the "*" group.
-  const groups: { agents: string[]; allow: string[]; disallow: string[] }[] = [];
-  let current: (typeof groups)[number] | null = null;
-  let lastWasAgent = false;
-  for (const rawLine of text.split(/\r?\n/)) {
-    const line = rawLine.replace(/#.*$/, "").trim();
-    const m = line.match(/^([a-z-]+)\s*:\s*(.*)$/i);
-    if (!m) continue;
-    const field = m[1].toLowerCase();
-    const value = m[2].trim();
-    if (field === "user-agent") {
-      if (!current || !lastWasAgent) {
-        current = { agents: [], allow: [], disallow: [] };
-        groups.push(current);
-      }
-      current.agents.push(value.toLowerCase());
-      lastWasAgent = true;
-    } else {
-      lastWasAgent = false;
-      if (!current) continue;
-      if (field === "allow" && value) current.allow.push(value);
-      if (field === "disallow" && value) current.disallow.push(value);
-    }
-  }
-  const named = groups.filter((g) => g.agents.some((a) => a.length > 2 && ROBOTS_TOKEN.includes(a)));
-  const chosen = named.length ? named : groups.filter((g) => g.agents.includes("*"));
-  return {
-    allow: chosen.flatMap((g) => g.allow),
-    disallow: chosen.flatMap((g) => g.disallow),
-  };
-}
-
-function ruleMatches(rule: string, path: string): boolean {
-  const anchored = rule.endsWith("$");
-  const body = anchored ? rule.slice(0, -1) : rule;
-  const pattern = body
-    .split("*")
-    .map((part) => part.replace(/[.+?^${}()|[\]\\]/g, "\\$&"))
-    .join(".*");
-  return new RegExp(`^${pattern}${anchored ? "$" : ""}`).test(path);
-}
-
-/** Longest matching rule wins; ties go to allow. Unknown robots.txt means "do not fetch". */
-async function robotsAllows(url: string): Promise<boolean> {
-  const u = new URL(url);
-  let pending = robotsCache.get(u.origin);
-  if (!pending) {
-    pending = (async () => {
-      const res = await fetchText(`${u.origin}/robots.txt`, { timeoutMs: 5000, accept: "text/plain, */*" });
-      if (res.ok) return parseRobots(res.text);
-      // No robots.txt (404 and friends) means no restrictions.
-      if (res.status >= 400 && res.status < 500 && res.status !== 429) return { allow: [], disallow: [] };
-      return "unavailable" as const;
-    })();
-    robotsCache.set(u.origin, pending);
-  }
-  const rules = await pending;
-  if (rules === "unavailable") return false;
-  const path = u.pathname + u.search;
-  const longest = (list: string[]) =>
-    list.filter((r) => ruleMatches(r, path)).reduce((max, r) => Math.max(max, r.length), -1);
-  return longest(rules.allow) >= longest(rules.disallow);
 }
 
 // ---- og:image --------------------------------------------------------------
@@ -210,13 +137,17 @@ export async function resolvePhotos(
           }
         }
 
-        // 2. The article's og:image: one GET, first 64 KB only, if robots.txt allows.
+        // 2. The article's og:image, if robots.txt allows. When the page was
+        // already read for the summary (pipeline/page.ts) that copy is used, so
+        // a story's page is asked for once at most. Otherwise: one GET, first
+        // 64 KB only.
         if (await robotsAllows(req.url)) {
-          const res = await fetchText(req.url, {
-            timeoutMs: 5000,
-            maxBytes: 64 * 1024,
-            accept: "text/html,application/xhtml+xml;q=0.9,*/*;q=0.5",
-          });
+          const res = await (fetchedPage(req.url) ??
+            fetchText(req.url, {
+              timeoutMs: 5000,
+              maxBytes: 64 * 1024,
+              accept: "text/html,application/xhtml+xml;q=0.9,*/*;q=0.5",
+            }));
           const og = res.ok ? extractOgImage(res.text, res.finalUrl ?? req.url) : undefined;
           if (og && og !== req.feedImageUrl) {
             const size = await usable(og, "og:image");

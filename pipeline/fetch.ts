@@ -90,6 +90,29 @@ function siteOf(url: string): string {
  * apart. A 429 is a request to slow down, not a block: wait, ask once more,
  * and if the answer is still no, do without that feed this time.
  */
+/**
+ * One request to a site at a time, a second apart, for a story's own page
+ * (pipeline/page.ts). It shares the queue with the feeds, so a page is never
+ * asked for while a feed from the same site is. Unlike a feed there is no
+ * second try: any refusal, a 429 included, is the answer.
+ */
+export function fetchPolitely(
+  url: string,
+  opts: { timeoutMs?: number; maxBytes?: number; accept?: string } = {},
+): Promise<FetchResult> {
+  const site = siteOf(url);
+  const turn = (lastRequestTo.get(site) ?? Promise.resolve()).then(async () => {
+    const res = await fetchText(url, opts);
+    await sleep(SAME_SITE_GAP_MS);
+    return res;
+  });
+  lastRequestTo.set(
+    site,
+    turn.catch(() => undefined),
+  );
+  return turn;
+}
+
 export function fetchFeed(url: string): Promise<FetchResult> {
   const site = siteOf(url);
   const turn = (lastRequestTo.get(site) ?? Promise.resolve()).then(async () => {

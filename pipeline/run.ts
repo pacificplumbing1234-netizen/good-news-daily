@@ -8,6 +8,7 @@
  * npm run pipeline -- --append --reread also judge again what was turned away today (after the rules changed)
  * npm run pipeline -- --extend          give today's published stories the longer summary and search words they lack
  * npm run pipeline -- --extend=all      the same for every edition (see pipeline/extend.ts)
+ * npm run pipeline -- --no-pages        write from feed text only, without reading any story's own page (pipeline/page.ts)
  */
 import fs from "node:fs";
 import os from "node:os";
@@ -21,6 +22,7 @@ import { fetchFeed, fetchText } from "./fetch";
 import { resolveImages } from "./images";
 import { loadInbox, mergeInbox, saveInbox } from "./inbox";
 import { describeError, getUsage, MODEL } from "./llm";
+import { READ_PAGES, needsPage, readPages } from "./page";
 import { parseFeed, type RawItem } from "./normalize";
 import { prefilter } from "./prefilter";
 import { findRepeatIds, findReturningIds } from "./repeats";
@@ -59,6 +61,7 @@ const DRY = args.includes("--dry");
 const COLLECT = args.includes("--collect");
 const APPEND = args.includes("--append");
 const REREAD = args.includes("--reread");
+const PAGES = READ_PAGES && !args.includes("--no-pages");
 const extendArg = args.find((a) => a === "--extend" || a.startsWith("--extend="));
 const EXTEND = extendArg ? (extendArg.split("=")[1] ?? "today") : null;
 const UNTIL = args.find((a) => a.startsWith("--until="))?.split("=")[1];
@@ -200,7 +203,7 @@ async function main() {
 
   if (EXTEND) {
     // Stories already out gain what they lack; nothing else about them changes.
-    await extendEditions(raw, { which: EXTEND === "today" ? date : EXTEND, dry: DRY, log });
+    await extendEditions(raw, { which: EXTEND === "today" ? date : EXTEND, dry: DRY, pages: PAGES, log });
     const usage = getUsage();
     log(`extend done: ${usage.inputTokens} in / ${usage.outputTokens} out tokens, about ${usage.estimatedCostUsd.toFixed(4)}`);
     return;
@@ -374,8 +377,22 @@ async function main() {
     throw new Error("triage found no stories that clear the bar");
   }
 
+  // 7b. The story's own page, for picked stories whose feed text is too short
+  // for a full summary: one request each, only where the site allows it (see
+  // pipeline/page.ts for the rules). The text goes to the card writer and is
+  // never written anywhere.
+  const pagesRead = await readPages(
+    PAGES
+      ? sel.picked
+          .filter((t) => needsPage(t.item))
+          .map((t) => ({ id: t.item.id, url: t.item.url, title: t.item.title }))
+      : [],
+    log,
+  );
+  report.pages = { ...pagesRead.counts, byHost: pagesRead.byHost };
+
   // 8. Enrich
-  const enr = await enrich(sel.picked, log);
+  const enr = await enrich(sel.picked, log, pagesRead.texts);
   report.enrich = enr.counts;
   log(`enriched ${enr.counts.enriched} (dropped ${enr.counts.insufficient} thin, ${enr.counts.invalid} rule breaks)`);
   for (const title of enr.counts.thinTitles) log(`too thin to write up: ${title}`);
@@ -385,10 +402,12 @@ async function main() {
   for (const s of enr.stories) lengths[Math.min(4, (s.more?.match(/[.!?](\s|$)/g) ?? []).length)]++;
   report.summaryLengths = lengths;
   log(`longer summaries: ${lengths.map((n, i) => `${n} cards with ${i + 2} sentences`).join(", ")}`);
-  log(`the writer offered more for ${enr.counts.moreOffered} cards; ${enr.counts.moreKept} kept some of it (the rest had too little source text behind it)`);
+  log(`the writer offered more for ${enr.counts.moreOffered} cards; ${enr.counts.moreKept} kept some of it. ${enr.counts.withPage} cards were written with the story's own page.`);
+  if (Object.keys(enr.counts.moreCut).length > 0) log(`sentences cut by the checks: ${JSON.stringify(enr.counts.moreCut)}`);
   if (DRY) {
-    for (const s of enr.stories.slice(0, 12)) {
-      log(`card: ${s.headline}\n    ${s.summary}\n    + ${s.more ?? "(nothing more: the source text was short)"}\n    keywords: ${(s.keywords ?? []).join(", ")}`);
+    for (const s of enr.stories.slice(0, 16)) {
+      const from = pagesRead.texts.has(s.triaged.item.id) ? "feed and page" : "feed only";
+      log(`card (${s.triaged.item.sourceName}, ${from}): ${s.headline}\n    ${s.summary}\n    + ${s.more ?? "(nothing more: the source text was short)"}\n    keywords: ${(s.keywords ?? []).join(", ")}`);
     }
   }
   const numbered = enr.stories.filter((s) => s.keyNumber);

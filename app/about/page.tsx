@@ -60,8 +60,8 @@ export default function About() {
         </li>
         <li>
           <strong>Short.</strong> A headline of twelve words or fewer and two sentences on the
-          card. Open a story and there are up to four more, when the publisher&rsquo;s feed
-          gives us enough to write them honestly. Many stories have fewer.
+          card. Open a story and there are up to four more, when we have enough to write them
+          honestly. Some stories have fewer.
         </li>
         <li>
           <strong>Finite.</strong> When you reach the end, you are caught up. There is no infinite
@@ -74,10 +74,18 @@ export default function About() {
         Through the day a small program reads the public news feeds of the publishers listed at the
         bottom of this page. Each morning an AI editor (Claude, from Anthropic) picks the stories
         that clear the bar, no more than two on any one subject, and writes a short headline and
-        summary in our own words, using only the text each publisher puts in its own feed. A good
-        story that does not fit one morning may run within the next few days. We never copy full articles and never go around a paywall.
-        Every card credits its source and links to the original story, which is where the real
-        reporting lives.
+        summary in our own words. A good story that does not fit one morning may run within the
+        next few days.
+      </p>
+      <p>
+        Stories are found only in those feeds. For a story we are about to run, the editor may
+        also read that story&rsquo;s own page, once, to get the facts right and the summary
+        fuller. It does this only where the publisher&rsquo;s site allows automated readers, it
+        leaves alone any site that asks AI systems to stay away, and it never goes around a
+        paywall or a block. Nothing from the page is kept or shown. We never copy articles: the
+        summary is a few sentences of our own, checked so that it does not repeat the
+        publisher&rsquo;s wording. Every card credits its source and links to the original story,
+        which is where the real reporting lives.
       </p>
       <p>
         Summaries are written by software and can be wrong. If something looks off, the original
@@ -127,7 +135,8 @@ export default function About() {
           <a href={`${REPO_URL}/issues`} target="_blank" rel="noopener noreferrer">
             Tell us on GitHub
           </a>
-          . Publishers who would like their feed removed can use the same link.
+          . Publishers who would like their feed removed, or their pages left unread, can use the
+          same link.
         </p>
       )}
 

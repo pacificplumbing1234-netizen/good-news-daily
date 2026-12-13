@@ -6,6 +6,7 @@ import type { Edition } from "../lib/types";
 import { checkedMore, cleanKeywords } from "./enrich";
 import { callStructured, describeError, isAuthError, loadPrompt } from "./llm";
 import type { RawItem } from "./normalize";
+import { needsPage, readPages } from "./page";
 import { DATA_DIR, EDITIONS_DIR, readJson, writeJson } from "./store";
 
 /**
@@ -21,9 +22,9 @@ import { DATA_DIR, EDITIONS_DIR, readJson, writeJson } from "./store";
  * only added, and only where they are missing, so running it twice is safe.
  *
  * Search words need only our own headline and summary. The longer summary needs
- * the publisher's feed text, which is not kept after an edition is written, so
- * it is written only for stories the feeds (or the day's inbox) still list.
- * That is most of a same-day edition and very little of an older one.
+ * something to be written from: the publisher's feed text, if the feeds (or the
+ * day's inbox) still list the story, and the story's own page where that may
+ * be read (pipeline/page.ts, the same rules as the daily run).
  */
 
 const BATCH = 6;
@@ -47,7 +48,7 @@ function editionDates(which: string): string[] {
 
 export async function extendEditions(
   raw: RawItem[],
-  opts: { which: string; dry: boolean; log: (msg: string) => void },
+  opts: { which: string; dry: boolean; pages: boolean; log: (msg: string) => void },
 ): Promise<void> {
   const { log } = opts;
   const dates = editionDates(opts.which);
@@ -71,8 +72,24 @@ export async function extendEditions(
       const item = itemOf.get(id);
       return item ? (item.detail ?? item.description) : "";
     };
+    // The story's own page, for stories with no longer summary whose feed
+    // text is short or no longer listed. In memory only, as in the daily run.
+    const wants = opts.pages
+      ? edition.stories.filter((s) => !s.more && needsPage({ description: textOf(s.id) }))
+      : [];
+    const pageOf = (
+      await readPages(
+        wants.map((s) => ({
+          id: s.id,
+          url: s.source.url,
+          title: itemOf.get(s.id)?.title ?? s.headline,
+          ownWords: !itemOf.has(s.id),
+        })),
+        log,
+      )
+    ).texts;
     const todo = edition.stories.filter(
-      (s) => !(s.keywords && s.keywords.length > 0) || (!s.more && textOf(s.id).length > 0),
+      (s) => !(s.keywords && s.keywords.length > 0) || (!s.more && (textOf(s.id).length > 0 || pageOf.has(s.id))),
     );
     if (todo.length === 0) {
       log(`extend ${date}: nothing to add`);
@@ -92,6 +109,7 @@ export async function extendEditions(
             summary: s.summary,
             // A story that already has its longer summary is only here for keywords.
             ...(!s.more && textOf(s.id) ? { title: itemOf.get(s.id)!.title, text: textOf(s.id) } : {}),
+            ...(!s.more && pageOf.has(s.id) ? { page: pageOf.get(s.id) } : {}),
           }));
           for (let attempt = 1; attempt <= 2; attempt++) {
             try {
@@ -118,15 +136,21 @@ export async function extendEditions(
       const a = answers.get(s.id);
       if (!a) return s;
       const text = textOf(s.id);
+      const page = pageOf.get(s.id) ?? "";
       const more =
-        !s.more && text
-          ? checkedMore(a.more, { headline: s.headline, summary: s.summary, stage: s.stage }, `${itemOf.get(s.id)!.title} ${text}`)
+        !s.more && (text || page)
+          ? checkedMore(
+              a.more,
+              { headline: s.headline, summary: s.summary, stage: s.stage },
+              `${itemOf.get(s.id)?.title ?? ""} ${text} ${page}`,
+            )
           : undefined;
       const keywords = s.keywords && s.keywords.length > 0 ? undefined : cleanKeywords(a.keywords);
       if (more) longer++;
       if (keywords && keywords.length > 0) worded++;
       if (opts.dry) {
-        log(`${date} | ${s.headline}\n    + ${more ?? (text ? "(nothing more: the source text was short)" : "(not in the feeds any more)")}\n    keywords: ${(keywords ?? s.keywords ?? []).join(", ")}`);
+        const from = page ? "page read" : text ? "feed text only" : "nothing to write from";
+        log(`${date} | ${s.source.name} | ${from} | ${s.headline}\n    ${s.summary}\n    + ${more ?? s.more ?? "(nothing more)"}\n    keywords: ${(keywords ?? s.keywords ?? []).join(", ")}`);
       }
       // Field order as the pipeline writes it: more after summary, keywords after whyItMatters.
       const { id, slug, category, headline, summary, more: hadMore, whyItMatters, keywords: hadKeywords, ...rest } = s;
