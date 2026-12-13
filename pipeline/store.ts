@@ -117,6 +117,13 @@ export function pruneSeen(seen: SeenFile, today: string): SeenFile {
  * here for a thinner day (weekends bring about half a weekday's news), so a
  * good story is not lost to a busy morning and a quiet morning is not short.
  * Good news keeps for a few days; after RESERVE_DAYS an entry is dropped.
+ *
+ * Since 2026-12-13 the best runner-ups wait here too (score 5: "real good news
+ * with some scale, but ordinary: runs only on a slow day"). Sunday's and
+ * Monday's editions are built from weekend news and came up well short of 30;
+ * a weekday turns away two or three dozen runner-ups it has no use for. An
+ * entry with a score under 6 is still a runner-up when it is read back: it
+ * runs only on the rungs that fill a short day (see finalCut in select.ts).
  */
 export interface ReserveEntry {
   item: RawItem;
@@ -132,9 +139,14 @@ export interface ReserveFile {
 }
 
 export const RESERVE_FILE = path.join(DATA_DIR, "reserve.json");
-/** An entry can run up to this many days after it first cleared the bar. */
-export const RESERVE_DAYS = 4;
+/**
+ * An entry can run up to this many days after it first cleared the bar. Five,
+ * so that what Wednesday could not use is still there for Monday.
+ */
+export const RESERVE_DAYS = 5;
 export const RESERVE_MAX = 80;
+/** How many runner-ups are kept at most, strongest and newest first. */
+export const RESERVE_RUNNER_UPS = 30;
 
 export function loadReserve(): ReserveFile {
   const f = readJson<Partial<ReserveFile>>(RESERVE_FILE, {});

@@ -4182,6 +4182,25 @@ html[data-text] .open-meta {
   font-size: calc(0.8125rem * var(--ts));
 }
 
+/* Today's number: the story that comes up after the guess. */
+html[data-text] .guess-story-text p {
+  font-size: calc(0.9375rem * var(--ts));
+}
+
+html[data-text] .guess-story-text small {
+  font-size: calc(0.8125rem * var(--ts));
+}
+
+/* Search results: headlines by half as much, like every other headline. */
+html[data-text] .search-headline {
+  font-size: calc(1.25rem * var(--ts-h));
+}
+
+html[data-text] .search-meta,
+html[data-text] .page .search-count {
+  font-size: calc(0.8125rem * var(--ts));
+}
+
 html[data-text] .drawer-title {
   font-size: calc(1.625rem * var(--ts-h));
 }

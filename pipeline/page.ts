@@ -180,6 +180,20 @@ async function mayRead(url: string): Promise<"yes" | "robots" | "ai-opt-out"> {
   return "yes";
 }
 
+/**
+ * Going by the site's rules alone, could this story's page be read? No page is
+ * fetched: only the site's robots.txt, which is kept for the rest of the run.
+ * Selection uses it to prefer, between equal stories, one that can be told in full.
+ */
+export async function canRead(url: string): Promise<boolean> {
+  try {
+    if (NEVER_READ_HOSTS.has(new URL(url).hostname.replace(/^www\./, ""))) return false;
+    return (await mayRead(url)) === "yes";
+  } catch {
+    return false;
+  }
+}
+
 // ---- the page itself -------------------------------------------------------
 
 const pages = new Map<string, Promise<FetchResult>>();

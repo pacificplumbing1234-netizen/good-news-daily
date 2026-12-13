@@ -26,7 +26,7 @@ export default function About() {
       <h1>A doom scroll, but good.</h1>
       <p className="lede">
         {APP_NAME} is a short daily feed of genuinely good news: real progress for people, animals,
-        and the planet, with a little wonder. Thirty or more stories a day, one per swipe, and then it ends.
+        and the planet, with a little wonder. About thirty stories a day, one per swipe, and then it ends.
       </p>
       <p>
         It is not a replacement for the news. It sits alongside it, as a reminder that a great deal

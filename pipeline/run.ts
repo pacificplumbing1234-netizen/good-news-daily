@@ -22,11 +22,11 @@ import { fetchFeed, fetchText } from "./fetch";
 import { resolveImages } from "./images";
 import { loadInbox, mergeInbox, saveInbox } from "./inbox";
 import { describeError, getUsage, MODEL } from "./llm";
-import { READ_PAGES, needsPage, readPages } from "./page";
+import { READ_PAGES, canRead, needsPage, readPages } from "./page";
 import { parseFeed, type RawItem } from "./normalize";
 import { prefilter } from "./prefilter";
 import { findRepeatIds, findReturningIds } from "./repeats";
-import { EDITION_SIZE, MIN_EDITION, finalCut, orderFeed, select, type Seed } from "./select";
+import { MIN_EDITION, RUNNER_UP_SCORE, editionSizeFor, finalCut, orderFeed, select, type Seed } from "./select";
 import { SOURCES } from "./sources";
 import { findTopics } from "./topics";
 import type { Edition } from "../lib/types";
@@ -35,6 +35,7 @@ import {
   EDITIONS_DIR,
   RESERVE_DAYS,
   RESERVE_MAX,
+  RESERVE_RUNNER_UPS,
   daysBetween,
   loadFeedsHealth,
   loadHidden,
@@ -100,14 +101,16 @@ async function main() {
       log(`top-up: there is no edition for ${date} yet, so there is nothing to add to`);
       return;
     }
-    if (existing.stories.length >= EDITION_SIZE) {
+    if (existing.stories.length >= editionSizeFor(date)) {
       log(`top-up: the edition already has ${existing.stories.length} stories, which is full`);
       return;
     }
     log(`top-up: the edition has ${existing.stories.length} stories; the minimum is ${MIN_EDITION}`);
   }
   const already = existing?.stories ?? [];
-  const room = EDITION_SIZE - already.length;
+  // Friday and Saturday hold a few back for Sunday and Monday (select.ts).
+  const size = editionSizeFor(date);
+  const room = size - already.length;
   const need = Math.max(0, MIN_EDITION - already.length);
 
   // Re-running a day rebuilds it from scratch, so today's own entries are
@@ -290,12 +293,18 @@ async function main() {
   const keptOnOf = new Map(reserveIn.map((e) => [e.item.id, e.keptOn]));
   const pool: Triaged[] = [
     ...tri.results,
-    ...reserveIn.map((e) => ({ item: e.item, keep: true, score: e.score, category: e.category, reason: e.reason })),
+    // A runner-up that waited (score 5) is still a runner-up: it fills a short day only.
+    ...reserveIn.map((e) => ({ item: e.item, keep: e.score >= 6, score: e.score, category: e.category, reason: e.reason })),
   ];
-  if (reserveIn.length > 0) log(`${reserveIn.length} stories waiting in the reserve join today's ${tri.counts.kept}`);
+  if (reserveIn.length > 0) {
+    const waitingRunnerUps = reserveIn.filter((e) => e.score < 6).length;
+    log(`${reserveIn.length - waitingRunnerUps} stories and ${waitingRunnerUps} runner-ups waiting in the reserve join today's ${tri.counts.kept}`);
+  }
+  /** Worth keeping for another day: cleared the bar, or is a runner-up. */
+  const bankable = (t: Triaged) => (t.keep && t.score >= 6) || (!t.keep && t.score === RUNNER_UP_SCORE);
 
-  const toReserve = (list: Triaged[]): ReserveEntry[] =>
-    list
+  const toReserve = (list: Triaged[]): ReserveEntry[] => {
+    const usable = list
       .map((t) => ({
         item: t.item,
         score: t.score,
@@ -305,26 +314,32 @@ async function main() {
       }))
       // still usable tomorrow
       .filter((e) => daysBetween(e.keptOn, date) < RESERVE_DAYS)
-      .sort((a, b) => b.score - a.score || (b.item.publishedAt ?? "").localeCompare(a.item.publishedAt ?? ""))
-      .slice(0, RESERVE_MAX);
+      .sort((a, b) => b.score - a.score || (b.item.publishedAt ?? "").localeCompare(a.item.publishedAt ?? ""));
+    // Every story that cleared the bar, then the best of the runner-ups.
+    return [
+      ...usable.filter((e) => e.score >= 6),
+      ...usable.filter((e) => e.score < 6).slice(0, RESERVE_RUNNER_UPS),
+    ].slice(0, RESERVE_MAX);
+  };
   /** Remember what was judged, bank what cleared the bar, empty the inbox. */
   const remember = (edition: Edition, leftover: Triaged[], rejected: Map<string, string>) => {
     if (DRY) return;
     const titles = new Map(pool.map((t) => [t.item.id, t.item.title]));
+    // Only what is actually banked is marked as waiting; a runner-up that did
+    // not make the reserve's limit stays marked as turned away.
+    const banked = toReserve(leftover);
     updateSeen(seenOnDisk, date, edition, tri.results, titles, {
-      reserved: new Map(
-        leftover.map((t) => [t.item.id, { url: t.item.url, keptOn: keptOnOf.get(t.item.id) ?? date }]),
-      ),
+      reserved: new Map(banked.map((e) => [e.item.id, { url: e.item.url, keptOn: e.keptOn }])),
       rejected,
     });
-    writeReserve(toReserve(leftover));
+    writeReserve(banked);
     // Everything gathered so far has now been judged.
     saveInbox([]);
   };
   /** A top-up that found nothing to add ends quietly: the edition is as it was. */
   const nothingToAdd = (why: string) => {
     log(`top-up: ${why}. The edition stays at ${already.length} stories.`);
-    remember(existing!, pool.filter((t) => t.keep && t.score >= 6), new Map());
+    remember(existing!, pool.filter(bankable), new Map());
   };
 
   // 7. Select
@@ -363,7 +378,25 @@ async function main() {
         sources: already.map((s) => s.source.name),
       }
     : undefined;
-  const sel = select(pool, topicOf, { seed, room, need });
+  // Which of these could only ever be two sentences: a short feed text and a
+  // site that may not be read. Asked of the site's rules alone (no page is
+  // fetched here). Between equal stories, select prefers one that can be told
+  // in full, and gives such publishers a smaller allowance on a normal day.
+  const shortOnly = new Set<string>();
+  if (PAGES) {
+    const ask = pLimit(8);
+    await Promise.all(
+      pool
+        .filter((t) => bankable(t) && needsPage(t.item))
+        .map((t) =>
+          ask(async () => {
+            if (!(await canRead(t.item.url))) shortOnly.add(t.item.id);
+          }),
+        ),
+    );
+    log(`${shortOnly.size} candidates could only be told in two sentences (short feed text, page not readable)`);
+  }
+  const sel = select(pool, topicOf, { seed, room, need, shortOnly });
   report.select = sel.counts;
   log(
     `selected ${sel.counts.selected} for the card writer: ${sel.counts.candidates} cleared the bar, ${sel.counts.runnerUps} runner-ups` +
@@ -415,7 +448,10 @@ async function main() {
   for (const s of numbered) log(`key number: ${s.keyNumber!.value} | ${s.keyNumber!.label} | ${s.headline}`);
 
   // Hold the ceiling, keeping the strongest.
-  const strongestFirst = [...enr.stories].sort((a, b) => b.triaged.score - a.triaged.score);
+  // (At the same score, a card with its longer summary goes ahead of one without.)
+  const strongestFirst = [...enr.stories].sort(
+    (a, b) => b.triaged.score - a.triaged.score || Number(Boolean(b.more)) - Number(Boolean(a.more)),
+  );
   // The same event from two outlets, caught by comparing our own headlines
   // (and, in a top-up, the headlines already in the edition, which win).
   const repeatsAll = dropRepeatHeadlines([
@@ -487,13 +523,13 @@ async function main() {
     const url = urlOf.get(id);
     if (url) droppedForGood.set(id, url);
   }
-  const leftover = pool.filter(
-    (t) => t.keep && t.score >= 6 && !finalIds.has(t.item.id) && !droppedForGood.has(t.item.id),
-  );
+  const leftover = pool.filter((t) => bankable(t) && !finalIds.has(t.item.id) && !droppedForGood.has(t.item.id));
   const nextReserve = toReserve(leftover);
   const fromReserve = finalists.filter((e) => keptOnOf.has(e.triaged.item.id)).length;
   report.reserve = { waiting: reserveIn.length, used: fromReserve, saved: nextReserve.length };
-  log(`reserve: ${fromReserve} of today's stories came from it, ${nextReserve.length} wait for another day`);
+  log(
+    `reserve: ${fromReserve} of today's stories came from it; ${nextReserve.filter((e) => e.score >= 6).length} stories and ${nextReserve.filter((e) => e.score < 6).length} runner-ups wait for another day`,
+  );
 
   if (finalists.length === 0) {
     if (APPEND) {

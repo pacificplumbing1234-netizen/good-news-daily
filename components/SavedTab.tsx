@@ -3,10 +3,10 @@
 import { ChevronRight, Heart, Search } from "lucide-react";
 import Link from "next/link";
 import { getImageProps } from "next/image";
-import { useRef, useState, type KeyboardEvent } from "react";
+import { useEffect, useRef, useState, type KeyboardEvent } from "react";
 import { CATEGORIES } from "@/lib/categories";
 import { usePrefs } from "@/lib/prefs";
-import { useSavedStories } from "@/lib/saved";
+import { refreshSaved, useSavedStories } from "@/lib/saved";
 import { CATEGORY_IDS, type Story } from "@/lib/types";
 import { useTabs } from "./AppShell";
 import { CATEGORY_ICONS, categoryVars } from "./CategoryChip";
@@ -158,6 +158,11 @@ export function SavedTab() {
   const [drawerOpen, setDrawerOpen] = useState(false);
   const [current, setCurrent] = useState<{ story: Story; date: string } | null>(null);
   const tabRefs = useRef<Partial<Record<View, HTMLButtonElement | null>>>({});
+
+  // Saved copies gain what their editions have gained since (a longer summary).
+  useEffect(() => {
+    void refreshSaved();
+  }, []);
 
   const open = (story: Story, date: string) => {
     setCurrent({ story, date });

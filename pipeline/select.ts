@@ -12,10 +12,31 @@ export const EDITION_SIZE = 36;
  * (`--append` in run.ts), which adds to the edition as more news arrives.
  */
 export const MIN_EDITION = 30;
+/**
+ * Friday's and Saturday's editions stop a little short of a full one. They are
+ * built from weekday news and are followed by Sunday's and Monday's, which are
+ * built from weekend news and run short (21 stories by mid-morning on Sunday
+ * 2026-12-13). What these two days do not run waits in the reserve for those.
+ */
+export const WEEKEND_SAVING_SIZE = 32;
+
+/** The most stories the edition of this date (YYYY-MM-DD) may have. */
+export function editionSizeFor(date: string): number {
+  const day = new Date(`${date}T12:00:00Z`).getUTCDay();
+  return day === 5 || day === 6 ? WEEKEND_SAVING_SIZE : EDITION_SIZE;
+}
 /** Cards written for each place to fill, so the card writer can reject some. */
 const OVERSELECT = 1.35;
 
 export const MAX_PER_SOURCE = 4;
+/**
+ * A publisher's allowance for stories that can only ever be two sentences:
+ * its feed gives a short teaser and its site turns AI readers away, so the
+ * page cannot be read (pipeline/page.ts). Phys.org and Medical Xpress were 20
+ * of the first 113 stories. They are still welcome, two each on a normal day,
+ * and the limit lifts with the others when a day is short.
+ */
+export const MAX_SHORT_ONLY_PER_SOURCE = 2;
 export const RELAXED_MAX_PER_SOURCE = 6;
 const LAST_RESORT_PER_SOURCE = 8;
 
@@ -70,6 +91,12 @@ export interface CutOptions {
   room?: number;
   /** places left before the edition reaches its minimum (MIN_EDITION on a fresh day) */
   need?: number;
+  /**
+   * Ids of stories that can only be told in two sentences (short feed text and
+   * a page that may not be read). At the same score, a story that can be told
+   * in full goes first.
+   */
+  shortOnly?: ReadonlySet<string>;
 }
 
 function tally<K>(keys: K[] = []): Map<K, number> {
@@ -111,8 +138,13 @@ export function select(
 ): { picked: Triaged[]; counts: SelectCounts } {
   const room = Math.max(0, opts.room ?? EDITION_SIZE);
   const need = Math.max(0, opts.need ?? MIN_EDITION);
+  const shortOnly = opts.shortOnly ?? new Set<string>();
+  const isShort = (t: Triaged) => Number(shortOnly.has(t.item.id));
+  // Strongest first; at the same score, one that can be told in full; then the newest.
   const byStrength = (a: Triaged, b: Triaged) =>
-    b.score - a.score || (b.item.publishedAt ?? "").localeCompare(a.item.publishedAt ?? "");
+    b.score - a.score ||
+    isShort(a) - isShort(b) ||
+    (b.item.publishedAt ?? "").localeCompare(a.item.publishedAt ?? "");
   const candidates = triaged.filter((t) => t.keep && t.score >= 6).sort(byStrength);
   const runnerUps = triaged.filter((t) => !t.keep && t.score === RUNNER_UP_SCORE).sort(byStrength);
 
@@ -135,13 +167,14 @@ export function select(
   /** One pass over a list under one set of limits. Returns how many it took. */
   const pass = (
     list: Triaged[],
-    limits: { source: number; type: number; topic: number; stopAt: number },
+    limits: { source: number; type: number; topic: number; stopAt: number; shortSource?: number },
   ): number => {
     let took = 0;
     for (const t of list) {
       if (picked.length >= limits.stopAt) break;
       if (pickedIds.has(t.item.id)) continue;
-      if ((perSource.get(t.item.sourceName) ?? 0) >= limits.source) continue;
+      const sourceCap = shortOnly.has(t.item.id) ? Math.min(limits.source, limits.shortSource ?? limits.source) : limits.source;
+      if ((perSource.get(t.item.sourceName) ?? 0) >= sourceCap) continue;
       if ((perCategory.get(t.category) ?? 0) >= typeCap(t.category, limits.type)) continue;
       const topic = topicOf.get(t.item.id);
       if (topic && (perTopic.get(topic) ?? 0) >= limits.topic) {
@@ -160,7 +193,7 @@ export function select(
   const enough = need > 0 ? Math.ceil(need * OVERSELECT) + 2 : 0;
 
   // 1. The strongest, under the usual limits.
-  pass(candidates, { source: MAX_PER_SOURCE, ...usual, stopAt: full });
+  pass(candidates, { source: MAX_PER_SOURCE, shortSource: MAX_SHORT_ONLY_PER_SOURCE, ...usual, stopAt: full });
 
   // 2. Top up each type to a minimum of 2 when strong candidates exist.
   let toppedUp = 0;
