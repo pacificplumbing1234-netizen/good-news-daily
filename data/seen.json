@@ -5791,8 +5791,9 @@
     },
     "5806f384a80b": {
       "url": "https://reneweconomy.com.au/last-panel-screwed-on-at-farmer-led-solar-and-battery-hybrid-with-thousands-of-sheep-to-come/",
-      "date": "2026-12-12",
-      "r": "reserved"
+      "date": "2026-12-13",
+      "r": "published",
+      "t": "Last panel screwed on at farmer-led solar and battery hybrid, with thousands of sheep to come"
     },
     "44d91daa7fc7": {
       "url": "https://reneweconomy.com.au/wooden-wind-tower-technology-to-be-tested-with-a-7-mw-turbine-in-new-pilot-project/",
@@ -5949,13 +5950,15 @@
     },
     "218e08b9df44": {
       "url": "https://cleantechnica.com/2026/12/11/sunrise-wind-powers-on/",
-      "date": "2026-12-12",
-      "r": "reserved"
+      "date": "2026-12-13",
+      "r": "published",
+      "t": "Sunrise Wind Powers On!"
     },
     "4d39307b2a91": {
       "url": "https://cleantechnica.com/2026/12/11/byds-electric-bus-sales-soar-232/",
-      "date": "2026-12-12",
-      "r": "reserved"
+      "date": "2026-12-13",
+      "r": "published",
+      "t": "BYD’s Electric Bus Sales Soar 232%"
     },
     "69a880731ca0": {
       "url": "https://cleantechnica.com/2026/12/11/byd-approaching-record-sales-results/",
@@ -7269,33 +7272,37 @@
     },
     "cd5898e0f002": {
       "url": "https://phys.org/news/2026-12-ancient-human-butchered-giant-elephant.html",
-      "date": "2026-12-12",
-      "r": "reserved"
+      "date": "2026-12-13",
+      "r": "rejected"
     },
     "efe237d74f0f": {
       "url": "https://phys.org/news/2026-12-roman-view-galaxy.html",
-      "date": "2026-12-12",
-      "r": "reserved"
+      "date": "2026-12-13",
+      "r": "rejected"
     },
     "17026b1793d3": {
       "url": "https://www.livescience.com/space/extraterrestrial-life/2-trillion-stars-and-no-one-home-largest-ever-search-for-alien-intelligence-turns-up-empty-but-leaves-astronomers-hopeful",
-      "date": "2026-12-12",
-      "r": "reserved"
+      "date": "2026-12-13",
+      "r": "published",
+      "t": "Largest-ever search for alien life ends on hopeful note: 'There's no reason to stop.'"
     },
     "d89ecae9d565": {
       "url": "https://www.livescience.com/archaeology/ancient-china/chinas-oldest-complete-iron-armor-discovered-near-terracotta-army-and-it-was-in-a-lavish-burial-near-the-emperors-tomb",
-      "date": "2026-12-12",
-      "r": "reserved"
+      "date": "2026-12-13",
+      "r": "published",
+      "t": "China's oldest complete iron armor discovered near Terracotta Army — and it was in a lavish burial near the emperor's tomb"
     },
     "02757e458995": {
       "url": "https://medicalxpress.com/news/2026-12-large-apnea-genetics-uncovers-factors.html",
-      "date": "2026-12-12",
-      "r": "reserved"
+      "date": "2026-12-13",
+      "r": "published",
+      "t": "Large sleep apnea genetics study uncovers risk factors beyond body weight"
     },
     "78c9c63f3aa8": {
       "url": "https://www.sciencedaily.com/releases/2026/12/261210215136.htm",
-      "date": "2026-12-12",
-      "r": "reserved"
+      "date": "2026-12-13",
+      "r": "published",
+      "t": "After eight years in space, two spacecraft make history at Mercury"
     },
     "3f0170016a01": {
       "url": "https://www.livescience.com/physics-mathematics/physicists-just-sent-a-message-through-a-brick-wall-using-only-gravity-and-a-1950s-elevator",
@@ -7356,6 +7363,363 @@
       "date": "2026-12-12",
       "r": "published",
       "t": "How the “Immortal Jellyfish” Rewinds Its Age and Builds a Brand-New Body"
+    },
+    "8221e6c90816": {
+      "url": "https://www.sciencedaily.com/releases/2026/12/261213004704.htm",
+      "date": "2026-12-13",
+      "r": "rejected"
+    },
+    "aca02b2cd981": {
+      "url": "https://www.sciencedaily.com/releases/2026/12/261212222006.htm",
+      "date": "2026-12-13",
+      "r": "rejected"
+    },
+    "4ab73114023f": {
+      "url": "https://www.sciencedaily.com/releases/2026/12/261212075347.htm",
+      "date": "2026-12-13",
+      "r": "rejected"
+    },
+    "a0848e40f5d5": {
+      "url": "https://medicalxpress.com/news/2026-12-doctors-urge-early-measles-shots.html",
+      "date": "2026-12-13",
+      "r": "rejected"
+    },
+    "8cb4ac1c5657": {
+      "url": "https://medicalxpress.com/news/2026-12-agent-orange-exposure-linked-higher.html",
+      "date": "2026-12-13",
+      "r": "rejected"
+    },
+    "cd62e693d154": {
+      "url": "https://www.berkeleyside.org/2026/12/11/tacos-sinaloa-best-taco-truck-east-bay",
+      "date": "2026-12-13",
+      "r": "rejected"
+    },
+    "dab10718817e": {
+      "url": "https://thebetterindia.com/wildlife/new-gecko-species-discovery-assam-dima-hasao-umrangso-12900092",
+      "date": "2026-12-13",
+      "r": "published",
+      "t": "After 7 Nights of Searching in Assam’s Hills, Researchers Discover a New Gecko Species on a Roadside Wall"
+    },
+    "dab01c94524b": {
+      "url": "https://thebetterindia.com/gardening/how-to-grow-strawberries-at-home-in-grow-bags-12899039",
+      "date": "2026-12-13",
+      "r": "rejected"
+    },
+    "48895e9bd38b": {
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-13-geminid-meteors-over-magic-telescopes/",
+      "date": "2026-12-13",
+      "r": "rejected"
+    },
+    "f88fb73975ac": {
+      "url": "https://ww2.kqed.org/news/2026/12/12/bay-area-residents-rally-for-jacky-liang-and-asian-safety/",
+      "date": "2026-12-13",
+      "r": "rejected"
+    },
+    "9509cc7a1e22": {
+      "url": "https://ww2.kqed.org/news/2026/12/12/off-duty-federal-officer-fatally-shoots-driver-in-san-francisco/",
+      "date": "2026-12-13",
+      "r": "rejected"
+    },
+    "469a64048e41": {
+      "url": "https://reneweconomy.com.au/rez-transmission-line-attracts-632-submissions-mostly-from-opponents-who-want-it-scrapped/",
+      "date": "2026-12-13",
+      "r": "rejected"
+    },
+    "194850b7c3e9": {
+      "url": "https://reneweconomy.com.au/regulator-says-consumers-can-be-confident-as-home-battery-complaints-less-than-1-pct-of-installs/",
+      "date": "2026-12-13",
+      "r": "rejected"
+    },
+    "8f8d84abb283": {
+      "url": "https://sfstandard.com/2026/12/12/second-victim-dies-haight-ashbury-stabbing-fire-police-shooting/",
+      "date": "2026-12-13",
+      "r": "rejected"
+    },
+    "03c21fd98dbb": {
+      "url": "https://sfstandard.com/2026/12/12/olivia-kim-quinn-lowell-high-cbp-officer-shooting-sunset/",
+      "date": "2026-12-13",
+      "r": "rejected"
+    },
+    "0bccdcba7b2e": {
+      "url": "https://sfstandard.com/2026/12/12/every-one-can-see-someone-know-jacky-sf-rallies-slain-chef/",
+      "date": "2026-12-13",
+      "r": "rejected"
+    },
+    "07f1a2d79743": {
+      "url": "https://sfstandard.com/2026/12/12/cbp-statement-off-duty-officer-road-rage-shooting-outer-sunset/",
+      "date": "2026-12-13",
+      "r": "rejected"
+    },
+    "98b7455c9ab8": {
+      "url": "https://cleantechnica.com/2026/12/12/is-rivian-going-to-really-compete-with-tesla-with-50-point-to-point-driving-assistance/",
+      "date": "2026-12-13",
+      "r": "rejected"
+    },
+    "7567613c50ec": {
+      "url": "https://cleantechnica.com/2026/12/12/andrew-carnegie-and-the-great-green-wall/",
+      "date": "2026-12-13",
+      "r": "rejected"
+    },
+    "93c87c90322e": {
+      "url": "https://www.psypost.org/virtual-brain-twins-built-from-6986-scans-capture-how-pollution-politics-and-aging-appear-in-brain-dynamics/",
+      "date": "2026-12-13",
+      "r": "rejected"
+    },
+    "549b4eba5d64": {
+      "url": "https://www.psypost.org/feeling-left-out-at-school-used-to-hit-teenage-boys-harder-but-a-new-study-finds-the-pattern-flipped/",
+      "date": "2026-12-13",
+      "r": "rejected"
+    },
+    "063cedd09ad5": {
+      "url": "https://www.psypost.org/a-small-cash-reward-for-winning-a-debate-is-enough-to-make-people-less-open-to-persuasion/",
+      "date": "2026-12-13",
+      "r": "rejected"
+    },
+    "faf0a30936e3": {
+      "url": "https://www.psypost.org/nearly-30-of-early-career-researchers-screen-positive-for-depressive-symptoms-2-to-3-times-the-rate-in-the-general-public/",
+      "date": "2026-12-13",
+      "r": "rejected"
+    },
+    "49e9b41d264d": {
+      "url": "https://www.psypost.org/jack-nicholson-was-54-when-his-son-ray-was-born-here-is-what-psychology-says-about-the-emotional-benefits-and-challenges-of-older-fatherhood/",
+      "date": "2026-12-13",
+      "r": "rejected"
+    },
+    "157a81a4733d": {
+      "url": "https://nicenews.com/humanity/natalie-silverstein-simple-acts-care-book-advice/",
+      "date": "2026-12-13",
+      "r": "rejected"
+    },
+    "5496494849e9": {
+      "url": "https://www.mindful.org/the-health-benefits-of-belonging/",
+      "date": "2026-12-13",
+      "r": "rejected"
+    },
+    "5287a6916e7f": {
+      "url": "https://www.csmonitor.com/USA/Foreign-Policy/2026/1213/As-Trump-hosts-G20-in-Miami-his-guests-will-be-navigating-a-shifting-US?icid=rss",
+      "date": "2026-12-13",
+      "r": "rejected"
+    },
+    "be45c41aab79": {
+      "url": "https://www.upworthy.com/lost-dog-spent-months-in-wilderness-ex1/",
+      "date": "2026-12-13",
+      "r": "rejected"
+    },
+    "ea100de142b7": {
+      "url": "https://www.upworthy.com/man-reluctantly-lets-teens-use-his-door-camera-to-film-a-music-video-ex1/",
+      "date": "2026-12-13",
+      "r": "rejected"
+    },
+    "c5286d43fa48": {
+      "url": "https://www.upworthy.com/14-weird-english-words-that-all-sound-made-up-but-arent-ex1/",
+      "date": "2026-12-13",
+      "r": "rejected"
+    },
+    "21049551ae5e": {
+      "url": "https://www.theguardian.com/environment/2026/dec/13/conflict-bird-migration-nigeria-farmers-farms-crops-food-insecurity",
+      "date": "2026-12-13",
+      "r": "rejected"
+    },
+    "8e66b1999184": {
+      "url": "https://www.theguardian.com/environment/2026/dec/13/emu-dad-and-dozens-of-chicks-cross-the-road-remote-western-australia-town",
+      "date": "2026-12-13",
+      "r": "rejected"
+    },
+    "016806f50379": {
+      "url": "https://www.theguardian.com/world/2026/dec/13/escaped-tiger-in-india-captured-alive-after-search-involving-drones-and-elephants",
+      "date": "2026-12-13",
+      "r": "rejected"
+    },
+    "763a340d5057": {
+      "url": "https://phys.org/news/2026-12-pikas-rocky-mountain-national-century.html",
+      "date": "2026-12-13",
+      "r": "rejected"
+    },
+    "73a86f6ed871": {
+      "url": "https://globalvoices.org/2026/12/13/how-remembering-hong-kongs-deadly-tai-po-fire-became-a-national-security-matter/",
+      "date": "2026-12-13",
+      "r": "rejected"
+    },
+    "8e272a62e1c7": {
+      "url": "https://newatlas.com/automotive/mercedes-amg-c53-electric-sedan/",
+      "date": "2026-12-13",
+      "r": "rejected"
+    },
+    "6fad30b2809b": {
+      "url": "https://newatlas.com/automotive/mclaren-ditches-v8/",
+      "date": "2026-12-13",
+      "r": "rejected"
+    },
+    "af1a4a82169f": {
+      "url": "https://newatlas.com/marine/university-michigan-flexible-fin-wave-propulsion-usv/",
+      "date": "2026-12-13",
+      "r": "published",
+      "t": "Dolphin-like fins could make wave-powered robot boats go forever"
+    },
+    "faab5ceb27cc": {
+      "url": "https://interestingengineering.com/military/us-defense-next-generation-military-tech",
+      "date": "2026-12-13",
+      "r": "rejected"
+    },
+    "fb0381f7e079": {
+      "url": "https://interestingengineering.com/science/worlds-oldest-wild-bird-returns",
+      "date": "2026-12-13",
+      "r": "rejected"
+    },
+    "14fffe8dea35": {
+      "url": "https://interestingengineering.com/military/china-deliver-5th-gen-stealth-fighter-jet",
+      "date": "2026-12-13",
+      "r": "rejected"
+    },
+    "7853ed06e5d0": {
+      "url": "https://interestingengineering.com/military/ukraine-tests-440-pound-amphibious-robot",
+      "date": "2026-12-13",
+      "r": "rejected"
+    },
+    "d7897273b949": {
+      "url": "https://interestingengineering.com/innovation/sandia-glare-process-grayscale-masks",
+      "date": "2026-12-13",
+      "r": "rejected"
+    },
+    "1a8fb9cfe521": {
+      "url": "https://www.popsci.com/environment/sea-turtle-flipper-cast/",
+      "date": "2026-12-13",
+      "r": "rejected"
+    },
+    "e33e580f8dd2": {
+      "url": "https://www.scientificamerican.com/article/math-war-erupts-as-openai-undercuts-anthropic-proof-claims/",
+      "date": "2026-12-13",
+      "r": "rejected"
+    },
+    "95a37b6d35e4": {
+      "url": "https://www.livescience.com/space/meteoroids/geminid-meteor-shower-peaks-under-moonless-skies-how-to-spot-up-to-120-shooting-stars-per-hour",
+      "date": "2026-12-13",
+      "r": "rejected"
+    },
+    "bc38f2ce75e1": {
+      "url": "https://www.livescience.com/physics-mathematics/what-would-it-take-to-swing-all-the-way-around-a-swing-set",
+      "date": "2026-12-13",
+      "r": "rejected"
+    },
+    "5b8c937f67f0": {
+      "url": "https://www.zmescience.com/space/could-the-next-generation-of-satellites-be-made-out-of-wood/",
+      "date": "2026-12-13",
+      "r": "rejected"
+    },
+    "413ffb6e0846": {
+      "url": "https://www.zmescience.com/other/economics/math-mexico-drug-cartels-budget-requirements/",
+      "date": "2026-12-13",
+      "r": "rejected"
+    },
+    "265f0f1d482a": {
+      "url": "https://www.zmescience.com/space/jupiter-may-have-once-erupted-like-the-sun/",
+      "date": "2026-12-13",
+      "r": "rejected"
+    },
+    "df7fcfe01650": {
+      "url": "https://phys.org/news/2026-12-doppelgnger-frogs-reveal-evolutionary.html",
+      "date": "2026-12-13",
+      "r": "published",
+      "t": "Doppelgänger frogs reveal separate evolutionary origins"
+    },
+    "1a4df1b3f026": {
+      "url": "https://phys.org/news/2026-12-biosensor-millions-birds-halt-animal.html",
+      "date": "2026-12-13",
+      "r": "rejected"
+    },
+    "54b6d8fc0524": {
+      "url": "https://phys.org/news/2026-12-cells-protein-genes.html",
+      "date": "2026-12-13",
+      "r": "rejected"
+    },
+    "b868047b7d72": {
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/13/friends-more-fun-this-christmas-mathematical-explanation",
+      "date": "2026-12-13",
+      "r": "rejected"
+    },
+    "1215b24c2222": {
+      "url": "https://www.bbc.co.uk/news/articles/c6eq4ee2e997o",
+      "date": "2026-12-13",
+      "r": "rejected"
+    },
+    "621f4fc1b615": {
+      "url": "https://www.bbc.co.uk/news/articles/c6y49l3n5q0xo",
+      "date": "2026-12-13",
+      "r": "rejected"
+    },
+    "99e218aad0ae": {
+      "url": "https://www.bbc.co.uk/news/articles/cmx201qxzx4yo",
+      "date": "2026-12-13",
+      "r": "rejected"
+    },
+    "279a38f376d0": {
+      "url": "https://www.bbc.co.uk/news/articles/cqde1jzkkw5wo",
+      "date": "2026-12-13",
+      "r": "rejected"
+    },
+    "73c0733df2d7": {
+      "url": "https://www.npr.org/2026/12/13/g-s1-158884/nun-rape-faith-india-clothing",
+      "date": "2026-12-13",
+      "r": "rejected"
+    },
+    "fa0937dc61fc": {
+      "url": "https://www.npr.org/2026/12/12/nx-s1-6076837/geminids-meteor-shower-peaks",
+      "date": "2026-12-13",
+      "r": "rejected"
+    },
+    "afbcaa12d17e": {
+      "url": "https://phys.org/news/2026-12-disinformation-delaying-climate-action-universities.html",
+      "date": "2026-12-13",
+      "r": "rejected"
+    },
+    "a71ad9ac60c8": {
+      "url": "https://phys.org/news/2026-12-hourly-workers-philly-pa-minimum.html",
+      "date": "2026-12-13",
+      "r": "rejected"
+    },
+    "1fd176100c97": {
+      "url": "https://phys.org/news/2026-12-bright-complex.html",
+      "date": "2026-12-13",
+      "r": "rejected"
+    },
+    "fde1041466df": {
+      "url": "https://neurosciencenews.com/psilocybin-mitochondria-neurons-32486/",
+      "date": "2026-12-13",
+      "r": "rejected"
+    },
+    "6ad93ac8b9c0": {
+      "url": "https://neurosciencenews.com/nfe2l1-ferroptosis-neuroprotection-32485/",
+      "date": "2026-12-13",
+      "r": "rejected"
+    },
+    "26dfaa47fba1": {
+      "url": "https://www.goodnewsnetwork.org/freshwater-fish-populations-increased-over-last-1-4-century-in-england/",
+      "date": "2026-12-13",
+      "r": "rejected"
+    },
+    "51cf7bf44bf0": {
+      "url": "https://www.bbc.co.uk/news/articles/cqkg5xx2w82zo",
+      "date": "2026-12-13",
+      "r": "published",
+      "t": "Adding folic acid to bread flour could 'save lives,' says dad of boy with spina bifida"
+    },
+    "44b58d4013d5": {
+      "url": "https://www.newscientist.com/article/2598235-see-some-of-the-incredible-species-that-were-new-to-science-in-2026/",
+      "date": "2026-12-13",
+      "r": "published",
+      "t": "Extraordinary new cat species was mistaken as a stray on Bolivian road"
+    },
+    "41b5248342af": {
+      "url": "https://www.sciencedaily.com/releases/2026/12/261212075349.htm",
+      "date": "2026-12-13",
+      "r": "published",
+      "t": "Scientists crack nature’s secret recipe for a lifesaving cancer drug"
+    },
+    "04d6a04395a5": {
+      "url": "https://medicalxpress.com/news/2026-12-short-immunotherapy-multiple-myeloma-patients.html",
+      "date": "2026-12-13",
+      "r": "published",
+      "t": "Short-course immunotherapy eliminates detectable multiple myeloma in 92% of patients in clinical trial"
     }
   }
 }

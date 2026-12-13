@@ -1,0 +1,566 @@
+{
+  "date": "2026-12-13",
+  "generatedAt": "2026-12-13T11:13:58.834Z",
+  "stories": [
+    {
+      "id": "78c9c63f3aa8",
+      "slug": "bepicolombo-deploys-two-spacecraft-into-orbit-around-mercury",
+      "category": "science",
+      "headline": "BepiColombo deploys two spacecraft into orbit around Mercury",
+      "summary": "BepiColombo has successfully deployed two independent spacecraft into orbit around Mercury after an eight-year journey. The mission will study the planet in unprecedented detail, including its magnetic field, hidden water ice, and the origins of rocky planets.",
+      "keywords": [
+        "bepicolombo",
+        "mercury",
+        "space mission",
+        "spacecraft",
+        "orbit",
+        "solar system",
+        "space and astronomy"
+      ],
+      "stage": "milestone",
+      "location": {
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "ScienceDaily",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261210215136.htm"
+      },
+      "publishedAt": "2026-12-11T05:11:18.000Z",
+      "image": {
+        "url": "https://www.sciencedaily.com/images/1920/separation-of-mercury-magnetospheric-orbiter.webp",
+        "kind": "publisher",
+        "credit": "Photo: ScienceDaily",
+        "creditUrl": "https://www.sciencedaily.com/releases/2026/12/261210215136.htm",
+        "alt": "Photo from the ScienceDaily story",
+        "width": 1920,
+        "height": 1080
+      },
+      "score": 8
+    },
+    {
+      "id": "51cf7bf44bf0",
+      "slug": "food-makers-must-add-folic-acid-to-non-wholemeal-flour",
+      "category": "health",
+      "headline": "Food makers must add folic acid to non-wholemeal flour",
+      "summary": "Food producers must now add folic acid to non-wholemeal flour after experts recommended the move. A father whose son has spina bifida has backed the change.",
+      "keywords": [
+        "folic acid",
+        "bread flour",
+        "spina bifida",
+        "food fortification",
+        "birth defects",
+        "wholemeal flour"
+      ],
+      "stage": "approved",
+      "location": {
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "BBC News",
+        "url": "https://www.bbc.co.uk/news/articles/cqkg5xx2w82zo"
+      },
+      "publishedAt": "2026-12-13T06:27:44.000Z",
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/9456/live/f03dbeb0-f6c3-11f1-a0d7-0f0244e4c0d4.jpg",
+        "kind": "publisher",
+        "credit": "Photo: BBC News",
+        "creditUrl": "https://www.bbc.co.uk/news/articles/cqkg5xx2w82zo",
+        "alt": "Photo from the BBC News story",
+        "width": 1200,
+        "height": 675
+      },
+      "score": 7
+    },
+    {
+      "id": "218e08b9df44",
+      "slug": "new-york-s-largest-offshore-wind-project-generates-its-first",
+      "category": "energy",
+      "headline": "New York's largest offshore wind project generates its first electricity",
+      "summary": "Sunrise Wind, New York's largest offshore wind project, has generated its first electricity, according to developer Orsted. Construction is still ongoing and is due to finish in late 2027, when the project will have 924 megawatts of capacity.",
+      "keywords": [
+        "offshore wind",
+        "sunrise wind",
+        "new york",
+        "orsted",
+        "wind farm",
+        "clean energy",
+        "wind power"
+      ],
+      "stage": "milestone",
+      "keyNumber": {
+        "value": "924 MW",
+        "label": "of generating capacity once construction is completed in late 2027"
+      },
+      "location": {
+        "label": "New York, United States",
+        "countryCode": "US",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "CleanTechnica",
+        "url": "https://cleantechnica.com/2026/12/11/sunrise-wind-powers-on/"
+      },
+      "publishedAt": "2026-12-12T04:48:26.000Z",
+      "image": {
+        "url": "https://cleantechnica.com/wp-content/uploads/2026/12/Sunrise-Wind-Power-Plant.jpg",
+        "kind": "publisher",
+        "credit": "Photo: CleanTechnica",
+        "creditUrl": "https://cleantechnica.com/2026/12/11/sunrise-wind-powers-on/",
+        "alt": "Photo from the CleanTechnica story",
+        "width": 800,
+        "height": 445
+      },
+      "score": 6
+    },
+    {
+      "id": "44b58d4013d5",
+      "slug": "new-cat-species-mistaken-for-a-stray-on-bolivian-road",
+      "category": "animals",
+      "headline": "New cat species mistaken for a stray on Bolivian road",
+      "summary": "A new cat species was mistaken for a stray on a road in Bolivia. It is the first new cat species recorded in over a century.",
+      "keywords": [
+        "new cat species",
+        "bolivia",
+        "wild cats",
+        "new species",
+        "cat discovery",
+        "bolivian road",
+        "new species discoveries"
+      ],
+      "stage": "milestone",
+      "location": {
+        "label": "Bolivia",
+        "countryCode": "BO",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "New Scientist",
+        "url": "https://www.newscientist.com/article/2598235-see-some-of-the-incredible-species-that-were-new-to-science-in-2026/"
+      },
+      "publishedAt": "2026-12-13T10:00:00.000Z",
+      "image": {
+        "url": "https://www.newscientist.com/wp-content/uploads/2026/11/SEI_320166110.jpg",
+        "kind": "publisher",
+        "credit": "Photo: New Scientist",
+        "creditUrl": "https://www.newscientist.com/article/2598235-see-some-of-the-incredible-species-that-were-new-to-science-in-2026/",
+        "alt": "Photo from the New Scientist story",
+        "width": 1263,
+        "height": 842
+      },
+      "score": 7
+    },
+    {
+      "id": "41b5248342af",
+      "slug": "scientists-engineer-tobacco-plants-to-make-a-cancer-drug",
+      "category": "health",
+      "headline": "Scientists engineer tobacco plants to make a cancer drug",
+      "summary": "Scientists have worked out the complete biological recipe for taxol, a powerful cancer drug, and engineered tobacco plants to produce it. The breakthrough offers a route to lower costs and wider access to this lifesaving treatment.",
+      "keywords": [
+        "taxol",
+        "cancer drug",
+        "tobacco plants",
+        "plant biology",
+        "drug production",
+        "lifesaving treatment",
+        "cancer"
+      ],
+      "stage": "early-research",
+      "location": {
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "ScienceDaily",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261212075349.htm"
+      },
+      "publishedAt": "2026-12-13T02:00:44.000Z",
+      "image": {
+        "url": "https://www.sciencedaily.com/images/1920/tobacco-plants-leaves-sunshine.webp",
+        "kind": "publisher",
+        "credit": "Photo: ScienceDaily",
+        "creditUrl": "https://www.sciencedaily.com/releases/2026/12/261212075349.htm",
+        "alt": "Photo from the ScienceDaily story",
+        "width": 1920,
+        "height": 1080
+      },
+      "score": 7
+    },
+    {
+      "id": "4d39307b2a91",
+      "slug": "byd-s-electric-bus-deliveries-jump-93-3-in-november",
+      "category": "energy",
+      "headline": "BYD's electric bus deliveries jump 93.3% in November",
+      "summary": "BYD delivered 1,160 electric buses in November, a 93.3% jump on the previous month. The month before, BYD delivered 600 electric buses, so sales rose sharply in a single month.",
+      "keywords": [
+        "byd",
+        "electric buses",
+        "electric bus sales",
+        "electric vehicles",
+        "commercial vehicles",
+        "bus deliveries",
+        "clean transport"
+      ],
+      "stage": "happening-now",
+      "keyNumber": {
+        "value": "93.3%",
+        "label": "rise in electric bus deliveries month over month"
+      },
+      "location": {
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "CleanTechnica",
+        "url": "https://cleantechnica.com/2026/12/11/byds-electric-bus-sales-soar-232/"
+      },
+      "publishedAt": "2026-12-12T03:28:27.000Z",
+      "image": {
+        "url": "https://cleantechnica.com/wp-content/uploads/2025/09/BYD-Buses-DIsplay.jpeg",
+        "kind": "publisher",
+        "credit": "Photo: CleanTechnica",
+        "creditUrl": "https://cleantechnica.com/2026/12/11/byds-electric-bus-sales-soar-232/",
+        "alt": "Photo from the CleanTechnica story",
+        "width": 1600,
+        "height": 890
+      },
+      "score": 6
+    },
+    {
+      "id": "04d6a04395a5",
+      "slug": "short-immunotherapy-course-clears-detectable-myeloma-in-92-o",
+      "category": "health",
+      "headline": "Short immunotherapy course clears detectable myeloma in 92% of patients",
+      "summary": "A short course of immunotherapy left no detectable residual cancer in 92% of patients with multiple myeloma in a phase 2 clinical trial. All 10 patients who reached the one-year follow-up stayed negative for minimal residual disease, early evidence of lasting responses.",
+      "more": "The trial was led by researchers at Sylvester Comprehensive Cancer Center at the University of Miami Miller School of Medicine.",
+      "keywords": [
+        "multiple myeloma",
+        "immunotherapy",
+        "cancer trial",
+        "university of miami",
+        "blood cancer",
+        "minimal residual disease",
+        "cancer"
+      ],
+      "stage": "clinical-trial",
+      "keyNumber": {
+        "value": "92%",
+        "label": "of patients left with no detectable residual cancer"
+      },
+      "location": {
+        "label": "Miami, Florida",
+        "countryCode": "US",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Medical Xpress",
+        "url": "https://medicalxpress.com/news/2026-12-short-immunotherapy-multiple-myeloma-patients.html"
+      },
+      "publishedAt": "2026-12-12T22:00:04.000Z",
+      "image": {
+        "url": "https://scx1.b-cdn.net/csz/news/800a/2026/multiple-myeloma-1.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Medical Xpress",
+        "creditUrl": "https://medicalxpress.com/news/2026-12-short-immunotherapy-multiple-myeloma-patients.html",
+        "alt": "Photo from the Medical Xpress story",
+        "width": 800,
+        "height": 530
+      },
+      "score": 6
+    },
+    {
+      "id": "5806f384a80b",
+      "slug": "australian-solar-and-battery-hybrid-finishes-installing-600",
+      "category": "energy",
+      "headline": "Australian solar and battery hybrid finishes installing 600,000 panels",
+      "summary": "All 600,000 panels are now installed at one of Australia's biggest solar-battery hybrids. The final panel was screwed on by the project's farmer founders.",
+      "keywords": [
+        "solar panels",
+        "battery storage",
+        "solar farm",
+        "australia",
+        "farmers",
+        "sheep grazing",
+        "renewable energy"
+      ],
+      "stage": "milestone",
+      "keyNumber": {
+        "value": "600,000",
+        "label": "solar panels installed at one of Australia's biggest hybrids"
+      },
+      "location": {
+        "label": "Australia",
+        "countryCode": "AU",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "RenewEconomy",
+        "url": "https://reneweconomy.com.au/last-panel-screwed-on-at-farmer-led-solar-and-battery-hybrid-with-thousands-of-sheep-to-come/"
+      },
+      "publishedAt": "2026-12-12T02:39:00.000Z",
+      "image": {
+        "url": "https://reneweconomy.com.au/wp-content/uploads/2026/12/1796789823056-copy.jpeg",
+        "kind": "publisher",
+        "credit": "Photo: RenewEconomy",
+        "creditUrl": "https://reneweconomy.com.au/last-panel-screwed-on-at-farmer-led-solar-and-battery-hybrid-with-thousands-of-sheep-to-come/",
+        "alt": "Photo from the RenewEconomy story",
+        "width": 1017,
+        "height": 774
+      },
+      "score": 6
+    },
+    {
+      "id": "dab10718817e",
+      "slug": "researchers-find-new-gecko-species-on-assam-roadside-wall",
+      "category": "animals",
+      "headline": "Researchers find new gecko species on Assam roadside wall",
+      "summary": "Researchers found a new gecko species, named Cyrtodactylus dimaensis, on a roadside stone wall in Umrangso, a town in Assam, India. It is the eighth species of bent-toed gecko documented in Assam.",
+      "more": "Three young geckos were found after dusk, barely half a metre above the ground in lichen, ferns and moss. The team compared the specimens' body proportions, scale arrangement and DNA with previously documented geckos. Findings were published on 26 October 2026 in the Journal of Threatened Taxa.",
+      "keywords": [
+        "new gecko species",
+        "assam",
+        "india",
+        "bent-toed gecko",
+        "cyrtodactylus dimaensis",
+        "reptiles",
+        "dima hasao",
+        "new species discoveries"
+      ],
+      "stage": "milestone",
+      "keyNumber": {
+        "value": "Over 350",
+        "label": "recognised bent-toed gecko species worldwide"
+      },
+      "location": {
+        "label": "Umrangso, India",
+        "countryCode": "IN",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "The Better India",
+        "url": "https://thebetterindia.com/wildlife/new-gecko-species-discovery-assam-dima-hasao-umrangso-12900092"
+      },
+      "publishedAt": "2026-12-13T06:30:38.000Z",
+      "image": {
+        "url": "https://img-cdn.publive.online/fit-in/1280x960/english-betterindia/media/media_files/2026/12/11/feature-26-2026-12-11-19-19-54.png",
+        "kind": "publisher",
+        "credit": "Photo: The Better India",
+        "creditUrl": "https://thebetterindia.com/wildlife/new-gecko-species-discovery-assam-dima-hasao-umrangso-12900092",
+        "alt": "Photo from the The Better India story",
+        "width": 1280,
+        "height": 670
+      },
+      "score": 5
+    },
+    {
+      "id": "02757e458995",
+      "slug": "largest-sleep-apnea-genetics-study-links-over-140-dna-region",
+      "category": "health",
+      "headline": "Largest sleep apnea genetics study links over 140 DNA regions",
+      "summary": "An international study led by QIMR Berghofer researchers has found more than 140 regions of DNA newly linked to obstructive sleep apnea. The study is the largest genetic study of the sleep disorder ever, which is often undiagnosed.",
+      "keywords": [
+        "sleep apnea",
+        "genetics",
+        "dna",
+        "obstructive sleep apnea",
+        "qimr berghofer",
+        "sleep disorder"
+      ],
+      "stage": "early-research",
+      "keyNumber": {
+        "value": "More than 140",
+        "label": "regions of DNA newly linked to sleep apnea"
+      },
+      "location": {
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Medical Xpress",
+        "url": "https://medicalxpress.com/news/2026-12-large-apnea-genetics-uncovers-factors.html"
+      },
+      "publishedAt": "2026-12-10T21:40:03.000Z",
+      "image": {
+        "url": "https://scx1.b-cdn.net/csz/news/800a/2026/sleep-apnea.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Medical Xpress",
+        "creditUrl": "https://medicalxpress.com/news/2026-12-large-apnea-genetics-uncovers-factors.html",
+        "alt": "Photo from the Medical Xpress story",
+        "width": 800,
+        "height": 530
+      },
+      "score": 6
+    },
+    {
+      "id": "17026b1793d3",
+      "slug": "largest-ever-alien-search-of-2-trillion-stars-finds-no-signa",
+      "category": "science",
+      "headline": "Largest-ever alien search of 2 trillion stars finds no signals",
+      "summary": "Researchers searched more than 2 trillion stars across 18 galaxy clusters for signs of extraterrestrial intelligence. The survey found no signals from advanced alien civilizations, but it is the first time galaxy clusters have been searched.",
+      "more": "The astronomers used data from other observation programs on the MeerKAT radio telescope in South Africa. Such signals are predicted to be very narrow, only a few hertz wide, while natural radio signals have bandwidths above 500 hertz. The study was published Dec. 4 in The Astronomical Journal.",
+      "keywords": [
+        "alien life",
+        "extraterrestrial intelligence",
+        "seti",
+        "galaxy clusters",
+        "meerkat telescope",
+        "radio telescope",
+        "alien signals",
+        "astronomy",
+        "space and astronomy"
+      ],
+      "stage": "milestone",
+      "keyNumber": {
+        "value": "2 trillion",
+        "label": "stars searched across 18 galaxy clusters"
+      },
+      "location": {
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Live Science",
+        "url": "https://www.livescience.com/space/extraterrestrial-life/2-trillion-stars-and-no-one-home-largest-ever-search-for-alien-intelligence-turns-up-empty-but-leaves-astronomers-hopeful"
+      },
+      "publishedAt": "2026-12-11T17:25:54.000Z",
+      "image": {
+        "url": "https://cdn.mos.cms.futurecdn.net/wkgNuPjx9sgvaJGKL5tice-1920-80.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Live Science",
+        "creditUrl": "https://www.livescience.com/space/extraterrestrial-life/2-trillion-stars-and-no-one-home-largest-ever-search-for-alien-intelligence-turns-up-empty-but-leaves-astronomers-hopeful",
+        "alt": "Photo from the Live Science story",
+        "width": 1920,
+        "height": 1080
+      },
+      "score": 6
+    },
+    {
+      "id": "d89ecae9d565",
+      "slug": "oldest-complete-iron-armor-found-near-china-s-terracotta-arm",
+      "category": "learning",
+      "headline": "Oldest complete iron armor found near China's Terracotta Army",
+      "summary": "Archaeologists in China have found the oldest complete iron armor known in the country, near the first emperor's tomb. The armor, from the Terracotta Army's mausoleum, was found on the floor of tomb M1, where it likely fell when the ceiling collapsed.",
+      "more": "The armor has around 800 to 1,200 iron scales, most about the size of a large postage stamp. Researchers call the tomb the wealthiest and best-preserved Qin tomb yet excavated. It raises the question of whether the emperor's real soldiers went into battle with iron.",
+      "keywords": [
+        "terracotta army",
+        "iron armor",
+        "qin shi huang",
+        "ancient china",
+        "archaeology",
+        "first emperor tomb"
+      ],
+      "stage": "milestone",
+      "keyNumber": {
+        "value": "800 to 1,200",
+        "label": "iron scales on the armor"
+      },
+      "location": {
+        "label": "China",
+        "countryCode": "CN",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Live Science",
+        "url": "https://www.livescience.com/archaeology/ancient-china/chinas-oldest-complete-iron-armor-discovered-near-terracotta-army-and-it-was-in-a-lavish-burial-near-the-emperors-tomb"
+      },
+      "publishedAt": "2026-12-11T17:07:15.000Z",
+      "image": {
+        "url": "https://cdn.mos.cms.futurecdn.net/vfiZe5ENG97eRWTbL8mce-1920-80.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Live Science",
+        "creditUrl": "https://www.livescience.com/archaeology/ancient-china/chinas-oldest-complete-iron-armor-discovered-near-terracotta-army-and-it-was-in-a-lavish-burial-near-the-emperors-tomb",
+        "alt": "Photo from the Live Science story",
+        "width": 1920,
+        "height": 1080
+      },
+      "score": 6
+    },
+    {
+      "id": "df7fcfe01650",
+      "slug": "researchers-discover-new-genus-of-tree-dwelling-frogs",
+      "category": "animals",
+      "headline": "Researchers discover new genus of tree-dwelling frogs",
+      "summary": "Researchers at the University of Hawaiʻi at Mānoa have discovered a new genus of tree-dwelling frogs, a group of closely related species. The find shows a previously unrecognized branch of evolutionary history, and how biodiversity can be overlooked when animal groups look nearly identical.",
+      "keywords": [
+        "tree frogs",
+        "frog genus",
+        "evolution",
+        "biodiversity",
+        "university of hawaii",
+        "amphibians"
+      ],
+      "stage": "milestone",
+      "location": {
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Phys.org",
+        "url": "https://phys.org/news/2026-12-doppelgnger-frogs-reveal-evolutionary.html"
+      },
+      "publishedAt": "2026-12-13T00:30:01.000Z",
+      "image": {
+        "url": "https://scx1.b-cdn.net/csz/news/800a/2026/look-alike-doppelgnger.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Phys.org",
+        "creditUrl": "https://phys.org/news/2026-12-doppelgnger-frogs-reveal-evolutionary.html",
+        "alt": "Photo from the Phys.org story",
+        "width": 800,
+        "height": 530
+      },
+      "score": 5
+    },
+    {
+      "id": "af1a4a82169f",
+      "slug": "michigan-engineers-study-dolphin-like-fins-for-wave-powered",
+      "category": "energy",
+      "headline": "Michigan engineers study dolphin-like fins for wave-powered sea robots",
+      "summary": "Engineers at the University of Michigan found wave-powered sea robots would get much more from each wave if their fins were allowed to bend like a dolphin's tail. The robots can stay at sea for months without a drop of fuel, using sun and waves.",
+      "keywords": [
+        "wave power",
+        "sea robots",
+        "dolphin fins",
+        "wave energy",
+        "university of michigan",
+        "autonomous boats",
+        "marine robots"
+      ],
+      "stage": "early-research",
+      "location": {
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "New Atlas",
+        "url": "https://newatlas.com/marine/university-michigan-flexible-fin-wave-propulsion-usv/"
+      },
+      "publishedAt": "2026-12-13T00:03:00.000Z",
+      "image": {
+        "url": "https://assets.newatlas.com/dims4/default/6112a9b/2147483647/strip/true/crop/7368x4914+0+0/resize/1439x960!/format/webp/quality/85/?url=https%3A%2F%2Fnewatlas-brightspot.s3.ap-southeast-2.amazonaws.com%2F5c%2F57%2F7d8ddbba4eda8675c6a1b01f3c99%2Fflexible-fin-1.jpg",
+        "kind": "publisher",
+        "credit": "Photo: New Atlas",
+        "creditUrl": "https://newatlas.com/marine/university-michigan-flexible-fin-wave-propulsion-usv/",
+        "alt": "Photo from the New Atlas story",
+        "width": 1439,
+        "height": 960
+      },
+      "score": 5
+    }
+  ],
+  "affirmation": "New species hid in plain sight: a cat on a Bolivian road, a gecko on an Assam wall.",
+  "counts": {
+    "health": 4,
+    "science": 2,
+    "planet": 0,
+    "energy": 4,
+    "progress": 0,
+    "community": 0,
+    "wellbeing": 0,
+    "kindness": 0,
+    "animals": 3,
+    "learning": 1,
+    "women": 0,
+    "poverty": 0
+  }
+}

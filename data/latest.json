@@ -1,58 +1,21 @@
 {
-  "date": "2026-12-12",
-  "generatedAt": "2026-12-12T18:00:23.274Z",
+  "date": "2026-12-13",
+  "generatedAt": "2026-12-13T11:13:58.834Z",
   "stories": [
     {
-      "id": "e36f427991eb",
-      "slug": "electric-cars-outsell-gas-cars-in-china-over-12-months",
-      "category": "energy",
-      "headline": "Electric cars outsell gas cars in China over 12 months",
-      "summary": "For the first time, fully electric cars outsold gas cars, diesels, and conventional hybrids combined over a full 12 months in China. In November alone, more than half of new cars sold in the world's biggest auto market were fully electric.",
-      "keywords": [
-        "electric cars",
-        "china",
-        "ev sales",
-        "gas cars",
-        "car sales",
-        "auto market",
-        "hybrid cars"
-      ],
-      "stage": "milestone",
-      "location": {
-        "label": "China",
-        "countryCode": "CN",
-        "isGlobal": false
-      },
-      "source": {
-        "name": "Electrek",
-        "url": "https://electrek.co/2026/12/11/fully-electric-cars-just-outsold-ice-cars-in-china-over-12-months/"
-      },
-      "publishedAt": "2026-12-11T22:48:30.000Z",
-      "image": {
-        "url": "https://electrek.co/wp-content/uploads/sites/3/2026/11/BYD-Tang-EV-launch.jpeg?quality=82&strip=all&w=1400",
-        "kind": "publisher",
-        "credit": "Photo: Electrek",
-        "creditUrl": "https://electrek.co/2026/12/11/fully-electric-cars-just-outsold-ice-cars-in-china-over-12-months/",
-        "alt": "Photo from the Electrek story",
-        "width": 1400,
-        "height": 788
-      },
-      "score": 9
-    },
-    {
-      "id": "2fc80589fd40",
-      "slug": "nasa-s-roman-telescope-captures-wreckage-of-galactic-collisi",
+      "id": "78c9c63f3aa8",
+      "slug": "bepicolombo-deploys-two-spacecraft-into-orbit-around-mercury",
       "category": "science",
-      "headline": "NASA's Roman telescope captures wreckage of galactic collision",
-      "summary": "NASA's Roman Space Telescope imaged the remains of an ongoing galactic merger, showing streams of displaced stars, a torn-apart dwarf galaxy, and an active supermassive black hole. The image took just nine hours and lets astronomers reconstruct billions of years of cosmic history.",
+      "headline": "BepiColombo deploys two spacecraft into orbit around Mercury",
+      "summary": "BepiColombo has successfully deployed two independent spacecraft into orbit around Mercury after an eight-year journey. The mission will study the planet in unprecedented detail, including its magnetic field, hidden water ice, and the origins of rocky planets.",
       "keywords": [
-        "nasa",
-        "roman space telescope",
-        "galactic merger",
-        "galaxy collision",
-        "black hole",
-        "astronomy",
-        "space"
+        "bepicolombo",
+        "mercury",
+        "space mission",
+        "spacecraft",
+        "orbit",
+        "solar system",
+        "space and astronomy"
       ],
       "stage": "milestone",
       "location": {
@@ -61,14 +24,14 @@
       },
       "source": {
         "name": "ScienceDaily",
-        "url": "https://www.sciencedaily.com/releases/2026/12/261212012815.htm"
+        "url": "https://www.sciencedaily.com/releases/2026/12/261210215136.htm"
       },
-      "publishedAt": "2026-12-12T13:10:49.000Z",
+      "publishedAt": "2026-12-11T05:11:18.000Z",
       "image": {
-        "url": "https://www.sciencedaily.com/images/1920/roman-fornax-a.webp",
+        "url": "https://www.sciencedaily.com/images/1920/separation-of-mercury-magnetospheric-orbiter.webp",
         "kind": "publisher",
         "credit": "Photo: ScienceDaily",
-        "creditUrl": "https://www.sciencedaily.com/releases/2026/12/261212012815.htm",
+        "creditUrl": "https://www.sciencedaily.com/releases/2026/12/261210215136.htm",
         "alt": "Photo from the ScienceDaily story",
         "width": 1920,
         "height": 1080
@@ -76,942 +39,381 @@
       "score": 8
     },
     {
-      "id": "a11e72a5a7c1",
-      "slug": "weight-loss-drug-mounjaro-linked-to-lower-infection-death-ri",
+      "id": "51cf7bf44bf0",
+      "slug": "food-makers-must-add-folic-acid-to-non-wholemeal-flour",
       "category": "health",
-      "headline": "Weight-loss drug Mounjaro linked to lower infection death risk",
-      "summary": "A large study linked tirzepatide, sold as Mounjaro, to lower risks of heart complications and serious infections. Patients on it had a 36% lower risk of infection-related hospital stays and a 60% lower risk of dying from infections than those on a diabetes treatment.",
-      "whyItMatters": "Points to benefits beyond weight loss, from a large patient study",
+      "headline": "Food makers must add folic acid to non-wholemeal flour",
+      "summary": "Food producers must now add folic acid to non-wholemeal flour after experts recommended the move. A father whose son has spina bifida has backed the change.",
       "keywords": [
-        "mounjaro",
-        "tirzepatide",
-        "weight loss drug",
-        "infection risk",
-        "diabetes drug",
-        "heart health",
-        "health"
-      ],
-      "stage": "happening-now",
-      "keyNumber": {
-        "value": "60%",
-        "label": "lower risk of dying from infections"
-      },
-      "location": {
-        "label": null,
-        "isGlobal": false
-      },
-      "source": {
-        "name": "ScienceDaily",
-        "url": "https://www.sciencedaily.com/releases/2026/12/261210215149.htm"
-      },
-      "publishedAt": "2026-12-12T13:52:12.000Z",
-      "image": {
-        "url": "https://www.sciencedaily.com/images/1920/mounjaro-weight-loss-pen-stomach-injection.webp",
-        "kind": "publisher",
-        "credit": "Photo: ScienceDaily",
-        "creditUrl": "https://www.sciencedaily.com/releases/2026/12/261210215149.htm",
-        "alt": "Photo from the ScienceDaily story",
-        "width": 1920,
-        "height": 1080
-      },
-      "score": 8
-    },
-    {
-      "id": "7323f8f46344",
-      "slug": "nasa-s-roman-telescope-snaps-billion-pixel-image-of-2-millio",
-      "category": "science",
-      "headline": "NASA's Roman telescope snaps billion-pixel image of 2 million stars",
-      "summary": "Roman captured a billion-pixel panorama of the Carina Nebula Complex, showing more than 2 million stars in fine detail. The image took nine hours, and the telescope could help scientists better understand how stars live and die.",
-      "keywords": [
-        "nasa",
-        "roman space telescope",
-        "carina nebula",
-        "stars",
-        "telescope image",
-        "astronomy",
-        "space"
-      ],
-      "stage": "milestone",
-      "keyNumber": {
-        "value": "2 million",
-        "label": "stars visible in one panorama"
-      },
-      "location": {
-        "label": null,
-        "isGlobal": false
-      },
-      "source": {
-        "name": "ScienceDaily",
-        "url": "https://www.sciencedaily.com/releases/2026/12/261212012807.htm"
-      },
-      "publishedAt": "2026-12-12T12:54:50.000Z",
-      "image": {
-        "url": "https://www.sciencedaily.com/images/1920/roman-carina-nebula-complex.webp",
-        "kind": "publisher",
-        "credit": "Photo: ScienceDaily",
-        "creditUrl": "https://www.sciencedaily.com/releases/2026/12/261212012807.htm",
-        "alt": "Photo from the ScienceDaily story",
-        "width": 1920,
-        "height": 1080
-      },
-      "score": 8
-    },
-    {
-      "id": "36aebedf0ae8",
-      "slug": "windrose-electric-semi-logs-332-749-km-in-272-days",
-      "category": "energy",
-      "headline": "Windrose electric semi logs 332,749 km in 272 days",
-      "summary": "The Windrose E700 electric semi drove 332,749 kilometers in 272 days of operation over the past twelve months. That works out to 206,760 miles, or more than eight trips around the Earth, and the truck is still running.",
-      "more": "Each trip in that count covered 1,223 km (760 miles).",
-      "keywords": [
-        "windrose",
-        "electric semi",
-        "electric truck",
-        "e700",
-        "long distance trucking",
-        "electric trucks"
-      ],
-      "stage": "milestone",
-      "keyNumber": {
-        "value": "206,760 miles",
-        "label": "driven in twelve months, and still rolling"
-      },
-      "location": {
-        "label": null,
-        "isGlobal": false
-      },
-      "source": {
-        "name": "Electrek",
-        "url": "https://electrek.co/2026/12/12/this-windrose-electric-semi-drove-206760-miles-and-thats-just-this-year/"
-      },
-      "publishedAt": "2026-12-12T13:47:24.000Z",
-      "image": {
-        "url": "https://electrek.co/wp-content/uploads/sites/3/2026/12/windrose_e700.jpg?quality=82&strip=all&w=1408",
-        "kind": "publisher",
-        "credit": "Photo: Electrek",
-        "creditUrl": "https://electrek.co/2026/12/12/this-windrose-electric-semi-drove-206760-miles-and-thats-just-this-year/",
-        "alt": "Photo from the Electrek story",
-        "width": 1408,
-        "height": 704
-      },
-      "score": 8
-    },
-    {
-      "id": "615ebd96dfc0",
-      "slug": "physicists-find-strongest-evidence-yet-for-rare-higgs-boson",
-      "category": "science",
-      "headline": "Physicists find strongest evidence yet for rare Higgs boson decay",
-      "summary": "Physicists have found their strongest evidence yet for a Higgs boson decay that happens about one time in 5,000. The findings support the Standard Model of particle physics and bring scientists closer to confirming a long-sought prediction.",
-      "whyItMatters": "Connects to how fundamental particles get their mass",
-      "keywords": [
-        "higgs boson",
-        "particle physics",
-        "standard model",
-        "rare decay",
-        "physics",
-        "particle mass"
-      ],
-      "stage": "early-research",
-      "location": {
-        "label": null,
-        "isGlobal": false
-      },
-      "source": {
-        "name": "ScienceDaily",
-        "url": "https://www.sciencedaily.com/releases/2026/12/261210215141.htm"
-      },
-      "publishedAt": "2026-12-12T13:45:03.000Z",
-      "image": {
-        "url": "https://www.sciencedaily.com/images/1920/neutrino-quantum-particle.webp",
-        "kind": "publisher",
-        "credit": "Photo: ScienceDaily",
-        "creditUrl": "https://www.sciencedaily.com/releases/2026/12/261210215141.htm",
-        "alt": "Photo from the ScienceDaily story",
-        "width": 1920,
-        "height": 1080
-      },
-      "score": 7
-    },
-    {
-      "id": "a7df302af287",
-      "slug": "about-600-young-lake-sturgeon-enter-michigan-s-hubbard-lake",
-      "category": "animals",
-      "headline": "About 600 young lake sturgeon enter Michigan's Hubbard Lake",
-      "summary": "On a September morning, about 600 young lake sturgeon were set to enter Hubbard Lake in northern Michigan. The fish were entering a world no sturgeon had occupied before.",
-      "keywords": [
-        "lake sturgeon",
-        "michigan",
-        "hubbard lake",
-        "sturgeon",
-        "fish recovery",
-        "northern michigan",
-        "fish"
-      ],
-      "stage": "happening-now",
-      "keyNumber": {
-        "value": "600",
-        "label": "young lake sturgeon entering a new habitat"
-      },
-      "location": {
-        "label": "Michigan, United States",
-        "countryCode": "US",
-        "isGlobal": false
-      },
-      "source": {
-        "name": "Phys.org",
-        "url": "https://phys.org/news/2026-12-remarkable-comeback-michigan-ancient-lake.html"
-      },
-      "publishedAt": "2026-12-12T13:00:25.000Z",
-      "image": {
-        "url": "https://scx1.b-cdn.net/csz/news/800a/2026/young-lake-sturgeon-in.jpg",
-        "kind": "publisher",
-        "credit": "Photo: Phys.org",
-        "creditUrl": "https://phys.org/news/2026-12-remarkable-comeback-michigan-ancient-lake.html",
-        "alt": "Photo from the Phys.org story",
-        "width": 800,
-        "height": 530
-      },
-      "score": 7
-    },
-    {
-      "id": "b83688ee820c",
-      "slug": "europa-clipper-takes-calibration-images-of-earth-on-flyby",
-      "category": "science",
-      "headline": "Europa Clipper takes calibration images of Earth on flyby",
-      "summary": "NASA's Europa Clipper spacecraft used its recent flyby of Earth to test and calibrate its instruments. Earth's well-understood properties make the planet an ideal target for checking spacecraft instruments.",
-      "whyItMatters": "Many spacecraft have used Earth for this same purpose.",
-      "keywords": [
-        "europa clipper",
-        "nasa",
-        "earth flyby",
-        "spacecraft instruments",
-        "calibration images",
-        "space"
-      ],
-      "stage": "happening-now",
-      "location": {
-        "label": null,
-        "isGlobal": false
-      },
-      "source": {
-        "name": "Phys.org",
-        "url": "https://phys.org/news/2026-12-earth-goodbye-europa-clipper-shots.html"
-      },
-      "publishedAt": "2026-12-11T21:40:02.000Z",
-      "image": {
-        "url": "https://scx1.b-cdn.net/csz/news/800a/2026/europa-clipper-infrare.jpg",
-        "kind": "publisher",
-        "credit": "Photo: Phys.org",
-        "creditUrl": "https://phys.org/news/2026-12-earth-goodbye-europa-clipper-shots.html",
-        "alt": "Photo from the Phys.org story",
-        "width": 800,
-        "height": 450
-      },
-      "score": 6
-    },
-    {
-      "id": "91273c03d513",
-      "slug": "heavy-metal-nonprofit-s-new-single-will-fund-california-fore",
-      "category": "planet",
-      "headline": "Heavy metal nonprofit's new single will fund California forest protection",
-      "summary": "The nonprofit Savage Lands released the single Blind Architects on December 2, with funds supporting Pacific Forest Trust's effort to permanently protect Adanac Ranch. The nearly 13,500-acre property in Mendocino County, California, includes forests, rivers, and meadows.",
-      "more": "Pacific Forest Trust has set up a working forest conservation easement with the owners of Adanac Ranch. The nonprofit was co-founded by Megadeth drummer Dirk Verbeuren and activist guitarist Sylvain Demercastel, and it gives 100% of its royalties to reforestation and wildlife projects. Earlier projects backed by the group were in Costa Rica, France and Burundi, and this single marks its first partnership in the US. The song was written with Sébastien Gobert, Etienne Treton and audio engineer Adair Daufembach, and it features Fernanda Lira of Crypta.",
-      "whyItMatters": "The project donates 100% of its royalties to reforestation and wildlife conservation",
-      "keywords": [
-        "heavy metal",
-        "savage lands",
-        "adanac ranch",
-        "mendocino county",
-        "pacific forest trust",
-        "music charity",
-        "megadeth drummer",
-        "forest conservation"
-      ],
-      "stage": "milestone",
-      "keyNumber": {
-        "value": "13,500 acres",
-        "label": "of forests, rivers, and meadows at Adanac Ranch"
-      },
-      "location": {
-        "label": "Mendocino County, California",
-        "countryCode": "US",
-        "isGlobal": false
-      },
-      "source": {
-        "name": "Nice News",
-        "url": "https://nicenews.com/environment/savage-lands-pacific-forest-trust-heavy-metal-music-nature/"
-      },
-      "publishedAt": "2026-12-11T23:30:00.000Z",
-      "image": {
-        "url": "https://media.nicenews.com/s3:inbox-media-offload.nicenews.com/wp-content/uploads/2026/12/Adanac-Ranch-8-%E2%80%94-courtesy-of-Pacific-Forest-Trust.jpg",
-        "kind": "publisher",
-        "credit": "Photo: Nice News",
-        "creditUrl": "https://nicenews.com/environment/savage-lands-pacific-forest-trust-heavy-metal-music-nature/",
-        "alt": "Photo from the Nice News story",
-        "width": 1192,
-        "height": 796
-      },
-      "score": 7
-    },
-    {
-      "id": "5b1f67bb519e",
-      "slug": "swiss-lake-mud-helps-reveal-how-ancient-microbes-breathed",
-      "category": "science",
-      "headline": "Swiss lake mud helps reveal how ancient microbes breathed",
-      "summary": "Swiss lake mud is helping researchers read signs of microbial life from 2.7 billion years ago. Some microbes in oxygen-poor water use dissolved sulfate to breathe, leaving pyrite grains that can survive in rock for billions of years.",
-      "more": "Microbes that use sulfate to respire release reduced sulfur, which reacts with iron to form tiny pyrite grains.",
-      "keywords": [
-        "lake mud",
-        "ancient microbes",
-        "microbial life",
-        "pyrite",
-        "sulfate",
-        "switzerland",
-        "early earth oxygen"
-      ],
-      "stage": "early-research",
-      "keyNumber": {
-        "value": "2.7 billion",
-        "label": "years ago, when oceans held little oxygen"
-      },
-      "location": {
-        "label": "Switzerland",
-        "countryCode": "CH",
-        "isGlobal": false
-      },
-      "source": {
-        "name": "Phys.org",
-        "url": "https://phys.org/news/2026-12-swiss-lake-mud-uncover-microbial.html"
-      },
-      "publishedAt": "2026-12-11T21:20:06.000Z",
-      "image": {
-        "url": "https://scx1.b-cdn.net/csz/news/800a/2026/tracing-ancient-microb.jpg",
-        "kind": "publisher",
-        "credit": "Photo: Phys.org",
-        "creditUrl": "https://phys.org/news/2026-12-swiss-lake-mud-uncover-microbial.html",
-        "alt": "Photo from the Phys.org story",
-        "width": 800,
-        "height": 530
-      },
-      "score": 6
-    },
-    {
-      "id": "4a735f871b80",
-      "slug": "fewer-illinois-kids-end-up-in-ers-for-mental-health-crises",
-      "category": "wellbeing",
-      "headline": "Fewer Illinois kids end up in ERs for mental health crises",
-      "summary": "Acute mental health hospital visits among Illinois youth fell 13% between 2016 and 2024, according to a new Northwestern University study. The study was published in the Western Journal of Emergency Medicine.",
-      "keywords": [
-        "illinois kids",
-        "youth mental health",
-        "emergency room visits",
-        "mental health crises",
-        "northwestern university",
-        "teen mental health",
-        "emergency medicine"
-      ],
-      "stage": "happening-now",
-      "keyNumber": {
-        "value": "13%",
-        "label": "fewer youth mental health hospital visits between 2016 and 2024"
-      },
-      "location": {
-        "label": "Illinois, United States",
-        "countryCode": "US",
-        "isGlobal": false
-      },
-      "source": {
-        "name": "Medical Xpress",
-        "url": "https://medicalxpress.com/news/2026-12-qa-illinois-kids-er-mental.html"
-      },
-      "publishedAt": "2026-12-11T23:00:04.000Z",
-      "image": {
-        "url": "https://scx1.b-cdn.net/csz/news/800a/2026/city-kids.jpg",
-        "kind": "publisher",
-        "credit": "Photo: Medical Xpress",
-        "creditUrl": "https://medicalxpress.com/news/2026-12-qa-illinois-kids-er-mental.html",
-        "alt": "Photo from the Medical Xpress story",
-        "width": 800,
-        "height": 530
-      },
-      "score": 6
-    },
-    {
-      "id": "29cf64ab36d0",
-      "slug": "esa-s-hera-images-show-two-asteroids-lined-up-as-one",
-      "category": "science",
-      "headline": "ESA's Hera images show two asteroids lined up as one",
-      "summary": "The European Space Agency's Hera mission captured images in which the small Dimorphos looks like a mound on the surface of the larger Didymos asteroid. The pair are actually about a kilometer (0.6 miles) apart in space.",
-      "whyItMatters": "Dimorphos spans 151 meters, while its partner Didymos spans 730 meters.",
-      "keywords": [
-        "hera mission",
-        "dimorphos",
-        "didymos",
-        "asteroid images",
-        "european space agency",
-        "asteroids",
-        "space"
-      ],
-      "stage": "happening-now",
-      "keyNumber": {
-        "value": "1 kilometer",
-        "label": "between the two asteroids, though they look joined"
-      },
-      "location": {
-        "label": null,
-        "isGlobal": false
-      },
-      "source": {
-        "name": "Phys.org",
-        "url": "https://phys.org/news/2026-12-hera-asteroids-glimpsed-alignment.html"
-      },
-      "publishedAt": "2026-12-11T21:20:04.000Z",
-      "image": {
-        "url": "https://scx1.b-cdn.net/csz/news/800a/2026/asteroids-in-alignment.jpg",
-        "kind": "publisher",
-        "credit": "Photo: Phys.org",
-        "creditUrl": "https://phys.org/news/2026-12-hera-asteroids-glimpsed-alignment.html",
-        "alt": "Photo from the Phys.org story",
-        "width": 800,
-        "height": 530
-      },
-      "score": 6
-    },
-    {
-      "id": "aefebb634bc2",
-      "slug": "divers-find-submerged-parts-of-a-bronze-age-town-in-israel",
-      "category": "learning",
-      "headline": "Divers find submerged parts of a Bronze Age town in Israel",
-      "summary": "Divers and archaeologists are studying an ancient Bronze Age settlement that has been hidden beneath the Mediterranean off Israel for thousands of years. Shifting seabed sand has helped give a clearer picture of what was once a thriving maritime trading town.",
-      "keywords": [
-        "bronze age",
-        "israel",
-        "submerged settlement",
-        "underwater archaeology",
-        "mediterranean",
-        "ancient town",
-        "seabed sand"
-      ],
-      "stage": "early-research",
-      "location": {
-        "label": "Israel",
-        "countryCode": "IL",
-        "isGlobal": false
-      },
-      "source": {
-        "name": "Phys.org",
-        "url": "https://phys.org/news/2026-12-divers-uncover-submerged-bronze-age.html"
-      },
-      "publishedAt": "2026-12-11T22:40:04.000Z",
-      "image": {
-        "url": "https://scx1.b-cdn.net/csz/news/800a/2026/divers-uncover-submerg.jpg",
-        "kind": "publisher",
-        "credit": "Photo: Phys.org",
-        "creditUrl": "https://phys.org/news/2026-12-divers-uncover-submerged-bronze-age.html",
-        "alt": "Photo from the Phys.org story",
-        "width": 800,
-        "height": 530
-      },
-      "score": 6
-    },
-    {
-      "id": "b11fa12f0392",
-      "slug": "twin-cyclones-spin-in-opposite-directions-near-the-equator",
-      "category": "science",
-      "headline": "Twin cyclones spin in opposite directions near the Equator",
-      "summary": "Two tropical storms, Bertrand and Kaani, swirled in opposite directions close to Earth's midline in the Indian Ocean. Scientists have never seen a cyclone cross the Equator, which makes this a rare sight.",
-      "keywords": [
-        "cyclones",
-        "twin cyclones",
-        "indian ocean",
-        "equator",
-        "tropical storms",
-        "bertrand",
-        "kaani"
-      ],
-      "stage": "milestone",
-      "location": {
-        "label": "Indian Ocean",
-        "isGlobal": false
-      },
-      "source": {
-        "name": "Smithsonian Magazine",
-        "url": "https://www.smithsonianmag.com/smart-news/these-strange-twin-cyclones-were-spinning-in-opposite-directions-next-to-each-other-on-either-side-of-the-equator-180990027/"
-      },
-      "publishedAt": "2026-12-11T21:00:37.000Z",
-      "image": {
-        "url": "https://th-thumbnailer.cdn-si-edu.com/_f9JJ0paJO4XYY1PYw3abCzkakI=/fit-in/1600x0/filters:focal(1080x802:1081x803)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/9e/ad/9ead86d2-38a8-4c89-bf7b-9a7d886a6bbc/twincyclones_vir_20261210.jpg",
-        "kind": "publisher",
-        "credit": "Photo: Smithsonian Magazine",
-        "creditUrl": "https://www.smithsonianmag.com/smart-news/these-strange-twin-cyclones-were-spinning-in-opposite-directions-next-to-each-other-on-either-side-of-the-equator-180990027/",
-        "alt": "Photo from the Smithsonian Magazine story",
-        "width": 1600,
-        "height": 1185
-      },
-      "score": 6
-    },
-    {
-      "id": "3f0170016a01",
-      "slug": "physicists-send-a-message-through-a-brick-wall-using-gravity",
-      "category": "science",
-      "headline": "Physicists send a message through a brick wall using gravity",
-      "summary": "Physicists at the University of Queensland used gravity to send a one-word message through a brick wall. A gravity sensor on the other side decoded the word \"gravity\" after an old elevator's counterweight moved up and down.",
-      "more": "The 4,000-pound (1,800 kilogram) counterweight was moved up and down to spell out the word, while the sensor sat behind the wall. Wireless technologies such as cellphones and Wi-Fi rely on electromagnetic signals, which some barriers weaken or block completely. Ordinary material in a gravitational signal's path cannot screen it out, making gravity an unblockable means of communication. Matthew Davis, a theoretical physicist at UQ, began the idea as a side project from his work on ultracold quantum gases.",
-      "whyItMatters": "Gravity cannot be blocked by ordinary materials, unlike radio waves and light.",
-      "keywords": [
-        "gravity communication",
-        "brick wall",
-        "university of queensland",
-        "gravity sensor",
-        "physics",
-        "quantum gases",
-        "elevator counterweight"
-      ],
-      "stage": "milestone",
-      "keyNumber": {
-        "value": "4,000 pounds",
-        "label": "elevator counterweight moved to spell one word"
-      },
-      "location": {
-        "label": null,
-        "isGlobal": false
-      },
-      "source": {
-        "name": "Live Science",
-        "url": "https://www.livescience.com/physics-mathematics/physicists-just-sent-a-message-through-a-brick-wall-using-only-gravity-and-a-1950s-elevator"
-      },
-      "publishedAt": "2026-12-12T15:00:00.000Z",
-      "image": {
-        "url": "https://cdn.mos.cms.futurecdn.net/QF4243W3T7aAkgG8DXGM4G-1920-80.jpg",
-        "kind": "publisher",
-        "credit": "Photo: Live Science",
-        "creditUrl": "https://www.livescience.com/physics-mathematics/physicists-just-sent-a-message-through-a-brick-wall-using-only-gravity-and-a-1950s-elevator",
-        "alt": "Photo from the Live Science story",
-        "width": 1920,
-        "height": 1080
-      },
-      "score": 7
-    },
-    {
-      "id": "506955fc25c3",
-      "slug": "freezing-breast-tumors-succeeds-in-phase-iii-trial",
-      "category": "health",
-      "headline": "Freezing breast tumors succeeds in phase III trial",
-      "summary": "A less invasive outpatient procedure freezes breast cancer tumors, depriving cells of oxygen and destroying them. A new phase III trial of the procedure reports a 100% success rate.",
-      "more": "Surgery has long been the standard treatment for early-stage breast cancer, but it can carry risks and require anesthesia and recovery.",
-      "whyItMatters": "A less invasive outpatient alternative to surgery for early-stage breast cancer.",
-      "keywords": [
-        "breast cancer",
-        "freezing tumors",
-        "breast cancer surgery",
-        "cancer treatment",
-        "outpatient procedure",
-        "phase iii trial"
-      ],
-      "stage": "clinical-trial",
-      "keyNumber": {
-        "value": "100%",
-        "label": "success in the phase III trial"
-      },
-      "location": {
-        "label": null,
-        "isGlobal": false
-      },
-      "source": {
-        "name": "Good News Network",
-        "url": "https://www.goodnewsnetwork.org/instead-of-breast-cancer-surgery-tumors-can-be-frozen-phase-iii-trial-is-100-successful/"
-      },
-      "publishedAt": "2026-12-12T13:00:14.000Z",
-      "image": {
-        "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Breast-exam-mammogram-National-Cancer-Institute-0izFVmwJ5pw-unsplash.jpeg",
-        "kind": "publisher",
-        "credit": "Photo: Good News Network",
-        "creditUrl": "https://www.goodnewsnetwork.org/instead-of-breast-cancer-surgery-tumors-can-be-frozen-phase-iii-trial-is-100-successful/",
-        "alt": "Photo from the Good News Network story",
-        "width": 1400,
-        "height": 750
-      },
-      "score": 7
-    },
-    {
-      "id": "c55c70071f06",
-      "slug": "a-7-000-year-old-stone-wall-lies-under-the-atlantic-off-brit",
-      "category": "learning",
-      "headline": "A 7,000-year-old stone wall lies under the Atlantic off Brittany",
-      "summary": "An underwater find off Brittany, France, reveals a massive stone wall about 7,000 years old. It shows how ancient people faced a rising sea.",
-      "whyItMatters": "Reported to rewrite how experts understand European prehistory.",
-      "keywords": [
-        "brittany",
-        "france",
-        "stone wall",
-        "atlantic ocean",
-        "rising sea",
-        "prehistoric",
-        "underwater archaeology"
-      ],
-      "stage": "early-research",
-      "keyNumber": {
-        "value": "7,000 years",
-        "label": "old stone wall found beneath the Atlantic"
-      },
-      "location": {
-        "label": "Brittany, France",
-        "countryCode": "FR",
-        "isGlobal": false
-      },
-      "source": {
-        "name": "ZME Science",
-        "url": "https://www.zmescience.com/science/archaeology/submerged-wall-archaeology-rep/"
-      },
-      "publishedAt": "2026-12-11T10:11:25.000Z",
-      "image": {
-        "url": "https://cdn.zmescience.com/wp-content/uploads/2025/12/undersea-wall-off-the-french-coast-1.webp",
-        "kind": "publisher",
-        "credit": "Photo: ZME Science",
-        "creditUrl": "https://www.zmescience.com/science/archaeology/submerged-wall-archaeology-rep/",
-        "alt": "Photo from the ZME Science story",
-        "width": 1200,
-        "height": 800
-      },
-      "score": 7
-    },
-    {
-      "id": "386f11b8ca9a",
-      "slug": "chemo-free-treatment-beats-standard-chemo-for-mantle-cell-ly",
-      "category": "health",
-      "headline": "Chemo-free treatment beats standard chemo for mantle cell lymphoma",
-      "summary": "Mantle cell lymphoma patients on a chemotherapy-free zanubrutinib and rituximab combination stayed alive without progression more often than those on standard chemotherapy. The phase 3 trial met its main goal, and the results were published in the New England Journal of Medicine.",
-      "more": "Patients were compared against those given standard bendamustine-based chemotherapy.",
-      "whyItMatters": "Tested as a first-line option against standard chemotherapy.",
-      "keywords": [
-        "mantle cell lymphoma",
-        "zanubrutinib",
-        "rituximab",
-        "lymphoma treatment",
-        "chemo free",
-        "blood cancer",
-        "bendamustine"
-      ],
-      "stage": "clinical-trial",
-      "location": {
-        "label": null,
-        "isGlobal": false
-      },
-      "source": {
-        "name": "Medical Xpress",
-        "url": "https://medicalxpress.com/news/2026-12-chemotherapy-free-regimen-outperforms-standard.html"
-      },
-      "publishedAt": "2026-12-12T13:00:27.000Z",
-      "image": {
-        "url": "https://scx1.b-cdn.net/csz/news/800a/2026/medical-trial.jpg",
-        "kind": "publisher",
-        "credit": "Photo: Medical Xpress",
-        "creditUrl": "https://medicalxpress.com/news/2026-12-chemotherapy-free-regimen-outperforms-standard.html",
-        "alt": "Photo from the Medical Xpress story",
-        "width": 800,
-        "height": 530
-      },
-      "score": 6
-    },
-    {
-      "id": "9b1efb492b05",
-      "slug": "china-s-c919-jet-passes-10-million-passenger-trips",
-      "category": "progress",
-      "headline": "China's C919 jet passes 10 million passenger trips",
-      "summary": "China's domestically built C919 narrow-body jet has safely surpassed 10 million cumulative passenger trips, flying across more than 70 routes linking 27 cities. On the opening day of Airshow China, COMAC announced agreements for 210 C919 aircraft.",
-      "whyItMatters": "Beijing is working to build a domestic rival to Airbus and Boeing.",
-      "keywords": [
-        "c919 jet",
-        "china passenger jet",
-        "comac",
-        "airshow china",
-        "narrow body jet",
-        "china aviation",
-        "domestic airliner"
-      ],
-      "stage": "milestone",
-      "keyNumber": {
-        "value": "10 million",
-        "label": "cumulative passenger trips, just over three years after launch"
-      },
-      "location": {
-        "label": "China",
-        "countryCode": "CN",
-        "isGlobal": false
-      },
-      "source": {
-        "name": "Interesting Engineering",
-        "url": "https://interestingengineering.com/transportation/c919-hits-10-million-passenger-milestone"
-      },
-      "publishedAt": "2026-12-12T17:34:59.000Z",
-      "image": {
-        "url": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/China-Homegrown-Aircraft-1.jpg",
-        "kind": "publisher",
-        "credit": "Photo: Interesting Engineering",
-        "creditUrl": "https://interestingengineering.com/transportation/c919-hits-10-million-passenger-milestone",
-        "alt": "Photo from the Interesting Engineering story",
-        "width": 1920,
-        "height": 1080
-      },
-      "score": 6
-    },
-    {
-      "id": "e4ee2b022bbc",
-      "slug": "drug-pair-keeps-lymphoma-under-control-longer-than-standard",
-      "category": "health",
-      "headline": "Drug pair keeps lymphoma under control longer than standard chemo",
-      "summary": "Loncastuximab tesirine-lpyl plus rituximab outperformed standard chemoimmunotherapy for diffuse large B-cell lymphoma that did not respond to first treatment or relapsed after it. The phase 3 LOTIS-5 trial results will be presented at the 68th ASH Annual Meeting.",
-      "keywords": [
-        "lymphoma",
-        "loncastuximab tesirine",
-        "rituximab",
-        "lotis 5 trial",
-        "dlbcl",
-        "blood cancer",
-        "hematology meeting"
-      ],
-      "stage": "clinical-trial",
-      "location": {
-        "label": null,
-        "isGlobal": false
-      },
-      "source": {
-        "name": "Medical Xpress",
-        "url": "https://medicalxpress.com/news/2026-12-drug-combination-longer-disease-patients.html"
-      },
-      "publishedAt": "2026-12-12T13:00:07.000Z",
-      "image": {
-        "url": "https://scx1.b-cdn.net/csz/news/800a/2024/medical-trial.jpg",
-        "kind": "publisher",
-        "credit": "Photo: Medical Xpress",
-        "creditUrl": "https://medicalxpress.com/news/2026-12-drug-combination-longer-disease-patients.html",
-        "alt": "Photo from the Medical Xpress story",
-        "width": 800,
-        "height": 530
-      },
-      "score": 6
-    },
-    {
-      "id": "979d7781b73f",
-      "slug": "greek-parliament-approves-rules-for-sharing-renewable-electr",
-      "category": "energy",
-      "headline": "Greek parliament approves rules for sharing renewable electricity locally",
-      "summary": "Greece's parliament passed a law allowing households, councils, and businesses to generate and share renewable electricity. The law caps shared capacity per scheme at 6 MW and urges councils to dedicate at least 10% of shared energy to low-income households.",
-      "more": "Participants can sign a private agreement and run the shared energy themselves, or hire a private company to manage it. Disputes go to the energy regulator, which has two months to resolve them, so members do not need to go to court. Surplus electricity can be exported to the grid and is deducted from members' energy consumption. The Ministry of Environment and Energy must still set how much capacity individual households and businesses can install.",
-      "whyItMatters": "Members can also export surplus electricity to the grid",
-      "keywords": [
-        "greece",
-        "renewable electricity",
-        "electricity sharing",
-        "greek parliament",
-        "local councils",
-        "energy poverty",
-        "eu directive"
+        "folic acid",
+        "bread flour",
+        "spina bifida",
+        "food fortification",
+        "birth defects",
+        "wholemeal flour"
       ],
       "stage": "approved",
-      "keyNumber": {
-        "value": "6 MW",
-        "label": "of renewable capacity shared per scheme"
-      },
       "location": {
-        "label": "Greece",
-        "countryCode": "GR",
-        "isGlobal": false
-      },
-      "source": {
-        "name": "pv magazine",
-        "url": "https://www.pv-magazine.com/2026/12/12/greece-passes-law-letting-households-businesses-share-renewable-power/"
-      },
-      "publishedAt": "2026-12-12T09:00:00.000Z",
-      "image": {
-        "url": "https://www.pv-magazine.com/wp-content/uploads/2026/07/sander-crombach-OQr38nR9DDs-unsplash.jpg",
-        "kind": "publisher",
-        "credit": "Photo: pv magazine",
-        "creditUrl": "https://www.pv-magazine.com/2026/12/12/greece-passes-law-letting-households-businesses-share-renewable-power/",
-        "alt": "Photo from the pv magazine story",
-        "width": 1920,
-        "height": 1080
-      },
-      "score": 6
-    },
-    {
-      "id": "7e414b371742",
-      "slug": "surgery-patients-can-now-sip-water-right-up-until-their-oper",
-      "category": "health",
-      "headline": "Surgery patients can now sip water right up until their operation",
-      "summary": "The NHS has scrapped its old rule of stopping all fluids two hours before surgery, under new guidelines. Most patients can now sip water right up to going under the knife.",
-      "keywords": [
-        "surgery fasting",
-        "nhs",
-        "surgery guidelines",
-        "pre operation water",
-        "anaesthesia fasting",
-        "hospital patients"
-      ],
-      "stage": "happening-now",
-      "location": {
-        "label": "United Kingdom",
-        "countryCode": "GB",
+        "label": null,
         "isGlobal": false
       },
       "source": {
         "name": "BBC News",
-        "url": "https://www.bbc.co.uk/news/articles/c8zx9qzlpwk9o"
+        "url": "https://www.bbc.co.uk/news/articles/cqkg5xx2w82zo"
       },
-      "publishedAt": "2026-12-12T00:11:39.000Z",
+      "publishedAt": "2026-12-13T06:27:44.000Z",
       "image": {
-        "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/11eb/live/570f6140-f55f-11f1-a67a-55122d942ca0.jpg",
+        "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/9456/live/f03dbeb0-f6c3-11f1-a0d7-0f0244e4c0d4.jpg",
         "kind": "publisher",
         "credit": "Photo: BBC News",
-        "creditUrl": "https://www.bbc.co.uk/news/articles/c8zx9qzlpwk9o",
+        "creditUrl": "https://www.bbc.co.uk/news/articles/cqkg5xx2w82zo",
         "alt": "Photo from the BBC News story",
         "width": 1200,
         "height": 675
       },
-      "score": 6
+      "score": 7
     },
     {
-      "id": "24603daddc2b",
-      "slug": "neanderthals-used-red-ocher-to-process-animal-hides-in-germa",
-      "category": "learning",
-      "headline": "Neanderthals used red ocher to process animal hides in Germany",
-      "summary": "Researchers found red ocher residue on three horse rib tools uncovered at the Salzgitter-Lebenstedt site in the 1950s. The findings link the mineral to hide processing some 51,000 years ago.",
-      "more": "Among flint artifacts, the tools were identified alongside butchered bones of more than 80 reindeer and eight horses. Microscopy showed rounded working edges, polished surfaces and striations, and electron microscopy detected reddish mineral residues on one tool. Horse ribs were likely picked because they are longer and stronger than reindeer ribs. Pelts were indispensable for hunter-gatherers on these cold northern plains, Gaudzinski-Windheuser said.",
-      "whyItMatters": "Researchers say pelts were indispensable for hunter-gatherers on cold northern plains.",
+      "id": "218e08b9df44",
+      "slug": "new-york-s-largest-offshore-wind-project-generates-its-first",
+      "category": "energy",
+      "headline": "New York's largest offshore wind project generates its first electricity",
+      "summary": "Sunrise Wind, New York's largest offshore wind project, has generated its first electricity, according to developer Orsted. Construction is still ongoing and is due to finish in late 2027, when the project will have 924 megawatts of capacity.",
       "keywords": [
-        "neanderthals",
-        "red ocher",
-        "animal hides",
-        "germany",
-        "salzgitter",
-        "archaeology",
-        "prehistoric tools"
+        "offshore wind",
+        "sunrise wind",
+        "new york",
+        "orsted",
+        "wind farm",
+        "clean energy",
+        "wind power"
       ],
-      "stage": "early-research",
+      "stage": "milestone",
       "keyNumber": {
-        "value": "51,000",
-        "label": "years ago when Neanderthals worked animal hides"
+        "value": "924 MW",
+        "label": "of generating capacity once construction is completed in late 2027"
       },
       "location": {
-        "label": "Salzgitter-Lebenstedt, Germany",
-        "countryCode": "DE",
+        "label": "New York, United States",
+        "countryCode": "US",
         "isGlobal": false
       },
       "source": {
-        "name": "Archaeology Magazine",
-        "url": "https://archaeology.org/news/2026/12/10/neanderthals-processed-hides-with-red-ocher/"
+        "name": "CleanTechnica",
+        "url": "https://cleantechnica.com/2026/12/11/sunrise-wind-powers-on/"
       },
-      "publishedAt": "2026-12-10T18:30:00.000Z",
+      "publishedAt": "2026-12-12T04:48:26.000Z",
       "image": {
-        "url": "https://archaeology.org/wp-content/uploads/2026/12/News-20261210-Germany-Tool-Ocher.jpg",
+        "url": "https://cleantechnica.com/wp-content/uploads/2026/12/Sunrise-Wind-Power-Plant.jpg",
         "kind": "publisher",
-        "credit": "Photo: Archaeology Magazine",
-        "creditUrl": "https://archaeology.org/news/2026/12/10/neanderthals-processed-hides-with-red-ocher/",
-        "alt": "Photo from the Archaeology Magazine story",
-        "width": 808,
-        "height": 1088
+        "credit": "Photo: CleanTechnica",
+        "creditUrl": "https://cleantechnica.com/2026/12/11/sunrise-wind-powers-on/",
+        "alt": "Photo from the CleanTechnica story",
+        "width": 800,
+        "height": 445
       },
       "score": 6
     },
     {
-      "id": "9b32fcad8788",
-      "slug": "fda-approves-first-treatment-for-rare-life-threatening-enzym",
-      "category": "health",
-      "headline": "FDA approves first treatment for rare, life-threatening enzyme disorder",
-      "summary": "The FDA approved Kindosys, a sodium dichloroacetate drug, to treat primary pyruvate dehydrogenase complex deficiency. It is the first approved therapy for this rare, life-threatening disease.",
+      "id": "44b58d4013d5",
+      "slug": "new-cat-species-mistaken-for-a-stray-on-bolivian-road",
+      "category": "animals",
+      "headline": "New cat species mistaken for a stray on Bolivian road",
+      "summary": "A new cat species was mistaken for a stray on a road in Bolivia. It is the first new cat species recorded in over a century.",
       "keywords": [
-        "fda approval",
-        "kindosys",
-        "sodium dichloroacetate",
-        "pyruvate dehydrogenase",
-        "rare disease",
-        "enzyme disorder"
+        "new cat species",
+        "bolivia",
+        "wild cats",
+        "new species",
+        "cat discovery",
+        "bolivian road",
+        "new species discoveries"
       ],
-      "stage": "approved",
+      "stage": "milestone",
+      "location": {
+        "label": "Bolivia",
+        "countryCode": "BO",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "New Scientist",
+        "url": "https://www.newscientist.com/article/2598235-see-some-of-the-incredible-species-that-were-new-to-science-in-2026/"
+      },
+      "publishedAt": "2026-12-13T10:00:00.000Z",
+      "image": {
+        "url": "https://www.newscientist.com/wp-content/uploads/2026/11/SEI_320166110.jpg",
+        "kind": "publisher",
+        "credit": "Photo: New Scientist",
+        "creditUrl": "https://www.newscientist.com/article/2598235-see-some-of-the-incredible-species-that-were-new-to-science-in-2026/",
+        "alt": "Photo from the New Scientist story",
+        "width": 1263,
+        "height": 842
+      },
+      "score": 7
+    },
+    {
+      "id": "41b5248342af",
+      "slug": "scientists-engineer-tobacco-plants-to-make-a-cancer-drug",
+      "category": "health",
+      "headline": "Scientists engineer tobacco plants to make a cancer drug",
+      "summary": "Scientists have worked out the complete biological recipe for taxol, a powerful cancer drug, and engineered tobacco plants to produce it. The breakthrough offers a route to lower costs and wider access to this lifesaving treatment.",
+      "keywords": [
+        "taxol",
+        "cancer drug",
+        "tobacco plants",
+        "plant biology",
+        "drug production",
+        "lifesaving treatment",
+        "cancer"
+      ],
+      "stage": "early-research",
       "location": {
         "label": null,
         "isGlobal": false
       },
       "source": {
-        "name": "FDA",
-        "url": "http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-primary-pyruvate-dehydrogenase-complex-deficiency"
+        "name": "ScienceDaily",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261212075349.htm"
       },
-      "publishedAt": "2026-12-11T22:29:40.000Z",
+      "publishedAt": "2026-12-13T02:00:44.000Z",
       "image": {
-        "url": "https://www.fda.gov/themes/custom/preview/img/FDA-Social-Graphic.png",
+        "url": "https://www.sciencedaily.com/images/1920/tobacco-plants-leaves-sunshine.webp",
         "kind": "publisher",
-        "credit": "Photo: FDA",
-        "creditUrl": "http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-primary-pyruvate-dehydrogenase-complex-deficiency",
-        "alt": "Photo from the FDA story",
-        "width": 1200,
-        "height": 675
+        "credit": "Photo: ScienceDaily",
+        "creditUrl": "https://www.sciencedaily.com/releases/2026/12/261212075349.htm",
+        "alt": "Photo from the ScienceDaily story",
+        "width": 1920,
+        "height": 1080
+      },
+      "score": 7
+    },
+    {
+      "id": "4d39307b2a91",
+      "slug": "byd-s-electric-bus-deliveries-jump-93-3-in-november",
+      "category": "energy",
+      "headline": "BYD's electric bus deliveries jump 93.3% in November",
+      "summary": "BYD delivered 1,160 electric buses in November, a 93.3% jump on the previous month. The month before, BYD delivered 600 electric buses, so sales rose sharply in a single month.",
+      "keywords": [
+        "byd",
+        "electric buses",
+        "electric bus sales",
+        "electric vehicles",
+        "commercial vehicles",
+        "bus deliveries",
+        "clean transport"
+      ],
+      "stage": "happening-now",
+      "keyNumber": {
+        "value": "93.3%",
+        "label": "rise in electric bus deliveries month over month"
+      },
+      "location": {
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "CleanTechnica",
+        "url": "https://cleantechnica.com/2026/12/11/byds-electric-bus-sales-soar-232/"
+      },
+      "publishedAt": "2026-12-12T03:28:27.000Z",
+      "image": {
+        "url": "https://cleantechnica.com/wp-content/uploads/2025/09/BYD-Buses-DIsplay.jpeg",
+        "kind": "publisher",
+        "credit": "Photo: CleanTechnica",
+        "creditUrl": "https://cleantechnica.com/2026/12/11/byds-electric-bus-sales-soar-232/",
+        "alt": "Photo from the CleanTechnica story",
+        "width": 1600,
+        "height": 890
       },
       "score": 6
     },
     {
-      "id": "65d57f61978d",
-      "slug": "no-indiana-families-remain-waiting-for-childcare-vouchers",
-      "category": "progress",
-      "headline": "No Indiana families remain waiting for childcare vouchers",
-      "summary": "The state's childcare voucher waitlist fell from 41,000 children seven months ago to zero, after new state funding and removal of ineligible children. About 49,000 children now participate, and the state is ready to process new enrollments.",
-      "more": "Braun asked the State Budget Committee in April to move $200 million into the Child Care and Development Fund, a federal voucher program run by the state. The waitlist shrank to 9,000 children by the end of October, and the money left covers about 10,000 more children. Since May, 20,794 Hoosier children have been approved for a voucher, and enrollment peaked at 69,000 in December 2024. Qualifying requires earnings at or below 135% of the federal poverty level, about $44,000 a year for a family of four.",
-      "whyItMatters": "Eligibility cutoff is 135% of federal poverty level, about $44,000 for a family of four.",
+      "id": "04d6a04395a5",
+      "slug": "short-immunotherapy-course-clears-detectable-myeloma-in-92-o",
+      "category": "health",
+      "headline": "Short immunotherapy course clears detectable myeloma in 92% of patients",
+      "summary": "A short course of immunotherapy left no detectable residual cancer in 92% of patients with multiple myeloma in a phase 2 clinical trial. All 10 patients who reached the one-year follow-up stayed negative for minimal residual disease, early evidence of lasting responses.",
+      "more": "The trial was led by researchers at Sylvester Comprehensive Cancer Center at the University of Miami Miller School of Medicine.",
       "keywords": [
-        "indiana childcare",
-        "childcare vouchers",
-        "childcare waitlist",
-        "child care subsidy",
-        "preschool vouchers",
-        "mike braun",
-        "state budget"
+        "multiple myeloma",
+        "immunotherapy",
+        "cancer trial",
+        "university of miami",
+        "blood cancer",
+        "minimal residual disease",
+        "cancer"
       ],
-      "stage": "milestone",
+      "stage": "clinical-trial",
       "keyNumber": {
-        "value": "41,000",
-        "label": "children waitlisted for vouchers seven months earlier"
+        "value": "92%",
+        "label": "of patients left with no detectable residual cancer"
       },
       "location": {
-        "label": "Indiana, United States",
+        "label": "Miami, Florida",
         "countryCode": "US",
         "isGlobal": false
       },
       "source": {
-        "name": "The 74",
-        "url": "https://www.the74million.org/zero2eight/indiana-eliminates-childcare-voucher-waitlist/"
+        "name": "Medical Xpress",
+        "url": "https://medicalxpress.com/news/2026-12-short-immunotherapy-multiple-myeloma-patients.html"
       },
-      "publishedAt": "2026-12-12T17:30:00.000Z",
+      "publishedAt": "2026-12-12T22:00:04.000Z",
       "image": {
-        "url": "https://www.the74million.org/wp-content/uploads/2026/12/Indiana-childcare-voucher-825x495.jpg?cb=1043512",
+        "url": "https://scx1.b-cdn.net/csz/news/800a/2026/multiple-myeloma-1.jpg",
         "kind": "publisher",
-        "credit": "Photo: The 74",
-        "creditUrl": "https://www.the74million.org/zero2eight/indiana-eliminates-childcare-voucher-waitlist/",
-        "alt": "Photo from the The 74 story",
-        "width": 825,
-        "height": 495
+        "credit": "Photo: Medical Xpress",
+        "creditUrl": "https://medicalxpress.com/news/2026-12-short-immunotherapy-multiple-myeloma-patients.html",
+        "alt": "Photo from the Medical Xpress story",
+        "width": 800,
+        "height": 530
       },
       "score": 6
     },
     {
-      "id": "b920e38e1006",
-      "slug": "rapid-dna-test-finds-epilepsy-cause-in-nearly-half-of-babies",
-      "category": "health",
-      "headline": "Rapid DNA test finds epilepsy cause in nearly half of babies",
-      "summary": "Researchers in the Gene-STEPS study used rapid genome sequencing on blood samples from 622 babies under age 1. The test identified the genetic cause in nearly half of babies with unexplained epilepsy within three weeks or less.",
-      "more": "The test scans all of a baby's DNA at once, where finding the cause often takes several genetic tests and months or years of waiting. Hospitals in Australia, Canada, the UK and the US collected blood samples from 622 babies under age 1 for the study. Amy McTague, a pediatric neurologist at University College London, said a diagnosis helps doctors choose the right anti-seizure medications. Findings were presented on Dec. 4 at the American Epilepsy Society's annual meeting in Denver and have not yet been published in a peer-reviewed journal.",
-      "whyItMatters": "Once a cause is found, doctors can choose which seizure medicines fit.",
+      "id": "5806f384a80b",
+      "slug": "australian-solar-and-battery-hybrid-finishes-installing-600",
+      "category": "energy",
+      "headline": "Australian solar and battery hybrid finishes installing 600,000 panels",
+      "summary": "All 600,000 panels are now installed at one of Australia's biggest solar-battery hybrids. The final panel was screwed on by the project's farmer founders.",
       "keywords": [
-        "epilepsy babies",
-        "rapid dna test",
-        "genome sequencing",
-        "infant seizures",
-        "gene steps study",
-        "genetic testing",
-        "neurology"
+        "solar panels",
+        "battery storage",
+        "solar farm",
+        "australia",
+        "farmers",
+        "sheep grazing",
+        "renewable energy"
       ],
-      "stage": "clinical-trial",
+      "stage": "milestone",
       "keyNumber": {
-        "value": "622",
-        "label": "babies under age 1 in the study"
+        "value": "600,000",
+        "label": "solar panels installed at one of Australia's biggest hybrids"
+      },
+      "location": {
+        "label": "Australia",
+        "countryCode": "AU",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "RenewEconomy",
+        "url": "https://reneweconomy.com.au/last-panel-screwed-on-at-farmer-led-solar-and-battery-hybrid-with-thousands-of-sheep-to-come/"
+      },
+      "publishedAt": "2026-12-12T02:39:00.000Z",
+      "image": {
+        "url": "https://reneweconomy.com.au/wp-content/uploads/2026/12/1796789823056-copy.jpeg",
+        "kind": "publisher",
+        "credit": "Photo: RenewEconomy",
+        "creditUrl": "https://reneweconomy.com.au/last-panel-screwed-on-at-farmer-led-solar-and-battery-hybrid-with-thousands-of-sheep-to-come/",
+        "alt": "Photo from the RenewEconomy story",
+        "width": 1017,
+        "height": 774
+      },
+      "score": 6
+    },
+    {
+      "id": "dab10718817e",
+      "slug": "researchers-find-new-gecko-species-on-assam-roadside-wall",
+      "category": "animals",
+      "headline": "Researchers find new gecko species on Assam roadside wall",
+      "summary": "Researchers found a new gecko species, named Cyrtodactylus dimaensis, on a roadside stone wall in Umrangso, a town in Assam, India. It is the eighth species of bent-toed gecko documented in Assam.",
+      "more": "Three young geckos were found after dusk, barely half a metre above the ground in lichen, ferns and moss. The team compared the specimens' body proportions, scale arrangement and DNA with previously documented geckos. Findings were published on 26 October 2026 in the Journal of Threatened Taxa.",
+      "keywords": [
+        "new gecko species",
+        "assam",
+        "india",
+        "bent-toed gecko",
+        "cyrtodactylus dimaensis",
+        "reptiles",
+        "dima hasao",
+        "new species discoveries"
+      ],
+      "stage": "milestone",
+      "keyNumber": {
+        "value": "Over 350",
+        "label": "recognised bent-toed gecko species worldwide"
+      },
+      "location": {
+        "label": "Umrangso, India",
+        "countryCode": "IN",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "The Better India",
+        "url": "https://thebetterindia.com/wildlife/new-gecko-species-discovery-assam-dima-hasao-umrangso-12900092"
+      },
+      "publishedAt": "2026-12-13T06:30:38.000Z",
+      "image": {
+        "url": "https://img-cdn.publive.online/fit-in/1280x960/english-betterindia/media/media_files/2026/12/11/feature-26-2026-12-11-19-19-54.png",
+        "kind": "publisher",
+        "credit": "Photo: The Better India",
+        "creditUrl": "https://thebetterindia.com/wildlife/new-gecko-species-discovery-assam-dima-hasao-umrangso-12900092",
+        "alt": "Photo from the The Better India story",
+        "width": 1280,
+        "height": 670
+      },
+      "score": 5
+    },
+    {
+      "id": "02757e458995",
+      "slug": "largest-sleep-apnea-genetics-study-links-over-140-dna-region",
+      "category": "health",
+      "headline": "Largest sleep apnea genetics study links over 140 DNA regions",
+      "summary": "An international study led by QIMR Berghofer researchers has found more than 140 regions of DNA newly linked to obstructive sleep apnea. The study is the largest genetic study of the sleep disorder ever, which is often undiagnosed.",
+      "keywords": [
+        "sleep apnea",
+        "genetics",
+        "dna",
+        "obstructive sleep apnea",
+        "qimr berghofer",
+        "sleep disorder"
+      ],
+      "stage": "early-research",
+      "keyNumber": {
+        "value": "More than 140",
+        "label": "regions of DNA newly linked to sleep apnea"
+      },
+      "location": {
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Medical Xpress",
+        "url": "https://medicalxpress.com/news/2026-12-large-apnea-genetics-uncovers-factors.html"
+      },
+      "publishedAt": "2026-12-10T21:40:03.000Z",
+      "image": {
+        "url": "https://scx1.b-cdn.net/csz/news/800a/2026/sleep-apnea.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Medical Xpress",
+        "creditUrl": "https://medicalxpress.com/news/2026-12-large-apnea-genetics-uncovers-factors.html",
+        "alt": "Photo from the Medical Xpress story",
+        "width": 800,
+        "height": 530
+      },
+      "score": 6
+    },
+    {
+      "id": "17026b1793d3",
+      "slug": "largest-ever-alien-search-of-2-trillion-stars-finds-no-signa",
+      "category": "science",
+      "headline": "Largest-ever alien search of 2 trillion stars finds no signals",
+      "summary": "Researchers searched more than 2 trillion stars across 18 galaxy clusters for signs of extraterrestrial intelligence. The survey found no signals from advanced alien civilizations, but it is the first time galaxy clusters have been searched.",
+      "more": "The astronomers used data from other observation programs on the MeerKAT radio telescope in South Africa. Such signals are predicted to be very narrow, only a few hertz wide, while natural radio signals have bandwidths above 500 hertz. The study was published Dec. 4 in The Astronomical Journal.",
+      "keywords": [
+        "alien life",
+        "extraterrestrial intelligence",
+        "seti",
+        "galaxy clusters",
+        "meerkat telescope",
+        "radio telescope",
+        "alien signals",
+        "astronomy",
+        "space and astronomy"
+      ],
+      "stage": "milestone",
+      "keyNumber": {
+        "value": "2 trillion",
+        "label": "stars searched across 18 galaxy clusters"
       },
       "location": {
         "label": null,
@@ -1019,14 +421,14 @@
       },
       "source": {
         "name": "Live Science",
-        "url": "https://www.livescience.com/health/genetics/special-dna-test-could-help-find-cause-of-epilepsy-in-many-babies-with-the-disorder-study-finds"
+        "url": "https://www.livescience.com/space/extraterrestrial-life/2-trillion-stars-and-no-one-home-largest-ever-search-for-alien-intelligence-turns-up-empty-but-leaves-astronomers-hopeful"
       },
-      "publishedAt": "2026-12-10T21:00:00.000Z",
+      "publishedAt": "2026-12-11T17:25:54.000Z",
       "image": {
-        "url": "https://cdn.mos.cms.futurecdn.net/9oAjqcBTahnBbyGs67nyR3-1920-80.jpg",
+        "url": "https://cdn.mos.cms.futurecdn.net/wkgNuPjx9sgvaJGKL5tice-1920-80.jpg",
         "kind": "publisher",
         "credit": "Photo: Live Science",
-        "creditUrl": "https://www.livescience.com/health/genetics/special-dna-test-could-help-find-cause-of-epilepsy-in-many-babies-with-the-disorder-study-finds",
+        "creditUrl": "https://www.livescience.com/space/extraterrestrial-life/2-trillion-stars-and-no-one-home-largest-ever-search-for-alien-intelligence-turns-up-empty-but-leaves-astronomers-hopeful",
         "alt": "Photo from the Live Science story",
         "width": 1920,
         "height": 1080
@@ -1034,187 +436,131 @@
       "score": 6
     },
     {
-      "id": "e660bbe3baa2",
-      "slug": "scientists-build-a-tree-shaped-molecule-smaller-than-a-hair",
-      "category": "science",
-      "headline": "Scientists build a tree-shaped molecule smaller than a hair's width",
-      "summary": "Scientists have built a fir tree-shaped molecule from 39 carbon atoms and 17 hydrogen atoms. It is 1/50,000th the width of a human hair and can only be seen with specialist microscopes.",
+      "id": "d89ecae9d565",
+      "slug": "oldest-complete-iron-armor-found-near-china-s-terracotta-arm",
+      "category": "learning",
+      "headline": "Oldest complete iron armor found near China's Terracotta Army",
+      "summary": "Archaeologists in China have found the oldest complete iron armor known in the country, near the first emperor's tomb. The armor, from the Terracotta Army's mausoleum, was found on the floor of tomb M1, where it likely fell when the ceiling collapsed.",
+      "more": "The armor has around 800 to 1,200 iron scales, most about the size of a large postage stamp. Researchers call the tomb the wealthiest and best-preserved Qin tomb yet excavated. It raises the question of whether the emperor's real soldiers went into battle with iron.",
       "keywords": [
-        "tiny christmas tree",
-        "fir tree molecule",
-        "molecule",
-        "carbon atoms",
-        "chemistry",
-        "microscope",
-        "smallest molecule"
+        "terracotta army",
+        "iron armor",
+        "qin shi huang",
+        "ancient china",
+        "archaeology",
+        "first emperor tomb"
       ],
-      "stage": "early-research",
+      "stage": "milestone",
       "keyNumber": {
-        "value": "1/50,000th",
-        "label": "the width of a human hair"
+        "value": "800 to 1,200",
+        "label": "iron scales on the armor"
       },
       "location": {
-        "label": null,
+        "label": "China",
+        "countryCode": "CN",
         "isGlobal": false
       },
       "source": {
-        "name": "The Guardian",
-        "url": "https://www.theguardian.com/science/2026/dec/12/worlds-tiniest-christmas-tree-created"
+        "name": "Live Science",
+        "url": "https://www.livescience.com/archaeology/ancient-china/chinas-oldest-complete-iron-armor-discovered-near-terracotta-army-and-it-was-in-a-lavish-burial-near-the-emperors-tomb"
       },
-      "publishedAt": "2026-12-12T12:00:37.000Z",
+      "publishedAt": "2026-12-11T17:07:15.000Z",
       "image": {
-        "url": "https://i.guim.co.uk/img/media/3c8c1cbb7ef453b6a20fa6c4b28e565de65383d2/787_0_3600_2880/master/3600.jpg?width=700&quality=85&auto=format&fit=max&s=a5d9bf34cd6d4e89c28a9c812063cd59",
+        "url": "https://cdn.mos.cms.futurecdn.net/vfiZe5ENG97eRWTbL8mce-1920-80.jpg",
         "kind": "publisher",
-        "credit": "Photo: The Guardian",
-        "creditUrl": "https://www.theguardian.com/science/2026/dec/12/worlds-tiniest-christmas-tree-created",
-        "alt": "Photo from the The Guardian story",
-        "width": 700,
-        "height": 560
+        "credit": "Photo: Live Science",
+        "creditUrl": "https://www.livescience.com/archaeology/ancient-china/chinas-oldest-complete-iron-armor-discovered-near-terracotta-army-and-it-was-in-a-lavish-burial-near-the-emperors-tomb",
+        "alt": "Photo from the Live Science story",
+        "width": 1920,
+        "height": 1080
       },
       "score": 6
     },
     {
-      "id": "0aca9c6acf4f",
-      "slug": "spain-closes-funding-round-backing-722-renewable-energy-proj",
-      "category": "energy",
-      "headline": "Spain closes funding round backing 722 renewable energy projects",
-      "summary": "Spain's ecological transition ministry has closed both rounds of its RENOINN program, granting €581.2 million. The projects add more than 1,500 MW of renewable capacity and 2,600 MWh of storage, with nearly €1.5 billion invested.",
-      "more": "Demand was strong, with 882 applications in the second round compared with 308 in the first, prompting a budget increase from €202.5 million to €433.5 million. Agrivoltaics took more than half of the funding, with 62 projects receiving €77.1 million in the first round and 118 receiving €234 million in the second. The program is funded by EU NextGenerationEU recovery money through Spain's Recovery, Transformation and Resilience Plan. Five areas qualified, including floating photovoltaics, renewable heat pumps and collective self-consumption for vulnerable consumers.",
-      "whyItMatters": "Agrivoltaic projects, covering crops and orchards, received over half the funding",
-      "keywords": [
-        "spain renewable energy",
-        "renoinn program",
-        "agrivoltaics",
-        "solar farms",
-        "energy storage",
-        "heat pumps",
-        "spain grants"
-      ],
-      "stage": "happening-now",
-      "keyNumber": {
-        "value": "€581.2 million",
-        "label": "in grants across 722 renewable energy projects"
-      },
-      "location": {
-        "label": "Spain",
-        "countryCode": "ES",
-        "isGlobal": false
-      },
-      "source": {
-        "name": "pv magazine",
-        "url": "https://www.pv-magazine.com/2026/12/12/spain-allocates-e581-million-to-722-renewable-energy-projects/"
-      },
-      "publishedAt": "2026-12-12T06:00:00.000Z",
-      "image": {
-        "url": "https://www.pv-magazine.com/wp-content/uploads/2026/12/Screenshot-2026-11-25-at-09.06.05.jpeg",
-        "kind": "publisher",
-        "credit": "Photo: pv magazine",
-        "creditUrl": "https://www.pv-magazine.com/2026/12/12/spain-allocates-e581-million-to-722-renewable-energy-projects/",
-        "alt": "Photo from the pv magazine story",
-        "width": 1650,
-        "height": 1054
-      },
-      "score": 6
-    },
-    {
-      "id": "b6c1bf57992d",
-      "slug": "portland-chefs-turn-rescued-food-into-restaurant-quality-mea",
-      "category": "poverty",
-      "headline": "Portland chefs turn rescued food into restaurant-quality meals",
-      "summary": "Chefs, volunteers, and nonprofits in Portland turn gleaned kale and backyard apples into meals for tens of thousands facing hunger. Groups including Urban Gleaners and Lift UP are involved, as SNAP cuts removed benefits from over 94,000 Oregonians in the past year.",
-      "more": "Chef Bradley Cohen says there is enough food, but it is in the wrong places. Cohen improvises a gochujang dish from whatever he finds in the walk-in cooler. The Portland Fruit Tree Project is one of the groups that has given gleaning organized infrastructure.",
-      "whyItMatters": "The problem is not scarcity but food in the wrong places, says chef Bradley Cohen",
-      "keywords": [
-        "portland chefs",
-        "food rescue",
-        "gleaning",
-        "food waste",
-        "snap cuts",
-        "urban gleaners",
-        "lift up"
-      ],
-      "stage": "happening-now",
-      "keyNumber": {
-        "value": "94,000",
-        "label": "Oregonians stripped of SNAP benefits in the past year"
-      },
-      "location": {
-        "label": "Portland, Oregon",
-        "countryCode": "US",
-        "isGlobal": false
-      },
-      "source": {
-        "name": "DailyGood",
-        "url": "https://www.dailygood.org/view.php?qid=10917"
-      },
-      "publishedAt": "2026-12-12T08:00:00.000Z",
-      "image": {
-        "url": "https://www.dailygood.org/qp_images/social/10917-6b10602c63550.jpg",
-        "kind": "publisher",
-        "credit": "Photo: DailyGood",
-        "creditUrl": "https://www.dailygood.org/view.php?qid=10917",
-        "alt": "Photo from the DailyGood story",
-        "width": 1015,
-        "height": 675
-      },
-      "score": 6
-    },
-    {
-      "id": "70b0b03c592b",
-      "slug": "scientists-map-62-566-cells-in-the-immortal-jellyfish",
+      "id": "df7fcfe01650",
+      "slug": "researchers-discover-new-genus-of-tree-dwelling-frogs",
       "category": "animals",
-      "headline": "Scientists map 62,566 cells in the immortal jellyfish",
-      "summary": "Researchers mapped the cells of the immortal jellyfish to learn how it turns back its age. The jellyfish can also rebuild itself into a brand-new body, according to the report.",
+      "headline": "Researchers discover new genus of tree-dwelling frogs",
+      "summary": "Researchers at the University of Hawaiʻi at Mānoa have discovered a new genus of tree-dwelling frogs, a group of closely related species. The find shows a previously unrecognized branch of evolutionary history, and how biodiversity can be overlooked when animal groups look nearly identical.",
       "keywords": [
-        "immortal jellyfish",
-        "jellyfish cells",
-        "cell mapping",
-        "aging biology",
-        "regeneration",
-        "jellyfish aging",
-        "marine biology"
+        "tree frogs",
+        "frog genus",
+        "evolution",
+        "biodiversity",
+        "university of hawaii",
+        "amphibians"
       ],
-      "stage": "early-research",
-      "keyNumber": {
-        "value": "62,566",
-        "label": "cells mapped to reveal how it regrows youth"
-      },
+      "stage": "milestone",
       "location": {
         "label": null,
         "isGlobal": false
       },
       "source": {
-        "name": "ZME Science",
-        "url": "https://www.zmescience.com/science/news-science/how-the-immortal-jellyfish-rewinds-its-age-and-builds-a-brand-new-body/"
+        "name": "Phys.org",
+        "url": "https://phys.org/news/2026-12-doppelgnger-frogs-reveal-evolutionary.html"
       },
-      "publishedAt": "2026-12-11T14:20:43.000Z",
+      "publishedAt": "2026-12-13T00:30:01.000Z",
       "image": {
-        "url": "https://cdn.zmescience.com/wp-content/uploads/2026/12/turritopsis-immortal-jellyfish.jpeg",
+        "url": "https://scx1.b-cdn.net/csz/news/800a/2026/look-alike-doppelgnger.jpg",
         "kind": "publisher",
-        "credit": "Photo: ZME Science",
-        "creditUrl": "https://www.zmescience.com/science/news-science/how-the-immortal-jellyfish-rewinds-its-age-and-builds-a-brand-new-body/",
-        "alt": "Photo from the ZME Science story",
-        "width": 2720,
-        "height": 1530
+        "credit": "Photo: Phys.org",
+        "creditUrl": "https://phys.org/news/2026-12-doppelgnger-frogs-reveal-evolutionary.html",
+        "alt": "Photo from the Phys.org story",
+        "width": 800,
+        "height": 530
       },
-      "score": 6
+      "score": 5
+    },
+    {
+      "id": "af1a4a82169f",
+      "slug": "michigan-engineers-study-dolphin-like-fins-for-wave-powered",
+      "category": "energy",
+      "headline": "Michigan engineers study dolphin-like fins for wave-powered sea robots",
+      "summary": "Engineers at the University of Michigan found wave-powered sea robots would get much more from each wave if their fins were allowed to bend like a dolphin's tail. The robots can stay at sea for months without a drop of fuel, using sun and waves.",
+      "keywords": [
+        "wave power",
+        "sea robots",
+        "dolphin fins",
+        "wave energy",
+        "university of michigan",
+        "autonomous boats",
+        "marine robots"
+      ],
+      "stage": "early-research",
+      "location": {
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "New Atlas",
+        "url": "https://newatlas.com/marine/university-michigan-flexible-fin-wave-propulsion-usv/"
+      },
+      "publishedAt": "2026-12-13T00:03:00.000Z",
+      "image": {
+        "url": "https://assets.newatlas.com/dims4/default/6112a9b/2147483647/strip/true/crop/7368x4914+0+0/resize/1439x960!/format/webp/quality/85/?url=https%3A%2F%2Fnewatlas-brightspot.s3.ap-southeast-2.amazonaws.com%2F5c%2F57%2F7d8ddbba4eda8675c6a1b01f3c99%2Fflexible-fin-1.jpg",
+        "kind": "publisher",
+        "credit": "Photo: New Atlas",
+        "creditUrl": "https://newatlas.com/marine/university-michigan-flexible-fin-wave-propulsion-usv/",
+        "alt": "Photo from the New Atlas story",
+        "width": 1439,
+        "height": 960
+      },
+      "score": 5
     }
   ],
-  "affirmation": "About 600 young lake sturgeon have swum into Hubbard Lake, carrying the next generation with them.",
-  "hello": "Windrose semi logs 332,749 km, and Spain backs 722 renewable energy projects.",
-  "firstCount": 14,
+  "affirmation": "New species hid in plain sight: a cat on a Bolivian road, a gecko on an Assam wall.",
   "counts": {
-    "health": 7,
-    "science": 9,
-    "planet": 1,
+    "health": 4,
+    "science": 2,
+    "planet": 0,
     "energy": 4,
-    "progress": 2,
+    "progress": 0,
     "community": 0,
-    "wellbeing": 1,
+    "wellbeing": 0,
     "kindness": 0,
-    "animals": 2,
-    "learning": 3,
+    "animals": 3,
+    "learning": 1,
     "women": 0,
-    "poverty": 1
+    "poverty": 0
   }
 }

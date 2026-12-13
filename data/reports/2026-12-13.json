@@ -1,0 +1,381 @@
+{
+  "date": "2026-12-13",
+  "startedAt": "2026-12-13T11:12:22.769Z",
+  "dry": false,
+  "sinceHours": 48,
+  "model": "claude-haiku-5-5",
+  "fetch": {
+    "feeds": 150,
+    "failed": [
+      {
+        "id": "physorg",
+        "error": "fetch failed"
+      },
+      {
+        "id": "reasons-to-be-cheerful",
+        "error": "HTTP 403"
+      },
+      {
+        "id": "anthropocene",
+        "error": "parse: Invalid character in entity name\nLine: 0\nColumn: 120\nChar: ="
+      },
+      {
+        "id": "civil-eats",
+        "error": "parse: Invalid character in entity name\nLine: 0\nColumn: 120\nChar: ="
+      },
+      {
+        "id": "neuroscience-news",
+        "error": "parse: Feed not recognized as RSS 1 or 2."
+      },
+      {
+        "id": "borgen-magazine",
+        "error": "parse: Invalid character in entity name\nLine: 0\nColumn: 120\nChar: ="
+      },
+      {
+        "id": "allafrica-women",
+        "error": "fetch failed"
+      },
+      {
+        "id": "lifewater",
+        "error": "parse: Invalid character in entity name\nLine: 0\nColumn: 120\nChar: ="
+      },
+      {
+        "id": "allafrica-water",
+        "error": "fetch failed"
+      },
+      {
+        "id": "bridges-to-prosperity",
+        "error": "parse: Invalid character in entity name\nLine: 0\nColumn: 120\nChar: ="
+      }
+    ],
+    "staleRecovered": [],
+    "items": 3192,
+    "fromInbox": 5,
+    "perFeed": {
+      "oaklandside": 20,
+      "optimist-daily": 10,
+      "science-news": 20,
+      "berkeleyside": 12,
+      "sciencedaily-science": 40,
+      "good-good-good": 40,
+      "canary-media": 40,
+      "better-india": 40,
+      "gnn": 40,
+      "un-news": 30,
+      "nasa": 10,
+      "grist": 20,
+      "human-progress": 10,
+      "sciencedaily-health": 40,
+      "medicalxpress": 30,
+      "our-world-in-data": 10,
+      "progress-network": 12,
+      "yale-e360": 40,
+      "yes-magazine": 40,
+      "next-city": 20,
+      "reneweconomy": 10,
+      "fda": 20,
+      "mit-news": 40,
+      "cancer-research-uk": 12,
+      "pv-magazine": 10,
+      "carbon-brief": 12,
+      "sf-standard": 10,
+      "sciencedaily-environment": 40,
+      "harvard-gazette": 40,
+      "kqed": 30,
+      "vox-future-perfect": 10,
+      "happy-eco-news": 20,
+      "electrek": 40,
+      "rewilding-europe": 10,
+      "greater-good": 40,
+      "cleantechnica": 40,
+      "psypost": 20,
+      "nice-news": 10,
+      "news-medical": 10,
+      "sciencedaily-society": 40,
+      "yale-climate-connections": 10,
+      "guardian-development": 40,
+      "smithsonian-smart-news": 40,
+      "mindful": 10,
+      "smart-cities-dive": 10,
+      "streetsblog-usa": 10,
+      "planetizen": 10,
+      "mongabay-upbeat": 32,
+      "strong-towns": 40,
+      "sciencedaily-medicine": 40,
+      "csmonitor": 10,
+      "upworthy": 10,
+      "good-black-news": 10,
+      "guardian-wildlife": 20,
+      "oceana": 10,
+      "physorg-ecology": 30,
+      "the-74": 25,
+      "audubon": 25,
+      "hechinger": 10,
+      "sciencedaily-mind": 40,
+      "squirrel-news": 10,
+      "chalkbeat": 40,
+      "edsource": 15,
+      "nature": 40,
+      "open-culture": 15,
+      "physorg-plants-animals": 30,
+      "energy-storage-news": 40,
+      "sciencedaily-animals": 40,
+      "guardian-womens-rights": 20,
+      "fuller-project": 15,
+      "new-scientist": 10,
+      "givedirectly": 10,
+      "how-we-made-it-in-africa": 20,
+      "physorg-environment": 30,
+      "un-news-women": 30,
+      "womens-enews": 10,
+      "sciencedaily-climate": 40,
+      "care": 10,
+      "world-vision": 10,
+      "ips-news": 35,
+      "un-news-sdgs": 30,
+      "ms-magazine": 10,
+      "the-19th": 20,
+      "givewell": 10,
+      "days-for-girls": 10,
+      "sciencedaily-mental-health": 40,
+      "women-for-women": 40,
+      "un-news-development": 30,
+      "womankind": 12,
+      "rotary": 40,
+      "habitat": 10,
+      "global-voices": 15,
+      "npr-goats-soda": 10,
+      "last-mile-health": 10,
+      "un-news-africa": 30,
+      "water-mission": 20,
+      "new-atlas": 40,
+      "global-fund-for-women": 10,
+      "telegraph-global-health": 40,
+      "opportunity-intl": 20,
+      "popular-science": 40,
+      "mongabay-solutions": 32,
+      "live-science": 40,
+      "girl-up": 10,
+      "scientific-american": 40,
+      "zme-science": 20,
+      "ars-science": 20,
+      "singularity-hub": 10,
+      "quanta": 5,
+      "techxplore": 30,
+      "interesting-engineering": 10,
+      "archaeology-magazine": 10,
+      "sciencedaily-technology": 40,
+      "guardian-science": 27,
+      "colossal": 10,
+      "physorg-biology": 30,
+      "bbc-science-environment": 40,
+      "npr-health": 10,
+      "sciencedaily-matter-energy": 40,
+      "guardian-conservation": 20,
+      "physorg-earth": 30,
+      "berkeley-news": 10,
+      "ucsf-news": 10,
+      "cambridge-news": 15,
+      "bbc-health": 40,
+      "npr-science": 10,
+      "wildlife-society": 10,
+      "physorg-chemistry": 30,
+      "renewable-energy-world": 10,
+      "guardian-renewables": 20,
+      "nwf-blog": 10,
+      "australian-geographic": 40,
+      "dailygood": 10,
+      "dw-science": 2,
+      "birdlife": 9,
+      "physorg-archaeology": 30,
+      "guardian-medical-research": 20,
+      "tostan": 10,
+      "medicalxpress-genetics": 30,
+      "guardian-archaeology": 20
+    }
+  },
+  "prefilter": {
+    "input": 3192,
+    "undated": 0,
+    "outsideWindow": 2606,
+    "seen": 475,
+    "hidden": 0,
+    "blockedCategory": 3,
+    "recurringColumn": 0,
+    "tooThin": 22,
+    "kept": 86
+  },
+  "dedupe": {
+    "input": 86,
+    "exactUrl": 15,
+    "nearDuplicate": 0,
+    "alreadyPublished": 1,
+    "kept": 70
+  },
+  "triage": {
+    "input": 70,
+    "batches": 3,
+    "failedBatches": 0,
+    "skippedItems": 0,
+    "triaged": 70,
+    "kept": 5
+  },
+  "keptByCategory": {
+    "planet": 1,
+    "health": 3,
+    "animals": 1
+  },
+  "topics": {
+    "space and astronomy": 4,
+    "cancer": 2,
+    "new species discoveries": 2,
+    "archaeology": 2
+  },
+  "select": {
+    "candidates": 14,
+    "runnerUps": 4,
+    "selected": 18,
+    "toppedUp": 0,
+    "relaxedSourceCap": false,
+    "thinDay": false,
+    "runnerUpsPicked": 4,
+    "topicCapped": 1,
+    "perCategory": {
+      "science": 4,
+      "animals": 3,
+      "health": 4,
+      "planet": 1,
+      "learning": 2,
+      "energy": 4
+    },
+    "perSource": {
+      "ScienceDaily": 2,
+      "New Scientist": 1,
+      "BBC News": 1,
+      "Medical Xpress": 2,
+      "Good News Network": 1,
+      "Phys.org": 3,
+      "CleanTechnica": 2,
+      "RenewEconomy": 1,
+      "Live Science": 2,
+      "The Better India": 1,
+      "New Atlas": 1,
+      "ZME Science": 1
+    }
+  },
+  "enrich": {
+    "input": 18,
+    "insufficient": 1,
+    "invalid": 0,
+    "failedBatches": 0,
+    "enriched": 17,
+    "problems": [],
+    "thinTitles": [
+      "[science] Jupiter May Have Once Erupted Like the Sun (ZME Science)"
+    ],
+    "moreOffered": 7,
+    "moreKept": 5
+  },
+  "summaryLengths": [
+    12,
+    2,
+    0,
+    2,
+    1
+  ],
+  "repeatHeadlines": [],
+  "returningStories": [
+    {
+      "headline": "Freshwater fish numbers rise in England's rivers over two decades",
+      "earlier": "England's rivers and estuaries host more fish species than two decades ago"
+    },
+    {
+      "headline": "Early human relatives cut up a giant elephant 2.6 million years ago",
+      "earlier": "Earliest evidence of human ancestors butchering an elephant found in Ethiopia"
+    },
+    {
+      "headline": "Roman space telescope releases first images, including a changing galaxy",
+      "earlier": "NASA's Roman telescope shares first images while still en route"
+    }
+  ],
+  "finalCut": {
+    "eligible": 14,
+    "kept": 14,
+    "left": 0,
+    "rungs": {
+      "usual": 11,
+      "runner-up": 3
+    }
+  },
+  "reserve": {
+    "waiting": 9,
+    "used": 7,
+    "saved": 0
+  },
+  "images": {
+    "feed": 9,
+    "ogImage": 5,
+    "pexels": 0,
+    "none": 0,
+    "robotsBlocked": 0,
+    "pexelsRequests": 0,
+    "rejected": 1
+  },
+  "affirmation": {
+    "affirmation": "New species hid in plain sight: a cat on a Bolivian road, a gecko on an Assam wall.",
+    "source": "model"
+  },
+  "final": {
+    "stories": 14,
+    "perCategory": {
+      "health": 4,
+      "science": 2,
+      "planet": 0,
+      "energy": 4,
+      "progress": 0,
+      "community": 0,
+      "wellbeing": 0,
+      "kindness": 0,
+      "animals": 3,
+      "learning": 1,
+      "women": 0,
+      "poverty": 0
+    },
+    "perSource": {
+      "ScienceDaily": 2,
+      "BBC News": 1,
+      "CleanTechnica": 2,
+      "New Scientist": 1,
+      "Medical Xpress": 2,
+      "RenewEconomy": 1,
+      "The Better India": 1,
+      "Live Science": 2,
+      "Phys.org": 1,
+      "New Atlas": 1
+    },
+    "withImage": 14
+  },
+  "usage": {
+    "calls": 10,
+    "inputTokens": 25973,
+    "outputTokens": 38585,
+    "cacheReadTokens": 0,
+    "cacheWriteTokens": 25327,
+    "estimatedCostUsd": 0.0251
+  },
+  "warnings": [
+    "feed physorg failed: fetch failed",
+    "feed reasons-to-be-cheerful failed: HTTP 403",
+    "feed anthropocene failed: parse: Invalid character in entity name\nLine: 0\nColumn: 120\nChar: =",
+    "feed civil-eats failed: parse: Invalid character in entity name\nLine: 0\nColumn: 120\nChar: =",
+    "feed neuroscience-news failed: parse: Feed not recognized as RSS 1 or 2.",
+    "feed borgen-magazine failed: parse: Invalid character in entity name\nLine: 0\nColumn: 120\nChar: =",
+    "feed allafrica-women failed: fetch failed",
+    "feed lifewater failed: parse: Invalid character in entity name\nLine: 0\nColumn: 120\nChar: =",
+    "feed allafrica-water failed: fetch failed",
+    "feed bridges-to-prosperity failed: parse: Invalid character in entity name\nLine: 0\nColumn: 120\nChar: =",
+    "14 stories, under the minimum of 30: a top-up will try again later today",
+    "only 5 categories represented"
+  ],
+  "finishedAt": "2026-12-13T11:13:58.840Z"
+}
