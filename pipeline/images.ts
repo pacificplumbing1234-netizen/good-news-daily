@@ -20,7 +20,7 @@ export interface ImageCounts {
 
 // ---- og:image --------------------------------------------------------------
 
-function extractOgImage(html: string, pageUrl: string): string | undefined {
+export function extractOgImage(html: string, pageUrl: string): string | undefined {
   const tags = html.match(/<meta\b[^>]*>/gi) ?? [];
   for (const wanted of ["og:image:secure_url", "og:image", "twitter:image", "twitter:image:src"]) {
     for (const tag of tags) {

@@ -97,6 +97,13 @@ export interface CutOptions {
    * in full goes first.
    */
   shortOnly?: ReadonlySet<string>;
+  /**
+   * finalCut only: ids of written cards with no usable photo (neither the
+   * feed's, nor the page's, nor a stock one). Blake, 2026-12-13: "prioritize
+   * having access to photos for each story". Such a card never takes a place
+   * on a normal day; it can still fill a short one (the "no photo" rung).
+   */
+  photoless?: ReadonlySet<string>;
 }
 
 function tally<K>(keys: K[] = []): Map<K, number> {
@@ -140,10 +147,15 @@ export function select(
   const need = Math.max(0, opts.need ?? MIN_EDITION);
   const shortOnly = opts.shortOnly ?? new Set<string>();
   const isShort = (t: Triaged) => Number(shortOnly.has(t.item.id));
-  // Strongest first; at the same score, one that can be told in full; then the newest.
+  // The feed's own photo is the one sign of a photo known this early (the page's
+  // is looked for after the cards are written).
+  const noFeedPhoto = (t: Triaged) => Number(!t.item.imageUrl);
+  // Strongest first; at the same score, one that can be told in full, then one
+  // that comes with a photo; then the newest.
   const byStrength = (a: Triaged, b: Triaged) =>
     b.score - a.score ||
     isShort(a) - isShort(b) ||
+    noFeedPhoto(a) - noFeedPhoto(b) ||
     (b.item.publishedAt ?? "").localeCompare(a.item.publishedAt ?? "");
   const candidates = triaged.filter((t) => t.keep && t.score >= 6).sort(byStrength);
   const runnerUps = triaged.filter((t) => !t.keep && t.score === RUNNER_UP_SCORE).sort(byStrength);
@@ -269,6 +281,8 @@ export function select(
 /** The rungs of `finalCut`, in order. Each one loosens a single thing. */
 const RUNGS = [
   { name: "usual", minScore: 6, type: FINAL_CATEGORY_CAP, topic: MAX_PER_TOPIC, fill: "room" },
+  // Strong stories with no photo, held out of "usual", come back first when the day is short.
+  { name: "no photo", minScore: 6, type: FINAL_CATEGORY_CAP, topic: MAX_PER_TOPIC, fill: "need" },
   { name: "type past its share", minScore: 6, type: THIN_DAY_CATEGORY_CAP, topic: MAX_PER_TOPIC, fill: "need" },
   { name: "runner-up", minScore: RUNNER_UP_SCORE, type: FINAL_CATEGORY_CAP, topic: MAX_PER_TOPIC, fill: "need" },
   { name: "runner-up, type past its share", minScore: RUNNER_UP_SCORE, type: THIN_DAY_CATEGORY_CAP, topic: MAX_PER_TOPIC, fill: "need" },
@@ -279,11 +293,12 @@ const RUNGS = [
  * The cut from written cards to the published edition. Pass the cards
  * strongest first.
  *
- * The first rung is the edition as it should be: stories that scored 6 or more,
- * no type over its share, no subject more than twice, up to EDITION_SIZE. If
- * that leaves the edition under MIN_EDITION, each later rung loosens one thing
- * and fills only as far as the minimum: a type past its share, then runner-up
- * stories, then both, then a third story on a subject.
+ * The first rung is the edition as it should be: stories that scored 6 or more
+ * and have a photo, no type over its share, no subject more than twice, up to
+ * the day's size. If that leaves the edition under MIN_EDITION, each later rung
+ * loosens one thing and fills only as far as the minimum: strong stories with
+ * no photo, then a type past its share, then runner-up stories, then both,
+ * then a third story on a subject.
  *
  * What is left over is not thrown away: the caller banks the stories that
  * scored 6 or more for a thinner day (data/reserve.json).
@@ -300,6 +315,7 @@ export function finalCut<T extends { triaged: Triaged; category: CategoryId }>(
   const perCategory = tally(opts.seed?.categories);
   const perTopic = tally(opts.seed?.topics);
   const rungs: Record<string, number> = {};
+  const photoless = opts.photoless ?? new Set<string>();
 
   for (const rung of RUNGS) {
     const stopAt = rung.fill === "room" ? room : need;
@@ -308,6 +324,7 @@ export function finalCut<T extends { triaged: Triaged; category: CategoryId }>(
       if (kept.length >= stopAt) break;
       const id = e.triaged.item.id;
       if (keptIds.has(id) || e.triaged.score < rung.minScore) continue;
+      if (rung.name === "usual" && photoless.has(id)) continue;
       if ((perCategory.get(e.category) ?? 0) >= typeCap(e.category, rung.type)) continue;
       const topic = topicOf.get(id);
       if (topic && (perTopic.get(topic) ?? 0) >= rung.topic) continue;

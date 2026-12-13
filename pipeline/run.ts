@@ -503,7 +503,23 @@ async function main() {
   // its share, no subject more than twice; and if that is under the minimum,
   // one limit loosened at a time until it is reached. (`fresh` is strongest first.)
   const eligible = fresh.filter((e) => !returning.has(e.triaged.item.id));
-  const cut = finalCut(eligible, topicOf, { seed, room, need });
+
+  // 9. Images, for every card that could run, before the cut: a story with a
+  // photo is preferred (Blake, 2026-12-13), and the cut has to know which have
+  // one. The feed's photo, then the page's og:image (the copy read for the
+  // summary, or one light request), then a stock photo when a Pexels key is set.
+  const img = await resolveImages(eligible, log);
+  const hasPhoto = (e: (typeof eligible)[number]) => (img.images.get(e.triaged.item.id)?.kind ?? "none") !== "none";
+  const photoless = new Set(eligible.filter((e) => !hasPhoto(e)).map((e) => e.triaged.item.id));
+  log(`photos: ${eligible.length - photoless.size} of ${eligible.length} written cards have one`);
+  // Strongest first; at the same score, a photo first, then a longer summary.
+  eligible.sort(
+    (a, b) =>
+      b.triaged.score - a.triaged.score ||
+      Number(hasPhoto(b)) - Number(hasPhoto(a)) ||
+      Number(Boolean(b.more)) - Number(Boolean(a.more)),
+  );
+  const cut = finalCut(eligible, topicOf, { seed, room, need, photoless });
   const finalists = cut.kept;
   report.finalCut = { eligible: eligible.length, kept: finalists.length, left: cut.left, rungs: cut.rungs };
   log(`the cut: ${finalists.length} of ${eligible.length} written cards` + (APPEND ? ` join the ${already.length} already out` : "") + ` ${JSON.stringify(cut.rungs)}`);
@@ -540,9 +556,12 @@ async function main() {
     throw new Error("no stories survived enrichment");
   }
 
-  // 9. Images
-  const img = await resolveImages(finalists, log);
-  report.images = img.counts;
+  report.images = {
+    ...img.counts,
+    writtenCards: eligible.length,
+    published: finalists.length,
+    publishedWithoutPhoto: finalists.filter((e) => photoless.has(e.triaged.item.id)).length,
+  };
 
   // Order the feed. In a top-up the morning's stories keep their places and
   // the new ones follow, in an order of their own.
