@@ -1,3 +1,20 @@
 {
-  "items": []
+  "items": [
+    {
+      "item": {
+        "id": "37ea5d43a887",
+        "title": "Astronomers discover a record-breaking pair of supermassive black holes",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261209235644.htm",
+        "sourceId": "sciencedaily-science",
+        "sourceName": "ScienceDaily",
+        "rssCategories": [],
+        "publishedAt": "2026-12-13T12:14:08.000Z",
+        "description": "NASA’s Chandra X-ray Observatory has helped uncover the closest confirmed pair of supermassive black holes from the first two billion years of cosmic history. Separated by just 570 light-years, the two giants could eventually collide and merge, shedding light on how enormous black holes grow."
+      },
+      "score": 7,
+      "category": "science",
+      "reason": "Closest known supermassive black hole pair from early universe, a",
+      "keptOn": "2026-12-13"
+    }
+  ]
 }

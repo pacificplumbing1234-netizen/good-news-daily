@@ -1,6 +1,6 @@
 {
   "date": "2026-12-13",
-  "generatedAt": "2026-12-13T11:13:58.834Z",
+  "generatedAt": "2026-12-13T13:45:07.032Z",
   "stories": [
     {
       "id": "78c9c63f3aa8",
@@ -546,18 +546,212 @@
         "height": 960
       },
       "score": 5
+    },
+    {
+      "id": "1187cc5eb53d",
+      "slug": "nasa-s-roman-telescope-captures-10-million-stars-in-a-neighb",
+      "category": "science",
+      "headline": "NASA's Roman telescope captures 10 million stars in a neighboring galaxy",
+      "summary": "NASA's Roman Space Telescope has captured an unusually detailed view of more than 10 million stars in a neighboring galaxy. By tracking stars that brighten and dim in a steady rhythm, the telescope aims to help measure the universe more precisely.",
+      "keywords": [
+        "nasa",
+        "roman space telescope",
+        "stars",
+        "neighboring galaxy",
+        "astronomy",
+        "universe",
+        "space telescope",
+        "space and astronomy"
+      ],
+      "stage": "happening-now",
+      "keyNumber": {
+        "value": "10 million",
+        "label": "stars captured in a neighboring galaxy"
+      },
+      "location": {
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "ScienceDaily",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261212012810.htm"
+      },
+      "publishedAt": "2026-12-13T12:28:40.000Z",
+      "image": {
+        "url": "https://www.sciencedaily.com/images/1920/roman-large-magellanic-cloud.webp",
+        "kind": "publisher",
+        "credit": "Photo: ScienceDaily",
+        "creditUrl": "https://www.sciencedaily.com/releases/2026/12/261212012810.htm",
+        "alt": "Photo from the ScienceDaily story",
+        "width": 1920,
+        "height": 1080
+      },
+      "score": 7
+    },
+    {
+      "id": "43b768ff4ce3",
+      "slug": "auckland-teen-gathers-over-10-000-christmas-gifts-for-foster",
+      "category": "kindness",
+      "headline": "Auckland teen gathers over 10,000 Christmas gifts for foster children",
+      "summary": "Klara Collett started collecting Christmas gifts for foster children at age nine, as a school project about her adopted brothers. Seven years on, she has gathered more than 10,000 presents across her school community.",
+      "more": "Each gift is chosen after consulting wishlists and noting interests, so a child who loves unicorns finds exactly that. Collett says the project has changed her life, and she knows gifts cannot undo hard circumstances.",
+      "keywords": [
+        "auckland",
+        "christmas gifts",
+        "foster children",
+        "new zealand",
+        "school project",
+        "kindness",
+        "foster care"
+      ],
+      "stage": "milestone",
+      "keyNumber": {
+        "value": "10,000",
+        "label": "presents gathered across her school community"
+      },
+      "location": {
+        "label": "Auckland, New Zealand",
+        "countryCode": "NZ",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "DailyGood",
+        "url": "https://www.dailygood.org/view.php?qid=10914"
+      },
+      "publishedAt": "2026-12-13T08:00:00.000Z",
+      "image": {
+        "kind": "none",
+        "alt": ""
+      },
+      "score": 6
+    },
+    {
+      "id": "6c1374da8aa4",
+      "slug": "washington-university-biosensor-detects-bird-flu-in-about-fi",
+      "category": "science",
+      "headline": "Washington University biosensor detects bird flu in about five minutes",
+      "summary": "Researchers at Washington University in St. Louis have built a biosensor that spots H5N1 and H1N1 flu viruses in about five minutes. It still works in contaminated samples, because a special coating keeps unwanted material from building up on the sensor surface.",
+      "more": "Specially designed DNA molecules called aptamers recognize proteins on the viruses, and a binding virus changes the electrode's electrical properties. The coating pairs reduced graphene oxide, which supports conductivity, with a polymer that resists unwanted biological buildup. Finding the virus early is hard on poultry farms, where dust, feathers, and microbes can hide tiny amounts.",
+      "keywords": [
+        "biosensor",
+        "bird flu",
+        "h5n1",
+        "avian influenza",
+        "poultry farms",
+        "graphene sensor",
+        "washington university"
+      ],
+      "stage": "early-research",
+      "keyNumber": {
+        "value": "5 minutes",
+        "label": "to detect H5N1 and H1N1 in contaminated samples"
+      },
+      "location": {
+        "label": "St. Louis, Missouri",
+        "countryCode": "US",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Interesting Engineering",
+        "url": "https://interestingengineering.com/innovation/biosensor-detects-bird-flu-in-5-mins"
+      },
+      "publishedAt": "2026-12-13T12:54:22.000Z",
+      "image": {
+        "url": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/H5N1-and-H1N1-biofouling.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Interesting Engineering",
+        "creditUrl": "https://interestingengineering.com/innovation/biosensor-detects-bird-flu-in-5-mins",
+        "alt": "Photo from the Interesting Engineering story",
+        "width": 1350,
+        "height": 880
+      },
+      "score": 5
+    },
+    {
+      "id": "eab74a1c4288",
+      "slug": "restoring-britain-s-rainforests-projected-to-cut-flood-peaks",
+      "category": "planet",
+      "headline": "Restoring Britain's rainforests projected to cut flood peaks by up to 40%",
+      "summary": "Pioneering research from the University of Leeds estimates a cut of up to 40% in downstream flood peaks from restoring temperate rainforests. Their layers of mosses, ferns, and lichens act like giant natural sponges against extreme rainfall.",
+      "keywords": [
+        "temperate rainforest",
+        "flood peaks",
+        "rainforest restoration",
+        "britain",
+        "university of leeds",
+        "flooding",
+        "united kingdom"
+      ],
+      "stage": "early-research",
+      "keyNumber": {
+        "value": "40%",
+        "label": "maximum cut in downstream flood peaks"
+      },
+      "location": {
+        "label": "United Kingdom",
+        "countryCode": "GB",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "ScienceDaily",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261210215129.htm"
+      },
+      "publishedAt": "2026-12-13T11:59:39.000Z",
+      "image": {
+        "url": "https://www.sciencedaily.com/images/1920/river-fowey-moss-covered-tree-and-river-banks.webp",
+        "kind": "publisher",
+        "credit": "Photo: ScienceDaily",
+        "creditUrl": "https://www.sciencedaily.com/releases/2026/12/261210215129.htm",
+        "alt": "Photo from the ScienceDaily story",
+        "width": 1920,
+        "height": 1080
+      },
+      "score": 5
+    },
+    {
+      "id": "3708a44e02bd",
+      "slug": "nurse-led-care-improves-blood-pressure-in-nigerians-with-hiv",
+      "category": "health",
+      "headline": "Nurse-led care improves blood pressure in Nigerians with HIV",
+      "summary": "Nurse-led care for high blood pressure has improved readings in Nigerians living with HIV. People with HIV in Africa now live much longer thanks to wider access to antiretroviral therapy, but heart disease is rising alongside.",
+      "keywords": [
+        "high blood pressure",
+        "hypertension",
+        "hiv",
+        "nigeria",
+        "heart disease",
+        "antiretroviral therapy",
+        "africa"
+      ],
+      "stage": "happening-now",
+      "location": {
+        "label": "Nigeria",
+        "countryCode": "NG",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "News-Medical",
+        "url": "https://www.news-medical.net/news/20261212/Nurse-led-hypertension-care-improves-blood-pressure-in-Nigerians-with-HIV.aspx"
+      },
+      "publishedAt": "2026-12-12T12:36:00.000Z",
+      "image": {
+        "kind": "none",
+        "alt": ""
+      },
+      "score": 5
     }
   ],
   "affirmation": "New species hid in plain sight: a cat on a Bolivian road, a gecko on an Assam wall.",
+  "firstCount": 14,
   "counts": {
-    "health": 4,
-    "science": 2,
-    "planet": 0,
+    "health": 5,
+    "science": 4,
+    "planet": 1,
     "energy": 4,
     "progress": 0,
     "community": 0,
     "wellbeing": 0,
-    "kindness": 0,
+    "kindness": 1,
     "animals": 3,
     "learning": 1,
     "women": 0,
