@@ -428,3 +428,19 @@ Blake: "With the guess game we have, I'd still like a way after you guess it for
 - Gone from the result: the "Why it matters" line and "Now you know." (the summary says more). The running tally ("3 of 5 so far") sits beside the verdict.
 - On a short screen the photo is lower and the summary stops at four lines; "Read more" has the rest.
 - **Checked** at 375 by 812 and 375 by 600 on the dev site: a miss then a hit, the reveal, coming back to a finished game, "Read more" opening the sheet. **Not checked**: a real phone, and a first-try win's sparks followed by the reveal.
+
+## Audit (2026-12-13, Sunday): what is proven, what is open
+
+Blake asked for an audit of the app against everything asked for so far.
+
+- **Proven by a real day (these were "not checked" in the nineteenth to twenty-first batches)**: the timer built the 2026-12-13 edition by itself at 3:11am Pacific; it started a top-up by itself when the edition was under 30; `collect.yml` ran about every two hours on main and its inbox reached the build; no run failed in three days. The Sunday "New" recap card and its player were looked at on the dev site and work.
+- **Trial runs delay the day's top-up.** The timer starts a top-up only when no `daily.yml` run of any kind has started in the last two and a half hours, and trial runs on a branch count. After a session of trial runs on a day that is under 30, start one by hand (`gh workflow run daily.yml --ref main -f topup=true`).
+- **Open, told to Blake, waiting for his pick**:
+  1. Weekends fall short of 30 (Sunday 2026-12-13 reached 21 by mid-morning; the top-up found 4 keepers in 45 new items). The About page says "Thirty or more stories a day". Levers: bank more weekday stories for the weekend (a longer reserve, a lower weekday ceiling), and soften the About wording until a full week proves it.
+  2. About a quarter of stories stay at two sentences because their publishers turn AI readers away. Phys.org and Medical Xpress were 20 of the first 113 stories. Lever: add sources whose pages may be read (university and press-release feeds) and lean less on those two.
+  3. Search can only be reached from the Saved tab and Settings.
+  4. The story sheet (search results, saved stories, the game's "Read more") has no photo.
+  5. A saved story keeps the copy saved at the time, so stories saved before 2026-12-13 open with their short summary.
+  6. The text size setting does not reach the game's story text or the search results.
+- **Waiting on Blake, as before**: the Pexels key (5 of 113 stories had no photo), a contact address (the About page still says "Tell us on GitHub", and publishers are now told they can ask for their pages to be left unread), a pass on a real phone. Parked at his request: the web address and accounts.
+- The feed health file lists 113 feeds, from before the 38 added on 2026-12-12; Monday's run refreshes it.
