@@ -31,6 +31,10 @@ more: up to 4 further sentences that carry on from the summary, one sentence per
   sentences the same way. Where a study was published or presented goes last, if at all.
   Write as a reporter would: never mention "the source", "the text", "the article" or
   "the feed".
+  Choose what a curious general reader would want to know next: what it means for
+  people, how it works in plain terms, how big it is, what comes next. Not a log of
+  clock times, procedural steps or part numbers, and not a string of statistics: at most
+  two figures in a sentence, and say what a number means rather than listing several.
   Every sentence must add a fact from the text that the headline and summary have not
   given. Never pad, never repeat, never explain in general terms, never add background
   from your own knowledge, never add a number that is not in the text. A story with a page nearly
