@@ -1241,6 +1241,49 @@ html[data-filtered] .feed:not([data-ready]) {
   margin: 0 auto 1rem;
 }
 
+/* The story's photo, edge to edge across the top of the sheet. The negative
+   margins undo the sheet's padding; the sheet's rounded corners clip it. */
+.drawer-photo {
+  position: relative;
+  display: block;
+  aspect-ratio: 16 / 9;
+  max-height: 34dvh;
+  margin: -0.625rem -1.25rem 1.125rem;
+  background: color-mix(in oklab, var(--deep) 70%, var(--color-ink));
+}
+
+/* a soft shade at the top so the handle and the close button read over a bright sky */
+.drawer-photo::after {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 4.5rem;
+  background: linear-gradient(to bottom, rgb(20 17 14 / 0.45), transparent);
+  pointer-events: none;
+}
+
+/* On a short screen the photo gives the headline and the first lines more room. */
+@media (max-height: 40rem) {
+  .drawer-photo {
+    max-height: 26dvh;
+  }
+}
+
+/* With a photo the handle sits over it, a little brighter. */
+.drawer-popup:has(.drawer-photo) {
+  position: relative;
+}
+
+.drawer-popup:has(.drawer-photo) .drawer-handle {
+  position: absolute;
+  z-index: 2;
+  top: 0.5rem;
+  left: 50%;
+  margin: 0;
+  transform: translateX(-50%);
+  background: rgb(246 239 228 / 0.7);
+}
+
 /* The longer summary's second paragraph sits closer than the first does to the title. */
 .drawer-summary + .drawer-summary {
   margin-top: 0.7rem;
@@ -5718,7 +5761,8 @@ html[data-text] .facts {
   cursor: pointer;
 }
 
-.guess-photo img {
+/* A story's photo in a wide frame (components/StoryPhoto.tsx): it fades in over the frame's color. */
+.story-photo img {
   position: absolute;
   inset: 0;
   width: 100%;
@@ -5728,7 +5772,7 @@ html[data-text] .facts {
   transition: opacity 320ms ease;
 }
 
-.guess-photo img[data-loaded] {
+.story-photo img[data-loaded] {
   opacity: 1;
 }
 

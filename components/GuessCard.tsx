@@ -1,15 +1,14 @@
 "use client";
 
 import { ArrowDown, ArrowRight, ArrowUp, Check, Share, Target } from "lucide-react";
-import { getImageProps } from "next/image";
-import { useCallback, useEffect, useState, type CSSProperties } from "react";
+import { useEffect, useState, type CSSProperties } from "react";
 import { toast } from "sonner";
 import { buzz } from "@/lib/buzz";
 import { GUESS_TRIES, guessPath, pick, useGuess, type Guess } from "@/lib/guess";
 import { APP_NAME } from "@/lib/share";
 import type { Story } from "@/lib/types";
 import { categoryVars } from "./CategoryChip";
-import { PHOTO_SIZES } from "./StoryCard";
+import { StoryPhoto, photoProps } from "./StoryPhoto";
 
 const WON = ["Spot on.", "Got it in two.", "Got it in three."];
 
@@ -18,63 +17,6 @@ const WON = ["Spot on.", "Got it in two.", "Got it in three."];
  * in, the sparks) before the choices make way for the story.
  */
 const REVEAL_AFTER_MS = 850;
-
-/** The resized photo a story's own card uses, or null (no photo, or its host is not allowed). */
-function photoProps(story: Story) {
-  const url = story.image.kind !== "none" ? story.image.url : undefined;
-  if (!url) return null;
-  try {
-    return getImageProps({ src: url, alt: story.image.alt, fill: true, sizes: PHOTO_SIZES, quality: 70 }).props;
-  } catch {
-    return null; // host not on the allowlist (development throws)
-  }
-}
-
-/**
- * The story's photo, shown once the game is over. The same fallbacks as a card:
- * the resized copy, then the publisher's file, then nothing (the summary stands
- * on its own). A tap opens the story, like the button under it.
- */
-function StoryPicture({ story, onOpen }: { story: Story; onOpen: () => void }) {
-  const url = story.image.kind !== "none" ? story.image.url : undefined;
-  const optimized = photoProps(story);
-  const [mode, setMode] = useState<"optimized" | "direct" | "none">(url ? (optimized ? "optimized" : "direct") : "none");
-  const [loaded, setLoaded] = useState(false);
-  // A photo that was fetched ahead of time is complete before React attaches onLoad.
-  const arrived = useCallback((el: HTMLImageElement | null) => {
-    if (el?.complete && el.naturalWidth > 0) setLoaded(true);
-  }, []);
-  if (mode === "none" || !url) return null;
-  return (
-    // The button under the story is the real control; this is the same action for a finger on the picture.
-    <button type="button" className="guess-photo" tabIndex={-1} aria-hidden="true" onClick={onOpen}>
-      {mode === "optimized" && optimized ? (
-        // eslint-disable-next-line @next/next/no-img-element, jsx-a11y/alt-text -- props come from next/image's getImageProps, alt included
-        <img
-          {...optimized}
-          ref={arrived}
-          data-loaded={loaded ? "" : undefined}
-          draggable={false}
-          onLoad={() => setLoaded(true)}
-          onError={() => setMode("direct")}
-        />
-      ) : (
-        // eslint-disable-next-line @next/next/no-img-element
-        <img
-          ref={arrived}
-          src={url}
-          alt={story.image.alt}
-          decoding="async"
-          referrerPolicy="no-referrer"
-          data-loaded={loaded ? "" : undefined}
-          draggable={false}
-          onLoad={() => setLoaded(true)}
-          onError={() => setMode("none")}
-        />
-      )}
-    </button>
-  );
-}
 
 // Sparks that fly from the number when it is guessed first time. Fixed values.
 const SPARKS = [
@@ -237,7 +179,7 @@ export function GuessCard({
 
         {showStory ? (
           <div className="guess-story" style={{ "--i": 0 } as CSSProperties}>
-            <StoryPicture story={guess.story} onOpen={() => onOpen(guess.story)} />
+            <StoryPhoto story={guess.story} className="guess-photo" onOpen={() => onOpen(guess.story)} />
             <div className="guess-story-text">
               <p>{guess.story.summary}</p>
               <small>From {guess.story.source.name}</small>

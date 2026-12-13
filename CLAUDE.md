@@ -466,3 +466,12 @@ Blake picked four of the audit's six items.
 - **Not checked**: a weekend with a full weekday bank behind it (first chance 2026-12-20), and Friday's ceiling of 32 in a real build (2026-12-18).
 - **A judgment call, told to Blake**: the rule about sites that turn AI readers away is about reading a story's page. Feed text is used whatever the site's page rules say, as it has been since day 1 (a feed is the publisher's own channel for passing its text on). Four of the new sources depend on that: Earth.com, IEEE Spectrum, the University of Michigan and Science News Explores put the whole article in the feed and turn AI readers away from their pages. If he would rather hold such publishers to two sentences, the change is to treat their long feed text as unreadable (give the writer only the short description when \`canRead\` is false).
 - **The same day's top-up after this went live**: 21 to 27 stories; 6 of the 7 new cards had five sentences; 4 of the 6 added came from Earth.com.
+
+## Twenty-ninth batch (2026-12-13, later): a photo on top of the story sheet
+
+Blake said yes to audit item 4 after a before-and-after picture.
+
+- **The story sheet (`StoryDrawer`) has the story's photo edge to edge across its top**, with the handle and the close button over it and a soft shade so both read over a bright sky. This is the sheet that opens from a saved story, a search result, and "Read more" in Today's number. In the feed a card still opens in place.
+- **`components/StoryPhoto.tsx`** is the one wide-frame photo, shared by the sheet and Today's number: the resized copy (the same file the story's card uses, `PHOTO_SIZES`), then the publisher's file, then nothing. When there is nothing the frame goes too and the sheet looks as it always did; the handle moves back into place on its own (`.drawer-popup:has(.drawer-photo)`). The sheet gives it `key={story.id}` because one sheet shows many stories.
+- The photo is at most 34% of the screen's height, 26% on a short screen, so the headline and the first lines are in view.
+- **Checked** at 375 by 812 and 375 by 600 on the dev site: a saved story, a search result with a photo and one without (Hagia Sophia), Today's number's "Read more", the close button staying in place while the sheet scrolls. **Not checked**: a real phone.

@@ -8,12 +8,17 @@ import type { Story } from "@/lib/types";
 import { CategoryChip, categoryVars } from "./CategoryChip";
 import { SaveButton } from "./SaveButton";
 import { ShareStory } from "./ShareStory";
+import { StoryPhoto } from "./StoryPhoto";
 
 /**
- * Bottom sheet with a story's whole summary and the link out, for the places
- * that have no card to open: the Saved tab, search, and "Today's number". (In
- * the feed a card opens in place instead: see OpenPanel in StoryCard.tsx.)
- * `story` stays set while the sheet animates closed.
+ * Bottom sheet with a story's photo, its whole summary and the link out, for
+ * the places that have no card to open: the Saved tab, search, and "Today's
+ * number". (In the feed a card opens in place instead: see OpenPanel in
+ * StoryCard.tsx.) `story` stays set while the sheet animates closed.
+ *
+ * The photo runs edge to edge across the top (Blake, 2026-12-13), with the
+ * handle and the close button over it. A story with no usable photo opens as
+ * the sheet always did.
  */
 export function StoryDrawer({
   story,
@@ -50,6 +55,7 @@ export function StoryDrawer({
             <div className="drawer-handle" aria-hidden="true" />
             {story && (
               <Drawer.Content>
+                <StoryPhoto key={story.id} story={story} className="drawer-photo" />
                 <CategoryChip category={story.category} />
 
                 <Drawer.Title className="drawer-title mt-3.5">{story.headline}</Drawer.Title>
