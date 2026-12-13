@@ -26,8 +26,9 @@ Local keys go in `.env.local` (git-ignored). In GitHub they are Actions secrets.
 ## House rules
 
 - Never use em dashes in user-facing copy, prompts, or generated text. Use commas, periods, or parentheses.
-- Only official RSS/Atom feeds. Never copy full text, never work around a paywall or a bot block. One light request for an `og:image` at most, and only if robots.txt allows.
-- Summaries are written from the feed's description only. Always credit and link the source.
+- Stories are found only in official RSS/Atom feeds. Never copy full text, never work around a paywall or a bot block.
+- A story that has been picked may have its own page read once, under the rules at the top of `pipeline/page.ts` (Blake's yes, 2026-12-13; twenty-sixth batch). Read those rules before touching it. The photo step reuses that copy, or makes one light request for an `og:image`, and only if robots.txt allows.
+- Summaries are written from the feed's text and, where it may be read, the story's own page. The page's words are never stored, logged or shown. Always credit and link the source.
 - UI work follows the Emil Kowalski skills (`emil-design-eng`, `apple-design`, `mobile-native`, `review-animations`, `pick-ui-library`). Install with `npx skills@latest add emilkowalski/skills`. Drawer is Base UI Drawer and toasts are Sonner, per `pick-ui-library`.
 - Blake works from his phone. Keep messages to him short.
 

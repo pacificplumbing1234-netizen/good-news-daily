@@ -5,9 +5,13 @@ import { titleTokens } from "./dedupe";
 import { callStructured, cleanCopy, describeError, isAuthError, loadPrompt } from "./llm";
 import type { Triaged } from "./triage";
 
-// Six at a time: with the longer summary a batch of ten sometimes ran out of
-// room for its reply (the model's thinking counts toward the same limit).
-export const ENRICH_BATCH = 6;
+// Five at a time, with room for a long reply: the model's thinking counts
+// toward the same limit, and with a story's own page to read a batch of six
+// ran out of room once in the 2026-12-13 trial (ten did before the pages).
+export const ENRICH_BATCH = 5;
+const ENRICH_MAX_TOKENS = 24_000;
+/** The reason checkedMore gives for a sentence that repeats the source's wording. */
+const LIFTED = "lifted from the source";
 
 const CardSchema = z.object({
   id: z.string(),
@@ -244,9 +248,11 @@ export function checkedMore(
       stop("a name not in the source");
       break;
     }
+    // Not a wrong fact, only someone else's wording: this sentence goes and
+    // the ones after it are still looked at.
     if (copiesSource(s, runs, MORE_COPY_RUN)) {
-      stop("lifted from the source");
-      break;
+      stop(LIFTED);
+      continue;
     }
     if (used + n > budget) {
       stop("more than the source supports");
@@ -393,7 +399,7 @@ async function enrichBatch(
     system,
     user: `Write cards for these ${batch.length} stories.\n\n${JSON.stringify(payload, null, 1)}`,
     schema: EnrichSchema,
-    maxTokens: 16000,
+    maxTokens: ENRICH_MAX_TOKENS,
   });
   return result.stories;
 }
@@ -486,6 +492,14 @@ export async function enrich(
       const cut: Record<string, number> = {};
       const enriched = toEnriched(card, triaged, page, cut);
       const issues = validateCard(enriched, sourceOf(triaged, page));
+      // Further sentences that repeated the source's wording were cut. The
+      // first time, the card goes back to be written in its own words; if it
+      // comes back the same way, it simply runs without those sentences.
+      if (!final && issues.length === 0 && cut[LIFTED]) {
+        issues.push(
+          `${cut[LIFTED]} of the "more" sentences repeated ten or more words in a row from the source. Write every sentence in your own words and your own sentence structure`,
+        );
+      }
       if (issues.length === 0) {
         good.set(card.id, enriched);
         needsFix.delete(card.id);
@@ -509,7 +523,14 @@ export async function enrich(
   // One repair pass for cards that broke a length or wording rule.
   if (needsFix.size > 0) {
     const retry = [...needsFix.keys()].map((id) => byId.get(id)!);
-    log(`re-writing ${retry.length} cards that broke a rule`);
+    const why: Record<string, number> = {};
+    for (const issues of needsFix.values()) {
+      for (const issue of issues) {
+        const kind = issue.replace(/\d+/g, "N").slice(0, 60);
+        why[kind] = (why[kind] ?? 0) + 1;
+      }
+    }
+    log(`re-writing ${retry.length} cards that broke a rule: ${JSON.stringify(why)}`);
     sort(await runBatches(retry, new Map(needsFix)), true);
   }
 

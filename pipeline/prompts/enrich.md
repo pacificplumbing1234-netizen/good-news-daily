@@ -9,9 +9,14 @@ the same story, read once so that the summary can be fuller. It is the best sour
 have. It can also carry stray lines that are not part of the story: photo captions and
 credits, newsletter and subscription prompts, links to other articles, reader comments.
 Use only what is plainly about this story, and when in doubt leave it out.
-Never lift a sentence from the title, text or page. Every sentence of yours is newly
-written, and none may repeat ten words in a row from them. Do not quote anyone at
-length: one short quoted phrase at most, and only when the exact words matter.
+Do not quote anyone at length: one short quoted phrase at most, and only when the exact
+words matter.
+
+Own words, and a program checks it. A sentence that reuses a run of the source's
+wording is thrown away, and a summary that does is sent back to you. So never start from
+a source sentence and trim it. Take the fact, then write it fresh: a different sentence
+structure, a different order, different verbs. Names, figures and short technical terms
+stay exactly as they are; every other word around them is yours.
 A name of a person, place or organisation is written as the page or text writes it.
 
 headline: max 12 words. Plain, specific, present tense. Lead with what happened.
