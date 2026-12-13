@@ -60,7 +60,7 @@ export default function About() {
         </li>
         <li>
           <strong>Short.</strong> A headline of twelve words or fewer and two sentences on the
-          card. Open a story and there are up to four more, when we have enough to write them
+          card. Open a story and there are about three more, when we have enough to write them
           honestly. Some stories have fewer.
         </li>
         <li>

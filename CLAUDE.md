@@ -400,7 +400,7 @@ Blake: summaries should run "more like 5 sentences to six sentences" before a re
 
 ## Twenty-sixth batch (2026-12-13): the writer may read a story's own page
 
-**Status when written: built and tried on branch `read-pages`, not merged. Blake said yes to building and trying it, and asked to see the real cost and sample stories before it is switched on. Merge only on his go; then delete this line.**
+**Live since 2026-12-13.** Blake was shown the trial's cost and three sample stories and said: "Do it for all of today's stories as well, and it should be around 5 sentences. 6 only when needed. Make it live."
 
 Blake, the morning after the longer summaries went live: "I don't see the longer stories when I click read more." Only 6 of that day's 19 stories had one, and the first six in the feed did not. The cause was the limit he had been told about twice: most publishers' feeds carry two or three lines. He asked what reading the article pages would cost, then said yes.
 
@@ -413,5 +413,7 @@ Blake, the morning after the longer summaries went live: "I don't see the longer
 - **Results of the trial build (a thin Sunday, 26 cards)**: 12 of 22 wanted pages read. 18 of 26 cards longer than two sentences, 15 at five or six (58%; it was about one in four from feeds alone). No story was dropped as too thin (two were the day before). Four cards were sent back for lifted wording and came back clean. Cost $0.057 for the run; reading pages adds about 0.06 cents a card, so about 2 cents on a full day, which should come to about 10 cents.
 - **Stories already out**: `extend` now reads pages too, so it can lengthen stories from any day (8 of the 13 short stories in that day's edition in the trial, for under a cent).
 - **About page** describes it: stories found only in feeds; a story's page may be read once where the site allows automated readers; sites that ask AI systems to stay away are left alone; never past a paywall; nothing kept or shown; publishers can ask for their pages to be left unread. Keep it in step.
+- **Length: about five sentences, six only when needed** (his words). The writer is asked for three further sentences, and a fourth only for the rare story that needs it. Do not drift back to "3 or 4".
+- **Stories that already had a sentence or two** are brought up to length by `extend` when their page can be read, and what they had is replaced only by something fuller.
 - **To switch it off**: `READ_PAGES` in `pipeline/page.ts`, or `--no-pages` for one run. Everything then works from feed text as before.
 - **Not checked**: a weekday's volume (about 40 cards), and how the copy checks behave on publishers not seen yet.

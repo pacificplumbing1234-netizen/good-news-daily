@@ -3,7 +3,7 @@ import path from "node:path";
 import pLimit from "p-limit";
 import { z } from "zod";
 import type { Edition } from "../lib/types";
-import { checkedMore, cleanKeywords } from "./enrich";
+import { checkedMore, cleanKeywords, sentenceCount } from "./enrich";
 import { callStructured, describeError, isAuthError, loadPrompt } from "./llm";
 import type { RawItem } from "./normalize";
 import { needsPage, readPages } from "./page";
@@ -73,10 +73,13 @@ export async function extendEditions(
       const item = itemOf.get(id);
       return item ? (item.detail ?? item.description) : "";
     };
-    // The story's own page, for stories with no longer summary whose feed
-    // text is short or no longer listed. In memory only, as in the daily run.
+    // A story is short of its length with no further sentences, or with only
+    // one or two (the aim is three: five sentences in all).
+    const isShort = (s: (typeof edition.stories)[number]) => !s.more || sentenceCount(s.more) < 3;
+    // The story's own page, for short stories whose feed text is thin or no
+    // longer listed. In memory only, as in the daily run.
     const wants = opts.pages
-      ? edition.stories.filter((s) => !s.more && needsPage({ description: textOf(s.id) }))
+      ? edition.stories.filter((s) => isShort(s) && needsPage({ description: textOf(s.id) }))
       : [];
     const pageOf = (
       await readPages(
@@ -89,9 +92,11 @@ export async function extendEditions(
         log,
       )
     ).texts;
-    const todo = edition.stories.filter(
-      (s) => !(s.keywords && s.keywords.length > 0) || (!s.more && (textOf(s.id).length > 0 || pageOf.has(s.id))),
-    );
+    // Worth asking the writer about: a story with nothing further and something
+    // to write from, or one with a sentence or two whose page has now been read.
+    const canGrow = (s: (typeof edition.stories)[number]) =>
+      s.more ? isShort(s) && pageOf.has(s.id) : textOf(s.id).length > 0 || pageOf.has(s.id);
+    const todo = edition.stories.filter((s) => !(s.keywords && s.keywords.length > 0) || canGrow(s));
     if (todo.length === 0) {
       log(`extend ${date}: nothing to add`);
       continue;
@@ -109,8 +114,8 @@ export async function extendEditions(
             headline: s.headline,
             summary: s.summary,
             // A story that already has its longer summary is only here for keywords.
-            ...(!s.more && textOf(s.id) ? { title: itemOf.get(s.id)!.title, text: textOf(s.id) } : {}),
-            ...(!s.more && pageOf.has(s.id) ? { page: pageOf.get(s.id) } : {}),
+            ...(canGrow(s) && textOf(s.id) ? { title: itemOf.get(s.id)!.title, text: textOf(s.id) } : {}),
+            ...(canGrow(s) && pageOf.has(s.id) ? { page: pageOf.get(s.id) } : {}),
           }));
           for (let attempt = 1; attempt <= 2; attempt++) {
             try {
@@ -138,14 +143,15 @@ export async function extendEditions(
       if (!a) return s;
       const text = textOf(s.id);
       const page = pageOf.get(s.id) ?? "";
-      const more =
-        !s.more && (text || page)
-          ? checkedMore(
-              a.more,
-              { headline: s.headline, summary: s.summary, stage: s.stage },
-              `${itemOf.get(s.id)?.title ?? ""} ${text} ${page}`,
-            )
-          : undefined;
+      const written = canGrow(s)
+        ? checkedMore(
+            a.more,
+            { headline: s.headline, summary: s.summary, stage: s.stage },
+            `${itemOf.get(s.id)?.title ?? ""} ${text} ${page}`,
+          )
+        : undefined;
+      // What a story already has is replaced only by something fuller.
+      const more = written && (!s.more || sentenceCount(written) > sentenceCount(s.more)) ? written : undefined;
       const keywords = s.keywords && s.keywords.length > 0 ? undefined : cleanKeywords(a.keywords);
       if (more) longer++;
       if (keywords && keywords.length > 0) worded++;

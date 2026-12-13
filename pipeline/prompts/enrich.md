@@ -27,11 +27,15 @@ summary: exactly 2 sentences, max 45 words total. What happened, then the key de
   These two sentences are the preview on the card, so they must make sense on their own.
   Convert regional number units to plain ones (1 crore = 10 million, 1 lakh = 100,000).
   Write "US" and "UK" without periods.
-more: up to 4 further sentences that carry on from the summary, one sentence per list
-  item, each at most 28 words. A reader sees them after tapping "Read more", and they
+more: further sentences that carry on from the summary, one sentence per list item,
+  each at most 28 words. A reader sees them after tapping "Read more", and they
   should leave that reader properly informed before deciding to visit the source.
-  When the text has the facts, write 3 or 4: how it was done, the figures, who did it
-  and where, what it changes, what happens next. Order them so they read as one short
+  When the text has the facts, write 3. With the summary's two that makes five
+  sentences, which is the length to aim for. A fourth is for the rare story that needs
+  it: a fact the reader would plainly miss without it. Most stories do not, and a
+  fourth sentence that is merely interesting is one too many. Never more than 4.
+  Pick from: how it was done, the figures, who did it and where, what it changes, what
+  happens next. Order them so they read as one short
   piece after the summary, the most interesting fact first, and never start two
   sentences the same way. Where a study was published or presented goes last, if at all.
   Write as a reporter would: never mention "the source", "the text", "the article" or
@@ -43,7 +47,7 @@ more: up to 4 further sentences that carry on from the summary, one sentence per
   Every sentence must add a fact from the text that the headline and summary have not
   given. Never pad, never repeat, never explain in general terms, never add background
   from your own knowledge, never add a number that is not in the text. A story with a page nearly
-  always has enough for 4. A short text with no page has
+  always has enough for 3. A short text with no page has
   less to say: write 1 or 2 sentences, or an empty list when the text only has enough
   for the summary. An empty list is a good answer; an invented sentence never is.
   Same rules as the summary: plain words, "US" and "UK", no em dashes, and never

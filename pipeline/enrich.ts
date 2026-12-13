@@ -74,7 +74,7 @@ export interface EnrichCounts {
 
 const words = (s: string) => s.trim().split(/\s+/).filter(Boolean).length;
 
-function sentenceCount(s: string): number {
+export function sentenceCount(s: string): number {
   // Count sentence ends, ignoring decimals ("3.5") and common abbreviations.
   const cleaned = s
     .replace(/\d\.\d/g, "0")
