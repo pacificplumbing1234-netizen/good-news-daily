@@ -10,7 +10,7 @@
 //   length   enough text for five sentences: feed text of 200+ words, or the page may be
 //            read (robots.txt allows us and no AI reader is turned away) and gives an article
 //   photo    the newest items have a usable photo (the feed's, or the page's og:image),
-//            checked against the same size bar as the pipeline (640x360 or larger)
+//            checked against the same size bar as the pipeline (600x360 or larger)
 // Prints sizes and outcomes only, never article text. Writes .cache/candidates/results.json.
 import fs from "node:fs";
 import path from "node:path";

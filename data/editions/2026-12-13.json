@@ -744,8 +744,13 @@
       },
       "publishedAt": "2026-12-12T12:36:00.000Z",
       "image": {
-        "kind": "none",
-        "alt": ""
+        "url": "https://www.news-medical.net/image-handler/picture/2016/3/Blood_pressure_-_kurhan_190c9e39c9604c7a8ce4b5999522f80a-620x480.jpg",
+        "kind": "publisher",
+        "credit": "Photo: News-Medical",
+        "creditUrl": "https://www.news-medical.net/news/20261212/Nurse-led-hypertension-care-improves-blood-pressure-in-Nigerians-with-HIV.aspx",
+        "alt": "Photo from the News-Medical story",
+        "width": 620,
+        "height": 480
       },
       "score": 5
     },
@@ -904,8 +909,13 @@
       },
       "publishedAt": "2026-12-12T15:50:00.000Z",
       "image": {
-        "kind": "none",
-        "alt": ""
+        "url": "https://www.news-medical.net/image-handler/picture/2017/1/Red_blood_cells_of_sickle_cell_anaemia_disease_and_normal_cells-extender_01_0d9c43794bdf4739a4b36572e609f2c7-620x480.jpg",
+        "kind": "publisher",
+        "credit": "Photo: News-Medical",
+        "creditUrl": "https://www.news-medical.net/news/20261212/Experimental-gene-therapy-prevents-severe-pain-episodes-in-sickle-cell-disease.aspx",
+        "alt": "Photo from the News-Medical story",
+        "width": 620,
+        "height": 480
       },
       "score": 7
     },

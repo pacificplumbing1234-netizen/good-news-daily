@@ -99,9 +99,8 @@ export interface CutOptions {
   shortOnly?: ReadonlySet<string>;
   /**
    * finalCut only: ids of written cards with no usable photo (neither the
-   * feed's, nor the page's, nor a stock one). Blake, 2026-12-13: "prioritize
-   * having access to photos for each story". Such a card never takes a place
-   * on a normal day; it can still fill a short one (the "no photo" rung).
+   * feed's, nor the page's, nor a stock one). Such a card never runs, not even
+   * on a short day. Blake, 2026-12-14: "i said they should not run without photos".
    */
   photoless?: ReadonlySet<string>;
 }
@@ -281,8 +280,6 @@ export function select(
 /** The rungs of `finalCut`, in order. Each one loosens a single thing. */
 const RUNGS = [
   { name: "usual", minScore: 6, type: FINAL_CATEGORY_CAP, topic: MAX_PER_TOPIC, fill: "room" },
-  // Strong stories with no photo, held out of "usual", come back first when the day is short.
-  { name: "no photo", minScore: 6, type: FINAL_CATEGORY_CAP, topic: MAX_PER_TOPIC, fill: "need" },
   { name: "type past its share", minScore: 6, type: THIN_DAY_CATEGORY_CAP, topic: MAX_PER_TOPIC, fill: "need" },
   { name: "runner-up", minScore: RUNNER_UP_SCORE, type: FINAL_CATEGORY_CAP, topic: MAX_PER_TOPIC, fill: "need" },
   { name: "runner-up, type past its share", minScore: RUNNER_UP_SCORE, type: THIN_DAY_CATEGORY_CAP, topic: MAX_PER_TOPIC, fill: "need" },
@@ -293,12 +290,12 @@ const RUNGS = [
  * The cut from written cards to the published edition. Pass the cards
  * strongest first.
  *
- * The first rung is the edition as it should be: stories that scored 6 or more
- * and have a photo, no type over its share, no subject more than twice, up to
- * the day's size. If that leaves the edition under MIN_EDITION, each later rung
- * loosens one thing and fills only as far as the minimum: strong stories with
- * no photo, then a type past its share, then runner-up stories, then both,
- * then a third story on a subject.
+ * A card with no photo never runs, on any rung. The first rung is the edition
+ * as it should be: stories that scored 6 or more, no type over its share, no
+ * subject more than twice, up to the day's size. If that leaves the edition
+ * under MIN_EDITION, each later rung loosens one thing and fills only as far as
+ * the minimum: a type past its share, then runner-up stories, then both, then
+ * a third story on a subject. A day that still falls short waits for top-ups.
  *
  * What is left over is not thrown away: the caller banks the stories that
  * scored 6 or more for a thinner day (data/reserve.json).
@@ -324,7 +321,7 @@ export function finalCut<T extends { triaged: Triaged; category: CategoryId }>(
       if (kept.length >= stopAt) break;
       const id = e.triaged.item.id;
       if (keptIds.has(id) || e.triaged.score < rung.minScore) continue;
-      if (rung.name === "usual" && photoless.has(id)) continue;
+      if (photoless.has(id)) continue;
       if ((perCategory.get(e.category) ?? 0) >= typeCap(e.category, rung.type)) continue;
       const topic = topicOf.get(id);
       if (topic && (perTopic.get(topic) ?? 0) >= rung.topic) continue;

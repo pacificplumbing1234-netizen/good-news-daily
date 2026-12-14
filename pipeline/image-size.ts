@@ -6,7 +6,9 @@ import { USER_AGENT } from "./sources";
  * banner loses most of itself to the crop. Anything that fails here is skipped
  * in favor of the next image source, and finally the designed color panel.
  */
-export const MIN_PHOTO_WIDTH = 640;
+// 600, not 640 (2026-12-14): News-Medical, a busy health source, serves 620x480
+// og:images, and a story with no photo no longer runs at all.
+export const MIN_PHOTO_WIDTH = 600;
 export const MIN_PHOTO_HEIGHT = 360;
 export const MAX_PHOTO_ASPECT = 2.4; // width / height
 

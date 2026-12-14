@@ -523,9 +523,8 @@ async function main() {
   // one limit loosened at a time until it is reached. (`fresh` is strongest first.)
   const eligible = fresh.filter((e) => !returning.has(e.triaged.item.id));
 
-  // 9. Images, for every card that could run, before the cut: a story with a
-  // photo is preferred (Blake, 2026-12-13), and the cut has to know which have
-  // one. The feed's photo, then the page's og:image (the copy read for the
+  // 9. Images, for every card that could run, before the cut: a story with no
+  // photo never runs (Blake, 2026-12-14), so the cut has to know which have one. The feed's photo, then the page's og:image (the copy read for the
   // summary, or one light request), then a stock photo when a Pexels key is set.
   const img = await resolveImages(eligible, log);
   const hasPhoto = (e: (typeof eligible)[number]) => (img.images.get(e.triaged.item.id)?.kind ?? "none") !== "none";

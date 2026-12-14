@@ -15,7 +15,8 @@ export function GET() {
   for (const date of listEditionDates()) {
     if (date === today) continue;
     const edition = loadEdition(date);
-    if (edition) editions.push({ date: edition.date, stories: edition.stories });
+    // A story with no photo is not offered (Blake, 2026-12-14: no photo, no story).
+    if (edition) editions.push({ date: edition.date, stories: edition.stories.filter((s) => s.image.kind !== "none") });
     if (editions.length >= DAYS_BACK) break;
   }
   return Response.json({ editions });

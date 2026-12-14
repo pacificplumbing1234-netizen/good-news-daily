@@ -157,8 +157,13 @@
       },
       "publishedAt": "2026-12-12T16:07:00.000Z",
       "image": {
-        "kind": "none",
-        "alt": ""
+        "url": "https://www.news-medical.net/image-handler/picture/2017/1/Red_blood_cells_of_sickle_cell_anaemia_disease_and_normal_cells-extender_01_0d9c43794bdf4739a4b36572e609f2c7-620x480.jpg",
+        "kind": "publisher",
+        "credit": "Photo: News-Medical",
+        "creditUrl": "https://www.news-medical.net/news/20261212/Monthly-exchange-transfusions-reduce-complications-in-high-risk-sickle-cell-patients.aspx",
+        "alt": "Photo from the News-Medical story",
+        "width": 620,
+        "height": 480
       },
       "score": 7
     },
@@ -272,8 +277,13 @@
       },
       "publishedAt": "2026-12-12T15:57:00.000Z",
       "image": {
-        "kind": "none",
-        "alt": ""
+        "url": "https://www.news-medical.net/image-handler/picture/2014/7/Antibody-620x480.jpg",
+        "kind": "publisher",
+        "credit": "Photo: News-Medical",
+        "creditUrl": "https://www.news-medical.net/news/20261212/Dual-immunotherapy-cuts-multiple-myeloma-progression-or-death-risk-by-8925.aspx",
+        "alt": "Photo from the News-Medical story",
+        "width": 620,
+        "height": 480
       },
       "score": 7
     },
@@ -393,8 +403,13 @@
       },
       "publishedAt": "2026-12-14T08:59:00.000Z",
       "image": {
-        "kind": "none",
-        "alt": ""
+        "url": "https://scienceblog.com/wp-content/uploads/2026/12/a-meta-analysis-of-5-822-comparisons-suggests-locally-tailor.jpg",
+        "kind": "publisher",
+        "credit": "Photo: ScienceBlog",
+        "creditUrl": "https://scienceblog.com/a-meta-analysis-of-5822-comparisons-suggests-locally-tailored-intercropping-and-crop-rotation-could-raise-staple-crop-yields-by-18-38-across-more-than-96-of-the-worlds-maize-wheat-and-rice/",
+        "alt": "Photo from the ScienceBlog story",
+        "width": 1920,
+        "height": 1440
       },
       "score": 6
     },
@@ -423,8 +438,13 @@
       },
       "publishedAt": "2026-12-14T03:02:04.000Z",
       "image": {
-        "kind": "none",
-        "alt": ""
+        "url": "https://www.news-medical.net/image-handler/picture/2017/11/Blood_picture_of_acute_myeloid_leukemia_(AML)%2c_analyze_by_microscope-Jarun_Ontakrai_8864dd9cfb3b4dff9a913aede7a7c915-620x480.jpg",
+        "kind": "publisher",
+        "credit": "Photo: News-Medical",
+        "creditUrl": "https://www.news-medical.net/news/20261213/Adding-ivosidenib-to-chemotherapy-significantly-improves-AML-treatment-outcomes.aspx",
+        "alt": "Photo from the News-Medical story",
+        "width": 620,
+        "height": 480
       },
       "score": 6
     },
@@ -624,8 +644,13 @@
       },
       "publishedAt": "2026-12-12T16:18:00.000Z",
       "image": {
-        "kind": "none",
-        "alt": ""
+        "url": "https://www.news-medical.net/image-handler/picture/2014/7/Chemo_Vials-620x480.jpg",
+        "kind": "publisher",
+        "credit": "Photo: News-Medical",
+        "creditUrl": "https://www.news-medical.net/news/20261212/Elranatamab-monotherapy-improves-outcomes-in-previously-treated-multiple-myeloma.aspx",
+        "alt": "Photo from the News-Medical story",
+        "width": 620,
+        "height": 480
       },
       "score": 6
     },
