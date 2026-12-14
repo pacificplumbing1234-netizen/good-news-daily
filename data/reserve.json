@@ -2,70 +2,80 @@
   "items": [
     {
       "item": {
-        "id": "37ea5d43a887",
-        "title": "Astronomers discover a record-breaking pair of supermassive black holes",
-        "url": "https://www.sciencedaily.com/releases/2026/12/261209235644.htm",
-        "sourceId": "sciencedaily-science",
-        "sourceName": "ScienceDaily",
-        "rssCategories": [],
-        "publishedAt": "2026-12-13T12:14:08.000Z",
-        "description": "NASA’s Chandra X-ray Observatory has helped uncover the closest confirmed pair of supermassive black holes from the first two billion years of cosmic history. Separated by just 570 light-years, the two giants could eventually collide and merge, shedding light on how enormous black holes grow."
+        "id": "83005f1bd38b",
+        "title": "Polyphosphates found in samples from asteroid Bennu probably formed under evaporitic conditions, a Nature Astronomy study reports",
+        "url": "https://scienceblog.com/polyphosphates-found-in-samples-from-asteroid-bennu-probably-formed-under-evaporitic-conditions-a-nature-astronomy-study-reports/",
+        "sourceId": "scienceblog",
+        "sourceName": "ScienceBlog",
+        "rssCategories": [
+          "Space"
+        ],
+        "publishedAt": "2026-12-14T01:00:00.000Z",
+        "description": "Phosphate chains up to seven units long, including the triphosphate at the heart of ATP, have been found in asteroid Bennu grains, the first detection of polyphosphates in material from space.",
+        "detail": "Chains of phosphate molecules of the kind living cells use to carry energy have been found for the first time in material from space, in grains of asteroid Bennu returned to Earth by NASA’s OSIRIS-REx spacecraft. The compounds probably formed as salty water dried out inside the asteroid’s long-destroyed parent body, according to a study published in Nature Astronomy on 11 December. The team, led by Hiroshi Naraoka of Kyushu University, who has since moved to the Japan Aerospace Exploration Agency (JAXA), soaked tiny Bennu samples, the largest under 30 milligrams, in water and analysed what dissolved. They found diphosphate, triphosphate and small amounts of tetraphosphate. Further tests with ultrahigh-resolution mass spectrometry picked up longer chains, up to heptaphosphate, a string of seven phosphate units. “Polyphosphates, which can promote chemical reactions in prebiotic environments, have not been detected heretofore in extraterrestrial materials,” the authors write. The 14-strong author list includes researchers from Japan, Germany and the US, among them Dante Lauretta of the University of Arizona, the mission’s principal investigator. Why phosphate chains matter Every known living thing stores and moves energy using adenosine triphosphate, or ATP. The molecule is built from adenine, the sugar ribose and a chain of three phosphates. Breaking one of the bonds between phosphates releases about 30 kilojoules per mole. For that reason, the authors write, phosphate chains might have carried energy in chemistry on the early Earth before life appeared. On Earth, natural polyphosphates have been found in only a few places, such as a volcanic vent at 540 to 690C and a handful of rare minerals in mines and quarries. How they formed before life began remains poorly understood, the authors say. Adenine and ribose had already been identified in Bennu samples. Triphosphate fills the gap, though ATP itself has not been found. “As adenine and ribose are found in Bennu..."
       },
       "score": 7,
       "category": "science",
-      "reason": "Closest known supermassive black hole pair from early universe, a",
-      "keptOn": "2026-12-13"
+      "reason": "First polyphosphates ever found in space material",
+      "keptOn": "2026-12-14"
     },
     {
       "item": {
-        "id": "e6fb0bf2ba63",
-        "title": "Monthly exchange transfusions reduce complications in high-risk sickle cell patients",
-        "url": "https://www.news-medical.net/news/20261212/Monthly-exchange-transfusions-reduce-complications-in-high-risk-sickle-cell-patients.aspx",
-        "sourceId": "news-medical",
-        "sourceName": "News-Medical",
-        "rssCategories": [],
-        "publishedAt": "2026-12-12T16:07:00.000Z",
-        "description": "Adults living with sickle cell disease at high risk of poor outcomes were significantly less likely to experience unplanned hospitalizations, emergency visits, infusion center visits, or death if they received monthly exchange transfusions, according to the results of a phase III trial presented at the 68th American Society of Hematology (ASH) Annual Meeting and Exposition.",
-        "imageUrl": "https://www.news-medical.net/image-handler/picture/2017/1/Red_blood_cells_of_sickle_cell_anaemia_disease_and_normal_cells-extender_01_0d9c43794bdf4739a4b36572e609f2c7-620x480.jpg"
-      },
-      "score": 7,
-      "category": "health",
-      "reason": "Phase III trial shows monthly transfusions cut sickle cell hospitalizations",
-      "keptOn": "2026-12-13"
-    },
-    {
-      "item": {
-        "id": "6701f3425b65",
-        "title": "Dual immunotherapy cuts multiple myeloma progression or death risk by 89%",
-        "url": "https://www.news-medical.net/news/20261212/Dual-immunotherapy-cuts-multiple-myeloma-progression-or-death-risk-by-8925.aspx",
-        "sourceId": "news-medical",
-        "sourceName": "News-Medical",
-        "rssCategories": [],
-        "publishedAt": "2026-12-12T15:57:00.000Z",
-        "description": "Patients with difficult-to-treat multiple myeloma who received a combination of two novel immunotherapy agents had an 89% reduced risk of dying or disease progression, compared with similar patients who were treated with a combination of three s­tandard chemotherapy drugs, according to the results of a new trial presented at the 68th American Society of Hematology (ASH) Annual Meeting and Exposition.",
-        "imageUrl": "https://www.news-medical.net/image-handler/picture/2014/7/Antibody-620x480.jpg"
-      },
-      "score": 7,
-      "category": "health",
-      "reason": "Trial shows 89% lower progression or death risk in myeloma",
-      "keptOn": "2026-12-13"
-    },
-    {
-      "item": {
-        "id": "2dd4d198ed70",
-        "title": "Chinese Probe Collects Sample From Rocky Asteroid — So What's Next?",
-        "url": "https://www.universetoday.com/articles/chinese-probe-collects-sample-from-rocky-asteroid-so-whats-next",
-        "sourceId": "universe-today",
-        "sourceName": "Universe Today",
-        "rssCategories": [],
-        "publishedAt": "2026-12-12T02:05:59.000Z",
-        "description": "China has become the third nation to collect samples from an asteroid, thanks to the Tianwen-2 spacecraft's rendezvous with a space rock called Kamoʻoalewa — but there's much, much more to come.",
-        "imageUrl": "https://www.universetoday.com/article_images/tianwen2_20261211_234918.jpg"
+        "id": "cc3ea2ff521b",
+        "title": "NASA's Roman captures oddball stars blinking in Large Magellanic Cloud",
+        "url": "https://phys.org/news/2026-12-nasa-roman-captures-oddball-stars.html",
+        "sourceId": "physorg",
+        "sourceName": "Phys.org",
+        "rssCategories": [
+          "Stellar Astronomy"
+        ],
+        "publishedAt": "2026-12-13T22:00:04.000Z",
+        "description": "More than 10 million tangerine stars light up the night like so many fireflies in a new image from NASA's Nancy Grace Roman Space Telescope. It centers on the \"bar\" of stars offset from the middle of the Large Magellanic Cloud, or LMC—a dwarf galaxy caught in orbit around our Milky Way galaxy. Roman's LMC observation, seen for the first time Monday in a new image, showcases how the mission will unveil the dynamic universe.",
+        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/nasas-roman-captures-o.jpg"
       },
       "score": 7,
       "category": "science",
-      "reason": "China becomes third nation to collect asteroid samples, a space",
-      "keptOn": "2026-12-13"
+      "reason": "Ten million stars imaged by Roman telescope; striking wow image",
+      "keptOn": "2026-12-14"
+    },
+    {
+      "item": {
+        "id": "9dc71d4a9d60",
+        "title": "First images from NASA's Roman telescope show the distant cosmos as we've never seen it before",
+        "url": "https://phys.org/news/2026-12-images-nasa-roman-telescope-distant.html",
+        "sourceId": "physorg",
+        "sourceName": "Phys.org",
+        "rssCategories": [
+          "Galaxies & Cosmology"
+        ],
+        "publishedAt": "2026-12-13T22:00:01.000Z",
+        "description": "Newly released images from NASA's Nancy Grace Roman Space Telescope give us the best-ever wide-angle photography of the distant universe.",
+        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/first-images-from-nasa.jpg"
+      },
+      "score": 7,
+      "category": "science",
+      "reason": "Roman telescope's best-ever wide-angle views of the distant universe",
+      "keptOn": "2026-12-14"
+    },
+    {
+      "item": {
+        "id": "75021a110962",
+        "title": "In the hunt for dark matter, Earth has an unexpected advantage",
+        "url": "https://www.earth.com/space/in-the-hunt-for-dark-matter-earth-has-an-unexpected-advantage/",
+        "sourceId": "earth-com",
+        "sourceName": "Earth.com",
+        "rssCategories": [
+          "Space"
+        ],
+        "publishedAt": "2026-12-13T23:32:39.000Z",
+        "description": "Physicists used Earth, the Sun, Jupiter and white dwarfs as dark matter traps, and Earth set tight new limits on a tiny electric charge.",
+        "detail": "Dark matter hunters bury their detectors beneath a third of a mile or more of rock. Yet a slow-moving particle would transfer too little energy to be noticed there, and a slow particle is exactly the kind a planet or a star can capture. Three physicists used the Sun, Earth, Jupiter and white dwarf stars as traps. Earth set the strongest limits so far on one possible dark matter property, a tiny electric charge, for the heavier particles they considered. Alejandro Ibarra of the Technical University of Munich , Merlin Reichard of the Korea Institute for Advanced Study , and Gaurav Tomar of Sogang University in South Korea didn’t detect dark matter. Instead, they asked what a tiny electric or magnetic property would do inside each body, and checked the answer against measurements already in hand. In an interview with Earth.com, Tomar said the result is a set of limits rather than a discovery. “Since no signal showed up, we could say at most how large those properties can be for each possible dark matter mass,” he said. “That narrows down what dark matter could be and points experiments toward where to look next.” Planets trap slow particles Dark matter makes up about 85% of the matter in the Universe, and so far it has shown itself mainly through gravity. Its particles might also carry a tiny electric charge or act like miniature magnets, too weakly for any experiment to have caught. The team considered five such properties: a tiny electric charge, a magnet-like property, and three subtler ways a particle can respond to electric and magnetic fields. In a detector , a slow particle transfers too little energy in a collision to leave a signal. Inside a planet or a star, it only needs to lose a little energy to fall below escape speed. Gravity then keeps it. Over billions of years, captured particles would accumulate near the center of the body and meet more often. If their nature allows it, pairs would annihilate, turning into other particles that either escape or heat...",
+        "imageUrl": "https://cff2.earth.com/media-2026/2026/11/13183138/dark-matter-traps.jpg"
+      },
+      "score": 6,
+      "category": "science",
+      "reason": "Novel use of Earth and Sun as dark matter detectors",
+      "keptOn": "2026-12-14"
     },
     {
       "item": {
@@ -85,26 +95,6 @@
       "score": 6,
       "category": "science",
       "reason": "Spacecraft's first autonomous deep-space maneuver without Earth commands",
-      "keptOn": "2026-12-13"
-    },
-    {
-      "item": {
-        "id": "e2128a874387",
-        "title": "A fossil skull dug up in Texas in 1989 holds the earliest evidence of land animals hearing through the air",
-        "url": "https://www.earth.com/animals/smithsonian-drawer-fossil-skull-earliest-airborne-hearing/",
-        "sourceId": "earth-com",
-        "sourceName": "Earth.com",
-        "rssCategories": [
-          "Animals"
-        ],
-        "publishedAt": "2026-12-13T18:01:49.000Z",
-        "description": "A fossil skull found in Texas in 1989 and held in the Smithsonian's collection for decades shows the earliest evidence of airborne hearing in land animals, from more than 270 million years ago.",
-        "detail": "A fossil skull about the size of a strawberry spent decades in the collections of the Smithsonian’s National Museum of Natural History. Now it has turned out to hold the earliest evidence of airborne hearing among land animals. The skull belonged to a lizard-like reptile relative that lived more than 270 million years ago. The findings were published on Dec. 10 in the journal Palaeontology. Found in Texas in 1989 The fossil was discovered in Texas in 1989 by Nicholas Hotton III. He was a curator in the museum’s paleobiology department for nearly 40 years and died in 1999. Hotton dug thousands of fossils out of an outcrop in north central Texas known as the Red Beds. The brick-colored rocks contain ancient reptile and mammal ancestors as well as proto-amphibians. Pulled from a drawer Paleontologist Kelsey Jenkins, a Peter Buck postdoctoral fellow at the museum and lead author of the study, came across the skull during her first week at the museum. She was opening drawers in search of specimens to study during her fellowship. Her first look through the museum’s Permian collection turned up few promising candidates. So she went to the office of her advisor, Hans Sues, a longtime curator of vertebrate paleontology at the museum. Sues quickly produced a specimen from a drawer that he had identified for further study. It was a rust-tinted skull missing the tip of its snout. Otherwise it was in remarkable condition, with egg-shaped eye sockets and a mouth full of tiny teeth, according to the museum. An ear ahead of its time The skull belonged to Araeoscelis, a reptile relative about the size of a large gecko. It lived during the Early Permian. Jenkins scanned it with a micro-CT machine at the museum. The device took nearly 2,300 images, which let her build a digital model and take the skull apart bone by bone. The scans revealed the ear bones. According to Jenkins, other reptile ancestors had large ear bones that were completely fused to the skull and could register only...",
-        "imageUrl": "https://cff2.earth.com/media-2026/2026/12/12114403/araeoscelis-fossil-skull-smithsonian.jpg"
-      },
-      "score": 6,
-      "category": "science",
-      "reason": "Oldest evidence of airborne land-animal hearing, 270 million years old",
       "keptOn": "2026-12-13"
     },
     {
@@ -150,44 +140,328 @@
     },
     {
       "item": {
-        "id": "1542ebc1a564",
-        "title": "Fully furnished tomb of 17th Dynasty official found in Luxor",
-        "url": "https://www.thehistoryblog.com/archives/77557",
-        "sourceId": "the-history-blog",
-        "sourceName": "The History Blog",
+        "id": "3a8e7871625f",
+        "title": "Scientists develop toolkit to transform research on women's aging",
+        "url": "https://medicalxpress.com/news/2026-12-scientists-toolkit-women-aging.html",
+        "sourceId": "medicalxpress",
+        "sourceName": "Medical Xpress",
         "rssCategories": [
-          "Ancient"
+          "Women's health"
         ],
-        "publishedAt": "2026-12-13T05:47:32.000Z",
-        "description": "The tomb of a 17th Dynasty official has been found intact with all its furnishings near the Temple of Hatshepsut in Luxor. The rare collection of objects is about 3,600 years old, dating to one of the most tumultuous times in Egyptian history, when the pharaohs who ruled Upper Egypt fought against the Hyksos rulers … Read the full post →\"Fully furnished tomb of 17th Dynasty official found in Luxor\"",
-        "detail": "The tomb of a 17th Dynasty official has been found intact with all its furnishings near the Temple of Hatshepsut in Luxor. The rare collection of objects is about 3,600 years old, dating to one of the most tumultuous times in Egyptian history, when the pharaohs who ruled Upper Egypt fought against the Hyksos rulers of Lower and Middle Egypt, ultimately defeating them, reuniting the country and establishing the first dynasty of the New Kingdom. Artifacts from this period are scarce, and a complete set of funerary furnishings found in the original archaeological context from the 17th Dynasty is of exceptional significance. The joint mission of the Supreme Council of Antiquities and the Zahi Hawass Foundation discovered the tomb during ongoing excavations at East Asasif on the west bank of Luxor. It is a rock-cut tomb with a deep entrance shaft leading to a square chamber where the furnishings for funerary ceremonies were placed. Hieroglyphic inscriptions on the coffin and canopic jar box name the deceased as Teti-Nefer. His title, Hati-a, indicates he was a local government official of high rank. They include rare wooden pieces in pristine condition. One of the rarest finds is a wood ablution stool with a u-shaped seat. Another is a finely crafted wooden chair with an angled back and woven reed seat. It was paired with a matching offering table topped with a thick, intricately-woven mat. A full set of dishes that would have been used for the offerings was also found in the chamber. Scenes of the deceased seated on a chair in front of an table, making his final offerings to the gods are frequently depicted on the walls of Egyptian tombs. This discovery brings that depiction into three dimensions. The burial chamber was found on the other side of the west wall of the furnishings chamber. It contained the remains of a mummy in a Rischi coffin (named after the Arabic word for “feather” because of its painted feather decoration). These remains are not in good condition...",
-        "imageUrl": "https://www.thehistoryblog.com/wp-content/uploads/2026/12/Chair-and-offering-table.jpg"
+        "publishedAt": "2026-12-14T10:00:01.000Z",
+        "description": "While women generally live longer than men, they often experience worse health outcomes as they age—a divergence largely tied to the onset of menopause. Yet for decades, researchers have lacked the tools to accurately investigate the biological mechanisms underlying those differences.",
+        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2024/middle-aged-woman.jpg"
       },
-      "score": 6,
-      "category": "learning",
-      "reason": "Intact furnished tomb from a tumultuous era; vivid archaeological find",
-      "keptOn": "2026-12-13"
+      "score": 5,
+      "category": "women",
+      "reason": "New research toolkit for women's aging; no results yet",
+      "keptOn": "2026-12-14"
     },
     {
       "item": {
-        "id": "889be1a637b2",
-        "title": "Red Wave: New Study Shows Blood Exchange Benefits Adults with Sickle Cell Disease",
-        "url": "https://www.genengnews.com/topics/genome-editing/red-wave-new-study-shows-blood-exchange-benefits-adults-with-sickle-cell-disease/",
-        "sourceId": "gen",
-        "sourceName": "GEN",
+        "id": "46601f9eae90",
+        "title": "Silicon-CIGS tandem solar cell based on transparent indium tin oxide layer achieves 23% efficiency",
+        "url": "https://www.pv-magazine.com/2026/12/14/silicon-cigs-tandem-solar-cell-based-on-transparent-indium-tin-oxide-layer-achieves-23-efficiency/",
+        "sourceId": "pv-magazine",
+        "sourceName": "pv magazine",
         "rssCategories": [
-          "Genome Editing",
-          "News",
-          "Topics"
+          "Research & Development",
+          "Cells & modules"
         ],
-        "publishedAt": "2026-12-12T15:00:05.000Z",
-        "description": "About one-third of adults with SCD develop pulmonary hypertension, chronic kidney disease, or both, which puts them at higher risk of hospitalization and death. Led by investigators at the University of Maryland School of Medicine, the study reports a 34% reduction in hospitalizations, deaths, and emergency care among seriously ill SCD adults with lung conditions or kidney disease.",
-        "detail": "Results of a new international clinical trial demonstrate significant health benefits of regular red blood cell (RBC) exchanges in adults with sickle cell disease (SCD). Led by investigators at the University of Maryland School of Medicine (UMSOM), the study reports a 34% reduction in hospitalizations, deaths, and emergency care among seriously ill SCD adults with lung conditions or kidney disease. The new Phase III clinical findings are being presented tomorrow at the American Society of Hematology (ASH) conference in New Orleans and published in a report in the New England Journal of Medicine , entitled “ Long-Term Red-Cell Exchange in High-Risk Adults with Sickle Cell Disease . ” The randomized controlled trial is the first to show that monthly RBC exchanges prevent unplanned hospitalizations, emergency room visits due to pain crises, and death in SCD patients with early chronic kidney disease or pulmonary hypertension. “I think our results will be practice changing,” said Mark T. Gladwin, MD, Dean of UMSOM and first author of the NEJM report, who is presenting the results today at ASH. “This is scalable everywhere in high-resource settings and can be implemented wherever there is a good blood banking system and donor capacity.” An estimated 100,000 Americans and more than 7.5 million people worldwide suffer from SCD, a recessive genetic disorder, experiencing debilitating pain crises, organ dysfunction, and a two-decade shorter life expectancy. The goal of the Sickle Cell Disease and Cardiovascular Risk-Red Cell Exchange (SCD-CARRE) study was to determine whether regular removal of sickled RBCs could prevent the repeated pain crises and progressive organ injury that place adult patients at high risk. Researchers at UMSOM and the University of Pittsburgh found that monthly RBC exchanges experienced 34% fewer unplanned SCD-related health care encounters and deaths than patients receiving standard care alone. They also had about half the rate of hospitalizations..."
+        "publishedAt": "2026-12-14T09:22:59.000Z",
+        "description": "Researchers have developed a semi-transparent, sulfide-based CIGS solar cell with a certified efficiency of 15.52% and a bandgap of 1.61 eV. The device features a silver-alloyed absorber and a transparent indium tin oxide back contact, achieving an efficiency of 23% when combined with a Meyer Burger silicon bottom cell in a four-terminal tandem configuration.",
+        "detail": "An international research team has fabricated a four-terminal (4T) tandem solar cell based on a silicon bottom cell and a semi-transparent copper indium gallium sulfide (CIGS) top device featuring a transparent indium tin oxide (ITO) back contact aimed at enhancing light transmission to the underlying silicon cell while ensuring efficient charge collection and minimizing parasitic optical losses. Unlike conventional CIGS solar cells based on copper indium gallium selenide (Cu(In,Ga)Se₂), the top device relies on a sulfide-based absorber (Cu(In,Ga)S₂), which offers a wider bandgap and greater resistance to oxidation, making it particularly attractive for tandem solar cell applications. “We developed a solar cell with an absorption edge high enough to make it attractive for tandem applications,” corresponding author Susanne Siebentritt told pv magazine . “The device achieved a power conversion efficiency of 15.5%, as certified by the Fraunhofer Institute for Solar Energy Systems (Fraunhofer ISE).” “We used a silicon solar cell from Meyer Burger ’s production line as the bottom device, with Belgian research institute Imec helping us reduce its dimensions to match those of our CIGS cells,” Siebentritt explained. “Due to edge recombination losses, the silicon cell exhibited an efficiency of only 20.4%. When combined with the CIGS top cell, however, the tandem device achieved an efficiency of 23% in a 4T configuration.” “The optoelectronic quality of the absorber was improved by alloying it with a small amount of silver, corresponding to 2–3% of the copper content,” the scientist added. “The CIGS absorber was deposited via co-evaporation, while the zinc tin oxide buffer layer was grown using atomic layer deposition (ALD). A second buffer layer consisting of sputtered zinc magnesium oxide was subsequently deposited, followed by a sputtered aluminum-doped zinc oxide layer.” The researchers explained that the use of transparent conductive oxide (TCO) back contacts presents..."
       },
-      "score": 6,
+      "score": 5,
+      "category": "energy",
+      "reason": "Lab solar cell research; early and not yet widely felt",
+      "keptOn": "2026-12-14"
+    },
+    {
+      "item": {
+        "id": "988819638e1a",
+        "title": "Paper Alert: Stable phase-pure FAPbI3 perovskite PV",
+        "url": "https://actu.epfl.ch/news/paper-alert-stable-phase-pure-fapbi3-perovskite--2",
+        "sourceId": "epfl",
+        "sourceName": "EPFL",
+        "rssCategories": [],
+        "publishedAt": "2026-12-14T08:41:13.000Z",
+        "description": "14.12.26 - We are happy to announce the publication of a new research article in Science magazine, entitled “Uniformly Strained Stable Phase-Pure FAPbI3 Perovskite Photovoltaics,” led by Mostafa Othman. Efforts within the perovskite photovoltaic community have focused on stabilizing the photoactive cubic formamidinium lead triiodide (α-FAPbI3) phase through empirical alloying with A-site cations such as methylammonium and/or cesium. Our work challenges this notion by revealing an often-overlooked structural complexity: achieving a homogeneous distribution of these cations at the unit-cell...",
+        "detail": "14.12.26 - We are happy to announce the publication of a new research article in Science magazine, entitled “Uniformly Strained Stable Phase-Pure FAPbI3 Perovskite Photovoltaics,” led by Mostafa Othman. Efforts within the perovskite photovoltaic community have focused on stabilizing the photoactive cubic formamidinium lead triiodide (α-FAPbI3) phase through empirical alloying with A-site cations such as methylammonium and/or cesium. Our work challenges this notion by revealing an often-overlooked structural complexity: achieving a homogeneous distribution of these cations at the unit-cell level remains elusive. This results in local compositional heterogeneity which promotes the growth of undesirable photoinactive regions inside the photoactive perovskite domains. These structural imperfections (undetected by bulk-averaged characterization measurements) manifest as nanoscale stacking faults (3-7 nm in width), that act as primary seeds for material degradation. We demonstrate a proof-of-concept stabilization strategy for highly crystalline phase-pure FAPbI3 perovskite films—free of A-site cations, chloride-containing additives or any form of templating agents—using non-incorporative (larger than FA+ in size and hence, do not fit into the ABX3 perovskite crystal structure) fluorinated polycyclic aromatic compounds. The phase-pure FAPbI3 perovskite films delivered record operational stability levels, setting a benchmark for the durability of perovskite solar cells and minimodules under prolonged accelerated aging conditions. Article link: science.org/doi/10.1126/science.aee1827",
+        "imageUrl": "https://actu.epfl.ch/image/170421/324x182.jpg"
+      },
+      "score": 5,
+      "category": "energy",
+      "reason": "Solar material paper; technical and early, no scale stated",
+      "keptOn": "2026-12-14"
+    },
+    {
+      "item": {
+        "id": "f074617e49c8",
+        "title": "Floating solar is on the rise on Ohio reservoirs",
+        "url": "https://www.canarymedia.com/articles/solar/floating-solar-ohio-reservoirs",
+        "sourceId": "canary-media",
+        "sourceName": "Canary Media",
+        "rssCategories": [],
+        "publishedAt": "2026-12-14T08:30:00.000Z",
+        "description": "It’s not easy to build a new solar installation in Ohio, but one form of photovoltaics is faring better than the rest: floating solar. Ohio’s floating solar capacity has grown fivefold this year. Meanwhile, the state continues to hobble utility-scale solar with onerous permitting requirements while fossil-fueled…"
+      },
+      "score": 5,
+      "category": "energy",
+      "reason": "Floating solar growing in Ohio, but modest and not yet",
+      "keptOn": "2026-12-14"
+    },
+    {
+      "item": {
+        "id": "a0ab756e9ed7",
+        "title": "UK residential batteries are on a charge",
+        "url": "https://www.pv-magazine.com/2026/12/14/uk-residential-batteries-are-on-a-charge/",
+        "sourceId": "pv-magazine",
+        "sourceName": "pv magazine",
+        "rssCategories": [
+          "Markets & Policy",
+          "Batteries",
+          "Storage",
+          "UK"
+        ],
+        "publishedAt": "2026-12-14T07:40:01.000Z",
+        "description": "Monthly records continue to tumble for UK small-scale battery installations. Leading distributors, manufacturers and utilities all expect further growth for a segment that may finally be taking flight, amid volatile energy prices, planned government policy support and a growing range of products.",
+        "detail": "Will people look back on 2026 as the year residential energy storage properly arrived in the United Kingdom? The numbers are starting to add up. There were more small-scale battery installations by July 2026 than in the whole of 2025, according to data from certification body MCS. The residential battery storage market is on a steep growth trajectory, but why? Rooftop solar is enjoying a resurgence, but the Cotswolds are not California – at least not yet. Robert Adamson, head of sales at Segen, told ESS News the United Kingdom’s largest renewables distributor has seen evidence of soaring battery attachment rates firsthand. “If you actually take a step back, in the last 12 months we’ve seen 130% growth in battery sales or attachments to solar kits for residential,” Adamson said. Segen’s sales boss compared the uplift in battery investment to trends seen in the wake of the Covid-19 pandemic, when many UK consumers with cash to spend invested in household upgrades, while at the same time Russia’s invasion of Ukraine resulted in high energy bills. The result was a “massive uptick” in solar sales, Adamson said. Now, another conflict may be pushing UK consumers toward batteries. “Obviously, you understand the situation in the Middle East where they went and blew up the gas field. That’s going to take five years to rebuild, let alone whether they can get the gas out through the Strait of Hormuz. It puts a huge amount of pressure on the UK energy market,” he said. The US and Israel conflict with Iran isn’t the only growth driver – the UK market has been ahead of many European peers on time-of-use tariff rollout, and energy regulator Ofgem recently announced a price cap increase that will see consumer energy bills rise. However, MCS data at least shows correlation between the Gulf crisis and the storage surge. In the first quarter of 2026, January installations were up 23% month-on-month (MoM), followed by 33% MoM in February and 36% MoM in March to reach a monthly record..."
+      },
+      "score": 5,
+      "category": "energy",
+      "reason": "Growing home battery trend, but no counted total stated",
+      "keptOn": "2026-12-14"
+    },
+    {
+      "item": {
+        "id": "79f3e4f04721",
+        "title": "GST Clarity: Supreme Court clarifies GST treatment of pre-2019 solar EPC contracts",
+        "url": "https://renewablewatch.in/expert-take/gst-clarity-supreme-court-clarifies-gst-treatment-of-pre-2019-solar-epc-contracts-12906576",
+        "sourceId": "renewable-watch",
+        "sourceName": "Renewable Watch",
+        "rssCategories": [
+          "Expert Take"
+        ],
+        "publishedAt": "2026-12-14T07:34:26.000Z",
+        "description": "By Nidhi Kansal, Partner and Sector Head, Renewable Energy, KPMG in India, and Arihant Jain, Associate Director, Indirect Tax & Incentives, BSR and Co. LLP The goods and services tax (GST) treatment of solar engineering, procurement and construction (EPC) contracts has been contested since GST was introduced in July 2017. Although solar power generating systems (SPGS) were eligible for a concessional 5 per cent rate, the law did not prescribe a specific valuation mechanism for integrated EPC contracts involving both supply of goods and installation and erection services. This led to...",
+        "detail": "By Nidhi Kansal, Partner and Sector Head, Renewable Energy, KPMG in India, and Arihant Jain, Associate Director, Indirect Tax & Incentives, BSR and Co. LLP The goods and services tax (GST) treatment of solar engineering, procurement and construction (EPC) contracts has been contested since GST was introduced in July 2017. Although solar power generating systems (SPGS) were eligible for a concessional 5 per cent rate, the law did not prescribe a specific valuation mechanism for integrated EPC contracts involving both supply of goods and installation and erection services. This led to uncertainty on two key issues, namely, whether such contracts constituted a composite supply (of SPGS) taxable at 5 per cent or works contracts (treating SPGS as immovable property) taxable at 18 per cent, and the manner in which the value attributable to goods and services should be determined. The GST valuation framework To address industry concerns and different views adopted by authorities, the government introduced a deemed valuation mechanism vide on December 31, 2018, with effect from January 1, 2019, whereby 70 per cent of the contract value was deemed attributable to goods taxable at 5 per cent and the balance 30 per cent to services taxable at the applicable rate, i.e., 18 per cent, resulting in an effective GST rate of 8.9 per cent for the renewable project EPC contract. Thereafter, Central Board of Indirect Taxes and Customs issued a circular on October 6, 2021 clarifying that, for the period prior to 1 January 2019, taxpayers could also adopt the 70:30 methodology, although the circular did not mandate its application. Despite these developments, disputes continued with tax authorities. In several instances, authorities sought to classify solar EPC contracts as works contracts and retrospectively apply the 70:30 valuation mechanism to the pre-2019 period. The Sterling and Wilson dispute Against this backdrop, a significant ruling has been delivered in the matter of M/s....",
+        "imageUrl": "https://img-cdn.publive.online/fit-in/1280x960/renewable-watch/media/media_files/2026/12/14/et_rw1-2026-12-14-13-04-22.png"
+      },
+      "score": 5,
+      "category": "progress",
+      "reason": "Tax ruling clarifies solar contracts, but technical and ordinary",
+      "keptOn": "2026-12-14"
+    },
+    {
+      "item": {
+        "id": "b875bb8fc806",
+        "title": "Laos Begins 100 MW Phonsa-at Solar Project With Battery Storage To Supply Renewable Power To Cambodia",
+        "url": "https://solarquarter.com/2026/12/14/laos-begins-100-mw-phonsa-at-solar-project-with-battery-storage-to-supply-renewable-power-to-cambodia/",
+        "sourceId": "solarquarter",
+        "sourceName": "SolarQuarter",
+        "rssCategories": [
+          "Projects & Tenders",
+          "cambodia",
+          "Laos",
+          "Phonsa-at Solar",
+          "solar energy",
+          "SouthEastAsia"
+        ],
+        "publishedAt": "2026-12-14T05:47:40.000Z",
+        "description": "Laos’s 100 MW Phonsa-at solar project began exporting renewable electricity to Cambodia on December 7, 2026. Equipped with 250,000 bifacial panels and 22.5 MWh of battery storage, it will expand to 150 MWac and 45 MWh. Integration with hydropower is planned, strengthening regional energy cooperation and improving reliable clean-power supply.",
+        "imageUrl": "https://i0.wp.com/solarquarter.com/wp-content/uploads/2020/04/11.png?fit=1200%2C675&quality=80&ssl=1"
+      },
+      "score": 5,
+      "category": "energy",
+      "reason": "Solar project switched on; regional but ordinary, a routine project",
+      "keptOn": "2026-12-14"
+    },
+    {
+      "item": {
+        "id": "51225700336f",
+        "title": "Diet quality matters more than food processing for heart health",
+        "url": "https://www.news-medical.net/news/20261213/Diet-quality-matters-more-than-food-processing-for-heart-health.aspx",
+        "sourceId": "news-medical",
+        "sourceName": "News-Medical",
+        "rssCategories": [],
+        "publishedAt": "2026-12-14T04:22:04.000Z",
+        "description": "Overall diet quality is more important to lowering risk of major cardiometabolic diseases than the processing levels of the overall diet, according to a new study led by Harvard T.H. Chan School of Public Health.",
+        "imageUrl": "https://www.news-medical.net/image-handler/picture/2014/9/Diet_2_9b6d2e9b427b4bb2a6581f30c045ead9-620x480.jpg"
+      },
+      "score": 5,
+      "category": "wellbeing",
+      "reason": "Diet study with no stated number; ordinary finding",
+      "keptOn": "2026-12-14"
+    },
+    {
+      "item": {
+        "id": "e2fe0552331c",
+        "title": "Fecal microbiota transplantation helps prevent severe GVHD after stem cell transplant",
+        "url": "https://www.news-medical.net/news/20261213/Fecal-microbiota-transplantation-helps-prevent-severe-GVHD-after-stem-cell-transplant.aspx",
+        "sourceId": "news-medical",
+        "sourceName": "News-Medical",
+        "rssCategories": [],
+        "publishedAt": "2026-12-14T03:15:26.000Z",
+        "description": "Patients who received purified microbes from the stool of a healthy donor (a treatment known as fecal microbiota transplantation, or FMT) were less likely to experience higher-grade forms of graft-versus-host disease (GVHD) compared with those who received a placebo following stem cell transplantation, according to the results of a trial presented at the 68th American Society of Hematology (ASH) Annual Meeting and Exposition.",
+        "imageUrl": "https://www.news-medical.net/image-handler/picture/2017/6/Anatomical_structure_of_biological_animal_cell_with_organelles-eranicle_1d73b50575dc4546875a4a2fc7d429a6-620x480.jpg"
+      },
+      "score": 5,
       "category": "health",
-      "reason": "Trial cuts sickle cell hospitalizations and deaths by 34%",
-      "keptOn": "2026-12-13"
+      "reason": "Trial for a niche transplant complication; narrow",
+      "keptOn": "2026-12-14"
+    },
+    {
+      "item": {
+        "id": "729f1206e3af",
+        "title": "Dual-target CAR-T therapy achieves high remission rates in resistant B-ALL",
+        "url": "https://www.news-medical.net/news/20261213/Dual-target-CAR-T-therapy-achieves-high-remission-rates-in-resistant-B-ALL.aspx",
+        "sourceId": "news-medical",
+        "sourceName": "News-Medical",
+        "rssCategories": [],
+        "publishedAt": "2026-12-14T03:06:21.000Z",
+        "description": "Cancer cells were eradicated in a high proportion of patients with treatment-resistant B-cell acute lymphoblastic leukemia (B-ALL) after they were infused with a combination of two separate chimeric antigen receptor T-cell (CAR-T) products targeting CD19 and CD22 proteins, according to the results of a phase I/II trial presented at the 68th American Society of Hematology (ASH) Annual Meeting and Exposition.",
+        "imageUrl": "https://www.news-medical.net/image-handler/picture/2014/7/Leukemia-620x480.jpg"
+      },
+      "score": 5,
+      "category": "health",
+      "reason": "Phase I/II leukemia result; small, early trial",
+      "keptOn": "2026-12-14"
+    },
+    {
+      "item": {
+        "id": "11ad7b5525ab",
+        "title": "Three-drug combination shows encouraging survival results in FLT3-mutated AML patients",
+        "url": "https://www.news-medical.net/news/20261213/Three-drug-combination-shows-encouraging-survival-results-in-FLT3-mutated-AML-patients.aspx",
+        "sourceId": "news-medical",
+        "sourceName": "News-Medical",
+        "rssCategories": [],
+        "publishedAt": "2026-12-14T02:58:57.000Z",
+        "description": "Patients with acute myeloid leukemia (AML) with FLT3 mutations saw high rates of cancer remission and overall survival when the drug gilteritinib was added to venetoclax plus azacitidine, a standard regimen for patients ineligible for intensive chemotherapy, according to the results of a phase I/II trial presented at the 68th American Society of Hematology (ASH) Annual Meeting and Exposition.",
+        "imageUrl": "https://www.news-medical.net/image-handler/picture/2014/7/Chemo_Vials-620x480.jpg"
+      },
+      "score": 5,
+      "category": "health",
+      "reason": "Small phase I/II leukemia trial; early results",
+      "keptOn": "2026-12-14"
+    },
+    {
+      "item": {
+        "id": "b72388e14040",
+        "title": "Electrification gathers steam as Queensland recycler wins federal support to get off gas",
+        "url": "https://reneweconomy.com.au/electrification-gathers-steam-as-queensland-recycler-wins-federal-support-to-get-off-gas/",
+        "sourceId": "reneweconomy",
+        "sourceName": "RenewEconomy",
+        "rssCategories": [
+          "Electrification",
+          "Policy & Planning"
+        ],
+        "publishedAt": "2026-12-14T01:40:04.000Z",
+        "description": "A Queensland textile recycler has secured Arena funding to swap out its gas-based process steam technology for high-efficiency electric heat pumps.",
+        "imageUrl": "https://reneweconomy.com.au/wp-content/uploads/2026/12/BlockTexx_operators-scaled-1.jpg"
+      },
+      "score": 5,
+      "category": "energy",
+      "reason": "Single recycler gets funding for heat pumps, one site",
+      "keptOn": "2026-12-14"
+    },
+    {
+      "item": {
+        "id": "ee53e794ce52",
+        "title": "What matters most in life? 131,000 people share their priorities",
+        "url": "https://www.news-medical.net/news/20261213/What-matters-most-in-life-131000-people-share-their-priorities.aspx",
+        "sourceId": "news-medical",
+        "sourceName": "News-Medical",
+        "rssCategories": [],
+        "publishedAt": "2026-12-13T23:14:00.000Z",
+        "description": "An analysis of 131,487 adults across 22 countries found that being a good person received the highest average importance rating, narrowly ahead of health and relationships, while attitudes towards money and spirituality varied more widely. The findings suggest that fundamental human values may be widely shared across cultures, with demographic differences and societal conditions associated with variations in perceived importance.",
+        "imageUrl": "https://www.news-medical.net/images/news/ImageForNews_854176_17972035720339210.png"
+      },
+      "score": 5,
+      "category": "wellbeing",
+      "reason": "Large values survey; interesting but no striking result",
+      "keptOn": "2026-12-14"
+    },
+    {
+      "item": {
+        "id": "af7a358c2749",
+        "title": "Healthy diet, even with certain ultra-processed foods, linked to lower risk of heart disease",
+        "url": "https://medicalxpress.com/news/2026-12-healthy-diet-ultra-foods-linked.html",
+        "sourceId": "medicalxpress",
+        "sourceName": "Medical Xpress",
+        "rssCategories": [
+          "Nutrition & Healthy eating"
+        ],
+        "publishedAt": "2026-12-13T23:00:02.000Z",
+        "description": "People who eat a healthy plant-based diet have a lower risk of heart disease, type 2 diabetes and death, regardless of whether the diet contains higher amounts of ultra-processed foods (UPFs), such as whole grains, cold breakfast cereals and other \"high-quality\" UPFs, according to a new study published in the European Heart Journal.",
+        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/fresh-fruits-and-veget.jpg"
+      },
+      "score": 5,
+      "category": "wellbeing",
+      "reason": "Large diet study, but no clear numbered benefit stated",
+      "keptOn": "2026-12-14"
+    },
+    {
+      "item": {
+        "id": "acfae67541b0",
+        "title": "Scientists capture the first moments of electron motion in liquids",
+        "url": "https://phys.org/news/2026-12-scientists-capture-moments-electron-motion.html",
+        "sourceId": "physorg",
+        "sourceName": "Phys.org",
+        "rssCategories": [
+          "Physical Chemistry"
+        ],
+        "publishedAt": "2026-12-13T22:40:02.000Z",
+        "description": "Water is central to chemistry and life, yet how electrons move through it in the first moments after being released by light remains a fundamental scientific challenge. Now, an international research team has found a way to track electrons moving through water and other liquids on a timescale of just a few billionths of a billionth of a second. The breakthrough offers a new way to investigate the earliest stages of chemical and biological processes, which often begin with electrons in motion.",
+        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/scientists-capture-the.jpg"
+      },
+      "score": 5,
+      "category": "science",
+      "reason": "Real physics finding, but too technical for a general reader",
+      "keptOn": "2026-12-14"
+    },
+    {
+      "item": {
+        "id": "4aa776949063",
+        "title": "CATL inaugurates 6.9 GWh battery plant in Indonesia",
+        "url": "https://www.pv-magazine-australia.com/2026/12/14/catl-inaugurates-6-9-gwh-battery-plant-in-indonesia/",
+        "sourceId": "pv-magazine-australia",
+        "sourceName": "pv magazine Australia",
+        "rssCategories": [
+          "Technology & Products",
+          "Batteries",
+          "Energy Storage",
+          "manufacturing"
+        ],
+        "publishedAt": "2026-12-13T22:12:11.000Z",
+        "description": "The facility will expand to 15 GWh of annual capacity and support energy storage deployment under Indonesia’s 100 GW solar program.",
+        "detail": "Chinese battery manufacturer Contemporary Amperex Technology Co., Limited (CATL) and its Indonesian partners have inaugurated a battery manufacturing facility in Karawang, West Java, with an initial annual production capacity of 6.9 GWh. CATL told ESS News that the facility will manufacture lithium iron phosphate (LFP) batteries for stationary energy storage applications and that further capacity expansion is planned. The plant’s total annual production capacity is expected to reach 15 GWh. Indonesian President Prabowo Subianto officiated at the inauguration ceremony on December 9, unveiling the facility’s first battery cell products approximately 17 months after construction began in June 2025. Indonesian president Prabowo Subianto at the ceremony | Image: CATL Operated by joint venture PT Contemporary Amperex Technology Indonesia Battery (CATIB), the facility is designed to manufacture battery cells and modules for electric vehicles, motorcycles, marine vessels and battery energy storage systems (BESS). The plant forms part of the Indonesia Battery Integration Project, a strategic partnership between CATL’s subsidiary Ningbo Contemporary Brunp Lygend (CBL), Indonesian state-owned mining company PT Aneka Tambang (ANTAM) and Indonesia Battery Corporation (IBC). With a planned total investment of nearly 9.2 billion (USD 6 billion), the integrated project spans more than 2,000 hectares across West Java and North Maluku, covering nickel mining and processing, battery materials production, cell manufacturing and battery recycling. Alongside the battery plant inauguration, construction began on a high-pressure acid leaching (HPAL) facility and a battery materials facility in East Halmahera, North Maluku. The HPAL facility represents an investment of $1.63 billion and will process nickel resources into intermediate materials for battery production. While the broader industrial project is largely built around Indonesia’s abundant nickel resources, the inclusion of...",
+        "imageUrl": "https://www.ess-news.com/wp-content/uploads/2026/12/Prabowo-Subianto-President-of-the-Republic-of-Indonesia-01-1024x579-jpg.avif"
+      },
+      "score": 5,
+      "category": "energy",
+      "reason": "Battery factory opens; large but ordinary industrial news",
+      "keptOn": "2026-12-14"
+    },
+    {
+      "item": {
+        "id": "1c35435af1ff",
+        "title": "Starship’s giant booster reaches Florida as SpaceX prepares second launch site",
+        "url": "https://interestingengineering.com/space/starship-booster-arrives-florida",
+        "sourceId": "interesting-engineering",
+        "sourceName": "Interesting Engineering",
+        "rssCategories": [
+          "Space"
+        ],
+        "publishedAt": "2026-12-13T18:54:23.000Z",
+        "description": "SpaceX is bringing its most ambitious rocket closer to a second launch site, potentially changing...",
+        "detail": "SpaceX is bringing its most ambitious rocket closer to a second launch site, potentially changing the scale of spaceflight operations on Florida’s Space Coast. The company’s Super Heavy booster, part of its Starship launch system, the world’s most powerful rocket, has arrived at Port Canaveral, marking a major step toward the first Starship launch from Florida. The move is more than a change of launch location: it could help SpaceX expand its launch operations, support future lunar missions, and bring the world’s largest rocket to a new part of the US space industry. A second launch site means more The arriving booster, identified as Booster 24, traveled from Texas aboard the barge You’ll Thank Me Later . SpaceX had shipped it earlier in the week, and footage shared by NASASpaceflight captured its arrival at Port Canaveral on Saturday. The booster reached Florida without its engines. SpaceX plans to conduct initial checks at Kennedy Space Center before installing the engines and moving it to Launch Complex 39A. There, the company will carry out ground tests, including a test firing, to check whether the massive rocket is ready for flight. Welcome to Florida, Booster 24. Starship East Coast Operations milestone. You'll Thank Me Later. Jerry Pike ( @JerryPikePhoto ) drone views. LIVE: https://t.co/5ARSFn523H pic.twitter.com/Cj63JLP5Ha , NSF – NASASpaceflight.com (@NASASpaceflight) December 12, 2026 The move is particularly significant because Starship has so far been launched from SpaceX’s Starbase facility in Texas. Establishing operations in Florida would give the company another launch location and bring the vehicle closer to NASA’s Kennedy Space Center operations. Previous Starship flight preparations and recovery tests show how much work goes into making the launch system operational. It could also change the launch landscape on the Space Coast. Starship will be the largest rocket ever launched from Florida, making its arrival a significant development for a...",
+        "imageUrl": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/SpaceX-Starship-booster.jpg"
+      },
+      "score": 5,
+      "category": "science",
+      "reason": "Rocket booster transport step; routine logistics, no real milestone",
+      "keptOn": "2026-12-14"
     },
     {
       "item": {
@@ -270,6 +544,24 @@
       "category": "science",
       "reason": "Useful irrigation tech, but no stated scale or result yet",
       "keptOn": "2026-12-13"
+    },
+    {
+      "item": {
+        "id": "9684bc6f4861",
+        "title": "Doomslayer: Retirement Problem, Safer Water, Weight Loss Drug",
+        "url": "https://humanprogress.org/doomslayer-retirement-problem-safer-water-weight-loss-drug/",
+        "sourceId": "human-progress",
+        "sourceName": "Human Progress",
+        "rssCategories": [],
+        "publishedAt": "2026-12-13T05:00:00.000Z",
+        "description": "Sign up for our newsletter to receive these posts in your inbox. Economics & Development The share of Brazilians living in poverty fell from 38.9 percent in 2021 to 24.8 percent in 2025. Last year saw the fourth consecutive annual decline and the lowest rate since the series began in 2012. The measure uses the...",
+        "detail": "Sign up for our newsletter to receive these posts in your inbox. Economics & Development The share of Brazilians living in poverty fell from 38.9 percent in 2021 to 24.8 percent in 2025 . Last year saw the fourth consecutive annual decline and the lowest rate since the series began in 2012. The measure uses the World Bank’s upper-middle-income poverty line, which is set at $8.30 per person per day, in 2021 dollars adjusted for purchasing power. Extreme poverty is becoming concentrated in a single region. The World Bank projects that by 2030, fewer than 3 percent of people outside sub-Saharan Africa will live on less than $3 a day, adjusted for purchasing power. In sub-Saharan Africa, the World Bank expects the extreme poverty rate to fall from 43 percent in 2026 to around 40 percent in 2030, which would put the global rate near 9 percent that year. Energy & Environment The number of active household connections for bottled cooking gas in India more than doubled between 2014 and 2026, from 145 million to 334 million. In India and other developing countries, gas typically replaces solid fuels such as firewood, dried dung, and crop residue, reducing air pollution and saving lives . Eastern Pacific leatherback turtles, which make up one of the world’s most endangered sea turtle populations, may be adapting to warming seas by expanding their nesting grounds to cooler coastlines. During the 2025–26 nesting season, researchers recorded at least 30 nests on beaches in Ecuador, the most ever documented there in a single season. Those beaches lie more than 1,000 miles from the turtles’ usual nesting grounds in Mexico and Costa Rica. The International Union for Conservation of Nature , which maintains the Red List of Threatened Species, has moved the Arabian oryx and the sei whale to lower-risk categories following population recoveries . The oryx, a desert antelope hunted to extinction in the wild in the 1970s, moved from Vulnerable to Near Threatened after captive breeding...",
+        "imageUrl": "https://humanprogress.org/wp-content/uploads/2026/12/doomslayer-progress-roundup-2026-12-13-01.jpg"
+      },
+      "score": 5,
+      "category": "poverty",
+      "reason": "Roundup; Brazil poverty drop is strong but buried",
+      "keptOn": "2026-12-14"
     },
     {
       "item": {
@@ -384,6 +676,23 @@
       "category": "community",
       "reason": "Local tram line reopens; real but ordinary, one city",
       "keptOn": "2026-12-13"
+    },
+    {
+      "item": {
+        "id": "b6a95657a800",
+        "title": "Experimental drug epeleuton cuts annualized pain crises in sickle cell patients",
+        "url": "https://www.news-medical.net/news/20261212/Experimental-drug-epeleuton-cuts-annualized-pain-crises-in-sickle-cell-patients.aspx",
+        "sourceId": "news-medical",
+        "sourceName": "News-Medical",
+        "rssCategories": [],
+        "publishedAt": "2026-12-12T16:26:00.000Z",
+        "description": "People living with sickle cell disease who took the experimental drug epeleuton experienced a significant reduction in their estimated annualized rate of vaso-occlusive crises (VOCs) leading to a healthcare visit, according to the results of a phase II trial presented at the 68th American Society of Hematology (ASH) Annual Meeting and Exposition.",
+        "imageUrl": "https://www.news-medical.net/image-handler/picture/2017/1/Red_blood_cells_of_sickle_cell_anaemia_disease_and_normal_cells-extender_01_0d9c43794bdf4739a4b36572e609f2c7-620x480.jpg"
+      },
+      "score": 5,
+      "category": "health",
+      "reason": "Early experimental sickle cell trial, no striking numbers stated",
+      "keptOn": "2026-12-14"
     },
     {
       "item": {

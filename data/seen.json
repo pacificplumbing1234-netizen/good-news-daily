@@ -7884,8 +7884,9 @@
     },
     "37ea5d43a887": {
       "url": "https://www.sciencedaily.com/releases/2026/12/261209235644.htm",
-      "date": "2026-12-13",
-      "r": "reserved"
+      "date": "2026-12-14",
+      "r": "published",
+      "t": "Astronomers discover a record-breaking pair of supermassive black holes"
     },
     "1187cc5eb53d": {
       "url": "https://www.sciencedaily.com/releases/2026/12/261212012810.htm",
@@ -8269,8 +8270,9 @@
     },
     "2dd4d198ed70": {
       "url": "https://www.universetoday.com/articles/chinese-probe-collects-sample-from-rocky-asteroid-so-whats-next",
-      "date": "2026-12-13",
-      "r": "reserved"
+      "date": "2026-12-14",
+      "r": "published",
+      "t": "Chinese Probe Collects Sample From Rocky Asteroid — So What's Next?"
     },
     "b6447720b876": {
       "url": "https://www.earth.com/space/millions-of-tomato-seeds-spent-nearly-six-years-circling-earth-then-went-to-schools-to-be-planted/",
@@ -8694,13 +8696,15 @@
     },
     "e6fb0bf2ba63": {
       "url": "https://www.news-medical.net/news/20261212/Monthly-exchange-transfusions-reduce-complications-in-high-risk-sickle-cell-patients.aspx",
-      "date": "2026-12-13",
-      "r": "reserved"
+      "date": "2026-12-14",
+      "r": "published",
+      "t": "Monthly exchange transfusions reduce complications in high-risk sickle cell patients"
     },
     "6701f3425b65": {
       "url": "https://www.news-medical.net/news/20261212/Dual-immunotherapy-cuts-multiple-myeloma-progression-or-death-risk-by-8925.aspx",
-      "date": "2026-12-13",
-      "r": "reserved"
+      "date": "2026-12-14",
+      "r": "published",
+      "t": "Dual immunotherapy cuts multiple myeloma progression or death risk by 89%"
     },
     "8c14f76ca57f": {
       "url": "https://interestingengineering.com/space/esa-hera-spacecraft-onboard-cameras-navigation",
@@ -8709,8 +8713,9 @@
     },
     "e2128a874387": {
       "url": "https://www.earth.com/animals/smithsonian-drawer-fossil-skull-earliest-airborne-hearing/",
-      "date": "2026-12-13",
-      "r": "reserved"
+      "date": "2026-12-14",
+      "r": "published",
+      "t": "A fossil skull dug up in Texas in 1989 holds the earliest evidence of land animals hearing through the air"
     },
     "4965e00c215b": {
       "url": "https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year/",
@@ -8719,13 +8724,13 @@
     },
     "1542ebc1a564": {
       "url": "https://www.thehistoryblog.com/archives/77557",
-      "date": "2026-12-13",
-      "r": "reserved"
+      "date": "2026-12-14",
+      "r": "rejected"
     },
     "889be1a637b2": {
       "url": "https://www.genengnews.com/topics/genome-editing/red-wave-new-study-shows-blood-exchange-benefits-adults-with-sickle-cell-disease/",
-      "date": "2026-12-13",
-      "r": "reserved"
+      "date": "2026-12-14",
+      "r": "rejected"
     },
     "43e45db7abf9": {
       "url": "https://phys.org/news/2026-12-marine-threaten-coral-reefs-years.html",
@@ -8750,6 +8755,1416 @@
       "date": "2026-12-13",
       "r": "published",
       "t": "Humpback whales use massive fins as radiators to avoid overheating in Hawaiʻi"
+    },
+    "78d1992f041c": {
+      "url": "https://news.mongabay.com/2026/12/in-south-africa-sighting-of-long-lost-crab-highlights-a-new-way-to-assess-mangrove-restoration/",
+      "date": "2026-12-14",
+      "r": "published",
+      "t": "In South Africa, sighting of long-lost crab highlights a new way to assess mangrove restoration"
+    },
+    "2d8a7a8554d0": {
+      "url": "https://phys.org/news/2026-12-ai-detector-pangram-scandals-roil.html",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "f44cc0959b5e": {
+      "url": "https://phys.org/news/2026-12-dozens-sea-turtles-dead-philippine.html",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "f921b75dc605": {
+      "url": "https://phys.org/news/2026-12-dog-human-longevity-patterns.html",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "78592f4e2b68": {
+      "url": "https://phys.org/news/2026-12-arctic-greening-worsening-ocean-acidification.html",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "acfae67541b0": {
+      "url": "https://phys.org/news/2026-12-scientists-capture-moments-electron-motion.html",
+      "date": "2026-12-14",
+      "r": "reserved"
+    },
+    "8d89aeb73caf": {
+      "url": "https://phys.org/news/2026-12-slave-human-skin-paperwork-africans.html",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "61d4929c3bad": {
+      "url": "https://phys.org/news/2026-12-climate-financial-reward.html",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "474d3c115172": {
+      "url": "https://medicalxpress.com/news/2026-12-smaller-protein-fast-food-weight.html",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "3a8e7871625f": {
+      "url": "https://medicalxpress.com/news/2026-12-scientists-toolkit-women-aging.html",
+      "date": "2026-12-14",
+      "r": "reserved"
+    },
+    "38cf1295b4a1": {
+      "url": "https://medicalxpress.com/news/2026-12-peru-declares-day-health-emergency.html",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "a856ddd11687": {
+      "url": "https://medicalxpress.com/news/2026-12-distinct-factors-underlying-suicide-workers.html",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "05320b609e32": {
+      "url": "https://medicalxpress.com/news/2026-12-atrial-fibrillation-cumulative-common-drugs.html",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "0b74cc4f96ca": {
+      "url": "https://medicalxpress.com/news/2026-12-mom-gut-health-biology-pregnancy.html",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "af7a358c2749": {
+      "url": "https://medicalxpress.com/news/2026-12-healthy-diet-ultra-foods-linked.html",
+      "date": "2026-12-14",
+      "r": "reserved"
+    },
+    "cc839e575fab": {
+      "url": "https://medicalxpress.com/news/2026-12-superagers-remarkable-brains-people-stay.html",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "d474ffee61b6": {
+      "url": "https://reasonstobecheerful.world/why-teachers-are-bringing-food-into-classrooms/",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "96e1b8548d35": {
+      "url": "https://thebetterindia.com/changemakers/india-tiger-conservation-project-tiger-mk-ranjitsinh-jhala-iucn-species-survival-commissions-lifetime-achievement-award-12906638",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "3bc6abdcfd6a": {
+      "url": "https://thebetterindia.com/culture/rasgulla-dispute-gi-tag-recipe-ownership-india-12899832",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "a0d1d0984f85": {
+      "url": "https://thebetterindia.com/governance/telangana-bharosa-centres-sexual-abuse-survivor-support-12899938",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "b62fe48ba1d2": {
+      "url": "https://www.canarymedia.com/articles/clean-energy/pennsylvania-dems-unveil-a-100-day-plan-for-clean-affordable-energy",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "f074617e49c8": {
+      "url": "https://www.canarymedia.com/articles/solar/floating-solar-ohio-reservoirs",
+      "date": "2026-12-14",
+      "r": "reserved"
+    },
+    "e7de6cd8265e": {
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168986",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "78c542f4cb95": {
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168994",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "dbca27633f25": {
+      "url": "https://science.nasa.gov/image-article/apod/apod-2026-december-14-wings-of-the-seagull-nebula/",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "15b37a160d4d": {
+      "url": "https://science.nasa.gov/earth/earth-observatory/record-heat-in-californias-coastal-waters/",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "d5be683fbb00": {
+      "url": "https://grist.org/energy/montana-coal-company-threatens-legal-action-over-cleanup-costs/",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "df4661ab749c": {
+      "url": "https://grist.org/science/november-heat-record-map-ugly-red/",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "39131774aee9": {
+      "url": "https://ww2.kqed.org/news/2026/12/14/best-of-2026-can-benicia-be-a-model-for-post-refinery-towns/",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "f97fc9f0a1f5": {
+      "url": "https://ww2.kqed.org/news/2026/12/13/oakland-roots-celebrate-one-last-hurrah/",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "a3062ca25a81": {
+      "url": "https://ww2.kqed.org/news/2026/12/13/brentwood-settles-for-7-5m-in-womans-death-after-arrest/",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "a4cea870b63a": {
+      "url": "https://ww2.kqed.org/news/2026/12/13/family-of-backcountry-skier-killed-in-california-avalanche-files-lawsuit-against-guides/",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "51d960129ab4": {
+      "url": "https://ourworldindata.org/cyberattacks",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "9684bc6f4861": {
+      "url": "https://humanprogress.org/doomslayer-retirement-problem-safer-water-weight-loss-drug/",
+      "date": "2026-12-14",
+      "r": "reserved"
+    },
+    "f6710ed78b8f": {
+      "url": "https://nextcity.org/urbanist-news/next-citys-top-stories-on-anti-displacement-solutions-in-2026",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "01ceedb00e7f": {
+      "url": "https://reneweconomy.com.au/gas-pipeline-group-raising-funds-to-fast-track-delivery-of-more-gas-turbines/",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "96c9df617f06": {
+      "url": "https://reneweconomy.com.au/hearing-into-one-of-australias-most-contested-wind-projects-fails-to-draw-much-of-a-crowd/",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "f8311f832179": {
+      "url": "https://reneweconomy.com.au/strap-in-industry-warns-of-another-home-battery-boom-cycle-ahead-of-2027-changes-to-rebate/",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "61047c7aacb8": {
+      "url": "https://reneweconomy.com.au/webinar-new-battery-chemistry-for-a-hot-market/",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "b72388e14040": {
+      "url": "https://reneweconomy.com.au/electrification-gathers-steam-as-queensland-recycler-wins-federal-support-to-get-off-gas/",
+      "date": "2026-12-14",
+      "r": "reserved"
+    },
+    "8d5a4b1a24a7": {
+      "url": "https://reneweconomy.com.au/new-australian-solar-thermal-tech-aims-to-slash-gas-use-at-remote-mine-backed-by-gina-rinehart/",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "c6bb82e55a7c": {
+      "url": "https://www.pv-magazine.com/2026/12/14/zambias-solar-project-pipeline-surpasses-20-gw/",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "407146bd7674": {
+      "url": "https://www.pv-magazine.com/2026/12/14/south-korean-grid-operator-tests-remote-voltage-control-on-solar-plant/",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "1dd219f6e2a2": {
+      "url": "https://www.pv-magazine.com/2026/12/14/portugal-raises-2030-renewable-energy-target-to-49/",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "6412473186a2": {
+      "url": "https://www.pv-magazine.com/2026/12/14/armenia-clarifies-solar-connection-rules-amid-quota-uncertainty/",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "46601f9eae90": {
+      "url": "https://www.pv-magazine.com/2026/12/14/silicon-cigs-tandem-solar-cell-based-on-transparent-indium-tin-oxide-layer-achieves-23-efficiency/",
+      "date": "2026-12-14",
+      "r": "reserved"
+    },
+    "a0ab756e9ed7": {
+      "url": "https://www.pv-magazine.com/2026/12/14/uk-residential-batteries-are-on-a-charge/",
+      "date": "2026-12-14",
+      "r": "reserved"
+    },
+    "3a8ddf10d2ad": {
+      "url": "https://www.pv-magazine.com/2026/12/14/us-heat-pump-startup-raises-320-million-in-funding-round/",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "83b4889ff8a9": {
+      "url": "https://www.pv-magazine.com/2026/12/14/gopin-semicon-to-expand-into-solar-ingot-and-wafer-manufacturing/",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "5f3c8540f9e5": {
+      "url": "https://www.pv-magazine.com/2026/12/14/vertis-origin-australian-ci-energy-partnership/",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "e26041709457": {
+      "url": "https://sfstandard.com/2026/12/13/olivia-kim-quinn-rally-mccoppin-square-cbp-officer/",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "11e24b967cdd": {
+      "url": "https://sfstandard.com/2026/12/13/49ers-clinch-nfc-west-beat-rams-27-12/",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "2ee67d3a7db9": {
+      "url": "https://sfstandard.com/2026/12/13/49ers-nfc-west-champions-win-over-rams/",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "a49b2afa7bc7": {
+      "url": "https://sfstandard.com/2026/12/13/power-play-supe-rising-operator/",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "5a6dc547d5ba": {
+      "url": "https://sfstandard.com/2026/12/13/49ers-clinch-nfc-west-brock-purdy-offense-rams/",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "b3dfcde569df": {
+      "url": "https://happyeconews.com/the-international-permaculture-convergence/",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "089cb77e14ec": {
+      "url": "https://happyeconews.com/climate-adaptation-funding-for-east-africa/",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "ef65956a64ff": {
+      "url": "https://www.psypost.org/an-approved-dry-eye-drug-eased-autism-related-behaviors-in-adult-mice-by-targeting-an-unexpected-cell-type/",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "764ab7e55a05": {
+      "url": "https://www.psypost.org/archaeologists-unearthed-a-two-headed-snake-handle-at-a-roman-villa-in-spain-the-9-inch-clay-vessel-points-to-an-eastern-household-cult-about-2000-years-ago/",
+      "date": "2026-12-14",
+      "r": "published",
+      "t": "Archaeologists unearthed a two-headed snake handle at a Roman villa in Spain. The 9-inch clay vessel points to an eastern household cult about 2,000 years ago"
+    },
+    "8c469d039ea5": {
+      "url": "https://www.psypost.org/touching-grass-may-lower-blood-pressure-and-reduce-anxiety-in-young-adults/",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "fef1c8757797": {
+      "url": "https://www.psypost.org/psychology-says-parents-who-keep-the-same-holiday-traditions-alive-every-year-may-be-driven-by-something-researchers-only-recently-uncovered/",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "283dc2c33b90": {
+      "url": "https://www.news-medical.net/news/20261214/Cancer-survivor-graduates-as-a-doctor-to-serve-regional-community.aspx",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "51225700336f": {
+      "url": "https://www.news-medical.net/news/20261213/Diet-quality-matters-more-than-food-processing-for-heart-health.aspx",
+      "date": "2026-12-14",
+      "r": "reserved"
+    },
+    "ad4dd9843761": {
+      "url": "https://www.news-medical.net/news/20261213/Investigational-vaccine-boosts-CAR-T-cell-expansion-in-aggressive-lymphoma-patients.aspx",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "e2fe0552331c": {
+      "url": "https://www.news-medical.net/news/20261213/Fecal-microbiota-transplantation-helps-prevent-severe-GVHD-after-stem-cell-transplant.aspx",
+      "date": "2026-12-14",
+      "r": "reserved"
+    },
+    "729f1206e3af": {
+      "url": "https://www.news-medical.net/news/20261213/Dual-target-CAR-T-therapy-achieves-high-remission-rates-in-resistant-B-ALL.aspx",
+      "date": "2026-12-14",
+      "r": "reserved"
+    },
+    "11ad7b5525ab": {
+      "url": "https://www.news-medical.net/news/20261213/Three-drug-combination-shows-encouraging-survival-results-in-FLT3-mutated-AML-patients.aspx",
+      "date": "2026-12-14",
+      "r": "reserved"
+    },
+    "db042fad879b": {
+      "url": "https://www.news-medical.net/news/20261213/Nearly-4025-of-blood-cancer-patients-receiving-CAR-T-therapy-report-financial-toxicity.aspx",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "2155e020ebd7": {
+      "url": "https://www.news-medical.net/news/20261213/Vietnam-veterans-exposed-to-Agent-Orange-face-higher-risk-of-myelodysplastic-syndromes.aspx",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "6639fb64562f": {
+      "url": "https://nicenews.com/environment/127th-audubon-christmas-bird-count-2026/",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "71b39e5467af": {
+      "url": "https://www.theguardian.com/global-development/gallery/2026/dec/14/what-the-floods-left-behind-survivors-in-nepal-search-for-hope-among-the-ruins-in-pictures",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "d2aa0647303e": {
+      "url": "https://civileats.com/2026/12/14/food-should-not-be-a-luxury-item/",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "42eabe2842f5": {
+      "url": "https://civileats.com/2026/12/14/the-most-subversive-thing-you-can-do/",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "ef6715067338": {
+      "url": "https://neurosciencenews.com/sex-differences-visual-multiple-sclerosis-32487/",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "84dd2bae45b4": {
+      "url": "https://usa.streetsblog.org/2026/12/14/when-a-deadly-road-lands-a-city-in-court-and-when-it-doesnt",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "cacf637f34a3": {
+      "url": "https://usa.streetsblog.org/2026/12/14/mondays-headlines-muse-on-zoning",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "f8613ccce7e9": {
+      "url": "https://www.planetizen.com/news/2026/12/139065-what-urban-disobedience-and-what-can-planners-learn-it",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "df2879c9e625": {
+      "url": "https://www.csmonitor.com/USA/Politics/2026/1214/adam-hamilton-senate-bipartisan?icid=rss",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "ecddf17b09ca": {
+      "url": "https://www.csmonitor.com/World/2026/1214/reporters-on-the-job-1214?icid=rss",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "97223abfe000": {
+      "url": "https://www.csmonitor.com/World/2026/1214/south-korea-chile-sudan-fela-kuti?icid=rss",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "f95284d8d3e7": {
+      "url": "https://www.csmonitor.com/World/Asia-Pacific/2026/1213/Japan-princess-aiko-gender-equality?icid=rss",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "2408c7e3ab18": {
+      "url": "https://www.upworthy.com/woman-writes-her-own-funny-obituary-ex1/",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "e4ddbc10ba7f": {
+      "url": "https://www.upworthy.com/washing-jeans-debate-finally-solved-by-levis-ceo-ex1/",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "f638f76cd825": {
+      "url": "https://www.upworthy.com/why-do-we-eat-chicken-duck-and-quail-eggs-but-not-turkey-eggs-ex1/",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "5972a6a10db3": {
+      "url": "https://www.theguardian.com/environment/2026/dec/14/country-diary-1926-mischievous-raven-called-beelzebub",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "70ed7ff1a8de": {
+      "url": "https://www.theguardian.com/environment/2026/dec/14/country-diary-a-fleeting-glimpse-of-an-otter-just-metres-from-our-window",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "81ba4f0fc433": {
+      "url": "https://www.theguardian.com/environment/2026/dec/14/poland-biaowieza-europe-last-primeval-forest-wildwood-aoe",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "42d413ffd0eb": {
+      "url": "https://hechingerreport.org/at-colleges-the-holidays-are-dropout-time-for-hundreds-of-thousands-of-students-especially-freshmen/",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "b93dc359a1c3": {
+      "url": "https://hechingerreport.org/opinion-education-more-than-for-jobs-and-careers-and-i-worry-we-are-forgetting-about-that/",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "822e6a23761c": {
+      "url": "https://www.chalkbeat.org/detroit/2026/12/14/experts-want-certified-librarians-to-lead-new-dpscd-litearcy-effort/",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "0277f3671a0f": {
+      "url": "https://edsource.org/2026/a-california-teacher-of-the-year-inspires-fifth-graders-to-write-laws-produce-plays-be-confident-in-and-out-of-class/772204",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "5bcfc26e71c7": {
+      "url": "https://www.openculture.com/2026/12/what-the-odysseys-awkward-editing-reveals-about-christopher-nolans-artistic-ambition.html",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "0c572722c665": {
+      "url": "https://www.openculture.com/2026/12/why-scientists-cant-recreate-the-sound-of-stradivarius-violins-the-mystery-of-their-inimitable-sound.html",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "149410905a75": {
+      "url": "https://www.nature.com/articles/d41586-026-04039-2",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "df1cd68a8b29": {
+      "url": "https://www.nature.com/articles/d41586-026-03458-5",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "555d3c66ac73": {
+      "url": "https://www.newscientist.com/article/2600823-what-the-maths-problems-ai-cant-solve-reveal-about-the-limits-of-knowledge/",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "5575d9d25249": {
+      "url": "https://www.newscientist.com/article/2603699-will-titan-be-the-first-place-humans-dive-in-the-ocean-of-another-world/",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "c840b9dde9d8": {
+      "url": "https://www.newscientist.com/article/2597660-the-brains-cleaning-system-is-being-boosted-in-innovative-and-risky-ways/",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "ddb741938c68": {
+      "url": "https://www.newscientist.com/article/2601601-could-liquid-flow-batteries-solve-the-energy-storage-crunch/",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "bf49bf548e44": {
+      "url": "https://www.energy-storage.news/video-the-next-generation-of-bess-from-integrated-storage-solutions-to-grid-forming-capabilities/",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "92d0eff43b82": {
+      "url": "https://www.ipsnews.net/2026/12/can-nigeria-break-the-cycle-of-womens-exclusion-from-its-parliament/",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "48e255e5fc5e": {
+      "url": "https://allafrica.com/stories/202612140312.html",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "43718d78d3d9": {
+      "url": "https://allafrica.com/stories/202612140089.html",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "a1d691a6ee23": {
+      "url": "https://allafrica.com/stories/202612140003.html",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "53d71b706ac8": {
+      "url": "https://globalvoices.org/2026/12/14/how-corporate-control-of-seeds-threatens-farmers-autonomy-in-bolivia/",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "34d93b99db23": {
+      "url": "https://newatlas.com/technology/kodak-microfilm-genus-archival-storage/",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "08bfd94cde32": {
+      "url": "https://newatlas.com/aircraft/us-senate-lifts-supersonic-ban-after-half-century/",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "f5a111cc445f": {
+      "url": "https://newatlas.com/engineering/inventor-marvel-hoverboard-china-song-xingyu/",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "60901253ff2d": {
+      "url": "https://interestingengineering.com/energy/chinas-typhoon-resistant-offshore-solar-plant",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "ad2697fc666a": {
+      "url": "https://interestingengineering.com/innovation/shiziyang-bridge-worlds-widest-catwalk",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "3bb29aa87aa2": {
+      "url": "https://interestingengineering.com/military/us-fighter-jet-controls-drone-wingman",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "f3535204e813": {
+      "url": "https://interestingengineering.com/culture/microsoft-azure-outage-hits-cloud-services",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "ad582efb1701": {
+      "url": "https://interestingengineering.com/science/river-to-uncover-how-waterways-change-course",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "2877d717352b": {
+      "url": "https://interestingengineering.com/military/china-fujian-carrier-third-catapult",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "1c35435af1ff": {
+      "url": "https://interestingengineering.com/space/starship-booster-arrives-florida",
+      "date": "2026-12-14",
+      "r": "reserved"
+    },
+    "957f2be2514b": {
+      "url": "https://www.livescience.com/archaeology/vikings/gustafsons-sleigh-1-200-year-old-majestic-snow-transportation-fit-for-a-viking-queen",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "cd66cd89bcb6": {
+      "url": "https://www.livescience.com/chemistry/why-are-glass-and-liquid-water-transparent",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "fdd83accef17": {
+      "url": "https://www.zmescience.com/science/news-science/relationships-harvard-happines-study-rep/",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "a7fe16c98710": {
+      "url": "https://techxplore.com/news/2026-12-australia-woolworths-cyberattack-millions-sales.html",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "430b6c4f6225": {
+      "url": "https://techxplore.com/news/2026-12-anthropic-ceo-dont-ai.html",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "3255a6e251a6": {
+      "url": "https://www.theguardian.com/science/2026/dec/14/starwatch-early-risers-treat-venus-brightens-pre-dawn",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "658414724e37": {
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/14/destroying-earth-biggest-nuclear-powers-space-trump-putin-xi",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "fc2d0628ceda": {
+      "url": "https://www.bbc.co.uk/news/articles/cjlydr0zdxvro",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "35d85c61a7de": {
+      "url": "https://www.bbc.co.uk/news/articles/cwyvd0j1ml0lo",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "34ebd798a443": {
+      "url": "https://www.npr.org/2026/12/14/nx-s1-6071930/chicken-lab-meat-cultivated-cells",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "0d69d518b03b": {
+      "url": "https://www.australiangeographic.com.au/history-culture/2026/12/guided-by-stars/",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "fe4ba2ed81be": {
+      "url": "https://www.australiangeographic.com.au/science-environment/2026/12/what-we-do-and-dont-know-about-el-nino/",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "06b227c2a599": {
+      "url": "https://www.dw.com/en/why-earthlings-want-new-rules-to-keep-companies-from-cluttering-space/a-80195154?maca=en-rss_en_science-22531-xml-mrss",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "11ef4bdba8b6": {
+      "url": "https://actu.epfl.ch/news/cede-devs-day-the-future-of-digital-education",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "83b4b2fedcbe": {
+      "url": "https://actu.epfl.ch/news/what-if-medicine-could-see-disease-before-it-happe",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "988819638e1a": {
+      "url": "https://actu.epfl.ch/news/paper-alert-stable-phase-pure-fapbi3-perovskite--2",
+      "date": "2026-12-14",
+      "r": "reserved"
+    },
+    "1a917745337f": {
+      "url": "https://actu.epfl.ch/news/elisabetta-cacace-joins-epfl-as-ambizione-fellow",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "3d8764690427": {
+      "url": "https://actu.epfl.ch/news/using-self-healing-chemistry-to-reconfigure-3d-pri",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "b44ead4870fd": {
+      "url": "https://healthpolicy-watch.news/rising-debt-universal-health-coverage/",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "f1ebbf002ef8": {
+      "url": "https://www.earth.com/science/scientists-want-ai-to-spot-the-hidden-connections-between-species/",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "f3ba2a6d9e8f": {
+      "url": "https://www.earth.com/lifestyle/why-you-should-never-spray-your-christmas-tree-with-bug-spray-according-to-entomologists/",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "897039c3a736": {
+      "url": "https://www.earth.com/lifestyle/people-facing-job-loss-or-burnout-may-benefit-from-online-group-therapy/",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "96fb61643435": {
+      "url": "https://www.universetoday.com/articles/a-new-framework-to-probe-short-lived-phase-of-binary-stars",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "d4323650244e": {
+      "url": "https://news.wisc.edu/winter-2026-commencement-keep-your-own-scoreboard/",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "b5de4bff0028": {
+      "url": "https://www.pv-magazine-australia.com/2026/12/14/csiro-spin-out-secures-arena-funding-to-scale-concentrated-solar-technology/",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "4ba5e3aed431": {
+      "url": "https://www.pv-magazine-australia.com/2026/12/14/vertis-teams-with-origin-on-400-million-distributed-energy-projects-program/",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "d67bc5b25d4e": {
+      "url": "https://www.pv-magazine-australia.com/2026/12/14/cis-tender-selection-shifts-to-more-mature-generation-portfolio/",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "9b3828f8a231": {
+      "url": "https://www.pv-magazine-australia.com/2026/12/14/octopus-reaches-construction-milestone-on-solar-battery-hybrid-project/",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "5e737eb9253d": {
+      "url": "https://www.pv-magazine-australia.com/2026/12/14/solars-next-frontier-is-not-cheaper-panels-its-the-machine-that-eats-the-electricity/",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "186847996b06": {
+      "url": "https://www.pv-magazine-australia.com/2026/12/14/rystad-forecasts-159-gw-of-new-battery-storage-and-462-gw-of-solar-in-2027/",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "4aa776949063": {
+      "url": "https://www.pv-magazine-australia.com/2026/12/14/catl-inaugurates-6-9-gwh-battery-plant-in-indonesia/",
+      "date": "2026-12-14",
+      "r": "reserved"
+    },
+    "81c41f00f8c3": {
+      "url": "https://www.pv-magazine-india.com/2026/12/14/the-missing-link-in-indias-renewable-energy-growth-is-access-to-timely-finance/",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "4e97e6b2240d": {
+      "url": "https://www.pv-magazine-india.com/2026/12/14/storage-will-fundamentally-change-the-role-renewable-energy-can-play-in-indias-power-system/",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "08173ae693f5": {
+      "url": "https://www.pv-magazine-india.com/2026/12/14/masdar-secures-0-02485-kwh-tariff-for-dubai-solar-plus-storage-project/",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "6e0e2c028e1a": {
+      "url": "https://www.pv-magazine-india.com/2026/12/14/pace-digitek-secures-187-5-mw-750-mwh-bess-epc-contract-from-coal-india/",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "a6c77f0e99f6": {
+      "url": "https://solarquarter.com/2026/12/14/greenko-begins-construction-of-1600-mw-pumped-storage-project-in-karnataka/",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "4050fb0b0280": {
+      "url": "https://www.pv-magazine-india.com/2026/12/14/the-next-evolution-for-solar-cells/",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "ca572a7f036c": {
+      "url": "https://www.pv-magazine-india.com/2026/12/14/the-hydrogen-stream-reolum-selects-eh2-for-200-mw-electrolyzer-in-spain/",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "51ffcc638f0a": {
+      "url": "https://www.ess-news.com/2026/12/14/saft-to-supply-200-mwh-of-bess-in-tepco-area-in-japan/",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "ace4a6379024": {
+      "url": "https://www.ess-news.com/2026/12/14/banpu-acquires-150-mw-300-mwh-battery-portfolio-in-australia/",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "16178da9b66a": {
+      "url": "https://www.ess-news.com/2026/12/14/uniper-secures-seven-year-deal-for-96-mw-of-battery-storage-flexibility-in-germany/",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "7f240eb2d02b": {
+      "url": "https://www.pv-magazine.com/2026/12/14/octopus-completes-panel-installation-at-australian-solar-storage-project/",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "7a7ce281549f": {
+      "url": "https://solarquarter.com/2026/12/14/acwa-power-reaches-financial-close-for-kuwaits-2700-mw-az-zour-north-power-project/",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "f4fa7c040b9b": {
+      "url": "https://solarquarter.com/2026/12/14/meghmani-group-signs-50-mw-renewable-energy-ppa-with-guvnl/",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "90da7fe0bc19": {
+      "url": "https://solarquarter.com/2026/12/14/scatec-begins-construction-of-123-mw-492-mwh-haru-battery-storage-project-in-south-africa/",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "876911165d12": {
+      "url": "https://solarquarter.com/2026/12/14/quanta-energy-develops-9-5-mw-solar-farm-for-crh-owned-cement-plant-in-poland/",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "3adace737f80": {
+      "url": "https://solarquarter.com/2026/12/14/tata-power-invests-inr-4-31-crore-to-establish-first-power-sector-gcc-in-odisha/",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "a094dfca8f79": {
+      "url": "https://solarquarter.com/2026/12/14/rmit-scientists-develop-scalable-method-to-improve-crystal-alignment-in-advanced-semiconductors/",
+      "date": "2026-12-14",
+      "r": "published",
+      "t": "RMIT Scientists Develop Scalable Method to Improve Crystal Alignment In Advanced Semiconductors"
+    },
+    "6e0f714aa7c7": {
+      "url": "https://solarquarter.com/2026/12/14/juniper-green-energy-commissions-26-4-mw-wind-capacity-signs-50-mw-gujarat-wind-ppa/",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "dbca80576186": {
+      "url": "https://solarquarter.com/2026/12/14/msedcl-floats-1000-mw-4000-mwh-standalone-bess-tender-under-phase-4-in-maharashtra/",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "6278d2d20413": {
+      "url": "https://solarquarter.com/2026/12/14/kerc-issues-draft-guidelines-for-captive-power-status-verification-in-karnataka/",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "965bcf3fd3f4": {
+      "url": "https://www.saurenergy.com/solar-energy-news/indian-green-stocks-dec-14-oil-price-drop-fails-to-spark-a-rally-12907141",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "e12f8acaad0e": {
+      "url": "https://www.saurenergy.com/solar-energy-news/fujiyama-power-systems-receives-esg-rating-of-56-from-cfc-finlease-12907063",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "ddba3414f8bf": {
+      "url": "https://www.saurenergy.com/solar-energy-news/chhattisgarh-offers-7-year-charge-waivers-for-solar-bess-projects-commissioned-by-2029-12907031",
+      "date": "2026-12-14",
+      "r": "published",
+      "t": "Chhattisgarh Offers 7-Year Charge Waivers for Solar-BESS Projects Commissioned by 2029"
+    },
+    "1825a0fe4882": {
+      "url": "https://www.saurenergy.com/solar-energy-blog/why-sodium-ion-batteries-are-still-in-the-game-they-dont-sweat-the-heat-12906392",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "593fff493863": {
+      "url": "https://www.saurenergy.com/solar-energy-news/insolare-energy-appoints-suketu-kumar-as-cfo-to-strengthen-financial-strategy-12906412",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "a25bba36f1eb": {
+      "url": "https://www.saurenergy.com/solar-energy-news/telangana-plans-solar-bess-microgrids-for-85-tribal-regions-targets-2020-households-12906498",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "6c5fd9d2f07c": {
+      "url": "https://www.saurenergy.com/solar-energy-news/maharashtra-discom-issues-4-gwh-bess-tender-with-four-hour-storage-one-cycle-12906187",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "dd0cce4fd93d": {
+      "url": "https://www.saurenergy.com/solar-energy-blog/listed-solar-manufacturers-highlight-the-telling-impact-of-cell-manufacturing-12906101",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "f85a83b251dc": {
+      "url": "https://www.saurenergy.com/solar-energy-news/waaree-renewable-technologies-appoints-madhavan-venkataveera-raghavan-as-ceo-12905961",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "cc20a14f1e47": {
+      "url": "https://www.saurenergy.com/solar-energy-news/nabard-gets-usd-200-mn-aiib-loan-to-finance-climate-projects-through-sub-loans-12905934",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "a709c7bc3b4d": {
+      "url": "https://www.saurenergy.com/solar-energy-news/dewa-gets-32-gw-of-solar-with-six-hour-storage-at-2485-us-cents-a-unit-12905931",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "e7f0561c9bef": {
+      "url": "https://www.saurenergy.com/solar-energy-news/adani-greenko-nhpc-renew-bet-on-odisha-for-psps-what-makes-the-state-attractive-12905927",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "ce049b3a8c5b": {
+      "url": "https://www.saurenergy.com/solar-energy-news/rystad-forecasts-a-return-to-growth-for-solar-in-2027-159-gw-bess-additions-in-2027-12899102",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "c677fc1f6433": {
+      "url": "https://www.saurenergy.com/solar-energy-news/pm-surya-ghar-20-five-things-to-watch-out-for-12905891",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "0578e291bdb4": {
+      "url": "https://dialogue.earth/en/climate/qa-what-could-make-the-climate-issue-more-real-to-people-than-health/",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "7bb37f3117fb": {
+      "url": "https://www.energylivenews.com/2026/12/14/houston-we-have-a-problem-europes-reliance-on-space/",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "1d259209d610": {
+      "url": "https://www.energylivenews.com/2026/12/14/russia-behind-energy-sector-cyber-attacks-says-prime-minister/",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "0954650c44e5": {
+      "url": "https://www.energylivenews.com/2026/12/14/government-to-cut-councils-bills-for-clearing-illegal-waste-sites/",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "5ed7986371ec": {
+      "url": "https://www.energylivenews.com/2026/12/14/wondering-what-2027-will-bring-for-energy-industry-leaders-give-their-predictions/",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "6ae0b4201d2a": {
+      "url": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/indianoil-akasa-air-join-hands-to-accelerate-sustainable-aviation-fuel-adoption-in-india/136723061",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "7a6bf56f0a0f": {
+      "url": "https://energy.economictimes.indiatimes.com/news/power/kp-group-forays-into-battery-manufacturing-with-5000-crore-investment/136722830",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "79f3e4f04721": {
+      "url": "https://renewablewatch.in/expert-take/gst-clarity-supreme-court-clarifies-gst-treatment-of-pre-2019-solar-epc-contracts-12906576",
+      "date": "2026-12-14",
+      "r": "reserved"
+    },
+    "436de1d54cef": {
+      "url": "https://renewablewatch.in/news/msedcl-tenders-4000-mwh-bess-12906551",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "21cfdb1d1bdf": {
+      "url": "https://renewablewatch.in/news/praj-industries-and-jk-india-eagritech-ink-mou-for-cbg-projects-12906536",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "cd29437cb1bb": {
+      "url": "https://renewablewatch.in/news/cumi-and-infineon-partner-on-sic-wafer-facility-in-india-12906524",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "2b53a948ca18": {
+      "url": "https://renewablewatch.in/news/nabard-and-aiib-sign-200-million-loan-agreement-12906509",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "bfb1a666ef21": {
+      "url": "https://renewablewatch.in/news/dewa-selects-masdar-for-solar-with-storage-project-in-dubai-12906502",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "3847e7fab105": {
+      "url": "https://renewablewatch.in/news/qair-signs-battery-supply-contracts-with-catl-in-poland-12906482",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "d9e19830d736": {
+      "url": "https://renewablewatch.in/news/ec-allocates-382-million-for-solar-projects-in-finland-and-bulgaria-12906469",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "1da911f3c21e": {
+      "url": "https://theenergyst.com/gridbeyond-marks-a-record-year-of-growth-as-global-energy-optimisation-business-expands/",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "e1eaad86bd34": {
+      "url": "https://theenergyst.com/uk-gets-first-public-five-minute-electric-car-chargers-in-be-ev-and-byd-group-partnership/",
+      "date": "2026-12-14",
+      "r": "published",
+      "t": "UK gets first public five-minute electric car chargers in Be.EV and BYD Group partnership"
+    },
+    "666568963665": {
+      "url": "https://www.sustainable-bus.com/electric-bus/switch-mobility-order-593-electric-buses-sai-green-projects-india/",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "0e4ccb479b29": {
+      "url": "https://metrorailnews.in/e10-shinkansen-india-bullet-train/",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "8a6b25a44782": {
+      "url": "https://metrorailnews.in/ahmedabad-bullet-train-station-review/",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "06e4464dd320": {
+      "url": "https://metrorailnews.in/guindy-foot-overbridge-metro-suburban/",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "6048ce1e8230": {
+      "url": "https://metrorailnews.in/navi-mumbai-metro-line-1-ridership-2-crore/",
+      "date": "2026-12-14",
+      "r": "published",
+      "t": "Navi Mumbai Metro Line 1 Ridership Crosses 2 Crore Passenger Journeys, Doubles in 15 Months"
+    },
+    "ab4c6d9b36b4": {
+      "url": "https://www.urban-transport-magazine.com/en/first-xxl-plus-tram-arrives-in-leipzig/",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "98c298da51e1": {
+      "url": "https://www.railadvent.co.uk/2026/12/double-success-for-heritage-railway-at-tourism-awards.html",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "29202f99d475": {
+      "url": "https://www.railadvent.co.uk/2026/12/northern-praises-colleagues-for-keeping-trains-running-during-particularly-challenging-summer.html",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "0f8cac74d6e0": {
+      "url": "https://www.railadvent.co.uk/2026/12/reduced-services-in-london-surrey-and-hampshire-for-christmas-upgrade-works.html",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "a83941aaef18": {
+      "url": "https://www.railadvent.co.uk/2026/12/winter-warm-up.html",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "a2f1d1fd8078": {
+      "url": "https://www.railadvent.co.uk/2026/12/redhill-and-gatwick-airport-services-disrupted-following-signal-fault.html",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "f7e57a6cce8c": {
+      "url": "https://www.railadvent.co.uk/2026/12/scotrail-renews-commitment-to-tackling-violence-against-women-and-girls.html",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "e53097bfa5af": {
+      "url": "https://www.railadvent.co.uk/2026/12/avanti-west-coast-achieves-industry-accreditation-for-safety-on-its-network.html",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "2bd7941482da": {
+      "url": "https://www.railadvent.co.uk/2026/12/lumo-to-stock-local-distillery-products-on-board.html",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "0e94ebb45aa9": {
+      "url": "https://news.railbusinessdaily.com/spencer-rail-engineering-appointed-to-support-early-stages-of-south-yorkshire-tram-depot-transformation/",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "cd388255da69": {
+      "url": "https://news.railbusinessdaily.com/in-the-news-14th-december-2026-latest-rail-news/",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "d3c0d3e2af19": {
+      "url": "https://news.railbusinessdaily.com/improvements-to-take-place-on-most-critical-section-of-south-western-rail-network/",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "ce4ad0681a9c": {
+      "url": "https://hsph.harvard.edu/news/overall-diet-quality-regardless-of-food-processing-levels-linked-with-better-health-outcomes/",
+      "date": "2026-12-14",
+      "r": "published",
+      "t": "Overall diet quality, regardless of food processing levels, linked with better health outcomes"
+    },
+    "51e8bc21aa88": {
+      "url": "https://www.gov.uk/government/publications/individualised-mrna-cancer-immunotherapies",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "f5b29b15b96a": {
+      "url": "https://www.directrelief.org/2026/12/2026-year-in-review-frontline-health-workers-humanitarian-aid/",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "b882ab4e31fc": {
+      "url": "https://www.genengnews.com/topics/translational-medicine/stockwatch-inventiva-shares-crater-as-readability-setback-pushes-back-timing-of-topline-data/",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "9e851a875f5c": {
+      "url": "https://news.exeter.ac.uk/faculty-of-humanities-arts-and-social-sciences/classics-ancient-history-religion-and-theology/classics-scholar-honoured-for-the-impact-of-latest-book/",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "e17c9c1fcd56": {
+      "url": "http://www.news.uzh.ch/en/articles/news/2026/koetser-award-becher-immunology.html",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "8d3adc05ea8e": {
+      "url": "http://www.news.uzh.ch/en/articles/news/2026/minor_innovation-and-entrepreneurship.html",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "38b0a5ae5af8": {
+      "url": "https://news.nus.edu.sg/tool-map-cells-organised-tissue/",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "91812ed1885d": {
+      "url": "https://news.griffith.edu.au/2026/12/14/five-athletes-with-olympic-ambitions-receive-aoc-and-griffith-sports-scholarships/",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "ff2c6a6b5f3b": {
+      "url": "https://news.flinders.edu.au/blog/2026/12/14/record-number-of-territory-trained-doctors-graduate/",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "551f3535ea53": {
+      "url": "https://news.flinders.edu.au/blog/2026/12/14/irregularly-timed-sleep-is-common-among-young-adults-but-often-unmanaged/",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "ff05afaa58f2": {
+      "url": "https://www.uow.edu.au/media/2026/uow-invests-25m-in-research-that-creates-social-change-benefits-community.php",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "4817fa35dc22": {
+      "url": "https://www.thehistoryblog.com/archives/77576",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "f86d9c4d26aa": {
+      "url": "https://www.archaeology.wiki/blog/2026/12/14/modern-dog-breeds-have-medieval-roots/",
+      "date": "2026-12-14",
+      "r": "published",
+      "t": "Modern dog breeds have medieval roots"
+    },
+    "b22bf00ab656": {
+      "url": "https://www.archaeology.wiki/blog/2026/12/14/ancient-bread-technology-identified-in-the-amazon-rainforest/",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "6fcbb2da6cd0": {
+      "url": "https://www.thebrighterside.news/post/simple-visual-tests-could-reveal-early-warning-signs-of-cognitive-decline/",
+      "date": "2026-12-14",
+      "r": "published",
+      "t": "Simple visual tests could reveal early warning signs of cognitive decline"
+    },
+    "702ce8ef4082": {
+      "url": "https://nigeriahealthwatch.com/articles/community-health-watch/ppfn-chanchaga-expands-access-to-free-maternal-and-child-healthcare-in-niger-state-but-other-gaps-persistent/",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "8f13de0c2e6c": {
+      "url": "https://www.spotlightnsp.co.za/2026/12/14/sas-hiv-future-depends-on-transparency-not-optimism/",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "ed9e9a1b01f1": {
+      "url": "https://india.mongabay.com/2026/12/rising-temperatures-and-erratic-rainfall-put-indias-tea-industry-under-pressure/",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "e46396c2e633": {
+      "url": "https://thinklandscape.globallandscapesforum.org/109436/dam-failure-mining-brazil-zambia/",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "6dc697b9a704": {
+      "url": "https://acap.aq/latest-news/the-final-issue-of-the-mouse-free-marion-project-quarterly-newsletter-for-2026-is-now-availabl",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "a048b9ddaf78": {
+      "url": "https://www.botany.one/the-week-in-botany-december-14-2026/",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "4a035fd94700": {
+      "url": "https://www.eea.europa.eu/en/newsroom/news/giving-youth-a-stronger-say-on-climate-environment",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "3bf2d29ff46c": {
+      "url": "https://www.pv-magazine.com/2026/12/14/cybersecurity-shapes-supply-chains/",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "9474f8408b87": {
+      "url": "https://www.news-medical.net/news/20261213/Menopause-can-change-where-your-body-stores-fat-even-when-your-weight-stays-the-same.aspx",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "95df40e760dc": {
+      "url": "https://solarquarter.com/2026/12/14/powergrid-and-nepal-electricity-authority-form-jv-for-two-400-kv-cross-border-transmission-lines/",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "a441930d2c6b": {
+      "url": "https://solarquarter.com/2026/12/14/amea-power-secures-us326-million-financing-for-750-mw-1500-mwh-battery-storage-projects-in-egypt/",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "b875bb8fc806": {
+      "url": "https://solarquarter.com/2026/12/14/laos-begins-100-mw-phonsa-at-solar-project-with-battery-storage-to-supply-renewable-power-to-cambodia/",
+      "date": "2026-12-14",
+      "r": "reserved"
+    },
+    "043014dc258e": {
+      "url": "https://solarquarter.com/2026/12/14/catl-and-return-sign-strategic-agreement-for-10-gwh-bess-cooperation-across-europe/",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "4fd0c667585a": {
+      "url": "https://solarquarter.com/2026/12/14/zephyrus-raises-nis-301-million-through-series-a-bond-expansion-to-support-european-renewable-energy-growth/",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "07e21c1190a4": {
+      "url": "https://www.irri.org/news-and-events/news/global-research-collaboration-advances-fight-against-rice-false-smut",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "ba0d843b38c2": {
+      "url": "https://kilimonews.co.ke/agriculture-policy/mt-elgon-farmers-warn-of-missed-planting-season-over-delayed-forest-land-allocation/",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "7109b41c71c9": {
+      "url": "https://kilimonews.co.ke/agriculture-policy/tea-farmers-warn-of-factory-financial-crisis-over-sh14-billion-fertilizer-subsidy-debt/",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "11a3823ae4aa": {
+      "url": "https://solarquarter.com/2026/12/14/bnz-signs-10-year-solar-vppa-for-200-gwh-annual-supply-from-85-46-mw-projects-in-spain/",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "7bd2f5f8703a": {
+      "url": "https://solarquarter.com/2026/12/14/om-power-transmission-secures-110-mw-wind-project-contract-from-ntpc-renewable-energy-in-gujarat/",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "971c6f3f1fb7": {
+      "url": "https://solarquarter.com/2026/12/14/crompton-greaves-secures-inr-53-17-crore-order-for-5000-rooftop-solar-installations-of-10-mw-in-andhra-pradesh/",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "20fb42d75d6a": {
+      "url": "https://solarquarter.com/2026/12/14/chhattisgarh-introduces-mandatory-battery-storage-and-new-banking-rules-2026-for-renewable-energy-projects/",
+      "date": "2026-12-14",
+      "r": "published",
+      "t": "Chhattisgarh Introduces Mandatory Battery Storage and New Banking Rules 2026 for Renewable Energy Projects"
+    },
+    "92aedb12955c": {
+      "url": "https://www.news-medical.net/news/20261213/Why-people-watch-pornography-may-matter-more-than-how-often-they-watch-it.aspx",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "1fc73535e371": {
+      "url": "https://www.news-medical.net/news/20261213/What-a-million-TikTok-videos-reveal-about-eating-disorder-risk.aspx",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "a8128619f38e": {
+      "url": "https://www.news-medical.net/news/20261213/Gestational-diabetes-may-leave-clues-months-before-routine-pregnancy-screening.aspx",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "ee53e794ce52": {
+      "url": "https://www.news-medical.net/news/20261213/What-matters-most-in-life-131000-people-share-their-priorities.aspx",
+      "date": "2026-12-14",
+      "r": "reserved"
+    },
+    "b7957b960df6": {
+      "url": "https://www.news-medical.net/news/20261213/New-testosterone-metric-challenges-assumptions-about-low-testosterone-in-men-with-obesity.aspx",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "b6a95657a800": {
+      "url": "https://www.news-medical.net/news/20261212/Experimental-drug-epeleuton-cuts-annualized-pain-crises-in-sickle-cell-patients.aspx",
+      "date": "2026-12-14",
+      "r": "reserved"
+    },
+    "b4c717166415": {
+      "url": "https://www.news-medical.net/news/20261213/Short-course-immunotherapy-eliminates-residual-cancer-in-multiple-myeloma-patients.aspx",
+      "date": "2026-12-14",
+      "r": "rejected"
+    },
+    "83005f1bd38b": {
+      "url": "https://scienceblog.com/polyphosphates-found-in-samples-from-asteroid-bennu-probably-formed-under-evaporitic-conditions-a-nature-astronomy-study-reports/",
+      "date": "2026-12-14",
+      "r": "reserved"
+    },
+    "cc3ea2ff521b": {
+      "url": "https://phys.org/news/2026-12-nasa-roman-captures-oddball-stars.html",
+      "date": "2026-12-14",
+      "r": "reserved"
+    },
+    "9dc71d4a9d60": {
+      "url": "https://phys.org/news/2026-12-images-nasa-roman-telescope-distant.html",
+      "date": "2026-12-14",
+      "r": "reserved"
+    },
+    "75021a110962": {
+      "url": "https://www.earth.com/space/in-the-hunt-for-dark-matter-earth-has-an-unexpected-advantage/",
+      "date": "2026-12-14",
+      "r": "reserved"
+    },
+    "3bc34127eb60": {
+      "url": "https://interestingengineering.com/energy/china-fusion-reactor-sets-world-record",
+      "date": "2026-12-14",
+      "r": "published",
+      "t": "China’s HH70 fusion reactor shatters world record with 5.5-hour plasma run"
+    },
+    "45341e549727": {
+      "url": "https://interestingengineering.com/energy/perovskite-silicon-solar-cells-efficiency",
+      "date": "2026-12-14",
+      "r": "published",
+      "t": "Perovskite-silicon solar cells achieve record 35.5% efficiency, set new benchmark"
+    },
+    "ccaba3adb6ff": {
+      "url": "https://reneweconomy.com.au/latest-heatwave-sees-new-demand-peak-as-grid-scale-batteries-and-solar-also-hit-new-records/",
+      "date": "2026-12-14",
+      "r": "published",
+      "t": "Latest heatwave sees new demand peak, as grid scale batteries and solar also hit new records"
+    },
+    "92df570cc353": {
+      "url": "https://www.carbonbrief.org/analysis-how-a-surprise-downturn-in-coal-to-chemicals-helped-cut-chinas-co2",
+      "date": "2026-12-14",
+      "r": "published",
+      "t": "Analysis: How a surprise downturn in ‘coal-to-chemicals’ helped cut China’s CO2"
+    },
+    "517bebfbc863": {
+      "url": "https://hechingerreport.org/proof-points-ai-chatbots-teachers/",
+      "date": "2026-12-14",
+      "r": "published",
+      "t": "First major U.S. study of AI chatbots for teachers shows test scores increased in the districts that purchased them"
+    },
+    "686ef0ff0b7c": {
+      "url": "https://scienceblog.com/a-meta-analysis-of-5822-comparisons-suggests-locally-tailored-intercropping-and-crop-rotation-could-raise-staple-crop-yields-by-18-38-across-more-than-96-of-the-worlds-maize-wheat-and-rice/",
+      "date": "2026-12-14",
+      "r": "published",
+      "t": "A meta-analysis of 5,822 comparisons suggests locally tailored intercropping and crop rotation could raise staple crop yields by 18–38% across more than 96% of the world’s maize, wheat and rice land, Nature Communications reports"
+    },
+    "80f61666fe3d": {
+      "url": "https://www.news-medical.net/news/20261213/Adding-ivosidenib-to-chemotherapy-significantly-improves-AML-treatment-outcomes.aspx",
+      "date": "2026-12-14",
+      "r": "published",
+      "t": "Adding ivosidenib to chemotherapy significantly improves AML treatment outcomes"
+    },
+    "808286763d78": {
+      "url": "https://www.archaeology.wiki/blog/2026/12/14/intact-tomb-of-a-17th-dynasty-official-discovered/",
+      "date": "2026-12-14",
+      "r": "published",
+      "t": "Intact tomb of a 17th Dynasty official discovered"
+    },
+    "8f1514dfe8b4": {
+      "url": "https://happyeconews.com/coral-gardening-in-french-polynesia/",
+      "date": "2026-12-14",
+      "r": "published",
+      "t": "Coral Gardening in French Polynesia: How Island Kids Planted More Than 240,000 Corals"
+    },
+    "e306afcd9e69": {
+      "url": "https://www.news-medical.net/news/20261212/Elranatamab-monotherapy-improves-outcomes-in-previously-treated-multiple-myeloma.aspx",
+      "date": "2026-12-14",
+      "r": "published",
+      "t": "Elranatamab monotherapy improves outcomes in previously treated multiple myeloma"
+    },
+    "280bb3741a5d": {
+      "url": "https://www.archaeology.wiki/blog/2026/12/14/pharaoh-sahures-original-burial-chamber-discovered/",
+      "date": "2026-12-14",
+      "r": "published",
+      "t": "Pharaoh Sahure’s original burial chamber discovered"
+    },
+    "c190b8b84f48": {
+      "url": "https://thebetterindia.com/wildlife/valmiki-tiger-reserve-national-recognition-wildlife-conservation-12906880",
+      "date": "2026-12-14",
+      "r": "published",
+      "t": "Bihar’s Valmiki Tiger Reserve Earns National Recognition as Tiger Numbers Rise From 10 to 54"
+    },
+    "969a3b27de78": {
+      "url": "https://metrorailnews.in/delhi-metro-pink-line-records-18-5-ridership/",
+      "date": "2026-12-14",
+      "r": "published",
+      "t": "Delhi Metro Pink Line Records 18.5% Ridership Growth After Circular Corridor Transition"
+    },
+    "a82a86e5b2ac": {
+      "url": "https://www.optimistdaily.com/2026/12/australia-passes-a-sweeping-online-safety-law/",
+      "date": "2026-12-14",
+      "r": "published",
+      "t": "Australia passes a sweeping online safety law"
+    },
+    "2f3f8c9c2bd3": {
+      "url": "https://www.telegraph.co.uk/global-health/women-and-girls/how-bangladeshi-midwives-transformed-dangerous-deliveries/",
+      "date": "2026-12-14",
+      "r": "published",
+      "t": "‘The big push’: How Bangladeshi midwives transformed dangerous deliveries"
     }
   }
 }

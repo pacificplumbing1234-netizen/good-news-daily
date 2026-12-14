@@ -1,0 +1,1229 @@
+{
+  "date": "2026-12-14",
+  "generatedAt": "2026-12-14T11:15:01.315Z",
+  "stories": [
+    {
+      "id": "3bc34127eb60",
+      "slug": "china-s-privately-built-hh70-fusion-reactor-sets-new-plasma",
+      "category": "science",
+      "headline": "China's privately built HH70 fusion reactor sets new plasma endurance record",
+      "summary": "A privately built Chinese fusion reactor, HH70, kept superheated plasma running for nearly 5.5 hours on Friday, a new world record. The run beat a 23-year-old mark held by a Japanese superconducting tokamak.",
+      "more": "The run lasted 19,835 seconds, about 75 percent longer than the reactor's December 8 run. Plasma current rose from 14.6 to 18.7 kiloamperes, so the machine ran harder as well as longer. Power plants of this kind must stay on for hours to deliver steady electricity, which makes long runs a key test.",
+      "whyItMatters": "A company-built device now holds the record, a first for the field",
+      "keywords": [
+        "fusion energy",
+        "fusion reactor",
+        "plasma",
+        "tokamak",
+        "china",
+        "energy singularity",
+        "hh70",
+        "world record"
+      ],
+      "stage": "milestone",
+      "keyNumber": {
+        "value": "5.5 hours",
+        "label": "of steady plasma, a new world record"
+      },
+      "location": {
+        "label": "Shanghai, China",
+        "countryCode": "CN",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Interesting Engineering",
+        "url": "https://interestingengineering.com/energy/china-fusion-reactor-sets-world-record"
+      },
+      "publishedAt": "2026-12-13T22:33:27.000Z",
+      "image": {
+        "url": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/HH70-located-in-Shanghai-shatters-23-year-old-world-record-held-by-Japans-fusion-reactor.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Interesting Engineering",
+        "creditUrl": "https://interestingengineering.com/energy/china-fusion-reactor-sets-world-record",
+        "alt": "Photo from the Interesting Engineering story",
+        "width": 1920,
+        "height": 1080
+      },
+      "score": 8
+    },
+    {
+      "id": "45341e549727",
+      "slug": "perovskite-silicon-solar-cell-sets-35-5-lab-efficiency-recor",
+      "category": "energy",
+      "headline": "Perovskite-silicon solar cell sets 35.5% lab efficiency record",
+      "summary": "A perovskite-silicon tandem cell has converted sunlight into electricity at 35.5% in a lab, a new record. Making that work on factory lines is the harder task, which is where a Lithuanian laser firm, LITILIT, comes in.",
+      "more": "Tandem cells stack two materials, so they capture a wider slice of the solar spectrum than single-material panels. Femtosecond lasers fire pulses lasting quadrillionths of a second, so heat has little time to spread and harm delicate layers. LITILIT's compact laser systems can run several units in parallel inside one machine, raising output by adding lasers.",
+      "keywords": [
+        "solar cells",
+        "perovskite",
+        "silicon solar",
+        "solar efficiency",
+        "tandem solar",
+        "femtosecond laser",
+        "litilit",
+        "lithuania",
+        "solar power"
+      ],
+      "stage": "early-research",
+      "keyNumber": {
+        "value": "35.5%",
+        "label": "record laboratory efficiency for perovskite-silicon cells"
+      },
+      "location": {
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Interesting Engineering",
+        "url": "https://interestingengineering.com/energy/perovskite-silicon-solar-cells-efficiency"
+      },
+      "publishedAt": "2026-12-14T04:30:40.000Z",
+      "image": {
+        "url": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/solar-cells.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Interesting Engineering",
+        "creditUrl": "https://interestingengineering.com/energy/perovskite-silicon-solar-cells-efficiency",
+        "alt": "Photo from the Interesting Engineering story",
+        "width": 1920,
+        "height": 1080
+      },
+      "score": 7
+    },
+    {
+      "id": "37ea5d43a887",
+      "slug": "chandra-spots-two-supermassive-black-holes-570-light-years-a",
+      "category": "science",
+      "headline": "Chandra spots two supermassive black holes 570 light-years apart",
+      "summary": "Astronomers using NASA's Chandra X-ray Observatory confirmed a record-close pair of supermassive black holes in the early universe. The two giants lie just 570 light-years apart, a gap small enough that a future merger is possible.",
+      "more": "Gravitational lensing, a natural magnifying effect, bent light from the distant system and split one black hole into two images. Deeper Chandra observations showed the second object was a black hole hidden beneath thick gas, not a jet. The system lies about 11.8 billion light-years away, and the researchers suspect the pair came together when their host galaxies merged.",
+      "keywords": [
+        "supermassive black holes",
+        "chandra observatory",
+        "gravitational lensing",
+        "early universe",
+        "black hole pair",
+        "galaxy merger",
+        "nasa space telescope",
+        "space and astronomy"
+      ],
+      "stage": "milestone",
+      "keyNumber": {
+        "value": "570 light-years",
+        "label": "separating the two supermassive black holes"
+      },
+      "location": {
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "ScienceDaily",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261209235644.htm"
+      },
+      "publishedAt": "2026-12-13T12:14:08.000Z",
+      "image": {
+        "url": "https://www.sciencedaily.com/images/1920/mg-b2016-112.webp",
+        "kind": "publisher",
+        "credit": "Photo: ScienceDaily",
+        "creditUrl": "https://www.sciencedaily.com/releases/2026/12/261209235644.htm",
+        "alt": "Photo from the ScienceDaily story",
+        "width": 1920,
+        "height": 1080
+      },
+      "score": 7
+    },
+    {
+      "id": "e6fb0bf2ba63",
+      "slug": "monthly-transfusions-cut-hospital-visits-for-high-risk-sickl",
+      "category": "health",
+      "headline": "Monthly transfusions cut hospital visits for high-risk sickle cell adults",
+      "summary": "Adults with sickle cell disease at high risk of poor outcomes had fewer unplanned hospital stays, emergency visits or deaths with monthly exchange transfusions. A phase III trial presented at the American Society of Hematology annual meeting found the difference was significant.",
+      "keywords": [
+        "sickle cell disease",
+        "blood transfusions",
+        "hospital visits",
+        "phase iii trial",
+        "clinical trial",
+        "blood disorder",
+        "high-risk patients"
+      ],
+      "stage": "clinical-trial",
+      "location": {
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "News-Medical",
+        "url": "https://www.news-medical.net/news/20261212/Monthly-exchange-transfusions-reduce-complications-in-high-risk-sickle-cell-patients.aspx"
+      },
+      "publishedAt": "2026-12-12T16:07:00.000Z",
+      "image": {
+        "kind": "none",
+        "alt": ""
+      },
+      "score": 7
+    },
+    {
+      "id": "ccaba3adb6ff",
+      "slug": "australia-s-grid-sets-new-demand-and-battery-records-in-heat",
+      "category": "energy",
+      "headline": "Australia's grid sets new demand and battery records in heatwave",
+      "summary": "Australia's National Electricity Market set a new demand peak of 42,235.1 MW during a heatwave. At that moment batteries and pumped hydro absorbed 8.5% of consumption, with no reserve shortfall notices in place.",
+      "more": "The previous peak, set earlier this month, was 41,381.6 MW, so the new one beat it by nearly a gigawatt. Grid-scale battery discharge reached 5,073 MW, the first time it had passed 5,000 MW. Renewables supplied 68.9% of consumption, up from 53.7% at the December 2024 peak.",
+      "keywords": [
+        "australia electricity",
+        "grid batteries",
+        "solar power",
+        "heatwave",
+        "renewable energy",
+        "national electricity market",
+        "power demand",
+        "batteries"
+      ],
+      "stage": "milestone",
+      "keyNumber": {
+        "value": "42,235.1 MW",
+        "label": "grid demand peak, nearly a gigawatt above the last record"
+      },
+      "location": {
+        "label": "Australia",
+        "countryCode": "AU",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "RenewEconomy",
+        "url": "https://reneweconomy.com.au/latest-heatwave-sees-new-demand-peak-as-grid-scale-batteries-and-solar-also-hit-new-records/"
+      },
+      "publishedAt": "2026-12-14T05:56:08.000Z",
+      "image": {
+        "url": "https://reneweconomy.com.au/wp-content/uploads/2022/11/melbourne-renewable-energy-hub.jpg",
+        "kind": "publisher",
+        "credit": "Photo: RenewEconomy",
+        "creditUrl": "https://reneweconomy.com.au/latest-heatwave-sees-new-demand-peak-as-grid-scale-batteries-and-solar-also-hit-new-records/",
+        "alt": "Photo from the RenewEconomy story",
+        "width": 1994,
+        "height": 1136
+      },
+      "score": 6
+    },
+    {
+      "id": "2dd4d198ed70",
+      "slug": "china-collects-rock-sample-from-asteroid-kamo-oalewa",
+      "category": "science",
+      "headline": "China collects rock sample from asteroid Kamoʻoalewa",
+      "summary": "China's Tianwen-2 probe gathered material from Kamoʻoalewa, making it the third country to do so. It used brushes and bursts of gas to lift material, and analysis of the samples will test whether the rock is a fragment of the Moon.",
+      "more": "The probe matched the asteroid's rapid spin, touched down and extended a sampling device before lifting off again. Earlier asteroid samples came from loose, rubble-like material, while Kamoʻoalewa appears to be solid rock. A capsule carrying the samples is due to separate on a November 2027 pass by Earth.",
+      "keywords": [
+        "asteroid sampling",
+        "tianwen-2",
+        "china space mission",
+        "kamoʻoalewa",
+        "asteroid samples",
+        "space probe",
+        "lunar fragment",
+        "space and astronomy"
+      ],
+      "stage": "milestone",
+      "location": {
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Universe Today",
+        "url": "https://www.universetoday.com/articles/chinese-probe-collects-sample-from-rocky-asteroid-so-whats-next"
+      },
+      "publishedAt": "2026-12-12T02:05:59.000Z",
+      "image": {
+        "url": "https://www.universetoday.com/article_images/tianwen2_20261211_234918.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Universe Today",
+        "creditUrl": "https://www.universetoday.com/articles/chinese-probe-collects-sample-from-rocky-asteroid-so-whats-next",
+        "alt": "Photo from the Universe Today story",
+        "width": 1239,
+        "height": 931
+      },
+      "score": 7
+    },
+    {
+      "id": "6701f3425b65",
+      "slug": "two-drug-immunotherapy-cuts-myeloma-worsening-or-death-risk",
+      "category": "health",
+      "headline": "Two-drug immunotherapy cuts myeloma worsening or death risk by 89%",
+      "summary": "In a new trial, patients with hard-to-treat multiple myeloma who took a pairing of newer immunotherapy drugs had an 89% lower chance of dying or worsening. Their outcomes were measured against patients given a standard three-drug chemotherapy mix.",
+      "more": "The findings were presented at the 68th American Society of Hematology annual meeting and exposition.",
+      "keywords": [
+        "multiple myeloma",
+        "immunotherapy",
+        "blood cancer",
+        "cancer trial",
+        "chemotherapy"
+      ],
+      "stage": "clinical-trial",
+      "keyNumber": {
+        "value": "89%",
+        "label": "lower risk of death or worsening in difficult myeloma cases"
+      },
+      "location": {
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "News-Medical",
+        "url": "https://www.news-medical.net/news/20261212/Dual-immunotherapy-cuts-multiple-myeloma-progression-or-death-risk-by-8925.aspx"
+      },
+      "publishedAt": "2026-12-12T15:57:00.000Z",
+      "image": {
+        "kind": "none",
+        "alt": ""
+      },
+      "score": 7
+    },
+    {
+      "id": "92df570cc353",
+      "slug": "china-s-quarterly-co2-falls-most-since-covid-as-coal-to-chem",
+      "category": "energy",
+      "headline": "China's quarterly CO2 falls most since Covid as coal-to-chemicals slows",
+      "summary": "China's CO2 emissions dropped by the most in a quarter since Covid, in the third quarter of 2026. The biggest surprise was lower output from the coal-to-chemicals industry, which shrank year on year for three months running.",
+      "more": "The industry was expected to gain from the Hormuz crisis, but high coal prices cut demand instead. The sector had grown 13% a year for three years before this sharp turnaround. Local governments and state-owned firms still plan to expand it, with signals of support from central government.",
+      "keywords": [
+        "china emissions",
+        "coal to chemicals",
+        "carbon dioxide",
+        "hormuz crisis",
+        "coal demand",
+        "carbon peaking",
+        "crea"
+      ],
+      "stage": "happening-now",
+      "keyNumber": {
+        "value": "13%",
+        "label": "annual growth in the sector before the contraction"
+      },
+      "location": {
+        "label": "China",
+        "countryCode": "CN",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Carbon Brief",
+        "url": "https://www.carbonbrief.org/analysis-how-a-surprise-downturn-in-coal-to-chemicals-helped-cut-chinas-co2"
+      },
+      "publishedAt": "2026-12-14T01:01:00.000Z",
+      "image": {
+        "url": "https://www.carbonbrief.org/wp-content/uploads/2026/10/cb-plus-banner-scaled.png",
+        "kind": "publisher",
+        "credit": "Photo: Carbon Brief",
+        "creditUrl": "https://www.carbonbrief.org/analysis-how-a-surprise-downturn-in-coal-to-chemicals-helped-cut-chinas-co2",
+        "alt": "Photo from the Carbon Brief story",
+        "width": 3000,
+        "height": 2894
+      },
+      "score": 6
+    },
+    {
+      "id": "517bebfbc863",
+      "slug": "us-districts-with-teacher-ai-tools-posted-higher-test-scores",
+      "category": "learning",
+      "headline": "US districts with teacher AI tools posted higher test scores",
+      "summary": "A nationwide study across 36 states found that districts buying AI tools for teachers saw small math and reading gains two years on. The biggest boost came in middle school math, where scores rose 0.15 standard deviations.",
+      "more": "The researchers said even small gains are worth having, since licensing the software costs about $4 per student.",
+      "keywords": [
+        "ai for teachers",
+        "test scores",
+        "school districts",
+        "middle school math",
+        "teacher ai tools",
+        "education economics"
+      ],
+      "stage": "happening-now",
+      "keyNumber": {
+        "value": "0.15",
+        "label": "standard deviations gained in middle school math"
+      },
+      "location": {
+        "label": "United States",
+        "countryCode": "US",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "The Hechinger Report",
+        "url": "https://hechingerreport.org/proof-points-ai-chatbots-teachers/"
+      },
+      "publishedAt": "2026-12-14T11:00:00.000Z",
+      "image": {
+        "url": "https://i0.wp.com/hechingerreport.org/wp-content/uploads/2026/12/proof-ai-teach-tool-scaled.jpg?fit=1024%2C678&ssl=1",
+        "kind": "publisher",
+        "credit": "Photo: The Hechinger Report",
+        "creditUrl": "https://hechingerreport.org/proof-points-ai-chatbots-teachers/",
+        "alt": "Photo from the The Hechinger Report story",
+        "width": 1024,
+        "height": 678
+      },
+      "score": 6
+    },
+    {
+      "id": "686ef0ff0b7c",
+      "slug": "growing-crops-together-or-in-rotation-lifts-staple-yields-ab",
+      "category": "science",
+      "headline": "Growing crops together or in rotation lifts staple yields about 12%",
+      "summary": "A review of 747 field studies found that mixing crops or rotating them across seasons lifted maize, wheat and rice yields about 12%. Models that match each region's climate and soil suggest gains of 18% for maize and 38% for rice.",
+      "more": "Both intercropping and rotation delivered similar average gains, at 12% and 11%. The crop mattered more than the method, with rice gaining most under intercropping at 31%. Pot, greenhouse and computer-model trials were left out, keeping only field experiments with a single-crop control.",
+      "whyItMatters": "Gains were modelled across more than 96% of the world's maize, wheat and rice land.",
+      "keywords": [
+        "crop rotation",
+        "intercropping",
+        "staple crop yields",
+        "maize",
+        "wheat and rice",
+        "farm yields",
+        "crop diversity",
+        "farming"
+      ],
+      "stage": "early-research",
+      "keyNumber": {
+        "value": "12%",
+        "label": "average yield rise from mixing or rotating crops"
+      },
+      "location": {
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "ScienceBlog",
+        "url": "https://scienceblog.com/a-meta-analysis-of-5822-comparisons-suggests-locally-tailored-intercropping-and-crop-rotation-could-raise-staple-crop-yields-by-18-38-across-more-than-96-of-the-worlds-maize-wheat-and-rice/"
+      },
+      "publishedAt": "2026-12-14T08:59:00.000Z",
+      "image": {
+        "kind": "none",
+        "alt": ""
+      },
+      "score": 6
+    },
+    {
+      "id": "80f61666fe3d",
+      "slug": "adding-ivosidenib-to-chemo-lifts-results-for-some-leukemia-p",
+      "category": "health",
+      "headline": "Adding ivosidenib to chemo lifts results for some leukemia patients",
+      "summary": "A phase III trial showed that adding ivosidenib to first-round chemotherapy gave acute myeloid leukemia patients a clearly better result. The benefit was seen in patients whose leukemia carried IDH1 mutations.",
+      "keywords": [
+        "leukemia",
+        "ivosidenib",
+        "chemotherapy",
+        "idh1 mutation",
+        "blood cancer",
+        "clinical trial"
+      ],
+      "stage": "clinical-trial",
+      "location": {
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "News-Medical",
+        "url": "https://www.news-medical.net/news/20261213/Adding-ivosidenib-to-chemotherapy-significantly-improves-AML-treatment-outcomes.aspx"
+      },
+      "publishedAt": "2026-12-14T03:02:04.000Z",
+      "image": {
+        "kind": "none",
+        "alt": ""
+      },
+      "score": 6
+    },
+    {
+      "id": "808286763d78",
+      "slug": "egypt-team-uncovers-intact-tomb-of-official-teti-nefer",
+      "category": "learning",
+      "headline": "Egypt team uncovers intact tomb of official Teti Nefer",
+      "summary": "Egypt's joint mission has found the grave of official Teti Nefer, dating to the 17th Dynasty. Its complete set of funerary objects is rare, dating from a time that led toward Egypt's New Kingdom.",
+      "more": "Inside the burial chamber, the team found the owner's mummy in a coffin with a feather pattern. Objects naming him show he was a local governor, and the set includes a rare wooden washing seat and a finely made wooden chair. The team, which started in October 2022, plans to move the finds to the Egyptian Museum in Tahrir Square, with a new exhibition.",
+      "whyItMatters": "Few 17th Dynasty artifacts survive in museums, so a complete set is especially rare.",
+      "keywords": [
+        "teti nefer",
+        "egyptian tomb",
+        "ancient egypt",
+        "luxor",
+        "funerary furniture",
+        "17th dynasty",
+        "archaeology",
+        "egyptian museum",
+        "ancient egypt tombs"
+      ],
+      "stage": "milestone",
+      "keyNumber": {
+        "value": "3,500 years",
+        "label": "and more, the age of its funerary furniture"
+      },
+      "location": {
+        "label": "Luxor, Egypt",
+        "countryCode": "EG",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Archaeology Wiki",
+        "url": "https://www.archaeology.wiki/blog/2026/12/14/intact-tomb-of-a-17th-dynasty-official-discovered/"
+      },
+      "publishedAt": "2026-12-14T10:37:56.000Z",
+      "image": {
+        "url": "https://www.archaeology.wiki/wp-content/uploads/2026/12/intact-tomb-1.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Archaeology Wiki",
+        "creditUrl": "https://www.archaeology.wiki/blog/2026/12/14/intact-tomb-of-a-17th-dynasty-official-discovered/",
+        "alt": "Photo from the Archaeology Wiki story",
+        "width": 1600,
+        "height": 1138
+      },
+      "score": 6
+    },
+    {
+      "id": "e1eaad86bd34",
+      "slug": "be-ev-brings-five-minute-electric-car-charging-to-britain",
+      "category": "energy",
+      "headline": "Be.EV brings five-minute electric car charging to Britain",
+      "summary": "Be.EV is bringing BYD Group's FLASH Charging technology to hubs across Britain, which can take some compatible cars from 10% to 70% in five minutes. That is over three times the power of the quickest chargers currently common in the UK.",
+      "more": "Initially three DENZA models, including the Z9GT, arrive in the UK in early 2027. The Z9GT adds about 223 miles of range in five minutes and 323 miles in nine. Other electric cars can use the chargers, though full speed needs BYD Group software and a second-generation Blade Battery.",
+      "keywords": [
+        "electric cars",
+        "fast charging",
+        "ultra-rapid charging",
+        "byd group",
+        "be ev",
+        "denza",
+        "united kingdom",
+        "charging hubs"
+      ],
+      "stage": "milestone",
+      "keyNumber": {
+        "value": "1,500kW",
+        "label": "through one connector, over three times today's fastest chargers"
+      },
+      "location": {
+        "label": "United Kingdom",
+        "countryCode": "GB",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "The Energyst",
+        "url": "https://theenergyst.com/uk-gets-first-public-five-minute-electric-car-chargers-in-be-ev-and-byd-group-partnership/"
+      },
+      "publishedAt": "2026-12-14T10:00:08.000Z",
+      "image": {
+        "url": "https://theenergyst.com/wp-content/uploads/2026/12/BeEV_Edit_02.jpg",
+        "kind": "publisher",
+        "credit": "Photo: The Energyst",
+        "creditUrl": "https://theenergyst.com/uk-gets-first-public-five-minute-electric-car-chargers-in-be-ev-and-byd-group-partnership/",
+        "alt": "Photo from the The Energyst story",
+        "width": 1200,
+        "height": 800
+      },
+      "score": 5
+    },
+    {
+      "id": "8f1514dfe8b4",
+      "slug": "island-group-in-french-polynesia-has-planted-over-240-000-co",
+      "category": "planet",
+      "headline": "Island group in French Polynesia has planted over 240,000 corals",
+      "summary": "Surfers and island kids in French Polynesia have put more than 240,000 corals back on their reefs. It began when Titouan Bernicot, a teenager, set up a backyard coral nursery in Mo'orea after seeing bleached reef.",
+      "more": "A 2018 adoption program let people anywhere support the work, having already planted more than 3,000 corals.",
+      "keywords": [
+        "coral gardening",
+        "french polynesia",
+        "coral reef restoration",
+        "moorea",
+        "super corals",
+        "ocean restoration"
+      ],
+      "stage": "happening-now",
+      "keyNumber": {
+        "value": "240,000",
+        "label": "corals planted by the network"
+      },
+      "location": {
+        "label": "Mo'orea, French Polynesia",
+        "countryCode": "PF",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Happy Eco News",
+        "url": "https://happyeconews.com/coral-gardening-in-french-polynesia/"
+      },
+      "publishedAt": "2026-12-14T09:00:00.000Z",
+      "image": {
+        "url": "https://happyeconews.com/wp-content/uploads/2026/11/group-nursery.webp",
+        "kind": "publisher",
+        "credit": "Photo: Happy Eco News",
+        "creditUrl": "https://happyeconews.com/coral-gardening-in-french-polynesia/",
+        "alt": "Photo from the Happy Eco News story",
+        "width": 1106,
+        "height": 966
+      },
+      "score": 7
+    },
+    {
+      "id": "e2128a874387",
+      "slug": "ancient-fossil-skull-reveals-earliest-airborne-hearing-in-la",
+      "category": "science",
+      "headline": "Ancient fossil skull reveals earliest airborne hearing in land animals",
+      "summary": "A fossil skull dug up in Texas in 1989 holds evidence that its owner heard through the air, the earliest among land animals. The lizard-like relative lived more than 270 million years ago, and a micro-CT scan revealed its ear bones.",
+      "more": "Nicholas Hotton III, a museum curator who died in 1999, dug it from the Red Beds of north central Texas in 1989. Postdoctoral fellow Kelsey Jenkins spotted it during her first week and used nearly 2,300 micro-CT images to build a digital model.",
+      "keywords": [
+        "fossil skull",
+        "animal hearing",
+        "ancient reptiles",
+        "texas fossils",
+        "smithsonian",
+        "permian period",
+        "land animal hearing"
+      ],
+      "stage": "early-research",
+      "keyNumber": {
+        "value": "270 million",
+        "label": "years ago, when the reptile relative lived"
+      },
+      "location": {
+        "label": "Texas, United States",
+        "countryCode": "US",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Earth.com",
+        "url": "https://www.earth.com/animals/smithsonian-drawer-fossil-skull-earliest-airborne-hearing/"
+      },
+      "publishedAt": "2026-12-13T18:01:49.000Z",
+      "image": {
+        "url": "https://cff2.earth.com/media-2026/2026/12/12114403/araeoscelis-fossil-skull-smithsonian.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Earth.com",
+        "creditUrl": "https://www.earth.com/animals/smithsonian-drawer-fossil-skull-earliest-airborne-hearing/",
+        "alt": "Photo from the Earth.com story",
+        "width": 1800,
+        "height": 1013
+      },
+      "score": 6
+    },
+    {
+      "id": "e306afcd9e69",
+      "slug": "single-drug-elranatamab-delays-myeloma-progression-longer-th",
+      "category": "health",
+      "headline": "Single-drug elranatamab delays myeloma progression longer than standard care",
+      "summary": "Patients with previously treated multiple myeloma who took elranatamab alone, without standard chemotherapy, lived longer before their disease worsened. Their time without disease worsening was clearly longer than for patients on standard care.",
+      "keywords": [
+        "multiple myeloma",
+        "elranatamab",
+        "blood cancer",
+        "chemotherapy",
+        "cancer drug",
+        "progression-free survival"
+      ],
+      "stage": "clinical-trial",
+      "location": {
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "News-Medical",
+        "url": "https://www.news-medical.net/news/20261212/Elranatamab-monotherapy-improves-outcomes-in-previously-treated-multiple-myeloma.aspx"
+      },
+      "publishedAt": "2026-12-12T16:18:00.000Z",
+      "image": {
+        "kind": "none",
+        "alt": ""
+      },
+      "score": 6
+    },
+    {
+      "id": "280bb3741a5d",
+      "slug": "team-finds-the-real-burial-room-of-pharaoh-sahure-in-egypt",
+      "category": "learning",
+      "headline": "Team finds the real burial room of Pharaoh Sahure in Egypt",
+      "summary": "An Egyptian-German mission has located the real burial room of King Sahure inside his pyramid at Abusir, plus pieces of his basalt sarcophagus. Its exact position had been a mystery since digging at the pyramid began in the 19th century.",
+      "more": "Earlier teams thought a chamber they found was the main burial room, but it was an antechamber to a separate room to the west. The mission had to reinforce the structure first, because collapsed stone blocks and debris piled over five metres high in places. Broken sarcophagus pieces and damaged walls showed the chamber was looted and wrecked in antiquity.",
+      "whyItMatters": "Well-preserved walls and floor give a clearer picture of the pyramid's original layout.",
+      "keywords": [
+        "pharaoh sahure",
+        "abusir pyramid",
+        "old kingdom",
+        "ancient egypt",
+        "basalt sarcophagus",
+        "egyptian-german mission",
+        "burial chamber",
+        "egypt archaeology",
+        "ancient egypt tombs"
+      ],
+      "stage": "milestone",
+      "keyNumber": {
+        "value": "4,500 years",
+        "label": "and more before the chamber was uncovered"
+      },
+      "location": {
+        "label": "Abusir, Egypt",
+        "countryCode": "EG",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Archaeology Wiki",
+        "url": "https://www.archaeology.wiki/blog/2026/12/14/pharaoh-sahures-original-burial-chamber-discovered/"
+      },
+      "publishedAt": "2026-12-14T09:24:55.000Z",
+      "image": {
+        "url": "https://www.archaeology.wiki/wp-content/uploads/2026/12/pharaohs-sahure-4.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Archaeology Wiki",
+        "creditUrl": "https://www.archaeology.wiki/blog/2026/12/14/pharaoh-sahures-original-burial-chamber-discovered/",
+        "alt": "Photo from the Archaeology Wiki story",
+        "width": 1950,
+        "height": 2048
+      },
+      "score": 6
+    },
+    {
+      "id": "c190b8b84f48",
+      "slug": "bihar-s-valmiki-tiger-reserve-wins-national-conservation-awa",
+      "category": "animals",
+      "headline": "Bihar's Valmiki Tiger Reserve wins national conservation award",
+      "summary": "Valmiki Tiger Reserve in Bihar was named runner-up in a national corridor conservation category at the 2026 TOFT Wildlife and Nature Tourism Awards. Its tiger numbers have risen from 10 to 54, and the reserve works to link forests and involve local communities.",
+      "more": "The reserve covers about 900 square kilometres and is home to Bengal tigers, elephants, rhinoceroses and leopards. Its forest links run across the India-Nepal border, giving animals room to roam, feed and seek mates. The award was handed out in New Delhi on 11 December 2026.",
+      "keywords": [
+        "tiger reserve",
+        "bihar",
+        "valmiki tiger reserve",
+        "wildlife corridors",
+        "tigers",
+        "india nepal border",
+        "conservation award"
+      ],
+      "stage": "milestone",
+      "keyNumber": {
+        "value": "54",
+        "label": "tigers counted, up from 10"
+      },
+      "location": {
+        "label": "Bihar, India",
+        "countryCode": "IN",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "The Better India",
+        "url": "https://thebetterindia.com/wildlife/valmiki-tiger-reserve-national-recognition-wildlife-conservation-12906880"
+      },
+      "publishedAt": "2026-12-14T09:17:57.000Z",
+      "image": {
+        "url": "https://img-cdn.publive.online/fit-in/1280x960/english-betterindia/media/media_files/2026/12/14/valmiki-tiger-reserve-2026-12-14-14-16-27.png",
+        "kind": "publisher",
+        "credit": "Photo: The Better India",
+        "creditUrl": "https://thebetterindia.com/wildlife/valmiki-tiger-reserve-national-recognition-wildlife-conservation-12906880",
+        "alt": "Photo from the The Better India story",
+        "width": 1280,
+        "height": 670
+      },
+      "score": 6
+    },
+    {
+      "id": "969a3b27de78",
+      "slug": "delhi-metro-pink-line-ridership-rises-18-5-after-circular-ro",
+      "category": "community",
+      "headline": "Delhi Metro Pink Line ridership rises 18.5% after circular route",
+      "summary": "Ridership on Delhi's Pink Line rose 18.5% after it became a circular corridor in March 2026. Travel times on some routes fell by nearly nine minutes, and weekday boardings reached 723,000 in November.",
+      "whyItMatters": "Red Line riders can now switch at Welcome instead of the old Kashmere Gate route.",
+      "keywords": [
+        "delhi metro",
+        "pink line",
+        "metro ridership",
+        "circular corridor",
+        "india metro",
+        "commuter travel",
+        "rail transit"
+      ],
+      "stage": "happening-now",
+      "keyNumber": {
+        "value": "18.5%",
+        "label": "rise in passenger boardings since March 2026"
+      },
+      "location": {
+        "label": "Delhi, India",
+        "countryCode": "IN",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Metro Rail News",
+        "url": "https://metrorailnews.in/delhi-metro-pink-line-records-18-5-ridership/"
+      },
+      "publishedAt": "2026-12-14T08:46:14.000Z",
+      "image": {
+        "url": "https://metrorailnews.in/wp-content/uploads/2026/12/HZZD30Za0AEl5WT.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Metro Rail News",
+        "creditUrl": "https://metrorailnews.in/delhi-metro-pink-line-records-18-5-ridership/",
+        "alt": "Photo from the Metro Rail News story",
+        "width": 1600,
+        "height": 900
+      },
+      "score": 6
+    },
+    {
+      "id": "ddba3414f8bf",
+      "slug": "chhattisgarh-waives-charges-for-solar-projects-with-batterie",
+      "category": "energy",
+      "headline": "Chhattisgarh waives charges for solar projects with batteries",
+      "summary": "Chhattisgarh's power regulator has introduced a seven-year incentive for renewable projects paired with battery storage, waiving transmission, wheeling and SLDC charges. Projects that begin commercial operation between July 1, 2027 and December 31, 2029 qualify.",
+      "more": "For the first seven years, energy from the full solar-plus-storage capacity carries no transmission or wheeling charges, and cross-subsidy surcharge is halved. New renewable projects of 5 MW and above must install storage for 20% of their capacity. Eligible solar-plus-storage projects also gain a revised banking system, with banking allowed at least monthly.",
+      "keywords": [
+        "chhattisgarh",
+        "battery storage",
+        "solar power",
+        "wheeling charges",
+        "renewable energy",
+        "cserc",
+        "india"
+      ],
+      "stage": "approved",
+      "keyNumber": {
+        "value": "50%",
+        "label": "reduction in cross-subsidy surcharge for the first seven years"
+      },
+      "location": {
+        "label": "Chhattisgarh, India",
+        "countryCode": "IN",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Saur Energy International",
+        "url": "https://www.saurenergy.com/solar-energy-news/chhattisgarh-offers-7-year-charge-waivers-for-solar-bess-projects-commissioned-by-2029-12907031"
+      },
+      "publishedAt": "2026-12-14T09:13:34.000Z",
+      "image": {
+        "url": "https://img-cdn.publive.online/fit-in/1280x960/saur-energy/media/media_files/2026/12/14/chhattisgarh-solar-bess-sunset-project-2026-12-14-14-42-29.png",
+        "kind": "publisher",
+        "credit": "Photo: Saur Energy International",
+        "creditUrl": "https://www.saurenergy.com/solar-energy-news/chhattisgarh-offers-7-year-charge-waivers-for-solar-bess-projects-commissioned-by-2029-12907031",
+        "alt": "Photo from the Saur Energy International story",
+        "width": 1280,
+        "height": 960
+      },
+      "score": 5
+    },
+    {
+      "id": "a82a86e5b2ac",
+      "slug": "australia-s-parliament-passes-law-making-platforms-head-off",
+      "category": "progress",
+      "headline": "Australia's parliament passes law making platforms head off online harm",
+      "summary": "Australia's Parliament passed the Digital Duty of Care on November 25, shifting the burden of online safety onto platforms. Firms that fail to stop harmful content face fines of up to 5% of global turnover or A$109 million, whichever is greater.",
+      "more": "Within a year, a single overarching duty will take over from the industry codes Australia has used so far. Rather than only removing reported posts, companies must examine whether their own feeds and features cause the harm. Communications Minister Anika Wells likened the reform to compulsory seatbelts and plain cigarette packaging.",
+      "whyItMatters": "For the biggest platforms, the fine ceiling reaches into the tens of billions",
+      "keywords": [
+        "online safety",
+        "social media",
+        "australia law",
+        "online platforms",
+        "esafety commissioner",
+        "harmful content",
+        "teenagers"
+      ],
+      "stage": "approved",
+      "keyNumber": {
+        "value": "A$109 million",
+        "label": "maximum fine, or 5% of global turnover if higher"
+      },
+      "location": {
+        "label": "Australia",
+        "countryCode": "AU",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "The Optimist Daily",
+        "url": "https://www.optimistdaily.com/2026/12/australia-passes-a-sweeping-online-safety-law/"
+      },
+      "publishedAt": "2026-12-14T00:00:32.000Z",
+      "image": {
+        "url": "https://www.optimistdaily.com/wp-content/uploads/brunette-teen-looking-smart-phone-Depositphotos_784233762_S.jpg",
+        "kind": "publisher",
+        "credit": "Photo: The Optimist Daily",
+        "creditUrl": "https://www.optimistdaily.com/2026/12/australia-passes-a-sweeping-online-safety-law/",
+        "alt": "Photo from the The Optimist Daily story",
+        "width": 1000,
+        "height": 667
+      },
+      "score": 7
+    },
+    {
+      "id": "2f3f8c9c2bd3",
+      "slug": "midwives-cut-childbirth-deaths-on-bangladesh-s-manpura-islan",
+      "category": "women",
+      "headline": "Midwives cut childbirth deaths on Bangladesh's Manpura island",
+      "summary": "Manpura island in Bangladesh once faced a worrying toll of mothers dying during childbirth. Local midwives have since turned it into a notable success in reducing those deaths.",
+      "keywords": [
+        "midwives",
+        "childbirth deaths",
+        "maternal health",
+        "bangladesh",
+        "manpura island",
+        "safe deliveries"
+      ],
+      "stage": "happening-now",
+      "location": {
+        "label": "Manpura, Bangladesh",
+        "countryCode": "BD",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "The Telegraph",
+        "url": "https://www.telegraph.co.uk/global-health/women-and-girls/how-bangladeshi-midwives-transformed-dangerous-deliveries/"
+      },
+      "publishedAt": "2026-12-14T06:00:00.000Z",
+      "image": {
+        "url": "https://www.telegraph.co.uk/content/dam/global-health/2026/12/11/bangladesh-maternal-landscape-7.jpg",
+        "kind": "publisher",
+        "credit": "Photo: The Telegraph",
+        "creditUrl": "https://www.telegraph.co.uk/global-health/women-and-girls/how-bangladeshi-midwives-transformed-dangerous-deliveries/",
+        "alt": "Photo from the The Telegraph story",
+        "width": 1000,
+        "height": 626
+      },
+      "score": 6
+    },
+    {
+      "id": "78d1992f041c",
+      "slug": "long-lost-fiddler-crab-turns-up-in-south-african-mangroves",
+      "category": "planet",
+      "headline": "Long-lost fiddler crab turns up in South African mangroves",
+      "summary": "A fiddler crab called Cranuca inversa was definitively recorded in South Africa for the first time since 1880, at a Durban mangrove reserve. Follow-up surveys turned up more of the coin-sized crabs feeding and digging burrows there.",
+      "more": "The reserve is a 20-hectare scrap of mangroves and mudflats in industrial Durban Harbour. Crabs help show which animals come back to restored mangroves alongside the trees. GLOW Project cameras in mangrove forests across 15 countries track which crab species are present and how their numbers grow.",
+      "keywords": [
+        "fiddler crab",
+        "mangrove restoration",
+        "south africa",
+        "durban",
+        "mangroves",
+        "rediscovered crab",
+        "glow project"
+      ],
+      "stage": "milestone",
+      "keyNumber": {
+        "value": "15 countries",
+        "label": "with GLOW cameras monitoring mangrove crabs"
+      },
+      "location": {
+        "label": "Durban, South Africa",
+        "countryCode": "ZA",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Mongabay",
+        "url": "https://news.mongabay.com/2026/12/in-south-africa-sighting-of-long-lost-crab-highlights-a-new-way-to-assess-mangrove-restoration/"
+      },
+      "publishedAt": "2026-12-14T06:22:27.000Z",
+      "image": {
+        "url": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/09101137/InverseFiddlerCrab.Cranuca.inversa_Egypt_DaymaINaturalistBYNC4.0.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Mongabay",
+        "creditUrl": "https://news.mongabay.com/2026/12/in-south-africa-sighting-of-long-lost-crab-highlights-a-new-way-to-assess-mangrove-restoration/",
+        "alt": "Photo from the Mongabay story",
+        "width": 1024,
+        "height": 576
+      },
+      "score": 5
+    },
+    {
+      "id": "20fb42d75d6a",
+      "slug": "chhattisgarh-requires-batteries-for-renewable-projects-of-5",
+      "category": "energy",
+      "headline": "Chhattisgarh requires batteries for renewable projects of 5 MW and up",
+      "summary": "Chhattisgarh's electricity regulator now requires new renewable projects of 5 MW and above to install battery storage from July 2027. Projects must hold at least two hours of storage for 20% of their capacity, and the state also reworked its banking and withdrawal charges.",
+      "more": "Captive projects commissioned from the same date face the rule if their capacity exceeds their contract demand, and must store 50% of the extra capacity. Banked energy drawn in the off-peak window from 09:00 to 17:00 carries no withdrawal charge, while evening peak withdrawals pay 30%. Prosumers who inject power between 19:00 and 24:00 receive incentives for seven years, and the amendment bars rooftop and behind-the-meter solar from running at the same time.",
+      "whyItMatters": "Solar-plus-storage projects commissioned between July 2027 and December 2029 get seven-year charge waivers.",
+      "keywords": [
+        "battery storage",
+        "renewable energy",
+        "chhattisgarh",
+        "electricity banking",
+        "rooftop solar",
+        "grid stability",
+        "cserc",
+        "batteries"
+      ],
+      "stage": "approved",
+      "keyNumber": {
+        "value": "20%",
+        "label": "of renewable capacity needs two hours of storage"
+      },
+      "location": {
+        "label": "Chhattisgarh, India",
+        "countryCode": "IN",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "SolarQuarter",
+        "url": "https://solarquarter.com/2026/12/14/chhattisgarh-introduces-mandatory-battery-storage-and-new-banking-rules-2026-for-renewable-energy-projects/"
+      },
+      "publishedAt": "2026-12-14T04:14:23.000Z",
+      "image": {
+        "url": "https://i0.wp.com/solarquarter.com/wp-content/uploads/2022/10/8-2.png?fit=1200%2C675&quality=80&ssl=1",
+        "kind": "publisher",
+        "credit": "Photo: SolarQuarter",
+        "creditUrl": "https://solarquarter.com/2026/12/14/chhattisgarh-introduces-mandatory-battery-storage-and-new-banking-rules-2026-for-renewable-energy-projects/",
+        "alt": "Photo from the SolarQuarter story",
+        "width": 1200,
+        "height": 675
+      },
+      "score": 5
+    },
+    {
+      "id": "a094dfca8f79",
+      "slug": "rmit-team-aligns-semiconductor-crystals-in-simple-water-base",
+      "category": "science",
+      "headline": "RMIT team aligns semiconductor crystals in simple water-based process",
+      "summary": "RMIT University researchers in Australia found a water-based route to lining up crystals in chalcohalide films. Test photodetectors built from the aligned films were more stable, quieter and quicker to respond.",
+      "more": "In the test devices, the gap between light and dark signals approached 100,000 to one. The films were made on 10 centimetre circular wafers, avoiding costly high-temperature vacuum processes. Future work will extend the method to bismuth oxyhalides and related materials.",
+      "keywords": [
+        "semiconductor crystals",
+        "photodetectors",
+        "light sensors",
+        "rmit university",
+        "chalcohalide",
+        "water-based chemistry",
+        "hydrogen production"
+      ],
+      "stage": "early-research",
+      "keyNumber": {
+        "value": "100,000 to one",
+        "label": "gap between light and dark signals"
+      },
+      "location": {
+        "label": "Australia",
+        "countryCode": "AU",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "SolarQuarter",
+        "url": "https://solarquarter.com/2026/12/14/rmit-scientists-develop-scalable-method-to-improve-crystal-alignment-in-advanced-semiconductors/"
+      },
+      "publishedAt": "2026-12-14T08:25:23.000Z",
+      "image": {
+        "url": "https://i0.wp.com/solarquarter.com/wp-content/uploads/2026/12/semiconductor.png?fit=1344%2C756&quality=80&ssl=1",
+        "kind": "publisher",
+        "credit": "Photo: SolarQuarter",
+        "creditUrl": "https://solarquarter.com/2026/12/14/rmit-scientists-develop-scalable-method-to-improve-crystal-alignment-in-advanced-semiconductors/",
+        "alt": "Photo from the SolarQuarter story",
+        "width": 1344,
+        "height": 756
+      },
+      "score": 5
+    },
+    {
+      "id": "6fcbb2da6cd0",
+      "slug": "slower-responses-in-simple-visual-tests-flag-mild-thinking-p",
+      "category": "health",
+      "headline": "Slower responses in simple visual tests flag mild thinking problems",
+      "summary": "Older adults flagged by a screen for mild cognitive impairment needed 27% more time to answer visual memory questions than peers without it. When conflicting cues were added, the slowdown grew to 42%, showing that speed picks up difficulties accuracy scores can miss.",
+      "more": "The 115 participants also completed color-word and moving-arrow tasks that presented conflicting cues. Mild cognitive impairment can come before dementia, yet some people with it never progress. The study did not test whether the tasks can forecast dementia, and only 20 people screened positive.",
+      "keywords": [
+        "cognitive decline",
+        "mild cognitive impairment",
+        "dementia",
+        "memory tests",
+        "reaction time",
+        "alzheimer's",
+        "anglia ruskin university"
+      ],
+      "stage": "clinical-trial",
+      "keyNumber": {
+        "value": "27%",
+        "label": "more time needed by older adults screened for MCI"
+      },
+      "location": {
+        "label": "England, United Kingdom",
+        "countryCode": "GB",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "The Brighter Side of News",
+        "url": "https://www.thebrighterside.news/post/simple-visual-tests-could-reveal-early-warning-signs-of-cognitive-decline/"
+      },
+      "publishedAt": "2026-12-13T21:07:00.000Z",
+      "image": {
+        "url": "https://www.thebrighterside.news/uploads/2026/11/vi-1-scaled.jpg?auto=webp",
+        "kind": "publisher",
+        "credit": "Photo: The Brighter Side of News",
+        "creditUrl": "https://www.thebrighterside.news/post/simple-visual-tests-could-reveal-early-warning-signs-of-cognitive-decline/",
+        "alt": "Photo from the The Brighter Side of News story",
+        "width": 2560,
+        "height": 1707
+      },
+      "score": 5
+    },
+    {
+      "id": "764ab7e55a05",
+      "slug": "roman-villa-in-spain-yields-two-headed-snake-vessel-handle",
+      "category": "learning",
+      "headline": "Roman villa in Spain yields two-headed snake vessel handle",
+      "summary": "Archaeologists in northeastern Spain identified shards of a large clay pot with a two-headed snake handle. The piece is about 2,000 years old and points to home worship of Sabazios, a god with eastern roots.",
+      "more": "Analysis of the clay's minerals hints the piece came from Roman North Africa. The Collet villa overlooks the Bay of Palamós from roughly 65 feet up, about 25 miles south of the old Roman port of Emporiae. Excavations starting in 2015 revealed five building phases, turning an early farm into a larger villa with a bath complex.",
+      "whyItMatters": "Evidence of this god's cult is scarce across Spain and Portugal.",
+      "keywords": [
+        "roman villa",
+        "spain",
+        "archaeology",
+        "sabazios",
+        "snake vessel",
+        "roman empire",
+        "palamós"
+      ],
+      "stage": "milestone",
+      "keyNumber": {
+        "value": "2,000 years",
+        "label": "ago, from the reign of Emperor Augustus"
+      },
+      "location": {
+        "label": "Palamós, Spain",
+        "countryCode": "ES",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "PsyPost",
+        "url": "https://www.psypost.org/archaeologists-unearthed-a-two-headed-snake-handle-at-a-roman-villa-in-spain-the-9-inch-clay-vessel-points-to-an-eastern-household-cult-about-2000-years-ago/"
+      },
+      "publishedAt": "2026-12-13T23:00:53.000Z",
+      "image": {
+        "url": "https://www.psypost.org/wp-content/uploads/2026/12/Roman-villa.jpg",
+        "kind": "publisher",
+        "credit": "Photo: PsyPost",
+        "creditUrl": "https://www.psypost.org/archaeologists-unearthed-a-two-headed-snake-handle-at-a-roman-villa-in-spain-the-9-inch-clay-vessel-points-to-an-eastern-household-cult-about-2000-years-ago/",
+        "alt": "Photo from the PsyPost story",
+        "width": 1600,
+        "height": 900
+      },
+      "score": 5
+    },
+    {
+      "id": "f86d9c4d26aa",
+      "slug": "modern-dog-breed-lineages-trace-back-to-the-middle-ages",
+      "category": "animals",
+      "headline": "Modern dog breed lineages trace back to the Middle Ages",
+      "summary": "Genetic analysis of ancient dog remains from Spain, Germany and Hungary shows that lineages behind several modern European breeds began forming in the Middle Ages. Researchers say this happened centuries before formal breed standards were set in the nineteenth century.",
+      "more": "Six of ten dogs dating from after AD 1200 had close genetic ties to specific modern breeds, while Roman dogs showed no such links. A medieval dog from Barcelona was genetically related to the modern Spanish greyhound, and a sixteenth or seventeenth century dog from a German nunnery matched modern dachshunds. The researchers suggest that growing trade, elite hunting and urban change helped distinct dog lineages emerge and spread.",
+      "keywords": [
+        "dog breeds",
+        "ancient dna",
+        "medieval dogs",
+        "dachshunds",
+        "greyhound",
+        "european dogs",
+        "dog genetics"
+      ],
+      "stage": "early-research",
+      "keyNumber": {
+        "value": "51",
+        "label": "dogs whose genomes were sequenced"
+      },
+      "location": {
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Archaeology Wiki",
+        "url": "https://www.archaeology.wiki/blog/2026/12/14/modern-dog-breeds-have-medieval-roots/"
+      },
+      "publishedAt": "2026-12-14T10:10:54.000Z",
+      "image": {
+        "url": "https://www.archaeology.wiki/wp-content/uploads/2026/12/Hunting.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Archaeology Wiki",
+        "creditUrl": "https://www.archaeology.wiki/blog/2026/12/14/modern-dog-breeds-have-medieval-roots/",
+        "alt": "Photo from the Archaeology Wiki story",
+        "width": 1200,
+        "height": 1467
+      },
+      "score": 5
+    },
+    {
+      "id": "6048ce1e8230",
+      "slug": "navi-mumbai-metro-line-1-passes-20-million-passenger-journey",
+      "category": "community",
+      "headline": "Navi Mumbai Metro Line 1 passes 20 million passenger journeys",
+      "summary": "Navi Mumbai Metro Line 1 has now carried 20 million passengers, the City and Industrial Development Corporation (CIDCO) said on 12 December. Ridership doubled in 15 months, having crossed 10 million on 6 September 2025.",
+      "more": "The 11.1 km line runs 11 stations linking CBD Belapur, Kharghar and Taloja. Trains run every 10 minutes at peak times, and CIDCO credits operating changes for the growth. Planned connectivity to Navi Mumbai International Airport is part of the network's expansion.",
+      "keywords": [
+        "navi mumbai metro",
+        "metro ridership",
+        "cidco",
+        "mumbai transit",
+        "metro line 1",
+        "india metro"
+      ],
+      "stage": "milestone",
+      "keyNumber": {
+        "value": "15 months",
+        "label": "for ridership to double from 10 million to 20 million"
+      },
+      "location": {
+        "label": "Navi Mumbai, India",
+        "countryCode": "IN",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Metro Rail News",
+        "url": "https://metrorailnews.in/navi-mumbai-metro-line-1-ridership-2-crore/"
+      },
+      "publishedAt": "2026-12-14T01:30:00.000Z",
+      "image": {
+        "url": "https://metrorailnews.in/wp-content/uploads/2026/12/metro-rail-news-navi-mumbai-metro-line-1-ridership-train-platform.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Metro Rail News",
+        "creditUrl": "https://metrorailnews.in/navi-mumbai-metro-line-1-ridership-2-crore/",
+        "alt": "Photo from the Metro Rail News story",
+        "width": 1600,
+        "height": 900
+      },
+      "score": 5
+    },
+    {
+      "id": "ce4ad0681a9c",
+      "slug": "diet-quality-matters-more-than-food-processing-for-heart-and",
+      "category": "wellbeing",
+      "headline": "Diet quality matters more than food processing for heart and diabetes risk",
+      "summary": "A Harvard-led study found overall diet quality counts for more than food processing levels in heart and diabetes risk. Among plant-based diets, the links to cardiovascular disease, type 2 diabetes and mortality did not depend on ultraprocessing.",
+      "more": "The team focused on plant-based diets, because many plant-based foods are classed as ultraprocessed. The current classification of ultraprocessed foods ignores their nutrient content, judging them only by industrial processing and additives. The study was published on 13 December in the European Heart Journal.",
+      "keywords": [
+        "diet quality",
+        "ultraprocessed foods",
+        "plant-based diet",
+        "heart disease",
+        "type 2 diabetes",
+        "harvard nutrition"
+      ],
+      "stage": "early-research",
+      "location": {
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Harvard T.H. Chan School of Public Health",
+        "url": "https://hsph.harvard.edu/news/overall-diet-quality-regardless-of-food-processing-levels-linked-with-better-health-outcomes/"
+      },
+      "publishedAt": "2026-12-13T23:05:00.000Z",
+      "image": {
+        "url": "https://hsph.harvard.edu/wp-content/uploads/2026/12/iStock-1279443320.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Harvard T.H. Chan School of Public Health",
+        "creditUrl": "https://hsph.harvard.edu/news/overall-diet-quality-regardless-of-food-processing-levels-linked-with-better-health-outcomes/",
+        "alt": "Photo from the Harvard T.H. Chan School of Public Health story",
+        "width": 2286,
+        "height": 1312
+      },
+      "score": 5
+    }
+  ],
+  "affirmation": "Midwives on Manpura island kept mothers alive, and a long-lost fiddler crab is back in South African mangroves.",
+  "counts": {
+    "health": 5,
+    "science": 6,
+    "planet": 2,
+    "energy": 6,
+    "progress": 1,
+    "community": 2,
+    "wellbeing": 1,
+    "kindness": 0,
+    "animals": 2,
+    "learning": 4,
+    "women": 1,
+    "poverty": 0
+  }
+}
