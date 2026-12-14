@@ -48,9 +48,12 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 20
     # contents: publish the edition. actions: read earlier runs, restart the timer.
+    # id-token: a short-lived token GitHub signs for this run, which the site
+    # accepts to hand over the owner's votes (pipeline/feedback.ts).
     permissions:
       contents: write
       actions: write
+      id-token: write
     # One build at a time. A second run waits, then finds the edition published.
     concurrency:
       group: daily-edition

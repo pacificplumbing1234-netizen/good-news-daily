@@ -25,6 +25,7 @@ import type { Story } from "@/lib/types";
 import { useTabs } from "./AppShell";
 import { CATEGORY_ICONS, CategoryChip, categoryVars } from "./CategoryChip";
 import { LocationPin } from "./LocationPin";
+import { MasterVote } from "./MasterVote";
 import { ProgressCount } from "./ProgressCount";
 import { SaveButton } from "./SaveButton";
 import { ShareStory } from "./ShareStory";
@@ -323,6 +324,8 @@ function OpenPanel({
             </span>
           )}
         </p>
+        {/* The owner's vote: only on the master phone (components/MasterVote.tsx). */}
+        <MasterVote story={story} date={shareDate} />
       </div>
 
       <div className="open-actions">

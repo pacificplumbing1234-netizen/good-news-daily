@@ -18,10 +18,14 @@ function readJson<T>(file: string): T | null {
   }
 }
 
-/** Hidden stories (data/hidden.json) are filtered out at build time. */
+/**
+ * Hidden stories (data/hidden.json) are filtered out at build time. "fromVotes"
+ * holds the stories the owner took out with the master profile; the timer
+ * (.github/workflows/timer.yml) keeps it in step with his votes.
+ */
 function applyHidden(edition: Edition): Edition {
-  const hidden = readJson<{ ids?: string[]; urls?: string[] }>(path.join(DATA_DIR, "hidden.json"));
-  const ids = new Set(hidden?.ids ?? []);
+  const hidden = readJson<{ ids?: string[]; urls?: string[]; fromVotes?: string[] }>(path.join(DATA_DIR, "hidden.json"));
+  const ids = new Set([...(hidden?.ids ?? []), ...(hidden?.fromVotes ?? [])]);
   const urls = new Set(hidden?.urls ?? []);
   if (ids.size === 0 && urls.size === 0) return edition;
   const stories = edition.stories.filter((s) => !ids.has(s.id) && !urls.has(s.source.url));

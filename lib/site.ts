@@ -16,3 +16,12 @@ export const REPO_URL = "https://github.com/pacificplumbing1234-netizen/good-new
 
 /** Shown on the About page when set. Left empty until Blake picks one. */
 export const CONTACT_EMAIL = "";
+
+/**
+ * The live site, for the pipeline (which runs in GitHub Actions, where Vercel's
+ * own variables are not set) to reach the site's routes. LIVE_SITE_URL wins.
+ */
+export const LIVE_SITE = (process.env.LIVE_SITE_URL ?? "https://good-news-daily-seven.vercel.app").replace(/\/$/, "");
+
+/** "owner/name" of the repository, as GitHub writes it in its sign-in tokens. */
+export const REPO = REPO_URL.replace("https://github.com/", "");

@@ -80,8 +80,10 @@ async function triageBatch(system: string, batch: RawItem[]): Promise<Triaged[]>
 export async function triage(
   items: RawItem[],
   log: (msg: string) => void,
+  /** added to the instructions: the owner's votes (pipeline/feedback.ts) */
+  extra = "",
 ): Promise<{ results: Triaged[]; counts: TriageCounts }> {
-  const system = loadPrompt("triage");
+  const system = loadPrompt("triage") + extra;
   const batches = chunk(items, TRIAGE_BATCH);
   const limit = pLimit(4);
   const counts: TriageCounts = {

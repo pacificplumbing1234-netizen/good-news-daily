@@ -163,13 +163,15 @@ export function daysBetween(earlier: string, later: string): number {
 export interface HiddenFile {
   ids: string[];
   urls: string[];
+  /** stories the owner took out with the master profile (kept in step by the timer) */
+  fromVotes?: string[];
 }
 
 export const HIDDEN_FILE = path.join(DATA_DIR, "hidden.json");
 
 export function loadHidden(): HiddenFile {
   const f = readJson<Partial<HiddenFile>>(HIDDEN_FILE, {});
-  return { ids: f.ids ?? [], urls: f.urls ?? [] };
+  return { ids: [...(f.ids ?? []), ...(f.fromVotes ?? [])], urls: f.urls ?? [] };
 }
 
 // ---- feeds-health.json -----------------------------------------------------

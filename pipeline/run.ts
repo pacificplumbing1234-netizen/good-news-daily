@@ -18,6 +18,7 @@ import { affirm } from "./affirm";
 import { dedupe, dropRepeatHeadlines } from "./dedupe";
 import { enrich } from "./enrich";
 import { extendEditions } from "./extend";
+import { feedbackForTriage, loadVotes, markDownSources, sourcePenalties } from "./feedback";
 import { fetchFeed, fetchText } from "./fetch";
 import { resolveImages } from "./images";
 import { loadInbox, mergeInbox, saveInbox } from "./inbox";
@@ -244,15 +245,26 @@ async function main() {
     );
   }
 
+  // The owner's votes from the master profile: examples for triage, and a
+  // point off for sources he keeps voting down (pipeline/feedback.ts).
+  const votes = await loadVotes(log);
+  const penalized = sourcePenalties(votes);
+  report.votes = { read: votes.length, markedDownSources: [...penalized] };
+
   // 6. Triage
   // (A top-up with nothing new to read still looks at the reserve.)
   const tri =
     dd.kept.length > 0
-      ? await triage(dd.kept, log)
+      ? await triage(dd.kept, log, feedbackForTriage(votes))
       : {
           results: [] as Triaged[],
           counts: { input: 0, batches: 0, failedBatches: 0, skippedItems: 0, triaged: 0, kept: 0 },
         };
+  if (penalized.size > 0) {
+    const n = markDownSources(tri.results, penalized);
+    log(`votes: ${n} items from sources he keeps voting down lost a point (${[...penalized].join(", ")})`);
+    tri.counts.kept = tri.results.filter((r) => r.keep).length;
+  }
   report.triage = tri.counts;
   log(`triage kept ${tri.counts.kept} of ${tri.counts.triaged}`);
   const keptByCategory: Record<string, number> = {};
@@ -291,10 +303,17 @@ async function main() {
       !hiddenUrls.has(e.item.url),
   );
   const keptOnOf = new Map(reserveIn.map((e) => [e.item.id, e.keptOn]));
+  // Stories he has voted down never run again, whatever their score.
+  const votedDown = new Set(votes.filter((v) => v.vote === "down").map((v) => v.id));
   const pool: Triaged[] = [
-    ...tri.results,
+    ...tri.results.filter((t) => !votedDown.has(t.item.id)),
     // A runner-up that waited (score 5) is still a runner-up: it fills a short day only.
-    ...reserveIn.map((e) => ({ item: e.item, keep: e.score >= 6, score: e.score, category: e.category, reason: e.reason })),
+    ...reserveIn
+      .filter((e) => !votedDown.has(e.item.id))
+      .map((e) => {
+        const score = penalized.has(e.item.sourceName) ? Math.max(0, e.score - 1) : e.score;
+        return { item: e.item, keep: score >= 6, score, category: e.category, reason: e.reason };
+      }),
   ];
   if (reserveIn.length > 0) {
     const waitingRunnerUps = reserveIn.filter((e) => e.score < 6).length;

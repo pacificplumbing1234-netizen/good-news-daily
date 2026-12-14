@@ -6,6 +6,7 @@ import { STAGE_LABELS } from "@/lib/categories";
 import { formatPublished } from "@/lib/format";
 import type { Story } from "@/lib/types";
 import { CategoryChip, categoryVars } from "./CategoryChip";
+import { MasterVote } from "./MasterVote";
 import { SaveButton } from "./SaveButton";
 import { ShareStory } from "./ShareStory";
 import { StoryPhoto } from "./StoryPhoto";
@@ -122,6 +123,8 @@ export function StoryDrawer({
                     </>
                   )}
                 </dl>
+
+                <MasterVote key={`vote-${story.id}`} story={story} date={shareDate} />
 
                 {/* Stays at the bottom of the sheet while the details scroll, so the
                     way to the original is always one tap away, even on a small phone. */}

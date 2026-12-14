@@ -13,6 +13,7 @@ import {
 } from "react";
 import { toast } from "sonner";
 import { hasSomethingToCarry } from "@/lib/carry";
+import { refreshMaster } from "@/lib/master";
 import { habitDone, openHabit, readDevice } from "@/lib/habit";
 import { readPreviewSwitch } from "@/lib/profile";
 import { getFlag, setFlag } from "@/lib/progress";
@@ -75,6 +76,11 @@ export function AppShell({ children }: { children: ReactNode }) {
     if (next === "stories") url.searchParams.delete("tab");
     else url.searchParams.set("tab", next);
     window.history.replaceState(null, "", url);
+  }, []);
+
+  // The owner's phone only: still approved? Anything voted offline to send?
+  useEffect(() => {
+    void refreshMaster();
   }, []);
 
   // Back after a missed day: a streak freeze covers it, and says so once.
