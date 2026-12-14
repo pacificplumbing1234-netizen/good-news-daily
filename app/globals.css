@@ -1922,9 +1922,13 @@ html[data-filtered] .feed:not([data-ready]) {
 
 /* ---------------------------------------------------------- master profile */
 
+.search-master {
+  margin-top: 0.75rem;
+}
+
 /* The owner's two buttons under an opened story. Gold: it is his own. */
 .master-vote {
-  margin-top: 1rem;
+  margin: 0.875rem 0 1rem;
   padding: 0.75rem;
   border-radius: var(--r-control);
   border: 1px dashed var(--color-sun-line);

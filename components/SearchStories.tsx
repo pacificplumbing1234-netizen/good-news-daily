@@ -131,6 +131,14 @@ export function SearchStories({ children }: { children: ReactNode }) {
         </div>
       )}
 
+      {/* The way to /master from a home-screen app, which has no address bar. Typing
+          the word shows it; the page is no use to anyone whose phone is not approved. */}
+      {typed.toLowerCase() === "master" && (
+        <a className="btn btn-quiet btn-small search-master" href="/master">
+          <span>Open the master profile</span>
+        </a>
+      )}
+
       {/* Screen readers hear the count change; the list itself is not re-read. */}
       <p className="search-count" role="status">
         {!searching

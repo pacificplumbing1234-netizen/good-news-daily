@@ -113,7 +113,7 @@ export function MasterProfile() {
   return (
     <section className="master-page">
       <h1>Master profile</h1>
-      <p className="lede">This phone is the master. Open any story and use the buttons under it.</p>
+      <p className="lede">This phone is the master. Open any story: the two buttons are right under its headline.</p>
       <p className="master-tally">
         <span>
           <ThumbsUp aria-hidden="true" /> {ups} more like this
@@ -195,6 +195,10 @@ export function MasterProfile() {
         The picker reads these votes every morning: as examples of what to choose and what to skip, and a source
         with many &ldquo;shouldn&rsquo;t run&rdquo; votes is marked down. &ldquo;Taken out&rdquo; stories leave the
         edition for everyone within about 20 minutes.
+      </p>
+      <p className="master-small">
+        The app on your home screen counts as a separate phone. To use it there too, open it, tap the magnifier on the Saved tab,
+        search for &ldquo;master&rdquo; and send the code it gives you.
       </p>
       <button
         type="button"

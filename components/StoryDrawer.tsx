@@ -60,6 +60,8 @@ export function StoryDrawer({
                 <CategoryChip category={story.category} />
 
                 <Drawer.Title className="drawer-title mt-3.5">{story.headline}</Drawer.Title>
+                {/* The owner's vote, in view as the sheet opens (master phone only). */}
+                <MasterVote key={`vote-${story.id}`} story={story} date={shareDate} />
                 <Drawer.Description className="drawer-summary">{story.summary}</Drawer.Description>
                 {story.more && <p className="drawer-summary">{story.more}</p>}
 
@@ -123,8 +125,6 @@ export function StoryDrawer({
                     </>
                   )}
                 </dl>
-
-                <MasterVote key={`vote-${story.id}`} story={story} date={shareDate} />
 
                 {/* Stays at the bottom of the sheet while the details scroll, so the
                     way to the original is always one tap away, even on a small phone. */}

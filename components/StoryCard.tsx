@@ -292,6 +292,9 @@ function OpenPanel({
         <p className="open-headline" aria-hidden="true">
           {story.headline}
         </p>
+        {/* The owner's vote, under the headline so it is in view the moment the card opens.
+            Only on the master phone (components/MasterVote.tsx). */}
+        <MasterVote story={story} date={shareDate} />
         <p className="open-text">{story.summary}</p>
         {story.more && <p className="open-text">{story.more}</p>}
         {/* A short story keeps its one line on why it matters; a long one has said it. */}
@@ -324,8 +327,6 @@ function OpenPanel({
             </span>
           )}
         </p>
-        {/* The owner's vote: only on the master phone (components/MasterVote.tsx). */}
-        <MasterVote story={story} date={shareDate} />
       </div>
 
       <div className="open-actions">
