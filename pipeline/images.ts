@@ -107,6 +107,8 @@ interface UnsplashBudget {
   left: number;
   /** set once Unsplash answers 401, 403 or 429: no more requests this run */
   stopped: boolean;
+  /** the answer that stopped it, for the log */
+  stoppedWith?: number;
 }
 
 async function unsplashGet(url: string, key: string, budget: UnsplashBudget, counts: ImageCounts): Promise<Response | null> {
@@ -118,7 +120,10 @@ async function unsplashGet(url: string, key: string, budget: UnsplashBudget, cou
       headers: { Authorization: `Client-ID ${key}`, "Accept-Version": "v1", "User-Agent": USER_AGENT },
       signal: AbortSignal.timeout(8000),
     });
-    if (res.status === 401 || res.status === 403 || res.status === 429) budget.stopped = true;
+    if (res.status === 401 || res.status === 403 || res.status === 429) {
+      budget.stopped = true;
+      budget.stoppedWith ??= res.status;
+    }
     return res.ok ? res : null;
   } catch {
     return null;
@@ -290,6 +295,15 @@ export async function resolvePhotos(
     ),
   );
 
+  log(
+    `photo sources: feed ${counts.feed}, page ${counts.ogImage}, Pexels ${counts.pexels}, ` +
+      `Unsplash ${counts.unsplash} (${counts.unsplashRequests} requests), none ${counts.none}`,
+  );
+  if (unsplashBudget.stoppedWith)
+    log(
+      `Unsplash answered ${unsplashBudget.stoppedWith} and was not asked again this run` +
+        (unsplashBudget.stoppedWith === 401 ? " (the key is not accepted: check UNSPLASH_ACCESS_KEY)" : " (hourly limit)"),
+    );
   return { images, counts };
 }
 
