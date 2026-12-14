@@ -7,6 +7,8 @@ import { formatPublished } from "@/lib/format";
 import type { Story } from "@/lib/types";
 import { CategoryChip, categoryVars } from "./CategoryChip";
 import { MasterVote } from "./MasterVote";
+import { StockCredit } from "./StockCredit";
+import { isStock } from "@/lib/photo";
 import { SaveButton } from "./SaveButton";
 import { ShareStory } from "./ShareStory";
 import { StoryPhoto } from "./StoryPhoto";
@@ -100,27 +102,11 @@ export function StoryDrawer({
                         <span className="facts-aside"> · Photo: {photoCredit}</span>
                       ))}
                   </dd>
-                  {story.image.kind === "pexels" && story.image.credit && (
+                  {isStock(story.image) && story.image.credit && (
                     <>
                       <dt>Photo</dt>
                       <dd>
-                        {/* Pexels asks for a link to the photographer and to Pexels. */}
-                        <a
-                          href={story.image.photographerUrl ?? story.image.creditUrl}
-                          target="_blank"
-                          rel="noopener noreferrer"
-                        >
-                          {story.image.credit.replace(/^Photo by\s*/, "").replace(/\s+on Pexels$/, "")}
-                        </a>{" "}
-                        on{" "}
-                        <a
-                          href={story.image.creditUrl ?? "https://www.pexels.com"}
-                          target="_blank"
-                          rel="noopener noreferrer"
-                        >
-                          Pexels
-                        </a>{" "}
-                        (stock photo, not from the story)
+                        <StockCredit image={story.image} /> (stock photo, not from the story)
                       </dd>
                     </>
                   )}

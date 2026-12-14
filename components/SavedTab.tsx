@@ -5,6 +5,7 @@ import Link from "next/link";
 import { getImageProps } from "next/image";
 import { useEffect, useRef, useState, type KeyboardEvent } from "react";
 import { CATEGORIES } from "@/lib/categories";
+import { photoLoader } from "@/lib/photo";
 import { usePrefs } from "@/lib/prefs";
 import { refreshSaved, useSavedStories } from "@/lib/saved";
 import { CATEGORY_IDS, type Story } from "@/lib/types";
@@ -30,7 +31,14 @@ function Thumb({ story }: { story: Story }) {
   let optimized: ReturnType<typeof getImageProps>["props"] | null = null;
   if (url && mode === "optimized") {
     try {
-      optimized = getImageProps({ src: url, alt: "", fill: true, sizes: THUMB_SIZES, quality: 70 }).props;
+      optimized = getImageProps({
+        src: url,
+        alt: "",
+        fill: true,
+        sizes: THUMB_SIZES,
+        quality: 70,
+        loader: photoLoader(url),
+      }).props;
     } catch {
       optimized = null; // host not on the allowlist
     }

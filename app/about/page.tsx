@@ -110,17 +110,19 @@ export default function About() {
         does not follow you across sites.
       </p>
       <p>
-        Photos are resized by our host for speed and come originally from the publishers and from
-        Pexels. When a resized copy is not available, your browser loads the photo straight from
-        the publisher, the same as visiting any web page that shows their pictures.
+        Publishers&rsquo; photos are resized by our host for speed. When a resized copy is not
+        available, your browser loads the photo straight from the publisher, the same as visiting
+        any web page that shows their pictures. Stock photos load straight from Unsplash or
+        Pexels, as they ask.
       </p>
 
       <h2>Photos</h2>
       <p>
         When a publisher provides a photo with its story, the card shows that photo, credited to
         them. When there is none, or it is too small to look right, we may use a stock photo from{" "}
+        <a href="https://unsplash.com/?utm_source=good_news_daily&utm_medium=referral">Unsplash</a> or{" "}
         <a href="https://www.pexels.com">Pexels</a>, credited to the photographer and marked as a
-        stock photo. Otherwise the card uses a simple color panel.
+        stock photo, not from the story. A story with no photo at all does not run.
       </p>
 
       <h2>Contact</h2>

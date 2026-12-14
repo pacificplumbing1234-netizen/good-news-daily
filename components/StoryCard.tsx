@@ -2,6 +2,7 @@
 
 import { ArrowUpRight, Heart, Sunrise } from "lucide-react";
 import { getImageProps } from "next/image";
+import { isStock, photoLoader } from "@/lib/photo";
 import Link from "next/link";
 import {
   memo,
@@ -26,6 +27,7 @@ import { useTabs } from "./AppShell";
 import { CATEGORY_ICONS, CategoryChip, categoryVars } from "./CategoryChip";
 import { LocationPin } from "./LocationPin";
 import { MasterVote } from "./MasterVote";
+import { StockCredit } from "./StockCredit";
 import { ProgressCount } from "./ProgressCount";
 import { SaveButton } from "./SaveButton";
 import { ShareStory } from "./ShareStory";
@@ -57,7 +59,14 @@ export function photoUrl(story: Story): string | null {
   const url = story.image.kind !== "none" ? story.image.url : undefined;
   if (!url) return null;
   try {
-    const { srcSet } = getImageProps({ src: url, alt: "", fill: true, sizes: PHOTO_SIZES, quality: 70 }).props;
+    const { srcSet } = getImageProps({
+      src: url,
+      alt: "",
+      fill: true,
+      sizes: PHOTO_SIZES,
+      quality: 70,
+      loader: photoLoader(url),
+    }).props;
     const choices = (srcSet ?? "")
       .split(",")
       .map((part) => {
@@ -110,7 +119,7 @@ const Photo = memo(function Photo({
   const [loaded, setLoaded] = useState(first);
   // Publisher photos are nearly always wide; stock photos are requested tall.
   const [fit, setFit] = useState<Fit>(() =>
-    fitFor(story.image.width, story.image.height, story.image.kind === "pexels" ? "cover" : "contain"),
+    fitFor(story.image.width, story.image.height, isStock(story.image) ? "cover" : "contain"),
   );
   const Icon = CATEGORY_ICONS[story.category];
 
@@ -131,6 +140,7 @@ const Photo = memo(function Photo({
         sizes: PHOTO_SIZES,
         quality: 70,
         loading: eager ? "eager" : "lazy",
+        loader: photoLoader(url),
       }).props;
     } catch {
       optimized = null; // host not on the allowlist (development throws instead of returning 400)
@@ -312,18 +322,9 @@ function OpenPanel({
           {story.stage && <span>{STAGE_LABELS[story.stage]}</span>}
           {place && <span>{place}</span>}
           {otherPhoto && <span>Photo: {photoCredit}</span>}
-          {story.image.kind === "pexels" && story.image.credit && (
+          {isStock(story.image) && story.image.credit && (
             <span>
-              {/* Pexels asks for a link to the photographer and to Pexels. */}
-              Stock photo by{" "}
-              <a href={story.image.photographerUrl ?? story.image.creditUrl} target="_blank" rel="noopener noreferrer">
-                {story.image.credit.replace(/^Photo by\s*/, "").replace(/\s+on Pexels$/, "")}
-              </a>{" "}
-              on{" "}
-              <a href={story.image.creditUrl ?? "https://www.pexels.com"} target="_blank" rel="noopener noreferrer">
-                Pexels
-              </a>
-              , not from the story
+              Stock photo by <StockCredit image={story.image} />, not from the story
             </span>
           )}
         </p>

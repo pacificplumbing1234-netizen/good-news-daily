@@ -156,6 +156,7 @@ jobs:
           DRY: ${{ github.event_name == 'workflow_dispatch' && !inputs.publish && '--dry' || '' }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+          UNSPLASH_ACCESS_KEY: ${{ secrets.UNSPLASH_ACCESS_KEY }}
 
       - name: Commit edition
         if: steps.guard.outputs.skip != 'true' && (github.event_name != 'workflow_dispatch' || inputs.publish)

@@ -14,6 +14,9 @@ export interface ImageCounts {
   none: number;
   robotsBlocked: number;
   pexelsRequests: number;
+  unsplash: number;
+  /** searches and download notices sent to Unsplash (both count toward its hourly limit) */
+  unsplashRequests: number;
   /** photos that failed the size bar and were passed over */
   rejected: number;
 }
@@ -73,6 +76,82 @@ async function searchPexels(query: string, key: string, used: Set<number>): Prom
   }
 }
 
+// ---- Unsplash --------------------------------------------------------------
+//
+// Since 2026-12-14 (Pexels stopped giving out new keys). Unsplash's API rules,
+// which this follows: photos are shown from Unsplash's own image addresses
+// (hotlinked, never copied or re-served by us: the site sizes them through
+// Unsplash's own image service, see lib/photo.ts); when a photo is used, its
+// download_location is called once; the credit names the photographer and
+// Unsplash, each linked with utm_source and utm_medium=referral. A new app is
+// limited to 50 requests an hour, so a run stops asking at UNSPLASH_BUDGET.
+
+const UTM = "utm_source=good_news_daily&utm_medium=referral";
+const UNSPLASH_BUDGET = 40;
+
+export function withUtm(url: string): string {
+  return url + (url.includes("?") ? "&" : "?") + UTM;
+}
+
+interface UnsplashPhoto {
+  id: string;
+  width: number;
+  height: number;
+  alt_description?: string | null;
+  urls: { raw: string };
+  links: { html: string; download_location: string };
+  user: { name: string; links: { html: string } };
+}
+
+interface UnsplashBudget {
+  left: number;
+  /** set once Unsplash answers 401, 403 or 429: no more requests this run */
+  stopped: boolean;
+}
+
+async function unsplashGet(url: string, key: string, budget: UnsplashBudget, counts: ImageCounts): Promise<Response | null> {
+  if (budget.stopped || budget.left <= 0) return null;
+  budget.left--;
+  counts.unsplashRequests++;
+  try {
+    const res = await fetch(url, {
+      headers: { Authorization: `Client-ID ${key}`, "Accept-Version": "v1", "User-Agent": USER_AGENT },
+      signal: AbortSignal.timeout(8000),
+    });
+    if (res.status === 401 || res.status === 403 || res.status === 429) budget.stopped = true;
+    return res.ok ? res : null;
+  } catch {
+    return null;
+  }
+}
+
+async function searchUnsplash(
+  query: string,
+  key: string,
+  used: Set<string>,
+  budget: UnsplashBudget,
+  counts: ImageCounts,
+): Promise<UnsplashPhoto | null> {
+  const url =
+    `https://api.unsplash.com/search/photos?query=${encodeURIComponent(query)}` +
+    "&orientation=portrait&per_page=10&content_filter=high";
+  const res = await unsplashGet(url, key, budget, counts);
+  if (!res) return null;
+  try {
+    const data = (await res.json()) as { results?: UnsplashPhoto[] };
+    const photo = (data.results ?? []).find(
+      (p) => !used.has(p.id) && p.urls?.raw && p.links?.download_location && p.user?.name && p.width >= 600,
+    );
+    if (!photo) return null;
+    used.add(photo.id);
+    // Unsplash asks to be told when one of its photos is used.
+    await unsplashGet(photo.links.download_location, key, budget, counts);
+    return photo;
+  } catch {
+    return null;
+  }
+}
+
 // ---- main ------------------------------------------------------------------
 
 /** What the image step needs to know about one story. */
@@ -98,12 +177,18 @@ export async function resolvePhotos(
     none: 0,
     robotsBlocked: 0,
     pexelsRequests: 0,
+    unsplash: 0,
+    unsplashRequests: 0,
     rejected: 0,
   };
   const images = new Map<string, StoryImage>();
   const pexelsKey = process.env.PEXELS_API_KEY?.trim();
-  if (!pexelsKey) log("PEXELS_API_KEY not set: stories without a usable publisher image get the designed color panel");
+  const unsplashKey = process.env.UNSPLASH_ACCESS_KEY?.trim();
+  if (!pexelsKey && !unsplashKey)
+    log("no stock photo key set (UNSPLASH_ACCESS_KEY or PEXELS_API_KEY): a story with no usable publisher photo cannot run");
   const usedPexels = new Set<number>();
+  const usedUnsplash = new Set<string>();
+  const unsplashBudget: UnsplashBudget = { left: UNSPLASH_BUDGET, stopped: false };
 
   // Hotlink only, never re-host. A small concurrency limit keeps us polite.
   const limit = pLimit(4);
@@ -179,7 +264,26 @@ export async function resolvePhotos(
           }
         }
 
-        // 4. No image: the card draws a panel in the category color.
+        // 4. Unsplash stock photo (credit to the photographer and Unsplash is required).
+        if (unsplashKey && req.imageQuery) {
+          const photo = await searchUnsplash(req.imageQuery, unsplashKey, usedUnsplash, unsplashBudget, counts);
+          if (photo) {
+            counts.unsplash++;
+            images.set(req.id, {
+              url: photo.urls.raw,
+              kind: "unsplash",
+              credit: `Photo by ${photo.user.name} on Unsplash`,
+              creditUrl: withUtm(photo.links.html),
+              photographerUrl: withUtm(photo.user.links.html),
+              alt: photo.alt_description?.trim() || `Stock photo: ${req.imageQuery}`,
+              width: photo.width,
+              height: photo.height,
+            });
+            return;
+          }
+        }
+
+        // 5. No image: the story cannot run (finalCut leaves it out).
         counts.none++;
         images.set(req.id, { kind: "none", alt: "" });
       }),

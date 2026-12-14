@@ -32,12 +32,13 @@ export type Stage = (typeof STAGES)[number];
 
 export interface StoryImage {
   url?: string;
-  kind: "publisher" | "pexels" | "none";
-  /** "Photo: Mongabay" or "Photo by Jane Doe on Pexels" */
+  /** pexels and unsplash are stock photos, not from the story, and say so */
+  kind: "publisher" | "pexels" | "unsplash" | "none";
+  /** "Photo: Mongabay", "Photo by Jane Doe on Pexels" or "... on Unsplash" */
   credit?: string;
-  /** Where the credit links: the article (publisher) or the photo page (Pexels). */
+  /** Where the credit links: the article (publisher) or the photo page (stock). */
   creditUrl?: string;
-  /** Pexels only: the photographer's profile, linked alongside Pexels. */
+  /** Stock only: the photographer's profile, linked alongside Pexels or Unsplash. */
   photographerUrl?: string;
   /** Pixel size of the source file, when the pipeline could read it. */
   width?: number;

@@ -2,6 +2,7 @@
 
 import { getImageProps } from "next/image";
 import { useCallback, useState } from "react";
+import { photoLoader } from "@/lib/photo";
 import type { Story } from "@/lib/types";
 import { PHOTO_SIZES } from "./StoryCard";
 
@@ -13,7 +14,14 @@ export function photoProps(story: Story) {
   const url = story.image.kind !== "none" ? story.image.url : undefined;
   if (!url) return null;
   try {
-    return getImageProps({ src: url, alt: story.image.alt, fill: true, sizes: PHOTO_SIZES, quality: 70 }).props;
+    return getImageProps({
+      src: url,
+      alt: story.image.alt,
+      fill: true,
+      sizes: PHOTO_SIZES,
+      quality: 70,
+      loader: photoLoader(url),
+    }).props;
   } catch {
     return null; // host not on the allowlist (development throws)
   }

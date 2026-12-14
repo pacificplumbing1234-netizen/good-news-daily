@@ -525,7 +525,8 @@ async function main() {
 
   // 9. Images, for every card that could run, before the cut: a story with no
   // photo never runs (Blake, 2026-12-14), so the cut has to know which have one. The feed's photo, then the page's og:image (the copy read for the
-  // summary, or one light request), then a stock photo when a Pexels key is set.
+  // summary, or one light request), then a stock photo when an Unsplash (or Pexels)
+  // key is set.
   const img = await resolveImages(eligible, log);
   const hasPhoto = (e: (typeof eligible)[number]) => (img.images.get(e.triaged.item.id)?.kind ?? "none") !== "none";
   const photoless = new Set(eligible.filter((e) => !hasPhoto(e)).map((e) => e.triaged.item.id));
