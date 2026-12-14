@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "generatedAt": "2026-12-14T11:15:01.315Z",
+  "generatedAt": "2026-12-14T19:36:21.055Z",
   "stories": [
     {
       "id": "3bc34127eb60",
@@ -1234,21 +1234,193 @@
         "height": 1312
       },
       "score": 5
+    },
+    {
+      "id": "bec0151da49a",
+      "slug": "nova-scotia-passes-its-15-land-and-water-protection-goal",
+      "category": "planet",
+      "headline": "Nova Scotia passes its 15% land and water protection goal",
+      "summary": "Nova Scotia has created or expanded 34 protected areas, beating its goal to shield 15% of its land and water. The additions cover 10,883 hectares and lift the total to about 15.16% of the province's land and water.",
+      "more": "The sites stretch from northern Cape Breton to Yarmouth County and take in wetlands, old forest and homes for endangered animals. Middle Lake in Sydney and Sandy Point in Shelburne County help supply drinking water to local residents. Natural Resources Minister Tory Rushton says ecological forestry and responsible mining can create jobs while the province's natural spaces are protected.",
+      "keywords": [
+        "nova scotia",
+        "protected areas",
+        "wilderness areas",
+        "nature reserves",
+        "conservation",
+        "canada",
+        "watersheds",
+        "drinking water"
+      ],
+      "stage": "milestone",
+      "keyNumber": {
+        "value": "15.16%",
+        "label": "of Nova Scotia's land and water now protected"
+      },
+      "location": {
+        "label": "Nova Scotia, Canada",
+        "countryCode": "CA",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Water Canada",
+        "url": "https://www.watercanada.net/over-15-of-nova-scotias-land-and-water-now-protected/"
+      },
+      "publishedAt": "2026-12-14T16:08:03.000Z",
+      "image": {
+        "url": "https://www.watercanada.net/wp-content/uploads/2026/12/seawall_0594_PNS-file.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Water Canada",
+        "creditUrl": "https://www.watercanada.net/over-15-of-nova-scotias-land-and-water-now-protected/",
+        "alt": "Photo from the Water Canada story",
+        "width": 1024,
+        "height": 677
+      },
+      "score": 8
+    },
+    {
+      "id": "09a1813c6053",
+      "slug": "quechua-women-grow-nearly-500-000-trees-to-restore-water-sou",
+      "category": "women",
+      "headline": "Quechua women grow nearly 500,000 trees to restore water sources",
+      "summary": "Quechua women in Bolivia's Tunari mountains have raised close to 500,000 seedlings of a native tree. The trees help refill aquifers that supply a metropolitan region with water, and literacy classes were added to the work.",
+      "more": "The slow-growing species collects water from fog and feeds it into the soil, topping up aquifers. Just 10% of the original Kewiña forest is still standing in the Tunari mountains. Andrea Vicente, the group's president, says the women can now read, write and sign their names.",
+      "keywords": [
+        "bolivia",
+        "indigenous women",
+        "quechua",
+        "reforestation",
+        "kewiña forest",
+        "water sources",
+        "literacy",
+        "tunari mountains"
+      ],
+      "stage": "happening-now",
+      "keyNumber": {
+        "value": "500,000",
+        "label": "seedlings of a slow-growing native tree"
+      },
+      "location": {
+        "label": "Tunari mountains, Bolivia",
+        "countryCode": "BO",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "DailyGood",
+        "url": "https://www.dailygood.org/view.php?qid=10916"
+      },
+      "publishedAt": "2026-12-14T08:00:00.000Z",
+      "image": {
+        "url": "https://www.dailygood.org/qp_images/social/10916-6b105d1112049.jpg",
+        "kind": "publisher",
+        "credit": "Photo: DailyGood",
+        "creditUrl": "https://www.dailygood.org/view.php?qid=10916",
+        "alt": "Photo from the DailyGood story",
+        "width": 1013,
+        "height": 675
+      },
+      "score": 8
+    },
+    {
+      "id": "a0f064d8b6cc",
+      "slug": "fentanyl-deaths-among-us-teens-plunge-after-2023-peak",
+      "category": "health",
+      "headline": "Fentanyl deaths among US teens plunge after 2023 peak",
+      "summary": "Overall overdose deaths in the US started declining in 2022. Fentanyl-linked deaths among adolescents peaked in 2023, then fell by over 50 percent.",
+      "keywords": [
+        "overdose deaths",
+        "fentanyl",
+        "adolescents",
+        "us teens",
+        "drug overdoses",
+        "public health"
+      ],
+      "stage": "happening-now",
+      "keyNumber": {
+        "value": "50 percent",
+        "label": "drop in fentanyl-related deaths among adolescents"
+      },
+      "location": {
+        "label": "United States",
+        "countryCode": "US",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Science News",
+        "url": "https://www.sciencenews.org/article/adolescents-fentanyl-overdose-deaths"
+      },
+      "publishedAt": "2026-12-14T16:00:00.000Z",
+      "image": {
+        "url": "https://media.sciencenews.org/wp-content/uploads/sites/2/2026/12/121126_AC_fentanyl_main.jpg?w=800",
+        "kind": "publisher",
+        "credit": "Photo: Science News",
+        "creditUrl": "https://www.sciencenews.org/article/adolescents-fentanyl-overdose-deaths",
+        "alt": "Photo from the Science News story",
+        "width": 800,
+        "height": 450
+      },
+      "score": 7
+    },
+    {
+      "id": "d93aca3a9008",
+      "slug": "china-s-second-san-ao-reactor-starts-feeding-power-to-grid",
+      "category": "energy",
+      "headline": "China's second San'ao reactor starts feeding power to grid",
+      "summary": "Unit 2 of China General Nuclear's San'ao plant in Zhejiang province has fed electricity into the grid for the first time. Construction began less than five years earlier, and this is the second of six planned reactors at the site.",
+      "more": "Next comes load testing, with stepped power increases and performance checks, before commercial service starts, expected in 2027. Once in full operation, it is projected to generate over 9 billion kilowatt-hours of clean power yearly. Geely Technology Group owns 2% of the first phase, making it China's first nuclear project with private investment.",
+      "whyItMatters": "Once finished, the project will supply more than 54 TWh a year to Zhejiang.",
+      "keywords": [
+        "nuclear power",
+        "china",
+        "san'ao plant",
+        "zhejiang",
+        "hualong one",
+        "clean energy",
+        "china general nuclear",
+        "grid connection",
+        "fusion and nuclear"
+      ],
+      "stage": "milestone",
+      "keyNumber": {
+        "value": "9 billion",
+        "label": "kilowatt-hours of clean electricity a year once running"
+      },
+      "location": {
+        "label": "Zhejiang, China",
+        "countryCode": "CN",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "World Nuclear News",
+        "url": "https://www.world-nuclear-news.org/articles/second-reactor-at-chinas-sanao-connected-to-grid"
+      },
+      "publishedAt": "2026-12-14T14:47:09.000Z",
+      "image": {
+        "url": "https://world-nuclear-news.org/images/articles/Sanao2gridconnection(CGN)_64654.png",
+        "kind": "publisher",
+        "credit": "Photo: World Nuclear News",
+        "creditUrl": "https://www.world-nuclear-news.org/articles/second-reactor-at-chinas-sanao-connected-to-grid",
+        "alt": "Photo from the World Nuclear News story",
+        "width": 730,
+        "height": 411
+      },
+      "score": 7
     }
   ],
   "affirmation": "Midwives on Manpura island kept mothers alive, and a long-lost fiddler crab is back in South African mangroves.",
+  "firstCount": 30,
   "counts": {
-    "health": 5,
+    "health": 6,
     "science": 6,
-    "planet": 2,
-    "energy": 6,
+    "planet": 3,
+    "energy": 7,
     "progress": 1,
     "community": 2,
     "wellbeing": 1,
     "kindness": 0,
     "animals": 2,
     "learning": 4,
-    "women": 1,
+    "women": 2,
     "poverty": 0
   }
 }

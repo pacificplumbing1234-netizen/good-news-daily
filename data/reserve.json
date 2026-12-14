@@ -2,6 +2,90 @@
   "items": [
     {
       "item": {
+        "id": "c741ca80dc4a",
+        "title": "Iberdomide-containing regimen doubles progression-free survival in patients with hard-to-treat multiple myeloma",
+        "url": "https://medicalxpress.com/news/2026-12-iberdomide-regimen-free-survival-patients.html",
+        "sourceId": "medicalxpress",
+        "sourceName": "Medical Xpress",
+        "rssCategories": [],
+        "publishedAt": "2026-12-14T16:40:06.000Z",
+        "description": "Patients with previously treated multiple myeloma who received a three-drug regimen including the new first-in-class agent iberdomide lived twice as long without their cancer worsening as similar patients who received standard-of-care treatment, according to the results of a new trial presented at the 68th American Society of Hematology (ASH) Annual Meeting and Exposition. The study was published in The Lancet at the time of the presentation.",
+        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2020/6-patient.jpg"
+      },
+      "score": 7,
+      "category": "health",
+      "reason": "Myeloma regimen doubles progression-free survival versus standard care",
+      "keptOn": "2026-12-14"
+    },
+    {
+      "item": {
+        "id": "b59d6d4a7a32",
+        "title": "Hollywood-style motion capture creates first 3D movies of 78,000 people's hearts",
+        "url": "https://medicalxpress.com/news/2026-12-hollywood-style-motion-capture-3d.html",
+        "sourceId": "medicalxpress-genetics",
+        "sourceName": "Medical Xpress",
+        "rssCategories": [],
+        "publishedAt": "2026-12-14T14:40:06.000Z",
+        "description": "Researchers at the Medical Research Council (MRC) Laboratory of Medical Sciences have carried out the largest study of how hearts beat, working with a film visual effects company and using artificial intelligence (AI) to turn more than 78,000 people's MRI scans into 3D movies of the heart in motion. The AI linked subtle changes in how the heart moves to future risk of major heart events. The scientists hope this could help doctors better assess risk from routine patient scans in the future.",
+        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/hollywood-style-motion.jpg"
+      },
+      "score": 7,
+      "category": "health",
+      "reason": "Largest heart study, 78,000 scans, predicts major heart risk",
+      "keptOn": "2026-12-14"
+    },
+    {
+      "item": {
+        "id": "31462bf01d5e",
+        "title": "NASA’s Roman Telescope captures billions of years of cosmic history in a single snapshot",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261212012817.htm",
+        "sourceId": "sciencedaily-science",
+        "sourceName": "ScienceDaily",
+        "rssCategories": [],
+        "publishedAt": "2026-12-14T12:54:38.000Z",
+        "description": "A stunning new image from NASA’s Roman Space Telescope reveals thousands of galaxies spanning billions of light-years, including cosmic collisions, ancient galaxies, and remarkable distortions of light caused by gravity. The single snapshot showcases Roman’s extraordinary ability to uncover hidden cosmic structures and investigate some of the universe’s greatest mysteries."
+      },
+      "score": 7,
+      "category": "science",
+      "reason": "Roman telescope snapshot of thousands of galaxies; striking space wow",
+      "keptOn": "2026-12-14"
+    },
+    {
+      "item": {
+        "id": "d14b9de9b56c",
+        "title": "Base-editing treatment for sickle cell disease significantly reduces severe pain episodes",
+        "url": "https://medicalxpress.com/news/2026-12-base-treatment-sickle-cell-disease.html",
+        "sourceId": "medicalxpress-genetics",
+        "sourceName": "Medical Xpress",
+        "rssCategories": [],
+        "publishedAt": "2026-12-14T12:20:01.000Z",
+        "description": "Individuals living with sickle cell disease who had experienced multiple severe pain episodes over a two-year period saw that number reduced to zero following treatment with a one-time, next-generation investigational gene therapy, according to new research presented at the 68th American Society of Hematology (ASH) Annual Meeting and Exposition. The trial is the first to use a cutting-edge tool known as base editing to treat sickle cell disease.",
+        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2015/1-sicklecelldi.jpg"
+      },
+      "score": 7,
+      "category": "health",
+      "reason": "Gene therapy ends severe pain episodes in sickle cell patients",
+      "keptOn": "2026-12-14"
+    },
+    {
+      "item": {
+        "id": "acf9bfb154e6",
+        "title": "Adding ivosidenib to acute myeloid leukemia treatment markedly improves outcomes",
+        "url": "https://medicalxpress.com/news/2026-12-adding-ivosidenib-acute-myeloid-leukemia.html",
+        "sourceId": "medicalxpress",
+        "sourceName": "Medical Xpress",
+        "rssCategories": [],
+        "publishedAt": "2026-12-14T12:08:28.000Z",
+        "description": "Adding the drug ivosidenib to initial chemotherapy treatment substantially improved outcomes for patients with acute myeloid leukemia (AML) who had IDH1 mutations, according to the results of a phase 3 trial presented at the 68th American Society of Hematology (ASH) Annual Meeting and Exposition.",
+        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2023/patient.jpg"
+      },
+      "score": 7,
+      "category": "health",
+      "reason": "Phase 3 trial markedly improves leukemia outcomes for patients with",
+      "keptOn": "2026-12-14"
+    },
+    {
+      "item": {
         "id": "83005f1bd38b",
         "title": "Polyphosphates found in samples from asteroid Bennu probably formed under evaporitic conditions, a Nature Astronomy study reports",
         "url": "https://scienceblog.com/polyphosphates-found-in-samples-from-asteroid-bennu-probably-formed-under-evaporitic-conditions-a-nature-astronomy-study-reports/",
@@ -17,6 +101,24 @@
       "score": 7,
       "category": "science",
       "reason": "First polyphosphates ever found in space material",
+      "keptOn": "2026-12-14"
+    },
+    {
+      "item": {
+        "id": "16f4066d25ee",
+        "title": "ASH 2026: Iberdomide Triplet Improves Responses in Patients With Relapsed/Refractory Multiple Myeloma",
+        "url": "https://ascopost.com/articles/2026/12-december/iberdomide-triplet-improves-responses-in-patients-with-relapsed-refractory-multiple-myeloma/",
+        "sourceId": "the-asco-post",
+        "sourceName": "The ASCO Post",
+        "rssCategories": [
+          "Multiple Myeloma"
+        ],
+        "publishedAt": "2026-12-14T00:00:00.000Z",
+        "description": "The triplet regimen of iberdomide, daratumumab, and dexamethasone led to an almost doubling of complete remission rates over that of standard daratumumab, bortezomib, and dexamethasone in patients with relapsed or refractory multiple myeloma, according to findings from the phase III EXCALIBER-RRMM trial."
+      },
+      "score": 7,
+      "category": "health",
+      "reason": "Myeloma triplet almost doubles complete remissions in phase III trial",
       "keptOn": "2026-12-14"
     },
     {
@@ -55,6 +157,541 @@
       "score": 7,
       "category": "science",
       "reason": "Roman telescope's best-ever wide-angle views of the distant universe",
+      "keptOn": "2026-12-14"
+    },
+    {
+      "item": {
+        "id": "9285fc89c305",
+        "title": "New BCG strain from Japan proves effective for treating bladder cancer",
+        "url": "https://www.news-medical.net/news/20261214/New-BCG-strain-from-Japan-proves-effective-for-treating-bladder-cancer.aspx",
+        "sourceId": "news-medical",
+        "sourceName": "News-Medical",
+        "rssCategories": [],
+        "publishedAt": "2026-12-14T19:17:48.000Z",
+        "description": "The bacterium Bacillus Calmette-Guérin (BCG) has long been the standard treatment for patients newly diagnosed with non-muscle invasive bladder cancer (NMIBC). But the only available FDA-approved strain of BCG in use – the TICE strain – has been in chronically short supply.",
+        "imageUrl": "https://www.news-medical.net/images/tags/TagImage-1940-4583911460656255915-620x480.jpg"
+      },
+      "score": 6,
+      "category": "health",
+      "reason": "New BCG strain eases shortage for bladder cancer patients",
+      "keptOn": "2026-12-14"
+    },
+    {
+      "item": {
+        "id": "f3ab270f1347",
+        "title": "As states eye affordable childcare, New Mexico offers its universal model.",
+        "url": "https://www.csmonitor.com/USA/Society/2026/1214/universal-childcare-affordability-solutions?icid=rss",
+        "sourceId": "csmonitor",
+        "sourceName": "The Christian Science Monitor",
+        "rssCategories": [],
+        "publishedAt": "2026-12-14T19:12:52.000Z",
+        "description": "As Americans wrestle with an affordability crisis, multiple new approaches across the country aim to make childcare more affordable and accessible."
+      },
+      "score": 6,
+      "category": "women",
+      "reason": "New Mexico's universal childcare covers families across the whole state",
+      "keptOn": "2026-12-14"
+    },
+    {
+      "item": {
+        "id": "78ecc519a549",
+        "title": "Betelgeuse May Have a Hidden Companion Star That Is So Close It Plows Through Its Atmosphere",
+        "url": "https://www.zmescience.com/science/news-science/betelgeuse-companion-star-2/",
+        "sourceId": "zme-science",
+        "sourceName": "ZME Science",
+        "rssCategories": [
+          "News",
+          "Space",
+          "betelgeuse",
+          "orion",
+          "Siwarha",
+          "stars"
+        ],
+        "publishedAt": "2026-12-14T19:04:42.000Z",
+        "description": "The red supergiant that marks Orion’s shoulder, has a houseguest.",
+        "imageUrl": "https://cdn.zmescience.com/wp-content/uploads/2026/11/PIG452-companion_wake6D_lrg-1170x600-1.jpg"
+      },
+      "score": 6,
+      "category": "science",
+      "reason": "Striking space discovery of a hidden companion star",
+      "keptOn": "2026-12-14"
+    },
+    {
+      "item": {
+        "id": "992d2168843f",
+        "title": "Coin-sized helicopter can lift four times its weight—a first for tiny flying robots",
+        "url": "https://techxplore.com/news/2026-12-coin-sized-helicopter-weight-tiny.html",
+        "sourceId": "techxplore",
+        "sourceName": "Tech Xplore",
+        "rssCategories": [
+          "Robotics"
+        ],
+        "publishedAt": "2026-12-14T18:40:01.000Z",
+        "description": "In industries like farming and manufacturing, tiny flying robots offer all sorts of opportunities. They can disperse across farm fields to monitor soil humidity or tuck into hard-to-reach corners of a factory to check on a possible leak. But getting devices that weigh the same as a paper clip—around 1 gram (0.04 ounces)—to power their own flight is a challenge. Larger drones use four rotors to keep themselves upright and maneuver, but shrinking motors below a certain size makes them too inefficient for flight.",
+        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/coin-sized-helicopter.jpg"
+      },
+      "score": 6,
+      "category": "science",
+      "reason": "Tiny robot first: lifts four times its weight",
+      "keptOn": "2026-12-14"
+    },
+    {
+      "item": {
+        "id": "163fdd3fc147",
+        "title": "Bennu sample reveals life's phosphorus chemistry, answering a question pursued for nearly 30 years",
+        "url": "https://phys.org/news/2026-12-bennu-sample-reveals-life-phosphorus.html",
+        "sourceId": "physorg",
+        "sourceName": "Phys.org",
+        "rssCategories": [
+          "Solar System"
+        ],
+        "publishedAt": "2026-12-14T18:20:01.000Z",
+        "description": "In the years since NASA's OSIRIS-REx mission, led by the University of Arizona, delivered a sample of the asteroid Bennu to Earth, hundreds of scientists from across the world have identified a suite of organic molecules.",
+        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/bennu-sample-reveals-l.jpg"
+      },
+      "score": 6,
+      "category": "science",
+      "reason": "Asteroid sample reveals phosphorus chemistry linked to life's origins",
+      "keptOn": "2026-12-14"
+    },
+    {
+      "item": {
+        "id": "241c80d5adf5",
+        "title": "Old Kingdom Pharaoh’s Tomb Explored in Abusir",
+        "url": "https://archaeology.org/news/2026/12/14/old-kingdom-pharaohs-tomb-explored-in-abusir/",
+        "sourceId": "archaeology-magazine",
+        "sourceName": "Archaeology Magazine",
+        "rssCategories": [
+          "News",
+          "Abusir",
+          "Egypt",
+          "King Sahure",
+          "pyramid"
+        ],
+        "publishedAt": "2026-12-14T18:00:00.000Z",
+        "description": "ABUSIR, EGYPT—Ahram Online reports that the 4,500-year-old burial chamber has been found inside the pyramid...",
+        "detail": "Interior of the burial chamber of Sahure, Abusir, Egypt ABUSIR, EGYPT— Ahram Online reports that the 4,500-year-old burial chamber has been found inside the pyramid of the pharaoh Sahure (reigned ca. 2458–2446 B.C. ) in the Abusir necropolis by Mohamed Ismail Khaled of the University of Würzburg and his colleagues. Another room in the pyramid had been identified as the burial chamber in 1837. The researchers have now determined that this room was an antechamber to the actual burial chamber. Khaled said that massive limestone ceiling blocks had collapsed into the burial chamber, which was covered with more than 16 feet of debris in some areas. Well-preserved sections of the walls and floor of the chamber, in addition to four ceiling beams, were found under the debris, however. The excavation team members also uncovered two large fragments of Sahure’s basalt sarcophagus, and a pit that originally would have held the king’s internal organs, preserved in canopic jarss. For more on Sahure, go to “ In the Reign of the Sun Kings .”",
+        "imageUrl": "https://archaeology.org/wp-content/uploads/2026/12/News-20261214-Egypt-Abusir-Sahure-Burial-Chamber.jpg"
+      },
+      "score": 6,
+      "category": "learning",
+      "reason": "Newly found 4,500-year-old pharaoh burial chamber, vivid discovery",
+      "keptOn": "2026-12-14"
+    },
+    {
+      "item": {
+        "id": "f27e80dcce1f",
+        "title": "Multiple sclerosis: New study points to cause and route to prevention",
+        "url": "https://medicalxpress.com/news/2026-12-multiple-sclerosis-route.html",
+        "sourceId": "medicalxpress",
+        "sourceName": "Medical Xpress",
+        "rssCategories": [],
+        "publishedAt": "2026-12-14T17:40:04.000Z",
+        "description": "Yale School of Medicine researchers may have finally uncovered a fundamental cause of multiple sclerosis, an autoimmune condition in which the immune system attacks cells in the brain and spinal cord.",
+        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/multiple-sclerosis-new.jpg"
+      },
+      "score": 6,
+      "category": "health",
+      "reason": "Possible cause of MS found; early but affects many",
+      "keptOn": "2026-12-14"
+    },
+    {
+      "item": {
+        "id": "7be5ab55a3a6",
+        "title": "Artists sunk 22 cars off the coast of Miami. A year later, they’ve become a thriving habitat.",
+        "url": "https://www.upworthy.com/artists-sunk-22-cars-off-the-coast-of-miami-a-year-later-theyve-become-a-thriving-habitat/",
+        "sourceId": "upworthy",
+        "sourceName": "Upworthy",
+        "rssCategories": [
+          "Conservation",
+          "Nature",
+          "best of humanity",
+          "conservation",
+          "coral reef"
+        ],
+        "publishedAt": "2026-12-14T17:15:53.000Z",
+        "description": "REEFLINE brings artists, engineers, and scientists together to restore ocean ecosystems in completely unique ways.",
+        "detail": "“We’re at one of the biggest climate tipping points,” said artist and environmental activist Ximena Caminos, per CBS News . “If we don’t act, in 100 years the reef will be gone.” In 2019, she came up with a bold idea: Bring artists, engineers, and conservation scientists together to combat devastating coral loss in a completely unique, and visually beautiful, way. A pillar of the art community in Miami, Florida, Caminos and her team would start there; especially since the reefs off the coast of Florida have been hit especially hard by climate change, with losses up to 90% of coral cover since the 1970s. REEFLINE’s first art installation: 22 sunken concrete cars The vision for Caminos’ project, called REEFLINE, was nothing if not ambitious: Seven miles of art installations along the coast of Miami. Stunningly creative, but also environmentally sound. Each piece of art would not only highlight the visual language of a visionary artist, it would act as a new platform on which to plant new native species of coral. They’d also act as barriers to protect the beach, and as tourist attractions that would invite visitors to scuba or snorkel and view the art for themselves. It took longer than anticipated to get the project off the ground. But after five to six years of navigating regulatory permits and meticulously engineering around complex ocean conditions, the first art project was ready to go live. Artist Leandro Erlich was first up with “ Concrete Coral,” an underwater “traffic jam” of 22 solid concrete cars. Creating the art was one thing, but delivering it safely, and precisely, to the seafloor was quite another. An expert crew battled rough surface conditions in October 2025 to place the cars one by one on the seafloor about 700 feet from the shore. Native coral attached to car sculptures Once the artist’s sculptures were in place, the next phase of the project could begin: Using them as “soil” for a new coral garden. Volunteer divers, including marine biologists..."
+      },
+      "score": 6,
+      "category": "planet",
+      "reason": "Sunken-car reef restoration is working and copyable elsewhere",
+      "keptOn": "2026-12-14"
+    },
+    {
+      "item": {
+        "id": "b104af1f2aa2",
+        "title": "Historic Hawaiian Land Once Designated for a Luxury Resort Is Now a Permanent Preserve",
+        "url": "https://www.goodnewsnetwork.org/hawaiian-land-preserve-hanalei/",
+        "sourceId": "gnn",
+        "sourceName": "Good News Network",
+        "rssCategories": [
+          "USA",
+          "Good Earth",
+          "Hawaii",
+          "Land",
+          "Preservation"
+        ],
+        "publishedAt": "2026-12-14T17:02:06.000Z",
+        "description": "A green ridge above Hanalei Bay, Hawaii, that was once the site of a proposed 86-unit resort is now a permanent preserve. Under the care of a local nonprofit, it will keep a centuries-old Hawaiian fishpond, endangered waterbirds, and the shoreline path residents use to fish and gather. A record gift to Hawaiʻi Land Trust..."
+      },
+      "score": 6,
+      "category": "planet",
+      "reason": "Hawaii ridge, fishpond and waterbirds permanently protected by record gift",
+      "keptOn": "2026-12-14"
+    },
+    {
+      "item": {
+        "id": "7881ef6adc73",
+        "title": "Researchers recommend review of malaria chemoprevention for children with sickle cell in malaria-endemic settings",
+        "url": "https://medicalxpress.com/news/2026-12-malaria-chemoprevention-children-sickle-cell.html",
+        "sourceId": "medicalxpress",
+        "sourceName": "Medical Xpress",
+        "rssCategories": [],
+        "publishedAt": "2026-12-14T17:00:06.000Z",
+        "description": "A new study has compared two preventive malaria medicines and found a reduction in malaria-associated hospital admissions. This is the first result to be released from the H-PRIME trial, the biggest therapeutic trial that has ever been conducted in children living with sickle cell disease anywhere in the world.",
+        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/researchers-recommend-1.jpg"
+      },
+      "score": 6,
+      "category": "health",
+      "reason": "Largest sickle cell trial shows fewer malaria hospital admissions",
+      "keptOn": "2026-12-14"
+    },
+    {
+      "item": {
+        "id": "b857046eae3d",
+        "title": "Short Course of Targeted Therapy Shows Lasting Results in Marginal Zone Lymphoma",
+        "url": "https://news.med.miami.edu/targeted-therapy-marginal-zone-lymphoma/",
+        "sourceId": "university-of-miami-health",
+        "sourceName": "University of Miami Health",
+        "rssCategories": [
+          "Research and Innovation",
+          "ASH 2026",
+          "blood cancers",
+          "cancer research",
+          "Dr. Izidore Lossos",
+          "lymphoma",
+          "Sylvester Comprehensive Cancer Center",
+          "TransAtlantic Gynecologic Cancer Research Consortium"
+        ],
+        "publishedAt": "2026-12-14T16:30:00.000Z",
+        "description": "Research presented by Sylvester physicians describes positive results for patients with high-risk forms of these two blood cancers.",
+        "detail": "A Sylvester Comprehensive Cancer Center-led clinical trial found that a fixed course of loncastuximab tesirine produced high response rates in patients with relapsed or refractory marginal zone lymphoma. Key Takeaways A multicenter clinical trial led by Sylvester Comprehensive Cancer Center found that 74.4% of evaluable patients with relapsed or refractory marginal zone lymphoma achieved a complete response to loncastuximab tesirine. The targeted treatment was administered for up to six cycles over approximately four months. An estimated 90.9% of responses were ongoing at two years. The early-phase findings suggest promising activity with fixed-duration treatment, but longer follow-up is needed to determine how long responses last. After six rounds of a targeted drug, most patients with marginal zone lymphoma that had returned or stopped responding to earlier treatment had no visible signs of cancer on scans. A multicenter study led by Sylvester Comprehensive Cancer Center, part of the University of Miami Miller School of Medicine, reported that 74.4% of 43 patients whose results could be assessed had a complete response to loncastuximab tesirine. This means no sign of lymphoma could be seen on scans, based on the study’s criteria. The findings were presented at the American Society of Hematology Annual Meeting and Exposition. “Responses seem durable in most patients with fixed-duration treatment, but longer follow-up is needed,” said I zidore Lossos, M.D., professor of hematology and chief of the Lymphoma Section at Sylvester. What Is Marginal Zone Lymphoma? Marginal zone lymphoma makes up about 7% of non-Hodgkin lymphomas, a group of blood cancers. It usually grows slowly and has three subtypes, named for where it starts: outside the lymph nodes (extranodal), in the lymph nodes (nodal) or in the spleen (splenic). When the disease returns or stops responding to treatment, there is no standard approach, according to the study investigators. Dr. Izidore Lossos is...",
+        "imageUrl": "https://i0.wp.com/news.med.miami.edu/wp-content/uploads/2026/12/img-lossos-lymphoma-ash.png?fit=1024%2C683&ssl=1"
+      },
+      "score": 6,
+      "category": "health",
+      "reason": "Short targeted therapy shows lasting results for blood cancers",
+      "keptOn": "2026-12-14"
+    },
+    {
+      "item": {
+        "id": "51de422eec49",
+        "title": "Alternative BCG Strain Could Ease 10-Year Shortage of Bladder Cancer Treatment",
+        "url": "https://www.insideprecisionmedicine.com/topics/patient-care/alternative-bcg-strain-could-ease-10-year-shortage-of-bladder-cancer-treatment/",
+        "sourceId": "inside-precision-medicine",
+        "sourceName": "Inside Precision Medicine",
+        "rssCategories": [
+          "News & Features",
+          "Oncology",
+          "Patient Care",
+          "Topics"
+        ],
+        "publishedAt": "2026-12-14T16:00:37.000Z",
+        "description": "A second strain of BCG demonstrated comparable efficacy to the FDA-approved TICE strain in a large phase III trial, potentially expanding access to standard-of-care immunotherapy for patients with high-grade non-muscle-invasive bladder cancer.",
+        "detail": "For more than a decade, patients with bladder cancer have faced shortages of one of the most effective treatments for their disease, forcing physicians to ration doses, curtail maintenance therapy, and turn to potentially less effective alternatives. Now, results from a large Phase III clinical trial suggest that a second strain of Bacillus Calmette-Guérin (BCG) could help address the problem. Published in JAMA , findings from the SWOG S1602 trial demonstrate that the Tokyo-172 strain of BCG, manufactured in Japan, is noninferior to TICE, the only FDA-approved strain currently available in the United States, for treating high-grade non-muscle-invasive bladder cancer (NMIBC). Originally developed as a tuberculosis vaccine, BCG contains live, attenuated bacteria that stimulate an antitumor immune response when instilled directly into the bladder. It has been a standard treatment for high-grade NMIBC for more than three decades. Manufacturing problems prompted Sanofi Pasteur to suspend production of its Connaught BCG strain in 2012 before permanently discontinuing it in 2017. Since then, Merck, the sole U.S. supplier, has struggled to meet global demand despite increasing production. A September 2026 report on a National Comprehensive Cancer Network survey indicated that more than half of responding cancer centers were experiencing BCG shortages. Later that month, Merck announced further delays in opening its $650 million manufacturing facility designed to triple production capacity. “To try to find BCG, patients are often visiting with more than one urologist, driving to other cities, trying different therapies, or receiving inadequate BCG therapy,” said Robert S. Svatek, MD, principal investigator of S1602 at the University of Texas at San Antonio Health Science Center. The National Cancer Institute-funded trial randomized 984 eligible patients with high-grade bladder cancer to receive TICE or Tokyo BCG directly into the bladder, or Tokyo BCG combined with an..."
+      },
+      "score": 6,
+      "category": "health",
+      "reason": "Large phase III trial eases bladder cancer treatment shortage",
+      "keptOn": "2026-12-14"
+    },
+    {
+      "item": {
+        "id": "24691e8ff018",
+        "title": "Two supermassive black holes are unusually close together in the early universe",
+        "url": "https://www.earth.com/space/two-supermassive-black-holes-are-unusually-close-together-in-the-early-universe/",
+        "sourceId": "earth-com",
+        "sourceName": "Earth.com",
+        "rssCategories": [
+          "Space"
+        ],
+        "publishedAt": "2026-12-14T15:24:00.000Z",
+        "description": "A foreground galaxy acted as a lens, revealing two actively feeding supermassive black holes that appear just 570 light-years apart in the early universe.",
+        "detail": "Astronomers have confirmed the closest known pair of actively feeding supermassive black holes from the early universe. They appear about 570 light-years apart in light that has traveled roughly 11.8 billion years to reach us. At that distance, telescopes shouldn’t be able to tell two such objects apart at all. The only reason anyone can is that a galaxy happens to sit in the line of sight, bending the light and acting as a lens. Gas obscured one of the black holes , and earlier observations left open the possibility that the signal came from a jet. The work comes from NASA’s Chandra X-ray Observatory combined with observations from the Very Large Telescope’s MUSE instrument . A galaxy as a magnifying glass The system is called MG B2016+112. The light reaching us left it when the universe was around two billion years old. That’s roughly a seventh of its current age. Resolving two objects 570 light-years apart at that distance is far beyond what any telescope can do unaided. What makes it possible is gravitational lensing: a massive object sitting between us and the source bends the light passing by, amplifying it, and spreading it out. The effect does two useful things at once. It brightens a source that would otherwise be too faint, and it increases the apparent separation between things that would otherwise blur together. It also introduces a complication. In the combined image – Chandra’s X-rays in purple, Hubble ‘s infrared in orange – three distinct X-ray sources appear. But there are only two black holes. The lensing has produced two separate images of one of them, with the galaxy doing the lensing visible near the center. The one that wasn’t supposed to be a black hole Earlier observations had established that MG B2016+112 held at least one supermassive black hole. The second object was ambiguous. Black holes fire jets of material outward at enormous speeds. A magnified jet from the first black hole could plausibly account for what was being seen, and...",
+        "imageUrl": "https://cff2.earth.com/media-2026/2026/12/14112344/black-hole-pair.jpg"
+      },
+      "score": 6,
+      "category": "science",
+      "reason": "Two black holes unusually close in early universe, a real",
+      "keptOn": "2026-12-14"
+    },
+    {
+      "item": {
+        "id": "33e446de2368",
+        "title": "Forgotten 1930s vials reveal trials that paved the way for penicillin",
+        "url": "https://medicalxpress.com/news/2026-12-forgotten-1930s-vials-reveal-trials.html",
+        "sourceId": "medicalxpress",
+        "sourceName": "Medical Xpress",
+        "rssCategories": [
+          "Women's health"
+        ],
+        "publishedAt": "2026-12-14T15:20:07.000Z",
+        "description": "A box salvaged from a hospital demolition site in West London was found to contain hundreds of intact glass vials of freeze-dried samples alongside handwritten patient records.",
+        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/forgotten-1930s-vials.jpg"
+      },
+      "score": 6,
+      "category": "learning",
+      "reason": "Vivid historical find tied to penicillin's early trials",
+      "keptOn": "2026-12-14"
+    },
+    {
+      "item": {
+        "id": "5bba38bae6aa",
+        "title": "Government of Ontario Northlander begins passenger rail service for first time in 14 years",
+        "url": "https://www.masstransitmag.com/rail/infrastructure/news/55424851/infrastructure-ontario-government-of-ontario-northlander-begins-passenger-rail-service-for-first-time-in-14-years",
+        "sourceId": "mass-transit",
+        "sourceName": "Mass Transit",
+        "rssCategories": [
+          "Rail / Infrastructure"
+        ],
+        "publishedAt": "2026-12-14T15:15:45.000Z",
+        "description": "The service spans more than 800 kilometers and features 16 stops between Toronto and Cochrane.",
+        "imageUrl": "https://img.masstransitmag.com/files/base/cygnus/mass/image/2026/12/6b200528ce2a32270369b2ce-69b8119f09fc2e24605375cb69650f4ee6931143f58f5897no.png"
+      },
+      "score": 6,
+      "category": "community",
+      "reason": "Passenger rail returns across 800 km after 14 years",
+      "keptOn": "2026-12-14"
+    },
+    {
+      "item": {
+        "id": "5bbb21738994",
+        "title": "Archaeologists Kept Finding Mysterious, Doughy Blobs in the Amazon. What They Thought Was Fungus Turned Out to Be Centuries-Old Loaves of Bread",
+        "url": "https://www.smithsonianmag.com/smart-news/archaeologists-kept-finding-mysterious-doughy-blobs-in-the-amazon-what-they-thought-was-fungus-turned-out-to-be-centuries-old-loaves-of-bread-180990042/",
+        "sourceId": "smithsonian-smart-news",
+        "sourceName": "Smithsonian Magazine",
+        "rssCategories": [],
+        "publishedAt": "2026-12-14T15:02:14.000Z",
+        "description": "New research confirms that Indigenous residents of the Amazon have a long and independent tradition of making bread out of ingredients like maize, palm fruit, peppers and cassava",
+        "imageUrl": "https://th-thumbnailer.cdn-si-edu.com/mkfgiAS8rzqFWVr4tnNEXPO2Bvs=/420x240/filters:focal(1408x939:1409x940)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/d1/70/d1705f2c-0e8a-4a43-be5e-51a83c4e5046/abc_ramal_manacapuru_2.jpg"
+      },
+      "score": 6,
+      "category": "learning",
+      "reason": "Archaeology reshapes known Amazon bread-making history across the region",
+      "keptOn": "2026-12-14"
+    },
+    {
+      "item": {
+        "id": "49994921fe47",
+        "title": "Cosmic ray neutron sensors sound like sci-fi. They're real and a boon to humans",
+        "url": "https://www.npr.org/2026/12/14/nx-s1-6019128/water-drought-climate-change-cosmic-ray-neutron-sensors",
+        "sourceId": "npr-health",
+        "sourceName": "NPR",
+        "rssCategories": [],
+        "publishedAt": "2026-12-14T14:33:06.000Z",
+        "description": "This emerging technology can measure soil moisture — a tremendous benefit when it comes to recovery from wildfires and raising crops in a drought.",
+        "imageUrl": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x4000+0+0/resize/6000x4000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fa8%2F21%2F9628c6ca4ce8a16a83382a19d33b%2Fground-water-10.jpg"
+      },
+      "score": 6,
+      "category": "science",
+      "reason": "Practical sensors measuring soil moisture help farmers and wildfire recovery",
+      "keptOn": "2026-12-14"
+    },
+    {
+      "item": {
+        "id": "7422c29935ab",
+        "title": "Pregnancy fatigue may be linked to low iron even without anemia",
+        "url": "https://www.earth.com/science/pregnancy-fatigue-may-be-linked-to-low-iron-even-without-anemia/",
+        "sourceId": "earth-com",
+        "sourceName": "Earth.com",
+        "rssCategories": [
+          "Science"
+        ],
+        "publishedAt": "2026-12-14T13:41:06.000Z",
+        "description": "Most pregnant women in a new study had iron deficiency even when they weren't anemic, and standard pregnancy blood tests can miss it.",
+        "detail": "A routine blood test in pregnancy looks for anemia, and a normal result would seem to be good news in terms of iron deficiency. The truth is, though, a woman’s body can be low in stored iron long before that blood test picks up on anything. Doctors call this iron deficiency. A new study looked at pregnant women in South Florida. Of those who were not anemic at all, 89% were found to have low iron stores. A routine anemia screen based on hemoglobin alone would miss those cases. Women who were low in iron also reported more tiredness, and the researchers looked at whether IV iron, given through a vein, would help. Steven Fein, CEO of FEM Women’s Health in Miami, co-authored the study. He presented it at the annual meeting of the American Society of Hematology in New Orleans on December 13. The study has not yet been published in a peer-reviewed journal. “Our study is the first to show that, among pregnant women who had iron deficiency without anemia, those who received IV iron reported significantly lower fatigue levels than those who did not,” Fein said. Doctors rather than the researchers determined who actually got the infusions, so the fatigue finding is a correlation rather than proof. Iron deficiency comes first The body stores its spare iron in a protein called ferritin . A ferritin test tells you how full that store is. Hemoglobin is the component of red blood cells that carries the oxygen, and you need iron to make it. When the stores are exhausted, hemoglobin will fall. That’s what doctors call iron deficiency anemia. The standard pregnancy blood test is a hemoglobin test. Guidelines from the American College of Obstetricians and Gynecologists recommend screening for anemia, the researchers wrote. But the guidelines don’t recommend routine ferritin testing if the woman’s hemoglobin is normal. So a woman can have an empty iron store and normal hemoglobin at the same time. The team referred to this as iron deficiency without anemia, and it can go completely...",
+        "imageUrl": "https://cff2.earth.com/media-2026/2026/12/14084051/pregnancy-fatigue.jpg"
+      },
+      "score": 6,
+      "category": "health",
+      "reason": "Most pregnant women in study had iron deficiency missed by",
+      "keptOn": "2026-12-14"
+    },
+    {
+      "item": {
+        "id": "9ab18108286d",
+        "title": "Blood-replacing transfusions improve outcomes for patients with sickle cell disease",
+        "url": "https://medicalxpress.com/news/2026-12-blood-transfusions-outcomes-patients-sickle.html",
+        "sourceId": "medicalxpress",
+        "sourceName": "Medical Xpress",
+        "rssCategories": [],
+        "publishedAt": "2026-12-14T13:40:03.000Z",
+        "description": "Adults living with sickle cell disease at high risk of poor outcomes were significantly less likely to experience unplanned hospitalizations, emergency visits, infusion center visits or death if they received monthly exchange transfusions, according to the results of a phase 3 trial presented at the 68th American Society of Hematology (ASH) Annual Meeting and Exposition. The study is published in the New England Journal of Medicine.",
+        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/iron-transfusion.jpg"
+      },
+      "score": 6,
+      "category": "health",
+      "reason": "Phase 3 trial shows clear benefit for sickle cell patients",
+      "keptOn": "2026-12-14"
+    },
+    {
+      "item": {
+        "id": "51e609be957a",
+        "title": "Blood pressure monitoring program expands across the Lowcountry, surpasses 12,000 individuals served",
+        "url": "https://newsroom.heart.org/local-news/blood-pressure-monitoring-program-expands-across-the-lowcountry-surpasses-12-000-individuals-served",
+        "sourceId": "american-heart-association",
+        "sourceName": "American Heart Association",
+        "rssCategories": [],
+        "publishedAt": "2026-12-14T13:12:00.000Z",
+        "description": "CHARLESTON, S.C., Dec. 14, 2026 — The American Heart Association, a relentless force changing the future of health for everyone, everywhere, announced the continued expansion and impact of its Lowcountry blood pressure management initiative. The program...",
+        "imageUrl": "https://iprsoftwaremedia.com/67/files/202611/f3d76f166a9194a45a7327c81b9c93bc/6b1fed763d63327096fea739_BP%20Station%20-%20Ashley%20River%20Library/BP%20Station%20-%20Ashley%20River%20Library_thmb.jpg?v=dd48a2f6-9a77-4b09-ac68-bc62175fa76a"
+      },
+      "score": 6,
+      "category": "health",
+      "reason": "Regional blood pressure program has served over 12,000 people",
+      "keptOn": "2026-12-14"
+    },
+    {
+      "item": {
+        "id": "fed7362007f5",
+        "title": "Europe, China Hit Major EV Milestones",
+        "url": "https://e360.yale.edu/digest/europe-china-evs",
+        "sourceId": "yale-e360",
+        "sourceName": "Yale Environment 360",
+        "rssCategories": [],
+        "publishedAt": "2026-12-14T13:10:00.000Z",
+        "description": "In both China and Europe, sales of electric cars are reaching new milestones, while in the U.S. the market for EVs continues to shrink. Read more on E360 →"
+      },
+      "score": 6,
+      "category": "energy",
+      "reason": "EV sales hit milestones in Europe and China, a clear",
+      "keptOn": "2026-12-14"
+    },
+    {
+      "item": {
+        "id": "df93e7267dca",
+        "title": "Anker Solix reports 430 GWh of German plug-in solar generation in 2026, doubling 2025",
+        "url": "https://www.ess-news.com/2026/12/14/anker-solix-reports-430-gwh-of-german-plug-in-solar-generation-in-2026-doubling-2025/",
+        "sourceId": "ess-news",
+        "sourceName": "ESS News",
+        "rssCategories": [
+          "Distributed"
+        ],
+        "publishedAt": "2026-12-14T12:26:55.000Z",
+        "description": "Connected Solarbank systems in Germany generated 109% more energy year-on-year.",
+        "detail": "Anker Solix says its Solarbank plug-in energy storage systems generated 430 GWh of solar electricity across Germany in 2026, more than doubling the 206 GWh recorded in 2025. The 109% year-on-year increase has two angles, including an expanding user base, while existing customers also added storage capacity to operational setups, according to supplied usage data based on aggregate from connected batteries in Germany. Anker did not disclose the total number of active devices or cumulative MWh of battery capacity behind the figures. Anker Solix estimates that the generated power translates to €142 million in avoided household electricity costs in 2026, up from €64 million a year earlier. On average, the assumed price is roughly €0.33 per kWh, up from €0.31 per kWh in 2025, assuming 100% self-consumption. For those with Anker Solix systems, an Energy Snapshot 2026 feature will be available in the Anker Power app on or around December 20. Only the German segment publishes information, with no similar data from its other popular regions including Australia, the Netherlands, the UK, or the US. The company noted that deployment has broadened beyond standard balcony solar kits to include owners of existing rooftop photovoltaic installations adding plug-in AC-coupled batteries to increase self-consumption. Anker targeted that retrofit segment earlier this year with the launch of its Solarbank Max AC system, alongside software integrations with European utilities for dynamic electricity tariff arbitrage. The figures land amid continued expansion across Germany’s micro-storage market , where plug-in battery installations added roughly 0.5 GWh of capacity in the first nine months of 2026 alone. Regulatory clarity has provided tailwinds, with revised German VDE standards in early 2026 helping simplify registration for larger plug-in arrays paired with battery storage while maintaining the 800 VA inverter output limitation."
+      },
+      "score": 6,
+      "category": "energy",
+      "reason": "430 GWh of German home solar generation, doubled in a",
+      "keptOn": "2026-12-14"
+    },
+    {
+      "item": {
+        "id": "c39c455d9d4b",
+        "title": "KSrelief support helps bring polio vaccines and essential health services to millions of children across Africa and Asia",
+        "url": "https://polioeradication.org/news/ksrelief-support-helps-bring-polio-vaccines-and-essential-health-services-to-millions-of-children-across-africa-and-asia/",
+        "sourceId": "global-polio-eradication-initiative",
+        "sourceName": "Global Polio Eradication Initiative",
+        "rssCategories": [],
+        "publishedAt": "2026-12-14T12:18:06.000Z",
+        "description": "14 December 2026 – Support from the King Salman Humanitarian Aid and Relief Centre (KSrelief), alongside donors and partners of the Global Polio Eradication Initiative (GPEI), is helping national governments vaccinate millions of children against polio, respond to outbreaks, and deliver essential health services to communities most in need. The partnership forms part of Saudi...",
+        "detail": "14 December 2026 – Support from the King Salman Humanitarian Aid and Relief Centre (KSrelief), alongside donors and partners of the Global Polio Eradication Initiative (GPEI), is helping national governments vaccinate millions of children against polio, respond to outbreaks, and deliver essential health services to communities most in need. The partnership forms part of Saudi Arabia’s US$ 500 million dedication to global polio eradication, announced in 2024. In April 2026, a team of doctors and health workers administers polio vaccine drops to children at an outreach vaccination point in a remote community in Xiengkhouang Province, Northeastern Laos. ©UNICEF/UNI990260/Phiennachit “Every child deserves protection from a disease that can cause lifelong paralysis. Saudi Arabia’s commitment to polio eradication is helping put that protection within reach, including for children living far from health services. Through our partnership with GPEI, WHO and UNICEF, we are supporting the people and systems that deliver vaccines, respond to outbreaks, and help families access essential health care. Together, with sustained support from fellow donors, we will deliver a polio free world,” said Dr. Abdullah Al Rabeeah, the Supervisor General of KSrelief. Over the past 18 months, KSrelief funds to UNICEF and World Health Organization (WHO) supported 27 countries in Africa and Asia, contributing to delivering some of the world’s largest immunization campaigns, reaching millions of children, including in areas affected by conflict, displacement, and humanitarian emergencies. In Afghanistan and Pakistan, the last two countries where wild poliovirus remains endemic, repeated vaccination campaigns reached nearly 57 million children under five, including 44.8 million in Pakistan and 12.1 million in Afghanistan. Across the countries currently facing polio outbreaks in the African Region, more than 195 million children received at least one dose of polio vaccine between 1 January and 1...",
+        "imageUrl": "https://polioeradication.org/wp-content/uploads/2026/12/Laos-UNICEF-UNI990260-Phiennachit.jpg"
+      },
+      "score": 6,
+      "category": "health",
+      "reason": "Polio vaccines reaching millions of children across two continents",
+      "keptOn": "2026-12-14"
+    },
+    {
+      "item": {
+        "id": "3416ee57d845",
+        "title": "GBR Anglia uses passenger trains to get ahead of track problems",
+        "url": "https://news.railbusinessdaily.com/gbr-anglia-uses-passenger-trains-to-get-ahead-of-track-problems/",
+        "sourceId": "rail-business-daily",
+        "sourceName": "Rail Business Daily",
+        "rssCategories": [
+          "Technology",
+          "Train Operating Companies"
+        ],
+        "publishedAt": "2026-12-14T11:48:25.000Z",
+        "description": "Engineers across the GBR Anglia route are now using passenger trains to identify track problems before they affect journeys. Technology solution CEMIT OnTrack has been running on c2c’s Class 357 trains since June 2025. The installation began as a 12-month trial funded by fleet-owner Angel Trains. Following this successful trial, GBR Anglia contracted CEMIT to...",
+        "detail": "Engineers across the GBR Anglia route are now using passenger trains to identify track problems before they affect journeys. Technology solution CEMIT OnTrack has been running on c2c’s Class 357 trains since June 2025. The installation began as a 12-month trial funded by fleet-owner Angel Trains. Following this successful trial, GBR Anglia contracted CEMIT to continue the service, giving its infrastructure engineers more than a year of data to date. It has now been extended to Greater Anglia’s Class 720 fleet, giving engineers a view across both networks. Both fleets were built at Derby Litchurch Lane Works, now part of Alstom. Track condition is traditionally monitored by dedicated measurement trains on a planned schedule. Between runs, problems develop unseen until they show up as a fault report or a speed restriction. With OnTrack, Where track condition is traditionally monitored by dedicated measurements trains on a planned schedule, CEMIT enables trains already running the timetable to monitor tracks every day. CEMIT said this approach supported: • Earlier warning: track degradation caught before it needs a temporary speed restriction • Better use of maintenance teams: crews sent first to where the data shows the ride is deteriorating • Proof that repairs worked, measured by the trains that run over them • A year-round view: daily data in every season builds a long-term trend, helping engineers tell normal seasonal change apart from a section that’s deteriorating • A clearer split between vehicle and track issues, because the same data shows how each unit is riding in service Mark Walker, Head of Infrastructure Monitoring at GBR Anglia, said: “Having data from trains that run over our network every day has changed how we plan. Instead of waiting for a fault report or the next measurement run, our engineers can see where the ride is starting to deteriorate and decide where to send teams first. Over the past year, that’s helped us get ahead of problems on c2c..."
+      },
+      "score": 6,
+      "category": "science",
+      "reason": "Clever working fix using passenger trains to spot track faults",
+      "keptOn": "2026-12-14"
+    },
+    {
+      "item": {
+        "id": "6d985c407c55",
+        "title": "Motion capture technology and AI turn MRI scans into 3D movies of the heart",
+        "url": "https://www.news-medical.net/news/20261214/Motion-capture-technology-and-AI-turn-MRI-scans-into-3D-movies-of-the-heart.aspx",
+        "sourceId": "news-medical",
+        "sourceName": "News-Medical",
+        "rssCategories": [],
+        "publishedAt": "2026-12-14T11:44:28.000Z",
+        "description": "Researchers at the Medical Research Council (MRC) Laboratory of Medical Sciences have carried out the largest study of how hearts beat, working with a film visual effects company and using artificial intelligence (AI) to turn more than 78,000 people's MRI scans into 3D movies of the heart in motion.",
+        "imageUrl": "https://www.news-medical.net/image-handler/picture/2019/5/futuristic_techno_design_on_background_of_supercomputer_data_center_-_Image_-_Timofeev_Vladimir_M1_402c068791b640469e416c4f55d84afe-620x480.jpg"
+      },
+      "score": 6,
+      "category": "science",
+      "reason": "Largest heart-motion study, 78,000 MRI scans turned into 3D movies",
+      "keptOn": "2026-12-14"
+    },
+    {
+      "item": {
+        "id": "f9a058f58972",
+        "title": "A true blue rose finally exists",
+        "url": "https://www.snexplores.org/article/true-blue-rose-flower-genes",
+        "sourceId": "science-news-explores",
+        "sourceName": "Science News Explores",
+        "rssCategories": [
+          "Plants"
+        ],
+        "publishedAt": "2026-12-14T11:30:00.000Z",
+        "description": "Scientists engineered roses to make blue pigments. But it took colorless helper molecules to finally get blue blooms.",
+        "detail": "“Roses are red, violets are blue,” the old poem goes. But now, thanks to science, roses can be blue, too. True blue roses were once thought impossible. Roses make red and yellow pigments — the molecules that give plants and animals various colors. But roses lacked the enzymes needed to make blue pigments. (Enzymes are proteins that help carry out chemical reactions.) Irises are a good example of naturally blue flowers. blightylad-infocus/iStock/Getty Images Plus In 2004, researchers in Japan tried to make a blue rose. The scientists worked at the Suntory Global Innovation Center in Kyoto. With gene editing , they gave a rose an enzyme to make the blue pigment called delphinidin. But the new rose was purplish. Clearly, it would take more than a blue pigment to turn the flowers blue. Irises and other naturally blue flowers make blue pigments, such as delphinidin. But they also need nearly colorless “co-pigment” molecules for their blue hue. Those helper molecules are called flavone C -glycosides. They stabilize pigments and make them appear more deeply blue. Roses don’t have the genes to make those co-pigments. So the Suntory team has now given roses the genes for those molecules, too. The scientists inserted four genes from blue flowers into a light pink rose. One gene from Canterbury bells helped the rose make multiple blue pigments. Three genes for colorless helper molecules came from other flowers (two from wishbone flowers; a third from clustered gentian). Canterbury bells were the source of several blue pigments added to the new blue roses. Orthosie/iStock/Getty Images Plus A blue hue emerged when the roses got the blue pigment malvidin and a helper called isoorientin. And the more co-pigments in the rose petals, the bluer the flowers became. These blooms were bluer than in roses engineered only to make delphinidin. The researchers announced their success on August 25. They shared the work at the 32nd International Horticultural Congress in Kyoto, Japan....",
+        "imageUrl": "https://www.snexplores.org/wp-content/uploads/sites/3/2026/12/091626_TS_blueroses_main.jpg?w=800"
+      },
+      "score": 6,
+      "category": "science",
+      "reason": "First true blue roses created through a clever scientific method",
+      "keptOn": "2026-12-14"
+    },
+    {
+      "item": {
+        "id": "c0cddf7e692b",
+        "title": "45,000-year-old bones reveal we may have had ancient human diets all wrong",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261213004658.htm",
+        "sourceId": "sciencedaily-science",
+        "sourceName": "ScienceDaily",
+        "rssCategories": [],
+        "publishedAt": "2026-12-14T10:57:00.000Z",
+        "description": "Ancient Australians deliberately hunted a wide variety of animals nearly 50,000 years ago, using sophisticated ecological knowledge to thrive in an unpredictable climate. The discovery overturns a traditional assumption that early humans only diversified their diets when preferred foods became scarce."
+      },
+      "score": 6,
+      "category": "learning",
+      "reason": "Ancient Australian diet discovery overturns long-held assumption about early humans",
+      "keptOn": "2026-12-14"
+    },
+    {
+      "item": {
+        "id": "e9957e548b0e",
+        "title": "Pomegranate compound boosts heart function by up to 80% in early tests",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261212221851.htm",
+        "sourceId": "sciencedaily-health",
+        "sourceName": "ScienceDaily",
+        "rssCategories": [],
+        "publishedAt": "2026-12-14T09:27:03.000Z",
+        "description": "A natural compound produced after eating pomegranates could hold the key to treating a common and notoriously difficult form of heart failure. Researchers discovered that urolithin A improved measures of heart function by up to 80% in animal models while reducing scarring and harmful enlargement of the heart. The compound also improved relaxation in engineered human heart tissue."
+      },
+      "score": 6,
+      "category": "health",
+      "reason": "Striking heart function gains in early tests for common heart",
       "keptOn": "2026-12-14"
     },
     {
@@ -140,660 +777,618 @@
     },
     {
       "item": {
-        "id": "3a8e7871625f",
-        "title": "Scientists develop toolkit to transform research on women's aging",
-        "url": "https://medicalxpress.com/news/2026-12-scientists-toolkit-women-aging.html",
-        "sourceId": "medicalxpress",
-        "sourceName": "Medical Xpress",
-        "rssCategories": [
-          "Women's health"
-        ],
-        "publishedAt": "2026-12-14T10:00:01.000Z",
-        "description": "While women generally live longer than men, they often experience worse health outcomes as they age—a divergence largely tied to the onset of menopause. Yet for decades, researchers have lacked the tools to accurately investigate the biological mechanisms underlying those differences.",
-        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2024/middle-aged-woman.jpg"
-      },
-      "score": 5,
-      "category": "women",
-      "reason": "New research toolkit for women's aging; no results yet",
-      "keptOn": "2026-12-14"
-    },
-    {
-      "item": {
-        "id": "46601f9eae90",
-        "title": "Silicon-CIGS tandem solar cell based on transparent indium tin oxide layer achieves 23% efficiency",
-        "url": "https://www.pv-magazine.com/2026/12/14/silicon-cigs-tandem-solar-cell-based-on-transparent-indium-tin-oxide-layer-achieves-23-efficiency/",
-        "sourceId": "pv-magazine",
-        "sourceName": "pv magazine",
-        "rssCategories": [
-          "Research & Development",
-          "Cells & modules"
-        ],
-        "publishedAt": "2026-12-14T09:22:59.000Z",
-        "description": "Researchers have developed a semi-transparent, sulfide-based CIGS solar cell with a certified efficiency of 15.52% and a bandgap of 1.61 eV. The device features a silver-alloyed absorber and a transparent indium tin oxide back contact, achieving an efficiency of 23% when combined with a Meyer Burger silicon bottom cell in a four-terminal tandem configuration.",
-        "detail": "An international research team has fabricated a four-terminal (4T) tandem solar cell based on a silicon bottom cell and a semi-transparent copper indium gallium sulfide (CIGS) top device featuring a transparent indium tin oxide (ITO) back contact aimed at enhancing light transmission to the underlying silicon cell while ensuring efficient charge collection and minimizing parasitic optical losses. Unlike conventional CIGS solar cells based on copper indium gallium selenide (Cu(In,Ga)Se₂), the top device relies on a sulfide-based absorber (Cu(In,Ga)S₂), which offers a wider bandgap and greater resistance to oxidation, making it particularly attractive for tandem solar cell applications. “We developed a solar cell with an absorption edge high enough to make it attractive for tandem applications,” corresponding author Susanne Siebentritt told pv magazine . “The device achieved a power conversion efficiency of 15.5%, as certified by the Fraunhofer Institute for Solar Energy Systems (Fraunhofer ISE).” “We used a silicon solar cell from Meyer Burger ’s production line as the bottom device, with Belgian research institute Imec helping us reduce its dimensions to match those of our CIGS cells,” Siebentritt explained. “Due to edge recombination losses, the silicon cell exhibited an efficiency of only 20.4%. When combined with the CIGS top cell, however, the tandem device achieved an efficiency of 23% in a 4T configuration.” “The optoelectronic quality of the absorber was improved by alloying it with a small amount of silver, corresponding to 2–3% of the copper content,” the scientist added. “The CIGS absorber was deposited via co-evaporation, while the zinc tin oxide buffer layer was grown using atomic layer deposition (ALD). A second buffer layer consisting of sputtered zinc magnesium oxide was subsequently deposited, followed by a sputtered aluminum-doped zinc oxide layer.” The researchers explained that the use of transparent conductive oxide (TCO) back contacts presents..."
-      },
-      "score": 5,
-      "category": "energy",
-      "reason": "Lab solar cell research; early and not yet widely felt",
-      "keptOn": "2026-12-14"
-    },
-    {
-      "item": {
-        "id": "988819638e1a",
-        "title": "Paper Alert: Stable phase-pure FAPbI3 perovskite PV",
-        "url": "https://actu.epfl.ch/news/paper-alert-stable-phase-pure-fapbi3-perovskite--2",
-        "sourceId": "epfl",
-        "sourceName": "EPFL",
-        "rssCategories": [],
-        "publishedAt": "2026-12-14T08:41:13.000Z",
-        "description": "14.12.26 - We are happy to announce the publication of a new research article in Science magazine, entitled “Uniformly Strained Stable Phase-Pure FAPbI3 Perovskite Photovoltaics,” led by Mostafa Othman. Efforts within the perovskite photovoltaic community have focused on stabilizing the photoactive cubic formamidinium lead triiodide (α-FAPbI3) phase through empirical alloying with A-site cations such as methylammonium and/or cesium. Our work challenges this notion by revealing an often-overlooked structural complexity: achieving a homogeneous distribution of these cations at the unit-cell...",
-        "detail": "14.12.26 - We are happy to announce the publication of a new research article in Science magazine, entitled “Uniformly Strained Stable Phase-Pure FAPbI3 Perovskite Photovoltaics,” led by Mostafa Othman. Efforts within the perovskite photovoltaic community have focused on stabilizing the photoactive cubic formamidinium lead triiodide (α-FAPbI3) phase through empirical alloying with A-site cations such as methylammonium and/or cesium. Our work challenges this notion by revealing an often-overlooked structural complexity: achieving a homogeneous distribution of these cations at the unit-cell level remains elusive. This results in local compositional heterogeneity which promotes the growth of undesirable photoinactive regions inside the photoactive perovskite domains. These structural imperfections (undetected by bulk-averaged characterization measurements) manifest as nanoscale stacking faults (3-7 nm in width), that act as primary seeds for material degradation. We demonstrate a proof-of-concept stabilization strategy for highly crystalline phase-pure FAPbI3 perovskite films—free of A-site cations, chloride-containing additives or any form of templating agents—using non-incorporative (larger than FA+ in size and hence, do not fit into the ABX3 perovskite crystal structure) fluorinated polycyclic aromatic compounds. The phase-pure FAPbI3 perovskite films delivered record operational stability levels, setting a benchmark for the durability of perovskite solar cells and minimodules under prolonged accelerated aging conditions. Article link: science.org/doi/10.1126/science.aee1827",
-        "imageUrl": "https://actu.epfl.ch/image/170421/324x182.jpg"
-      },
-      "score": 5,
-      "category": "energy",
-      "reason": "Solar material paper; technical and early, no scale stated",
-      "keptOn": "2026-12-14"
-    },
-    {
-      "item": {
-        "id": "f074617e49c8",
-        "title": "Floating solar is on the rise on Ohio reservoirs",
-        "url": "https://www.canarymedia.com/articles/solar/floating-solar-ohio-reservoirs",
-        "sourceId": "canary-media",
-        "sourceName": "Canary Media",
-        "rssCategories": [],
-        "publishedAt": "2026-12-14T08:30:00.000Z",
-        "description": "It’s not easy to build a new solar installation in Ohio, but one form of photovoltaics is faring better than the rest: floating solar. Ohio’s floating solar capacity has grown fivefold this year. Meanwhile, the state continues to hobble utility-scale solar with onerous permitting requirements while fossil-fueled…"
-      },
-      "score": 5,
-      "category": "energy",
-      "reason": "Floating solar growing in Ohio, but modest and not yet",
-      "keptOn": "2026-12-14"
-    },
-    {
-      "item": {
-        "id": "a0ab756e9ed7",
-        "title": "UK residential batteries are on a charge",
-        "url": "https://www.pv-magazine.com/2026/12/14/uk-residential-batteries-are-on-a-charge/",
-        "sourceId": "pv-magazine",
-        "sourceName": "pv magazine",
-        "rssCategories": [
-          "Markets & Policy",
-          "Batteries",
-          "Storage",
-          "UK"
-        ],
-        "publishedAt": "2026-12-14T07:40:01.000Z",
-        "description": "Monthly records continue to tumble for UK small-scale battery installations. Leading distributors, manufacturers and utilities all expect further growth for a segment that may finally be taking flight, amid volatile energy prices, planned government policy support and a growing range of products.",
-        "detail": "Will people look back on 2026 as the year residential energy storage properly arrived in the United Kingdom? The numbers are starting to add up. There were more small-scale battery installations by July 2026 than in the whole of 2025, according to data from certification body MCS. The residential battery storage market is on a steep growth trajectory, but why? Rooftop solar is enjoying a resurgence, but the Cotswolds are not California – at least not yet. Robert Adamson, head of sales at Segen, told ESS News the United Kingdom’s largest renewables distributor has seen evidence of soaring battery attachment rates firsthand. “If you actually take a step back, in the last 12 months we’ve seen 130% growth in battery sales or attachments to solar kits for residential,” Adamson said. Segen’s sales boss compared the uplift in battery investment to trends seen in the wake of the Covid-19 pandemic, when many UK consumers with cash to spend invested in household upgrades, while at the same time Russia’s invasion of Ukraine resulted in high energy bills. The result was a “massive uptick” in solar sales, Adamson said. Now, another conflict may be pushing UK consumers toward batteries. “Obviously, you understand the situation in the Middle East where they went and blew up the gas field. That’s going to take five years to rebuild, let alone whether they can get the gas out through the Strait of Hormuz. It puts a huge amount of pressure on the UK energy market,” he said. The US and Israel conflict with Iran isn’t the only growth driver – the UK market has been ahead of many European peers on time-of-use tariff rollout, and energy regulator Ofgem recently announced a price cap increase that will see consumer energy bills rise. However, MCS data at least shows correlation between the Gulf crisis and the storage surge. In the first quarter of 2026, January installations were up 23% month-on-month (MoM), followed by 33% MoM in February and 36% MoM in March to reach a monthly record..."
-      },
-      "score": 5,
-      "category": "energy",
-      "reason": "Growing home battery trend, but no counted total stated",
-      "keptOn": "2026-12-14"
-    },
-    {
-      "item": {
-        "id": "79f3e4f04721",
-        "title": "GST Clarity: Supreme Court clarifies GST treatment of pre-2019 solar EPC contracts",
-        "url": "https://renewablewatch.in/expert-take/gst-clarity-supreme-court-clarifies-gst-treatment-of-pre-2019-solar-epc-contracts-12906576",
-        "sourceId": "renewable-watch",
-        "sourceName": "Renewable Watch",
-        "rssCategories": [
-          "Expert Take"
-        ],
-        "publishedAt": "2026-12-14T07:34:26.000Z",
-        "description": "By Nidhi Kansal, Partner and Sector Head, Renewable Energy, KPMG in India, and Arihant Jain, Associate Director, Indirect Tax & Incentives, BSR and Co. LLP The goods and services tax (GST) treatment of solar engineering, procurement and construction (EPC) contracts has been contested since GST was introduced in July 2017. Although solar power generating systems (SPGS) were eligible for a concessional 5 per cent rate, the law did not prescribe a specific valuation mechanism for integrated EPC contracts involving both supply of goods and installation and erection services. This led to...",
-        "detail": "By Nidhi Kansal, Partner and Sector Head, Renewable Energy, KPMG in India, and Arihant Jain, Associate Director, Indirect Tax & Incentives, BSR and Co. LLP The goods and services tax (GST) treatment of solar engineering, procurement and construction (EPC) contracts has been contested since GST was introduced in July 2017. Although solar power generating systems (SPGS) were eligible for a concessional 5 per cent rate, the law did not prescribe a specific valuation mechanism for integrated EPC contracts involving both supply of goods and installation and erection services. This led to uncertainty on two key issues, namely, whether such contracts constituted a composite supply (of SPGS) taxable at 5 per cent or works contracts (treating SPGS as immovable property) taxable at 18 per cent, and the manner in which the value attributable to goods and services should be determined. The GST valuation framework To address industry concerns and different views adopted by authorities, the government introduced a deemed valuation mechanism vide on December 31, 2018, with effect from January 1, 2019, whereby 70 per cent of the contract value was deemed attributable to goods taxable at 5 per cent and the balance 30 per cent to services taxable at the applicable rate, i.e., 18 per cent, resulting in an effective GST rate of 8.9 per cent for the renewable project EPC contract. Thereafter, Central Board of Indirect Taxes and Customs issued a circular on October 6, 2021 clarifying that, for the period prior to 1 January 2019, taxpayers could also adopt the 70:30 methodology, although the circular did not mandate its application. Despite these developments, disputes continued with tax authorities. In several instances, authorities sought to classify solar EPC contracts as works contracts and retrospectively apply the 70:30 valuation mechanism to the pre-2019 period. The Sterling and Wilson dispute Against this backdrop, a significant ruling has been delivered in the matter of M/s....",
-        "imageUrl": "https://img-cdn.publive.online/fit-in/1280x960/renewable-watch/media/media_files/2026/12/14/et_rw1-2026-12-14-13-04-22.png"
-      },
-      "score": 5,
-      "category": "progress",
-      "reason": "Tax ruling clarifies solar contracts, but technical and ordinary",
-      "keptOn": "2026-12-14"
-    },
-    {
-      "item": {
-        "id": "b875bb8fc806",
-        "title": "Laos Begins 100 MW Phonsa-at Solar Project With Battery Storage To Supply Renewable Power To Cambodia",
-        "url": "https://solarquarter.com/2026/12/14/laos-begins-100-mw-phonsa-at-solar-project-with-battery-storage-to-supply-renewable-power-to-cambodia/",
-        "sourceId": "solarquarter",
-        "sourceName": "SolarQuarter",
-        "rssCategories": [
-          "Projects & Tenders",
-          "cambodia",
-          "Laos",
-          "Phonsa-at Solar",
-          "solar energy",
-          "SouthEastAsia"
-        ],
-        "publishedAt": "2026-12-14T05:47:40.000Z",
-        "description": "Laos’s 100 MW Phonsa-at solar project began exporting renewable electricity to Cambodia on December 7, 2026. Equipped with 250,000 bifacial panels and 22.5 MWh of battery storage, it will expand to 150 MWac and 45 MWh. Integration with hydropower is planned, strengthening regional energy cooperation and improving reliable clean-power supply.",
-        "imageUrl": "https://i0.wp.com/solarquarter.com/wp-content/uploads/2020/04/11.png?fit=1200%2C675&quality=80&ssl=1"
-      },
-      "score": 5,
-      "category": "energy",
-      "reason": "Solar project switched on; regional but ordinary, a routine project",
-      "keptOn": "2026-12-14"
-    },
-    {
-      "item": {
-        "id": "51225700336f",
-        "title": "Diet quality matters more than food processing for heart health",
-        "url": "https://www.news-medical.net/news/20261213/Diet-quality-matters-more-than-food-processing-for-heart-health.aspx",
-        "sourceId": "news-medical",
-        "sourceName": "News-Medical",
-        "rssCategories": [],
-        "publishedAt": "2026-12-14T04:22:04.000Z",
-        "description": "Overall diet quality is more important to lowering risk of major cardiometabolic diseases than the processing levels of the overall diet, according to a new study led by Harvard T.H. Chan School of Public Health.",
-        "imageUrl": "https://www.news-medical.net/image-handler/picture/2014/9/Diet_2_9b6d2e9b427b4bb2a6581f30c045ead9-620x480.jpg"
-      },
-      "score": 5,
-      "category": "wellbeing",
-      "reason": "Diet study with no stated number; ordinary finding",
-      "keptOn": "2026-12-14"
-    },
-    {
-      "item": {
-        "id": "e2fe0552331c",
-        "title": "Fecal microbiota transplantation helps prevent severe GVHD after stem cell transplant",
-        "url": "https://www.news-medical.net/news/20261213/Fecal-microbiota-transplantation-helps-prevent-severe-GVHD-after-stem-cell-transplant.aspx",
-        "sourceId": "news-medical",
-        "sourceName": "News-Medical",
-        "rssCategories": [],
-        "publishedAt": "2026-12-14T03:15:26.000Z",
-        "description": "Patients who received purified microbes from the stool of a healthy donor (a treatment known as fecal microbiota transplantation, or FMT) were less likely to experience higher-grade forms of graft-versus-host disease (GVHD) compared with those who received a placebo following stem cell transplantation, according to the results of a trial presented at the 68th American Society of Hematology (ASH) Annual Meeting and Exposition.",
-        "imageUrl": "https://www.news-medical.net/image-handler/picture/2017/6/Anatomical_structure_of_biological_animal_cell_with_organelles-eranicle_1d73b50575dc4546875a4a2fc7d429a6-620x480.jpg"
-      },
-      "score": 5,
-      "category": "health",
-      "reason": "Trial for a niche transplant complication; narrow",
-      "keptOn": "2026-12-14"
-    },
-    {
-      "item": {
-        "id": "729f1206e3af",
-        "title": "Dual-target CAR-T therapy achieves high remission rates in resistant B-ALL",
-        "url": "https://www.news-medical.net/news/20261213/Dual-target-CAR-T-therapy-achieves-high-remission-rates-in-resistant-B-ALL.aspx",
-        "sourceId": "news-medical",
-        "sourceName": "News-Medical",
-        "rssCategories": [],
-        "publishedAt": "2026-12-14T03:06:21.000Z",
-        "description": "Cancer cells were eradicated in a high proportion of patients with treatment-resistant B-cell acute lymphoblastic leukemia (B-ALL) after they were infused with a combination of two separate chimeric antigen receptor T-cell (CAR-T) products targeting CD19 and CD22 proteins, according to the results of a phase I/II trial presented at the 68th American Society of Hematology (ASH) Annual Meeting and Exposition.",
-        "imageUrl": "https://www.news-medical.net/image-handler/picture/2014/7/Leukemia-620x480.jpg"
-      },
-      "score": 5,
-      "category": "health",
-      "reason": "Phase I/II leukemia result; small, early trial",
-      "keptOn": "2026-12-14"
-    },
-    {
-      "item": {
-        "id": "11ad7b5525ab",
-        "title": "Three-drug combination shows encouraging survival results in FLT3-mutated AML patients",
-        "url": "https://www.news-medical.net/news/20261213/Three-drug-combination-shows-encouraging-survival-results-in-FLT3-mutated-AML-patients.aspx",
-        "sourceId": "news-medical",
-        "sourceName": "News-Medical",
-        "rssCategories": [],
-        "publishedAt": "2026-12-14T02:58:57.000Z",
-        "description": "Patients with acute myeloid leukemia (AML) with FLT3 mutations saw high rates of cancer remission and overall survival when the drug gilteritinib was added to venetoclax plus azacitidine, a standard regimen for patients ineligible for intensive chemotherapy, according to the results of a phase I/II trial presented at the 68th American Society of Hematology (ASH) Annual Meeting and Exposition.",
-        "imageUrl": "https://www.news-medical.net/image-handler/picture/2014/7/Chemo_Vials-620x480.jpg"
-      },
-      "score": 5,
-      "category": "health",
-      "reason": "Small phase I/II leukemia trial; early results",
-      "keptOn": "2026-12-14"
-    },
-    {
-      "item": {
-        "id": "b72388e14040",
-        "title": "Electrification gathers steam as Queensland recycler wins federal support to get off gas",
-        "url": "https://reneweconomy.com.au/electrification-gathers-steam-as-queensland-recycler-wins-federal-support-to-get-off-gas/",
-        "sourceId": "reneweconomy",
-        "sourceName": "RenewEconomy",
-        "rssCategories": [
-          "Electrification",
-          "Policy & Planning"
-        ],
-        "publishedAt": "2026-12-14T01:40:04.000Z",
-        "description": "A Queensland textile recycler has secured Arena funding to swap out its gas-based process steam technology for high-efficiency electric heat pumps.",
-        "imageUrl": "https://reneweconomy.com.au/wp-content/uploads/2026/12/BlockTexx_operators-scaled-1.jpg"
-      },
-      "score": 5,
-      "category": "energy",
-      "reason": "Single recycler gets funding for heat pumps, one site",
-      "keptOn": "2026-12-14"
-    },
-    {
-      "item": {
-        "id": "ee53e794ce52",
-        "title": "What matters most in life? 131,000 people share their priorities",
-        "url": "https://www.news-medical.net/news/20261213/What-matters-most-in-life-131000-people-share-their-priorities.aspx",
-        "sourceId": "news-medical",
-        "sourceName": "News-Medical",
-        "rssCategories": [],
-        "publishedAt": "2026-12-13T23:14:00.000Z",
-        "description": "An analysis of 131,487 adults across 22 countries found that being a good person received the highest average importance rating, narrowly ahead of health and relationships, while attitudes towards money and spirituality varied more widely. The findings suggest that fundamental human values may be widely shared across cultures, with demographic differences and societal conditions associated with variations in perceived importance.",
-        "imageUrl": "https://www.news-medical.net/images/news/ImageForNews_854176_17972035720339210.png"
-      },
-      "score": 5,
-      "category": "wellbeing",
-      "reason": "Large values survey; interesting but no striking result",
-      "keptOn": "2026-12-14"
-    },
-    {
-      "item": {
-        "id": "af7a358c2749",
-        "title": "Healthy diet, even with certain ultra-processed foods, linked to lower risk of heart disease",
-        "url": "https://medicalxpress.com/news/2026-12-healthy-diet-ultra-foods-linked.html",
-        "sourceId": "medicalxpress",
-        "sourceName": "Medical Xpress",
-        "rssCategories": [
-          "Nutrition & Healthy eating"
-        ],
-        "publishedAt": "2026-12-13T23:00:02.000Z",
-        "description": "People who eat a healthy plant-based diet have a lower risk of heart disease, type 2 diabetes and death, regardless of whether the diet contains higher amounts of ultra-processed foods (UPFs), such as whole grains, cold breakfast cereals and other \"high-quality\" UPFs, according to a new study published in the European Heart Journal.",
-        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/fresh-fruits-and-veget.jpg"
-      },
-      "score": 5,
-      "category": "wellbeing",
-      "reason": "Large diet study, but no clear numbered benefit stated",
-      "keptOn": "2026-12-14"
-    },
-    {
-      "item": {
-        "id": "acfae67541b0",
-        "title": "Scientists capture the first moments of electron motion in liquids",
-        "url": "https://phys.org/news/2026-12-scientists-capture-moments-electron-motion.html",
-        "sourceId": "physorg",
-        "sourceName": "Phys.org",
-        "rssCategories": [
-          "Physical Chemistry"
-        ],
-        "publishedAt": "2026-12-13T22:40:02.000Z",
-        "description": "Water is central to chemistry and life, yet how electrons move through it in the first moments after being released by light remains a fundamental scientific challenge. Now, an international research team has found a way to track electrons moving through water and other liquids on a timescale of just a few billionths of a billionth of a second. The breakthrough offers a new way to investigate the earliest stages of chemical and biological processes, which often begin with electrons in motion.",
-        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/scientists-capture-the.jpg"
-      },
-      "score": 5,
-      "category": "science",
-      "reason": "Real physics finding, but too technical for a general reader",
-      "keptOn": "2026-12-14"
-    },
-    {
-      "item": {
-        "id": "4aa776949063",
-        "title": "CATL inaugurates 6.9 GWh battery plant in Indonesia",
-        "url": "https://www.pv-magazine-australia.com/2026/12/14/catl-inaugurates-6-9-gwh-battery-plant-in-indonesia/",
-        "sourceId": "pv-magazine-australia",
-        "sourceName": "pv magazine Australia",
-        "rssCategories": [
-          "Technology & Products",
-          "Batteries",
-          "Energy Storage",
-          "manufacturing"
-        ],
-        "publishedAt": "2026-12-13T22:12:11.000Z",
-        "description": "The facility will expand to 15 GWh of annual capacity and support energy storage deployment under Indonesia’s 100 GW solar program.",
-        "detail": "Chinese battery manufacturer Contemporary Amperex Technology Co., Limited (CATL) and its Indonesian partners have inaugurated a battery manufacturing facility in Karawang, West Java, with an initial annual production capacity of 6.9 GWh. CATL told ESS News that the facility will manufacture lithium iron phosphate (LFP) batteries for stationary energy storage applications and that further capacity expansion is planned. The plant’s total annual production capacity is expected to reach 15 GWh. Indonesian President Prabowo Subianto officiated at the inauguration ceremony on December 9, unveiling the facility’s first battery cell products approximately 17 months after construction began in June 2025. Indonesian president Prabowo Subianto at the ceremony | Image: CATL Operated by joint venture PT Contemporary Amperex Technology Indonesia Battery (CATIB), the facility is designed to manufacture battery cells and modules for electric vehicles, motorcycles, marine vessels and battery energy storage systems (BESS). The plant forms part of the Indonesia Battery Integration Project, a strategic partnership between CATL’s subsidiary Ningbo Contemporary Brunp Lygend (CBL), Indonesian state-owned mining company PT Aneka Tambang (ANTAM) and Indonesia Battery Corporation (IBC). With a planned total investment of nearly 9.2 billion (USD 6 billion), the integrated project spans more than 2,000 hectares across West Java and North Maluku, covering nickel mining and processing, battery materials production, cell manufacturing and battery recycling. Alongside the battery plant inauguration, construction began on a high-pressure acid leaching (HPAL) facility and a battery materials facility in East Halmahera, North Maluku. The HPAL facility represents an investment of $1.63 billion and will process nickel resources into intermediate materials for battery production. While the broader industrial project is largely built around Indonesia’s abundant nickel resources, the inclusion of...",
-        "imageUrl": "https://www.ess-news.com/wp-content/uploads/2026/12/Prabowo-Subianto-President-of-the-Republic-of-Indonesia-01-1024x579-jpg.avif"
-      },
-      "score": 5,
-      "category": "energy",
-      "reason": "Battery factory opens; large but ordinary industrial news",
-      "keptOn": "2026-12-14"
-    },
-    {
-      "item": {
-        "id": "1c35435af1ff",
-        "title": "Starship’s giant booster reaches Florida as SpaceX prepares second launch site",
-        "url": "https://interestingengineering.com/space/starship-booster-arrives-florida",
+        "id": "d8b31d2cc2ff",
+        "title": "China’s 198-US-ton robotic ship can run for 30 days at sea without crew members",
+        "url": "https://interestingengineering.com/transportation/chinas-robotic-ship-crew-members",
         "sourceId": "interesting-engineering",
         "sourceName": "Interesting Engineering",
         "rssCategories": [
-          "Space"
+          "Transportation"
         ],
-        "publishedAt": "2026-12-13T18:54:23.000Z",
-        "description": "SpaceX is bringing its most ambitious rocket closer to a second launch site, potentially changing...",
-        "detail": "SpaceX is bringing its most ambitious rocket closer to a second launch site, potentially changing the scale of spaceflight operations on Florida’s Space Coast. The company’s Super Heavy booster, part of its Starship launch system, the world’s most powerful rocket, has arrived at Port Canaveral, marking a major step toward the first Starship launch from Florida. The move is more than a change of launch location: it could help SpaceX expand its launch operations, support future lunar missions, and bring the world’s largest rocket to a new part of the US space industry. A second launch site means more The arriving booster, identified as Booster 24, traveled from Texas aboard the barge You’ll Thank Me Later . SpaceX had shipped it earlier in the week, and footage shared by NASASpaceflight captured its arrival at Port Canaveral on Saturday. The booster reached Florida without its engines. SpaceX plans to conduct initial checks at Kennedy Space Center before installing the engines and moving it to Launch Complex 39A. There, the company will carry out ground tests, including a test firing, to check whether the massive rocket is ready for flight. Welcome to Florida, Booster 24. Starship East Coast Operations milestone. You'll Thank Me Later. Jerry Pike ( @JerryPikePhoto ) drone views. LIVE: https://t.co/5ARSFn523H pic.twitter.com/Cj63JLP5Ha , NSF – NASASpaceflight.com (@NASASpaceflight) December 12, 2026 The move is particularly significant because Starship has so far been launched from SpaceX’s Starbase facility in Texas. Establishing operations in Florida would give the company another launch location and bring the vehicle closer to NASA’s Kennedy Space Center operations. Previous Starship flight preparations and recovery tests show how much work goes into making the launch system operational. It could also change the launch landscape on the Space Coast. Starship will be the largest rocket ever launched from Florida, making its arrival a significant development for a...",
-        "imageUrl": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/SpaceX-Starship-booster.jpg"
+        "publishedAt": "2026-12-14T19:26:04.000Z",
+        "description": "China has showcased a 79-foot (24-meter) uncrewed surface vessel (USV) that can carry a work-class...",
+        "detail": "China has showcased a 79-foot (24-meter) uncrewed surface vessel (USV) that can carry a work-class electric remotely operated vehicle (ROV) and spend up to a month at sea without onboard personnel. Named V180, the ship was built by Chinese maritime robotics firm OceanAlpha. It will conduct subsea inspection, maintenance and repair (IMP) operations, and has a full-load displacement of 198 US tons (180 metric tons). Moreover, it can reach a maximum speed of 15 knots (17.3 miles per hour). The company presented the vessel at Offshore Energy 2026, which took place on November 24 and 25 in Amsterdam. It also showcased a smaller uncrewed vessel equipped with advanced marine surveying technology. Both platforms aim to reduce the need for onboard crews, improve safety and cut long-term operating costs. “This is where OceanAlpha’s differentiated competitive advantage lies,” Jason Liu, OceanAlpha’s sales director, pointed out. Supporting ROV missions The V180 features a dynamic positioning (DP) system. This computer-controlled technology uses the vessel’s propellers and thrusters to automatically maintain its position and heading without anchoring. The ship’s displacement allows it to carry a 4,409-lb work-class ROV and support complex underwater operations . Work-class ROVs are typically utilized to inspect underwater infrastructure, conduct repairs as well as perform intervention tasks at depths unsuitable for divers. As per the company, the integrated ROV system can support subsea missions at depths of up to 9,843 feet (3,000 meters). The V180 USV-ROV system. Credit: OceanAlpha The vessel also has an open deck as well as a dual-moonpool configuration. It can house different types of mission equipment. Moreover, it is equipped with a dual Starlink satellite communication system, that allows operators to remotely control both the vessel and the deployed ROV from a shore-based control center. It supports three operational modes: autonomous navigation , remote control and...",
+        "imageUrl": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/ocean_2.jpg"
       },
       "score": 5,
       "category": "science",
-      "reason": "Rocket booster transport step; routine logistics, no real milestone",
+      "reason": "Vessel showcase; capability shown, not deployed at scale",
       "keptOn": "2026-12-14"
     },
     {
       "item": {
-        "id": "be560e498137",
-        "title": "TU Wien researchers use quantum entanglement to produce ghost images",
-        "url": "https://interestingengineering.com/science/tu-wien-quantum-entanglement-ghost-images",
+        "id": "f0d5b8e8b51f",
+        "title": "Rare UV images reveal a new lightning behavior",
+        "url": "https://phys.org/news/2026-12-rare-uv-images-reveal-lightning.html",
+        "sourceId": "physorg",
+        "sourceName": "Phys.org",
+        "rssCategories": [
+          "Weather & Climate"
+        ],
+        "publishedAt": "2026-12-14T19:20:06.000Z",
+        "description": "Photographs of lightning taken in the visible range are striking. But capturing the flashes in the ultraviolet (UV) spectrum is very hard to do, as the atmosphere quickly attenuates UV light. Two rare recordings of lightning flashes in the UV spectrum show, for the first time, what happens soon after the beginning of the return stroke—the visible flash that occurs with the transfer of charges accumulated along a channel to the ground.",
+        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/a-bolt-of-lightning-st.jpg"
+      },
+      "score": 5,
+      "category": "science",
+      "reason": "Niche lightning imaging finding; limited general appeal",
+      "keptOn": "2026-12-14"
+    },
+    {
+      "item": {
+        "id": "5810ed26060f",
+        "title": "New experiment challenges 125-year-old theory of how light reflects off metals",
+        "url": "https://phys.org/news/2026-12-year-theory-metals.html",
+        "sourceId": "physorg",
+        "sourceName": "Phys.org",
+        "rssCategories": [
+          "Optics & Photonics"
+        ],
+        "publishedAt": "2026-12-14T18:40:10.000Z",
+        "description": "An experiment conducted by physicist Umar Mohideen at UC Riverside and colleagues shows that a 125-year-old foundational formula used to predict how light reflects off metallic surfaces fails under specific conditions. The findings, published in Physical Review A, offer a long-awaited explanation for the \"Casimir puzzle,\" a mystery in quantum physics.",
+        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/new-experiment-challen.jpg"
+      },
+      "score": 5,
+      "category": "science",
+      "reason": "Physics experiment on reflection theory; jargon-heavy, narrow",
+      "keptOn": "2026-12-14"
+    },
+    {
+      "item": {
+        "id": "229dbcf2b6f4",
+        "title": "Dual-site additive stabilizes perovskite solar cells by binding lithium ions",
+        "url": "https://techxplore.com/news/2026-12-dual-site-additive-stabilizes-perovskite.html",
+        "sourceId": "techxplore",
+        "sourceName": "Tech Xplore",
+        "rssCategories": [
+          "Energy"
+        ],
+        "publishedAt": "2026-12-14T18:20:10.000Z",
+        "description": "Solar cells, technologies that can convert sunlight into electricity, are contributing to the reduction of greenhouse gas emissions associated with the energy sector. While most commercially available cells are based on silicon, researchers have been exploring the potential of other light-absorbing materials.",
+        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/new-additive-boosts-st.jpg"
+      },
+      "score": 5,
+      "category": "energy",
+      "reason": "Solar cell lab advance; no stated scale",
+      "keptOn": "2026-12-14"
+    },
+    {
+      "item": {
+        "id": "b340848fb019",
+        "title": "Storks and kingfishers to feature on redesigned euro banknotes",
+        "url": "https://www.theguardian.com/environment/2026/dec/14/storks-kingfishers-european-wildlife-redesigned-new-euro-banknotes",
+        "sourceId": "guardian-wildlife",
+        "sourceName": "The Guardian",
+        "rssCategories": [
+          "Wildlife",
+          "Environment",
+          "European Central Bank",
+          "Business",
+          "Economics",
+          "European Union",
+          "Currencies",
+          "Europe",
+          "European monetary union",
+          "World news",
+          "Euro"
+        ],
+        "publishedAt": "2026-12-14T18:13:02.000Z",
+        "description": "Wildlife-themed design wins European Central Bank contest, with new notes expected by 2031 White storks, kingfishers and northern gannets soaring over European waterways will grace new euro banknotes expected to enter into circulation by 2031, after a wildlife-themed design won a contest organised by the European Central Bank. The design – which features birds and rivers on one side of the notes and the buildings of the EU’s main political, legal and financial institutions on the other – was the “overwhelming choice” of the almost 10 million people who took part in a survey, the ECB’s...",
+        "imageUrl": "https://i.guim.co.uk/img/media/96713ba432c220a7add22c0ec6f7620f34b4f20a/0_0_5871_4699/master/5871.jpg?width=700&quality=85&auto=format&fit=max&s=ce0d22b6aaad2d344a586d62021a5585"
+      },
+      "score": 5,
+      "category": "learning",
+      "reason": "Banknote design chosen; circulation not until 2031",
+      "keptOn": "2026-12-14"
+    },
+    {
+      "item": {
+        "id": "2a9253c55e47",
+        "title": "New Study Finds Friendly Faces Help Shorebird Nesting Success",
+        "url": "https://www.audubon.org/news/new-study-finds-friendly-faces-help-shorebird-nesting-success",
+        "sourceId": "audubon",
+        "sourceName": "Audubon",
+        "rssCategories": [],
+        "publishedAt": "2026-12-14T18:10:55.000Z",
+        "description": "For more than a century, Audubon’s Coastal Bird Stewardship Program has worked to protect coastal birds from human disturbances. Our volunteers, staff, and partners post signs, rope off nesting..."
+      },
+      "score": 5,
+      "category": "animals",
+      "reason": "Shorebird nesting study; scale and numbers not stated",
+      "keptOn": "2026-12-14"
+    },
+    {
+      "item": {
+        "id": "6a044ef95178",
+        "title": "California AI Layoff Reporting Law Goes Into Effect January 1st",
+        "url": "https://ww2.kqed.org/news/2026/12/14/california-ai-layoff-reporting-law-goes-into-effect-january-1st/",
+        "sourceId": "kqed",
+        "sourceName": "KQED",
+        "rssCategories": [],
+        "publishedAt": "2026-12-14T18:00:49.000Z",
+        "description": "Companies doing mass layoffs have to tell the state if the reason is AI. Will employers actually own up?",
+        "detail": "Here are the morning’s top stories on Monday, December 14, 2026 Los Angeles has a new Mayor. Nithya Raman took the oath Sunday , becoming the city’s 44th mayor. In her first speech as mayor, she asked Angelinos who’ve grown cynical about City Hall to expect more from it. Nurses at nearly two dozen Kaiser Permanente facilities are set to strike later this month, December 21-22, over what they call an unsafe use of artificial intelligence. Governor Gavin Newsom issued an executive order on Friday ordering state agencies to prepare to implement stronger AI safety standards. Starting January 1, California companies laying off people en masse have to tell the state if AI or automation is a big reason why , and the state will post it online. Whether employers will actually own up to AI is another matter. Raman Challenges Angelinos to Bury Cynicism In Inaugural Speech Raman was sworn in by her 11-year-old twins, Karna and Kaveri Chandra-Raman. After giving them a big hug, Raman turned to the microphone and told the crowd the city is facing a “crisis of spirit” and a cynicism about city government. “ I want you to bury all that cynicism the past has piled onto you and start expecting real results,” she said. While noting the city’s many challenges, L.A.’s first South Asian mayor promised honesty and transparency going forward, and paid homage to city workers. Raman also promised results on homelessness, affordable housing and street services. She faces headwinds. Her campaign, which focused on the homeless crisis and fixing basic city services, garnered no support from the other City Council members, but was backed by the Democratic Socialists of America’s Los Angeles Chapter and progressive City Controller Kenneth Mejia. “Streetlights have gone dark… potholes are unfilled… projects and promises have withered on paper without ever coming to life. And still, today, tens of thousands of people live without shelter on the streets of our city.” Raman said these crises created...",
+        "imageUrl": "https://cdn.kqed.org/wp-content/uploads/sites/10/2026/10/261020-OPENAIPROTEST-04-BL-KQED-a8c952db.jpg"
+      },
+      "score": 5,
+      "category": "progress",
+      "reason": "Reporting law for layoffs, ordinary and tone is worrying",
+      "keptOn": "2026-12-14"
+    },
+    {
+      "item": {
+        "id": "1dbf9a6dbf0e",
+        "title": "Removing one enzyme may halt lung tumor growth without harming healthy tissue",
+        "url": "https://medicalxpress.com/news/2026-12-enzyme-halt-lung-tumor-growth.html",
+        "sourceId": "medicalxpress",
+        "sourceName": "Medical Xpress",
+        "rssCategories": [],
+        "publishedAt": "2026-12-14T18:00:08.000Z",
+        "description": "A new Northwestern Medicine study published in the journal Science has found that, contrary to long-held views, cancer cells may be less metabolically adaptable than normal cells. The investigators discovered that disrupting a specific mitochondrial pathway may inhibit lung tumor growth without affecting healthy lung tissue in mice.",
+        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2024/lung-1.jpg"
+      },
+      "score": 5,
+      "category": "health",
+      "reason": "Early mouse cancer study, no striking number",
+      "keptOn": "2026-12-14"
+    },
+    {
+      "item": {
+        "id": "471a3d623594",
+        "title": "Did Astronomers Find the First Known Moons Beyond Our Solar System? New Detections Point to the 'Best Exomoon Candidates to Date'",
+        "url": "https://www.smithsonianmag.com/smart-news/did-astronomers-find-the-first-known-moons-beyondo-our-solar-system-new-detections-point-to-the-best-exomoon-candidates-to-date-180990023/",
+        "sourceId": "smithsonian-smart-news",
+        "sourceName": "Smithsonian Magazine",
+        "rssCategories": [],
+        "publishedAt": "2026-12-14T17:53:51.000Z",
+        "description": "A team of researchers used an exoplanet-hunting technique to search for distant moons orbiting young “rogue” planets, which don’t have host stars. They found three strong candidates",
+        "imageUrl": "https://th-thumbnailer.cdn-si-edu.com/6GUQeF86UhISSJuWYInihUW1yAA=/420x240/filters:focal(750x686:751x687)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/53/1c/531ce719-3869-493c-a1e7-3575bc91c110/orionnebulacropped.jpg"
+      },
+      "score": 5,
+      "category": "science",
+      "reason": "Exomoon candidates only; not confirmed discoveries",
+      "keptOn": "2026-12-14"
+    },
+    {
+      "item": {
+        "id": "86b9dbe220dd",
+        "title": "Rewilding pumas could boost Patagonia's carbon capture",
+        "url": "https://phys.org/news/2026-12-rewilding-pumas-boost-patagonia-carbon.html",
+        "sourceId": "physorg",
+        "sourceName": "Phys.org",
+        "rssCategories": [
+          "Ecology & Conservation"
+        ],
+        "publishedAt": "2026-12-14T17:40:07.000Z",
+        "description": "Restoring pumas and their guanaco prey in Patagonian grassland ecosystems could increase the amount of carbon captured and stored in vegetation, a new study by researchers at the Yale School of the Environment and Fundación Rewilding Chile found.",
+        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/rewilding-pumas-could.jpg"
+      },
+      "score": 5,
+      "category": "planet",
+      "reason": "Ecosystem idea from one study, modest scale",
+      "keptOn": "2026-12-14"
+    },
+    {
+      "item": {
+        "id": "3b35c4379ebf",
+        "title": "New CF drug may protect from hearing, kidney damage due to antibiotics use",
+        "url": "https://cysticfibrosisnewstoday.com/news/cf-drug-protects-against-hearing-kidney-damage-due-antibiotics-trial/",
+        "sourceId": "cystic-fibrosis-news-today",
+        "sourceName": "Cystic Fibrosis News Today",
+        "rssCategories": [
+          "News",
+          "Antibiotics",
+          "Clinical trials",
+          "Experimental treatment"
+        ],
+        "publishedAt": "2026-12-14T17:30:28.000Z",
+        "description": "Treatment with an oral drug known as SPI-1005 appears to be safe and to help protect adults with cystic fibrosis (CF) from hearing and kidney damage caused by tobramycin, an antibiotic commonly used to treat lung infections. That’s according to new data from a now-completed mid-stage clinical trial that tested the safety and early effectiveness...",
+        "detail": "Treatment with an oral drug known as SPI-1005 appears to be safe and to help protect adults with cystic fibrosis (CF) from hearing and kidney damage caused by tobramycin, an antibiotic commonly used to treat lung infections. That’s according to new data from a now-completed mid-stage clinical trial that tested the safety and early effectiveness of SPI-1005 compared with a placebo. The Phase 2 study (NCT02819856) also investigated how well the therapy candidate worked when taken by mouth by CF patients experiencing acute worsening of lung symptoms, known as pulmonary exacerbations. The results were positive, per the researchers: “SPI-1005 was generally safe, well tolerated, and without drug-drug interactions.” Moreover, the experimental therapy was shown to reduce antibiotic-induced hearing damage and kidney issues among participants in the small trial, which was conducted at a single U.S. site. Now, “future studies are necessary to confirm these initial [hearing-related] protective effects and to assess broader applicability in other at-risk populations,” the researchers wrote. The findings were detailed in a study, titled “ Safety and efficacy of SPI-1005 for prevention of tobramycin-induced ototoxicity in cystic fibrosis: A phase 2 trial ,” published in the Journal of Cystic Fibrosis . It was funded by Sound Pharmaceuticals , which is developing SPI-1005 and was “involved in the study design, data collection, data analysis, data interpretation, [and] writing of the report,” and by the CF Foundation . Recommended Reading Oct. 6, 2025 Columns by Jennifer Cogliano A blessing and a curse: My experience with tobramycin toxicity In CF, thick mucus accumulates in the lungs, causing frequent infections . Tobramycin is an antibiotic commonly used to treat both serious lung infections and sudden worsening of lung symptoms in people with CF. It belongs to a group of antibiotics called aminoglycosides, which are strong and fast-acting — but can also cause damage to the ears,...",
+        "imageUrl": "https://cysticfibrosisnewstoday.com/wp-content/uploads/2026/12/iStock-1300865464.jpg"
+      },
+      "score": 5,
+      "category": "health",
+      "reason": "Mid-stage trial suggests protection from antibiotic damage; early",
+      "keptOn": "2026-12-14"
+    },
+    {
+      "item": {
+        "id": "e5dbdc718aa6",
+        "title": "The Gordie Howe International Bridge is reshaping the flow of trade and travel between the US and Canada",
+        "url": "https://phys.org/news/2026-12-gordie-howe-international-bridge-reshaping.html",
+        "sourceId": "physorg",
+        "sourceName": "Phys.org",
+        "rssCategories": [
+          "Economics & Business"
+        ],
+        "publishedAt": "2026-12-14T17:30:01.000Z",
+        "description": "Gordie Howe was such a dominant player that fans called him \"Mr. Hockey.\" Now the new bridge that carries his name is also racking up some impressive stats after months of operation.",
+        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/bridge-spans-a-river.jpg"
+      },
+      "score": 5,
+      "category": "community",
+      "reason": "Trade bridge story lacks counted, striking results",
+      "keptOn": "2026-12-14"
+    },
+    {
+      "item": {
+        "id": "5a59be03ee86",
+        "title": "Hercules’ home and a giant octopus Roman fresco adorned walls of luxury villa",
+        "url": "https://www.popsci.com/science/hercules-giant-octopus-roman-fresco/",
+        "sourceId": "popular-science",
+        "sourceName": "Popular Science",
+        "rssCategories": [
+          "Science",
+          "Archaeology"
+        ],
+        "publishedAt": "2026-12-14T17:09:54.000Z",
+        "description": "The art was displayed until the eruption of Mount Vesuvius in 79 CE.",
+        "detail": "An ancient, forgotten Roman fresco that spent almost 30 years inside of a museum storage crate appears to depict the island home of the Greek hero Hercules—and a giant, hungry octopus . Although the painting survived the eruption of Mount Vesuvius , a botched preservation attempt in the 1950s damaged the nearly 2,000-year-old artwork almost beyond recognition. As archaeologists explain in the e-Journal of the Excavations of Pompeii , the latest examinations were only possible by comparing sensitive imaging results with a single black-and-white photograph of the fresco. The roughly 10-by-19-inch scene originally resided in Villa San Marco, a nearly 194,000-square-foot ancient Roman luxury residence that once overlooked the Bay of Naples in present-day Italy. Artisans installed the fresco on the wall of the villa’s heated bathing room known as a calidarium . The home and its statement piece were abandoned after the Mount Vesuvius eruption of 79 CE that decimated Pompeii and nearby Herculaneum . The fresco is poorly preserved, and was damaged by repair efforts after its rediscovery in 1954. Credit: Archaeological Park of Pompeii Archaeologists originally spotted the fresco while excavating Villa San Marco in 1954. The painting was already in poor shape, so conservationists first photographed the discovery, then attempted to preserve the artifact by applying reinforced cement and other protective layers. These measures only further damaged the fresco, which was later removed and stored at the Antiquarium of Castellammare di Stabia. The Antiquarium eventually closed in 1997, and the art was left forgotten inside a storage container. In 2025, preservationists relocated the relic, but couldn’t visually discern much due to its state. However, infrared and ultraviolet imaging technology allowed them to peer underneath almost two millennia’s worth of wear and tear. They then compared these scans to the photographs from 1954, while architect Luciana Rega sketched a recreation...",
+        "imageUrl": "https://www.popsci.com/wp-content/uploads/2026/12/Roman-Fresco-Overlay.png?quality=85"
+      },
+      "score": 5,
+      "category": "learning",
+      "reason": "Villa fresco find; vivid but no wide scale",
+      "keptOn": "2026-12-14"
+    },
+    {
+      "item": {
+        "id": "192b8b7e2014",
+        "title": "When extreme heat hits, rooftop solar panels may do more than lower bills",
+        "url": "https://www.earth.com/climate/when-extreme-heat-hits-rooftop-solar-panels-may-do-more-than-lower-bills/",
+        "sourceId": "earth-com",
+        "sourceName": "Earth.com",
+        "rssCategories": [
+          "Climate"
+        ],
+        "publishedAt": "2026-12-14T17:09:36.000Z",
+        "description": "Rooftop solar panels lowered heat-related deaths in Japan when power prices jumped, with the effect concentrated in adults 65 and older.",
+        "detail": "Rooftop solar panels are best known for cutting greenhouse gas emissions and air pollution. A new study from Japan found that they also reduced deaths during extreme heat. The study covered a period when power prices in Japan climbed steeply. As more homes in a region added solar panels, an extremely hot day raised the death rate by a smaller amount. The effect was concentrated among people aged 65 and older. Yi-Chun Ko, an assistant professor at the Asian Growth Research Institute , and Shinsuke Uchida, a professor at Doshisha University , carried out the analysis. They think the explanation is the cost of running an air conditioner . “Air conditioning protects people during extreme heat, but only if households can afford to run it,” Uchida said. Solar panels can generate electricity on sunny afternoons, when many households need air conditioning. A household that makes some of its own power depends less on the grid on those days. The death and solar records covered whole regions, never individual homes. A price shock after 2011 The Great East Japan Earthquake struck in March 2011, and the nuclear accident at Fukushima Daiichi followed. Japan’s nuclear power plants were shut down, and electricity prices rose by as much as 38%. During those years, Japan was helping households pay for solar panels through a national subsidy. The Japan Photovoltaic Energy Association ran the program from January 2009 through March 2014, and more than 96% of applications were approved. Ko and Uchida treated the approved applications as a count of home solar systems in each prefecture, one of the regions Japan is divided into. They matched those counts to monthly death records from 2009 through 2014. The analysis covered 44 prefectures. Iwate, Miyagi, and Fukushima were left out because the earthquake and tsunami hit them directly. Counting the hottest days The researchers counted a day as extremely hot when its average temperature, across day and night, was above 86°F (30°C). Days...",
+        "imageUrl": "https://cff2.earth.com/media-2026/2026/12/14113721/solar-panels.jpg"
+      },
+      "score": 5,
+      "category": "energy",
+      "reason": "Real benefit in Japan but no counted scale stated",
+      "keptOn": "2026-12-14"
+    },
+    {
+      "item": {
+        "id": "b6b59865e7e1",
+        "title": "Plant cells immunize each other with mobile fragments of viral RNA",
+        "url": "https://phys.org/news/2026-12-cells-immunize-mobile-fragments-viral.html",
+        "sourceId": "physorg",
+        "sourceName": "Phys.org",
+        "rssCategories": [
+          "Plants"
+        ],
+        "publishedAt": "2026-12-14T17:00:01.000Z",
+        "description": "Researchers at ETH Zurich have unraveled how virus-infected plant cells warn their neighbors: tiny fragments of the viral genome travel from cell to cell, immunizing them against the intruder. Surprisingly, it is not only the plant that benefits from this, but also the virus itself.",
+        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/plant-cells-immunise-e.jpg"
+      },
+      "score": 5,
+      "category": "science",
+      "reason": "Interesting plant biology, no broad impact yet",
+      "keptOn": "2026-12-14"
+    },
+    {
+      "item": {
+        "id": "70ba440f4e9a",
+        "title": "Maryland looks to build 9 transit-oriented developments",
+        "url": "https://www.planetizen.com/news/2026/12/139063-maryland-looks-build-9-transit-oriented-developments",
+        "sourceId": "planetizen",
+        "sourceName": "Planetizen",
+        "rssCategories": [],
+        "publishedAt": "2026-12-14T17:00:00.000Z",
+        "description": "Maryland looks to build 9 transit-oriented developments Zachary Whalen Mon, 12/14/2026 - 09:00 Primary Image Primary Image Caption Maryland officials say developments near public transit are part of the administration's plan to ease the state's housing shortage. Maryland has announced the largest transit-oriented development designation in the state's program history, WMAR reports. Nine Baltimore rail stations can now draw new development incentives, a move designed to bring more jobs, housing and businesses near public transit. \"The designations are meant to back the Downtown RISE...",
+        "detail": "Maryland looks to build 9 transit-oriented developments Zachary Whalen Mon, 12/14/2026 - 09:00 Primary Image Primary Image Caption Maryland officials say developments near public transit are part of the administration's plan to ease the state's housing shortage. Maryland has announced the largest transit-oriented development designation in the state's program history, WMAR reports. Nine Baltimore rail stations can now draw new development incentives, a move designed to bring more jobs, housing and businesses near public transit. \"The designations are meant to back the Downtown RISE Masterplan, a development plan from the Moore administration, the Scott administration, the Downtown Partnership of Baltimore and community members. That plan focuses on adding housing, retail and office space downtown while using the area's existing transit,\" WMAR reports. Maryland Department of Transportation Secretary Katie Thomson highlighted the Rogers Avenue station as a good location for new stores and housing. Maryland officials say developments near public transit are part of the administration's plan to ease Maryland's housing shortage. Geography Maryland Category Transportation Tags transit-oriented development designation Baltimore Downtown RISE Masterplan Publication WMAR Publication Date Thu, 12/10/2026 - 12:00 Publication Links 9 Baltimore rail stations get new transit development designation View the discussion thread. 1 minute",
+        "imageUrl": "https://www.planetizen.com/files/styles/large/public/images/shutterstock_2800845311.jpg.webp?itok=QCl9T6xb"
+      },
+      "score": 5,
+      "category": "community",
+      "reason": "Designation status change; developments not yet built",
+      "keptOn": "2026-12-14"
+    },
+    {
+      "item": {
+        "id": "47f457328202",
+        "title": "Smart hydrogel spells promise for implantable bioelectronics",
+        "url": "https://techxplore.com/news/2026-12-smart-hydrogel-implantable-bioelectronics.html",
+        "sourceId": "techxplore",
+        "sourceName": "Tech Xplore",
+        "rssCategories": [
+          "Electronics"
+        ],
+        "publishedAt": "2026-12-14T16:40:08.000Z",
+        "description": "Bioelectronics can monitor and process physiological signals in real time, but conventional rigid materials are poorly suited to soft tissues. Hydrogel electronics offer a more compatible interface, yet their fabrication and integration remain challenging. A Peking University team has developed a versatile platform for making soft, biocompatible semiconducting hydrogels and integrated circuits. The study is published in Science.",
+        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/pkus-smart-hydrogel-ad.jpg"
+      },
+      "score": 5,
+      "category": "science",
+      "reason": "Hydrogel bioelectronics lab platform; early stage",
+      "keptOn": "2026-12-14"
+    },
+    {
+      "item": {
+        "id": "dbbceb0919d5",
+        "title": "Stretchable injectable gel could one day offer a less invasive method of cartilage repair",
+        "url": "https://phys.org/news/2026-12-stretchable-gel-day-invasive-method.html",
+        "sourceId": "physorg",
+        "sourceName": "Phys.org",
+        "rssCategories": [
+          "Materials Science"
+        ],
+        "publishedAt": "2026-12-14T16:40:01.000Z",
+        "description": "Scientists at The University of Manchester have developed a new injectable gel that can stretch to more than three times its original length before breaking, an important advancement toward less invasive treatments for damaged cartilage. Made from tiny, sponge-like particles called microgels, the material can be injected as a liquid before the particles link together to form a flexible, supportive gel. The idea is that the gel could eventually help replace some of the cushioning and supporting properties of natural cartilage, which must withstand repeated pressure and movement as we walk, run...",
+        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/scientists-develop-inj.jpg"
+      },
+      "score": 5,
+      "category": "health",
+      "reason": "Early lab gel for cartilage, not yet help",
+      "keptOn": "2026-12-14"
+    },
+    {
+      "item": {
+        "id": "cebde3066208",
+        "title": "Semiconductor film boosts its resistance nearly five millionfold by switching from 3D to 2D",
+        "url": "https://techxplore.com/news/2026-12-semiconductor-boosts-resistance-millionfold-3d.html",
+        "sourceId": "techxplore",
+        "sourceName": "Tech Xplore",
+        "rssCategories": [
+          "Materials & Manufacturing"
+        ],
+        "publishedAt": "2026-12-14T16:20:03.000Z",
+        "description": "Researchers from Science Tokyo have developed (Pb₁₋ₓSnₓ)Se semiconductor thin films with electrical resistance that changes approximately 5-million-fold through a reversible transition between three-dimensional (3D) and two-dimensional (2D) crystal structures. An additional heat-treatment step enabled homogeneous, Sn-rich thin films, in which approximately 98% of the film transforms from the low-resistance 3D structure to the high-resistance 2D layered structure upon cooling. This achievement opens new avenues for next-generation electronic switching and phase-change memory devices.",
+        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/five-million-fold-resi.jpg"
+      },
+      "score": 5,
+      "category": "science",
+      "reason": "Materials lab result; striking number but early",
+      "keptOn": "2026-12-14"
+    },
+    {
+      "item": {
+        "id": "9fec4b8e3d17",
+        "title": "First week after concussion may reveal who is at risk for prolonged symptoms",
+        "url": "https://medicalxpress.com/news/2026-12-week-concussion-reveal-prolonged-symptoms.html",
+        "sourceId": "medicalxpress",
+        "sourceName": "Medical Xpress",
+        "rssCategories": [],
+        "publishedAt": "2026-12-14T16:00:47.000Z",
+        "description": "New research aimed at helping personalize care for people with concussions—especially those with the longest-lasting symptoms—has produced an encouraging statistic: Over 90% of healthy young adults with concussions, even some with severe initial symptoms, felt markedly better within the first week after injury.",
+        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2025/headache.jpg"
+      },
+      "score": 5,
+      "category": "health",
+      "reason": "Concussion recovery finding, ordinary and narrow",
+      "keptOn": "2026-12-14"
+    },
+    {
+      "item": {
+        "id": "e48fda20e135",
+        "title": "A Viking Age knockoff? Metal analysis points to a copied Ulfberht sword in Finland",
+        "url": "https://phys.org/news/2026-12-viking-age-knockoff-metal-analysis.html",
+        "sourceId": "physorg",
+        "sourceName": "Phys.org",
+        "rssCategories": [
+          "Archaeology & Ancient History"
+        ],
+        "publishedAt": "2026-12-14T16:00:08.000Z",
+        "description": "A thousand years ago, someone in Pöytyä, Finland, carried a valuable sword whose blade bore the inscription Ulfberht, albeit misspelled. The misspelling gave modern researchers their first clue that the sword may have been a forgery. Forging branded goods is hardly a new practice.",
+        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/a-viking-age-knock-off.jpg"
+      },
+      "score": 5,
+      "category": "learning",
+      "reason": "Single sword artifact, small in scale",
+      "keptOn": "2026-12-14"
+    },
+    {
+      "item": {
+        "id": "dc00c451aa52",
+        "title": "First deep geothermal heating plant in Hamburg, Germany starts operations",
+        "url": "https://www.thinkgeoenergy.com/first-deep-geothermal-heating-plant-in-hamburg-germany-starts-operations/",
+        "sourceId": "thinkgeoenergy",
+        "sourceName": "ThinkGeoEnergy",
+        "rssCategories": [
+          "Europe & Middle East",
+          "Projects/ Research",
+          "district heating",
+          "Geothermal",
+          "Geothermie",
+          "Germany",
+          "Hamburg",
+          "heat pump",
+          "Integrierte WärmeWende Wilhelmsburg",
+          "IW3",
+          "mesoTherm",
+          "research",
+          "Wilhelmsburg"
+        ],
+        "publishedAt": "2026-12-14T15:59:07.000Z",
+        "description": "The first geothermal heating facility in Hamburg, Germany has started operations, currently supplying to Wilhelmsburg and with large expansion potential. First deep geothermal heating plant in Hamburg, Germany starts operations first appeared on ThinkGeoEnergy - Geothermal News & Insights.",
+        "detail": "The deep geothermal heating facility under the “Integrated Heat Transition Wilhelmsburg” (IW3) project in Wilhemsburg in Hamburg, Germany has now started suppyling geothermal heat into the district heating network. The project is being implemented by Hamburg Energie Geothermie, a subsidiary of Hamburger Energiewerke, and is a first of its kind for Hamburg. The geothermal heat is drawn from a production well at a depth of 1400 meters. The thermal waters have a natural temperature of 48 ºC. This water is discharged to the surface with the help of a pump installed at a depth of 450 meters. Two, 4-stage heat pumps with an output of about 8 MW then increases the temperature of the thermal water to the requirement of the district heating network, which is between 75 to 85 ºC. Two thermal storage tanks with a total capacity of 100,000 liters can store up to 3500 kWh of heat, thus helping to compensate for short-term fluctuations in heat demand. A 75-kW photovoltaic system provides the electricity for the facility’s own needs. Early plans for geothermal heating in Hamburg had been reported as early as 2019 , initially to be centered around the energy bunker in Wilhelmsburg. By the next year, the project had secured a EUR 22.5 million grant from the German Federal Ministry of Economics. Drilling of two wells commenced in 2022. Over the next year, construction of the heating facility and installation of equipment progressed steadily. Currently, geothermal heat is being supplied to the energy bunker’s district heating network. Construction of the necessary pipelines is currently underway to merge the district heating network of the energy bunker with that of the energy network, thus forming the Wilhelmsburg district heating network. Further more, the existing network will be gradually densified and expanded to allow for more customers to be connected to the geothermal heat source. The geothermal heating project was also developed as a real-world laboratory within the...",
+        "imageUrl": "https://www.thinkgeoenergy.com/wp-content/uploads/2026/12/Hamburg-heating-facility.webp"
+      },
+      "score": 5,
+      "category": "energy",
+      "reason": "Geothermal heat starts for one Hamburg district; modest reach",
+      "keptOn": "2026-12-14"
+    },
+    {
+      "item": {
+        "id": "e6dec5af8517",
+        "title": "OpenAI reveals mathematical proof that was thought to be decades away",
+        "url": "https://www.newscientist.com/article/2604305-openai-reveals-mathematical-proof-that-was-thought-to-be-decades-away/",
+        "sourceId": "new-scientist",
+        "sourceName": "New Scientist",
+        "rssCategories": [
+          "Mathematics",
+          "AI"
+        ],
+        "publishedAt": "2026-12-14T15:50:10.000Z",
+        "description": "A few days after Anthropic claimed to have solved eight number theory puzzles, OpenAI has leapfrogged its rival by publishing detailed solutions to 12 problems including a proof of Schanuel's conjecture",
+        "imageUrl": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_324232990.jpg"
+      },
+      "score": 5,
+      "category": "science",
+      "reason": "Unverified AI proof claims, not yet confirmed",
+      "keptOn": "2026-12-14"
+    },
+    {
+      "item": {
+        "id": "54161604557a",
+        "title": "Study Uncovers a Possible ‘Achilles’ Heel’ in Tumor Cells",
+        "url": "https://news.feinberg.northwestern.edu/2026/12/14/study-uncovers-a-possible-achilles-heel-in-tumor-cells/",
+        "sourceId": "northwestern-medicine",
+        "sourceName": "Northwestern Medicine",
+        "rssCategories": [
+          "Disease Discoveries",
+          "Cancer",
+          "Cell and Developmental Biology",
+          "Genetics",
+          "Research"
+        ],
+        "publishedAt": "2026-12-14T15:32:41.000Z",
+        "description": "A new Northwestern Medicine study has found that, contrary to long-held views, cancer cells may be less capable than normal tissue of adapting to environmental changes and tumor growth may be inhibited by disrupting a specific mitochondrial enzyme.",
+        "imageUrl": "https://news.feinberg.northwestern.edu/wp-content/uploads/2026/12/Bosc_lab_cropped-1.jpg"
+      },
+      "score": 5,
+      "category": "health",
+      "reason": "Early lab study on tumor cell weakness, no striking number",
+      "keptOn": "2026-12-14"
+    },
+    {
+      "item": {
+        "id": "a29e66fcc51e",
+        "title": "Contactless tap and go available at more stations across Greater Manchester",
+        "url": "https://www.railadvent.co.uk/2026/12/first-train-stations-join-the-bee-network-as-contactless-rail-tap-and-go-goes-live.html",
+        "sourceId": "railadvent",
+        "sourceName": "RailAdvent",
+        "rssCategories": [
+          "Network",
+          "Greater Manchester",
+          "Manchester",
+          "Manchester Piccadilly",
+          "Ticketing",
+          "Transport for Greater Manchester"
+        ],
+        "publishedAt": "2026-12-14T15:30:00.000Z",
+        "description": "The Bee Network joined the first 14 train stations yesterday, Sunday 13 December, and is now officially available to Greater Manchester rail passengers."
+      },
+      "score": 5,
+      "category": "community",
+      "reason": "Contactless fares added at 14 stations; ordinary rollout",
+      "keptOn": "2026-12-14"
+    },
+    {
+      "item": {
+        "id": "3a8adfbf5313",
+        "title": "Laser tech captures first-ever electron movement through water at attosecond speeds",
+        "url": "https://interestingengineering.com/science/scientists-capture-electron-entering-liquid",
         "sourceId": "interesting-engineering",
         "sourceName": "Interesting Engineering",
         "rssCategories": [
           "Science"
         ],
-        "publishedAt": "2026-12-13T18:30:00.000Z",
-        "description": "Scientists at TU Wien have created images of objects without having electrons come into contact...",
-        "detail": "Scientists at TU Wien have created images of objects without having electrons come into contact with them. They used quantum entanglement to correlate electrons and light particles (photons) to create an image from data collected about just one particle. Normally, an electron microscope works by firing electrons at objects. Scattered electrons are then analyzed to create an image. In the TU Wien work, photons were made to interact with objects. Meanwhile, electrons (which were entangled with the photons) were analyzed. The image generated in this way is referred to by the scientists as a “ghost image.” As electrons traveled through a lightweight sheet of silicon, they occasionally produced a photon. The movement of these electrons and photons was correlated according to conservation of momentum. “The total momentum of the electron and photon is conserved,” said Alexander Preimesberger, lead author on the paper. “If the photon subsequently travels diagonally to the right, the electron travels diagonally to the left, or vice versa.” Using quantum mechanics, the scientists could entangle the electrons and photons. Neither particle had a defined direction until analyzed. Quantum entanglement creates ghost images of objects without electrons touching them The scientists created entangled electron-photon pairs. They directed photons at a two-dimensional mask, which allowed some photons to pass through parts of the mask while absorbing others. Rather than analyzing where photons went, a single-pixel detector was used to analyze when photons arrived. During this period, electrons, which did not come into contact with the mask, were analyzed by a camera allowing scientists recreate an image of the mask. Correlations between photon and electron movement (in opposite manners) made this possible. To confirm that these correlations arose because of quantum entanglement (rather than normal particle interactions), the scientists, in collaboration with theoretical physicist Phila...",
-        "imageUrl": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/IE-ABxKK-21.jpg"
+        "publishedAt": "2026-12-14T15:10:25.000Z",
+        "description": "A collaborative effort from researchers in institutes located in Japan, Israel, Europe and the US...",
+        "detail": "A collaborative effort from researchers in institutes located in Japan, Israel, Europe and the US has succeeded in tracking electron motion just a few billionths of a second after they entered water and other liquids, paving the way for renewed understanding of how chemical reactions occur. Electrons are crucial to chemical reactions, as they initiate them or provide the energy needed for completion. These chemical reactions could make useful industrial compounds or be important components of biological life, and yet we do not exactly know how they happen. In liquids, molecules are densely packed but are also constantly moving. When an electron enters the medium, it moves around very quickly, with first steps occurring in attoseconds or billionths of a a billionth of a second. Scientists use attosecond spectroscopy to determine how electrons move in solids and gases. However, this has proven challenging in liquids, until now. Stopwatch to track electrons Researchers used high-harmonic spectroscopy, a technique where an ultrashort pulse laser is used to pull an electron away from the molecule very briefly. During this time, the electron is accelerated and returns with energy that is released as a flash of light which is in multiples of the laser’s wavelength, reaching all the way to the ultraviolet spectrum. Depending on the color of the light emitted, scientists can gauge how much time the electron has spent away from the molecule, making it a type of stopwatch. Yet, with everything happening in a matter of attoseconds, the researchers still needed a way to read the stopwatch. “We turn to the long-established principle of interferometry, which lets us measure the time electrons spend traveling through tiny phase differences,” said Angana Mondal, a researcher at Tohoku University in Japan, who was involved in the work. “The challenge was to bring that principle down to the scale of atoms and molecules.” When two is better than one The researchers used two different...",
+        "imageUrl": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/Water.jpg"
       },
       "score": 5,
       "category": "science",
-      "reason": "Interesting lab method, but limited scale and early research",
-      "keptOn": "2026-12-13"
-    },
-    {
-      "item": {
-        "id": "ab10fbc7f711",
-        "title": "NASA reveals shocking new details about the force field that protects our solar system",
-        "url": "https://www.scientificamerican.com/article/nasa-reveals-shocking-new-details-about-the-force-field-that-protects-our-solar-system/",
-        "sourceId": "scientific-american",
-        "sourceName": "Scientific American",
-        "rssCategories": [],
-        "publishedAt": "2026-12-13T12:00:00.000Z",
-        "description": "The heliosphere is all around us—but scientists still don’t know very much about it"
-      },
-      "score": 5,
-      "category": "science",
-      "reason": "Heliosphere update with vague findings; ordinary and unclear",
-      "keptOn": "2026-12-13"
-    },
-    {
-      "item": {
-        "id": "b520dbcb9a80",
-        "title": "Surgery May Be Avoidable in Select Patients with HER2-Positive Breast Cancer",
-        "url": "https://www.insideprecisionmedicine.com/topics/oncology/surgery-may-be-avoidable-in-select-patients-with-her2-positive-breast-cancer/",
-        "sourceId": "inside-precision-medicine",
-        "sourceName": "Inside Precision Medicine",
-        "rssCategories": [
-          "News & Features",
-          "Oncology",
-          "Patient Care",
-          "Topics"
-        ],
-        "publishedAt": "2026-12-13T11:09:14.000Z",
-        "description": "A multicenter clinical trial suggests that individual responses to HER2-targeted therapy could guide surgical de-escalation, challenging the routine use of surgery in selected patients with early-stage breast cancer.",
-        "detail": "As targeted therapies become increasingly effective at eliminating tumors, researchers are reconsidering whether some patients with breast cancer still require surgery. Findings from a multicenter clinical trial in Japan suggest that women with early-stage HER2-positive breast cancer who achieve a complete clinical response to systemic therapy may be able to forgo both breast and axillary surgery. The results of the AMATERAS-BC trial, presented at the 2026 San Antonio Breast Cancer Symposium and published in the Journal of Clinical Oncology , highlight the potential for extending precision oncology beyond drug selection to individualizing local treatment. Although modern chemotherapy combined with HER2-targeted therapies can eliminate detectable cancer cells in more than half of patients with HER2-positive breast cancer , surgery remains the standard of care, even when patients are predicted to have achieved a complete pathological response. “This trial opens the door to eliminating surgery in selected patients with cCR,” wrote Kathy D. Miller, MD, senior deputy editor of the Journal of Clinical Oncology , in an accompanying editorial comment. Guiding surgery by treatment response Led by Hideo Shigematsu, MD, PhD, from Hiroshima University, the researchers enrolled 353 women with early-stage, node-negative HER2-positive breast cancer across 47 institutions in Japan. Patients received chemotherapy alongside the HER2-targeting antibodies trastuzumab and pertuzumab. Treatment response was subsequently assessed using physical examination, breast imaging, and, where indicated by hormone receptor status or imaging findings, tumor bed biopsies. Among patients who completed systemic therapy, 195 achieved a protocol-defined complete clinical response and were selected for surgery omission. Instead, the treatment strategy comprised whole-breast radiotherapy with an additional dose directed at the original tumor site and continued HER2-targeted therapy. At a median follow-up..."
-      },
-      "score": 5,
-      "category": "health",
-      "reason": "Early trial suggestion limited to selected breast cancer patients",
-      "keptOn": "2026-12-13"
-    },
-    {
-      "item": {
-        "id": "c6db366bb297",
-        "title": "Irrigation gets smarter – and increasingly autonomous",
-        "url": "https://www.futurefarming.com/crop-solutions/irigation/irrigation-gets-smarter-and-increasingly-autonomous/",
-        "sourceId": "future-farming",
-        "sourceName": "Future Farming",
-        "rssCategories": [
-          "Irrigation",
-          "autonomous machinery",
-          "drip irrigation",
-          "irrigation",
-          "precision irrigation"
-        ],
-        "publishedAt": "2026-12-13T06:00:00.000Z",
-        "description": "From GPS-controlled hose reels and variable-rate irrigation to self-driving irrigation robots, watering crops is becoming more precise and less labour-intensive.",
-        "detail": "From GPS-controlled hose reels and variable-rate irrigation to self-driving irrigation robots, watering crops is becoming more precise and less labour-intensive. As dry periods and hot summers become more frequent, growers face increasing pressure to produce more with less water and energy. Future Farming explores the technologies making irrigation smarter – and increasingly autonomous. Irrigation is becoming an increasingly important part of crop production. But water, labour and energy are costly, and water availability is not unlimited. For arable growers, the challenge is to achieve the highest possible crop yield with the least amount of water. Not only the volume applied matters, but also when and where that water is delivered. Technology is helping growers improve all three. GPS-controlled irrigation guns, variable-rate hose reels, soil moisture sensors, drip irrigation and autonomous machines are gradually changing the way crops are watered. GPS improves irrigation accuracy For hose-reel irrigation, growers generally choose between a large irrigation gun and a sprinkler boom. The irrigation gun requires the lowest initial investment but generally consumes more energy and provides less uniform water distribution. GPS-controlled sector adjustment can improve accuracy by preventing unnecessary spraying beyond field boundaries. On irregularly shaped fields, water savings of 10–15% are reported in practice. Technology is also available to control hose-reel retraction speed using prescription maps. This allows growers to maintain a consistent application rate or vary the amount of water according to conditions within the field. Drip irrigation can deliver water more directly to the crop’s root zone. However, the economic benefits depend on crop type, soil conditions, water availability and the cost of installing the system. Deciding when to irrigate remains equally important. During prolonged dry periods, additional irrigation does not necessarily produce a...",
-        "imageUrl": "https://www.futurefarming.com/crop-solutions/irigation/irrigation-gets-smarter-and-increasingly-autonomous/https%3A%2F%2Fwww.futurefarming.com%2Fapp%2Fuploads%2F2026%2F12%2Ftkf187832h-resize-2000-300x200.jpeg"
-      },
-      "score": 5,
-      "category": "science",
-      "reason": "Useful irrigation tech, but no stated scale or result yet",
-      "keptOn": "2026-12-13"
-    },
-    {
-      "item": {
-        "id": "9684bc6f4861",
-        "title": "Doomslayer: Retirement Problem, Safer Water, Weight Loss Drug",
-        "url": "https://humanprogress.org/doomslayer-retirement-problem-safer-water-weight-loss-drug/",
-        "sourceId": "human-progress",
-        "sourceName": "Human Progress",
-        "rssCategories": [],
-        "publishedAt": "2026-12-13T05:00:00.000Z",
-        "description": "Sign up for our newsletter to receive these posts in your inbox. Economics & Development The share of Brazilians living in poverty fell from 38.9 percent in 2021 to 24.8 percent in 2025. Last year saw the fourth consecutive annual decline and the lowest rate since the series began in 2012. The measure uses the...",
-        "detail": "Sign up for our newsletter to receive these posts in your inbox. Economics & Development The share of Brazilians living in poverty fell from 38.9 percent in 2021 to 24.8 percent in 2025 . Last year saw the fourth consecutive annual decline and the lowest rate since the series began in 2012. The measure uses the World Bank’s upper-middle-income poverty line, which is set at $8.30 per person per day, in 2021 dollars adjusted for purchasing power. Extreme poverty is becoming concentrated in a single region. The World Bank projects that by 2030, fewer than 3 percent of people outside sub-Saharan Africa will live on less than $3 a day, adjusted for purchasing power. In sub-Saharan Africa, the World Bank expects the extreme poverty rate to fall from 43 percent in 2026 to around 40 percent in 2030, which would put the global rate near 9 percent that year. Energy & Environment The number of active household connections for bottled cooking gas in India more than doubled between 2014 and 2026, from 145 million to 334 million. In India and other developing countries, gas typically replaces solid fuels such as firewood, dried dung, and crop residue, reducing air pollution and saving lives . Eastern Pacific leatherback turtles, which make up one of the world’s most endangered sea turtle populations, may be adapting to warming seas by expanding their nesting grounds to cooler coastlines. During the 2025–26 nesting season, researchers recorded at least 30 nests on beaches in Ecuador, the most ever documented there in a single season. Those beaches lie more than 1,000 miles from the turtles’ usual nesting grounds in Mexico and Costa Rica. The International Union for Conservation of Nature , which maintains the Red List of Threatened Species, has moved the Arabian oryx and the sei whale to lower-risk categories following population recoveries . The oryx, a desert antelope hunted to extinction in the wild in the 1970s, moved from Vulnerable to Near Threatened after captive breeding...",
-        "imageUrl": "https://humanprogress.org/wp-content/uploads/2026/12/doomslayer-progress-roundup-2026-12-13-01.jpg"
-      },
-      "score": 5,
-      "category": "poverty",
-      "reason": "Roundup; Brazil poverty drop is strong but buried",
+      "reason": "Lab physics first; real but too technical for general readers",
       "keptOn": "2026-12-14"
     },
     {
       "item": {
-        "id": "d84de6f59e1a",
-        "title": "ALMA Data Suggests Black Holes May Not Supress Star Formation After All",
-        "url": "https://www.universetoday.com/articles/alma-data-suggests-black-holes-may-not-supress-star-formation-after-all",
-        "sourceId": "universe-today",
-        "sourceName": "Universe Today",
-        "rssCategories": [],
-        "publishedAt": "2026-12-12T22:33:34.000Z",
-        "description": "Reanalysis of 13 years of ALMA archive data shows that active black holes do not systematically drain the central ~6,500 light-years of their host galaxies, narrowing the search for how galaxies shut down star formation.",
-        "imageUrl": "https://www.universetoday.com/article_images/STScI-01FMN264HYQDPA4QV6T8T17G98_20250910_182442_20261212_221748.jpg"
-      },
-      "score": 5,
-      "category": "science",
-      "reason": "Specialized reanalysis of galaxy data; real but narrow and technical",
-      "keptOn": "2026-12-13"
-    },
-    {
-      "item": {
-        "id": "c0f0526fc9b4",
-        "title": "Short-Course Immunotherapy Shows Durable Response in Multiple Myeloma",
-        "url": "https://news.med.miami.edu/american-society-hematology-immunoplant-landgren/",
-        "sourceId": "university-of-miami-health",
-        "sourceName": "University of Miami Health",
+        "id": "d4355a95ae0d",
+        "title": "Approved treatment linked to motor function gains in SMA type 1",
+        "url": "https://smanewstoday.com/news/approved-treatment-linked-motor-function-gains-sma-type-1/",
+        "sourceId": "sma-news-today",
+        "sourceName": "SMA News Today",
         "rssCategories": [
-          "Research and Innovation",
-          "ASH 2026",
-          "Dr. C. Ola Landgren",
-          "Dr. Dickran Kazandjian",
-          "immunotherapy",
-          "multiple myeloma",
-          "myeloma",
-          "Sylvester Comprehensive Cancer Center"
-        ],
-        "publishedAt": "2026-12-12T22:00:00.000Z",
-        "description": "In the University of Miami-led IMMUNOPLANT study, all 10 patients reaching one year after short-course linvoseltamab remained MRD negative.",
-        "detail": "In a University of Miami-led study, patients who received a short course of an immune-boosting drug called linvoseltamab still had no detectable cancer cells a year later. Key Takeaways Sylvester Comprehensive Cancer Center researchers reported that all 10 patients who reached the one-year assessment in the IMMUNOPLANT phase 2 trial remained negative for minimal residual disease, or MRD. Among 37 patients who completed four cycles of linvoseltamab, 86.5% became MRD negative by next-generation sequencing. The rate rose to approximately 92% after up to six cycles. The early results include encouraging safety findings, but longer follow-up is needed to determine how long responses persist and how the strategy compares with autologous stem cell transplantation. In a phase 2 clinical trial, a short course of immunotherapy eliminated detectable traces of multiple myeloma in most patients. Early follow-up suggests those deep responses can last after treatment ends. Researchers at Sylvester Comprehensive Cancer Center, part of the University of Miami Miller School of Medicine, reported that all 10 patients who reached the one-year follow-up milestone in the IMMUNOPLANT study remained negative for minimal residual disease, or MRD. The findings were presented at the American Society of Hematology Annual Meeting and Exposition. The results offer early evidence that patients with residual multiple myeloma after initial combination therapy may achieve deep, durable responses with a short course of linvoseltamab. The option that could stand alongside autologous stem cell transplantation, which these patients might otherwise undergo. “This is a practice-changing study,” said senior author C. Ola Landgren, M.D., Ph.D., director of the Sylvester Myeloma Institute and professor and chief of the Myeloma Division at the Miller School. “What is particularly important is that we are not only seeing patients become MRD negative. We are beginning to see durability after a short, fixed...",
-        "imageUrl": "https://i0.wp.com/news.med.miami.edu/wp-content/uploads/2026/12/img-dickran-Kazandjian-office-monitor.jpg?fit=1024%2C682&ssl=1"
-      },
-      "score": 5,
-      "category": "health",
-      "reason": "Promising myeloma therapy, but only ten patients reported",
-      "keptOn": "2026-12-13"
-    },
-    {
-      "item": {
-        "id": "a4fc19783649",
-        "title": "More lean muscle mass may reduce the risk of diabetes and stroke",
-        "url": "https://www.thebrighterside.news/post/more-lean-muscle-mass-may-reduce-the-risk-of-diabetes-and-stroke/",
-        "sourceId": "the-brighter-side-of-news",
-        "sourceName": "The Brighter Side of News",
-        "rssCategories": [
-          "Discoveries",
-          "Global Good",
-          "Good News",
-          "Health",
-          "BMI",
-          "body composition",
-          "Cardiovascular Disease",
-          "fat-free mass",
-          "GLP-1 drugs",
-          "Health News",
-          "Heart Attack",
-          "insulin sensitivity",
-          "Medical Good News",
-          "Mendelian randomization",
-          "muscle mass",
-          "polygenic score",
-          "Research",
-          "Science",
-          "stroke risk",
-          "Type 2 Diabetes",
-          "University of Copenhagen",
-          "Weight Loss"
-        ],
-        "publishedAt": "2026-12-12T17:07:00.000Z",
-        "description": "A 1.8-million-person genetic analysis suggests lean tissue protects against diabetes and stroke, but the findings do not replace clinical trials.",
-        "detail": "BMI can hide important differences because it combines fat, muscle, bone, organs, and water into one number. Genetic analyses of about 1.8 million people linked higher fat-free mass with lower risks of type 2 diabetes and stroke, plus better post-meal glucose control. The study supports preserving lean tissue during weight loss, but it does not prove that adding muscle through exercise will produce the same effects. Body mass index is easy to calculate, but it can flatten a complicated health question into one number. Two people with the same BMI may carry very different amounts of fat and muscle, and those differences can matter for diabetes and cardiovascular disease. That limitation is becoming more important as weight-loss medicines reduce body fat, sometimes with a parallel loss of lean tissue. Doctors still need evidence about whether that change affects long-term health. A new genetic study from the University of Copenhagen offers evidence that fat-free mass may protect against several cardiometabolic problems. The researchers analyzed genetic and health data from roughly 1.8 million people. Their results, published in the European Heart Journal , link predicted fat-free mass with lower risks of type 2 diabetes and stroke after accounting for body fat, fat distribution, and height. The question is timely because weight-loss drugs can change fat and lean tissue together. Structured graphical abstract of the study. (CREDIT: Tuomas Kilpeläinen et al, European Heart Journal 2026) The finding adds to research on muscle and blood sugar and the question of whether preserving muscle during weight loss matters. Why BMI misses part of the picture BMI divides weight in kilograms by height in metres squared. It can help describe population-level patterns, but it cannot tell whether weight comes from skeletal muscle, fat, bone, organs, or body water. An athlete and a sedentary person can therefore share a BMI while having different metabolic profiles. Fat-free mass is...",
-        "imageUrl": "https://www.thebrighterside.news/uploads/2026/12/lean-body-mass.png?auto=webp"
-      },
-      "score": 5,
-      "category": "wellbeing",
-      "reason": "Large genetic study, but a passing association, not a treatment",
-      "keptOn": "2026-12-13"
-    },
-    {
-      "item": {
-        "id": "e6c88376c5df",
-        "title": "Nuremberg: Trams return to the Stadtpark terminus",
-        "url": "https://www.urban-transport-magazine.com/en/nuremberg-trams-return-to-the-stadtpark-terminus/",
-        "sourceId": "urban-transport-magazine",
-        "sourceName": "Urban Transport Magazine",
-        "rssCategories": [
-          "Cover story",
-          "Historical",
           "News",
-          "Avenio",
-          "Bavaria",
-          "Germany",
-          "Light Rail",
-          "Nuremberg",
-          "Streetcar",
-          "Tram",
-          "Tramway",
-          "VAG Nürnberg"
+          "Motor function",
+          "Spinraza"
         ],
-        "publishedAt": "2026-12-12T16:45:21.000Z",
-        "description": "Nuremberg’s tram network continues to grow! The official opening ceremony took place today, 12 December 2026, and from tomorrow the resumption of scheduled services on the tram line to Stadtpark will restore a connection that existed in the past. After … Der Beitrag Nuremberg: Trams return to the Stadtpark terminus erschien zuerst auf Urban Transport Magazine."
-      },
-      "score": 5,
-      "category": "community",
-      "reason": "Local tram line reopens; real but ordinary, one city",
-      "keptOn": "2026-12-13"
-    },
-    {
-      "item": {
-        "id": "b6a95657a800",
-        "title": "Experimental drug epeleuton cuts annualized pain crises in sickle cell patients",
-        "url": "https://www.news-medical.net/news/20261212/Experimental-drug-epeleuton-cuts-annualized-pain-crises-in-sickle-cell-patients.aspx",
-        "sourceId": "news-medical",
-        "sourceName": "News-Medical",
-        "rssCategories": [],
-        "publishedAt": "2026-12-12T16:26:00.000Z",
-        "description": "People living with sickle cell disease who took the experimental drug epeleuton experienced a significant reduction in their estimated annualized rate of vaso-occlusive crises (VOCs) leading to a healthcare visit, according to the results of a phase II trial presented at the 68th American Society of Hematology (ASH) Annual Meeting and Exposition.",
-        "imageUrl": "https://www.news-medical.net/image-handler/picture/2017/1/Red_blood_cells_of_sickle_cell_anaemia_disease_and_normal_cells-extender_01_0d9c43794bdf4739a4b36572e609f2c7-620x480.jpg"
+        "publishedAt": "2026-12-14T15:00:03.000Z",
+        "description": "Treatment with Spinraza (nusinersen) is associated with significant improvements in motor function in children with spinal muscular atrophy (SMA) type 1, according to an analysis of seven published studies involving more than 300 patients. Motor function gains were greater in children who had less severe motor impairments when they first started treatment. However, evidence of Spinraza’s...",
+        "detail": "Treatment with Spinraza (nusinersen) is associated with significant improvements in motor function in children with spinal muscular atrophy (SMA) type 1, according to an analysis of seven published studies involving more than 300 patients. Motor function gains were greater in children who had less severe motor impairments when they first started treatment. However, evidence of Spinraza’s benefits in helping children achieve motor milestones, such as sitting or standing, was less conclusive. “This pattern supports the relevance of preserved motor reserve at treatment initiation in shaping the extent of subsequent motor improvement,” researchers wrote, noting that further studies are needed to better understand how the timing of treatment influences its benefits. The study, “ Efficacy of nusinersen for spinal muscular atrophy type 1: A systematic review and meta-analysis ,” was published in Medicine . Recommended Reading Dec. 2, 2026 News by Margarida Maia, PhD 4 or more copies of SMA backup gene don’t always mean milder symptoms Spinraza works to boost SMN protein production from SMN2 gene In most cases, SMA is caused by mutations in the SMN1 gene that lead to a deficiency of SMN, a protein essential for the survival of the specialized nerve cells that control muscle movement. The progressive loss of these cells leads to muscle weakness and wasting that affect motor function. In SMA type 1, symptoms typically emerge in the first six months of life. A second gene, called SMN2 , produces small amounts of functional SMN protein, partly compensating for mutations in SMN1 . People with more copies of this “backup” gene generally have less severe disease. Spinraza, marketed by Biogen and given by injection into the spinal canal every few months following an initial series of loading doses, works to boost SMN protein production from the SMN2 gene. It became the first approved treatment for SMA in the U.S. in 2016, with approval in Europe following in 2017. While clinical...",
+        "imageUrl": "https://smanewstoday.com/wp-content/uploads/2026/12/iStock-2219170664.jpg"
       },
       "score": 5,
       "category": "health",
-      "reason": "Early experimental sickle cell trial, no striking numbers stated",
+      "reason": "Spinraza motor gains across seven studies; modest, evidence uncertain",
       "keptOn": "2026-12-14"
     },
     {
       "item": {
-        "id": "80af36a1a134",
-        "title": "Record-breaking quasar challenges ideas about ancient black hole growth",
-        "url": "https://www.thebrighterside.news/post/record-breaking-quasar-challenges-ideas-about-ancient-black-hole-growth/",
-        "sourceId": "the-brighter-side-of-news",
-        "sourceName": "The Brighter Side of News",
+        "id": "0c5a9fe15e06",
+        "title": "Better water and sanitation have saved 3.8m lives, SO₂ emissions fall by 94%, the radio stations run by children",
+        "url": "https://squirrel-news.net/news/better-water-and-sanitation-have-saved-3-8m-lives-so%e2%82%82-emissions-fall-by-94-the-radio-stations-run-by-children/",
+        "sourceId": "squirrel-news",
+        "sourceName": "Squirrel News",
         "rssCategories": [
-          "Discoveries",
-          "Global Good",
-          "Good News",
-          "Space",
-          "accretion",
-          "black hole seeds",
-          "cosmic dawn",
-          "direct collapse",
-          "Dún Aonghasa",
-          "early universe",
-          "Eddington limit",
-          "Euclid",
-          "Global Good News",
-          "J1504+6252",
-          "James Webb Space Telescope",
-          "Julien Wolf",
-          "Max Planck Institute for Astronomy",
-          "New Discoveries",
-          "primordial black holes",
-          "Quasars",
-          "Research",
-          "Science",
-          "Space News",
-          "supermassive black holes"
+          "News",
+          "animals",
+          "Environment",
+          "Green Energy",
+          "Health",
+          "LGBT",
+          "sustainability"
         ],
-        "publishedAt": "2026-12-12T15:07:00.000Z",
-        "description": "Dún Aonghasa hosts a huge black hole just 630 million years after the Big Bang, constraining its possible seeds and growth history.",
-        "detail": "A black hole already hundreds of millions of times the Sun’s mass appears to be feeding at a comparatively restrained pace. The puzzle is its age: astronomers see it only 630 million years after the Big Bang. Its present activity leaves an important part of its growth history unexplained. The object powers Dún Aonghasa, the most distant confirmed quasar, formally called J1504+6252. Julien Wolf led its discovery while at the Max Planck Institute for Astronomy , before moving to the European Southern Observatory . The study, published in Astronomy & Astrophysics , uses the discovery to test ideas about early black hole seeds. The observations establish the quasar’s distance and help estimate its black hole’s mass. They do not show its birth or reconstruct every feeding episode. Instead, researchers calculate which starting conditions could plausibly produce the object within the available time. This artist’s impression shows a quasar: a brief period of life for a big, bright galaxy during which large quantities of material spiral into its central supermassive black hole, releasing energetic light as it does so. Quasars are the most luminous objects in the cosmos, shining hundreds to thousands of times more brightly than entire galaxies. AI generated. (CREDIT: ESA) A cosmic clock moves closer to the Big Bang Quasars are luminous galactic nuclei powered by accretion, the flow of material toward a supermassive black hole. The surrounding gas heats and radiates intensely before falling inward. That brightness makes quasars useful probes of the early universe , even when their host galaxies are difficult to study. Dún Aonghasa has a measured redshift of 8.129, with an uncertainty of 0.005. Redshift describes how cosmic expansion stretches emitted light to longer wavelengths. Translating that measurement into cosmic time places the observed object about 39 million years earlier than the previous quasar record. The difference is roughly 6% of the universe’s age at that...",
-        "imageUrl": "https://www.thebrighterside.news/uploads/2026/11/bh-1-scaled.jpg?auto=webp"
+        "publishedAt": "2026-12-14T14:25:01.000Z",
+        "description": "In today's edition: new data show that over 3.8 million deaths since 2000 have been avoided thanks to improvements in sanitation and water access, sulfur dioxide emissions have fallen dramatically in both the EU and the US, and radio stations run by children in hospital are giving them a sense of control in an environment where so much is out of their hands. Source"
       },
       "score": 5,
-      "category": "science",
-      "reason": "Record black hole finding, but too technical for a general",
-      "keptOn": "2026-12-13"
+      "category": "health",
+      "reason": "Newsletter roundup; strong lives-saved stat but not a single story",
+      "keptOn": "2026-12-14"
     },
     {
       "item": {
-        "id": "cec9afd32a02",
-        "title": "Scientists discover a hidden world inside Pacific seafloor rocks",
-        "url": "https://www.thebrighterside.news/post/scientists-discover-a-hidden-world-inside-pacific-seafloor-rocks/",
-        "sourceId": "the-brighter-side-of-news",
-        "sourceName": "The Brighter Side of News",
+        "id": "7220902a6635",
+        "title": "China designs lithium battery electrolyte for operation at minus 58°F in extreme cold",
+        "url": "https://interestingengineering.com/energy/lithium-battery-electrolyte-cold-weather-58f",
+        "sourceId": "interesting-engineering",
+        "sourceName": "Interesting Engineering",
         "rssCategories": [
-          "Discoveries",
-          "Global Good",
-          "Good News",
-          "Global Good News",
-          "hidden organisms",
-          "microscopic",
-          "Mineral",
-          "New Discoveries",
-          "ocean",
-          "ocean exploration",
-          "Research",
-          "Science",
-          "seafloor",
-          "seafloor life"
+          "Energy"
         ],
-        "publishedAt": "2026-12-12T12:51:00.000Z",
-        "description": "Life inside polymetallic nodules differs from nearby seabed communities, revealing habitat that mining would remove.",
-        "detail": "Cracks inside Pacific polymetallic nodules shelter microscopic communities distinct from those in nearby seafloor mud. Researchers recovered 4,139 organisms from 244 nodules and combined microscopy with DNA comparisons to characterize the habitat. Mining would remove this slow-forming habitat on timescales far beyond human recovery efforts, but species-level extinction risks remain unresolved. One mineral nodule from the Pacific seafloor held 245 organisms inside its cracks. Across 244 nodules, scientists recovered 4,139 individuals, revealing a hidden dimension of deep-sea biodiversity. These metal-rich lumps provide living space within their interiors, extending their ecological importance beyond their exposed surfaces. The findings appeared in Scientific Reports . An international team including Coral Diaz-Recio Lorenzo and Sabine Gollner at the Royal Netherlands Institute for Sea Research examined nodules from the Clarion-Clipperton Zone. Stretching between Hawaii and Mexico, this Pacific region contains mineral resources alongside poorly documented marine life . Their central finding concerns habitat: nodule interiors supported communities that differed from those in nearby mud. Extracting the rocks would therefore remove living spaces that surrounding sediment cannot simply replace. Whether that loss would eliminate entire species depends on distributions and habitat requirements that scientists still need to establish. Sampling locations in the Clarion Clipperton Zone highlighting the BGR and GSR polymetallic nodule exploration contract areas, and the box core sampling locations within each area during the SO268 expedition in 2019. (CREDIT: Scientific Reports) Mineral lumps with room inside Polymetallic nodules consist mainly of iron and manganese oxides, with nickel, copper and cobalt attracting mining interest. At depths around 4,000 to 6,000 meters, they supply rare hard surfaces across muddy abyssal plains. Understanding these small structures adds...",
-        "imageUrl": "https://www.thebrighterside.news/uploads/2026/11/hi-1.webp?auto=webp"
-      },
-      "score": 5,
-      "category": "planet",
-      "reason": "Interesting seabed habitat finding; ordinary, with no counted result",
-      "keptOn": "2026-12-13"
-    },
-    {
-      "item": {
-        "id": "5636c3feff11",
-        "title": "Analyzing the Afterglow from the Longest Known Gamma-Ray Burst",
-        "url": "https://aasnova.org/2026/12/11/analyzing-the-afterglow-from-the-longest-known-gamma-ray-burst/",
-        "sourceId": "aas-nova",
-        "sourceName": "AAS Nova",
-        "rssCategories": [
-          "Features",
-          "Highlights",
-          "gamma-ray bursts",
-          "JWST",
-          "supernovae",
-          "tidal disruption"
-        ],
-        "publishedAt": "2026-12-11T19:00:31.000Z",
-        "description": "The origin of the longest gamma-ray burst to date has baffled astronomers. In a new study, researchers attempt to better understand its origins by hunting for its faint afterglow in JWST imagery.",
-        "detail": "Since its discovery in 2025, GRB 250702B has baffled astronomers with its extremely long duration, enormous energy output, and massive host galaxy. New research looks to uncover its secrets by studying the faint glow it may have left behind. A Notorious GRB GRB afterglow brightness over time measured in different wavelengths by various telescopes. The power-law decay across all bands is indicative of jet-driven synchrotron radiation, but new measurements in the infrared (triangles) sit above the expected late-time brightness levels. [Sears et al. 2026] Gamma-ray bursts (GRBs) are transient surges of gamma-ray emission driven by a variety of astrophysical processes. For short GRBs lasting less than 2 seconds, a common progenitor scenario involves the merging of two neutron stars, while GRBs lasting several seconds or minutes are more commonly associated with stellar core collapse. More recently, an even longer-lasting GRB category has emerged: the “ultra-long” GRB, which can persist for tens of minutes or several hours. In July 2025, the Fermi Gamma-ray Space Telescope detected GRB 250702B, the most exceptional of these events to date with a burst duration of over six hours. X-ray observations from the Einstein Probe suggest the emission may have started the previous day, putting the total event duration at upward of 30 hours. The exact physical origin of these long events is still up for debate. One explanation is a jetted tidal disruption event (TDE), in which a star gets shredded by a nearby black hole, forming a bright accretion disk and driving a relativistic jet that shocks nearby gas. Another explanation involves a “collapsar,” in which the core of a massive and rapidly rotating star forms a black hole with an accretion disk and jet, ultimately blowing the star apart in a supernova. Basking in the Afterglow Predictions about the light curves of different progenitors diverge as time goes on, so measuring this event’s late-time emission is essential to making...",
-        "imageUrl": "https://aasnova.org/wp-content/uploads/2026/12/apjaeb87ff1_hr.jpg"
+        "publishedAt": "2026-12-14T14:04:09.000Z",
+        "description": "Researchers in China have designed a lithium battery electrolyte that, the authors report, enables stable...",
+        "detail": "Researchers in China have designed a lithium battery electrolyte that, the authors report, enables stable battery operation down to minus 58 degrees Fahrenheit (minus 50 degrees Celsius), according to a paper published in Nature Nanotechnology and reported by TechXplore . An electrolyte is the material that carries charged particles, called ions, between a battery’s two electrodes, the anode and the cathode. The processes that let lithium batteries store and release energy can slow significantly in extreme cold, according to Tech Xplore ‘s report. A key step is desolvation, in which a lithium ion sheds the solvent molecules clustered around it before it enters an electrode. Researchers who work at the Chinese Academy of Sciences and partner institutions, including Jia-Yan Liang and Xiaowei Liu, built the electrolyte from a carbonate-based mixture. It contains triethyl phosphate and a lithium salt, lithium difluoro(oxalate)borate. The paper, published in Nature Nanotechnology , describes the work. New lithium battery electrolyte The team first tested solvents and molecules to find structures that help lithium ions move and shed their solvent shell. Two stood out, according to Tech Xplore ‘s account of the paper . In the first, adding 15% by volume of a strongly coordinating solvent forms dual-cation clusters, mainly at the electrode surface. The authors say this lowers the ions’ effective charge density and the energy needed to shed solvent. In the second, a core of two lithium ions and one triethyl phosphate molecule is wrapped in a loose shell of salt anions and carbonate solvents. The authors say the anions let go quickly, so lithium ions conduct well without losing their solvent grip. The group tested the lithium battery electrolyte in cells of different sizes and designs, from coin cells to 48-volt, 30-amp-hour modules, with different electrode materials. In 4-Ah cylindrical cells, the new formulation retained the most capacity at minus 40°F. The paper’s...",
+        "imageUrl": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/IMAGE_4a34e0.jpg"
       },
       "score": 5,
       "category": "science",
-      "reason": "Astronomy study hunting an afterglow, no firm finding",
-      "keptOn": "2026-12-13"
+      "reason": "Lab battery electrolyte for extreme cold; early, no stated scale",
+      "keptOn": "2026-12-14"
+    },
+    {
+      "item": {
+        "id": "f1f6bf274313",
+        "title": "Curious cub spells hope for Earth’s most elusive big cat",
+        "url": "https://www.popsci.com/environment/curious-cub-spells-hope-for-earths-most-elusive-big-cat/",
+        "sourceId": "popular-science",
+        "sourceName": "Popular Science",
+        "rssCategories": [
+          "Environment",
+          "Animals",
+          "Biology",
+          "Conservation",
+          "Science",
+          "Wildlife"
+        ],
+        "publishedAt": "2026-12-14T14:00:00.000Z",
+        "description": "The snow leopard’s conservation status was reassessed for the first time in nine years.",
+        "detail": "What’s white, spotted in black, and heart-meltingly adorable? A Dalmatian puppy would be a fair guess, and the animal in question is indeed also threatened by human villains. Here’s one more hint: their species’ conservation status has just been reassessed for the IUCN Red List. We’re talking about snow leopards ( Panthera uncia ), one of the most elusive big cats on Earth. These large felines have spotted white-gray coats that help them blend into the rocky mountain environments of Central Asia , and large padded feet that allow them to walk lightly on snow. However, there is one snow leopard far from its natural home who has been making frequent appearances on social media. Meet Sarka, a cub who was born at the Wildlife Conservation Society’s Bronx Zoo in New York City in May to parents Dari and Moutig. She made her first public appearance in September. Sarka playing with her mother, Dari. Image: Terria Clay ©WCS. “From a personality standpoint, sometimes when snow leopards are born in large litters—two or three cubs—they spend a lot of time playing together. Because she was a single cub born to her mother this time, she spends a lot of time with her mother,” Keith Lovett, Bronx Zoo director of animal programs and vice president of the Wildlife Conservation Society, told Reuters after Sarka’s debut. “She’s very curious. She jumps around her habitat, but she’s checking in with her mother a little bit more than you would see if there were multiple cubs in this particular litter.” In 1903, The Bronx Zoo became the first zoo in the United States to exhibit snow leopards, and has hosted over 80 snow leopard births thus far. The institution now cares for eight snow leopards. This year, the species’s conservation status was reassessed for the IUCN Red List for the first time since 2017. Snow leopards are classified as Vulnerable , with an estimate of 6,118 adults in the wild. The current population estimate is higher than the one from 2017, but that’s because of better...",
+        "imageUrl": "https://www.popsci.com/wp-content/uploads/2026/12/sarka-snow-leopard-lead.png?quality=85"
+      },
+      "score": 5,
+      "category": "animals",
+      "reason": "One cub; status reassessment is modest news",
+      "keptOn": "2026-12-14"
     }
   ]
 }
