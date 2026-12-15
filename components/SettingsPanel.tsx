@@ -1,6 +1,6 @@
 "use client";
 
-import { Check, ChevronRight } from "lucide-react";
+import { Check, ChevronRight, Moon, Sun } from "lucide-react";
 import Link from "next/link";
 import { useId } from "react";
 import { CATEGORIES } from "@/lib/categories";
@@ -8,6 +8,7 @@ import { openHabit } from "@/lib/habit";
 import {
   GOALS,
   TEXT_SIZES,
+  THEMES,
   setCategoryShown,
   setGameShown,
   setGoal,
@@ -16,6 +17,7 @@ import {
   usePrefs,
   type Goal,
 } from "@/lib/prefs";
+import { chooseTheme } from "@/lib/theme";
 import { CATEGORY_IDS, type CategoryId } from "@/lib/types";
 import { CATEGORY_ICONS, categoryVars } from "./CategoryChip";
 import { ProfileSettings } from "./Profile";
@@ -112,10 +114,36 @@ export function SettingsPanel({
   const goalId = useId();
   const textId = useId();
   const gameId = useId();
+  const lookId = useId();
 
   return (
     <>
       <ProfileSettings />
+
+      <section className="settings-section" aria-labelledby={lookId}>
+        <div className="settings-head">
+          <Heading id={lookId}>Appearance</Heading>
+        </div>
+        <div className="goal-picker" role="radiogroup" aria-labelledby={lookId}>
+          {THEMES.map((t) => (
+            <button
+              key={t.value}
+              type="button"
+              role="radio"
+              aria-checked={prefs.theme === t.value}
+              className="goal-option look-option"
+              data-on={prefs.theme === t.value ? "" : undefined}
+              onClick={(e) => chooseTheme(t.value, e.currentTarget)}
+            >
+              <i className="look-icon" data-look={t.value} aria-hidden="true">
+                {t.value !== "dark" && <Sun />}
+                {t.value !== "light" && <Moon />}
+              </i>
+              <span>{t.label}</span>
+            </button>
+          ))}
+        </div>
+      </section>
 
       <section className="settings-section" aria-labelledby={typesId}>
         <div className="settings-head">

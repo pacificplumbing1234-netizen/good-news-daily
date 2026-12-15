@@ -23,6 +23,15 @@ export const TEXT_SIZES = [
 
 export type TextSize = (typeof TEXT_SIZES)[number]["value"];
 
+/** Light, dark, or whatever the phone is set to. Dark is the app's own look. */
+export const THEMES = [
+  { value: "light", label: "Light" },
+  { value: "dark", label: "Dark" },
+  { value: "auto", label: "Match phone" },
+] as const;
+
+export type ThemeChoice = (typeof THEMES)[number]["value"];
+
 export interface Prefs {
   /** categories turned off. Stored as "off" so new categories start on. */
   hidden: CategoryId[];
@@ -34,9 +43,22 @@ export interface Prefs {
   text: TextSize;
   /** show "Today's number", the daily game, in the feed */
   game: boolean;
+  /** light or dark (lib/theme.ts shows it) */
+  theme: ThemeChoice;
 }
 
-export const DEFAULT_PREFS: Prefs = { hidden: [], goal: 5, setup: false, text: 0, game: true };
+export const DEFAULT_PREFS: Prefs = { hidden: [], goal: 5, setup: false, text: 0, game: true, theme: "dark" };
+
+/**
+ * The same list object for as long as its contents are the same. The feed starts
+ * over when this list changes, so a change of anything else (light or dark, text
+ * size, the goal) must hand it the list it already has.
+ */
+let lastHidden: CategoryId[] = DEFAULT_PREFS.hidden;
+function steady(hidden: CategoryId[]): CategoryId[] {
+  if (hidden.join() !== lastHidden.join()) lastHidden = hidden;
+  return lastHidden;
+}
 
 function parse(raw: string | null): Prefs {
   if (!raw) return DEFAULT_PREFS;
@@ -49,11 +71,12 @@ function parse(raw: string | null): Prefs {
     // At least one kind of story always stays on.
     const text = TEXT_SIZES.some((t) => t.value === p.text) ? (p.text as TextSize) : DEFAULT_PREFS.text;
     return {
-      hidden: hidden.length >= CATEGORY_IDS.length ? [] : hidden,
+      hidden: steady(hidden.length >= CATEGORY_IDS.length ? [] : hidden),
       goal,
       setup: p.setup === true,
       text,
       game: p.game !== false,
+      theme: THEMES.some((t) => t.value === p.theme) ? (p.theme as ThemeChoice) : DEFAULT_PREFS.theme,
     };
   } catch {
     return DEFAULT_PREFS;
@@ -65,6 +88,9 @@ const store = createLocalStore<Prefs>(PREFS_KEY, parse);
 export function getPrefs(): Prefs {
   return store.get();
 }
+
+/** Called on every change of a preference, in this tab or another. */
+export const subscribePrefs = store.subscribe;
 
 /** Current preferences. The server (and the first render) sees the defaults. */
 export function usePrefs(): Prefs {
@@ -94,6 +120,11 @@ export function setTextSize(text: TextSize): void {
   store.set({ ...store.get(), text });
   if (text > 0) document.documentElement.setAttribute("data-text", String(text));
   else document.documentElement.removeAttribute("data-text");
+}
+
+/** Only saves the choice. Use chooseTheme (lib/theme.ts), which also shows it. */
+export function saveTheme(theme: ThemeChoice): void {
+  store.set({ ...store.get(), theme });
 }
 
 export function setGameShown(game: boolean): void {

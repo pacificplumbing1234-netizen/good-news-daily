@@ -29,7 +29,7 @@ export function FlameIcon({ lit, className }: { lit: boolean; className?: string
         </linearGradient>
       </defs>
       <path fill={lit ? `url(#${id}-o)` : "currentColor"} d={FLAME} />
-      <path fill={lit ? `url(#${id}-i)` : "var(--flame-core, rgb(20 17 14 / 0.55))"} d={FLAME_CORE} />
+      <path fill={lit ? `url(#${id}-i)` : "var(--flame-core, rgb(var(--rgb-ink) / 0.55))"} d={FLAME_CORE} />
     </svg>
   );
 }

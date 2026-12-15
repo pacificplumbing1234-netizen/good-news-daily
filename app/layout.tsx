@@ -1,8 +1,8 @@
 import type { Metadata, Viewport } from "next";
 import { Newsreader } from "next/font/google";
-import Script from "next/script";
 import { Toaster } from "sonner";
 import { Offline } from "@/components/Offline";
+import { ThemeWatcher } from "@/components/Theme";
 import { VisitCounts } from "@/components/VisitCounts";
 import { PREFS_HEAD_SCRIPT } from "@/lib/prefs-script";
 import { APP_NAME, APP_TAGLINE } from "@/lib/share";
@@ -40,19 +40,21 @@ export const viewport: Viewport = {
   initialScale: 1,
   viewportFit: "cover", // paint under the notch; content pads itself with env(safe-area-inset-*)
   interactiveWidget: "resizes-content",
-  themeColor: "#14110e",
-  colorScheme: "dark",
+  // No themeColor here: the head script writes it, to match the reader's light or dark.
+  colorScheme: "dark light",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     // suppressHydrationWarning: the head script below may mark <html> before React loads.
     <html lang="en" className={newsreader.variable} suppressHydrationWarning>
+      <head>
+        {/* Runs as the page is read, before anything paints. */}
+        <script id="gnd-prefs" dangerouslySetInnerHTML={{ __html: PREFS_HEAD_SCRIPT }} />
+      </head>
       <body>
-        <Script id="gnd-prefs" strategy="beforeInteractive">
-          {PREFS_HEAD_SCRIPT}
-        </Script>
         {children}
+        <ThemeWatcher />
         {/* Cookie-free visit counts (Vercel Web Analytics). No cookies, no ids; home-page
             visits carry one word: new, returning or daily. See components/VisitCounts.tsx. */}
         <VisitCounts />

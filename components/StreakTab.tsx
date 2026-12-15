@@ -57,7 +57,7 @@ function badges(streak: Streak, saved: number, wins: number): Badge[] {
   // palette names, not copies of their values (app/globals.css)
   const flame = "var(--color-flame)";
   const book = CATEGORIES.science.accent;
-  const heart = "var(--color-heart)";
+  const heart = "var(--color-heart-fill)";
   const game = CATEGORIES.poverty.accent;
   return [
     { key: "s3", icon: FlameLine, color: flame, title: "3 day streak", have: streak.best, need: 3 },

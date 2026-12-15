@@ -28,6 +28,7 @@ import { CATEGORY_ICONS, CategoryChip, categoryVars } from "./CategoryChip";
 import { LocationPin } from "./LocationPin";
 import { MasterVote } from "./MasterVote";
 import { StockCredit } from "./StockCredit";
+import { ThemeButton } from "./Theme";
 import { ProgressCount } from "./ProgressCount";
 import { SaveButton } from "./SaveButton";
 import { ShareStory } from "./ShareStory";
@@ -521,9 +522,12 @@ export const StoryCard = memo(function StoryCard({
             <Sunrise aria-hidden="true" />
             {APP_NAME}
           </span>
-          <Link href="/about" className="masthead-link">
-            About
-          </Link>
+          <span className="masthead-side">
+            <ThemeButton />
+            <Link href="/about" className="masthead-link">
+              About
+            </Link>
+          </span>
         </header>
       )}
 

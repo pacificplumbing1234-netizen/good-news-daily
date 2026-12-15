@@ -82,6 +82,126 @@
   --color-sun-line: color-mix(in oklab, var(--color-sun) 28%, transparent);
   --color-ice-wash: color-mix(in oklab, var(--color-ice) 14%, transparent);
   --color-underline: rgb(246 239 228 / 0.35);
+
+  /* The tokens that let one stylesheet be dark or light (see "light mode" below).
+     on         words and marks on a bright fill (gold, a category, the flame): dark in
+                both modes. Never use ink for that: ink is the page, and turns to cream.
+     on-light   the cream that goes on `on`
+     *-text     a role color used as words or an icon straight on the page. The bright
+                ones cannot be read on cream, so light mode gives them a deeper tone.
+     rgb-*      page, foreground and shadow as bare numbers, for a see-through one:
+                rgb(var(--rgb-ink) / 0.7) */
+  --color-on: #14110e;
+  --color-on-light: #f6efe4;
+  --color-heart-fill: #ff6b8b; /* the saved-stories milestones, with `on` drawn over it */
+  --color-sun-text: var(--color-sun);
+  --color-sun-edge: var(--color-sun); /* a focused field */
+  --color-sun-ring: color-mix(in oklab, var(--color-sun) 55%, transparent); /* a chosen option */
+  --color-flame-text: var(--color-flame);
+  --color-ice-text: var(--color-ice);
+  --flame-num-hi: var(--color-flame-hi);
+  --flame-num-deep: var(--color-flame-deep);
+  --color-knob: var(--color-paper);
+  --color-primary-hover: #fff;
+  --color-desk: #0c0a08;
+  --well: rgb(10 8 6 / 0.34); /* a block sunk into the number game's color */
+  --well-quiet: rgb(10 8 6 / 0.2);
+  --rgb-ink: 20 17 14;
+  --rgb-cream: 246 239 228;
+  --rgb-shadow: 0 0 0;
+  --shadow-k: 1;
+}
+
+/* A story type's color as words or an icon: bright on dark, its deep tone on light.
+   Every element that carries a category sets --accent and --deep (categoryVars). */
+[style*="--accent"] {
+  --accent-text: var(--accent);
+}
+
+/* ------------------------------------------------------------- light mode */
+
+/* The same paper and ink, changed over: warm cream page, dark brown words. The mark
+   on <html> is set before the first paint (lib/prefs-script.ts) and by the sun and
+   moon button (lib/theme.ts). Contrast was measured: words are 4.5:1 or better on
+   the page, on cards and on quiet fills. */
+:root[data-theme="light"] {
+  --color-ink: #f8f2e7; /* the page */
+  --color-ink-2: #fffdf8; /* a card, a sheet */
+  --color-ink-3: #ece3d4;
+  --color-paper: #211a13; /* words */
+  --color-paper-dim: #54493c;
+  --color-paper-faint: #6d6151;
+  --color-line: rgb(33 26 19 / 0.13);
+  --color-line-strong: rgb(33 26 19 / 0.24);
+  --color-fill: rgb(33 26 19 / 0.05);
+  --color-fill-strong: rgb(33 26 19 / 0.08);
+  --color-fill-hi: rgb(33 26 19 / 0.15);
+  --color-over: rgb(33 26 19 / 0.9);
+  --color-over-dim: rgb(33 26 19 / 0.72);
+  --color-underline: rgb(33 26 19 / 0.4);
+
+  --color-ice: #5fb9f0;
+  --color-heart: #cf2a56;
+  --color-good: #1d7336;
+  --color-warn: #b23a1e;
+  --color-sun-text: #875600;
+  --color-sun-edge: #c07a00;
+  --color-sun-ring: #c07a00;
+  --color-flame-text: #ab4508;
+  --color-ice-text: #0b5c86;
+  --flame-num-hi: #e8801a;
+  --flame-num-deep: #cf4a0c;
+  --color-sun-wash: color-mix(in oklab, var(--color-sun) 28%, transparent);
+  --color-sun-line: color-mix(in oklab, #c07a00 42%, transparent);
+  --color-ice-wash: color-mix(in oklab, var(--color-ice) 22%, transparent);
+
+  --color-knob: #fff;
+  --color-primary-hover: #3b3026;
+  --color-desk: #ebe2d2;
+  --well: rgb(255 253 248 / 0.78);
+  --well-quiet: rgb(255 253 248 / 0.4);
+  --rgb-ink: 248 242 231;
+  --rgb-cream: 33 26 19;
+  --rgb-shadow: 74 52 20;
+  --shadow-k: 0.4;
+  color-scheme: light;
+}
+
+:root[data-theme="light"] [style*="--accent"] {
+  --accent-text: var(--deep);
+}
+
+/* Some things keep their own night in both modes: the recap (it plays like a film),
+   a saved tile (words over its photo) and the share picture's frame. These are the
+   dark values again; change them together with the tokens above. */
+:root[data-theme="light"] :is(.recap, .tile, .share-preview) {
+  --color-ink: #14110e;
+  --color-ink-2: #1d1915;
+  --color-ink-3: #2a241d;
+  --color-paper: #f6efe4;
+  --color-paper-dim: #cdc4b5;
+  --color-paper-faint: #958c7f;
+  --color-line: rgb(246 239 228 / 0.12);
+  --color-line-strong: rgb(246 239 228 / 0.2);
+  --color-fill: rgb(246 239 228 / 0.06);
+  --color-fill-strong: rgb(246 239 228 / 0.1);
+  --color-fill-hi: rgb(246 239 228 / 0.16);
+  --color-over: rgb(246 239 228 / 0.9);
+  --color-over-dim: rgb(246 239 228 / 0.72);
+  --color-underline: rgb(246 239 228 / 0.35);
+  --color-ice: #8fd3ff;
+  --color-heart: #ff6b8b;
+  --color-sun-text: #ffc64d;
+  --color-flame-text: #ff9a3c;
+  --color-ice-text: #8fd3ff;
+  --color-ice-wash: color-mix(in oklab, #8fd3ff 14%, transparent);
+  --color-primary-hover: #fff;
+  --rgb-ink: 20 17 14;
+  --rgb-cream: 246 239 228;
+  --rgb-shadow: 0 0 0;
+  --shadow-k: 1;
+  color: var(--color-paper);
+  color-scheme: dark;
 }
 
 /* The parts the browser draws belong to the palette too. */
@@ -92,7 +212,7 @@
 
 input,
 textarea {
-  caret-color: var(--color-sun);
+  caret-color: var(--color-sun-text);
   accent-color: var(--color-sun);
 }
 
@@ -155,13 +275,13 @@ button,
 @media (min-width: 40rem) {
   body:has(.shell),
   body:has(.app) {
-    background: #0c0a08;
+    background: var(--color-desk);
   }
   .shell,
   .app {
     box-shadow:
       0 0 0 1px var(--color-line),
-      0 2rem 6rem rgb(0 0 0 / 0.5);
+      0 2rem 6rem rgb(var(--rgb-shadow) / calc(0.5 * var(--shadow-k)));
   }
   .app .shell {
     box-shadow: none;
@@ -288,7 +408,9 @@ html[data-filtered] .feed:not([data-ready]) {
   position: absolute;
   inset: 0;
   width: 100%;
-  height: 100%;
+  /* Stops just short of the frame. The frame rarely ends on a whole pixel, and the
+     half-covered row let a hairline of photo through under the headline. */
+  height: calc(100% - 2px);
   object-fit: cover;
 }
 
@@ -315,6 +437,7 @@ html[data-filtered] .feed:not([data-ready]) {
 .card-photo-backdrop {
   /* scaled up so the blur's soft edge falls outside the frame */
   transform: scale(1.25);
+  clip-path: inset(0 0 calc(10% + 2px) 0); /* the same, for a copy that is scaled past the frame */
   filter: blur(26px) saturate(1.3) brightness(0.72);
 }
 
@@ -330,7 +453,7 @@ html[data-filtered] .feed:not([data-ready]) {
   inset: 0 0 auto 0;
   height: 8rem;
   z-index: 1;
-  background: linear-gradient(to bottom, rgb(20 17 14 / 0.6), rgb(20 17 14 / 0.25) 55%, transparent);
+  background: linear-gradient(to bottom, rgb(var(--rgb-ink) / 0.6), rgb(var(--rgb-ink) / 0.25) 55%, transparent);
 }
 
 /* Bottom scrim melts the photo into the text area (eased stops, no visible band). */
@@ -343,10 +466,10 @@ html[data-filtered] .feed:not([data-ready]) {
   background: linear-gradient(
     to top,
     var(--color-ink) 0%,
-    rgb(20 17 14 / 0.92) 14%,
-    rgb(20 17 14 / 0.7) 32%,
-    rgb(20 17 14 / 0.36) 58%,
-    rgb(20 17 14 / 0.1) 82%,
+    rgb(var(--rgb-ink) / 0.92) 14%,
+    rgb(var(--rgb-ink) / 0.7) 32%,
+    rgb(var(--rgb-ink) / 0.36) 58%,
+    rgb(var(--rgb-ink) / 0.1) 82%,
     transparent 100%
   );
 }
@@ -354,7 +477,7 @@ html[data-filtered] .feed:not([data-ready]) {
 /* No photo: a designed panel in the category color. */
 .card-fallback {
   position: absolute;
-  inset: 0;
+  inset: 0 0 2px 0;
   display: grid;
   place-items: center;
   background:
@@ -382,7 +505,7 @@ html[data-filtered] .feed:not([data-ready]) {
   gap: 1rem;
   height: calc(env(safe-area-inset-top, 0px) + 2.75rem);
   padding: env(safe-area-inset-top, 0px) 0.375rem 0 1rem;
-  background: rgb(20 17 14 / 0.78);
+  background: rgb(var(--rgb-ink) / 0.78);
   -webkit-backdrop-filter: blur(14px) saturate(150%);
   backdrop-filter: blur(14px) saturate(150%);
   border-bottom: 1px solid var(--color-line);
@@ -405,7 +528,7 @@ html[data-filtered] .feed:not([data-ready]) {
 .masthead-name svg {
   width: 1rem;
   height: 1rem;
-  color: var(--color-sun);
+  color: var(--color-sun-text);
 }
 
 .masthead-link {
@@ -416,6 +539,11 @@ html[data-filtered] .feed:not([data-ready]) {
   font-size: 0.8125rem;
   color: var(--color-paper-dim);
   pointer-events: auto;
+}
+
+.masthead-side {
+  display: flex;
+  align-items: center;
 }
 
 .card-lead .card-top {
@@ -443,7 +571,7 @@ html[data-filtered] .feed:not([data-ready]) {
   padding: 0 0.7rem 0 0.55rem;
   border-radius: 999px;
   background: var(--accent);
-  color: var(--color-ink);
+  color: var(--color-on);
   font-size: 0.8125rem;
   font-weight: 600;
   letter-spacing: 0.02em;
@@ -458,7 +586,7 @@ html[data-filtered] .feed:not([data-ready]) {
 
 /* Translucent material: dark enough that cream text holds AA over a white photo. */
 .glass {
-  background: rgb(20 17 14 / 0.72);
+  background: rgb(var(--rgb-ink) / 0.72);
   -webkit-backdrop-filter: blur(14px) saturate(150%);
   backdrop-filter: blur(14px) saturate(150%);
   border: 1px solid var(--color-line);
@@ -537,7 +665,7 @@ html[data-filtered] .feed:not([data-ready]) {
   width: 0.375rem;
   height: 0.375rem;
   border-radius: 999px;
-  background: var(--accent);
+  background: var(--accent-text);
 }
 
 /* The opening of the summary: the facts, on the card, without a tap. One
@@ -601,7 +729,7 @@ html[data-filtered] .feed:not([data-ready]) {
   flex: none;
   width: 0.875rem;
   height: 0.875rem;
-  color: var(--accent);
+  color: var(--accent-text);
 }
 
 .pin span {
@@ -704,7 +832,7 @@ html[data-filtered] .feed:not([data-ready]) {
   border-radius: var(--r-sheet) var(--r-sheet) 0 0;
   border-top: 1px solid var(--color-line); /* light catching the edge, as on the sheets */
   background: var(--color-ink-2);
-  box-shadow: 0 -1rem 2.5rem rgb(0 0 0 / 0.4);
+  box-shadow: 0 -1rem 2.5rem rgb(var(--rgb-shadow) / calc(0.4 * var(--shadow-k)));
   transform: translateY(100%);
   visibility: hidden;
   /* leaving is quicker than arriving */
@@ -843,7 +971,7 @@ html[data-filtered] .feed:not([data-ready]) {
   font-weight: 700;
   letter-spacing: 0.08em;
   text-transform: uppercase;
-  color: var(--accent);
+  color: var(--accent-text);
 }
 
 /* Source, date, stage and place on one quiet line. The source is the link. */
@@ -921,7 +1049,7 @@ html[data-filtered] .feed:not([data-ready]) {
   background:
     radial-gradient(135% 52% at 50% 108%, color-mix(in oklab, var(--color-flame) 46%, transparent) 0%, var(--color-sun-wash) 44%, transparent 72%),
     var(--color-ink);
-  box-shadow: 0 1.5rem 3rem rgb(0 0 0 / 0.5);
+  box-shadow: 0 1.5rem 3rem rgb(var(--rgb-shadow) / calc(0.5 * var(--shadow-k)));
   touch-action: none; /* the swipe belongs to the cover, not the page */
   -webkit-user-select: none;
   user-select: none;
@@ -942,7 +1070,7 @@ html[data-filtered] .feed:not([data-ready]) {
 .cover-mark {
   width: 2.75rem;
   height: 2.75rem;
-  color: var(--color-sun);
+  color: var(--color-sun-text);
 }
 
 .cover h2 {
@@ -996,7 +1124,7 @@ html[data-filtered] .feed:not([data-ready]) {
 .cover-cue svg {
   width: 1.625rem;
   height: 1.625rem;
-  color: var(--color-sun);
+  color: var(--color-sun-text);
   animation: cue-bob 1.6s var(--ease-in-out) infinite;
 }
 
@@ -1189,7 +1317,7 @@ html[data-filtered] .feed:not([data-ready]) {
   background: var(--color-ink-2);
   color: var(--color-paper);
   border-top: 1px solid var(--color-line); /* bright top edge: light catching the sheet */
-  box-shadow: 0 -1.5rem 4rem rgb(0 0 0 / 0.45);
+  box-shadow: 0 -1.5rem 4rem rgb(var(--rgb-shadow) / calc(0.45 * var(--shadow-k)));
   outline: 0;
   overflow-y: auto;
   overscroll-behavior: contain;
@@ -1234,7 +1362,7 @@ html[data-filtered] .feed:not([data-ready]) {
   width: 2.5rem;
   height: 0.3rem;
   border-radius: 999px;
-  background: rgb(246 239 228 / 0.28);
+  background: rgb(var(--rgb-cream) / 0.28);
 }
 
 .drawer-handle {
@@ -1319,7 +1447,7 @@ html[data-filtered] .feed:not([data-ready]) {
   font-weight: 700;
   letter-spacing: 0.08em; /* small caps-style label wants positive tracking */
   text-transform: uppercase;
-  color: var(--accent);
+  color: var(--accent-text);
 }
 
 .drawer-why p {
@@ -1420,7 +1548,7 @@ html[data-filtered] .feed:not([data-ready]) {
 
 @media (hover: hover) and (pointer: fine) {
   .btn-primary:hover {
-    background: #fff;
+    background: var(--color-primary-hover);
   }
   .btn-quiet:hover {
     background: var(--color-fill-hi);
@@ -1585,7 +1713,7 @@ html[data-filtered] .feed:not([data-ready]) {
    belongs to streak freezes. Everything else is quiet. */
 .btn-gold {
   background: var(--color-sun);
-  color: var(--color-ink);
+  color: var(--color-on);
 }
 
 /* A main action sitting in a row beside a link keeps its own width. */
@@ -1674,7 +1802,7 @@ html[data-filtered] .feed:not([data-ready]) {
   place-items: center;
   border-radius: 999px;
   background: var(--color-sun-wash);
-  color: var(--color-sun);
+  color: var(--color-sun-text);
 }
 
 .setup-check svg {
@@ -1940,7 +2068,7 @@ html[data-filtered] .feed:not([data-ready]) {
   font-weight: 700;
   letter-spacing: 0.08em;
   text-transform: uppercase;
-  color: var(--color-sun);
+  color: var(--color-sun-text);
 }
 
 .master-buttons {
@@ -1985,8 +2113,8 @@ html[data-filtered] .feed:not([data-ready]) {
 .master-buttons button[aria-pressed="true"],
 .master-chips button[aria-pressed="true"] {
   background: var(--color-sun);
-  border-color: var(--color-sun);
-  color: var(--color-ink);
+  border-color: var(--color-sun-edge);
+  color: var(--color-on);
 }
 
 .master-why {
@@ -2023,7 +2151,7 @@ html[data-filtered] .feed:not([data-ready]) {
 }
 
 .master-why input[type="text"]:focus-visible {
-  border-color: var(--color-sun);
+  border-color: var(--color-sun-edge);
 }
 
 .master-remove {
@@ -2108,7 +2236,7 @@ html[data-filtered] .feed:not([data-ready]) {
 .master-tally svg {
   width: 1rem;
   height: 1rem;
-  color: var(--color-sun);
+  color: var(--color-sun-text);
 }
 
 .page .master-list {
@@ -2242,7 +2370,7 @@ html[data-filtered] .feed:not([data-ready]) {
 
 /* A focused field is the reader's own: gold, as everywhere else. */
 .search-box input:focus-visible {
-  border-color: var(--color-sun);
+  border-color: var(--color-sun-edge);
   background: var(--color-fill-strong);
 }
 
@@ -2363,7 +2491,7 @@ html[data-filtered] .feed:not([data-ready]) {
   width: 0.5rem;
   height: 0.5rem;
   border-radius: 999px;
-  background: var(--accent);
+  background: var(--accent-text);
 }
 
 /* Two compact columns: a long list that should not push everything else away. */
@@ -2544,7 +2672,7 @@ html[data-filtered] .feed:not([data-ready]) {
     radial-gradient(90% 60% at 50% 28%, color-mix(in oklab, var(--accent) 30%, transparent), transparent 70%),
     var(--color-ink);
   border: 1px solid var(--color-line);
-  box-shadow: 0 1rem 2.5rem rgb(0 0 0 / 0.45);
+  box-shadow: 0 1rem 2.5rem rgb(var(--rgb-shadow) / calc(0.45 * var(--shadow-k)));
 }
 
 .share-preview img {
@@ -2677,7 +2805,7 @@ html[data-filtered] .feed:not([data-ready]) {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   padding: 0 0.5rem env(safe-area-inset-bottom, 0px);
-  background: rgb(20 17 14 / 0.94);
+  background: rgb(var(--rgb-ink) / 0.94);
   -webkit-backdrop-filter: blur(16px) saturate(150%);
   backdrop-filter: blur(16px) saturate(150%);
   border-top: 1px solid var(--color-line);
@@ -2723,7 +2851,7 @@ html[data-filtered] .feed:not([data-ready]) {
   align-items: center;
   gap: 0.15rem;
   height: 1.375rem;
-  color: rgb(246 239 228 / 0.38);
+  color: rgb(var(--rgb-cream) / 0.38);
 }
 
 .tab-streak[aria-current] .tab-flame {
@@ -2738,7 +2866,7 @@ html[data-filtered] .feed:not([data-ready]) {
 }
 
 .tab-streak[data-lit] .tab-count {
-  color: var(--color-flame);
+  color: var(--color-flame-text);
 }
 
 .tab-streak[data-lit] .tab-flame svg {
@@ -2955,7 +3083,7 @@ html[data-filtered] .feed:not([data-ready]) {
 .tile-shade {
   position: absolute;
   inset: 0;
-  background: linear-gradient(180deg, transparent 30%, rgb(20 17 14 / 0.55) 55%, rgb(20 17 14 / 0.94) 100%);
+  background: linear-gradient(180deg, transparent 30%, rgb(var(--rgb-ink) / 0.55) 55%, rgb(var(--rgb-ink) / 0.94) 100%);
 }
 
 .tile-text {
@@ -2972,7 +3100,7 @@ html[data-filtered] .feed:not([data-ready]) {
   padding: 0.15rem 0.45rem;
   border-radius: 999px;
   background: var(--accent);
-  color: var(--color-ink);
+  color: var(--color-on);
   font-size: 0.6875rem;
   font-weight: 700;
   letter-spacing: 0.02em;
@@ -3107,7 +3235,7 @@ html[data-filtered] .feed:not([data-ready]) {
 .feed-dot[data-on] {
   background: var(--accent);
   border-color: transparent;
-  color: var(--color-ink);
+  color: var(--color-on);
 }
 
 .feed-dot svg {
@@ -3230,7 +3358,7 @@ html[data-filtered] .feed:not([data-ready]) {
 
 .type-toggle[data-on] .type-icon {
   background: var(--accent);
-  color: var(--color-ink);
+  color: var(--color-on);
 }
 
 .type-icon svg {
@@ -3312,8 +3440,8 @@ html[data-filtered] .feed:not([data-ready]) {
 
 .goal-option[data-on] {
   background: color-mix(in oklab, var(--color-sun) 12%, transparent);
-  border-color: color-mix(in oklab, var(--color-sun) 55%, transparent);
-  color: var(--color-sun);
+  border-color: var(--color-sun-ring);
+  color: var(--color-sun-text);
 }
 
 .goal-option[data-on] strong {
@@ -3392,7 +3520,7 @@ html[data-filtered] .feed:not([data-ready]) {
 .streak-hero-icon {
   width: 100%;
   height: 100%;
-  color: rgb(246 239 228 / 0.2);
+  color: rgb(var(--rgb-cream) / 0.2);
   transform-origin: 50% 85%;
 }
 
@@ -3488,7 +3616,7 @@ html[data-filtered] .feed:not([data-ready]) {
 }
 
 .streak-hero[data-lit] .num-new {
-  background: linear-gradient(180deg, var(--color-flame-hi), var(--color-flame-deep));
+  background: linear-gradient(180deg, var(--flame-num-hi), var(--flame-num-deep));
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
@@ -3530,7 +3658,7 @@ html[data-filtered] .feed:not([data-ready]) {
 }
 
 .streak-hero[data-lit] .streak-hero-unit {
-  color: var(--color-flame);
+  color: var(--color-flame-text);
 }
 
 .streak-hero-title {
@@ -3562,7 +3690,7 @@ html[data-filtered] .feed:not([data-ready]) {
   padding: 0.3rem 0.75rem;
   border-radius: 999px;
   background: var(--color-ice-wash);
-  color: var(--color-ice);
+  color: var(--color-ice-text);
   font-size: 0.8125rem;
   font-weight: 600;
 }
@@ -3584,7 +3712,7 @@ html[data-filtered] .feed:not([data-ready]) {
 
 .btn-ice {
   background: var(--color-ice);
-  color: var(--color-ink);
+  color: var(--color-on);
 }
 
 .freeze-invite .btn svg {
@@ -3635,7 +3763,7 @@ button.s-row:active {
   place-items: center;
   border-radius: 999px;
   background: var(--color-ice-wash);
-  color: var(--color-ice);
+  color: var(--color-ice-text);
 }
 
 .s-row-icon svg {
@@ -3697,7 +3825,7 @@ button.s-row:active {
   padding: 0.0625rem 0.4375rem;
   border-radius: 999px;
   background: var(--color-sun);
-  color: var(--color-ink);
+  color: var(--color-on);
   font-size: 0.6875rem;
   font-style: normal;
   font-weight: 700;
@@ -3745,7 +3873,7 @@ button.week-card:active {
 
 .week-card[data-fresh] {
   background: linear-gradient(120deg, #ffb14d 0%, #ff8a5c 38%, #ff7d9c 72%, #c3a6ff 115%);
-  color: var(--color-ink);
+  color: var(--color-on);
 }
 
 .week-card[data-fresh]::after {
@@ -3790,8 +3918,8 @@ button.week-card:active {
   margin-bottom: 0.3rem;
   padding: 0.15rem 0.5rem;
   border-radius: 999px;
-  background: var(--color-ink);
-  color: var(--color-paper);
+  background: var(--color-on);
+  color: var(--color-on-light);
   font-size: 0.6875rem;
   font-weight: 700;
   letter-spacing: 0.08em;
@@ -3810,8 +3938,8 @@ button.week-card:active {
 }
 
 .week-card[data-fresh] .week-play {
-  background: var(--color-ink);
-  color: var(--color-paper);
+  background: var(--color-on);
+  color: var(--color-on-light);
 }
 
 .week-play svg {
@@ -3850,13 +3978,13 @@ button.week-card:active {
 .week-dots [data-read] b {
   border: 0;
   background: linear-gradient(160deg, var(--color-flame-hi), var(--color-flame-deep));
-  color: var(--color-ink);
+  color: var(--color-on);
 }
 
 .week-dots [data-frozen] b {
   border-color: var(--color-ice);
   background: var(--color-ice-wash);
-  color: var(--color-ice);
+  color: var(--color-ice-text);
 }
 
 .week-dots [data-today]:not([data-read]) b {
@@ -4003,7 +4131,7 @@ button.week-card:active {
 }
 
 .cal-day[data-future] {
-  color: rgb(246 239 228 / 0.25);
+  color: rgb(var(--rgb-cream) / 0.25);
 }
 
 .cal-day[data-today] {
@@ -4014,7 +4142,7 @@ button.week-card:active {
 
 .cal-day[data-done] {
   background: linear-gradient(160deg, var(--color-flame-hi), var(--color-flame-deep));
-  color: var(--color-ink);
+  color: var(--color-on);
   font-weight: 700;
   box-shadow: 0 0.2rem 0.6rem color-mix(in oklab, var(--color-flame-deep) 25%, transparent);
 }
@@ -4023,7 +4151,7 @@ button.week-card:active {
 .cal-day[data-frozen] {
   background: var(--color-ice-wash);
   box-shadow: inset 0 0 0 1.5px color-mix(in oklab, var(--color-ice) 50%, transparent);
-  color: var(--color-ice);
+  color: var(--color-ice-text);
   font-weight: 700;
 }
 
@@ -4100,7 +4228,7 @@ button.week-card:active {
   place-items: center;
   background: var(--color-fill);
   border: 1.5px dashed var(--color-line-strong);
-  color: rgb(246 239 228 / 0.3);
+  color: rgb(var(--rgb-cream) / 0.3);
 }
 
 .badge-coin svg {
@@ -4116,7 +4244,7 @@ button.week-card:active {
     color-mix(in oklab, var(--badge) 70%, black)
   );
   border: 0;
-  color: var(--color-ink);
+  color: var(--color-on);
   box-shadow:
     0 0.4rem 1rem color-mix(in oklab, var(--badge) 30%, transparent),
     inset 0 -2px 0 rgb(0 0 0 / 0.15);
@@ -4217,7 +4345,7 @@ button.week-card:active {
   }
   .glass {
     background: var(--color-ink);
-    border-color: rgb(246 239 228 / 0.6);
+    border-color: rgb(var(--rgb-cream) / 0.6);
     -webkit-backdrop-filter: none;
     backdrop-filter: none;
   }
@@ -4368,7 +4496,7 @@ button.week-card:active {
 }
 
 .list-row[data-here] .list-n {
-  color: var(--accent);
+  color: var(--accent-text);
   font-weight: 600;
 }
 
@@ -4379,7 +4507,7 @@ button.week-card:active {
   height: 2rem;
   border-radius: 999px;
   background: color-mix(in oklab, var(--accent) 16%, transparent);
-  color: var(--accent);
+  color: var(--accent-text);
 }
 
 .list-icon svg {
@@ -4427,7 +4555,7 @@ button.week-card:active {
   padding: 0.2rem 0.5rem;
   border-radius: 999px;
   background: var(--accent);
-  color: var(--color-ink);
+  color: var(--color-on);
   font-size: 0.6875rem;
   font-weight: 700;
   letter-spacing: 0.02em;
@@ -4712,7 +4840,7 @@ html[data-text] .facts {
 .recap-brand svg {
   width: 1.125rem;
   height: 1.125rem;
-  color: var(--color-sun);
+  color: var(--color-sun-text);
 }
 
 .recap-close {
@@ -4937,7 +5065,7 @@ html[data-text] .facts {
   margin-bottom: 1.75rem;
   border-radius: 50%;
   background: radial-gradient(circle at 50% 62%, var(--color-flame-hi), var(--color-flame-deep));
-  color: var(--color-ink);
+  color: var(--color-on);
   box-shadow:
     0 0 0 0.75rem color-mix(in oklab, var(--color-flame) 16%, transparent),
     0 0 5rem color-mix(in oklab, var(--color-flame) 50%, transparent);
@@ -5058,21 +5186,21 @@ html[data-text] .facts {
   max-width: 2.75rem;
   aspect-ratio: 1;
   border-radius: 50%;
-  border: 1.5px solid rgb(246 239 228 / 0.3);
+  border: 1.5px solid rgb(var(--rgb-cream) / 0.3);
   opacity: 0;
 }
 
 .recap-day[data-read] b {
   border: 0;
   background: linear-gradient(160deg, var(--color-flame-hi), var(--color-flame-deep));
-  color: var(--color-ink);
+  color: var(--color-on);
   box-shadow: 0 0 1.25rem color-mix(in oklab, var(--color-flame) 50%, transparent);
 }
 
 .recap-day[data-frozen] b {
   border-color: var(--color-ice);
   background: var(--color-ice-wash);
-  color: var(--color-ice);
+  color: var(--color-ice-text);
 }
 
 .recap-day[data-future] b {
@@ -5141,7 +5269,7 @@ html[data-text] .facts {
 .recap-chip svg {
   width: 1rem;
   height: 1rem;
-  color: var(--color-flame);
+  color: var(--color-flame-text);
   fill: currentColor;
 }
 
@@ -5170,7 +5298,7 @@ html[data-text] .facts {
   height: 2.75rem;
   border-radius: 50%;
   background: var(--accent);
-  color: var(--color-ink);
+  color: var(--color-on);
 }
 
 .recap-type-icon svg {
@@ -5286,7 +5414,7 @@ html[data-text] .facts {
   height: 8.5rem;
   border-radius: 50%;
   background: var(--accent);
-  color: var(--color-ink);
+  color: var(--color-on);
   box-shadow:
     0 0 0 0.5rem color-mix(in oklab, var(--accent) 24%, transparent),
     0 1.5rem 3.5rem rgb(0 0 0 / 0.35);
@@ -5478,7 +5606,7 @@ html[data-text] .facts {
   height: 3.25rem;
   border-radius: 50%;
   background: var(--accent);
-  color: var(--color-ink);
+  color: var(--color-on);
 }
 
 .recap-card-who svg {
@@ -5610,7 +5738,7 @@ html[data-text] .facts {
 .end-count-down {
   font-weight: 600;
   font-variant-numeric: tabular-nums;
-  color: var(--color-sun);
+  color: var(--color-sun-text);
 }
 
 .end-fresh {
@@ -5752,7 +5880,7 @@ html[data-text] .facts {
   font-weight: 700;
   letter-spacing: 0.08em;
   text-transform: uppercase;
-  color: var(--accent);
+  color: var(--accent-text);
 }
 
 .guess-kicker svg {
@@ -5779,9 +5907,9 @@ html[data-text] .facts {
   margin-inline: 0.08em;
   padding: 0 0.32em;
   border-radius: 0.32em;
-  border: 2px dashed color-mix(in oklab, var(--accent) 75%, transparent);
+  border: 2px dashed color-mix(in oklab, var(--accent-text) 75%, transparent);
   background: color-mix(in oklab, var(--accent) 14%, transparent);
-  color: var(--accent);
+  color: var(--accent-text);
   line-height: 1.12;
   text-align: center;
   white-space: nowrap;
@@ -5791,7 +5919,7 @@ html[data-text] .facts {
   border-style: solid;
   border-color: var(--accent);
   background: var(--accent);
-  color: var(--color-ink);
+  color: var(--color-on);
 }
 
 .guess-blank[data-just] {
@@ -5828,7 +5956,7 @@ html[data-text] .facts {
   min-height: 4rem;
   padding: 0.5rem 0.75rem;
   border-radius: var(--r-control);
-  background: rgb(10 8 6 / 0.34);
+  background: var(--well);
   border: 1px solid var(--color-line-strong);
   color: var(--color-paper);
   font-family: var(--font-serif);
@@ -5864,13 +5992,13 @@ html[data-text] .facts {
 
 /* A miss keeps its arrow (which way the answer lies); what it rules out steps back. */
 .guess-choice[data-state="miss"] {
-  background: rgb(10 8 6 / 0.2);
+  background: var(--well-quiet);
   border-color: var(--color-line);
   color: var(--color-over-dim);
 }
 
 .guess-choice[data-state="miss"] svg {
-  color: var(--accent);
+  color: var(--accent-text);
 }
 
 .guess-choice[data-state="miss"][data-just] {
@@ -5901,7 +6029,7 @@ html[data-text] .facts {
 .guess-choice[data-state="answer"] {
   background: var(--accent);
   border-color: var(--accent);
-  color: var(--color-ink);
+  color: var(--color-on);
 }
 
 .guess-choice[data-state="right"][data-just] {
@@ -5934,7 +6062,7 @@ html[data-text] .facts {
   width: 0.5rem;
   height: 0.5rem;
   border-radius: 50%;
-  background: var(--accent);
+  background: var(--accent-text);
   transition: opacity 200ms ease;
 }
 
@@ -6002,7 +6130,7 @@ html[data-text] .facts {
   margin-top: 1.25rem;
   overflow: hidden;
   border-radius: var(--r-card);
-  background: rgb(10 8 6 / 0.34);
+  background: var(--well);
   border: 1px solid var(--color-line-strong);
 }
 
@@ -6146,7 +6274,7 @@ html[data-text] .facts {
   width: 1.375rem;
   height: 1.375rem;
   border-radius: 50%;
-  background: var(--color-paper);
+  background: var(--color-knob);
   box-shadow: 0 1px 3px rgb(0 0 0 / 0.4);
   transition:
     transform 220ms var(--ease-out),
@@ -6160,7 +6288,7 @@ html[data-text] .facts {
 
 .switch[data-on] i {
   transform: translateX(1.25rem);
-  background: var(--color-ink);
+  background: var(--color-on);
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -6237,7 +6365,7 @@ html[data-text] .facts {
 .habit-card h3 svg {
   width: 1.125rem;
   height: 1.125rem;
-  color: var(--color-sun);
+  color: var(--color-sun-text);
 }
 
 .habit-text {
@@ -6286,7 +6414,7 @@ html[data-text] .facts {
   height: 1.5rem;
   border-radius: 50%;
   background: var(--color-sun-wash);
-  color: var(--color-sun);
+  color: var(--color-sun-text);
   font-size: 0.8125rem;
   font-weight: 700;
   font-variant-numeric: tabular-nums;
@@ -6350,7 +6478,7 @@ html[data-text] .facts {
   border: 1px solid var(--color-line-strong);
   color: var(--color-paper);
   font-size: 1rem; /* 16px: smaller makes iPhone zoom the page on focus */
-  color-scheme: dark;
+  color-scheme: inherit;
 }
 
 .habit-time {
@@ -6417,7 +6545,7 @@ html[data-text] .facts {
   height: 2.5rem;
   border-radius: 50%;
   background: var(--color-sun-wash);
-  color: var(--color-sun);
+  color: var(--color-sun-text);
 }
 
 .year-row-icon svg {
@@ -6730,7 +6858,7 @@ html[data-text] .facts {
   margin: 0 auto 0.25rem;
   padding: 0.2rem 0.65rem;
   border-radius: 999px;
-  border: 1px dashed rgb(246 239 228 / 0.28);
+  border: 1px dashed rgb(var(--rgb-cream) / 0.28);
   font-size: 0.6875rem;
   letter-spacing: 0.02em;
   color: var(--color-paper-faint);
@@ -6750,7 +6878,7 @@ html[data-text] .facts {
   font-weight: 700;
   letter-spacing: 0.08em;
   text-transform: uppercase;
-  color: var(--color-sun);
+  color: var(--color-sun-text);
 }
 
 .profile-count svg {
@@ -6810,7 +6938,7 @@ html[data-text] .facts {
   height: 2.5rem;
   border-radius: 50%;
   background: var(--color-sun-wash);
-  color: var(--color-sun);
+  color: var(--color-sun-text);
 }
 
 .profile-benefits svg {
@@ -6882,11 +7010,11 @@ html[data-text] .facts {
 }
 
 .profile-input::placeholder {
-  color: rgb(246 239 228 / 0.32);
+  color: rgb(var(--rgb-cream) / 0.32);
 }
 
 .profile-input:focus {
-  border-color: var(--color-sun);
+  border-color: var(--color-sun-edge);
   background: color-mix(in oklab, var(--color-sun) 6%, transparent);
 }
 
@@ -6942,7 +7070,7 @@ html[data-text] .facts {
 }
 
 .profile-fix strong {
-  color: var(--color-sun);
+  color: var(--color-sun-text);
   font-weight: 600;
 }
 
@@ -6997,7 +7125,7 @@ html[data-text] .facts {
   margin-bottom: 0.75rem;
   border-radius: 50%;
   background: var(--color-sun-wash);
-  color: var(--color-sun);
+  color: var(--color-sun-text);
 }
 
 .profile-coin svg {
@@ -7017,7 +7145,7 @@ html[data-text] .facts {
   width: 4.5rem;
   height: 4.5rem;
   background: linear-gradient(160deg, var(--color-flame-hi), var(--color-flame-deep));
-  color: var(--color-ink);
+  color: var(--color-on);
   box-shadow: 0 0 3rem color-mix(in oklab, var(--color-flame) 45%, transparent);
   animation: coin-in 800ms var(--ease-out) 120ms backwards;
 }
@@ -7049,7 +7177,7 @@ html[data-text] .facts {
   height: 2.25rem;
   border-radius: 50%;
   background: linear-gradient(160deg, var(--color-flame-hi), var(--color-flame-deep));
-  color: var(--color-ink);
+  color: var(--color-on);
   font-family: var(--font-sans);
   font-size: 1rem;
   font-weight: 700;
@@ -7123,7 +7251,7 @@ html[data-text] .facts {
   height: 2.5rem;
   border-radius: 50%;
   background: var(--color-sun-wash);
-  color: var(--color-sun);
+  color: var(--color-sun-text);
 }
 
 .profile-row-icon svg {
@@ -7250,5 +7378,163 @@ html[data-text] .facts {
   .profile-back:active,
   .profile-row:active {
     transform: none;
+  }
+}
+
+/* ------------------------------------------------- light mode, part by part */
+
+/* A photo shown whole sits on a pale copy of itself instead of a dimmed one. */
+:root[data-theme="light"] .card-photo-backdrop {
+  filter: blur(26px) saturate(1.5) brightness(1.3);
+}
+
+:root[data-theme="light"] .card-photo-backdrop[data-loaded] {
+  opacity: 0.5;
+}
+
+/* The chips bring their own background, so the top of the photo needs less haze. */
+:root[data-theme="light"] .card-media::before {
+  height: 5rem;
+  background: linear-gradient(to bottom, rgb(var(--rgb-ink) / 0.35), transparent);
+}
+
+/* The panel behind a photo that has not arrived: a tint, not a deep color. */
+:root[data-theme="light"] .card-fallback {
+  background:
+    radial-gradient(90% 70% at 22% 18%, color-mix(in oklab, var(--accent) 55%, transparent), transparent 70%),
+    radial-gradient(80% 80% at 88% 78%, color-mix(in oklab, var(--accent) 30%, transparent), transparent 72%),
+    var(--color-ink-3);
+}
+
+:root[data-theme="light"] :is(.open-why, .drawer-why) {
+  background: color-mix(in oklab, var(--accent) 20%, var(--color-ink-2));
+  border-color: color-mix(in oklab, var(--accent) 60%, transparent);
+}
+
+/* Today's number: the story type's color as daylight instead of dusk. */
+:root[data-theme="light"] .guess {
+  background:
+    radial-gradient(95% 55% at 12% 0%, color-mix(in oklab, var(--accent) 62%, transparent), transparent 72%),
+    radial-gradient(85% 50% at 100% 100%, color-mix(in oklab, var(--accent) 48%, transparent), transparent 72%),
+    color-mix(in oklab, var(--accent) 16%, var(--color-ink));
+}
+
+/* iPhone always writes the clock in white over an app opened from the home screen,
+   so on a cream page it gets a dark strip to sit on. Only iPhone knows the first rule. */
+@supports (-webkit-touch-callout: none) {
+  @media (display-mode: standalone) {
+    :root[data-theme="light"] body::before {
+      content: "";
+      position: fixed;
+      z-index: 2147483000;
+      inset: 0 0 auto 0;
+      height: env(safe-area-inset-top, 0px);
+      background: var(--color-on);
+      pointer-events: none;
+    }
+  }
+}
+
+@media (prefers-contrast: more) {
+  :root[data-theme="light"] {
+    --color-paper-dim: #3a3026;
+    --color-paper-faint: #4d4234;
+    --color-line: rgb(33 26 19 / 0.5);
+  }
+}
+
+/* ------------------------------------------------- the sun and moon button */
+
+/* Shows where a tap goes: a sun in the dark, a moon in the light. Both are drawn and
+   the stylesheet picks one, so it is right from the first paint. */
+.theme-btn {
+  width: 2.75rem;
+  pointer-events: auto;
+  color: var(--color-paper-dim);
+}
+
+.theme-btn svg {
+  grid-area: 1 / 1;
+  transition:
+    transform 320ms var(--ease-out),
+    opacity 200ms ease;
+}
+
+.theme-btn .theme-moon {
+  opacity: 0;
+  transform: rotate(-60deg) scale(0.6);
+}
+
+:root[data-theme="light"] .theme-btn .theme-moon {
+  opacity: 1;
+  transform: none;
+}
+
+:root[data-theme="light"] .theme-btn .theme-sun {
+  opacity: 0;
+  transform: rotate(60deg) scale(0.6);
+}
+
+/* Settings: three small pictures of the app, lit when chosen. */
+.look-option {
+  gap: 0.5rem;
+  padding: 0.625rem 0.5rem 0.7rem;
+}
+
+.look-icon {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  width: 100%;
+  height: 2.75rem;
+  border-radius: 0.625rem;
+  border: 1px solid var(--color-line);
+}
+
+.look-icon svg {
+  width: 1.25rem;
+  height: 1.25rem;
+}
+
+/* Each one is a sample, so its colors are the same whatever the app is wearing. */
+.look-icon[data-look="light"] {
+  background: #f8f2e7;
+  color: #875600;
+}
+
+.look-icon[data-look="dark"] {
+  background: #14110e;
+  color: #ffc64d;
+}
+
+.look-icon[data-look="auto"] {
+  background: linear-gradient(90deg, #f8f2e7 50%, #14110e 50%) border-box;
+  color: #875600;
+}
+
+.look-icon[data-look="auto"] svg + svg {
+  color: #ffc64d;
+}
+
+/* The change itself: the new look opens out from the button like a sunrise
+   (lib/theme.ts draws the circle; this only clears the browser's own cross-fade). */
+html[data-theme-moving]::view-transition-old(root),
+html[data-theme-moving]::view-transition-new(root) {
+  animation: none;
+  mix-blend-mode: normal;
+}
+
+html[data-theme-moving]::view-transition-old(root) {
+  z-index: 0;
+}
+
+html[data-theme-moving]::view-transition-new(root) {
+  z-index: 1;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .theme-btn svg {
+    transition: opacity 200ms ease;
+    transform: none !important;
   }
 }
