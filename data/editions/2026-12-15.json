@@ -1,0 +1,1140 @@
+{
+  "date": "2026-12-15",
+  "generatedAt": "2026-12-15T11:12:41.998Z",
+  "stories": [
+    {
+      "id": "9c730ad5fbcc",
+      "slug": "solar-installs-in-india-nearly-double-in-2025-26",
+      "category": "energy",
+      "headline": "Solar installs in India nearly double in 2025-26",
+      "summary": "India added 44.61 GW of solar capacity in 2025-26, close to twice the 23.83 GW added the year before. Just three states, led by Rajasthan, hold about 59% of the country's installed solar.",
+      "more": "Utility-scale projects make up about 73% of the 174.55 GW installed so far. Gujarat comes next with 36.79 GW, then Maharashtra, and the top five states together reach 75%. Large solar parks, which bundle land, grid access, roads and water in one place, have helped lower risks for developers.",
+      "keywords": [
+        "solar power",
+        "india",
+        "solar capacity",
+        "renewable energy",
+        "utility-scale solar",
+        "rajasthan",
+        "energy transition"
+      ],
+      "stage": "happening-now",
+      "keyNumber": {
+        "value": "44.61 GW",
+        "label": "of solar capacity added in 2025-26"
+      },
+      "location": {
+        "label": "India",
+        "countryCode": "IN",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Renewable Watch",
+        "url": "https://renewablewatch.in/trends/strong-uptake-solar-power-dominates-indias-renewable-growth-story-12895741"
+      },
+      "publishedAt": "2026-12-15T03:30:37.000Z",
+      "image": {
+        "url": "https://img-cdn.publive.online/fit-in/1280x960/renewable-watch/media/media_files/2026/12/10/38-2026-12-10-16-11-13.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Renewable Watch",
+        "creditUrl": "https://renewablewatch.in/trends/strong-uptake-solar-power-dominates-indias-renewable-growth-story-12895741",
+        "alt": "Photo from the Renewable Watch story",
+        "width": 1280,
+        "height": 684
+      },
+      "score": 9
+    },
+    {
+      "id": "31462bf01d5e",
+      "slug": "nasa-s-roman-telescope-captures-thousands-of-galaxies-in-one",
+      "category": "science",
+      "headline": "NASA's Roman telescope captures thousands of galaxies in one image",
+      "summary": "NASA's Roman Space Telescope has released a single image showing thousands of galaxies, stars and other objects. The frame focuses on Abell 3128, a galaxy cluster lying over 800 million light-years away.",
+      "more": "Gravity from a massive foreground galaxy bends light from a more distant one into blue arcs, an effect astronomers call gravitational lensing. A galaxy that looks like a jellyfish has long streams, probably gas stripped away as it fell into the cluster. Objects at very different distances appear together, from nearby bright ones to faint galaxies much farther away.",
+      "whyItMatters": "Core surveys start January 2027, and data becomes public once processed.",
+      "keywords": [
+        "nasa",
+        "roman space telescope",
+        "galaxies",
+        "galaxy cluster",
+        "gravitational lensing",
+        "space telescope",
+        "astronomy"
+      ],
+      "stage": "milestone",
+      "keyNumber": {
+        "value": "800 million",
+        "label": "light-years away, the galaxy cluster at the center"
+      },
+      "location": {
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "ScienceDaily",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261212012817.htm"
+      },
+      "publishedAt": "2026-12-14T12:54:38.000Z",
+      "image": {
+        "url": "https://www.sciencedaily.com/images/1920/roman-abell-3128.webp",
+        "kind": "publisher",
+        "credit": "Photo: ScienceDaily",
+        "creditUrl": "https://www.sciencedaily.com/releases/2026/12/261212012817.htm",
+        "alt": "Photo from the ScienceDaily story",
+        "width": 1920,
+        "height": 1080
+      },
+      "score": 7
+    },
+    {
+      "id": "b857046eae3d",
+      "slug": "targeted-drug-course-leaves-most-relapsed-lymphoma-patients",
+      "category": "health",
+      "headline": "Targeted drug course leaves most relapsed lymphoma patients with no visible signs",
+      "summary": "A trial led by Sylvester Comprehensive Cancer Center gave a short, fixed course of loncastuximab tesirine to people with returning marginal zone lymphoma. 74.4% of evaluable patients showed no visible sign of lymphoma on scans.",
+      "more": "Patients received the drug in as many as six rounds across about four months. Roughly 90.9% of the responses were still holding two years later. Early-phase data still need longer follow-up to show how long responses last.",
+      "whyItMatters": "No standard approach exists once marginal zone lymphoma returns or stops responding.",
+      "keywords": [
+        "marginal zone lymphoma",
+        "loncastuximab tesirine",
+        "lymphoma treatment",
+        "targeted therapy",
+        "sylvester cancer center",
+        "blood cancer",
+        "non-hodgkin lymphoma"
+      ],
+      "stage": "clinical-trial",
+      "keyNumber": {
+        "value": "74.4%",
+        "label": "of evaluable patients had a complete response"
+      },
+      "location": {
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "University of Miami Health",
+        "url": "https://news.med.miami.edu/targeted-therapy-marginal-zone-lymphoma/"
+      },
+      "publishedAt": "2026-12-14T16:30:00.000Z",
+      "image": {
+        "url": "https://i0.wp.com/news.med.miami.edu/wp-content/uploads/2026/12/img-lossos-lymphoma-ash.png?fit=1024%2C683&ssl=1",
+        "kind": "publisher",
+        "credit": "Photo: University of Miami Health",
+        "creditUrl": "https://news.med.miami.edu/targeted-therapy-marginal-zone-lymphoma/",
+        "alt": "Photo from the University of Miami Health story",
+        "width": 1024,
+        "height": 683
+      },
+      "score": 6
+    },
+    {
+      "id": "83005f1bd38b",
+      "slug": "first-phosphate-chains-found-in-asteroid-bennu-samples",
+      "category": "science",
+      "headline": "First phosphate chains found in asteroid Bennu samples",
+      "summary": "Scientists found phosphate chains in grains from asteroid Bennu, brought back to Earth by NASA's OSIRIS-REx spacecraft. The chains, up to seven units long, probably formed as salty water dried out inside the asteroid's parent body.",
+      "more": "All known life relies on ATP, a molecule cells use to hold and shift energy. Hiroshi Naraoka of Kyushu University led a team that dissolved samples in water, the biggest weighing under 30 milligrams. The paper's 14 authors span Japan, Germany and the US, including Dante Lauretta of the University of Arizona.",
+      "whyItMatters": "Adds the phosphate piece to earlier Bennu finds, though ATP itself has not been found.",
+      "keywords": [
+        "asteroid bennu",
+        "phosphate chains",
+        "polyphosphates",
+        "osiris-rex",
+        "space samples",
+        "origin of life"
+      ],
+      "stage": "early-research",
+      "location": {
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "ScienceBlog",
+        "url": "https://scienceblog.com/polyphosphates-found-in-samples-from-asteroid-bennu-probably-formed-under-evaporitic-conditions-a-nature-astronomy-study-reports/"
+      },
+      "publishedAt": "2026-12-14T01:00:00.000Z",
+      "image": {
+        "url": "https://images.unsplash.com/photo-1711992635262-78411abf4e33?ixid=M3wxMTYzMzIxfDB8MXxzZWFyY2h8MXx8YXN0ZXJvaWQlMjByb2NrJTIwc3BhY2V8ZW58MXwxfHx8MTc5NzMzMzE1MXww&ixlib=rb-4.1.0",
+        "kind": "unsplash",
+        "credit": "Photo by NASA Hubble Space Telescope on Unsplash",
+        "creditUrl": "https://unsplash.com/photos/a-large-rock-in-the-middle-of-a-space-filled-with-stars-yG6QsG8iCA0?utm_source=good_news_daily&utm_medium=referral",
+        "photographerUrl": "https://unsplash.com/@hubblespacetelescope?utm_source=good_news_daily&utm_medium=referral",
+        "alt": "a large rock in the middle of a space filled with stars",
+        "width": 2662,
+        "height": 3858
+      },
+      "score": 7
+    },
+    {
+      "id": "51de422eec49",
+      "slug": "alternative-bcg-strain-performs-as-well-as-standard-bladder",
+      "category": "health",
+      "headline": "Alternative BCG strain performs as well as standard bladder cancer treatment",
+      "summary": "A clinical trial found a second BCG strain, made in Japan, is no worse than the only FDA-approved strain for high-grade bladder cancer. The result points to a way to ease a decade-long shortage that has forced doctors to ration doses.",
+      "more": "Patients were assigned at random to receive either TICE or the Tokyo strain directly into the bladder. A survey from September 2026 found over half of the cancer centers that replied were short of BCG. Merck, the only US supplier, is building a $650 million plant, though its opening has been delayed again.",
+      "keywords": [
+        "bladder cancer",
+        "bcg shortage",
+        "bcg vaccine",
+        "tokyo-172",
+        "tice",
+        "merck",
+        "clinical trial"
+      ],
+      "stage": "clinical-trial",
+      "keyNumber": {
+        "value": "984",
+        "label": "eligible patients randomized in the trial"
+      },
+      "location": {
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Inside Precision Medicine",
+        "url": "https://www.insideprecisionmedicine.com/topics/patient-care/alternative-bcg-strain-could-ease-10-year-shortage-of-bladder-cancer-treatment/"
+      },
+      "publishedAt": "2026-12-14T16:00:37.000Z",
+      "image": {
+        "url": "https://www.insideprecisionmedicine.com/wp-content/uploads/2021/02/bladder-cancer-546435356-1024x1012.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Inside Precision Medicine",
+        "creditUrl": "https://www.insideprecisionmedicine.com/topics/patient-care/alternative-bcg-strain-could-ease-10-year-shortage-of-bladder-cancer-treatment/",
+        "alt": "Photo from the Inside Precision Medicine story",
+        "width": 1024,
+        "height": 1012
+      },
+      "score": 6
+    },
+    {
+      "id": "757c170a71f4",
+      "slug": "coin-sized-university-of-washington-helicopter-lifts-4-2-tim",
+      "category": "science",
+      "headline": "Coin-sized University of Washington helicopter lifts 4.2 times its weight",
+      "summary": "A University of Washington team has made a helicopter about the size of a coin, weighing one gram. In tethered tests it generated lift up to 4.2 times its own weight, as described in a Science Advances paper.",
+      "more": "The team named the device Coin-Copter, and it is only slightly wider than a quarter. Tiny motors become less efficient as they get smaller, so the team kept one bigger motor driving a single rotor. A light bar spinning beside the rotor steadies it, since the rotor alone is unstable.",
+      "keywords": [
+        "coin-sized helicopter",
+        "micro drone",
+        "flybar",
+        "university of washington",
+        "science advances",
+        "small drones",
+        "rotor design"
+      ],
+      "stage": "early-research",
+      "keyNumber": {
+        "value": "4.2 times",
+        "label": "its own weight in lift during tethered tests"
+      },
+      "location": {
+        "label": null,
+        "countryCode": "US",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Interesting Engineering",
+        "url": "https://interestingengineering.com/ai-robotics/coin-sized-helicopter-1-gram-lifts-4-times-weight"
+      },
+      "publishedAt": "2026-12-15T10:46:00.000Z",
+      "image": {
+        "url": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/mini-helicopter.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Interesting Engineering",
+        "creditUrl": "https://interestingengineering.com/ai-robotics/coin-sized-helicopter-1-gram-lifts-4-times-weight",
+        "alt": "Photo from the Interesting Engineering story",
+        "width": 1920,
+        "height": 1080
+      },
+      "score": 6
+    },
+    {
+      "id": "5ffe6da722db",
+      "slug": "sound-is-helping-restore-damaged-reefs-off-feridhoo-island",
+      "category": "planet",
+      "headline": "Sound is helping restore damaged reefs off Feridhoo Island",
+      "summary": "A coral project on Feridhoo Island in the Maldives is working to revive damaged reefs. Sound equipment has been placed on the reef as part of the Coral Sonic Resilience initiative, the first try of its kind in an existing coral restoration project.",
+      "more": "Tiny coral pieces are first grown in nursery structures, which speed their growth, before being moved onto the damaged reef. Bleaching in 1998 and 2016 left over 98% of branching corals dead. The Maldives has hosted coral restoration work for decades, and this project opened in 2022.",
+      "keywords": [
+        "coral restoration",
+        "maldives",
+        "coral reefs",
+        "underwater sound",
+        "feridhoo island",
+        "reef restoration",
+        "ari atoll"
+      ],
+      "stage": "happening-now",
+      "keyNumber": {
+        "value": "98%",
+        "label": "of branching corals died in 1998 and 2016 bleaching"
+      },
+      "location": {
+        "label": "Feridhoo, Maldives",
+        "countryCode": "MV",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Inter Press Service",
+        "url": "https://www.ipsnews.net/2026/12/restoring-reefs-with-sound-a-sustainable-first-in-the-maldives/"
+      },
+      "publishedAt": "2026-12-15T07:45:38.000Z",
+      "image": {
+        "url": "https://www.ipsnews.net/Library/2026/12/Totem1.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Inter Press Service",
+        "creditUrl": "https://www.ipsnews.net/2026/12/restoring-reefs-with-sound-a-sustainable-first-in-the-maldives/",
+        "alt": "Photo from the Inter Press Service story",
+        "width": 630,
+        "height": 420
+      },
+      "score": 6
+    },
+    {
+      "id": "3a64c4e8909a",
+      "slug": "lab-film-made-from-plant-fibers-cools-electronics-without-po",
+      "category": "science",
+      "headline": "Lab film made from plant fibers cools electronics without power",
+      "summary": "Researchers at DGIST in South Korea have built a flexible film that cools hot electronics with no fans, pumps or outside energy. In lab tests, it lowered surface temperatures by as much as 18.2°C, about 33°F.",
+      "more": "The film soaks up moisture from the air, even when it is dry, then gives it off as vapor once the device warms. Data centers feel heat most, and the IEA put their 2024 electricity use at about 415 terawatt-hours, roughly 1.5% of the world total. Most current cooling needs outside energy, and fans, pumps and chilled water systems also use large amounts of water.",
+      "keywords": [
+        "self-cooling film",
+        "electronics cooling",
+        "plant fibers",
+        "dgist",
+        "south korea",
+        "data centers",
+        "passive cooling",
+        "overheating chips"
+      ],
+      "stage": "early-research",
+      "keyNumber": {
+        "value": "18.2°C",
+        "label": "drop in surface temperature in lab tests"
+      },
+      "location": {
+        "label": "South Korea",
+        "countryCode": "KR",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Happy Eco News",
+        "url": "https://happyeconews.com/this-self-cooling-film/"
+      },
+      "publishedAt": "2026-12-15T09:00:00.000Z",
+      "image": {
+        "url": "https://happyeconews.com/wp-content/uploads/2026/11/winston-chen-iZe21DzHnUg-unsplash.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Happy Eco News",
+        "creditUrl": "https://happyeconews.com/this-self-cooling-film/",
+        "alt": "Photo from the Happy Eco News story",
+        "width": 7008,
+        "height": 4672
+      },
+      "score": 6
+    },
+    {
+      "id": "7422c29935ab",
+      "slug": "study-links-pregnancy-tiredness-to-low-iron-stores-without-a",
+      "category": "health",
+      "headline": "Study links pregnancy tiredness to low iron stores without anemia",
+      "summary": "A study of pregnant women in South Florida found that 89% of those without anemia still had low iron stores. Among women with low iron, those given IV iron reported less fatigue than those who were not.",
+      "more": "A routine anemia screen based only on hemoglobin would miss these cases. Doctors rather than researchers decided who got the infusions, so the fatigue result shows a link, not proof. The findings were presented at the American Society of Hematology meeting in New Orleans on December 13 and are not yet published in a peer-reviewed journal.",
+      "keywords": [
+        "pregnancy fatigue",
+        "iron deficiency",
+        "anemia",
+        "iv iron",
+        "south florida",
+        "pregnant women",
+        "ferritin"
+      ],
+      "stage": "clinical-trial",
+      "keyNumber": {
+        "value": "89%",
+        "label": "of non-anemic pregnant women had low iron stores"
+      },
+      "location": {
+        "label": "South Florida, United States",
+        "countryCode": "US",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Earth.com",
+        "url": "https://www.earth.com/science/pregnancy-fatigue-may-be-linked-to-low-iron-even-without-anemia/"
+      },
+      "publishedAt": "2026-12-14T13:41:06.000Z",
+      "image": {
+        "url": "https://cff2.earth.com/media-2026/2026/12/14084051/pregnancy-fatigue.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Earth.com",
+        "creditUrl": "https://www.earth.com/science/pregnancy-fatigue-may-be-linked-to-low-iron-even-without-anemia/",
+        "alt": "Photo from the Earth.com story",
+        "width": 2500,
+        "height": 1695
+      },
+      "score": 6
+    },
+    {
+      "id": "071d51d9753f",
+      "slug": "sunlight-and-liquid-gallium-pull-precious-metals-from-e-wast",
+      "category": "science",
+      "headline": "Sunlight and liquid gallium pull precious metals from e-waste",
+      "summary": "Engineers at the University of Sydney have built a method that recovers gold, silver, platinum and palladium from discarded electronics. The metals come out at purities of up to 99.8%, using liquid gallium in place of toxic mercury and sunlight to finish the job.",
+      "more": "Formal recycling reaches under a quarter of the roughly 62 billion kilograms of e-waste produced each year. Old solar panels and gold-plated connectors were placed in the solution and sunlit, and the gallium soaked up their metal coatings in minutes. Each Australian household throws out roughly 20 kilograms of electronics yearly, nearly triple the worldwide figure.",
+      "whyItMatters": "Points toward a home-grown e-waste recycling industry in Australia",
+      "keywords": [
+        "e-waste recycling",
+        "gold recovery",
+        "liquid gallium",
+        "university of sydney",
+        "precious metals",
+        "solar panels",
+        "australia"
+      ],
+      "stage": "early-research",
+      "keyNumber": {
+        "value": "99.8%",
+        "label": "purity of metals recovered from e-waste"
+      },
+      "location": {
+        "label": "Sydney, Australia",
+        "countryCode": "AU",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Saur Energy International",
+        "url": "https://www.saurenergy.com/solar-energy-news/liquid-gallium-based-process-recovers-up-to-998-pure-metals-from-e-waste-study-12910618"
+      },
+      "publishedAt": "2026-12-15T08:45:45.000Z",
+      "image": {
+        "url": "https://img-cdn.publive.online/fit-in/1280x960/saur-energy/media/media_files/2026/12/15/electronic-waste-2026-12-15-12-48-43.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Saur Energy International",
+        "creditUrl": "https://www.saurenergy.com/solar-energy-news/liquid-gallium-based-process-recovers-up-to-998-pure-metals-from-e-waste-study-12910618",
+        "alt": "Photo from the Saur Energy International story",
+        "width": 1280,
+        "height": 720
+      },
+      "score": 6
+    },
+    {
+      "id": "82a13d81fed8",
+      "slug": "maldives-lagoon-confirmed-as-its-first-manta-ray-nursery",
+      "category": "planet",
+      "headline": "Maldives lagoon confirmed as its first manta ray nursery",
+      "summary": "Researchers have confirmed Maamunagau Lagoon in the Maldives as a manta ray nursery, the first in the country and only the sixth known worldwide. The case rests on repeat visits: 88.1% of the 42 first-year reef mantas identified there were seen more than once.",
+      "more": "To qualify, researchers had to show that young mantas were more common there than elsewhere, stayed for long periods, and came back across years. Because acoustic tags are banned in the Maldives, the team relied on 366 underwater video surveys from 2019 to 2022 and a photo database. Spot patterns on each animal's underside act as an identity mark, so one clear photo can single out a specific manta.",
+      "keywords": [
+        "manta rays",
+        "manta ray nursery",
+        "maldives",
+        "maamunagau lagoon",
+        "raa atoll",
+        "marine conservation",
+        "manta trust",
+        "sharks and rays"
+      ],
+      "stage": "milestone",
+      "keyNumber": {
+        "value": "88.1%",
+        "label": "of 42 first-year reef mantas seen more than once"
+      },
+      "location": {
+        "label": "Maamunagau Lagoon, Maldives",
+        "countryCode": "MV",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "The Optimist Daily",
+        "url": "https://www.optimistdaily.com/2026/12/the-maldives-just-confirmed-one-of-only-six-known-manta-ray-nurseries/"
+      },
+      "publishedAt": "2026-12-15T00:00:09.000Z",
+      "image": {
+        "url": "https://www.optimistdaily.com/wp-content/uploads/manta-ray-and-deep-seafloor-Depositphotos_86539864_S.jpg",
+        "kind": "publisher",
+        "credit": "Photo: The Optimist Daily",
+        "creditUrl": "https://www.optimistdaily.com/2026/12/the-maldives-just-confirmed-one-of-only-six-known-manta-ray-nurseries/",
+        "alt": "Photo from the The Optimist Daily story",
+        "width": 1000,
+        "height": 667
+      },
+      "score": 6
+    },
+    {
+      "id": "51e609be957a",
+      "slug": "free-blood-pressure-program-in-south-carolina-passes-12-000",
+      "category": "health",
+      "headline": "Free blood pressure program in South Carolina passes 12,000 people",
+      "summary": "The American Heart Association's free blood pressure program in the Lowcountry has now helped more than 12,000 people check and manage their readings. New monitoring stations have opened at churches, libraries, community centers and clinics to make checks easier.",
+      "more": "High blood pressure is often called a silent killer because it can go unnoticed, and it is a major cause of death in South Carolina. About one in three South Carolinians has been told by a doctor they have hypertension, and thousands more have it without knowing. Libraries, churches, clinics and community centers now host monitoring stations or kit loans, and Blackbaud and MUSC Health support the work.",
+      "whyItMatters": "Untreated high blood pressure can cause heart attack and stroke.",
+      "keywords": [
+        "blood pressure",
+        "hypertension",
+        "south carolina",
+        "lowcountry",
+        "american heart association",
+        "heart health",
+        "free health checks"
+      ],
+      "stage": "happening-now",
+      "keyNumber": {
+        "value": "12,000",
+        "label": "people helped by the free monitoring program"
+      },
+      "location": {
+        "label": "Lowcountry, South Carolina",
+        "countryCode": "US",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "American Heart Association",
+        "url": "https://newsroom.heart.org/local-news/blood-pressure-monitoring-program-expands-across-the-lowcountry-surpasses-12-000-individuals-served"
+      },
+      "publishedAt": "2026-12-14T13:12:00.000Z",
+      "image": {
+        "url": "https://iprsoftwaremedia.com/67/files/202611/f3d76f166a9194a45a7327c81b9c93bc/6b1fed763d63327096fea739_BP%20Station%20-%20Ashley%20River%20Library/BP%20Station%20-%20Ashley%20River%20Library_hero.jpg?v=dd48a2f6-9a77-4b09-ac68-bc62175fa76a",
+        "kind": "publisher",
+        "credit": "Photo: American Heart Association",
+        "creditUrl": "https://newsroom.heart.org/local-news/blood-pressure-monitoring-program-expands-across-the-lowcountry-surpasses-12-000-individuals-served",
+        "alt": "Photo from the American Heart Association story",
+        "width": 850,
+        "height": 565
+      },
+      "score": 6
+    },
+    {
+      "id": "e86705813e88",
+      "slug": "peak-quantum-builds-error-protection-into-quantum-chips",
+      "category": "science",
+      "headline": "Peak Quantum builds error protection into quantum chips",
+      "summary": "Peak Quantum, a startup spun out of the Technical University of Munich, makes superconducting processors that guard against errors in the hardware itself. It already takes commercial orders and ships chips to customers in research and industry.",
+      "more": "Most existing approaches fix errors afterward using intricate correction routines, while this one tries to prevent them from the outset. Each qubit is sturdier, so fewer of them are needed to reach the same computing power. Garching is one of three planned European sites, where a pilot line for superconducting circuits is being set up under an EU Chips Act project. An international team founded the company in 2024 after years of research at the Walther-Meißner-Institute.",
+      "keywords": [
+        "quantum computing",
+        "quantum chips",
+        "error correction",
+        "peak quantum",
+        "superconducting qubits",
+        "garching",
+        "technical university munich"
+      ],
+      "stage": "happening-now",
+      "location": {
+        "label": "Garching, Germany",
+        "countryCode": "DE",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Technical University of Munich",
+        "url": "https://www.tum.de/en/news-and-events/all-news/press-releases/details/error-protection-built-into-quantum-chips"
+      },
+      "publishedAt": "2026-12-15T08:11:00.000Z",
+      "image": {
+        "url": "https://www.tum.de/fileadmin/_processed_/b/6/csm_DSC01601__2__bearb_Peak_Quantum_a28b263b40.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Technical University of Munich",
+        "creditUrl": "https://www.tum.de/en/news-and-events/all-news/press-releases/details/error-protection-built-into-quantum-chips",
+        "alt": "Photo from the Technical University of Munich story",
+        "width": 1200,
+        "height": 675
+      },
+      "score": 6
+    },
+    {
+      "id": "c3ca44cb4abd",
+      "slug": "excavation-uncovers-large-etruscan-sanctuary-near-lake-bolse",
+      "category": "learning",
+      "headline": "Excavation uncovers large Etruscan sanctuary near Lake Bolsena",
+      "summary": "Renewed excavations near Lake Bolsena in central Italy have uncovered a religious complex used from the Etruscan period into Roman times. An older structure found beneath it is provisionally dated to the late fourth century BC.",
+      "more": "Finds include altars with votive offerings still in place, miniature vessels, coins and numerous oil lamps. Inscriptions naming the goddess Cavatha, linked to both sky and underworld powers, shed light on local worship. The research runs until November 2029 and will examine how the site developed and how Etruria changed under Rome.",
+      "whyItMatters": "Earlier digs had been thought to have excavated almost everything here.",
+      "keywords": [
+        "etruscan",
+        "bolsena",
+        "lake bolsena",
+        "etruscan sanctuary",
+        "italy archaeology",
+        "roman conquest",
+        "ancient religion",
+        "cavatha"
+      ],
+      "stage": "milestone",
+      "location": {
+        "label": "Bolsena, Italy",
+        "countryCode": "IT",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Archaeology Wiki",
+        "url": "https://www.archaeology.wiki/blog/2026/12/15/monumental-etruscan-sanctuary-unearthed-at-bolsena/"
+      },
+      "publishedAt": "2026-12-15T10:10:18.000Z",
+      "image": {
+        "url": "https://www.archaeology.wiki/wp-content/uploads/2026/12/Pozzarello.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Archaeology Wiki",
+        "creditUrl": "https://www.archaeology.wiki/blog/2026/12/15/monumental-etruscan-sanctuary-unearthed-at-bolsena/",
+        "alt": "Photo from the Archaeology Wiki story",
+        "width": 1280,
+        "height": 796
+      },
+      "score": 6
+    },
+    {
+      "id": "1aea48e8d5fa",
+      "slug": "east-kilbride-trains-see-350-000-extra-journeys-in-year-afte",
+      "category": "community",
+      "headline": "East Kilbride trains see 350,000 extra journeys in year after upgrade",
+      "summary": "Passenger numbers on the East Kilbride line rose by 350,000 in the year after its £144m electrification was completed. The total has now passed 2.7 million passenger journeys.",
+      "more": "Hairmyres and East Kilbride gained new stations, and about 22km of track was electrified. Giffnock station now has a footbridge fitted with lifts, and several other stations were made easier to reach. To mark the anniversary, a mural by artist Michael Corr was unveiled at East Kilbride station on 11 December, designed with pupils from two local primary schools.",
+      "keywords": [
+        "east kilbride",
+        "rail electrification",
+        "scotrail",
+        "network rail",
+        "train passengers",
+        "railway upgrade",
+        "hairmyres"
+      ],
+      "stage": "happening-now",
+      "keyNumber": {
+        "value": "350,000",
+        "label": "extra passenger journeys one year after electrification"
+      },
+      "location": {
+        "label": "East Kilbride, United Kingdom",
+        "countryCode": "GB",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "RailAdvent",
+        "url": "https://www.railadvent.co.uk/2026/12/east-kilbride-railway-upgrade-celebrates-first-anniversary-with-passenger-numbers-on-the-rise.html"
+      },
+      "publishedAt": "2026-12-15T10:03:44.000Z",
+      "image": {
+        "url": "https://www.railadvent.co.uk/wp-content/uploads/2026/12/East-Kilbride-Station-Mural.jpg",
+        "kind": "publisher",
+        "credit": "Photo: RailAdvent",
+        "creditUrl": "https://www.railadvent.co.uk/2026/12/east-kilbride-railway-upgrade-celebrates-first-anniversary-with-passenger-numbers-on-the-rise.html",
+        "alt": "Photo from the RailAdvent story",
+        "width": 1280,
+        "height": 960
+      },
+      "score": 6
+    },
+    {
+      "id": "7be5ab55a3a6",
+      "slug": "artists-sink-22-concrete-cars-off-miami-to-grow-a-coral-gard",
+      "category": "planet",
+      "headline": "Artists sink 22 concrete cars off Miami to grow a coral garden",
+      "summary": "In October 2025, a crew placed 22 solid concrete cars on the seafloor about 700 feet off the coast of Miami, Florida. The sculpture, called Concrete Coral, is the first installation of the REEFLINE project, which aims to host native coral.",
+      "more": "The full REEFLINE plan envisions seven miles of art installations along the Miami coast, each also a platform for native coral. Once in place, the cars serve as soil for a new coral garden, with volunteer divers, including marine biologists, attaching native coral. Getting the project off the ground took five to six years of regulatory permits and engineering around complex ocean conditions.",
+      "whyItMatters": "Florida reefs have lost up to 90% of their coral cover since the 1970s.",
+      "keywords": [
+        "coral reef",
+        "miami florida",
+        "artificial reef",
+        "reefline",
+        "concrete coral",
+        "coral restoration",
+        "public art"
+      ],
+      "stage": "happening-now",
+      "keyNumber": {
+        "value": "22",
+        "label": "sunken concrete cars on the seafloor"
+      },
+      "location": {
+        "label": "Miami, Florida",
+        "countryCode": "US",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Upworthy",
+        "url": "https://www.upworthy.com/artists-sunk-22-cars-off-the-coast-of-miami-a-year-later-theyve-become-a-thriving-habitat/"
+      },
+      "publishedAt": "2026-12-14T17:15:53.000Z",
+      "image": {
+        "url": "https://www.upworthy.com/wp-content/uploads/sites/2/2026/12/reefline-miami.jpg?w=1200&quality=82",
+        "kind": "publisher",
+        "credit": "Photo: Upworthy",
+        "creditUrl": "https://www.upworthy.com/artists-sunk-22-cars-off-the-coast-of-miami-a-year-later-theyve-become-a-thriving-habitat/",
+        "alt": "Photo from the Upworthy story",
+        "width": 1200,
+        "height": 800
+      },
+      "score": 6
+    },
+    {
+      "id": "2835ad215125",
+      "slug": "china-s-tallest-dam-starts-full-operation-on-the-dadu-river",
+      "category": "energy",
+      "headline": "China's tallest dam starts full operation on the Dadu River",
+      "summary": "China's Shuangjiangkou hydropower station on the Dadu River has finished its final generator test and is now operating at full scale. With a capacity of 2,000 megawatts, it can produce about 7.7 billion kilowatt-hours of electricity each year.",
+      "more": "The dam stands 1,033 feet (315 meters) tall by design, making it the tallest dam in the world. At full output, each of the four turbines can power roughly 2,500 homes for a month. The station also regulates river flow, expected to add 6.6 billion kilowatt-hours yearly at 20 downstream plants.",
+      "whyItMatters": "China Energy says it replaces 2.96 million metric tons of coal yearly.",
+      "keywords": [
+        "hydropower",
+        "china",
+        "dadu river",
+        "dam",
+        "renewable energy",
+        "sichuan",
+        "clean electricity"
+      ],
+      "stage": "happening-now",
+      "keyNumber": {
+        "value": "1,033 feet",
+        "label": "design height of the world's tallest dam"
+      },
+      "location": {
+        "label": "Sichuan, China",
+        "countryCode": "CN",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Interesting Engineering",
+        "url": "https://interestingengineering.com/energy/china-tallest-hydropower-station-operation"
+      },
+      "publishedAt": "2026-12-14T19:51:58.000Z",
+      "image": {
+        "url": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/worlds-dam.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Interesting Engineering",
+        "creditUrl": "https://interestingengineering.com/energy/china-tallest-hydropower-station-operation",
+        "alt": "Photo from the Interesting Engineering story",
+        "width": 1920,
+        "height": 1080
+      },
+      "score": 6
+    },
+    {
+      "id": "c39c455d9d4b",
+      "slug": "funding-from-ksrelief-reaches-millions-of-children-with-poli",
+      "category": "health",
+      "headline": "Funding from KSrelief reaches millions of children with polio vaccines",
+      "summary": "Money from KSrelief, Saudi Arabia's aid centre, is helping governments in Africa and Asia reach millions of children with polio vaccines. Over the past 18 months, that support reached children in 27 countries, including areas hit by conflict and emergencies.",
+      "more": "In Pakistan and Afghanistan, where wild poliovirus is still found, repeated drives reached nearly 57 million children under five. Pakistan accounted for 44.8 million of those children and Afghanistan for 12.1 million. This partnership is part of a US$ 500 million pledge that Saudi Arabia announced in 2024.",
+      "keywords": [
+        "polio",
+        "polio vaccines",
+        "ksrelief",
+        "saudi arabia",
+        "africa",
+        "asia",
+        "child immunization"
+      ],
+      "stage": "happening-now",
+      "keyNumber": {
+        "value": "57 million",
+        "label": "children under five reached by repeated polio vaccination drives"
+      },
+      "location": {
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Global Polio Eradication Initiative",
+        "url": "https://polioeradication.org/news/ksrelief-support-helps-bring-polio-vaccines-and-essential-health-services-to-millions-of-children-across-africa-and-asia/"
+      },
+      "publishedAt": "2026-12-14T12:18:06.000Z",
+      "image": {
+        "url": "https://polioeradication.org/wp-content/uploads/2026/12/Laos-UNICEF-UNI990260-Phiennachit.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Global Polio Eradication Initiative",
+        "creditUrl": "https://polioeradication.org/news/ksrelief-support-helps-bring-polio-vaccines-and-essential-health-services-to-millions-of-children-across-africa-and-asia/",
+        "alt": "Photo from the Global Polio Eradication Initiative story",
+        "width": 1601,
+        "height": 1028
+      },
+      "score": 6
+    },
+    {
+      "id": "a8a008f56794",
+      "slug": "eating-closest-to-planetary-health-diet-linked-to-40-lower-s",
+      "category": "wellbeing",
+      "headline": "Eating closest to Planetary Health Diet linked to 40% lower stroke risk",
+      "summary": "Among 364,745 adults in Europe, those eating closest to the 2025 EAT-Lancet Planetary Health Diet had 40% lower stroke risk. Heart disease risk fell only in adults under 60.",
+      "more": "Diets with fewer animal foods were estimated to have smaller environmental footprints.",
+      "keywords": [
+        "planetary health diet",
+        "stroke risk",
+        "heart disease",
+        "eat-lancet",
+        "animal foods",
+        "european diet",
+        "environmental footprint"
+      ],
+      "stage": "early-research",
+      "keyNumber": {
+        "value": "40%",
+        "label": "lower stroke risk for closest diet matches"
+      },
+      "location": {
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "News-Medical",
+        "url": "https://www.news-medical.net/news/20261214/People-who-followed-the-Planetary-Health-Diet-most-closely-had-a-4025-lower-stroke-risk.aspx"
+      },
+      "publishedAt": "2026-12-14T23:07:00.000Z",
+      "image": {
+        "url": "https://www.news-medical.net/images/news/ImageForNews_854240_17972890895095248.jpg",
+        "kind": "publisher",
+        "credit": "Photo: News-Medical",
+        "creditUrl": "https://www.news-medical.net/news/20261214/People-who-followed-the-Planetary-Health-Diet-most-closely-had-a-4025-lower-stroke-risk.aspx",
+        "alt": "Photo from the News-Medical story",
+        "width": 2000,
+        "height": 1333
+      },
+      "score": 7
+    },
+    {
+      "id": "b2769bf238d9",
+      "slug": "nasa-images-show-solar-wind-in-3d-for-the-first-time",
+      "category": "science",
+      "headline": "NASA images show solar wind in 3D for the first time",
+      "summary": "Researchers have produced the first 3D pictures of solar wind, a steady outflow of charged particles from the sun. NASA's PUNCH mission traced how this plasma leaves the sun's outer atmosphere, and researchers say the images can help forecast hazardous space weather.",
+      "more": "Four suitcase-sized satellites in low Earth orbit photograph the entire inner solar system once every four minutes. NASA sent the mission up in March 2025 to learn how the solar wind takes shape and affects other worlds. Solar outbursts that reach Earth can light up the poles with auroras but also disrupt electronics in orbit and on the ground.",
+      "keywords": [
+        "solar wind",
+        "nasa",
+        "punch mission",
+        "sun",
+        "space weather",
+        "solar flares",
+        "auroras"
+      ],
+      "stage": "milestone",
+      "location": {
+        "label": "Global",
+        "isGlobal": true
+      },
+      "source": {
+        "name": "Live Science",
+        "url": "https://www.livescience.com/space/electrifying-new-nasa-video-captures-solar-wind-in-3d-for-the-first-time"
+      },
+      "publishedAt": "2026-12-14T20:06:41.000Z",
+      "image": {
+        "url": "https://cdn.mos.cms.futurecdn.net/J7G6w9BFS9PwCraTg2KM8V-1920-80.png",
+        "kind": "publisher",
+        "credit": "Photo: Live Science",
+        "creditUrl": "https://www.livescience.com/space/electrifying-new-nasa-video-captures-solar-wind-in-3d-for-the-first-time",
+        "alt": "Photo from the Live Science story",
+        "width": 1024,
+        "height": 1020
+      },
+      "score": 6
+    },
+    {
+      "id": "c0cddf7e692b",
+      "slug": "ancient-australians-hunted-a-wide-range-of-animals-by-choice",
+      "category": "learning",
+      "headline": "Ancient Australians hunted a wide range of animals by choice, study finds",
+      "summary": "People in ancient Australia chose a broad mix of prey nearly 50,000 years ago, guided by detailed ecological knowledge. The finding challenges the long-held idea that early humans only widened their diets when their favored foods ran short.",
+      "more": "At Riwi, a rock shelter near the Great Sandy Desert, people 45,000 years ago ate a remarkable mix including wallabies, echidnas and snakes. Remains on Barrow Island, then linked to the mainland, suggest people ate turtles and reef fish and chose only the most nutritious body parts. Researchers say archaeologists worldwide should rethink how they read diet variety in past societies.",
+      "whyItMatters": "A varied diet was a sign of plenty, not hardship, for these hunters.",
+      "keywords": [
+        "ancient australia",
+        "first nations hunting",
+        "ancient diet",
+        "barrow island",
+        "riwi rock shelter",
+        "archaeology",
+        "prehistoric food"
+      ],
+      "stage": "early-research",
+      "location": {
+        "label": "Western Australia, Australia",
+        "countryCode": "AU",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "ScienceDaily",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261213004658.htm"
+      },
+      "publishedAt": "2026-12-14T10:57:00.000Z",
+      "image": {
+        "url": "https://www.sciencedaily.com/images/1920/ancient-hunter-eating-meat.webp",
+        "kind": "publisher",
+        "credit": "Photo: ScienceDaily",
+        "creditUrl": "https://www.sciencedaily.com/releases/2026/12/261213004658.htm",
+        "alt": "Photo from the ScienceDaily story",
+        "width": 1920,
+        "height": 1080
+      },
+      "score": 6
+    },
+    {
+      "id": "5bba38bae6aa",
+      "slug": "ontario-restores-northlander-passenger-trains-after-14-years",
+      "category": "community",
+      "headline": "Ontario restores Northlander passenger trains after 14 years",
+      "summary": "Passenger trains are running again on the Northlander, a line the previous government cancelled 14 years ago. The route covers over 800 kilometers with 16 stops from Toronto to Cochrane.",
+      "more": "Service currently runs four return trips a week, linking to bus routes and the Polar Bear Express in Cochrane. The province says it has put more than C$100 million (US$69.4 million) into rail upgrades, new stations, platforms and shelters along the line. Each train has 169 seats, along with accessible seating, washrooms and charging ports.",
+      "whyItMatters": "Northern towns like Timmins and North Bay regain rail links to the rest of Ontario.",
+      "keywords": [
+        "northlander",
+        "passenger rail",
+        "ontario trains",
+        "toronto cochrane",
+        "ontario northland",
+        "northern ontario",
+        "rail service"
+      ],
+      "stage": "milestone",
+      "keyNumber": {
+        "value": "16 stops",
+        "label": "between Toronto and Cochrane"
+      },
+      "location": {
+        "label": "Ontario, Canada",
+        "countryCode": "CA",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Mass Transit",
+        "url": "https://www.masstransitmag.com/rail/infrastructure/news/55424851/infrastructure-ontario-government-of-ontario-northlander-begins-passenger-rail-service-for-first-time-in-14-years"
+      },
+      "publishedAt": "2026-12-14T15:15:45.000Z",
+      "image": {
+        "url": "https://img.masstransitmag.com/files/base/cygnus/mass/image/2026/12/6b200528ce2a32270369b2ce-69b8119f09fc2e24605375cb69650f4ee6931143f58f5897no.png",
+        "kind": "publisher",
+        "credit": "Photo: Mass Transit",
+        "creditUrl": "https://www.masstransitmag.com/rail/infrastructure/news/55424851/infrastructure-ontario-government-of-ontario-northlander-begins-passenger-rail-service-for-first-time-in-14-years",
+        "alt": "Photo from the Mass Transit story",
+        "width": 1280,
+        "height": 720
+      },
+      "score": 6
+    },
+    {
+      "id": "b104af1f2aa2",
+      "slug": "hanalei-ridge-once-eyed-for-resort-is-now-protected-for-good",
+      "category": "planet",
+      "headline": "Hanalei ridge once eyed for resort is now protected for good",
+      "summary": "Land on a ridge above Hanalei Bay in Hawaii, first set for an 86-unit resort, is now protected for good. Pierre Omidyar and his wife Pam gave all 122 acres to the Hawaiʻi Land Trust, which values the gift at $91.9 million.",
+      "more": "The preserve includes a fishpond whose sea wall dates back to around 1390, give or take 80 years, plus habitat for endangered waterbirds and bats. Along with the land, the couple provided seed funding and other support for its long-term care. Planning with North Shore elders begins in 2027, and community days are planned for January through March.",
+      "whyItMatters": "Residents who fish and gather there keep access to the shoreline path.",
+      "keywords": [
+        "hanalei",
+        "kauai",
+        "hawaii land trust",
+        "fishpond",
+        "land conservation",
+        "omidyar",
+        "shoreline preserve"
+      ],
+      "stage": "milestone",
+      "keyNumber": {
+        "value": "$91.9 million",
+        "label": "appraised value, the highest ever donated to the trust"
+      },
+      "location": {
+        "label": "Hanalei, Hawaii",
+        "countryCode": "US",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Good News Network",
+        "url": "https://www.goodnewsnetwork.org/hawaiian-land-preserve-hanalei/"
+      },
+      "publishedAt": "2026-12-14T17:02:06.000Z",
+      "image": {
+        "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/960px-Hanalei_Bay_Princeville_-_panoramio-1.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Good News Network",
+        "creditUrl": "https://www.goodnewsnetwork.org/hawaiian-land-preserve-hanalei/",
+        "alt": "Photo from the Good News Network story",
+        "width": 960,
+        "height": 640
+      },
+      "score": 6
+    },
+    {
+      "id": "6e5127c69276",
+      "slug": "kano-brings-16-of-19-regional-water-schemes-back-online",
+      "category": "poverty",
+      "headline": "Kano brings 16 of 19 regional water schemes back online",
+      "summary": "The Kano State Government says 16 of the state's 19 regional water schemes are now operational, up from just two. Only two were working when the current administration took office, and they ran at under 10 per cent of capacity.",
+      "more": "At Joda, repaired and new tubewells restored output to 9.6 million litres of water daily. Work is still under way at Chiromawa, Tiga-Tiga and Bunkure. Water-fetching points have opened in communities where networks were extended, so households without connections can still get water.",
+      "keywords": [
+        "kano water schemes",
+        "water supply",
+        "tubewells",
+        "safe drinking water",
+        "nigeria water",
+        "joda",
+        "water infrastructure"
+      ],
+      "stage": "milestone",
+      "keyNumber": {
+        "value": "16 of 19",
+        "label": "regional water schemes now operational across Kano state"
+      },
+      "location": {
+        "label": "Kano State, Nigeria",
+        "countryCode": "NG",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "AllAfrica",
+        "url": "https://allafrica.com/stories/202612150054.html"
+      },
+      "publishedAt": "2026-12-15T05:08:14.000Z",
+      "image": {
+        "url": "https://images.unsplash.com/photo-1590326845753-c4dd9431e592?ixid=M3wxMTYzMzIxfDB8MXxzZWFyY2h8MXx8dmlsbGFnZSUyMHdhdGVyJTIwcHVtcHxlbnwxfDF8fHwxNzk3MzMzMTUzfDA&ixlib=rb-4.1.0",
+        "kind": "unsplash",
+        "credit": "Photo by Arun Sharma on Unsplash",
+        "creditUrl": "https://unsplash.com/photos/green-plant-on-brown-pot-ySKPlMXW7mc?utm_source=good_news_daily&utm_medium=referral",
+        "photographerUrl": "https://unsplash.com/@arunwithideas?utm_source=good_news_daily&utm_medium=referral",
+        "alt": "green plant on brown pot",
+        "width": 3456,
+        "height": 5184
+      },
+      "score": 6
+    },
+    {
+      "id": "df93e7267dca",
+      "slug": "anker-solix-plug-in-batteries-generate-430-gwh-in-germany",
+      "category": "energy",
+      "headline": "Anker Solix plug-in batteries generate 430 GWh in Germany",
+      "summary": "Anker Solix says its Solarbank plug-in systems produced 430 GWh in Germany during 2026, a bit over double the 206 GWh of 2025. Anker estimates that power saved households about €142 million on electricity bills, compared with €64 million a year earlier.",
+      "more": "Growth came from new households joining and existing owners adding storage, with output rising 109% year on year. Owners of existing rooftop solar installations are now adding plug-in batteries to use more of their own power, a shift Anker targeted with its Solarbank Max AC. Anker says the average price used was about €0.33 per kWh, up from €0.31, assuming all the power is used on site.",
+      "keywords": [
+        "solar power",
+        "plug-in solar",
+        "balcony solar",
+        "home batteries",
+        "germany",
+        "anker solix",
+        "solarbank",
+        "energy storage"
+      ],
+      "stage": "happening-now",
+      "keyNumber": {
+        "value": "430 GWh",
+        "label": "of solar power generated across Germany in 2026"
+      },
+      "location": {
+        "label": "Germany",
+        "countryCode": "DE",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "ESS News",
+        "url": "https://www.ess-news.com/2026/12/14/anker-solix-reports-430-gwh-of-german-plug-in-solar-generation-in-2026-doubling-2025/"
+      },
+      "publishedAt": "2026-12-14T12:26:55.000Z",
+      "image": {
+        "url": "https://www.ess-news.com/wp-content/uploads/2026/04/anker-solix-solarbank-max-ac-1-1.jpg",
+        "kind": "publisher",
+        "credit": "Photo: ESS News",
+        "creditUrl": "https://www.ess-news.com/2026/12/14/anker-solix-reports-430-gwh-of-german-plug-in-solar-generation-in-2026-doubling-2025/",
+        "alt": "Photo from the ESS News story",
+        "width": 1020,
+        "height": 768
+      },
+      "score": 6
+    },
+    {
+      "id": "f3ab270f1347",
+      "slug": "new-mexico-offers-universal-childcare-as-states-seek-cheaper",
+      "category": "women",
+      "headline": "New Mexico offers universal childcare as states seek cheaper options",
+      "summary": "New Mexico offers a universal childcare model as other states look for ways to make care cheaper. Several new approaches across the US are aiming to bring childcare costs down and widen access for families.",
+      "keywords": [
+        "childcare",
+        "new mexico",
+        "universal childcare",
+        "affordable childcare",
+        "child care costs",
+        "us states",
+        "family policy"
+      ],
+      "stage": "happening-now",
+      "location": {
+        "label": "New Mexico, United States",
+        "countryCode": "US",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "The Christian Science Monitor",
+        "url": "https://www.csmonitor.com/USA/Society/2026/1214/universal-childcare-affordability-solutions?icid=rss"
+      },
+      "publishedAt": "2026-12-14T19:12:52.000Z",
+      "image": {
+        "url": "https://images.csmonitor.com/csm/2026/12/1210_NCHILDCARE_lede.jpg?alias=standard_900x600",
+        "kind": "publisher",
+        "credit": "Photo: The Christian Science Monitor",
+        "creditUrl": "https://www.csmonitor.com/USA/Society/2026/1214/universal-childcare-affordability-solutions?icid=rss",
+        "alt": "Photo from the The Christian Science Monitor story",
+        "width": 900,
+        "height": 600
+      },
+      "score": 6
+    },
+    {
+      "id": "e9957e548b0e",
+      "slug": "pomegranate-derived-compound-boosts-heart-function-in-animal",
+      "category": "health",
+      "headline": "Pomegranate-derived compound boosts heart function in animal studies",
+      "summary": "Urolithin A, a compound the body makes after eating pomegranates, raised measures of heart function by up to 80% in animal studies. It also reduced heart scarring and harmful enlargement, and helped lab-grown human heart tissue relax better.",
+      "more": "Gut bacteria turn plant compounds in pomegranates, walnuts and some berries into urolithin A, though people make different amounts. The team found it switches on a protein, PKG Iα, that helps control blood vessel function and heart muscle relaxation. This form of heart failure makes up about half of all cases, and it is linked to aging, high blood pressure and diabetes.",
+      "whyItMatters": "Nearly half a million people in the UK have this form of the condition.",
+      "keywords": [
+        "pomegranate",
+        "urolithin a",
+        "heart failure",
+        "heart function",
+        "gut bacteria",
+        "king's college london",
+        "heart stiffness"
+      ],
+      "stage": "early-research",
+      "keyNumber": {
+        "value": "80%",
+        "label": "improvement in heart function in animal experiments"
+      },
+      "location": {
+        "label": "London, United Kingdom",
+        "countryCode": "GB",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "ScienceDaily",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261212221851.htm"
+      },
+      "publishedAt": "2026-12-14T09:27:03.000Z",
+      "image": {
+        "url": "https://www.sciencedaily.com/images/1920/ripe-pomegranates.webp",
+        "kind": "publisher",
+        "credit": "Photo: ScienceDaily",
+        "creditUrl": "https://www.sciencedaily.com/releases/2026/12/261212221851.htm",
+        "alt": "Photo from the ScienceDaily story",
+        "width": 1920,
+        "height": 1080
+      },
+      "score": 6
+    }
+  ],
+  "affirmation": "Reefs are being coaxed back in two ways, by sound off Feridhoo and by sunken cars off Miami.",
+  "counts": {
+    "health": 6,
+    "science": 7,
+    "planet": 4,
+    "energy": 3,
+    "progress": 0,
+    "community": 2,
+    "wellbeing": 1,
+    "kindness": 0,
+    "animals": 0,
+    "learning": 2,
+    "women": 1,
+    "poverty": 1
+  }
+}
