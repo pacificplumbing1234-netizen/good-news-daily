@@ -2,20 +2,19 @@
   "items": [
     {
       "item": {
-        "id": "b59d6d4a7a32",
-        "title": "Hollywood-style motion capture creates first 3D movies of 78,000 people's hearts",
-        "url": "https://medicalxpress.com/news/2026-12-hollywood-style-motion-capture-3d.html",
-        "sourceId": "medicalxpress-genetics",
-        "sourceName": "Medical Xpress",
+        "id": "da996a3d37b5",
+        "title": "NASA’s Roman Telescope reveals the orion nebula bursting with newborn stars",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261212012822.htm",
+        "sourceId": "sciencedaily-science",
+        "sourceName": "ScienceDaily",
         "rssCategories": [],
-        "publishedAt": "2026-12-14T14:40:06.000Z",
-        "description": "Researchers at the Medical Research Council (MRC) Laboratory of Medical Sciences have carried out the largest study of how hearts beat, working with a film visual effects company and using artificial intelligence (AI) to turn more than 78,000 people's MRI scans into 3D movies of the heart in motion. The AI linked subtle changes in how the heart moves to future risk of major heart events. The scientists hope this could help doctors better assess risk from routine patient scans in the future.",
-        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/hollywood-style-motion.jpg"
+        "publishedAt": "2026-12-15T11:21:03.000Z",
+        "description": "NASA’s Roman Space Telescope has pierced the dusty veil of the Orion Nebula, revealing newborn stars, planet-forming disks, and spectacular stellar jets across an unprecedented high-resolution panorama. Captured in just 10 hours, the image offers an extraordinary window into the birth of stars and planetary systems."
       },
       "score": 7,
-      "category": "health",
-      "reason": "Largest heart study, 78,000 scans, predicts major heart risk",
-      "keptOn": "2026-12-14"
+      "category": "science",
+      "reason": "Striking space telescope image of newborn stars in Orion",
+      "keptOn": "2026-12-15"
     },
     {
       "item": {
@@ -72,6 +71,127 @@
     },
     {
       "item": {
+        "id": "f0521cb42218",
+        "title": "Etavopivat reduces pain crises and improves hemoglobin in people with sickle cell disease",
+        "url": "https://medicalxpress.com/news/2026-12-etavopivat-pain-crises-hemoglobin-people.html",
+        "sourceId": "medicalxpress",
+        "sourceName": "Medical Xpress",
+        "rssCategories": [],
+        "publishedAt": "2026-12-15T13:30:03.000Z",
+        "description": "People living with sickle cell disease who received the experimental drug etavopivat had a significantly lower annual rate of vaso-occlusive crises (VOCs) and were more likely to experience an increase in hemoglobin levels, meeting the co-primary endpoints of a phase 3 trial presented at the 68th American Society of Hematology (ASH) Annual Meeting and Exposition.",
+        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2021/sickle-cell-disease.jpg"
+      },
+      "score": 6,
+      "category": "health",
+      "reason": "Trial beats standard on sickle cell pain crises",
+      "keptOn": "2026-12-15"
+    },
+    {
+      "item": {
+        "id": "b984af796de3",
+        "title": "Archaeologists Are Unearthing a Massive 1,000-Year-Old Cathedral in Sudan That May Have Been a Medieval Seat of Christian Power Along the Nile",
+        "url": "https://www.smithsonianmag.com/smart-news/archaeologists-are-unearthing-a-massive-1000-year-old-cathedral-in-sudan-a-medieval-seat-of-christian-power-along-the-nile-180990052/",
+        "sourceId": "smithsonian-smart-news",
+        "sourceName": "Smithsonian Magazine",
+        "rssCategories": [],
+        "publishedAt": "2026-12-15T13:15:00.000Z",
+        "description": "After a nearly three-year hiatus imposed by Sudan's civil war, researchers have resumed their excavations of the Great Church of Jesus. Their most recent dig uncovered a large staircase that allowed them to access the cathedral's original floor level for the first time",
+        "imageUrl": "https://th-thumbnailer.cdn-si-edu.com/EwFgWbAB3EMgen_4P2JuiL34IA4=/420x240/filters:focal(500x376:501x377)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/c2/35/c235b8cf-ddc3-41e7-95fd-0dc315b129f0/hwc-cccwaaad-7a.jpg"
+      },
+      "score": 6,
+      "category": "learning",
+      "reason": "Vivid archaeological find of a 1,000-year-old cathedral in Sudan",
+      "keptOn": "2026-12-15"
+    },
+    {
+      "item": {
+        "id": "7d4516f98475",
+        "title": "A massive galaxy cluster discovered in the early universe sets a new distance record",
+        "url": "https://phys.org/news/2026-12-massive-galaxy-cluster-early-universe.html",
+        "sourceId": "physorg",
+        "sourceName": "Phys.org",
+        "rssCategories": [
+          "Galaxies & Cosmology"
+        ],
+        "publishedAt": "2026-12-15T13:00:04.000Z",
+        "description": "The study of galaxy clusters reveals how large structures formed in the universe. Massive galaxies in the cores of local galaxy clusters are mostly \"quiet\" because they don't make new stars so often. Studies suggest that most of the star formation in a typical galaxy cluster happened in the early universe by redshift 3. However, very distant clusters are hard to find and also rare.",
+        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/a-massive-galaxy-clust.jpg"
+      },
+      "score": 6,
+      "category": "science",
+      "reason": "Record-distance galaxy cluster discovery in the early universe",
+      "keptOn": "2026-12-15"
+    },
+    {
+      "item": {
+        "id": "78760fa9c9f9",
+        "title": "A scorpion the size of a coffee table roamed Earth before trees existed",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261214203434.htm",
+        "sourceId": "sciencedaily-science",
+        "sourceName": "ScienceDaily",
+        "rssCategories": [],
+        "publishedAt": "2026-12-15T12:52:46.000Z",
+        "description": "Scientists have confirmed that a meter-long prehistoric predator was the largest scorpion ever known to exist, solving a fossil mystery that lasted more than 150 years. The enormous creature lived 415 million years ago, before trees had even evolved. Fossil evidence suggests it may have moved between water and land. Its remarkable size challenges long-standing assumptions about what allowed prehistoric creatures to become giants."
+      },
+      "score": 6,
+      "category": "science",
+      "reason": "Largest scorpion ever known, a record-setting fossil discovery",
+      "keptOn": "2026-12-15"
+    },
+    {
+      "item": {
+        "id": "d5e370baf8ec",
+        "title": "Earth’s oldest crystals are rewriting our planet’s origin story",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261212075415.htm",
+        "sourceId": "sciencedaily-science",
+        "sourceName": "ScienceDaily",
+        "rssCategories": [],
+        "publishedAt": "2026-12-15T12:37:07.000Z",
+        "description": "Ancient crystals from Western Australia have revealed compelling evidence that Earth may have been forming continents and recycling its crust more than 4 billion years ago. The discovery challenges longstanding theories about the young planet and suggests that habitable environments emerged remarkably early in Earth's history."
+      },
+      "score": 6,
+      "category": "science",
+      "reason": "Oldest crystals suggest early continents; changes origin understanding",
+      "keptOn": "2026-12-15"
+    },
+    {
+      "item": {
+        "id": "45b5718dbe90",
+        "title": "Scientists give robots glowing skin that lights up with every move",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261211205618.htm",
+        "sourceId": "sciencedaily-technology",
+        "sourceName": "ScienceDaily",
+        "rssCategories": [],
+        "publishedAt": "2026-12-15T12:17:26.000Z",
+        "description": "Scientists have developed flexible fibers that make soft robots glow as they move, allowing their movements to be tracked without batteries or complex electronics. The breakthrough could transform everything from wearable technology and artificial skin to medical and rescue robots."
+      },
+      "score": 6,
+      "category": "science",
+      "reason": "Striking lab invention for soft robots, early but a clear",
+      "keptOn": "2026-12-15"
+    },
+    {
+      "item": {
+        "id": "abc589091869",
+        "title": "China’s Deep-Sea Warrior submersible makes 1,000 dives, reaches depths of 1.4 miles",
+        "url": "https://interestingengineering.com/innovation/china-submersible-makes-1000-dives",
+        "sourceId": "interesting-engineering",
+        "sourceName": "Interesting Engineering",
+        "rssCategories": [
+          "Innovation"
+        ],
+        "publishedAt": "2026-12-15T11:46:57.000Z",
+        "description": "Two of China’s crewed submersibles have collectively spent more than 2,000 hours underwater so far...",
+        "detail": "Two of China’s crewed submersibles have collectively spent more than 2,000 hours underwater so far in 2026, completing 235 dives to explore some of the deepest regions of the world’s oceans. The country’s Shenhai Yongshi, also known as Deep-Sea Warrior, completed 113 dives at an average depth of 2,266.6 meters (7,435 feet). Meanwhile, its full-ocean-depth submersible Fendouzhe, or Striver, recorded 122 dives at an average depth of 5,237 meters (17,181 feet). The Institute of Deep-sea Science and Engineering under the Chinese Academy of Sciences released the figures on Monday at an annual meeting in Ningbo, Zhejiang province. It shows China’s efforts to sustain deep-sea exploration and expand international scientific cooperation. Nearly 10 hours underwater per dive Deep-Sea Warrior spent an average of seven hours and 23 minutes underwater per dive this year. Striver, which can explore considerably greater depths, averaged nine hours and 45 minutes underwater. The difference in their average operating depths also suggests the varying levels of pressure the two submersibles encounter during their missions. Underwater pressure increases by approximately one atmosphere for every 10 meters of descent. At Striver’s average diving depth this year, the pressure would be more than 500 times the atmospheric pressure at sea level. The deep sea , which generally begins at depths of 200 meters (656 feet), covers nearly two-thirds of the Earth’s surface. Regions extending beyond 6,000 meters (19, 685 feet) constitute the hadal zone, where permanent darkness, extremely low temperatures and crushing pressure make scientific exploration particularly challenging. China operates three research vessels belonging to its Tansuo series to support such missions. The vessels, Tansuo 1, Tansuo 2 and Tansuo 3, also enable researchers from other institutions to access the country’s deep-sea exploration facilities. Exploring the world’s longest ocean trench Striver’s ability to reach extreme...",
+        "imageUrl": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/IE-9.jpg"
+      },
+      "score": 6,
+      "category": "science",
+      "reason": "Submersible reaches 1,000 dives, a stated milestone record",
+      "keptOn": "2026-12-15"
+    },
+    {
+      "item": {
         "id": "daeecf8a06a4",
         "title": "Triplet regimen yields strong remission rates in hard-to-treat acute myeloid leukemia",
         "url": "https://medicalxpress.com/news/2026-12-triplet-regimen-yields-strong-remission.html",
@@ -85,23 +205,6 @@
       "score": 6,
       "category": "health",
       "reason": "Trial shows strong leukemia remission in patients ineligible for chemo",
-      "keptOn": "2026-12-15"
-    },
-    {
-      "item": {
-        "id": "a10aed2a3e1e",
-        "title": "How Indiana businesses got Republicans and Democrats to tackle hospital prices",
-        "url": "https://www.npr.org/2026/12/15/nx-s1-6068285/health-care-cost-control-indiana",
-        "sourceId": "npr-health",
-        "sourceName": "NPR",
-        "rssCategories": [],
-        "publishedAt": "2026-12-15T10:00:00.000Z",
-        "description": "Pushed by business leaders struggling with healthcare costs, Indiana enacted a law that threatens the tax-exempt status of large hospital systems that don't meet price limits set by the state.",
-        "imageUrl": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1920x1080+0+0/resize/1920x1080!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fde%2F09%2F6895c2014639a8cd639fa30cc828%2Fiu.jpg"
-      },
-      "score": 6,
-      "category": "health",
-      "reason": "Indiana law targeting hospital prices across a whole state",
       "keptOn": "2026-12-15"
     },
     {
@@ -173,25 +276,6 @@
       "score": 6,
       "category": "science",
       "reason": "Discovery of explosive underwater eruptions changes what we know",
-      "keptOn": "2026-12-15"
-    },
-    {
-      "item": {
-        "id": "a72d976dea97",
-        "title": "From forests to grasslands, mostly undisturbed ecosystems keep absorbing carbon despite climate extremes",
-        "url": "https://phys.org/news/2026-12-forests-grasslands-undisturbed-ecosystems-absorbing.html",
-        "sourceId": "physorg",
-        "sourceName": "Phys.org",
-        "rssCategories": [
-          "Ecology & Conservation"
-        ],
-        "publishedAt": "2026-12-14T21:40:06.000Z",
-        "description": "As carbon dioxide levels in Earth's atmosphere continue to rise, researchers are looking to land-based ecosystems for potent solutions. A new study by researchers from the University of Oklahoma and NASA's Ames Research Center shows that these areas can absorb carbon dioxide over decades when left mostly unharmed, providing critical insights that could influence ecosystem preservation efforts.",
-        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/ou-researchers-examine.jpg"
-      },
-      "score": 6,
-      "category": "planet",
-      "reason": "Undisturbed ecosystems keep absorbing carbon for decades",
       "keptOn": "2026-12-15"
     },
     {
@@ -517,6 +601,214 @@
       "category": "science",
       "reason": "Millions of space-flown tomato seeds grow, shared with schools",
       "keptOn": "2026-12-13"
+    },
+    {
+      "item": {
+        "id": "5a0cd9f90619",
+        "title": "AgRadiance uses AI to map 284 GW of global agrivoltaics capacity, launches web tool",
+        "url": "https://pv-magazine-usa.com/2026/12/15/agradiance-uses-ai-to-map-284-gw-of-global-agrivoltaics-capacity-launches-web-tool/",
+        "sourceId": "pv-magazine-usa",
+        "sourceName": "pv magazine USA",
+        "rssCategories": [
+          "Research & Development",
+          "Technology & Products",
+          "Commercial & industrial",
+          "Utility-scale"
+        ],
+        "publishedAt": "2026-12-15T13:30:00.000Z",
+        "description": "Agrivoltaics consultancy AgRadiance has expanded its global database, leading to a fourfold increase in estimated operational and planned agrivoltaics capacity mapped worldwide. The company announced the figure as it launched a free project-screening tool for agrivoltaics developers.",
+        "detail": "AgRadiance has identified 284.2 GW of operational and planned agrivoltaics capacity worldwide through an expanded database, up from its earlier estimate of approximately 62 GW. The consultancy has also launched a free web-based project assessment tool for agrivoltaics developers which draws on data from mapped projects and other sources. The revised figure is the result of including additional data sources, registries and project information in the consultancy’s agrivoltaics world map. AgRadiance Atlas now contains around 6,700 agrivoltaics projects and is designed to provide a continuously updated global view of the agrivoltaics market. AgRadiance uses AI-assisted data collection to identify projects from a range of sources such as newspaper reports and national registries. When viewed on AgRadiance’s map, each project includes links to one or more source documents. “We have an agent running every night that looks at a different region or a couple of different regions,” Agradiance co-founder Constantin Klyk told pv magazine . The AgRadiance Atlas was created to address a lack of regularly updated global agrivoltaics mapping resources, according to Klyk, who said that while there are some existing databases, they often lack frequent updates or focus only on specific regions. The map lets users filter projects by agricultural application and explore historical development using a timeline function that shows where and when projects were built. The platform also includes operational, planned and cancelled projects, allowing users to review the reasons projects did not proceed. Fellow co-founder Jorrit Becking told pv magazine that developers can use AgRadiance Atlas to see activity in potential new markets, review previous project experiences and identify local permitting or community concerns. Atlas contains information on operational, planned an canceled projects, allowing users to review the reasons projects did not success. AgRadiance has also made its web tool...",
+        "imageUrl": "https://www.pv-magazine.com/wp-content/uploads/2026/12/agradiance-yield-impact.png"
+      },
+      "score": 5,
+      "category": "energy",
+      "reason": "Mapping and a web tool, mostly data rather than a",
+      "keptOn": "2026-12-15"
+    },
+    {
+      "item": {
+        "id": "d7c06b04674e",
+        "title": "KAIST develops new trick to prevent lithium loss in anode-free batteries during charging",
+        "url": "https://interestingengineering.com/science/kaist-develops-new-trick-to-prevent-lithium-loss-in-anode-free-batteries-during-charging",
+        "sourceId": "interesting-engineering",
+        "sourceName": "Interesting Engineering",
+        "rssCategories": [
+          "Science"
+        ],
+        "publishedAt": "2026-12-15T13:21:35.000Z",
+        "description": "Scientists at the Korea Advanced Institute of Science and Technology, known as KAIST, have developed...",
+        "detail": "Scientists at the Korea Advanced Institute of Science and Technology, known as KAIST, have developed a method to modify the electrolyte used in anode-free lithium metal batteries. This helps prevent lithium from being lost too soon and slows the rate at which batteries lose capacity. Before initial charging, they modify a copper current collector to promote the formation of a protective film. Unlike conventional batteries, anode-free batteries do not include metallic lithium on their anode. During initial charging, lithium is plated onto a copper foil from the cathode. Eliminating the standard anode allows lighter and smaller batteries – and potentially more stored energy for a given size and weight. However, lithium can plate unevenly onto the copper, increasing the copper area available to react with the electrolyte. These reactions cause lithium to be lost, reducing a battery’s ability to hold a charge. To overcome this issue, KAIST scientists added lithium tetrafluoroborate (LiBF₄) to the electrolyte. Using computer modeling, they determined that the negative ions in this substance would adhere to copper more strongly than typical electrolyte constituents. As demonstrated experimentally, before initial charging, a thin layer of these ions was deposited onto the copper. This helped to prevent electrons from moving from the copper to the electrolyte. Analysis showed lithium was plated more uniformly and compactly onto the copper. Reduced degradation and fewer unwanted side reactions were observed during charge and discharge cycles. Hence, modifying the copper surface before charging is crucial in optimizing anode-free batteries. Improved battery cycle performance The modified electrolyte was tested in various battery types. For a coin-type battery with a 90% nickel cathode, the battery maintained 80% of its discharge capacity following 200 charge and discharge cycles. Scientists analyzed a multilayered pouch-type battery (1.29 amp-hours capacity). Using the...",
+        "imageUrl": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/IE-ABxKK-30.jpg"
+      },
+      "score": 5,
+      "category": "science",
+      "reason": "Lab battery advance, technical, no stated scale",
+      "keptOn": "2026-12-15"
+    },
+    {
+      "item": {
+        "id": "aceec3bd7d3f",
+        "title": "FDA puts myelin-repairing therapy for relapsing MS on development fast track",
+        "url": "https://multiplesclerosisnewstoday.com/news-posts/2026/12/15/fda-grants-fast-track-status-myelin-repairing-therapy-relapsing-ms/",
+        "sourceId": "multiple-sclerosis-news-today",
+        "sourceName": "Multiple Sclerosis News Today",
+        "rssCategories": [
+          "News",
+          "Drug information",
+          "Experimental treatment",
+          "Myelin"
+        ],
+        "publishedAt": "2026-12-15T13:15:15.000Z",
+        "description": "The U.S. Food and Drug Administration (FDA) has granted fast track designation to Find Therapeutics’ experimental therapy tasronetide for the treatment of relapsing forms of multiple sclerosis (MS). This status aims to accelerate the development and review of treatments for serious conditions with unmet medical needs, enabling more frequent communication between the FDA and the...",
+        "imageUrl": "https://multiplesclerosisnewstoday.com/wp-content/uploads/2026/12/fast-track.jpg"
+      },
+      "score": 5,
+      "category": "health",
+      "reason": "MS therapy fast track designation; not yet approved",
+      "keptOn": "2026-12-15"
+    },
+    {
+      "item": {
+        "id": "271dc4b29d81",
+        "title": "Scientists find peculiar parallels between birdsong and human speech and song",
+        "url": "https://www.psypost.org/scientists-find-peculiar-parallels-between-birdsong-and-human-speech-and-song/",
+        "sourceId": "psypost",
+        "sourceName": "PsyPost",
+        "rssCategories": [
+          "Cognitive Science",
+          "Evolutionary Psychology"
+        ],
+        "publishedAt": "2026-12-15T13:00:47.000Z",
+        "description": "A new analysis of 367 bird species and 52 human languages suggests bird songs share basic pitch and rhythm patterns with human speech and singing, even in species that never learn their tunes.",
+        "detail": "Bird songs across hundreds of species share core pitch and rhythm patterns with human speech and singing, according to research published in Science . These patterns appear even in birds that never learn their songs, suggesting physical mechanics of sound production, rather than vocal learning alone, may shape vocal communication. Rethinking why birdsong sounds familiar Bird songs are rapid sequences of continuous sound units, called syllables, that birds use to attract mates and defend territory. In some lineages, young birds acquire these songs by listening to and imitating adults, a skill known as vocal learning. Other bird groups produce songs instinctively without learning them from others. Since humans also learn to speak and sing, the authors of a 2004 paper argued that birdsong parallels human language mainly because both depend on this rare ability. Both humans and birds generate sound by pushing air past vibrating tissues in their vocal tracts, imposing basic physical limits on how voices move. Pointing to these constraints, the authors of a 2011 paper proposed that small pitch steps and longer final notes emerge from vocal mechanics rather than learning. Scientists have also mapped consistent differences between speaking and singing worldwide. Across diverse languages and cultures, an earlier cross-cultural analysis of human vocal recordings found that songs tended to feature higher pitch, slower pacing, and steadier pitch than speech, alongside similar tone brightness and pitch step sizes. Testing whether vocal learning drives these patterns requires comparing hundreds of bird species, including nonlearners, against human vocalizations. Logan S. James , a postdoctoral fellow at McGill University, and Jon T. Sakata, a professor in McGill’s Department of Biology who runs a songbird lab , led the analysis. “We have long studied the structure of animal communication, with a particular interest in the patterning of vocalizations,” study co-author Logan James...",
+        "imageUrl": "https://www.psypost.org/wp-content/uploads/2026/12/songbird.jpg"
+      },
+      "score": 5,
+      "category": "science",
+      "reason": "Interesting birdsong study with broad data; ordinary, no practical change",
+      "keptOn": "2026-12-15"
+    },
+    {
+      "item": {
+        "id": "912b9364fcb4",
+        "title": "Suitcase-sized Flamingo light-sheet microscope brings 3D imaging out of specialized labs",
+        "url": "https://interestingengineering.com/innovation/portable-flamingo-light-sheet-microscope-embryos",
+        "sourceId": "interesting-engineering",
+        "sourceName": "Interesting Engineering",
+        "rssCategories": [
+          "Innovation"
+        ],
+        "publishedAt": "2026-12-15T12:48:51.000Z",
+        "description": "Researchers at the University of Göttingen have built a high-resolution microscope compact enough to fit...",
+        "detail": "Researchers at the University of Göttingen have built a high-resolution microscope compact enough to fit in a car trunk. Called Flamingo, the light-sheet instrument can image living embryos, cell clusters and tissue samples in 3D outside specialized optics labs, according to a Nature study published December 7. Flamingo is a light-sheet microscope that lights a sample in only a thin layer of the sample, so imaging is gentler on living material. By comparison, confocal microscopy lights the whole sample for every image slice. Until now, high-performance light-sheet systems have typically sat on vibration-damped tables in specialized labs, and researchers have had to deliver their samples to them. Microscope built around samples Flamingo reverses that arrangement, since the modular system fits into two transport cases and can be assembled in about an hour, then adapted to suit different samples. The team has made the assembly instructions and software openly available to other laboratories. Prof. Jan Huisken, Humboldt Professor of Multiscale Biology at Göttingen, initiated the design at the Morgridge Institute for Research in Madison, Wisconsin. Huisken said the guiding idea is to “build the microscope around the sample” instead of forcing the sample into the device. That approach also saves resources, Huisken said. A researcher who needs only one video or dataset would find it inefficient to buy a whole system. The robust, low-maintenance and expandable microscopes can instead be used by many groups in succession. Embryos at marine stations The team has already taken Flamingos into the field, carrying them to marine research stations to film tunicate, annelid, crustacean and squid embryos over several days. The Morgridge Institute says those stations were in France and the United States. The squid work included multi-day time-lapse imaging in seawater to follow cell division and spreading. Another project imaged a sea squirt about 3 millimeters (0.12 inches) long to...",
+        "imageUrl": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/Flamingo-microscope.jpg"
+      },
+      "score": 5,
+      "category": "science",
+      "reason": "Useful microscope tool, but scale is modest and unstated",
+      "keptOn": "2026-12-15"
+    },
+    {
+      "item": {
+        "id": "1b6d428bba72",
+        "title": "Tesla wins EU-wide approval vote for Assisted Driving, formerly ‘FSD’",
+        "url": "https://electrek.co/2026/12/15/tesla-assisted-driving-fsd-eu-approval-vote/",
+        "sourceId": "electrek",
+        "sourceName": "Electrek",
+        "rssCategories": [
+          "News",
+          "eu",
+          "europe",
+          "Tesla",
+          "Tesla Autopilot",
+          "Tesla FSD"
+        ],
+        "publishedAt": "2026-12-15T12:42:18.000Z",
+        "description": "Tesla Assisted Driving, the system Tesla sells as “Full Self-Driving (Supervised)” in the US, can now come to all 27 EU countries after member states voted in favor of an EU-wide approval today. It took eight months from the Dutch regulator’s provisional approval in April. And Tesla had to rename the system, cut its speed margin from 50% to 10% over the limit, and tighten driver monitoring to get there. more…",
+        "imageUrl": "https://electrek.co/wp-content/uploads/sites/3/2021/08/Tesla-Full-Self-Driving-Beta-Hero.jpg?quality=82&strip=all&w=1600"
+      },
+      "score": 5,
+      "category": "progress",
+      "reason": "Large EU approval, but company-centered and safety-related; borderline",
+      "keptOn": "2026-12-15"
+    },
+    {
+      "item": {
+        "id": "a7dd8c48d97f",
+        "title": "Interview with Gaurav Gupta: “Karnataka is adding about 5 GW of renewable capacity every year”",
+        "url": "https://renewablewatch.in/perspective/interview-with-gaurav-gupta-karnataka-is-adding-about-5-gw-of-renewable-capacity-every-year-12912031",
+        "sourceId": "renewable-watch",
+        "sourceName": "Renewable Watch",
+        "rssCategories": [
+          "Interviews"
+        ],
+        "publishedAt": "2026-12-15T12:34:03.000Z",
+        "description": "Karnataka stands at the forefront of India’s renewable energy transition. Driven by progressive policies, the state has effectively harnessed its solar and wind energy resources to build considerable renewable energy capacity. Complementing the renewables build-out, the state is now focusing on the development of green hydrogen hubs and pumped storage projects. On the sidelines of the Bharat RE Summit & Expo 2026, the Renewable Watch team interacted with Gaurav Gupta, IAS, Additional Chief Secretary, Energy Department, Government of Karnataka, and discussed the current status of the state’s...",
+        "detail": "Karnataka stands at the forefront of India's renewable energy transition. Driven by progressive policies, the state has effectively harnessed its solar and wind energy resources to build considerable renewable energy capacity. Complementing the renewables build-out, the state is now focusing on the development of green hydrogen hubs and pumped storage projects. On the sidelines of the Bharat RE Summit & Expo 2026, the Renewable Watch team interacted with Gaurav Gupta, IAS, Additional Chief Secretary, Energy Department, Government of Karnataka, and discussed the current status of the state's renewable energy sector. Gupta also spoke about Karnataka's renewable energy targets, key focus areas, upcoming storage and green hydrogen projects, investment opportunities, land leasing measures, power evacuation and plans for a new renewable energy policy in 2027. Edited excerpts... What are the key initiatives that have been taken by Karnataka in the renewable energy space over the past year? What are the specific targets under the state's clean energy policy? Karnataka has been a leader in the renewable energy sector for a long time. Currently, more than 65 per cent of the state's installed power capacity comes from renewable sources. Karnataka has a wind and solar capacity of 9,000-10,000 MW, along with hydropower and other renewable capacity. Karnataka has also introduced a floating solar policy and is taking up several floating solar projects on irrigation dams, barrages and other water bodies. The state introduced a renewable energy policy in 2022 that guides investment processes and provides investment incentives. The targets under the policy are relatively modest. In financial year 2025-26, Karnataka prepared a Resource Adequacy Plan, which projects that the state will need to add approximately 26 GW of renewable energy capacity by 2030-31, along with additional thermal power, storage and other capacity. Karnataka has substantial wind and solar potential, and its...",
+        "imageUrl": "https://img-cdn.publive.online/fit-in/1280x960/renewable-watch/media/media_files/2026/12/15/gaurav-gupta_rw-2026-12-15-17-57-30.jpg"
+      },
+      "score": 5,
+      "category": "energy",
+      "reason": "State interview; real capacity but ordinary, no clear result",
+      "keptOn": "2026-12-15"
+    },
+    {
+      "item": {
+        "id": "995e4a54e923",
+        "title": "Once thought unique to each individual, some cancer-fighting T cell sequences may be shared among people globally",
+        "url": "https://medicalxpress.com/news/2026-12-thought-unique-individual-cancer-cell.html",
+        "sourceId": "medicalxpress",
+        "sourceName": "Medical Xpress",
+        "rssCategories": [],
+        "publishedAt": "2026-12-15T12:20:06.000Z",
+        "description": "Finding components of the immune system that fight cancer usually requires painstaking lab work—harvesting T cells from rare, frozen tumor biopsies or engineering synthetic receptors in the lab that risk attacking healthy tissue by mistake. It can be a pursuit fraught with uncertainty.",
+        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/t-cell.jpg"
+      },
+      "score": 5,
+      "category": "health",
+      "reason": "Promising cancer immunity lab finding; thin, early, jargon-heavy",
+      "keptOn": "2026-12-15"
+    },
+    {
+      "item": {
+        "id": "1631497a4d52",
+        "title": "December's Christmas Eve 'Cold Moon' will be the biggest and brightest supermoon since 2018",
+        "url": "https://www.livescience.com/space/the-moon/decembers-full-cold-moon-arrives-just-in-time-for-christmas-how-to-see-the-biggest-and-brightest-supermoon-since-2018",
+        "sourceId": "live-science",
+        "sourceName": "Live Science",
+        "rssCategories": [
+          "The Moon",
+          "Space",
+          "Astronomy"
+        ],
+        "publishedAt": "2026-12-15T12:00:00.000Z",
+        "description": "The final full moon of 2026 will be the biggest and brightest since January 2018, rising just before Christmas and appearing high in the winter night sky.",
+        "detail": "Skywatchers are in for a spectacular sight just before Christmas, when the closest full moon since January 2018 rises in the east at dusk. December's full moon, known as the Cold Moon, will be a \"supermoon,\" meaning it appears bigger and brighter than usual. In fact, this month's full moon will be the biggest and brightest of the year and will appear higher in the night sky than any other full moon for observers across much of the Northern Hemisphere. Officially full at 8:28 p.m. ET on Wednesday, Dec. 23, the Cold Moon will rise in the east around sunset and appear bright and full on Tuesday, Wednesday and Christmas Eve, giving skywatchers two opportunities to enjoy the spectacle. The Cold Moon will appear at moonrise on the eastern horizon during twilight on Dec. 23. It will rise slightly later on Christmas Eve, around an hour after sunset in many locations. Watching the moon rise near the horizon can make it appear unusually large — an effect known as the moon illusion . It will also appear orange as its light passes through more of Earth's atmosphere. A supermoon occurs when a full moon coincides with the moon's closest approach to Earth, called perigee. Because the moon's orbit around Earth is elliptical rather than circular, its distance changes throughout the month. When a full moon occurs near perigee, it appears slightly larger and brighter than usual, though the difference can be hard to notice without a direct comparison, according to NASA . The Cold Moon will be the second of four consecutive supermoons, following November's Beaver Moon. There are smaller supermoons on Jan. 22 and Feb. 20, 2027. According to calculations from the late astronomer Fred Espenak , December's full moon will be about 221,667 miles (356,740 kilometers) from Earth when it becomes full. That's closer than any full moon since Jan. 2, 2018, when the moon was approximately 221,583 miles (356,604 km) away. December's full moon will be about 2,503 miles (4,028 km) closer than...",
+        "imageUrl": "https://cdn.mos.cms.futurecdn.net/6agY84mxqf4ze2E7b3feQ6-1920-80.jpg"
+      },
+      "score": 5,
+      "category": "science",
+      "reason": "Visible supermoon event, pleasant but ordinary, no discovery",
+      "keptOn": "2026-12-15"
+    },
+    {
+      "item": {
+        "id": "8aff33ea081d",
+        "title": "Farmers can earn more by rethinking how they use the land they already have",
+        "url": "https://phys.org/news/2026-12-farmers-rethinking.html",
+        "sourceId": "physorg",
+        "sourceName": "Phys.org",
+        "rssCategories": [
+          "Agriculture & Food"
+        ],
+        "publishedAt": "2026-12-15T11:40:04.000Z",
+        "description": "Can farmers substantially increase their profits without new technologies, inputs or financial support? A randomized controlled trial (RCT) conducted by the Japan International Research Center for Agricultural Sciences (JIRCAS) and the Agricultural Research Institute of Mozambique (IIAM) suggests they can—with personalized crop plans that make better use of the resources they already have.",
+        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/simple-whole-farm-advi.jpg"
+      },
+      "score": 5,
+      "category": "poverty",
+      "reason": "Working farm trial, but scale and gains not stated",
+      "keptOn": "2026-12-15"
     },
     {
       "item": {
@@ -932,218 +1224,6 @@
       "score": 5,
       "category": "science",
       "reason": "Useful beach forecast tool; reach and results unstated",
-      "keptOn": "2026-12-15"
-    },
-    {
-      "item": {
-        "id": "620bad847e61",
-        "title": "Newly discovered trick for controlling light in fish could inspire smart materials",
-        "url": "https://phys.org/news/2026-12-newly-fish-smart-materials.html",
-        "sourceId": "physorg",
-        "sourceName": "Phys.org",
-        "rssCategories": [
-          "Biophysics"
-        ],
-        "publishedAt": "2026-12-15T00:40:04.000Z",
-        "description": "From the shifting colors of a chameleon's camouflage to the blue stripes of zebrafish turning yellow under stress, color changes in nature have long been known to rely on the movement of light-absorbing or light-reflecting substances within cells. Now, a new study from the laboratory of Dr. Dvir Gur at the Weizmann Institute of Science reveals a different, previously unknown mechanism of color change in the animal world. The study, recently published in Advanced Materials, shows that unique cells in the zebrafish fin control how much light they reflect by changing the concentration of ions...",
-        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/newly-discovered-trick.jpg"
-      },
-      "score": 5,
-      "category": "animals",
-      "reason": "Fish color mechanism; research, no scale for readers",
-      "keptOn": "2026-12-15"
-    },
-    {
-      "item": {
-        "id": "85ab0702350e",
-        "title": "Sweater science: Teaching an old fiber new tricks",
-        "url": "https://phys.org/news/2026-12-sweater-science-fiber.html",
-        "sourceId": "physorg",
-        "sourceName": "Phys.org",
-        "rssCategories": [
-          "Materials Science"
-        ],
-        "publishedAt": "2026-12-14T23:40:02.000Z",
-        "description": "It's ugly sweater season, and Northwestern University engineers have wool on their minds. While wool is popular for its warmth, durability and natural ability to biodegrade, making it compatible with modern life often requires decidedly unnatural additions. To make wool machine-washable, for example, textile manufacturers typically treat its fibers with chlorine and then apply a thin layer of plastic.",
-        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/sweater-science-teachi-2.jpg"
-      },
-      "score": 5,
-      "category": "science",
-      "reason": "Cleaner wool treatment idea; modest, no numbers",
-      "keptOn": "2026-12-15"
-    },
-    {
-      "item": {
-        "id": "5a704c4ef0ed",
-        "title": "Vanderbilt Health performs first implantation of device to treat rare retinal condition",
-        "url": "https://news.vumc.org/2026/12/14/vanderbilt-health-performs-first-implantation-of-device-to-treat-rare-retinal-condition/",
-        "sourceId": "vanderbilt-university-medical-center",
-        "sourceName": "Vanderbilt University Medical Center",
-        "rssCategories": [
-          "Patient Spotlight",
-          "Surgeries",
-          "Avni Finn",
-          "Department of Ophthalmology and Visual Sciences",
-          "Vanderbilt Eye Institute"
-        ],
-        "publishedAt": "2026-12-14T22:33:54.000Z",
-        "description": "A tiny implant prevents progression of macular telangiectasia type 2, and Vanderbilt Eye Institute is the only site in Middle Tennessee offering this treatment for adults with this vision-damaging disease.",
-        "detail": "In October, Vanderbilt Health surgeons performed their first surgical implantation of the Encelto device, a rice grain-sized implant that prevents worsening of a retinal condition called macular telangiectasia type 2, or MacTel type 2. Vanderbilt Eye Institute at Vanderbilt Health is the only site in Middle Tennessee offering the implant, which is the first and only Food and Drug Administration-approved treatment for adults with this disease. Nashvillian Jenny Baldwin is the first patient at Vanderbilt Eye Institute to receive a tiny implant to treat a progressive retinal condition called macular telangiectasia type 2, or MacTel type 2. (submitted photo) In surgery, the implant is placed in the white of the eye and sewn in so it hangs into the vitreous cavity, the area between the lens at the front and the retina at the back. Once there, the implant continuously releases a protein that slows vision loss by protecting the photoreceptors, or light-sensing cells, in the retina. “MacTel type 2 is a degenerative disease that affects patients’ vision in both eyes,” said Avni Finn , MD, MBA, Associate Professor of Ophthalmology and Visual Sciences. “Slowly, they lose their central vision over time.” Finn said that while many retinal conditions affect older patients, MacTel type 2 can affect patients in their 40s or 50s. Because these patients are of working age, the disease can present significant functional problems as well as being mentally difficult to navigate. Without treatment, Finn said, patients may have slow enough progression to continue regular activities, but over time the disease often affects activities such as reading and driving. Although the therapy’s potential to restore existing vision loss is still under investigation, Finn said it effectively slows the progression of macular degeneration and central vision loss. Patients diagnosed with MacTel type 2 — who previously had limited options to halt rapid visual deterioration — now have an approved...",
-        "imageUrl": "https://vumc-reporter.s3.amazonaws.com/uploads/20260924_191659-444x790.jpeg"
-      },
-      "score": 5,
-      "category": "health",
-      "reason": "Rare eye implant at one site; narrow reach",
-      "keptOn": "2026-12-15"
-    },
-    {
-      "item": {
-        "id": "db1cd6d2e219",
-        "title": "Color-coded MRI maps tumor metabolism to see what PET scans miss",
-        "url": "https://medicalxpress.com/news/2026-12-coded-mri-tumor-metabolism-pet.html",
-        "sourceId": "medicalxpress",
-        "sourceName": "Medical Xpress",
-        "rssCategories": [],
-        "publishedAt": "2026-12-14T22:20:04.000Z",
-        "description": "Two tumors may look alike on an imaging scan even though completely different biological processes are taking place inside them. One of the main tools for detecting tumors and metastases, assessing how far the disease has spread and monitoring the response to treatment is positron emission tomography (PET), which typically uses a radioactive tracer to track the uptake of glucose by cancer cells. But not all tumors consume large amounts of glucose, and in any case, sugar consumption is only one of the many metabolic processes taking place in cells.",
-        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/seeing-in-color-what-p.jpg"
-      },
-      "score": 5,
-      "category": "science",
-      "reason": "Useful imaging method, but early and no striking number",
-      "keptOn": "2026-12-15"
-    },
-    {
-      "item": {
-        "id": "3adecb898dc1",
-        "title": "Reading the body without drawing a drop of blood: Petal-shaped needles keep a 'door' open in skin",
-        "url": "https://medicalxpress.com/news/2026-12-body-blood-petal-needles-door.html",
-        "sourceId": "medicalxpress",
-        "sourceName": "Medical Xpress",
-        "rssCategories": [],
-        "publishedAt": "2026-12-14T22:00:07.000Z",
-        "description": "A new way has emerged to look inside the body again and again without a painful blood draw. A research team has created microscopic channels that stay open in the skin and developed an \"artificial sweat duct\" technology that allows proteins in tissue to be sampled repeatedly. The study is published in the journal Nature Communications.",
-        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/reading-the-body-witho.jpg"
-      },
-      "score": 5,
-      "category": "science",
-      "reason": "Lab tool with no scale or striking result yet",
-      "keptOn": "2026-12-15"
-    },
-    {
-      "item": {
-        "id": "f9aa843c8931",
-        "title": "A Potential Molecular Reason Why Exercise Improves Memory",
-        "url": "https://lifespan.io/a-potential-molecular-reason-why-exercise-improves-memory/",
-        "sourceId": "lifespan-io",
-        "sourceName": "Lifespan.io",
-        "rssCategories": [
-          "Exercise",
-          "News",
-          "BDNF",
-          "Extracellular Vesicles",
-          "Neurodegenerative Diseases"
-        ],
-        "publishedAt": "2026-12-14T21:42:45.000Z",
-        "description": "Publishing in Nature Aging, researchers have found that extracellular vesicles (EVs) produced during exercise improve memory in a mouse model of Alzheimer’s. Exercise is known to improve the...",
-        "detail": "Publishing in Nature Aging , researchers have found that extracellular vesicles (EVs) produced during exercise improve memory in a mouse model of Alzheimer’s . Exercise is known to improve the brain Exercise and cognitive performance are linked, and it has been previously established that high-intensity interval training (HIIT) improves memory in younger people [1]. A meta-analysis found that exercise improves outcomes in several defined cognitive disorders, including proteostasis-related disorders, such as Alzheimer’s and Parkinson’s, along with schizophrenia and depression [2]. The molecular mechanisms behind these benefits, however, have not been fully eludicated. In their own previous work, these researchers have found that irisin, which is produced from the cleavage of FNDC5 and is increased with exercise, improves memory in a mouse model of Alzheimer’s [3]. Irisin upregulates the production of brain-derived neurotrophic factor (BDNF), which has been found to protect neurons in rats [4]. EVs, which are molecular packages sent and received by cells, have been found to contain FDNC5/irisin, although the amount of this compound in EVs decreases with aging [5]. Other previous work had found that EVs derived from exercising animals improve the ability of the brain’s immune cells (microglia) to fight Alzheimer’s in a mouse model [6]. These researchers, therefore, sought to complete the causal chain and demonstrate that exercise-induced FNDC5/irisin is indeed a key reason why exercise has benefits against several neurological diseases. Transferring EVs transfers exercise’s effects The first part of this process was to demonstrate that exercise indeed upregulates FNDC5/irisin in EVs. Three-month-old mice were given an exercise protocol that involved having them swim for one hour a day, five days a week, for five weeks. Afterwards, the amount of FNDC5/irisin in their circulating EVs was increased, as was the Fndc5 expressed in their muscle tissue. Another group of mice...",
-        "imageUrl": "https://lifespan.io/wp-content/uploads/2026/12/Cells.png"
-      },
-      "score": 5,
-      "category": "health",
-      "reason": "Mouse study on exercise and memory; no striking numbers",
-      "keptOn": "2026-12-15"
-    },
-    {
-      "item": {
-        "id": "77544da05731",
-        "title": "How BART became the Bay Area’s unlikely success story",
-        "url": "https://sfstandard.com/2026/12/14/bart-became-bay-area-s-unlikely-success-story/",
-        "sourceId": "sf-standard",
-        "sourceName": "The San Francisco Standard",
-        "rssCategories": [
-          "News"
-        ],
-        "publishedAt": "2026-12-14T21:40:00.000Z",
-        "description": "The agency has smoothed out its rough edges, cracking down on fare evasion, crime, and cleanliness."
-      },
-      "score": 5,
-      "category": "community",
-      "reason": "Transit agency improving; real but a regional profile",
-      "keptOn": "2026-12-15"
-    },
-    {
-      "item": {
-        "id": "6852fb929955",
-        "title": "Surgical camera captures faint fluorescence without dimming operating room lights",
-        "url": "https://medicalxpress.com/news/2026-12-surgical-camera-captures-faint-fluorescence.html",
-        "sourceId": "medicalxpress",
-        "sourceName": "Medical Xpress",
-        "rssCategories": [],
-        "publishedAt": "2026-12-14T21:20:04.000Z",
-        "description": "During cancer surgery, a faint fluorescent signal can reveal a suspicious lesion or help locate a lymph node. But that signal can be overwhelmed by the bright lights surgeons need to see the tissue around it. Researchers at the University of Illinois Urbana-Champaign have developed a camera that captures both views at once: normal color images of anatomy and near-infrared fluorescence, recorded on a single chip under standard operating-room lighting.",
-        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/new-camera-shows-surge.jpg"
-      },
-      "score": 5,
-      "category": "health",
-      "reason": "Useful surgical camera tool, but early and no numbers",
-      "keptOn": "2026-12-15"
-    },
-    {
-      "item": {
-        "id": "a5bb10fbb9fd",
-        "title": "'Like the dinosaur had died the day before': Newfound predator with short arms had extremely well-preserved 'killing claw'",
-        "url": "https://www.livescience.com/animals/dinosaurs/like-the-dinosaur-had-died-the-day-before-newfound-predator-with-short-arms-had-extremely-well-preserved-killing-claw",
-        "sourceId": "live-science",
-        "sourceName": "Live Science",
-        "rssCategories": [
-          "Dinosaurs",
-          "Animals",
-          "Extinct species"
-        ],
-        "publishedAt": "2026-12-14T21:11:56.000Z",
-        "description": "Scientists have discovered stunning claws on a newfound dinosaur fossil from Mongolia — a specimen that sheds light on the evolution of birds.",
-        "detail": "The exceptionally well-preserved skeleton of a newfound predatory dinosaur with unusually short arms is challenging scientists' previous understanding of birds evolved from dinosaurs . The dinosaur, named Vividavenatrix pandonyx, lived between roughly 100 million and 85 million years ago, during the Cretaceous period , in what is now Mongolia. Despite being a close evolutionary relative of modern birds, the dinosaur sported disproportionately short arms more reminiscent of those of some Tyrannosaurus rex relatives , including Nanotyrannus . The discovery suggests that the evolutionary transition from dinosaurs to birds — often characterized by shrinking bodies and lengthening arms that eventually became wings — had several instances of evolutionary experimentation, in which the arm length didn't follow this general trend. The researchers described the new species alongside an analysis of how body size and limb proportions evolved across 247 dinosaur species, including birds, in a study published Monday (Dec. 14) in the journal PNAS . \"We understood immediately that this dinosaur was showing us something very weird and unexpected, which were these very short arms,\" study first author Matteo Fabbri , an assistant professor of functional anatomy and evolution at the Johns Hopkins University School of Medicine, told Live Science. The fossil was unearthed in 2002 in the Gobi Desert during a joint expedition between the American Museum of Natural History and the Mongolian Academy of Sciences. But amid the thousands of fossils collected during the expeditions to Mongolia, the specimen sat in museum storage for years. When researchers eventually removed the surrounding sediment, they uncovered a remarkably intact, three-dimensional skeleton. It was missing its skull, but most of its remaining bones were preserved. The well-preserved fossil of Vividavenatrix pandonyx , which includes the neck, shoulder, rib cage, pelvis and thigh. (Image credit: Matteo Fabbri, Ph.D. |...",
-        "imageUrl": "https://cdn.mos.cms.futurecdn.net/nmqRouTo56EF2q9wixtWF6-1920-80.jpg"
-      },
-      "score": 5,
-      "category": "science",
-      "reason": "Interesting fossil find, but a single specimen with limited scale",
-      "keptOn": "2026-12-15"
-    },
-    {
-      "item": {
-        "id": "28d474dd4685",
-        "title": "Smart plant sensors detect stress before crops show damage",
-        "url": "https://www.thebrighterside.news/post/smart-plant-sensors-detect-stress-before-crops-show-damage/",
-        "sourceId": "the-brighter-side-of-news",
-        "sourceName": "The Brighter Side of News",
-        "rssCategories": [
-          "Global Good",
-          "Good News",
-          "Green Impact",
-          "Innovations",
-          "Agriculture",
-          "Crops",
-          "Global Good News",
-          "Green Good News",
-          "Innovation News",
-          "Plant Science",
-          "plant sensors",
-          "Research",
-          "Science",
-          "Sensors",
-          "Stress",
-          "Technology"
-        ],
-        "publishedAt": "2026-12-14T21:07:00.000Z",
-        "description": "New plant wearable sensors track stress in real time, helping farmers detect problems early and protect crops.",
-        "detail": "Researchers at Tufts University developed wearable leaf and stem sensors that detect plant water and salt stress before visible damage appears. A moisture-powered leaf tattoo measures temperature, humidity and vapor pressure deficit, while a stretchable kirigami sensor tracks changes in stem growth. Tests on bell pepper plants distinguished healthy, water-stressed and salt-stressed crops, but wireless field deployment and long-term durability still require further development. A quiet signal often passes through crops long before leaves curl or growth slows. Farmers rarely see it in time. By the time damage becomes visible, plants may already be under days of stress. Researchers at Tufts University are working to change that reality. In a new study, engineers developed tiny, wearable sensors that attach directly to plants and track early signs of stress. The work suggests a future where crops can signal trouble in real time, offering farmers a chance to act before yields decline. A Closer Look At Plant Health Modern agriculture already uses advanced tools to monitor fields. Satellites and drones scan crops from above, mapping color, temperature, and patterns of growth. Soil sensors measure moisture, acidity, and nutrients. Weather stations track changing conditions in the air. These systems provide valuable information, but they often show either past damage or general environmental trends. They do not capture how an individual plant is responding in the moment. A graphical abstract of the study. (CREDIT: ACS Applied Materials & Interfaces) “The leaf sensor is more of an early warning system showing how the plant is responding in the moment, before visible signs appear,” said Nafize Hossain, a graduate student at Tufts who led the research. This gap has driven scientists to develop sensors that work at the level of a single plant. The new study takes that idea further by combining multiple measurements into a single, self-powered system. A Tattoo That Sits On A...",
-        "imageUrl": "https://www.thebrighterside.news/uploads/2026/07/Screenshot-2026-12-09-174259.png?auto=webp"
-      },
-      "score": 5,
-      "category": "science",
-      "reason": "Plant stress sensors; useful tech but no scale stated",
       "keptOn": "2026-12-15"
     }
   ]
