@@ -4,6 +4,15 @@ A "doom scroll, but good" daily feed. Full spec, editorial bar, and milestones: 
 
 @AGENTS.md
 
+## Start here (any new session)
+
+- `git pull` first: a bot commits each morning's edition to main.
+- This file is the whole history, oldest first. **Newer wins**, and several sections say what Blake had removed: do not bring those back.
+- **Finished work goes live without asking** (Blake, 2026-12-11): build, test, push to main (Vercel deploys it), check the deploy, then tell him. Ask first only about spending money, storing personal data, new accounts or keys, breaking a promise on the About page, or removing a whole feature.
+- Blake enters keys himself, as GitHub Actions secrets. Never ask for one in chat.
+- After a batch of work, add a dated section at the end of this file: what changed, why, what was checked and what was not. This repo is public, so nothing private goes in it.
+- On Blake's computer the project has its own folder, `good-news-daily`, with private notes beside this file in `CLAUDE.local.md` (never pushed).
+
 ## Commands
 
 - `npm run dev` : run the site locally
