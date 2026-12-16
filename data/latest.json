@@ -1,1201 +1,205 @@
 {
-  "date": "2026-12-15",
-  "generatedAt": "2026-12-15T13:41:11.910Z",
+  "date": "2026-12-16",
+  "generatedAt": "2026-12-16T11:12:24.735Z",
   "stories": [
     {
-      "id": "9c730ad5fbcc",
-      "slug": "solar-installs-in-india-nearly-double-in-2025-26",
+      "id": "760dd0017902",
+      "slug": "evs-outsell-gas-only-cars-across-the-eu-for-the-first-time",
       "category": "energy",
-      "headline": "Solar installs in India nearly double in 2025-26",
-      "summary": "India added 44.61 GW of solar capacity in 2025-26, close to twice the 23.83 GW added the year before. Just three states, led by Rajasthan, hold about 59% of the country's installed solar.",
-      "more": "Utility-scale projects make up about 73% of the 174.55 GW installed so far. Gujarat comes next with 36.79 GW, then Maharashtra, and the top five states together reach 75%. Large solar parks, which bundle land, grid access, roads and water in one place, have helped lower risks for developers.",
+      "headline": "EVs outsell gas-only cars across the EU for the first time",
+      "summary": "Battery electric cars made up 23% of new EU car registrations in the 12 months to October 2026, edging past gas-only cars at 22%. This is the first full year in which electric sales topped gas-only sales across the bloc.",
+      "more": "Fuel costs spiked during the US-Israel conflict with Iran, and the EU's electric cars avoided $3.1 billion of oil imports from March to August. Month by month the gap is wider, with fully electric models out-selling gas and diesel models combined since August. The energy think tank Ember forecasts that the monthly lead will carry through the whole of 2027.",
       "keywords": [
-        "solar power",
-        "india",
-        "solar capacity",
-        "renewable energy",
-        "utility-scale solar",
-        "rajasthan",
-        "energy transition"
-      ],
-      "stage": "happening-now",
-      "keyNumber": {
-        "value": "44.61 GW",
-        "label": "of solar capacity added in 2025-26"
-      },
-      "location": {
-        "label": "India",
-        "countryCode": "IN",
-        "isGlobal": false
-      },
-      "source": {
-        "name": "Renewable Watch",
-        "url": "https://renewablewatch.in/trends/strong-uptake-solar-power-dominates-indias-renewable-growth-story-12895741"
-      },
-      "publishedAt": "2026-12-15T03:30:37.000Z",
-      "image": {
-        "url": "https://img-cdn.publive.online/fit-in/1280x960/renewable-watch/media/media_files/2026/12/10/38-2026-12-10-16-11-13.jpg",
-        "kind": "publisher",
-        "credit": "Photo: Renewable Watch",
-        "creditUrl": "https://renewablewatch.in/trends/strong-uptake-solar-power-dominates-indias-renewable-growth-story-12895741",
-        "alt": "Photo from the Renewable Watch story",
-        "width": 1280,
-        "height": 684
-      },
-      "score": 9
-    },
-    {
-      "id": "31462bf01d5e",
-      "slug": "nasa-s-roman-telescope-captures-thousands-of-galaxies-in-one",
-      "category": "science",
-      "headline": "NASA's Roman telescope captures thousands of galaxies in one image",
-      "summary": "NASA's Roman Space Telescope has released a single image showing thousands of galaxies, stars and other objects. The frame focuses on Abell 3128, a galaxy cluster lying over 800 million light-years away.",
-      "more": "Gravity from a massive foreground galaxy bends light from a more distant one into blue arcs, an effect astronomers call gravitational lensing. A galaxy that looks like a jellyfish has long streams, probably gas stripped away as it fell into the cluster. Objects at very different distances appear together, from nearby bright ones to faint galaxies much farther away.",
-      "whyItMatters": "Core surveys start January 2027, and data becomes public once processed.",
-      "keywords": [
-        "nasa",
-        "roman space telescope",
-        "galaxies",
-        "galaxy cluster",
-        "gravitational lensing",
-        "space telescope",
-        "astronomy"
+        "electric cars",
+        "gas-only cars",
+        "eu car sales",
+        "ember",
+        "oil imports",
+        "europe",
+        "electric vehicles"
       ],
       "stage": "milestone",
       "keyNumber": {
-        "value": "800 million",
-        "label": "light-years away, the galaxy cluster at the center"
+        "value": "23%",
+        "label": "of new EU car registrations were battery electric"
       },
       "location": {
-        "label": null,
-        "isGlobal": false
-      },
-      "source": {
-        "name": "ScienceDaily",
-        "url": "https://www.sciencedaily.com/releases/2026/12/261212012817.htm"
-      },
-      "publishedAt": "2026-12-14T12:54:38.000Z",
-      "image": {
-        "url": "https://www.sciencedaily.com/images/1920/roman-abell-3128.webp",
-        "kind": "publisher",
-        "credit": "Photo: ScienceDaily",
-        "creditUrl": "https://www.sciencedaily.com/releases/2026/12/261212012817.htm",
-        "alt": "Photo from the ScienceDaily story",
-        "width": 1920,
-        "height": 1080
-      },
-      "score": 7
-    },
-    {
-      "id": "b857046eae3d",
-      "slug": "targeted-drug-course-leaves-most-relapsed-lymphoma-patients",
-      "category": "health",
-      "headline": "Targeted drug course leaves most relapsed lymphoma patients with no visible signs",
-      "summary": "A trial led by Sylvester Comprehensive Cancer Center gave a short, fixed course of loncastuximab tesirine to people with returning marginal zone lymphoma. 74.4% of evaluable patients showed no visible sign of lymphoma on scans.",
-      "more": "Patients received the drug in as many as six rounds across about four months. Roughly 90.9% of the responses were still holding two years later. Early-phase data still need longer follow-up to show how long responses last.",
-      "whyItMatters": "No standard approach exists once marginal zone lymphoma returns or stops responding.",
-      "keywords": [
-        "marginal zone lymphoma",
-        "loncastuximab tesirine",
-        "lymphoma treatment",
-        "targeted therapy",
-        "sylvester cancer center",
-        "blood cancer",
-        "non-hodgkin lymphoma"
-      ],
-      "stage": "clinical-trial",
-      "keyNumber": {
-        "value": "74.4%",
-        "label": "of evaluable patients had a complete response"
-      },
-      "location": {
-        "label": null,
-        "isGlobal": false
-      },
-      "source": {
-        "name": "University of Miami Health",
-        "url": "https://news.med.miami.edu/targeted-therapy-marginal-zone-lymphoma/"
-      },
-      "publishedAt": "2026-12-14T16:30:00.000Z",
-      "image": {
-        "url": "https://i0.wp.com/news.med.miami.edu/wp-content/uploads/2026/12/img-lossos-lymphoma-ash.png?fit=1024%2C683&ssl=1",
-        "kind": "publisher",
-        "credit": "Photo: University of Miami Health",
-        "creditUrl": "https://news.med.miami.edu/targeted-therapy-marginal-zone-lymphoma/",
-        "alt": "Photo from the University of Miami Health story",
-        "width": 1024,
-        "height": 683
-      },
-      "score": 6
-    },
-    {
-      "id": "83005f1bd38b",
-      "slug": "first-phosphate-chains-found-in-asteroid-bennu-samples",
-      "category": "science",
-      "headline": "First phosphate chains found in asteroid Bennu samples",
-      "summary": "Scientists found phosphate chains in grains from asteroid Bennu, brought back to Earth by NASA's OSIRIS-REx spacecraft. The chains, up to seven units long, probably formed as salty water dried out inside the asteroid's parent body.",
-      "more": "All known life relies on ATP, a molecule cells use to hold and shift energy. Hiroshi Naraoka of Kyushu University led a team that dissolved samples in water, the biggest weighing under 30 milligrams. The paper's 14 authors span Japan, Germany and the US, including Dante Lauretta of the University of Arizona.",
-      "whyItMatters": "Adds the phosphate piece to earlier Bennu finds, though ATP itself has not been found.",
-      "keywords": [
-        "asteroid bennu",
-        "phosphate chains",
-        "polyphosphates",
-        "osiris-rex",
-        "space samples",
-        "origin of life"
-      ],
-      "stage": "early-research",
-      "location": {
-        "label": null,
-        "isGlobal": false
-      },
-      "source": {
-        "name": "ScienceBlog",
-        "url": "https://scienceblog.com/polyphosphates-found-in-samples-from-asteroid-bennu-probably-formed-under-evaporitic-conditions-a-nature-astronomy-study-reports/"
-      },
-      "publishedAt": "2026-12-14T01:00:00.000Z",
-      "image": {
-        "url": "https://images.unsplash.com/photo-1711992635262-78411abf4e33?ixid=M3wxMTYzMzIxfDB8MXxzZWFyY2h8MXx8YXN0ZXJvaWQlMjByb2NrJTIwc3BhY2V8ZW58MXwxfHx8MTc5NzMzMzE1MXww&ixlib=rb-4.1.0",
-        "kind": "unsplash",
-        "credit": "Photo by NASA Hubble Space Telescope on Unsplash",
-        "creditUrl": "https://unsplash.com/photos/a-large-rock-in-the-middle-of-a-space-filled-with-stars-yG6QsG8iCA0?utm_source=good_news_daily&utm_medium=referral",
-        "photographerUrl": "https://unsplash.com/@hubblespacetelescope?utm_source=good_news_daily&utm_medium=referral",
-        "alt": "a large rock in the middle of a space filled with stars",
-        "width": 2662,
-        "height": 3858
-      },
-      "score": 7
-    },
-    {
-      "id": "51de422eec49",
-      "slug": "alternative-bcg-strain-performs-as-well-as-standard-bladder",
-      "category": "health",
-      "headline": "Alternative BCG strain performs as well as standard bladder cancer treatment",
-      "summary": "A clinical trial found a second BCG strain, made in Japan, is no worse than the only FDA-approved strain for high-grade bladder cancer. The result points to a way to ease a decade-long shortage that has forced doctors to ration doses.",
-      "more": "Patients were assigned at random to receive either TICE or the Tokyo strain directly into the bladder. A survey from September 2026 found over half of the cancer centers that replied were short of BCG. Merck, the only US supplier, is building a $650 million plant, though its opening has been delayed again.",
-      "keywords": [
-        "bladder cancer",
-        "bcg shortage",
-        "bcg vaccine",
-        "tokyo-172",
-        "tice",
-        "merck",
-        "clinical trial"
-      ],
-      "stage": "clinical-trial",
-      "keyNumber": {
-        "value": "984",
-        "label": "eligible patients randomized in the trial"
-      },
-      "location": {
-        "label": null,
-        "isGlobal": false
-      },
-      "source": {
-        "name": "Inside Precision Medicine",
-        "url": "https://www.insideprecisionmedicine.com/topics/patient-care/alternative-bcg-strain-could-ease-10-year-shortage-of-bladder-cancer-treatment/"
-      },
-      "publishedAt": "2026-12-14T16:00:37.000Z",
-      "image": {
-        "url": "https://www.insideprecisionmedicine.com/wp-content/uploads/2021/02/bladder-cancer-546435356-1024x1012.jpg",
-        "kind": "publisher",
-        "credit": "Photo: Inside Precision Medicine",
-        "creditUrl": "https://www.insideprecisionmedicine.com/topics/patient-care/alternative-bcg-strain-could-ease-10-year-shortage-of-bladder-cancer-treatment/",
-        "alt": "Photo from the Inside Precision Medicine story",
-        "width": 1024,
-        "height": 1012
-      },
-      "score": 6
-    },
-    {
-      "id": "757c170a71f4",
-      "slug": "coin-sized-university-of-washington-helicopter-lifts-4-2-tim",
-      "category": "science",
-      "headline": "Coin-sized University of Washington helicopter lifts 4.2 times its weight",
-      "summary": "A University of Washington team has made a helicopter about the size of a coin, weighing one gram. In tethered tests it generated lift up to 4.2 times its own weight, as described in a Science Advances paper.",
-      "more": "The team named the device Coin-Copter, and it is only slightly wider than a quarter. Tiny motors become less efficient as they get smaller, so the team kept one bigger motor driving a single rotor. A light bar spinning beside the rotor steadies it, since the rotor alone is unstable.",
-      "keywords": [
-        "coin-sized helicopter",
-        "micro drone",
-        "flybar",
-        "university of washington",
-        "science advances",
-        "small drones",
-        "rotor design"
-      ],
-      "stage": "early-research",
-      "keyNumber": {
-        "value": "4.2 times",
-        "label": "its own weight in lift during tethered tests"
-      },
-      "location": {
-        "label": null,
-        "countryCode": "US",
-        "isGlobal": false
-      },
-      "source": {
-        "name": "Interesting Engineering",
-        "url": "https://interestingengineering.com/ai-robotics/coin-sized-helicopter-1-gram-lifts-4-times-weight"
-      },
-      "publishedAt": "2026-12-15T10:46:00.000Z",
-      "image": {
-        "url": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/mini-helicopter.jpg",
-        "kind": "publisher",
-        "credit": "Photo: Interesting Engineering",
-        "creditUrl": "https://interestingengineering.com/ai-robotics/coin-sized-helicopter-1-gram-lifts-4-times-weight",
-        "alt": "Photo from the Interesting Engineering story",
-        "width": 1920,
-        "height": 1080
-      },
-      "score": 6
-    },
-    {
-      "id": "5ffe6da722db",
-      "slug": "sound-is-helping-restore-damaged-reefs-off-feridhoo-island",
-      "category": "planet",
-      "headline": "Sound is helping restore damaged reefs off Feridhoo Island",
-      "summary": "A coral project on Feridhoo Island in the Maldives is working to revive damaged reefs. Sound equipment has been placed on the reef as part of the Coral Sonic Resilience initiative, the first try of its kind in an existing coral restoration project.",
-      "more": "Tiny coral pieces are first grown in nursery structures, which speed their growth, before being moved onto the damaged reef. Bleaching in 1998 and 2016 left over 98% of branching corals dead. The Maldives has hosted coral restoration work for decades, and this project opened in 2022.",
-      "keywords": [
-        "coral restoration",
-        "maldives",
-        "coral reefs",
-        "underwater sound",
-        "feridhoo island",
-        "reef restoration",
-        "ari atoll"
-      ],
-      "stage": "happening-now",
-      "keyNumber": {
-        "value": "98%",
-        "label": "of branching corals died in 1998 and 2016 bleaching"
-      },
-      "location": {
-        "label": "Feridhoo, Maldives",
-        "countryCode": "MV",
-        "isGlobal": false
-      },
-      "source": {
-        "name": "Inter Press Service",
-        "url": "https://www.ipsnews.net/2026/12/restoring-reefs-with-sound-a-sustainable-first-in-the-maldives/"
-      },
-      "publishedAt": "2026-12-15T07:45:38.000Z",
-      "image": {
-        "url": "https://www.ipsnews.net/Library/2026/12/Totem1.jpg",
-        "kind": "publisher",
-        "credit": "Photo: Inter Press Service",
-        "creditUrl": "https://www.ipsnews.net/2026/12/restoring-reefs-with-sound-a-sustainable-first-in-the-maldives/",
-        "alt": "Photo from the Inter Press Service story",
-        "width": 630,
-        "height": 420
-      },
-      "score": 6
-    },
-    {
-      "id": "3a64c4e8909a",
-      "slug": "lab-film-made-from-plant-fibers-cools-electronics-without-po",
-      "category": "science",
-      "headline": "Lab film made from plant fibers cools electronics without power",
-      "summary": "Researchers at DGIST in South Korea have built a flexible film that cools hot electronics with no fans, pumps or outside energy. In lab tests, it lowered surface temperatures by as much as 18.2°C, about 33°F.",
-      "more": "The film soaks up moisture from the air, even when it is dry, then gives it off as vapor once the device warms. Data centers feel heat most, and the IEA put their 2024 electricity use at about 415 terawatt-hours, roughly 1.5% of the world total. Most current cooling needs outside energy, and fans, pumps and chilled water systems also use large amounts of water.",
-      "keywords": [
-        "self-cooling film",
-        "electronics cooling",
-        "plant fibers",
-        "dgist",
-        "south korea",
-        "data centers",
-        "passive cooling",
-        "overheating chips"
-      ],
-      "stage": "early-research",
-      "keyNumber": {
-        "value": "18.2°C",
-        "label": "drop in surface temperature in lab tests"
-      },
-      "location": {
-        "label": "South Korea",
-        "countryCode": "KR",
-        "isGlobal": false
-      },
-      "source": {
-        "name": "Happy Eco News",
-        "url": "https://happyeconews.com/this-self-cooling-film/"
-      },
-      "publishedAt": "2026-12-15T09:00:00.000Z",
-      "image": {
-        "url": "https://happyeconews.com/wp-content/uploads/2026/11/winston-chen-iZe21DzHnUg-unsplash.jpg",
-        "kind": "publisher",
-        "credit": "Photo: Happy Eco News",
-        "creditUrl": "https://happyeconews.com/this-self-cooling-film/",
-        "alt": "Photo from the Happy Eco News story",
-        "width": 7008,
-        "height": 4672
-      },
-      "score": 6
-    },
-    {
-      "id": "7422c29935ab",
-      "slug": "study-links-pregnancy-tiredness-to-low-iron-stores-without-a",
-      "category": "health",
-      "headline": "Study links pregnancy tiredness to low iron stores without anemia",
-      "summary": "A study of pregnant women in South Florida found that 89% of those without anemia still had low iron stores. Among women with low iron, those given IV iron reported less fatigue than those who were not.",
-      "more": "A routine anemia screen based only on hemoglobin would miss these cases. Doctors rather than researchers decided who got the infusions, so the fatigue result shows a link, not proof. The findings were presented at the American Society of Hematology meeting in New Orleans on December 13 and are not yet published in a peer-reviewed journal.",
-      "keywords": [
-        "pregnancy fatigue",
-        "iron deficiency",
-        "anemia",
-        "iv iron",
-        "south florida",
-        "pregnant women",
-        "ferritin"
-      ],
-      "stage": "clinical-trial",
-      "keyNumber": {
-        "value": "89%",
-        "label": "of non-anemic pregnant women had low iron stores"
-      },
-      "location": {
-        "label": "South Florida, United States",
-        "countryCode": "US",
-        "isGlobal": false
-      },
-      "source": {
-        "name": "Earth.com",
-        "url": "https://www.earth.com/science/pregnancy-fatigue-may-be-linked-to-low-iron-even-without-anemia/"
-      },
-      "publishedAt": "2026-12-14T13:41:06.000Z",
-      "image": {
-        "url": "https://cff2.earth.com/media-2026/2026/12/14084051/pregnancy-fatigue.jpg",
-        "kind": "publisher",
-        "credit": "Photo: Earth.com",
-        "creditUrl": "https://www.earth.com/science/pregnancy-fatigue-may-be-linked-to-low-iron-even-without-anemia/",
-        "alt": "Photo from the Earth.com story",
-        "width": 2500,
-        "height": 1695
-      },
-      "score": 6
-    },
-    {
-      "id": "071d51d9753f",
-      "slug": "sunlight-and-liquid-gallium-pull-precious-metals-from-e-wast",
-      "category": "science",
-      "headline": "Sunlight and liquid gallium pull precious metals from e-waste",
-      "summary": "Engineers at the University of Sydney have built a method that recovers gold, silver, platinum and palladium from discarded electronics. The metals come out at purities of up to 99.8%, using liquid gallium in place of toxic mercury and sunlight to finish the job.",
-      "more": "Formal recycling reaches under a quarter of the roughly 62 billion kilograms of e-waste produced each year. Old solar panels and gold-plated connectors were placed in the solution and sunlit, and the gallium soaked up their metal coatings in minutes. Each Australian household throws out roughly 20 kilograms of electronics yearly, nearly triple the worldwide figure.",
-      "whyItMatters": "Points toward a home-grown e-waste recycling industry in Australia",
-      "keywords": [
-        "e-waste recycling",
-        "gold recovery",
-        "liquid gallium",
-        "university of sydney",
-        "precious metals",
-        "solar panels",
-        "australia"
-      ],
-      "stage": "early-research",
-      "keyNumber": {
-        "value": "99.8%",
-        "label": "purity of metals recovered from e-waste"
-      },
-      "location": {
-        "label": "Sydney, Australia",
-        "countryCode": "AU",
-        "isGlobal": false
-      },
-      "source": {
-        "name": "Saur Energy International",
-        "url": "https://www.saurenergy.com/solar-energy-news/liquid-gallium-based-process-recovers-up-to-998-pure-metals-from-e-waste-study-12910618"
-      },
-      "publishedAt": "2026-12-15T08:45:45.000Z",
-      "image": {
-        "url": "https://img-cdn.publive.online/fit-in/1280x960/saur-energy/media/media_files/2026/12/15/electronic-waste-2026-12-15-12-48-43.jpg",
-        "kind": "publisher",
-        "credit": "Photo: Saur Energy International",
-        "creditUrl": "https://www.saurenergy.com/solar-energy-news/liquid-gallium-based-process-recovers-up-to-998-pure-metals-from-e-waste-study-12910618",
-        "alt": "Photo from the Saur Energy International story",
-        "width": 1280,
-        "height": 720
-      },
-      "score": 6
-    },
-    {
-      "id": "82a13d81fed8",
-      "slug": "maldives-lagoon-confirmed-as-its-first-manta-ray-nursery",
-      "category": "planet",
-      "headline": "Maldives lagoon confirmed as its first manta ray nursery",
-      "summary": "Researchers have confirmed Maamunagau Lagoon in the Maldives as a manta ray nursery, the first in the country and only the sixth known worldwide. The case rests on repeat visits: 88.1% of the 42 first-year reef mantas identified there were seen more than once.",
-      "more": "To qualify, researchers had to show that young mantas were more common there than elsewhere, stayed for long periods, and came back across years. Because acoustic tags are banned in the Maldives, the team relied on 366 underwater video surveys from 2019 to 2022 and a photo database. Spot patterns on each animal's underside act as an identity mark, so one clear photo can single out a specific manta.",
-      "keywords": [
-        "manta rays",
-        "manta ray nursery",
-        "maldives",
-        "maamunagau lagoon",
-        "raa atoll",
-        "marine conservation",
-        "manta trust",
-        "sharks and rays"
-      ],
-      "stage": "milestone",
-      "keyNumber": {
-        "value": "88.1%",
-        "label": "of 42 first-year reef mantas seen more than once"
-      },
-      "location": {
-        "label": "Maamunagau Lagoon, Maldives",
-        "countryCode": "MV",
+        "label": "European Union",
         "isGlobal": false
       },
       "source": {
         "name": "The Optimist Daily",
-        "url": "https://www.optimistdaily.com/2026/12/the-maldives-just-confirmed-one-of-only-six-known-manta-ray-nurseries/"
+        "url": "https://www.optimistdaily.com/2026/12/europes-drivers-are-going-electric-evs-beat-gas-in-12-eu-countries/"
       },
-      "publishedAt": "2026-12-15T00:00:09.000Z",
+      "publishedAt": "2026-12-16T00:00:26.000Z",
       "image": {
-        "url": "https://www.optimistdaily.com/wp-content/uploads/manta-ray-and-deep-seafloor-Depositphotos_86539864_S.jpg",
+        "url": "https://www.optimistdaily.com/wp-content/uploads/prague-czech-republic-march-2026-Depositphotos_873030504_S.jpg",
         "kind": "publisher",
         "credit": "Photo: The Optimist Daily",
-        "creditUrl": "https://www.optimistdaily.com/2026/12/the-maldives-just-confirmed-one-of-only-six-known-manta-ray-nurseries/",
+        "creditUrl": "https://www.optimistdaily.com/2026/12/europes-drivers-are-going-electric-evs-beat-gas-in-12-eu-countries/",
         "alt": "Photo from the The Optimist Daily story",
         "width": 1000,
-        "height": 667
+        "height": 753
       },
-      "score": 6
+      "score": 8
     },
     {
-      "id": "51e609be957a",
-      "slug": "free-blood-pressure-program-in-south-carolina-passes-12-000",
-      "category": "health",
-      "headline": "Free blood pressure program in South Carolina passes 12,000 people",
-      "summary": "The American Heart Association's free blood pressure program in the Lowcountry has now helped more than 12,000 people check and manage their readings. New monitoring stations have opened at churches, libraries, community centers and clinics to make checks easier.",
-      "more": "High blood pressure is often called a silent killer because it can go unnoticed, and it is a major cause of death in South Carolina. About one in three South Carolinians has been told by a doctor they have hypertension, and thousands more have it without knowing. Libraries, churches, clinics and community centers now host monitoring stations or kit loans, and Blackbaud and MUSC Health support the work.",
-      "whyItMatters": "Untreated high blood pressure can cause heart attack and stroke.",
-      "keywords": [
-        "blood pressure",
-        "hypertension",
-        "south carolina",
-        "lowcountry",
-        "american heart association",
-        "heart health",
-        "free health checks"
-      ],
-      "stage": "happening-now",
-      "keyNumber": {
-        "value": "12,000",
-        "label": "people helped by the free monitoring program"
-      },
-      "location": {
-        "label": "Lowcountry, South Carolina",
-        "countryCode": "US",
-        "isGlobal": false
-      },
-      "source": {
-        "name": "American Heart Association",
-        "url": "https://newsroom.heart.org/local-news/blood-pressure-monitoring-program-expands-across-the-lowcountry-surpasses-12-000-individuals-served"
-      },
-      "publishedAt": "2026-12-14T13:12:00.000Z",
-      "image": {
-        "url": "https://iprsoftwaremedia.com/67/files/202611/f3d76f166a9194a45a7327c81b9c93bc/6b1fed763d63327096fea739_BP%20Station%20-%20Ashley%20River%20Library/BP%20Station%20-%20Ashley%20River%20Library_hero.jpg?v=dd48a2f6-9a77-4b09-ac68-bc62175fa76a",
-        "kind": "publisher",
-        "credit": "Photo: American Heart Association",
-        "creditUrl": "https://newsroom.heart.org/local-news/blood-pressure-monitoring-program-expands-across-the-lowcountry-surpasses-12-000-individuals-served",
-        "alt": "Photo from the American Heart Association story",
-        "width": 850,
-        "height": 565
-      },
-      "score": 6
-    },
-    {
-      "id": "e86705813e88",
-      "slug": "peak-quantum-builds-error-protection-into-quantum-chips",
+      "id": "266f67b17645",
+      "slug": "chinese-machine-drills-record-depth-into-pacific-seafloor",
       "category": "science",
-      "headline": "Peak Quantum builds error protection into quantum chips",
-      "summary": "Peak Quantum, a startup spun out of the Technical University of Munich, makes superconducting processors that guard against errors in the hardware itself. It already takes commercial orders and ships chips to customers in research and industry.",
-      "more": "Most existing approaches fix errors afterward using intricate correction routines, while this one tries to prevent them from the outset. Each qubit is sturdier, so fewer of them are needed to reach the same computing power. Garching is one of three planned European sites, where a pilot line for superconducting circuits is being set up under an EU Chips Act project. An international team founded the company in 2024 after years of research at the Walther-Meißner-Institute.",
+      "headline": "Chinese machine drills record depth into Pacific seafloor",
+      "summary": "China's remotely operated Hainiu III reached 25,402 feet (7,742.5 meters) beneath the Pacific during a 23-day test. That reportedly beats the previous record of about 24,961 feet (7,608 meters), held by Japan.",
+      "more": "Global Times called it the first system of its kind able to take core samples at full-ocean depths. Its frame is lightweight and its electrical and hydraulic parts are reinforced, and the team upgraded it to withstand pressure at 36,089 feet (11,000 meters). In air the machine tips the scale at 6.59 tons, and it was tested from the research vessel Tan Suo San Hao.",
       "keywords": [
-        "quantum computing",
-        "quantum chips",
-        "error correction",
-        "peak quantum",
-        "superconducting qubits",
-        "garching",
-        "technical university munich"
-      ],
-      "stage": "happening-now",
-      "location": {
-        "label": "Garching, Germany",
-        "countryCode": "DE",
-        "isGlobal": false
-      },
-      "source": {
-        "name": "Technical University of Munich",
-        "url": "https://www.tum.de/en/news-and-events/all-news/press-releases/details/error-protection-built-into-quantum-chips"
-      },
-      "publishedAt": "2026-12-15T08:11:00.000Z",
-      "image": {
-        "url": "https://www.tum.de/fileadmin/_processed_/b/6/csm_DSC01601__2__bearb_Peak_Quantum_a28b263b40.jpg",
-        "kind": "publisher",
-        "credit": "Photo: Technical University of Munich",
-        "creditUrl": "https://www.tum.de/en/news-and-events/all-news/press-releases/details/error-protection-built-into-quantum-chips",
-        "alt": "Photo from the Technical University of Munich story",
-        "width": 1200,
-        "height": 675
-      },
-      "score": 6
-    },
-    {
-      "id": "c3ca44cb4abd",
-      "slug": "excavation-uncovers-large-etruscan-sanctuary-near-lake-bolse",
-      "category": "learning",
-      "headline": "Excavation uncovers large Etruscan sanctuary near Lake Bolsena",
-      "summary": "Renewed excavations near Lake Bolsena in central Italy have uncovered a religious complex used from the Etruscan period into Roman times. An older structure found beneath it is provisionally dated to the late fourth century BC.",
-      "more": "Finds include altars with votive offerings still in place, miniature vessels, coins and numerous oil lamps. Inscriptions naming the goddess Cavatha, linked to both sky and underworld powers, shed light on local worship. The research runs until November 2029 and will examine how the site developed and how Etruria changed under Rome.",
-      "whyItMatters": "Earlier digs had been thought to have excavated almost everything here.",
-      "keywords": [
-        "etruscan",
-        "bolsena",
-        "lake bolsena",
-        "etruscan sanctuary",
-        "italy archaeology",
-        "roman conquest",
-        "ancient religion",
-        "cavatha"
+        "deep-sea drilling",
+        "seafloor drilling",
+        "china",
+        "hainiu iii",
+        "hunan university",
+        "marine engineering",
+        "world record"
       ],
       "stage": "milestone",
-      "location": {
-        "label": "Bolsena, Italy",
-        "countryCode": "IT",
-        "isGlobal": false
-      },
-      "source": {
-        "name": "Archaeology Wiki",
-        "url": "https://www.archaeology.wiki/blog/2026/12/15/monumental-etruscan-sanctuary-unearthed-at-bolsena/"
-      },
-      "publishedAt": "2026-12-15T10:10:18.000Z",
-      "image": {
-        "url": "https://www.archaeology.wiki/wp-content/uploads/2026/12/Pozzarello.jpg",
-        "kind": "publisher",
-        "credit": "Photo: Archaeology Wiki",
-        "creditUrl": "https://www.archaeology.wiki/blog/2026/12/15/monumental-etruscan-sanctuary-unearthed-at-bolsena/",
-        "alt": "Photo from the Archaeology Wiki story",
-        "width": 1280,
-        "height": 796
-      },
-      "score": 6
-    },
-    {
-      "id": "1aea48e8d5fa",
-      "slug": "east-kilbride-trains-see-350-000-extra-journeys-in-year-afte",
-      "category": "community",
-      "headline": "East Kilbride trains see 350,000 extra journeys in year after upgrade",
-      "summary": "Passenger numbers on the East Kilbride line rose by 350,000 in the year after its £144m electrification was completed. The total has now passed 2.7 million passenger journeys.",
-      "more": "Hairmyres and East Kilbride gained new stations, and about 22km of track was electrified. Giffnock station now has a footbridge fitted with lifts, and several other stations were made easier to reach. To mark the anniversary, a mural by artist Michael Corr was unveiled at East Kilbride station on 11 December, designed with pupils from two local primary schools.",
-      "keywords": [
-        "east kilbride",
-        "rail electrification",
-        "scotrail",
-        "network rail",
-        "train passengers",
-        "railway upgrade",
-        "hairmyres"
-      ],
-      "stage": "happening-now",
       "keyNumber": {
-        "value": "350,000",
-        "label": "extra passenger journeys one year after electrification"
+        "value": "25,402 feet",
+        "label": "down, a new world record for seafloor drilling"
       },
       "location": {
-        "label": "East Kilbride, United Kingdom",
-        "countryCode": "GB",
-        "isGlobal": false
-      },
-      "source": {
-        "name": "RailAdvent",
-        "url": "https://www.railadvent.co.uk/2026/12/east-kilbride-railway-upgrade-celebrates-first-anniversary-with-passenger-numbers-on-the-rise.html"
-      },
-      "publishedAt": "2026-12-15T10:03:44.000Z",
-      "image": {
-        "url": "https://www.railadvent.co.uk/wp-content/uploads/2026/12/East-Kilbride-Station-Mural.jpg",
-        "kind": "publisher",
-        "credit": "Photo: RailAdvent",
-        "creditUrl": "https://www.railadvent.co.uk/2026/12/east-kilbride-railway-upgrade-celebrates-first-anniversary-with-passenger-numbers-on-the-rise.html",
-        "alt": "Photo from the RailAdvent story",
-        "width": 1280,
-        "height": 960
-      },
-      "score": 6
-    },
-    {
-      "id": "7be5ab55a3a6",
-      "slug": "artists-sink-22-concrete-cars-off-miami-to-grow-a-coral-gard",
-      "category": "planet",
-      "headline": "Artists sink 22 concrete cars off Miami to grow a coral garden",
-      "summary": "In October 2025, a crew placed 22 solid concrete cars on the seafloor about 700 feet off the coast of Miami, Florida. The sculpture, called Concrete Coral, is the first installation of the REEFLINE project, which aims to host native coral.",
-      "more": "The full REEFLINE plan envisions seven miles of art installations along the Miami coast, each also a platform for native coral. Once in place, the cars serve as soil for a new coral garden, with volunteer divers, including marine biologists, attaching native coral. Getting the project off the ground took five to six years of regulatory permits and engineering around complex ocean conditions.",
-      "whyItMatters": "Florida reefs have lost up to 90% of their coral cover since the 1970s.",
-      "keywords": [
-        "coral reef",
-        "miami florida",
-        "artificial reef",
-        "reefline",
-        "concrete coral",
-        "coral restoration",
-        "public art"
-      ],
-      "stage": "happening-now",
-      "keyNumber": {
-        "value": "22",
-        "label": "sunken concrete cars on the seafloor"
-      },
-      "location": {
-        "label": "Miami, Florida",
-        "countryCode": "US",
-        "isGlobal": false
-      },
-      "source": {
-        "name": "Upworthy",
-        "url": "https://www.upworthy.com/artists-sunk-22-cars-off-the-coast-of-miami-a-year-later-theyve-become-a-thriving-habitat/"
-      },
-      "publishedAt": "2026-12-14T17:15:53.000Z",
-      "image": {
-        "url": "https://www.upworthy.com/wp-content/uploads/sites/2/2026/12/reefline-miami.jpg?w=1200&quality=82",
-        "kind": "publisher",
-        "credit": "Photo: Upworthy",
-        "creditUrl": "https://www.upworthy.com/artists-sunk-22-cars-off-the-coast-of-miami-a-year-later-theyve-become-a-thriving-habitat/",
-        "alt": "Photo from the Upworthy story",
-        "width": 1200,
-        "height": 800
-      },
-      "score": 6
-    },
-    {
-      "id": "2835ad215125",
-      "slug": "china-s-tallest-dam-starts-full-operation-on-the-dadu-river",
-      "category": "energy",
-      "headline": "China's tallest dam starts full operation on the Dadu River",
-      "summary": "China's Shuangjiangkou hydropower station on the Dadu River has finished its final generator test and is now operating at full scale. With a capacity of 2,000 megawatts, it can produce about 7.7 billion kilowatt-hours of electricity each year.",
-      "more": "The dam stands 1,033 feet (315 meters) tall by design, making it the tallest dam in the world. At full output, each of the four turbines can power roughly 2,500 homes for a month. The station also regulates river flow, expected to add 6.6 billion kilowatt-hours yearly at 20 downstream plants.",
-      "whyItMatters": "China Energy says it replaces 2.96 million metric tons of coal yearly.",
-      "keywords": [
-        "hydropower",
-        "china",
-        "dadu river",
-        "dam",
-        "renewable energy",
-        "sichuan",
-        "clean electricity"
-      ],
-      "stage": "happening-now",
-      "keyNumber": {
-        "value": "1,033 feet",
-        "label": "design height of the world's tallest dam"
-      },
-      "location": {
-        "label": "Sichuan, China",
-        "countryCode": "CN",
+        "label": "Pacific Ocean",
         "isGlobal": false
       },
       "source": {
         "name": "Interesting Engineering",
-        "url": "https://interestingengineering.com/energy/china-tallest-hydropower-station-operation"
+        "url": "https://interestingengineering.com/innovation/chinas-deep-sea-drill-sets-world-record"
       },
-      "publishedAt": "2026-12-14T19:51:58.000Z",
+      "publishedAt": "2026-12-16T09:03:16.000Z",
       "image": {
-        "url": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/worlds-dam.jpg",
+        "url": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/Hainiu-III.jpg",
         "kind": "publisher",
         "credit": "Photo: Interesting Engineering",
-        "creditUrl": "https://interestingengineering.com/energy/china-tallest-hydropower-station-operation",
+        "creditUrl": "https://interestingengineering.com/innovation/chinas-deep-sea-drill-sets-world-record",
         "alt": "Photo from the Interesting Engineering story",
         "width": 1920,
         "height": 1080
       },
-      "score": 6
+      "score": 7
     },
     {
-      "id": "c39c455d9d4b",
-      "slug": "funding-from-ksrelief-reaches-millions-of-children-with-poli",
-      "category": "health",
-      "headline": "Funding from KSrelief reaches millions of children with polio vaccines",
-      "summary": "Money from KSrelief, Saudi Arabia's aid centre, is helping governments in Africa and Asia reach millions of children with polio vaccines. Over the past 18 months, that support reached children in 27 countries, including areas hit by conflict and emergencies.",
-      "more": "In Pakistan and Afghanistan, where wild poliovirus is still found, repeated drives reached nearly 57 million children under five. Pakistan accounted for 44.8 million of those children and Afghanistan for 12.1 million. This partnership is part of a US$ 500 million pledge that Saudi Arabia announced in 2024.",
+      "id": "fa3c3944af5a",
+      "slug": "archaeologists-find-untouched-maya-tombs-in-guatemala",
+      "category": "learning",
+      "headline": "Archaeologists find untouched Maya tombs in Guatemala",
+      "summary": "Archaeologists in Guatemala have reached two untouched Maya tombs through looters' tunnels, shedding light on ties to Teotihuacan. The team uncovered seashell jewelry, jade ornaments, 13 ceramic vessels and a comal, a flat plate believed to be an early tortilla griddle.",
+      "more": "Around 100 men, women and children lay jumbled at the bottom of a roughly 30-foot shaft in an already looted pyramid. Many skeletons bear signs of execution, and their burial practices match Teotihuacan traditions rather than Maya ones. Researchers are awaiting isotope tests on the bones and teeth to learn whether these people grew up in central Mexico or were local Maya.",
       "keywords": [
-        "polio",
-        "polio vaccines",
-        "ksrelief",
-        "saudi arabia",
-        "africa",
-        "asia",
-        "child immunization"
+        "maya tombs",
+        "guatemala",
+        "teotihuacan",
+        "archaeology",
+        "looters tunnels",
+        "maya lowlands",
+        "la honradez"
       ],
-      "stage": "happening-now",
+      "stage": "milestone",
       "keyNumber": {
-        "value": "57 million",
-        "label": "children under five reached by repeated polio vaccination drives"
+        "value": "Around 100",
+        "label": "people whose remains lie in one shaft"
       },
       "location": {
-        "label": null,
+        "label": "La Honradez, Guatemala",
+        "countryCode": "GT",
         "isGlobal": false
       },
       "source": {
-        "name": "Global Polio Eradication Initiative",
-        "url": "https://polioeradication.org/news/ksrelief-support-helps-bring-polio-vaccines-and-essential-health-services-to-millions-of-children-across-africa-and-asia/"
+        "name": "Good News Network",
+        "url": "https://www.goodnewsnetwork.org/archeologists-follow-old-looters-tunnels-to-a-pair-of-unopened-mayan-tombs-and-a-big-discovery/"
       },
-      "publishedAt": "2026-12-14T12:18:06.000Z",
+      "publishedAt": "2026-12-15T14:30:33.000Z",
       "image": {
-        "url": "https://polioeradication.org/wp-content/uploads/2026/12/Laos-UNICEF-UNI990260-Phiennachit.jpg",
+        "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/j-9lsZ3w.jpg",
         "kind": "publisher",
-        "credit": "Photo: Global Polio Eradication Initiative",
-        "creditUrl": "https://polioeradication.org/news/ksrelief-support-helps-bring-polio-vaccines-and-essential-health-services-to-millions-of-children-across-africa-and-asia/",
-        "alt": "Photo from the Global Polio Eradication Initiative story",
-        "width": 1601,
-        "height": 1028
-      },
-      "score": 6
-    },
-    {
-      "id": "a8a008f56794",
-      "slug": "eating-closest-to-planetary-health-diet-linked-to-40-lower-s",
-      "category": "wellbeing",
-      "headline": "Eating closest to Planetary Health Diet linked to 40% lower stroke risk",
-      "summary": "Among 364,745 adults in Europe, those eating closest to the 2025 EAT-Lancet Planetary Health Diet had 40% lower stroke risk. Heart disease risk fell only in adults under 60.",
-      "more": "Diets with fewer animal foods were estimated to have smaller environmental footprints.",
-      "keywords": [
-        "planetary health diet",
-        "stroke risk",
-        "heart disease",
-        "eat-lancet",
-        "animal foods",
-        "european diet",
-        "environmental footprint"
-      ],
-      "stage": "early-research",
-      "keyNumber": {
-        "value": "40%",
-        "label": "lower stroke risk for closest diet matches"
-      },
-      "location": {
-        "label": null,
-        "isGlobal": false
-      },
-      "source": {
-        "name": "News-Medical",
-        "url": "https://www.news-medical.net/news/20261214/People-who-followed-the-Planetary-Health-Diet-most-closely-had-a-4025-lower-stroke-risk.aspx"
-      },
-      "publishedAt": "2026-12-14T23:07:00.000Z",
-      "image": {
-        "url": "https://www.news-medical.net/images/news/ImageForNews_854240_17972890895095248.jpg",
-        "kind": "publisher",
-        "credit": "Photo: News-Medical",
-        "creditUrl": "https://www.news-medical.net/news/20261214/People-who-followed-the-Planetary-Health-Diet-most-closely-had-a-4025-lower-stroke-risk.aspx",
-        "alt": "Photo from the News-Medical story",
-        "width": 2000,
-        "height": 1333
+        "credit": "Photo: Good News Network",
+        "creditUrl": "https://www.goodnewsnetwork.org/archeologists-follow-old-looters-tunnels-to-a-pair-of-unopened-mayan-tombs-and-a-big-discovery/",
+        "alt": "Photo from the Good News Network story",
+        "width": 1124,
+        "height": 750
       },
       "score": 7
     },
     {
-      "id": "b2769bf238d9",
-      "slug": "nasa-images-show-solar-wind-in-3d-for-the-first-time",
+      "id": "d31d209b014b",
+      "slug": "animal-pollinators-boost-yields-in-nearly-90-of-crops-study",
       "category": "science",
-      "headline": "NASA images show solar wind in 3D for the first time",
-      "summary": "Researchers have produced the first 3D pictures of solar wind, a steady outflow of charged particles from the sun. NASA's PUNCH mission traced how this plasma leaves the sun's outer atmosphere, and researchers say the images can help forecast hazardous space weather.",
-      "more": "Four suitcase-sized satellites in low Earth orbit photograph the entire inner solar system once every four minutes. NASA sent the mission up in March 2025 to learn how the solar wind takes shape and affects other worlds. Solar outbursts that reach Earth can light up the poles with auroras but also disrupt electronics in orbit and on the ground.",
+      "headline": "Animal pollinators boost yields in nearly 90% of crops, study finds",
+      "summary": "A meta-analysis of 893 experiments in 80 countries found that animal pollinators help lift yield or quality in nearly 90% of crops. They account for 13.4% of the world's yearly crop production, well above an earlier estimate of 5 to 8%.",
+      "more": "The analysis covers 436 crops, including regional ones like açaí and the African locust bean, which lean harder on animals. For 73 regional crops, pollination was essential, raising yields by at least 90%. Senior author Heather Grab of Penn State said reliance on pollinators is greater than the team had realized.",
+      "whyItMatters": "Regional crops that feed local economies and diets depend on pollinators most.",
       "keywords": [
-        "solar wind",
-        "nasa",
-        "punch mission",
-        "sun",
-        "space weather",
-        "solar flares",
-        "auroras"
+        "animal pollinators",
+        "crop pollination",
+        "food crops",
+        "regional crops",
+        "agriculture",
+        "cornell university",
+        "penn state"
       ],
-      "stage": "milestone",
+      "stage": "happening-now",
+      "keyNumber": {
+        "value": "13.4%",
+        "label": "of world crop production from animal pollinators"
+      },
       "location": {
         "label": "Global",
         "isGlobal": true
       },
       "source": {
-        "name": "Live Science",
-        "url": "https://www.livescience.com/space/electrifying-new-nasa-video-captures-solar-wind-in-3d-for-the-first-time"
+        "name": "ScienceBlog",
+        "url": "https://scienceblog.com/a-meta-analysis-of-893-studies-across-80-countries-finds-animal-pollinators-enhance-yield-or-quality-in-nearly-90-of-crops-and-contribute-13-4-of-production-a-nature-study-reports/"
       },
-      "publishedAt": "2026-12-14T20:06:41.000Z",
+      "publishedAt": "2026-12-16T01:00:00.000Z",
       "image": {
-        "url": "https://cdn.mos.cms.futurecdn.net/J7G6w9BFS9PwCraTg2KM8V-1920-80.png",
-        "kind": "publisher",
-        "credit": "Photo: Live Science",
-        "creditUrl": "https://www.livescience.com/space/electrifying-new-nasa-video-captures-solar-wind-in-3d-for-the-first-time",
-        "alt": "Photo from the Live Science story",
-        "width": 1024,
-        "height": 1020
-      },
-      "score": 6
-    },
-    {
-      "id": "c0cddf7e692b",
-      "slug": "ancient-australians-hunted-a-wide-range-of-animals-by-choice",
-      "category": "learning",
-      "headline": "Ancient Australians hunted a wide range of animals by choice, study finds",
-      "summary": "People in ancient Australia chose a broad mix of prey nearly 50,000 years ago, guided by detailed ecological knowledge. The finding challenges the long-held idea that early humans only widened their diets when their favored foods ran short.",
-      "more": "At Riwi, a rock shelter near the Great Sandy Desert, people 45,000 years ago ate a remarkable mix including wallabies, echidnas and snakes. Remains on Barrow Island, then linked to the mainland, suggest people ate turtles and reef fish and chose only the most nutritious body parts. Researchers say archaeologists worldwide should rethink how they read diet variety in past societies.",
-      "whyItMatters": "A varied diet was a sign of plenty, not hardship, for these hunters.",
-      "keywords": [
-        "ancient australia",
-        "first nations hunting",
-        "ancient diet",
-        "barrow island",
-        "riwi rock shelter",
-        "archaeology",
-        "prehistoric food"
-      ],
-      "stage": "early-research",
-      "location": {
-        "label": "Western Australia, Australia",
-        "countryCode": "AU",
-        "isGlobal": false
-      },
-      "source": {
-        "name": "ScienceDaily",
-        "url": "https://www.sciencedaily.com/releases/2026/12/261213004658.htm"
-      },
-      "publishedAt": "2026-12-14T10:57:00.000Z",
-      "image": {
-        "url": "https://www.sciencedaily.com/images/1920/ancient-hunter-eating-meat.webp",
-        "kind": "publisher",
-        "credit": "Photo: ScienceDaily",
-        "creditUrl": "https://www.sciencedaily.com/releases/2026/12/261213004658.htm",
-        "alt": "Photo from the ScienceDaily story",
-        "width": 1920,
-        "height": 1080
-      },
-      "score": 6
-    },
-    {
-      "id": "5bba38bae6aa",
-      "slug": "ontario-restores-northlander-passenger-trains-after-14-years",
-      "category": "community",
-      "headline": "Ontario restores Northlander passenger trains after 14 years",
-      "summary": "Passenger trains are running again on the Northlander, a line the previous government cancelled 14 years ago. The route covers over 800 kilometers with 16 stops from Toronto to Cochrane.",
-      "more": "Service currently runs four return trips a week, linking to bus routes and the Polar Bear Express in Cochrane. The province says it has put more than C$100 million (US$69.4 million) into rail upgrades, new stations, platforms and shelters along the line. Each train has 169 seats, along with accessible seating, washrooms and charging ports.",
-      "whyItMatters": "Northern towns like Timmins and North Bay regain rail links to the rest of Ontario.",
-      "keywords": [
-        "northlander",
-        "passenger rail",
-        "ontario trains",
-        "toronto cochrane",
-        "ontario northland",
-        "northern ontario",
-        "rail service"
-      ],
-      "stage": "milestone",
-      "keyNumber": {
-        "value": "16 stops",
-        "label": "between Toronto and Cochrane"
-      },
-      "location": {
-        "label": "Ontario, Canada",
-        "countryCode": "CA",
-        "isGlobal": false
-      },
-      "source": {
-        "name": "Mass Transit",
-        "url": "https://www.masstransitmag.com/rail/infrastructure/news/55424851/infrastructure-ontario-government-of-ontario-northlander-begins-passenger-rail-service-for-first-time-in-14-years"
-      },
-      "publishedAt": "2026-12-14T15:15:45.000Z",
-      "image": {
-        "url": "https://img.masstransitmag.com/files/base/cygnus/mass/image/2026/12/6b200528ce2a32270369b2ce-69b8119f09fc2e24605375cb69650f4ee6931143f58f5897no.png",
-        "kind": "publisher",
-        "credit": "Photo: Mass Transit",
-        "creditUrl": "https://www.masstransitmag.com/rail/infrastructure/news/55424851/infrastructure-ontario-government-of-ontario-northlander-begins-passenger-rail-service-for-first-time-in-14-years",
-        "alt": "Photo from the Mass Transit story",
-        "width": 1280,
-        "height": 720
-      },
-      "score": 6
-    },
-    {
-      "id": "b104af1f2aa2",
-      "slug": "hanalei-ridge-once-eyed-for-resort-is-now-protected-for-good",
-      "category": "planet",
-      "headline": "Hanalei ridge once eyed for resort is now protected for good",
-      "summary": "Land on a ridge above Hanalei Bay in Hawaii, first set for an 86-unit resort, is now protected for good. Pierre Omidyar and his wife Pam gave all 122 acres to the Hawaiʻi Land Trust, which values the gift at $91.9 million.",
-      "more": "The preserve includes a fishpond whose sea wall dates back to around 1390, give or take 80 years, plus habitat for endangered waterbirds and bats. Along with the land, the couple provided seed funding and other support for its long-term care. Planning with North Shore elders begins in 2027, and community days are planned for January through March.",
-      "whyItMatters": "Residents who fish and gather there keep access to the shoreline path.",
-      "keywords": [
-        "hanalei",
-        "kauai",
-        "hawaii land trust",
-        "fishpond",
-        "land conservation",
-        "omidyar",
-        "shoreline preserve"
-      ],
-      "stage": "milestone",
-      "keyNumber": {
-        "value": "$91.9 million",
-        "label": "appraised value, the highest ever donated to the trust"
-      },
-      "location": {
-        "label": "Hanalei, Hawaii",
-        "countryCode": "US",
-        "isGlobal": false
-      },
-      "source": {
-        "name": "Good News Network",
-        "url": "https://www.goodnewsnetwork.org/hawaiian-land-preserve-hanalei/"
-      },
-      "publishedAt": "2026-12-14T17:02:06.000Z",
-      "image": {
-        "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/960px-Hanalei_Bay_Princeville_-_panoramio-1.jpg",
-        "kind": "publisher",
-        "credit": "Photo: Good News Network",
-        "creditUrl": "https://www.goodnewsnetwork.org/hawaiian-land-preserve-hanalei/",
-        "alt": "Photo from the Good News Network story",
-        "width": 960,
-        "height": 640
-      },
-      "score": 6
-    },
-    {
-      "id": "6e5127c69276",
-      "slug": "kano-brings-16-of-19-regional-water-schemes-back-online",
-      "category": "poverty",
-      "headline": "Kano brings 16 of 19 regional water schemes back online",
-      "summary": "The Kano State Government says 16 of the state's 19 regional water schemes are now operational, up from just two. Only two were working when the current administration took office, and they ran at under 10 per cent of capacity.",
-      "more": "At Joda, repaired and new tubewells restored output to 9.6 million litres of water daily. Work is still under way at Chiromawa, Tiga-Tiga and Bunkure. Water-fetching points have opened in communities where networks were extended, so households without connections can still get water.",
-      "keywords": [
-        "kano water schemes",
-        "water supply",
-        "tubewells",
-        "safe drinking water",
-        "nigeria water",
-        "joda",
-        "water infrastructure"
-      ],
-      "stage": "milestone",
-      "keyNumber": {
-        "value": "16 of 19",
-        "label": "regional water schemes now operational across Kano state"
-      },
-      "location": {
-        "label": "Kano State, Nigeria",
-        "countryCode": "NG",
-        "isGlobal": false
-      },
-      "source": {
-        "name": "AllAfrica",
-        "url": "https://allafrica.com/stories/202612150054.html"
-      },
-      "publishedAt": "2026-12-15T05:08:14.000Z",
-      "image": {
-        "url": "https://images.unsplash.com/photo-1590326845753-c4dd9431e592?ixid=M3wxMTYzMzIxfDB8MXxzZWFyY2h8MXx8dmlsbGFnZSUyMHdhdGVyJTIwcHVtcHxlbnwxfDF8fHwxNzk3MzMzMTUzfDA&ixlib=rb-4.1.0",
+        "url": "https://images.unsplash.com/photo-1616344091740-af6b6859bb01?ixid=M3wxMTYzMzIxfDB8MXxzZWFyY2h8MXx8YmVlJTIwb24lMjBmbG93ZXIlMjBibG9zc29tfGVufDF8MXx8fDE3OTc0MTk1MzV8MA&ixlib=rb-4.1.0",
         "kind": "unsplash",
-        "credit": "Photo by Arun Sharma on Unsplash",
-        "creditUrl": "https://unsplash.com/photos/green-plant-on-brown-pot-ySKPlMXW7mc?utm_source=good_news_daily&utm_medium=referral",
-        "photographerUrl": "https://unsplash.com/@arunwithideas?utm_source=good_news_daily&utm_medium=referral",
-        "alt": "green plant on brown pot",
-        "width": 3456,
-        "height": 5184
+        "credit": "Photo by Andy Holmes on Unsplash",
+        "creditUrl": "https://unsplash.com/photos/black-and-brown-bee-on-white-flower-wdz-dez94RQ?utm_source=good_news_daily&utm_medium=referral",
+        "photographerUrl": "https://unsplash.com/@andyjh07?utm_source=good_news_daily&utm_medium=referral",
+        "alt": "black and brown bee on white flower",
+        "width": 4244,
+        "height": 6412
       },
-      "score": 6
+      "score": 7
     },
     {
-      "id": "df93e7267dca",
-      "slug": "anker-solix-plug-in-batteries-generate-430-gwh-in-germany",
-      "category": "energy",
-      "headline": "Anker Solix plug-in batteries generate 430 GWh in Germany",
-      "summary": "Anker Solix says its Solarbank plug-in systems produced 430 GWh in Germany during 2026, a bit over double the 206 GWh of 2025. Anker estimates that power saved households about €142 million on electricity bills, compared with €64 million a year earlier.",
-      "more": "Growth came from new households joining and existing owners adding storage, with output rising 109% year on year. Owners of existing rooftop solar installations are now adding plug-in batteries to use more of their own power, a shift Anker targeted with its Solarbank Max AC. Anker says the average price used was about €0.33 per kWh, up from €0.31, assuming all the power is used on site.",
+      "id": "abd2abce689d",
+      "slug": "fda-clears-foundayo-pill-to-lower-blood-sugar-in-type-2-diab",
+      "category": "health",
+      "headline": "FDA clears Foundayo pill to lower blood sugar in type 2 diabetes",
+      "summary": "The US Food and Drug Administration said Friday that the once-daily pill Foundayo can now lower blood sugar in adults with type 2 diabetes. It was first approved in April for weight loss in adults with obesity or excess weight.",
       "keywords": [
-        "solar power",
-        "plug-in solar",
-        "balcony solar",
-        "home batteries",
-        "germany",
-        "anker solix",
-        "solarbank",
-        "energy storage"
+        "foundayo",
+        "orforglipron",
+        "type 2 diabetes",
+        "blood sugar pill",
+        "glp-1 pill",
+        "fda approval",
+        "weight loss drug"
       ],
-      "stage": "happening-now",
-      "keyNumber": {
-        "value": "430 GWh",
-        "label": "of solar power generated across Germany in 2026"
-      },
+      "stage": "approved",
       "location": {
-        "label": "Germany",
-        "countryCode": "DE",
-        "isGlobal": false
-      },
-      "source": {
-        "name": "ESS News",
-        "url": "https://www.ess-news.com/2026/12/14/anker-solix-reports-430-gwh-of-german-plug-in-solar-generation-in-2026-doubling-2025/"
-      },
-      "publishedAt": "2026-12-14T12:26:55.000Z",
-      "image": {
-        "url": "https://www.ess-news.com/wp-content/uploads/2026/04/anker-solix-solarbank-max-ac-1-1.jpg",
-        "kind": "publisher",
-        "credit": "Photo: ESS News",
-        "creditUrl": "https://www.ess-news.com/2026/12/14/anker-solix-reports-430-gwh-of-german-plug-in-solar-generation-in-2026-doubling-2025/",
-        "alt": "Photo from the ESS News story",
-        "width": 1020,
-        "height": 768
-      },
-      "score": 6
-    },
-    {
-      "id": "f3ab270f1347",
-      "slug": "new-mexico-offers-universal-childcare-as-states-seek-cheaper",
-      "category": "women",
-      "headline": "New Mexico offers universal childcare as states seek cheaper options",
-      "summary": "New Mexico offers a universal childcare model as other states look for ways to make care cheaper. Several new approaches across the US are aiming to bring childcare costs down and widen access for families.",
-      "keywords": [
-        "childcare",
-        "new mexico",
-        "universal childcare",
-        "affordable childcare",
-        "child care costs",
-        "us states",
-        "family policy"
-      ],
-      "stage": "happening-now",
-      "location": {
-        "label": "New Mexico, United States",
+        "label": "United States",
         "countryCode": "US",
-        "isGlobal": false
-      },
-      "source": {
-        "name": "The Christian Science Monitor",
-        "url": "https://www.csmonitor.com/USA/Society/2026/1214/universal-childcare-affordability-solutions?icid=rss"
-      },
-      "publishedAt": "2026-12-14T19:12:52.000Z",
-      "image": {
-        "url": "https://images.csmonitor.com/csm/2026/12/1210_NCHILDCARE_lede.jpg?alias=standard_900x600",
-        "kind": "publisher",
-        "credit": "Photo: The Christian Science Monitor",
-        "creditUrl": "https://www.csmonitor.com/USA/Society/2026/1214/universal-childcare-affordability-solutions?icid=rss",
-        "alt": "Photo from the The Christian Science Monitor story",
-        "width": 900,
-        "height": 600
-      },
-      "score": 6
-    },
-    {
-      "id": "e9957e548b0e",
-      "slug": "pomegranate-derived-compound-boosts-heart-function-in-animal",
-      "category": "health",
-      "headline": "Pomegranate-derived compound boosts heart function in animal studies",
-      "summary": "Urolithin A, a compound the body makes after eating pomegranates, raised measures of heart function by up to 80% in animal studies. It also reduced heart scarring and harmful enlargement, and helped lab-grown human heart tissue relax better.",
-      "more": "Gut bacteria turn plant compounds in pomegranates, walnuts and some berries into urolithin A, though people make different amounts. The team found it switches on a protein, PKG Iα, that helps control blood vessel function and heart muscle relaxation. This form of heart failure makes up about half of all cases, and it is linked to aging, high blood pressure and diabetes.",
-      "whyItMatters": "Nearly half a million people in the UK have this form of the condition.",
-      "keywords": [
-        "pomegranate",
-        "urolithin a",
-        "heart failure",
-        "heart function",
-        "gut bacteria",
-        "king's college london",
-        "heart stiffness"
-      ],
-      "stage": "early-research",
-      "keyNumber": {
-        "value": "80%",
-        "label": "improvement in heart function in animal experiments"
-      },
-      "location": {
-        "label": "London, United Kingdom",
-        "countryCode": "GB",
-        "isGlobal": false
-      },
-      "source": {
-        "name": "ScienceDaily",
-        "url": "https://www.sciencedaily.com/releases/2026/12/261212221851.htm"
-      },
-      "publishedAt": "2026-12-14T09:27:03.000Z",
-      "image": {
-        "url": "https://www.sciencedaily.com/images/1920/ripe-pomegranates.webp",
-        "kind": "publisher",
-        "credit": "Photo: ScienceDaily",
-        "creditUrl": "https://www.sciencedaily.com/releases/2026/12/261212221851.htm",
-        "alt": "Photo from the ScienceDaily story",
-        "width": 1920,
-        "height": 1080
-      },
-      "score": 6
-    },
-    {
-      "id": "961311cb3326",
-      "slug": "physicists-link-a-free-electron-and-its-light-in-a-quantum-s",
-      "category": "science",
-      "headline": "Physicists link a free electron and its light in a quantum state",
-      "summary": "Researchers in Germany measured entanglement between a free electron and the photon it emits, a pairing long out of reach. An electron microscope split the electron along two paths, and a tiny prism tied the emitted light to the path taken.",
-      "more": "Fidelity reached 0.543, above the entanglement threshold, though practical quantum-enhanced microscopy is still a future goal. A separate team at TU Wien reported the same basic milestone using a different measurement method. Electrons power electron microscopes, while photons are easy to steer, detect and route through optical systems.",
-      "keywords": [
-        "quantum entanglement",
-        "electron microscopy",
-        "free electron",
-        "photons",
-        "max planck institute",
-        "university of göttingen",
-        "tu wien",
-        "quantum physics"
-      ],
-      "stage": "early-research",
-      "location": {
-        "label": "Göttingen, Germany",
-        "countryCode": "DE",
-        "isGlobal": false
-      },
-      "source": {
-        "name": "The Brighter Side of News",
-        "url": "https://www.thebrighterside.news/post/physicists-close-a-90-year-gap-in-quantum-mechanics-by-entangling-matter-and-light/"
-      },
-      "publishedAt": "2026-12-15T12:51:00.000Z",
-      "image": {
-        "url": "https://www.thebrighterside.news/uploads/2026/12/matter-and-light.png?auto=webp",
-        "kind": "publisher",
-        "credit": "Photo: The Brighter Side of News",
-        "creditUrl": "https://www.thebrighterside.news/post/physicists-close-a-90-year-gap-in-quantum-mechanics-by-entangling-matter-and-light/",
-        "alt": "Photo from the The Brighter Side of News story",
-        "width": 1672,
-        "height": 941
-      },
-      "score": 8
-    },
-    {
-      "id": "b59d6d4a7a32",
-      "slug": "motion-capture-turns-78-000-heart-scans-into-3d-films",
-      "category": "health",
-      "headline": "Motion capture turns 78,000 heart scans into 3D films",
-      "summary": "Researchers at the MRC Laboratory of Medical Sciences ran the largest study of how hearts beat, using AI. The AI turned more than 78,000 MRI scans into 3D heart films and linked subtle motion changes to future heart risk.",
-      "more": "The team worked with a film visual effects company on the project. The scientists hope this will help doctors better assess risk from routine patient scans.",
-      "keywords": [
-        "heart health",
-        "mri scans",
-        "artificial intelligence",
-        "heart motion",
-        "3d heart",
-        "heart risk",
-        "mrc",
-        "heart imaging"
-      ],
-      "stage": "milestone",
-      "keyNumber": {
-        "value": "78,000",
-        "label": "people's MRI scans turned into 3D heart movies"
-      },
-      "location": {
-        "label": null,
         "isGlobal": false
       },
       "source": {
         "name": "Medical Xpress",
-        "url": "https://medicalxpress.com/news/2026-12-hollywood-style-motion-capture-3d.html"
+        "url": "https://medicalxpress.com/news/2026-12-fda-foundayo-diabetes-adding-glp.html"
       },
-      "publishedAt": "2026-12-14T14:40:06.000Z",
+      "publishedAt": "2026-12-16T03:40:03.000Z",
       "image": {
-        "url": "https://scx1.b-cdn.net/csz/news/800a/2026/hollywood-style-motion.jpg",
+        "url": "https://scx1.b-cdn.net/csz/news/800a/2019/1-pill.jpg",
         "kind": "publisher",
         "credit": "Photo: Medical Xpress",
-        "creditUrl": "https://medicalxpress.com/news/2026-12-hollywood-style-motion-capture-3d.html",
+        "creditUrl": "https://medicalxpress.com/news/2026-12-fda-foundayo-diabetes-adding-glp.html",
         "alt": "Photo from the Medical Xpress story",
         "width": 800,
         "height": 530
@@ -1203,189 +207,720 @@
       "score": 7
     },
     {
-      "id": "d7262f01a3a3",
-      "slug": "beavers-return-to-loch-ness-area-after-about-500-years",
-      "category": "planet",
-      "headline": "Beavers return to Loch Ness area after about 500 years",
-      "summary": "Six beavers, forming a single family, were moved to a small Scottish Highlands loch in early November 2026. It is the first beaver family near Loch Ness in roughly five centuries, with more groups planned.",
-      "more": "Trees for Life and Beaver Trust aim to add at least 15 family groups in three years, across up to ten sites. NatureScot named the Loch Ness area in 2022, and it holds more than 7,400 acres of suitable woodland. The Dundreggan estate in Glenmoriston covers 10,000 acres and is run by the charity Trees for Life.",
-      "whyItMatters": "Next release sites will be announced only after beavers settle in at the current one.",
+      "id": "5ce6b624df29",
+      "slug": "nasa-s-roman-telescope-blocks-nearly-all-light-from-a-nearby",
+      "category": "science",
+      "headline": "NASA's Roman telescope blocks nearly all light from a nearby star",
+      "summary": "NASA's Roman Space Telescope blocked more than 99.9999% of the light from the nearby star Beta Carinae, making it nearly disappear. The test proves the coronagraph can suppress a star's glare well enough to later photograph planets.",
+      "more": "The team removed the glare in dozens of hour-long steps, checking leftover light after each one. Its deformable mirrors can be shaped to about 10 picometers, roughly a tenth of a hydrogen atom's diameter. Full science operations begin by January 1, 2027, when it will look for faint light from Jupiter-size planets around Sun-like stars.",
+      "whyItMatters": "The planned Habitable Worlds Observatory aims to take the first direct images of Earth-like planets.",
       "keywords": [
-        "beavers",
-        "loch ness",
-        "scotland rewilding",
-        "trees for life",
-        "dundreggan estate",
-        "scottish highlands",
-        "wildlife return",
-        "naturescot"
+        "nasa roman telescope",
+        "coronagraph",
+        "exoplanets",
+        "starlight",
+        "beta carinae",
+        "space telescope",
+        "alien life"
       ],
       "stage": "milestone",
       "keyNumber": {
-        "value": "500 years",
-        "label": "since beavers were last recorded beside Loch Ness"
+        "value": "99.9999%",
+        "label": "of the nearby star's light blocked"
       },
       "location": {
-        "label": "Glenmoriston, Scotland",
-        "countryCode": "GB",
+        "label": null,
         "isGlobal": false
       },
       "source": {
-        "name": "Earth.com",
-        "url": "https://www.earth.com/environment/beavers-are-living-near-loch-ness-for-the-first-time-in-about-500-years-and-more-families-are-on-the-way/"
+        "name": "ScienceDaily",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261212012812.htm"
       },
-      "publishedAt": "2026-12-15T13:00:00.000Z",
+      "publishedAt": "2026-12-16T00:19:24.000Z",
       "image": {
-        "url": "https://cff2.earth.com/media-2026/2026/12/14064314/A-Eurasian-beaver-carrying-a-branch-through-the-water-%C2%A9-FRANKHILDEBRAND.jpg",
+        "url": "https://www.sciencedaily.com/images/1920/roman-beta-carina.webp",
         "kind": "publisher",
-        "credit": "Photo: Earth.com",
-        "creditUrl": "https://www.earth.com/environment/beavers-are-living-near-loch-ness-for-the-first-time-in-about-500-years-and-more-families-are-on-the-way/",
-        "alt": "Photo from the Earth.com story",
-        "width": 2000,
-        "height": 1200
+        "credit": "Photo: ScienceDaily",
+        "creditUrl": "https://www.sciencedaily.com/releases/2026/12/261212012812.htm",
+        "alt": "Photo from the ScienceDaily story",
+        "width": 1920,
+        "height": 1080
       },
-      "score": 6
+      "score": 7
     },
     {
-      "id": "5f47f81e3e2e",
-      "slug": "india-s-wind-power-hits-a-record-6-05-gw-in-2025-26",
-      "category": "energy",
-      "headline": "India's wind power hits a record 6.05 GW in 2025-26",
-      "summary": "India added a record 6.05 GW of wind capacity during 2025-26, its strongest year for installations. Total wind capacity reached 59.2 GW by October 30, 2026, about 19% of the country's renewable energy capacity.",
-      "more": "Wind capacity has grown nearly 2.8 times since March 2014, when it stood at 21 GW. Gujarat, Tamil Nadu, Karnataka, Maharashtra and Rajasthan together hold about 86% of the installed capacity. Untapped offshore potential remains, and grid connection and project execution still hold back progress.",
-      "whyItMatters": "Ranks India fourth among the world's wind energy markets.",
+      "id": "3739e331d523",
+      "slug": "mangroves-add-18-billion-to-florida-home-values-study-finds",
+      "category": "planet",
+      "headline": "Mangroves add $18 billion to Florida home values, study finds",
+      "summary": "A new study puts the private property value tied to Florida's mangroves at $18 billion. Past studies counted only flood damage avoided, but the authors say the private market also prices in displacement and storm worry.",
+      "more": "The team compared the two valuation methods directly for the first time. Mangroves are shrubs and small trees along tropical coastlines, with prop roots that hold them above daily tides. Roots also fight erosion, dampen waves and reduce storm flooding, and the authors see new ways to finance their protection.",
       "keywords": [
-        "wind power",
-        "india",
-        "renewable energy",
-        "wind capacity",
-        "offshore wind",
-        "gujarat",
-        "wind farms"
+        "florida",
+        "mangroves",
+        "home values",
+        "coastal protection",
+        "nature-based solutions",
+        "real estate",
+        "climate adaptation",
+        "economics"
       ],
-      "stage": "happening-now",
+      "stage": "early-research",
       "keyNumber": {
-        "value": "6.05 GW",
-        "label": "of wind capacity added in 2025-26, a record"
+        "value": "$18 billion",
+        "label": "in private property value tied to Florida mangroves"
       },
       "location": {
-        "label": "India",
-        "countryCode": "IN",
-        "isGlobal": false
-      },
-      "source": {
-        "name": "Renewable Watch",
-        "url": "https://renewablewatch.in/trends/record-run-wind-hits-a-new-high-but-offshore-and-repowering-yet-to-take-off-12912097"
-      },
-      "publishedAt": "2026-12-15T12:41:47.000Z",
-      "image": {
-        "url": "https://img-cdn.publive.online/fit-in/1280x960/renewable-watch/media/media_files/2026/12/15/trends_rw-nov-2026-12-15-18-10-25.jpg",
-        "kind": "publisher",
-        "credit": "Photo: Renewable Watch",
-        "creditUrl": "https://renewablewatch.in/trends/record-run-wind-hits-a-new-high-but-offshore-and-repowering-yet-to-take-off-12912097",
-        "alt": "Photo from the Renewable Watch story",
-        "width": 1280,
-        "height": 720
-      },
-      "score": 8
-    },
-    {
-      "id": "a10aed2a3e1e",
-      "slug": "indiana-passes-law-to-rein-in-hospital-prices",
-      "category": "health",
-      "headline": "Indiana passes law to rein in hospital prices",
-      "summary": "Indiana has enacted a law that puts large hospital systems' tax-exempt status at risk if they miss state-set price limits. Business leaders worried about health costs pushed for the change, and both parties came together on it.",
-      "keywords": [
-        "hospital prices",
-        "indiana",
-        "healthcare costs",
-        "tax-exempt hospitals",
-        "state law",
-        "hospital systems",
-        "price limits"
-      ],
-      "stage": "approved",
-      "location": {
-        "label": "Indiana, United States",
+        "label": "Florida, United States",
         "countryCode": "US",
         "isGlobal": false
       },
       "source": {
-        "name": "NPR",
-        "url": "https://www.npr.org/2026/12/15/nx-s1-6068285/health-care-cost-control-indiana"
+        "name": "Anthropocene Magazine",
+        "url": "https://www.anthropocenemagazine.org/2026/12/mangroves-are-quietly-propping-up-floridas-housing-market-to-the-tune-of-18-billion/"
       },
-      "publishedAt": "2026-12-15T10:00:00.000Z",
+      "publishedAt": "2026-12-15T14:00:44.000Z",
       "image": {
-        "url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1920x1080+0+0/resize/1920x1080!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fde%2F09%2F6895c2014639a8cd639fa30cc828%2Fiu.jpg",
+        "url": "https://www.anthropocenemagazine.org/wp-content/uploads/2026/12/unnamed.jpg",
         "kind": "publisher",
-        "credit": "Photo: NPR",
-        "creditUrl": "https://www.npr.org/2026/12/15/nx-s1-6068285/health-care-cost-control-indiana",
-        "alt": "Photo from the NPR story",
-        "width": 1920,
-        "height": 1080
+        "credit": "Photo: Anthropocene Magazine",
+        "creditUrl": "https://www.anthropocenemagazine.org/2026/12/mangroves-are-quietly-propping-up-floridas-housing-market-to-the-tune-of-18-billion/",
+        "alt": "Photo from the Anthropocene Magazine story",
+        "width": 795,
+        "height": 525
       },
-      "score": 6
+      "score": 7
     },
     {
-      "id": "987ef31e2594",
-      "slug": "new-species-of-66-million-year-old-turtle-found-in-india",
-      "category": "animals",
-      "headline": "New species of 66-million-year-old turtle found in India",
-      "summary": "A paleontologist in southern India was handed a 66-million-year-old turtle skull that fell out of crumbling rock. The side-necked turtle, named Gokakelys eos, is only the fourth known member of a rare group found only in India.",
-      "more": "Its name, Gokakelys eos, is a nod to the nearby city of Gokak. Animals on islands usually evolve unique species, but India's ancient frogs, snakes and crocodiles had close relatives in Africa, South America and Madagascar. Dating the lava above the fossils to 65.1 million years ago places the turtles near the mass extinction.",
-      "whyItMatters": "Before this skull, only two backboned animal groups seemed unique to ancient India.",
+      "id": "4c52e395034e",
+      "slug": "survey-finds-pompeii-s-villa-of-cicero-larger-than-thought",
+      "category": "learning",
+      "headline": "Survey finds Pompeii's Villa of Cicero larger than thought",
+      "summary": "An underground survey suggests the Villa of Cicero, Pompeii's first excavated site, extends beyond its known boundaries. Rooms that once yielded famous mosaics and frescoes appear to have survived underground.",
+      "more": "Researchers used non-invasive geophysical techniques in summer 2026, and the findings reach past a 1778 plan of the villa. The team plans targeted digs and a three-dimensional digital reconstruction, built with video game software, of the gardens and terraces before AD 79. Two celebrated mosaics from the site, The Travelling Musicians and The Consultation of the Sorceress, are now housed in the National Archaeological Museum of Naples.",
+      "whyItMatters": "Planned digital model will show famous mosaics in their original settings.",
       "keywords": [
-        "fossil turtle",
-        "india",
-        "paleontology",
-        "gokakelys eos",
-        "side-necked turtle",
-        "deccan traps",
-        "dinosaur extinction",
-        "fossils"
+        "pompeii",
+        "villa of cicero",
+        "roman villa",
+        "archaeology",
+        "geophysical survey",
+        "digital reconstruction",
+        "italy",
+        "mosaics"
       ],
       "stage": "early-research",
       "keyNumber": {
-        "value": "66 million",
-        "label": "years since this turtle lived in India"
+        "value": "250 years",
+        "label": "after the villa was reburied, now yielding new finds"
       },
       "location": {
-        "label": "Karnataka, India",
-        "countryCode": "IN",
+        "label": "Pompeii, Italy",
+        "countryCode": "IT",
         "isGlobal": false
       },
       "source": {
-        "name": "ZME Science",
-        "url": "https://www.zmescience.com/science/news-science/india-dig-turtle-skull-falls-hand-palentologist/"
+        "name": "Archaeology Wiki",
+        "url": "https://www.archaeology.wiki/blog/2026/12/16/new-discoveries-beneath-pompeiis-villa-of-cicero/"
       },
-      "publishedAt": "2026-12-15T13:29:49.000Z",
+      "publishedAt": "2026-12-16T09:38:47.000Z",
       "image": {
-        "url": "https://cdn.zmescience.com/wp-content/uploads/2026/12/66-million-year-old-turtle.jpg",
+        "url": "https://www.archaeology.wiki/wp-content/uploads/2026/12/Cicerone.jpg",
         "kind": "publisher",
-        "credit": "Photo: ZME Science",
-        "creditUrl": "https://www.zmescience.com/science/news-science/india-dig-turtle-skull-falls-hand-palentologist/",
-        "alt": "Photo from the ZME Science story",
+        "credit": "Photo: Archaeology Wiki",
+        "creditUrl": "https://www.archaeology.wiki/blog/2026/12/16/new-discoveries-beneath-pompeiis-villa-of-cicero/",
+        "alt": "Photo from the Archaeology Wiki story",
         "width": 1920,
-        "height": 1280
+        "height": 2496
       },
       "score": 6
     },
     {
-      "id": "a72d976dea97",
-      "slug": "undisturbed-land-keeps-soaking-up-carbon-despite-climate-ext",
-      "category": "planet",
-      "headline": "Undisturbed land keeps soaking up carbon despite climate extremes",
-      "summary": "Ecosystems that are mostly left alone, from forests to grasslands, continue to absorb carbon dioxide over decades. A new study by University of Oklahoma and NASA Ames Research Center researchers found this even through severe climate events.",
-      "more": "The findings could guide how land is protected to keep this natural carbon storage working.",
+      "id": "a45cfd2f393e",
+      "slug": "zero-emission-bus-share-in-new-eu-registrations-rises-to-24",
+      "category": "energy",
+      "headline": "Zero-emission bus share in new EU registrations rises to 24.8%",
+      "summary": "Zero-emission buses and coaches made up 24.8% of new EU bus and coach registrations in 2025, up from 17.8% the year before. That is a higher zero-emission share than any other road vehicle type, passenger cars included.",
+      "more": "A decade ago, only 0.8% of new buses and coaches were zero-emission. The Netherlands posted the highest share at 71.9%, and Denmark and Romania are also among the leaders. On the roads, change is slower: diesel buses still made up 88.7% of the EU fleet in 2024.",
       "keywords": [
-        "carbon absorption",
-        "forests",
-        "grasslands",
-        "ecosystem preservation",
-        "university of oklahoma",
-        "nasa ames",
-        "carbon dioxide",
-        "land carbon"
+        "electric buses",
+        "coaches",
+        "zero-emission",
+        "eurostat",
+        "public transport",
+        "bus fleet",
+        "diesel buses"
+      ],
+      "stage": "happening-now",
+      "keyNumber": {
+        "value": "24.8%",
+        "label": "of new EU bus and coach registrations went zero-emission"
+      },
+      "location": {
+        "label": "European Union",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Sustainable Bus",
+        "url": "https://www.sustainable-bus.com/news/eurostat-share-electric-buses-25-percent-europe-2025/"
+      },
+      "publishedAt": "2026-12-16T10:26:18.000Z",
+      "image": {
+        "url": "https://www.sustainable-bus.com/wp-content/uploads/2026/12/05e82f2e-fb59-4a45-8243-125a478bc409.webp",
+        "kind": "publisher",
+        "credit": "Photo: Sustainable Bus",
+        "creditUrl": "https://www.sustainable-bus.com/news/eurostat-share-electric-buses-25-percent-europe-2025/",
+        "alt": "Photo from the Sustainable Bus story",
+        "width": 920,
+        "height": 671
+      },
+      "score": 7
+    },
+    {
+      "id": "ca53c1e0e0b7",
+      "slug": "nasa-probe-spots-new-structures-at-the-edge-of-our-solar-bub",
+      "category": "science",
+      "headline": "NASA probe spots new structures at the edge of our solar bubble",
+      "summary": "NASA's IMAP probe has revealed a structure never seen before at the edge of the heliosphere, the bubble the sun creates around the solar system. The first six months of data also reveal a new feature in its tail.",
+      "more": "The filament is a set of curling, wispy swirls at the edge, which researchers think form as the sun shifts between low and high activity. IMAP maps the boundary by tracking energetic neutral atoms, which travel in straight lines back toward the sun. Data also suggest the solar system sits where the G-cloud and the local interstellar cloud overlap, which scientists had not realised before.",
+      "keywords": [
+        "heliosphere",
+        "nasa imap probe",
+        "solar wind",
+        "solar system edge",
+        "interstellar clouds",
+        "sun",
+        "space"
+      ],
+      "stage": "early-research",
+      "keyNumber": {
+        "value": "110 papers",
+        "label": "in progress using IMAP data"
+      },
+      "location": {
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Smithsonian Magazine",
+        "url": "https://www.smithsonianmag.com/smart-news/nasa-probe-detects-a-never-before-seen-structure-at-the-edge-of-the-suns-protective-bubble-along-with-other-odd-features-180990057/"
+      },
+      "publishedAt": "2026-12-15T20:37:02.000Z",
+      "image": {
+        "url": "https://th-thumbnailer.cdn-si-edu.com/6YqnSnEl9hmGFR3hthjwJf_ml-4=/fit-in/1600x0/filters:focal(1674x941:1675x942)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/9c/66/9c66cbb0-02d3-4152-9eea-5bbea4be0834/screenshot_2026-12-15_at_124411.png",
+        "kind": "publisher",
+        "credit": "Photo: Smithsonian Magazine",
+        "creditUrl": "https://www.smithsonianmag.com/smart-news/nasa-probe-detects-a-never-before-seen-structure-at-the-edge-of-the-suns-protective-bubble-along-with-other-odd-features-180990057/",
+        "alt": "Photo from the Smithsonian Magazine story",
+        "width": 1600,
+        "height": 891
+      },
+      "score": 7
+    },
+    {
+      "id": "a71ffe425144",
+      "slug": "fda-approves-one-blood-test-to-screen-for-about-100-cancer-t",
+      "category": "health",
+      "headline": "FDA approves one blood test to screen for about 100 cancer types",
+      "summary": "US regulators have cleared GRAIL's Galleri test, which screens for around 100 cancer types from one blood sample in adults aged 50 and over. It can also estimate where the cancer likely began in people who test positive, helping doctors plan follow-up.",
+      "more": "The approval rests on data from more than 25,400 people in the US-based PATHFINDER 2 study, followed for 12 months. More than 70,000 people in the first screening round of the NHS-Galleri trial were also included in the review. Keeping false alarms low and pinpointing a cancer's origin both shape the follow-up tests after a positive result.",
+      "keywords": [
+        "cancer screening",
+        "blood test",
+        "multi-cancer detection",
+        "grail",
+        "galleri test",
+        "fda approval",
+        "early detection",
+        "united states"
+      ],
+      "stage": "approved",
+      "keyNumber": {
+        "value": "100",
+        "label": "cancer types and subtypes screened in one draw"
+      },
+      "location": {
+        "label": "United States",
+        "countryCode": "US",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Interesting Engineering",
+        "url": "https://interestingengineering.com/health/fda-approves-galleri-multi-cancer-blood-test"
+      },
+      "publishedAt": "2026-12-15T22:56:03.000Z",
+      "image": {
+        "url": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/fda-aproved-Galleri-blood-test.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Interesting Engineering",
+        "creditUrl": "https://interestingengineering.com/health/fda-approves-galleri-multi-cancer-blood-test",
+        "alt": "Photo from the Interesting Engineering story",
+        "width": 1920,
+        "height": 1080
+      },
+      "score": 7
+    },
+    {
+      "id": "6e82a0514e68",
+      "slug": "new-signs-for-100-ai-terms-including-deepfake-added-to-bsl",
+      "category": "learning",
+      "headline": "New signs for 100 AI terms, including deepfake, added to BSL",
+      "summary": "Signers now have dedicated signs for 100 artificial intelligence terms in British Sign Language. Among the new signs is one for deepfake.",
+      "keywords": [
+        "british sign language",
+        "bsl",
+        "sign language",
+        "ai terms",
+        "deepfake",
+        "artificial intelligence",
+        "deaf communication"
+      ],
+      "stage": "milestone",
+      "keyNumber": {
+        "value": "100",
+        "label": "new signs for AI terms"
+      },
+      "location": {
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "BBC News",
+        "url": "https://www.bbc.co.uk/news/articles/c6kg7leedxvlo"
+      },
+      "publishedAt": "2026-12-16T06:21:05.000Z",
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/51ae/live/e54506b0-f91d-11f1-a11e-7d1d67700488.jpg",
+        "kind": "publisher",
+        "credit": "Photo: BBC News",
+        "creditUrl": "https://www.bbc.co.uk/news/articles/c6kg7leedxvlo",
+        "alt": "Photo from the BBC News story",
+        "width": 1200,
+        "height": 675
+      },
+      "score": 6
+    },
+    {
+      "id": "29912b0528fc",
+      "slug": "rare-black-alpine-sedge-returns-to-scottish-highlands-rewild",
+      "category": "planet",
+      "headline": "Rare black alpine-sedge returns to Scottish Highlands rewilding site",
+      "summary": "Three years into a 100-year rewilding project at Dalnacardoch Estate in Scotland, researchers have found a rare plant missing since the 1980s. The black alpine-sedge has returned, and the project has recorded more than 1,000 plant and animal species so far.",
+      "more": "In 2023 Durrell Wildlife Conservation began work on a 7,500-hectare estate, about 18,500 acres, to revive its bogs, forests and waterways. Nearly 18,000 young native trees, such as downy birch and Scots pine, regrew naturally in 2025 and 2026 after deer numbers dropped. Restoration has covered 365 hectares of damaged peat so far, roughly 900 acres.",
+      "keywords": [
+        "rewilding",
+        "black alpine-sedge",
+        "scottish highlands",
+        "dalnacardoch estate",
+        "peatland restoration",
+        "durrell",
+        "wildlife conservation"
+      ],
+      "stage": "milestone",
+      "keyNumber": {
+        "value": "1,000",
+        "label": "plant and animal species recorded so far"
+      },
+      "location": {
+        "label": "Cairngorms National Park, Scotland",
+        "countryCode": "GB",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Upworthy",
+        "url": "https://www.upworthy.com/just-3-years-into-a-100-year-scottish-rewilding-project-a-rare-plant-gone-since-the-80s-returned/"
+      },
+      "publishedAt": "2026-12-15T22:29:23.000Z",
+      "image": {
+        "url": "https://www.upworthy.com/wp-content/uploads/sites/2/2026/12/black-alpine-sedge.jpg?w=1024",
+        "kind": "publisher",
+        "credit": "Photo: Upworthy",
+        "creditUrl": "https://www.upworthy.com/just-3-years-into-a-100-year-scottish-rewilding-project-a-rare-plant-gone-since-the-80s-returned/",
+        "alt": "Photo from the Upworthy story",
+        "width": 1024,
+        "height": 546
+      },
+      "score": 6
+    },
+    {
+      "id": "ec2c32f8cdf1",
+      "slug": "us-battery-storage-hits-record-6-7-gw-in-third-quarter",
+      "category": "energy",
+      "headline": "US battery storage hits record 6.7 GW in third quarter",
+      "summary": "US battery storage installations reached a record 6.7 GW in the third quarter of 2026, according to a report by ACP and Wood Mackenzie. Utility-scale projects drove most of the growth, and the full-year forecast was raised by 18%.",
+      "more": "Utility-scale projects made up most of the total with 5.9 GW, a 30% rise on the same quarter last year. Large storage at SpaceXAI's Colossus 2 data centre, plus strong projects in Texas, Georgia and Florida, drove much of the growth.",
+      "whyItMatters": "Home solar-plus-storage attachment rose to 49% in Q3 2026, up from 41% a year earlier.",
+      "keywords": [
+        "battery storage",
+        "energy storage",
+        "united states",
+        "utility scale batteries",
+        "colossus 2",
+        "wood mackenzie",
+        "grid batteries"
+      ],
+      "stage": "happening-now",
+      "keyNumber": {
+        "value": "6.7 GW",
+        "label": "of battery storage installed in Q3 2026"
+      },
+      "location": {
+        "label": "United States",
+        "countryCode": "US",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Saur Energy International",
+        "url": "https://www.saurenergy.com/solar-energy-news/us-energy-storage-installations-hit-record-67-gw-in-q3-2026-annual-forecast-raised-18-12913313"
+      },
+      "publishedAt": "2026-12-16T04:15:10.000Z",
+      "image": {
+        "url": "https://img-cdn.publive.online/fit-in/1280x960/saur-energy/media/media_files/2026/12/16/us-energy-storage-hits-record-growth-2026-12-16-09-44-54.png",
+        "kind": "publisher",
+        "credit": "Photo: Saur Energy International",
+        "creditUrl": "https://www.saurenergy.com/solar-energy-news/us-energy-storage-installations-hit-record-67-gw-in-q3-2026-annual-forecast-raised-18-12913313",
+        "alt": "Photo from the Saur Energy International story"
+      },
+      "score": 7
+    },
+    {
+      "id": "da996a3d37b5",
+      "slug": "nasa-s-roman-telescope-captures-newborn-stars-in-the-orion-n",
+      "category": "science",
+      "headline": "NASA's Roman telescope captures newborn stars in the Orion Nebula",
+      "summary": "A wide, high-resolution image from NASA's Roman Space Telescope shows the Orion Nebula with newborn stars, planet-forming disks and jets. It took only 10 hours to photograph eight regions covering about 1,800 square light-years.",
+      "more": "The image came from an unexpected gap in the telescope's commissioning schedule, not from the original plans made after its August launch. Orion sits about 1,500 light-years from Earth, and Roman's view is substantially larger than the area Hubble mapped there more than three decades ago. Seen in near-infrared light, the dust that hides the region starts to fade, exposing protostars and jet-carved cavities.",
+      "whyItMatters": "Older observatories could have needed several weeks of telescope time for similar coverage.",
+      "keywords": [
+        "nasa",
+        "roman space telescope",
+        "orion nebula",
+        "newborn stars",
+        "star formation",
+        "planet-forming disks",
+        "astronomy",
+        "space telescope images"
+      ],
+      "stage": "milestone",
+      "keyNumber": {
+        "value": "10 hours",
+        "label": "to photograph eight regions of the nebula"
+      },
+      "location": {
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "ScienceDaily",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261212012822.htm"
+      },
+      "publishedAt": "2026-12-15T11:21:03.000Z",
+      "image": {
+        "url": "https://www.sciencedaily.com/images/1920/roman-orion-nebula.webp",
+        "kind": "publisher",
+        "credit": "Photo: ScienceDaily",
+        "creditUrl": "https://www.sciencedaily.com/releases/2026/12/261212012822.htm",
+        "alt": "Photo from the ScienceDaily story",
+        "width": 1920,
+        "height": 1080
+      },
+      "score": 7
+    },
+    {
+      "id": "bfe1b37f6ba9",
+      "slug": "newly-identified-shrew-in-colorado-is-first-us-find-since-19",
+      "category": "animals",
+      "headline": "Newly identified shrew in Colorado is first US find since 1938",
+      "summary": "Researchers at the University of Colorado Boulder have identified a tiny shrew in the state's mountains as an entirely new species. It is the first new US land mammal found in nearly 90 years, since a Texas pocket mouse in 1938.",
+      "more": "The name Miipʉvʉchi is a Ute word meaning tiny, chosen to recognize the Ute people, who have guarded the land and its habitat for centuries. A full-grown one is about three inches long and lighter than a nickel. Only nine have been found, all between 7,600 and 8,500 feet in the San Juan Mountains, which suggests a very small range.",
+      "whyItMatters": "Its small range leaves it exposed to wildfire, cattle grazing and rising temperatures.",
+      "keywords": [
+        "shrew",
+        "colorado",
+        "san juan mountains",
+        "new species",
+        "land mammal",
+        "mammals"
+      ],
+      "stage": "milestone",
+      "keyNumber": {
+        "value": "90 years",
+        "label": "since the last new US land mammal turned up"
+      },
+      "location": {
+        "label": "San Juan Mountains, Colorado",
+        "countryCode": "US",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "New Atlas",
+        "url": "https://newatlas.com/biology/first-us-land-mammal/"
+      },
+      "publishedAt": "2026-12-16T06:17:41.000Z",
+      "image": {
+        "url": "https://assets.newatlas.com/dims4/default/164d8eb/2147483647/strip/true/crop/3730x2798+0+0/resize/1280x960!/format/webp/quality/85/?url=https%3A%2F%2Fnewatlas-brightspot.s3.ap-southeast-2.amazonaws.com%2F6e%2F40%2F896baebf44e98c0e64f237a4fd34%2Flocally-endangered-bicolored-shrew-crocidura-depositphotos-195807298-xl.jpg",
+        "kind": "publisher",
+        "credit": "Photo: New Atlas",
+        "creditUrl": "https://newatlas.com/biology/first-us-land-mammal/",
+        "alt": "Photo from the New Atlas story",
+        "width": 1280,
+        "height": 960
+      },
+      "score": 7
+    },
+    {
+      "id": "d030c3390fcd",
+      "slug": "brain-gene-therapy-slows-huntington-s-disease-in-clinical-tr",
+      "category": "health",
+      "headline": "Brain gene therapy slows Huntington's disease in clinical trial",
+      "summary": "A gene therapy delivered into the brain is slowing Huntington's disease three years after patients received it in a trial. The treatment, called AMT-130, works to hold back production of the mutant huntingtin protein.",
+      "more": "Each dose goes in during brain surgery that takes 10 to 12 hours. The global study began in 2020 and is sponsored by uniQure biopharma B.V.",
+      "keywords": [
+        "huntington's disease",
+        "gene therapy",
+        "brain surgery",
+        "clinical trial",
+        "huntingtin protein",
+        "uniqure biopharma",
+        "amt-130"
+      ],
+      "stage": "clinical-trial",
+      "keyNumber": {
+        "value": "10 to 12 hours",
+        "label": "of brain surgery to deliver each dose"
+      },
+      "location": {
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Medical Xpress",
+        "url": "https://medicalxpress.com/news/2026-12-gene-therapy-trial-evidence-huntington.html"
+      },
+      "publishedAt": "2026-12-15T21:40:09.000Z",
+      "image": {
+        "url": "https://scx1.b-cdn.net/csz/news/800a/2026/digital-brain.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Medical Xpress",
+        "creditUrl": "https://medicalxpress.com/news/2026-12-gene-therapy-trial-evidence-huntington.html",
+        "alt": "Photo from the Medical Xpress story",
+        "width": 800,
+        "height": 530
+      },
+      "score": 7
+    },
+    {
+      "id": "119d573985bf",
+      "slug": "most-complete-indigenous-pottery-bowl-found-in-turks-and-cai",
+      "category": "learning",
+      "headline": "Most complete Indigenous pottery bowl found in Turks and Caicos",
+      "summary": "A clay bowl from a Turks and Caicos cave is the most complete Indigenous pottery ever recovered there. The turtle-shaped bowl was made by the Lucayans, the islands' Indigenous inhabitants, and probably came from Hispaniola.",
+      "more": "Cave divers Mark Parrish and John Garvin spotted it just below the waterline, split neatly down the middle. The Lucayans disappeared within decades of Spanish arrival, so the bowl had likely lain in the cave for hundreds of years. Parrish photographed the bowl without touching it and sent the image to the museum's director, who contacted archaeologists.",
+      "keywords": [
+        "turks and caicos",
+        "lucayans",
+        "clay pottery",
+        "cave diving",
+        "turtle effigy",
+        "indigenous artifacts",
+        "archaeology",
+        "hispaniola"
+      ],
+      "stage": "milestone",
+      "location": {
+        "label": "Turks and Caicos",
+        "countryCode": "TC",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Florida Museum of Natural History",
+        "url": "https://www.floridamuseum.ufl.edu/science/archaeologists-retrieve-and-preserve-most-complete-indigenous-pottery-vessel-ever-found-in-turks-and-caicos/"
+      },
+      "publishedAt": "2026-12-15T16:33:30.000Z",
+      "image": {
+        "url": "https://www.floridamuseum.ufl.edu/wp-content/uploads/sites/23/2026/12/Picture7_black_background2.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Florida Museum of Natural History",
+        "creditUrl": "https://www.floridamuseum.ufl.edu/science/archaeologists-retrieve-and-preserve-most-complete-indigenous-pottery-vessel-ever-found-in-turks-and-caicos/",
+        "alt": "Photo from the Florida Museum of Natural History story",
+        "width": 2200,
+        "height": 1397
+      },
+      "score": 6
+    },
+    {
+      "id": "1f79eb567b03",
+      "slug": "canada-and-manitoba-pledge-to-protect-a-vast-northern-waters",
+      "category": "planet",
+      "headline": "Canada and Manitoba pledge to protect a vast northern watershed",
+      "summary": "The Government of Canada, Manitoba and the Seal River Watershed Alliance pledged to create the country's biggest protected land area. The 12-million-acre northern Manitoba watershed will get a provincial park to the west and a national park reserve to the east.",
+      "more": "Water from the region runs more than 200 miles to Hudson Bay, and harbor seals follow fish far upstream, which is how the river got its name. The land supports 32 at-risk species, including polar bears, wolverines and belugas, and it is a key stopover for tens of millions of birds. Four First Nations, all part of the Seal River Watershed Alliance, must still ratify the deal before it is finalized.",
+      "keywords": [
+        "seal river watershed",
+        "manitoba",
+        "protected area",
+        "indigenous conservation",
+        "first nations",
+        "canada wildlife",
+        "polar bears",
+        "national park"
+      ],
+      "stage": "milestone",
+      "keyNumber": {
+        "value": "12 million",
+        "label": "acres of northern Manitoba watershed set for protection"
+      },
+      "location": {
+        "label": "Northern Manitoba, Canada",
+        "countryCode": "CA",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Audubon",
+        "url": "https://www.audubon.org/canada/news/audubon-applauds-agreement-protect-huge-biodiversity-rich-watershed-manitoba"
+      },
+      "publishedAt": "2026-12-15T18:58:00.000Z",
+      "image": {
+        "url": "https://media.audubon.org/2026-12/SRW%20We%20Are%20Made%20from%20the%20Land_05%20J.Melograna.jpg?width=1200&height=630&auto=webp&quality=90&fit=crop&enable=upscale",
+        "kind": "publisher",
+        "credit": "Photo: Audubon",
+        "creditUrl": "https://www.audubon.org/canada/news/audubon-applauds-agreement-protect-huge-biodiversity-rich-watershed-manitoba",
+        "alt": "Photo from the Audubon story",
+        "width": 1200,
+        "height": 630
+      },
+      "score": 6
+    },
+    {
+      "id": "d5d959a40d13",
+      "slug": "washington-adopts-heat-pump-rule-for-commercial-buildings",
+      "category": "energy",
+      "headline": "Washington adopts heat pump rule for commercial buildings",
+      "summary": "Washington's building code council adopted a commercial energy code that encourages swapping air conditioners for heat pumps. Washington is now the second US state to include this policy in its statewide commercial code, which takes effect in May 2027.",
+      "more": "Heat pumps work both ways, cooling a building in summer and heating it efficiently in winter. Commercial buildings with central air usually already have the wiring and capacity a heat pump needs, keeping swaps straightforward and cost-effective. The change applies when existing air conditioning reaches the end of its life, so owners upgrade at the best time.",
+      "keywords": [
+        "heat pumps",
+        "commercial buildings",
+        "washington energy code",
+        "air conditioning",
+        "building electrification",
+        "energy efficiency",
+        "united states"
+      ],
+      "stage": "approved",
+      "location": {
+        "label": "Olympia, Washington",
+        "countryCode": "US",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "CleanTechnica",
+        "url": "https://cleantechnica.com/2026/12/15/washington-adopts-commercial-energy-code-amendments-advancing-electrification-affordability/"
+      },
+      "publishedAt": "2026-12-15T23:55:03.000Z",
+      "image": {
+        "url": "https://cleantechnica.com/wp-content/uploads/2025/12/carrier-commercial-heat-pump.png",
+        "kind": "publisher",
+        "credit": "Photo: CleanTechnica",
+        "creditUrl": "https://cleantechnica.com/2026/12/15/washington-adopts-commercial-energy-code-amendments-advancing-electrification-affordability/",
+        "alt": "Photo from the CleanTechnica story",
+        "width": 1200,
+        "height": 667
+      },
+      "score": 7
+    },
+    {
+      "id": "9dc71d4a9d60",
+      "slug": "nasa-s-roman-telescope-releases-first-wide-angle-views-of-di",
+      "category": "science",
+      "headline": "NASA's Roman telescope releases first wide-angle views of distant universe",
+      "summary": "NASA has released the first images from its Nancy Grace Roman Space Telescope. They offer the finest wide-angle pictures yet of the distant universe.",
+      "keywords": [
+        "roman space telescope",
+        "nasa",
+        "space telescope",
+        "distant universe",
+        "wide-angle images",
+        "space photos",
+        "astronomy"
+      ],
+      "stage": "milestone",
+      "location": {
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Phys.org",
+        "url": "https://phys.org/news/2026-12-images-nasa-roman-telescope-distant.html"
+      },
+      "publishedAt": "2026-12-13T22:00:01.000Z",
+      "image": {
+        "url": "https://scx1.b-cdn.net/csz/news/800a/2026/first-images-from-nasa.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Phys.org",
+        "creditUrl": "https://phys.org/news/2026-12-images-nasa-roman-telescope-distant.html",
+        "alt": "Photo from the Phys.org story",
+        "width": 800,
+        "height": 530
+      },
+      "score": 7
+    },
+    {
+      "id": "7b3da3826774",
+      "slug": "european-central-bank-reveals-bird-designs-for-new-euro-note",
+      "category": "animals",
+      "headline": "European Central Bank reveals bird designs for new euro notes",
+      "summary": "The European Central Bank has unveiled designs for six new euro banknotes that feature native birds like the kingfisher and white stork. The choice followed a design competition and two online surveys that drew nearly 10 million people.",
+      "more": "ECB president Christine Lagarde said the birds beat a rival idea that would have featured figures like Ludwig van Beethoven and Marie Curie. Birds and rivers appear on the front, while the back of each note shows EU institutions such as the European Parliament. Rollout is expected to begin in 2030 or 2031, and the new notes will be more environmentally sustainable with upgraded security features.",
+      "whyItMatters": "First major redesign since euro notes entered circulation in 2002.",
+      "keywords": [
+        "euro banknotes",
+        "european central bank",
+        "bird designs",
+        "euro notes",
+        "banknote redesign",
+        "wallcreeper kingfisher",
+        "currency"
+      ],
+      "stage": "milestone",
+      "keyNumber": {
+        "value": "10 million",
+        "label": "people weighed in across two online surveys"
+      },
+      "location": {
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Nice News",
+        "url": "https://nicenews.com/environment/new-euro-banknotes-birds/"
+      },
+      "publishedAt": "2026-12-16T01:30:00.000Z",
+      "image": {
+        "url": "https://media.nicenews.com/s3:inbox-media-offload.nicenews.com/wp-content/uploads/2026/12/5-front.jpeg",
+        "kind": "publisher",
+        "credit": "Photo: Nice News",
+        "creditUrl": "https://nicenews.com/environment/new-euro-banknotes-birds/",
+        "alt": "Photo from the Nice News story",
+        "width": 1200,
+        "height": 620
+      },
+      "score": 6
+    },
+    {
+      "id": "aca6f42cda02",
+      "slug": "brain-cells-found-to-slow-growth-of-aggressive-brain-tumors",
+      "category": "health",
+      "headline": "Brain cells found to slow growth of aggressive brain tumors",
+      "summary": "Scientists have found that certain brain circuits push back against the most aggressive brain tumors. Inhibitory neurons quiet calcium signals inside glioma cells, which weakens the molecular machinery that powers tumor growth.",
+      "keywords": [
+        "brain tumors",
+        "glioma",
+        "neurons",
+        "brain cancer",
+        "calcium signals",
+        "cancer growth",
+        "brain activity"
       ],
       "stage": "early-research",
       "location": {
@@ -1393,15 +928,142 @@
         "isGlobal": false
       },
       "source": {
-        "name": "Phys.org",
-        "url": "https://phys.org/news/2026-12-forests-grasslands-undisturbed-ecosystems-absorbing.html"
+        "name": "ScienceDaily",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261211205622.htm"
       },
-      "publishedAt": "2026-12-14T21:40:06.000Z",
+      "publishedAt": "2026-12-16T03:15:28.000Z",
       "image": {
-        "url": "https://scx1.b-cdn.net/csz/news/800a/2026/ou-researchers-examine.jpg",
+        "url": "https://www.sciencedaily.com/images/1920/brain-cancer-tumor-blood-vessels.webp",
+        "kind": "publisher",
+        "credit": "Photo: ScienceDaily",
+        "creditUrl": "https://www.sciencedaily.com/releases/2026/12/261211205622.htm",
+        "alt": "Photo from the ScienceDaily story",
+        "width": 1920,
+        "height": 1080
+      },
+      "score": 6
+    },
+    {
+      "id": "86b377415c54",
+      "slug": "stone-tips-from-saudi-arabia-hint-at-poison-use-125-000-year",
+      "category": "learning",
+      "headline": "Stone tips from Saudi Arabia hint at poison use 125,000 years ago",
+      "summary": "Archaeologists in Saudi Arabia found stone weapon tips with residue from toxic plants at a former lakeshore. The tips are estimated at 125,000 years old, around 65,000 years older than the previous record for poisoned hunting weapons.",
+      "more": "Lake Mundafan once covered 340 square kilometers and drew hippos, buffalo, gazelles and ostriches to its shores. Chemical tests found compounds linked to the arrow poison tree Acokanthera schimperi on at least one damaged tip. Some experts doubt the findings, and the tools were picked up from the desert surface rather than dug from dated layers.",
+      "whyItMatters": "Would more than double the known age of poisoned weapons, if confirmed.",
+      "keywords": [
+        "poisoned weapons",
+        "stone tools",
+        "saudi arabia",
+        "archaeology",
+        "ancient hunters",
+        "arrow poison",
+        "lake mundafan"
+      ],
+      "stage": "early-research",
+      "keyNumber": {
+        "value": "125,000 years",
+        "label": "ago, about 65,000 years older than the previous record"
+      },
+      "location": {
+        "label": "Uruq Aljelibah, Saudi Arabia",
+        "countryCode": "SA",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "ZME Science",
+        "url": "https://www.zmescience.com/science/archaeology/humans-may-have-invented-poisoned-weapons-125000-years-ago/"
+      },
+      "publishedAt": "2026-12-15T15:15:56.000Z",
+      "image": {
+        "url": "https://cdn.zmescience.com/wp-content/uploads/2026/12/axh9bmhRPyGafX9fM8992W-1280-80.png.webp",
+        "kind": "publisher",
+        "credit": "Photo: ZME Science",
+        "creditUrl": "https://www.zmescience.com/science/archaeology/humans-may-have-invented-poisoned-weapons-125000-years-ago/",
+        "alt": "Photo from the ZME Science story",
+        "width": 1280,
+        "height": 720
+      },
+      "score": 6
+    },
+    {
+      "id": "fe28ed3a3fe3",
+      "slug": "oman-opens-496-hectare-botanic-garden-with-1-400-native-plan",
+      "category": "planet",
+      "headline": "Oman opens 496-hectare botanic garden with 1,400 native plant species",
+      "summary": "Designed by a UK team of Arup, Grimshaw and Haley Sharpe, the garden sits at the foot of the Al Hajar Mountains near Muscat. Its eight areas include two covered biomes that copy the cooler northern and warmer southern climates of Oman.",
+      "more": "Six areas are open to the semi-arid local climate, and an onsite nursery grows native seedlings until they are ready to plant. Existing vegetation was moved on site, and surface rocks and soils were kept for reuse to help disturbed land recover. The landscape includes one of the few places in the world where an ancient seabed can be seen.",
+      "whyItMatters": "Its biomes are designed to limit energy and water use while keeping visitors comfortable.",
+      "keywords": [
+        "botanic garden",
+        "oman",
+        "native plants",
+        "arup",
+        "grimshaw",
+        "al hajar mountains",
+        "biomes"
+      ],
+      "stage": "milestone",
+      "keyNumber": {
+        "value": "1,400",
+        "label": "native plant species in the garden"
+      },
+      "location": {
+        "label": "Oman",
+        "countryCode": "OM",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Global Construction Review",
+        "url": "https://www.globalconstructionreview.com/uk-designed-oman-botanic-garden-breathtaking-gift-to-the-nation/"
+      },
+      "publishedAt": "2026-12-15T14:44:35.000Z",
+      "image": {
+        "url": "https://www.globalconstructionreview.com/wp-content/uploads/2026/12/oman-1.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Global Construction Review",
+        "creditUrl": "https://www.globalconstructionreview.com/uk-designed-oman-botanic-garden-breathtaking-gift-to-the-nation/",
+        "alt": "Photo from the Global Construction Review story",
+        "width": 1944,
+        "height": 1086
+      },
+      "score": 6
+    },
+    {
+      "id": "bcc1610efd3f",
+      "slug": "greening-vacant-philadelphia-lots-cuts-neighborhood-crime-fo",
+      "category": "community",
+      "headline": "Greening vacant Philadelphia lots cuts neighborhood crime for years",
+      "summary": "Cleaning up overgrown, trash-filled lots in Philadelphia can lower violence and crime in the nearby area. The benefits can last as long as 10 years after the land is remediated.",
+      "keywords": [
+        "vacant lots",
+        "philadelphia",
+        "neighborhood crime",
+        "urban greening",
+        "community safety",
+        "land remediation",
+        "city neighborhoods"
+      ],
+      "stage": "happening-now",
+      "keyNumber": {
+        "value": "10 years",
+        "label": "after cleanup when crime benefits can still last','keyNumber_placeholder"
+      },
+      "location": {
+        "label": "Philadelphia, Pennsylvania",
+        "countryCode": "US",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Phys.org",
+        "url": "https://phys.org/news/2026-12-greening-vacant-philly-lots-neighborhood.html"
+      },
+      "publishedAt": "2026-12-16T00:10:01.000Z",
+      "image": {
+        "url": "https://scx1.b-cdn.net/csz/news/800a/2026/greening-vacant-philly.jpg",
         "kind": "publisher",
         "credit": "Photo: Phys.org",
-        "creditUrl": "https://phys.org/news/2026-12-forests-grasslands-undisturbed-ecosystems-absorbing.html",
+        "creditUrl": "https://phys.org/news/2026-12-greening-vacant-philly-lots-neighborhood.html",
         "alt": "Photo from the Phys.org story",
         "width": 800,
         "height": 530
@@ -1409,63 +1071,431 @@
       "score": 6
     },
     {
-      "id": "13db97a49b16",
-      "slug": "councils-in-england-spend-132-7m-on-home-energy-upgrades",
+      "id": "89d242b0505e",
+      "slug": "gombe-state-pays-n671-1-million-in-grants-to-22-040-women",
       "category": "poverty",
-      "headline": "Councils in England spend £132.7m on home energy upgrades",
-      "summary": "49 councils across England have spent more than £132.7m through the Warm Homes Local Grant scheme. Uswitch pieced the totals together from freedom of information requests.",
-      "more": "The scheme is part of a national plan to improve five million homes by 2030, using insulation, solar power and low-carbon heating systems. East Riding of Yorkshire Council spent the highest share of its allocated funding on solar panels. West Northamptonshire Council ranked top among responding councils, finding every one of its assessed applicants eligible.",
-      "whyItMatters": "Aimed at cutting household energy bills and emissions from homes",
+      "headline": "Gombe State pays N671.1 million in grants to 22,040 women",
+      "summary": "Gombe State has given N671.1 million to 22,040 women in 888 groups, the first phase of the Community Investment Fund. Backed by the federal government and the World Bank, the scheme aims to boost women's economic empowerment across the state.",
+      "more": "Each eligible group gets between N700,000 and N1.4 million, with the amount set by its membership size and programme rules. Recipients include farmers, traders and artisans, and the groups have pooled over N610 million in savings. The state plans to extend the initiative to eight more local government areas, reaching about 200,000 women at roughly N8 billion.",
+      "whyItMatters": "The wider expansion is set to cover 292,200 beneficiaries across all 11 local government areas.",
       "keywords": [
-        "warm homes grant",
-        "energy efficiency",
-        "solar panels",
-        "england councils",
-        "home insulation",
-        "uswitch",
-        "energy bills"
+        "gombe state",
+        "nigeria",
+        "women empowerment",
+        "community investment fund",
+        "world bank",
+        "women savings groups",
+        "micro enterprises"
       ],
       "stage": "happening-now",
       "keyNumber": {
-        "value": "£132.7m",
-        "label": "spent by 49 councils under the Warm Homes Local Grant"
+        "value": "22,040",
+        "label": "women receiving grants in the first phase"
       },
       "location": {
-        "label": "England, United Kingdom",
-        "countryCode": "GB",
+        "label": "Gombe State, Nigeria",
+        "countryCode": "NG",
         "isGlobal": false
       },
       "source": {
-        "name": "Energy Live News",
-        "url": "https://www.energylivenews.com/2026/12/15/councils-spend-132-7m-through-warm-homes-local-grant-scheme/"
+        "name": "AllAfrica",
+        "url": "https://allafrica.com/stories/202612150634.html"
       },
-      "publishedAt": "2026-12-15T12:00:00.000Z",
+      "publishedAt": "2026-12-15T17:05:58.000Z",
       "image": {
-        "url": "https://www.energylivenews.com/wp-content/uploads/2026/12/shutterstock_4203766967-scaled.jpg",
+        "url": "https://images.unsplash.com/photo-1746010114944-75c04f221da4?ixid=M3wxMTYzMzIxfDB8MXxzZWFyY2h8MXx8d29tZW4lMjB0cmFkZXJzJTIwbWFya2V0fGVufDF8MXx8fDE3OTc0MTk1MzV8MA&ixlib=rb-4.1.0",
+        "kind": "unsplash",
+        "credit": "Photo by setengah limasore on Unsplash",
+        "creditUrl": "https://unsplash.com/photos/a-woman-sells-drinks-at-a-street-stand-Vh6AU3YW9u0?utm_source=good_news_daily&utm_medium=referral",
+        "photographerUrl": "https://unsplash.com/@ahmadfarisandy?utm_source=good_news_daily&utm_medium=referral",
+        "alt": "A woman sells drinks at a street stand",
+        "width": 3376,
+        "height": 6000
+      },
+      "score": 7
+    },
+    {
+      "id": "2b854f924488",
+      "slug": "brasov-opens-romania-s-largest-solar-plant-owned-by-a-city",
+      "category": "energy",
+      "headline": "Brașov opens Romania's largest solar plant owned by a city",
+      "summary": "The Stupini solar park in Brașov has started feeding electricity into Romania's national grid. The city expects it to cover up to 90% of its power use at peak times.",
+      "more": "Four years after work began, the 18.2 MW plant on 20 hectares overcame technical and permit hurdles to go live. The project cost about EUR 20.2 million, and European Union grants covered more than RON 34 million of that cost. Brașov, the country's sixth-largest city, targets a 55% cut in carbon emissions by 2030 and climate neutrality by 2050.",
+      "whyItMatters": "Supplies city schools, public lighting, traffic lights and the Poiana Brașov ski area.",
+      "keywords": [
+        "solar power",
+        "brașov",
+        "romania",
+        "stupini",
+        "municipal solar",
+        "renewable energy",
+        "solar park"
+      ],
+      "stage": "happening-now",
+      "keyNumber": {
+        "value": "90%",
+        "label": "of the city's electricity use at peak times"
+      },
+      "location": {
+        "label": "Brașov, Romania",
+        "countryCode": "RO",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Balkan Green Energy News",
+        "url": "https://balkangreenenergynews.com/city-of-brasov-commissions-romanias-largest-municipal-solar-plant/"
+      },
+      "publishedAt": "2026-12-16T09:32:13.000Z",
+      "image": {
+        "url": "https://balkangreenenergynews.com/wp-content/uploads/2026/12/City-of-Brasov-commissions-Romania-largest-municipal-solar-plant.jpg",
         "kind": "publisher",
-        "credit": "Photo: Energy Live News",
-        "creditUrl": "https://www.energylivenews.com/2026/12/15/councils-spend-132-7m-through-warm-homes-local-grant-scheme/",
-        "alt": "Photo from the Energy Live News story",
-        "width": 2560,
-        "height": 1707
+        "credit": "Photo: Balkan Green Energy News",
+        "creditUrl": "https://balkangreenenergynews.com/city-of-brasov-commissions-romanias-largest-municipal-solar-plant/",
+        "alt": "Photo from the Balkan Green Energy News story",
+        "width": 840,
+        "height": 430
+      },
+      "score": 6
+    },
+    {
+      "id": "49a4c23f8de8",
+      "slug": "early-galaxy-halts-star-making-while-gas-remains-around-it",
+      "category": "science",
+      "headline": "Early galaxy halts star making while gas remains around it",
+      "summary": "Astronomers found a compact galaxy that had largely stopped forming stars while the universe was young. A gas cloud reaching well past it still holds raw material for future stars.",
+      "more": "Francesco Valentino's team estimated the galaxy holds about a tenth as much cold molecular gas as similar galaxies still forming stars. The gas signal reaches roughly 28,000 light-years, about 40 times farther than the starlight. Infrared data from the James Webb Space Telescope shows the galaxy as a small red point, while ALMA in Chile maps the gas.",
+      "keywords": [
+        "early galaxy",
+        "james webb telescope",
+        "alma telescope",
+        "carbon emission",
+        "star formation",
+        "cosmic dawn",
+        "astronomy"
+      ],
+      "stage": "early-research",
+      "keyNumber": {
+        "value": "40 times",
+        "label": "farther the gas signal spreads than the starlight"
+      },
+      "location": {
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Earth.com",
+        "url": "https://www.earth.com/space/an-early-galaxy-went-quiet-while-it-still-had-gas-to-make-stars/"
+      },
+      "publishedAt": "2026-12-15T17:19:01.000Z",
+      "image": {
+        "url": "https://cff2.earth.com/media-2026/2026/12/15120430/RUBIES-UDS-QG-z7.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Earth.com",
+        "creditUrl": "https://www.earth.com/space/an-early-galaxy-went-quiet-while-it-still-had-gas-to-make-stars/",
+        "alt": "Photo from the Earth.com story",
+        "width": 2500,
+        "height": 1549
+      },
+      "score": 6
+    },
+    {
+      "id": "652890d23c01",
+      "slug": "naked-mole-rats-draw-part-of-their-breathing-through-skin",
+      "category": "animals",
+      "headline": "Naked mole rats draw part of their breathing through skin",
+      "summary": "Naked mole rats draw about 5% of their breathing through their skin, and some reach 20%. Most adult mammals take in under 1% of their gas exchange that way, which makes this rodent unusual.",
+      "more": "Newborn Julia Creek dunnarts, a small Australian marsupial, also take in oxygen through the skin until their lungs can take over. Frogs, salamanders and insects exchange gases through their skin, but in most mammals thicker skin and hair block that route.",
+      "keywords": [
+        "naked mole rat",
+        "breathing",
+        "mammals",
+        "skin respiration",
+        "dunnart",
+        "animal biology"
+      ],
+      "stage": "early-research",
+      "keyNumber": {
+        "value": "20%",
+        "label": "of breathing through skin in some mole rats"
+      },
+      "location": {
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Live Science",
+        "url": "https://www.livescience.com/animals/land-mammals/if-any-mammal-were-to-do-it-its-going-to-be-this-one-naked-mole-rats-can-breathe-through-their-skin-just-like-a-frog-study-finds"
+      },
+      "publishedAt": "2026-12-16T00:01:00.000Z",
+      "image": {
+        "url": "https://cdn.mos.cms.futurecdn.net/sd8CVcXmXfgKww599E52bT-1920-80.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Live Science",
+        "creditUrl": "https://www.livescience.com/animals/land-mammals/if-any-mammal-were-to-do-it-its-going-to-be-this-one-naked-mole-rats-can-breathe-through-their-skin-just-like-a-frog-study-finds",
+        "alt": "Photo from the Live Science story",
+        "width": 1920,
+        "height": 1080
+      },
+      "score": 6
+    },
+    {
+      "id": "d8853a99b255",
+      "slug": "exercise-linked-to-lower-relapse-risk-in-people-with-ms",
+      "category": "health",
+      "headline": "Exercise linked to lower relapse risk in people with MS",
+      "summary": "People with multiple sclerosis who exercised had a relapse risk more than 25% lower than those who did not, a review of over 80 trials found. Researchers now urge regular exercise, ideally with professional guidance, in place of older advice to avoid it.",
+      "more": "The analysis pooled 87 trials covering 5,022 patients, most of them women. Programs ranged from aerobic and resistance training to balance and mind-body exercise, typically lasting around three months. Most programs were supervised by professionals, but the review did not show whether longer exercise periods change relapse risk.",
+      "keywords": [
+        "multiple sclerosis",
+        "ms relapse",
+        "exercise",
+        "physical activity",
+        "clinical trials",
+        "ms symptoms",
+        "meta-analysis"
+      ],
+      "stage": "clinical-trial",
+      "keyNumber": {
+        "value": "25%",
+        "label": "lower relapse risk for those who exercise"
+      },
+      "location": {
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Multiple Sclerosis News Today",
+        "url": "https://multiplesclerosisnewstoday.com/news-posts/2026/12/09/exercise-likely-lessens-relapse-risk-in-multiple-sclerosis-ms-analysis/"
+      },
+      "publishedAt": "2026-12-15T19:00:36.000Z",
+      "image": {
+        "url": "https://multiplesclerosisnewstoday.com/wp-content/uploads/2026/12/iStock-2225354166.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Multiple Sclerosis News Today",
+        "creditUrl": "https://multiplesclerosisnewstoday.com/news-posts/2026/12/09/exercise-likely-lessens-relapse-risk-in-multiple-sclerosis-ms-analysis/",
+        "alt": "Photo from the Multiple Sclerosis News Today story",
+        "width": 1800,
+        "height": 949
+      },
+      "score": 6
+    },
+    {
+      "id": "b984af796de3",
+      "slug": "digging-resumes-at-1-000-year-old-church-in-sudan",
+      "category": "learning",
+      "headline": "Digging resumes at 1,000-year-old church in Sudan",
+      "summary": "Sudan's civil war had paused digging for nearly three years, but teams are back at the Great Church of Jesus. Their latest work uncovered a big staircase that let them reach the cathedral's original floor for the first time.",
+      "more": "Researchers believe it was larger than the White House, at roughly 154 feet wide and 187 feet long. In a church beside it, archaeologists found painted plaster and tiny Greek inscriptions that they suspect are biblical songs of prayer. Based on its size and location, researchers suspect it was a seat of Christian power in Makuria.",
+      "whyItMatters": "Challenges the common belief that Christianity arrived in Africa with 19th-century colonization.",
+      "keywords": [
+        "sudan",
+        "archaeology",
+        "medieval cathedral",
+        "nile river",
+        "old dongola",
+        "makuria",
+        "christianity africa"
+      ],
+      "stage": "happening-now",
+      "keyNumber": {
+        "value": "2%",
+        "label": "of the site uncovered so far"
+      },
+      "location": {
+        "label": "Old Dongola, Sudan",
+        "countryCode": "SD",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Smithsonian Magazine",
+        "url": "https://www.smithsonianmag.com/smart-news/archaeologists-are-unearthing-a-massive-1000-year-old-cathedral-in-sudan-a-medieval-seat-of-christian-power-along-the-nile-180990052/"
+      },
+      "publishedAt": "2026-12-15T13:15:00.000Z",
+      "image": {
+        "url": "https://th-thumbnailer.cdn-si-edu.com/D_FgoEYFoqE6awc_O9T0vz9UN_Y=/fit-in/1600x0/filters:focal(500x376:501x377)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/c2/35/c235b8cf-ddc3-41e7-95fd-0dc315b129f0/hwc-cccwaaad-7a.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Smithsonian Magazine",
+        "creditUrl": "https://www.smithsonianmag.com/smart-news/archaeologists-are-unearthing-a-massive-1000-year-old-cathedral-in-sudan-a-medieval-seat-of-christian-power-along-the-nile-180990052/",
+        "alt": "Photo from the Smithsonian Magazine story",
+        "width": 1000,
+        "height": 750
+      },
+      "score": 6
+    },
+    {
+      "id": "da1ed83f3d3e",
+      "slug": "hunters-remove-10-117-wild-goats-in-new-zealand-competition",
+      "category": "planet",
+      "headline": "Hunters remove 10,117 wild goats in New Zealand competition",
+      "summary": "Hunters across New Zealand, more than 700 of them, joined this year's national wild goat hunt. Together they removed 10,117 wild goats, helping care for the places people love.",
+      "more": "Organised by the Department of Conservation and the New Zealand Deerstalkers Association, the contest aimed to build hunting skills and cut goat numbers. Many entrants brought younger relatives or friends along for their first hunt, and some shared the meat with families and community groups. Landowners who needed help controlling goats were matched with hunters through the event.",
+      "keywords": [
+        "wild goats",
+        "hunting",
+        "new zealand",
+        "conservation",
+        "department of conservation",
+        "nz deerstalkers association",
+        "landowners"
+      ],
+      "stage": "happening-now",
+      "keyNumber": {
+        "value": "10,117",
+        "label": "wild goats removed by competitors"
+      },
+      "location": {
+        "label": "New Zealand",
+        "countryCode": "NZ",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "NZ Department of Conservation",
+        "url": "https://www.doc.govt.nz/news/media-releases/2026-media-releases/from-first-hunts-to-conservation-action-every-tail-counted/"
+      },
+      "publishedAt": "2026-12-15T11:00:00.000Z",
+      "image": {
+        "url": "https://www.doc.govt.nz/thumbs/hero/contentassets/75aeddf3610b41e78b35f6667981c3a0/zave-first-hunt-1920.jpg",
+        "kind": "publisher",
+        "credit": "Photo: NZ Department of Conservation",
+        "creditUrl": "https://www.doc.govt.nz/news/media-releases/2026-media-releases/from-first-hunts-to-conservation-action-every-tail-counted/",
+        "alt": "Photo from the NZ Department of Conservation story",
+        "width": 1066,
+        "height": 600
+      },
+      "score": 6
+    },
+    {
+      "id": "b7bc1522b894",
+      "slug": "local-anaesthetic-eases-coil-insertion-pain-better-than-pain",
+      "category": "women",
+      "headline": "Local anaesthetic eases coil insertion pain better than painkillers",
+      "summary": "Local anaesthetics can ease the pain of fitting a contraceptive coil, but painkillers do not, according to new research. Two new Cochrane reviews reached that conclusion about pain relief during coil placement.",
+      "keywords": [
+        "iud",
+        "contraceptive coil",
+        "pain relief",
+        "local anaesthetic",
+        "cochrane reviews",
+        "painkillers",
+        "women's health"
+      ],
+      "stage": "clinical-trial",
+      "location": {
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "News-Medical",
+        "url": "https://www.news-medical.net/news/20261216/Local-anaesthetics-outperform-painkillers-in-easing-IUD-insertion-pain.aspx"
+      },
+      "publishedAt": "2026-12-16T08:30:00.000Z",
+      "image": {
+        "url": "https://www.news-medical.net/image-handler/picture/2014/7/Paracetamol-620x480.jpg",
+        "kind": "publisher",
+        "credit": "Photo: News-Medical",
+        "creditUrl": "https://www.news-medical.net/news/20261216/Local-anaesthetics-outperform-painkillers-in-easing-IUD-insertion-pain.aspx",
+        "alt": "Photo from the News-Medical story",
+        "width": 620,
+        "height": 480
+      },
+      "score": 6
+    },
+    {
+      "id": "21b4c1739dfe",
+      "slug": "social-media-time-explains-little-of-youth-anxiety-review-fi",
+      "category": "wellbeing",
+      "headline": "Social media time explains little of youth anxiety, review finds",
+      "summary": "Reviewing 37 studies, with close to 80,000 young people, this work asked whether social media use predicts later anxiety and depression. Time spent on the platforms and how often young people used them explained under 1% of the variation in later symptom scores.",
+      "keywords": [
+        "social media",
+        "youth anxiety",
+        "depression",
+        "teen mental health",
+        "systematic review",
+        "mental health",
+        "young people"
+      ],
+      "stage": "early-research",
+      "keyNumber": {
+        "value": "Under 1%",
+        "label": "of variation in later anxiety and depression scores"
+      },
+      "location": {
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "News-Medical",
+        "url": "https://www.news-medical.net/news/20261215/Social-media-may-play-a-smaller-role-in-youth-anxiety-and-depression-than-many-think.aspx"
+      },
+      "publishedAt": "2026-12-16T00:39:00.000Z",
+      "image": {
+        "url": "https://www.news-medical.net/images/news/ImageForNews_854400_1797381418926882.jpg",
+        "kind": "publisher",
+        "credit": "Photo: News-Medical",
+        "creditUrl": "https://www.news-medical.net/news/20261215/Social-media-may-play-a-smaller-role-in-youth-anxiety-and-depression-than-many-think.aspx",
+        "alt": "Photo from the News-Medical story",
+        "width": 2000,
+        "height": 1125
+      },
+      "score": 6
+    },
+    {
+      "id": "4706b37c981f",
+      "slug": "new-york-s-free-public-restrooms-top-60-000-uses-since-novem",
+      "category": "community",
+      "headline": "New York's free public restrooms top 60,000 uses since November",
+      "summary": "City Hall says 17 free public restrooms across New York's five boroughs have been used more than 60,000 times since mid-November. That averages about 3,500 uses per toilet, with 28,000 people using them so far.",
+      "more": "Users unlock the blue cube-shaped pods by scanning a QR code, downloading an app, texting a number, or tapping a key card from a local library. The one-year pilot costs $4 million, and the city's Economic Development Corp. partnered with Throne Labs to run it.",
+      "keywords": [
+        "public restrooms",
+        "free public toilets",
+        "new york city",
+        "throne labs",
+        "city infrastructure",
+        "pop-up toilets",
+        "public facilities"
+      ],
+      "stage": "happening-now",
+      "keyNumber": {
+        "value": "60,000",
+        "label": "uses of free public restrooms since mid-November"
+      },
+      "location": {
+        "label": "New York City, New York",
+        "countryCode": "US",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Planetizen",
+        "url": "https://www.planetizen.com/news/2026/12/139067-nyc-opened-nearly-20-free-public-restrooms-city-hall-says-thousands-are-using"
+      },
+      "publishedAt": "2026-12-15T14:00:00.000Z",
+      "image": {
+        "url": "https://www.planetizen.com/files/styles/large/public/images/121026_modular_bathroom.jpg.webp?itok=BUHqs1FZ",
+        "kind": "publisher",
+        "credit": "Photo: Planetizen",
+        "creditUrl": "https://www.planetizen.com/news/2026/12/139067-nyc-opened-nearly-20-free-public-restrooms-city-hall-says-thousands-are-using",
+        "alt": "Photo from the Planetizen story",
+        "width": 960,
+        "height": 640
       },
       "score": 6
     }
   ],
-  "affirmation": "Reefs are being coaxed back in two ways, by sound off Feridhoo and by sunken cars off Miami.",
-  "firstCount": 27,
+  "affirmation": "A Colorado shrew surfaced first since 1938, as New Zealand hunters cleared 10,117 wild goats.",
   "counts": {
-    "health": 8,
-    "science": 8,
-    "planet": 6,
-    "energy": 4,
+    "health": 5,
+    "science": 7,
+    "planet": 5,
+    "energy": 5,
     "progress": 0,
     "community": 2,
     "wellbeing": 1,
     "kindness": 0,
-    "animals": 1,
-    "learning": 2,
+    "animals": 3,
+    "learning": 6,
     "women": 1,
-    "poverty": 2
+    "poverty": 1
   }
 }

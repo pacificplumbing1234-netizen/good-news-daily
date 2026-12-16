@@ -2,19 +2,20 @@
   "items": [
     {
       "item": {
-        "id": "da996a3d37b5",
-        "title": "NASA’s Roman Telescope reveals the orion nebula bursting with newborn stars",
-        "url": "https://www.sciencedaily.com/releases/2026/12/261212012822.htm",
-        "sourceId": "sciencedaily-science",
-        "sourceName": "ScienceDaily",
+        "id": "a3a66ebf60d6",
+        "title": "US approves a blood test that spots early signs of cancers",
+        "url": "https://medicalxpress.com/news/2026-12-blood-early-cancers.html",
+        "sourceId": "medicalxpress",
+        "sourceName": "Medical Xpress",
         "rssCategories": [],
-        "publishedAt": "2026-12-15T11:21:03.000Z",
-        "description": "NASA’s Roman Space Telescope has pierced the dusty veil of the Orion Nebula, revealing newborn stars, planet-forming disks, and spectacular stellar jets across an unprecedented high-resolution panorama. Captured in just 10 hours, the image offers an extraordinary window into the birth of stars and planetary systems."
+        "publishedAt": "2026-12-15T19:41:29.000Z",
+        "description": "The U.S. Food and Drug Administration on Tuesday approved a prescription blood test that uses a single draw to screen for multiple types of cancer.",
+        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/blood-test-6.jpg"
       },
       "score": 7,
-      "category": "science",
-      "reason": "Striking space telescope image of newborn stars in Orion",
-      "keptOn": "2026-12-15"
+      "category": "health",
+      "reason": "FDA approves one blood test screening many cancers; many will",
+      "keptOn": "2026-12-16"
     },
     {
       "item": {
@@ -52,22 +53,395 @@
     },
     {
       "item": {
-        "id": "9dc71d4a9d60",
-        "title": "First images from NASA's Roman telescope show the distant cosmos as we've never seen it before",
-        "url": "https://phys.org/news/2026-12-images-nasa-roman-telescope-distant.html",
+        "id": "6b5d29ee0761",
+        "title": "Blood exchange therapy reduces hospitalizations and death in sickle cell patients",
+        "url": "https://www.news-medical.net/news/20261216/Blood-exchange-therapy-reduces-hospitalizations-and-death-in-sickle-cell-patients.aspx",
+        "sourceId": "news-medical",
+        "sourceName": "News-Medical",
+        "rssCategories": [],
+        "publishedAt": "2026-12-16T10:48:11.000Z",
+        "description": "A large clinical trial co-led by researchers at the University of Illinois Chicago found that regular red blood cell exchange transfusions can significantly reduce the number of hospitalizations, complications and deaths among adults with sickle cell disease who are at high risk for serious organ damage.",
+        "imageUrl": "https://www.news-medical.net/image-handler/picture/2017/1/Red_blood_cells_of_sickle_cell_anaemia_disease_and_normal_cells-extender_01_0d9c43794bdf4739a4b36572e609f2c7-620x480.jpg"
+      },
+      "score": 6,
+      "category": "health",
+      "reason": "Large trial shows transfusion therapy cuts sickle cell hospitalizations and",
+      "keptOn": "2026-12-16"
+    },
+    {
+      "item": {
+        "id": "a49095ac3151",
+        "title": "Chemical clue leads custom AI model to new family of superconductors",
+        "url": "https://phys.org/news/2026-12-chemical-clue-custom-ai-family.html",
         "sourceId": "physorg",
         "sourceName": "Phys.org",
         "rssCategories": [
-          "Galaxies & Cosmology"
+          "Condensed Matter"
         ],
-        "publishedAt": "2026-12-13T22:00:01.000Z",
-        "description": "Newly released images from NASA's Nancy Grace Roman Space Telescope give us the best-ever wide-angle photography of the distant universe.",
-        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/first-images-from-nasa.jpg"
+        "publishedAt": "2026-12-16T10:00:04.000Z",
+        "description": "After more than a century of experiments in superconductivity, physicists still have no general rule for knowing how cold any given crystal must be before electricity can flow through it without resistance—or whether the crystal will reach that state at all. Now, a machine-learning model trained on a century of experimental data, designed by researchers with the National Science Foundation AI Materials Institute (NSF AI-MI) at Cornell University, has handed chemists a target that worked.",
+        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/chemical-clue-leads-cu.jpg"
       },
-      "score": 7,
+      "score": 6,
       "category": "science",
-      "reason": "Roman telescope's best-ever wide-angle views of the distant universe",
-      "keptOn": "2026-12-14"
+      "reason": "AI model finds a new superconductor family, a real discovery",
+      "keptOn": "2026-12-16"
+    },
+    {
+      "item": {
+        "id": "900d64e18f2a",
+        "title": "Phase 3 trial demonstrates elranatamab's benefits in relapsed multiple myeloma",
+        "url": "https://www.news-medical.net/news/20261215/Phase-3-trial-demonstrates-elranatamabs-benefits-in-relapsed-multiple-myeloma.aspx",
+        "sourceId": "news-medical",
+        "sourceName": "News-Medical",
+        "rssCategories": [],
+        "publishedAt": "2026-12-16T04:48:54.000Z",
+        "description": "The phase 3 MagnetisMM-32 clinical trial found that the immunotherapy elranatamab significantly improved progression-free survival in patients with previously treated multiple myeloma.",
+        "imageUrl": "https://www.news-medical.net/image-handler/picture/2018/7/antibody_in_pink_and_red_background_selective_focus_3d_art_-_Mirror-Images_A1_71b890c58eb74b42a6490cfe1b003dce-620x480.jpg"
+      },
+      "score": 6,
+      "category": "health",
+      "reason": "Phase 3 trial shows a new myeloma treatment beats the",
+      "keptOn": "2026-12-16"
+    },
+    {
+      "item": {
+        "id": "563b36035702",
+        "title": "PFAS-free textile coating proved at industrial scale",
+        "url": "https://phys.org/news/2026-12-pfas-free-textile-coating-industrial.html",
+        "sourceId": "physorg",
+        "sourceName": "Phys.org",
+        "rssCategories": [
+          "Materials Science"
+        ],
+        "publishedAt": "2026-12-16T03:20:01.000Z",
+        "description": "PFAS are considered problematic due to their persistence and high mobility in the environment. They have been linked, among other things, to cancer and reduced fertility. The European Union is therefore tightening regulations governing their use. PFAS have been widely used in the textile industry to date: A 2024 report by the European Environment Agency estimates that approximately 35% of global PFAS demand comes from the textile industry. Several research approaches for PFAS-free coatings already exist. In practice, however, many fail due to limited durability on the fabric, the use of...",
+        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/pfas-free-textile-coat.jpg"
+      },
+      "score": 6,
+      "category": "planet",
+      "reason": "PFAS-free textile coating works at industrial scale",
+      "keptOn": "2026-12-16"
+    },
+    {
+      "item": {
+        "id": "63a619054256",
+        "title": "Seagrass meadows rebound when given a break from turtle grazing",
+        "url": "https://phys.org/news/2026-12-seagrass-meadows-rebound-turtle-grazing.html",
+        "sourceId": "physorg",
+        "sourceName": "Phys.org",
+        "rssCategories": [
+          "Marine Biology"
+        ],
+        "publishedAt": "2026-12-16T02:40:04.000Z",
+        "description": "New research from Edith Cowan University (ECU) has shown the remarkable recovery potential of seagrass meadows when given a reprieve from turtle grazing.",
+        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/keeling-islands.jpg"
+      },
+      "score": 6,
+      "category": "planet",
+      "reason": "Seagrass meadows recover when turtles stop grazing them",
+      "keptOn": "2026-12-16"
+    },
+    {
+      "item": {
+        "id": "839693541fc5",
+        "title": "A breakthrough transistor that keeps working at a blistering 1,112°F",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261211205705.htm",
+        "sourceId": "sciencedaily-technology",
+        "sourceName": "ScienceDaily",
+        "rssCategories": [],
+        "publishedAt": "2026-12-16T01:53:22.000Z",
+        "description": "Researchers have developed a transistor capable of functioning at an astonishing 600°C (1,112°F), overcoming longstanding barriers to extreme-temperature electronics. The breakthrough could unlock a new generation of electronic devices capable of operating in environments far too hot for conventional silicon chips."
+      },
+      "score": 6,
+      "category": "science",
+      "reason": "Transistor working at 600°C is a striking technical first",
+      "keptOn": "2026-12-16"
+    },
+    {
+      "item": {
+        "id": "0adf2a781f24",
+        "title": "Food and Drug Administration approves first blood-draw cancer-screening test",
+        "url": "https://www.theguardian.com/us-news/2026/dec/15/blood-cancer-screening-fda",
+        "sourceId": "guardian-medical-research",
+        "sourceName": "The Guardian",
+        "rssCategories": [
+          "US news",
+          "Cancer research",
+          "Cancer",
+          "Medical research",
+          "Regulators",
+          "Health"
+        ],
+        "publishedAt": "2026-12-15T23:03:14.000Z",
+        "description": "But experts caution that Galleri test missed 60% of cancers, gave false positives and should not replace other screenings The Food and Drug Administration (FDA) has approved the first screening test for cancer that uses a blood draw. The Galleri test, created by Grail, searches for cancer signals in “cell-free DNA”, or fragments of DNA that float freely in the bloodstream. Even as doctors expressed cautious optimism about the new test – most types of cancer have no screening – it remains unclear whether the new test will translate to improved cancer survival. Continue reading...",
+        "imageUrl": "https://i.guim.co.uk/img/media/d437e8b1086508127e54113cdb90385a2cf3b8e2/792_0_7920_6336/master/7920.jpg?width=700&quality=85&auto=format&fit=max&s=855bd8d9d398790f370986587a15c486"
+      },
+      "score": 6,
+      "category": "health",
+      "reason": "First FDA-approved blood cancer screening test, with clear caveats",
+      "keptOn": "2026-12-16"
+    },
+    {
+      "item": {
+        "id": "7bbdb757788e",
+        "title": "Farming methods that protect soil and cut fuel use can keep crop yields steady",
+        "url": "https://phys.org/news/2026-12-farming-methods-soil-fuel-crop.html",
+        "sourceId": "physorg-environment",
+        "sourceName": "Phys.org",
+        "rssCategories": [
+          "Agriculture & Food"
+        ],
+        "publishedAt": "2026-12-15T21:00:08.000Z",
+        "description": "Combining conservation and precision farming techniques cuts fuel use by 50% and CO2 emissions by 25% while maintaining yields of field crops in Andalusia's rolling farmland, according to a University of Córdoba (UCO) study in the Guadalquivir Valley, published in Frontiers in Agronomy.",
+        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/hard-data-show-that-co.jpg"
+      },
+      "score": 6,
+      "category": "planet",
+      "reason": "Farming cuts fuel 50% and CO2 25%, yields steady.",
+      "keptOn": "2026-12-16"
+    },
+    {
+      "item": {
+        "id": "ebd9ad4e62fe",
+        "title": "Fecal Microbiota Transplantation Nearly Halves Risk of Severe Graft-Versus-Host Disease",
+        "url": "https://www.insideprecisionmedicine.com/topics/patient-care/fecal-microbiota-transplantation-nearly-halves-risk-of-severe-graft-versus-host-disease/",
+        "sourceId": "inside-precision-medicine",
+        "sourceName": "Inside Precision Medicine",
+        "rssCategories": [
+          "News & Features",
+          "Patient Care",
+          "Topics",
+          "Translational Research"
+        ],
+        "publishedAt": "2026-12-15T20:42:10.000Z",
+        "description": "Fecal microbiota transplantation reduced the incidence of severe acute graft-versus-host disease by 48% in a randomized Phase II trial, supporting further investigation of microbiome restoration as a preventive strategy.",
+        "detail": "Restoring the gut microbiome following allogeneic hematopoietic cell transplantation (alloHCT) could help protect patients against one of the most serious complications of the potentially curative cancer treatment. Results from a randomized, double-blind, placebo-controlled Phase II clinical trial showed that fecal microbiota transplantation (FMT) nearly halved the incidence of severe acute graft-versus-host disease (GVHD). The findings, presented at the American Society of Hematology (ASH) Annual Meeting by Armin Rashidi, MD, PhD, of Fred Hutchinson Cancer Center, suggest that restoring beneficial gut bacteria could complement existing immunosuppressive strategies for preventing GVHD. GVHD occurs when transplanted donor immune cells attack a recipient’s healthy tissues, potentially damaging the gastrointestinal tract, skin, and liver. Antibiotics and chemotherapy administered during stem cell transplantation can substantially disrupt the gut microbiome, depleting beneficial bacteria that help maintain intestinal barrier integrity and regulate immune responses. Previous research has suggested that restoring these microbial communities could help mitigate the immune-mediated damage associated with GVHD. In a randomized Phase II trial published in the Journal of Clinical Oncology in 2023, Rashidi and colleagues showed that FMT restored gut microbial diversity but did not significantly reduce infections. A subsequent analysis by the group published in Clinical Cancer Research linked greater establishment of donor-derived bacteria in recipients’ intestines to a lower risk of severe acute GVHD. Other investigators have reported benefits in treating established disease. A 2020 Science Translational Medicine study found that 10 of 15 patients with steroid-refractory or steroid-dependent intestinal GVHD achieved complete clinical responses within one month of FMT. Evidence supporting its preventive use, however, has remained limited. The current Phase II trial was..."
+      },
+      "score": 6,
+      "category": "health",
+      "reason": "Randomized trial cuts severe GVHD risk by 48 percent",
+      "keptOn": "2026-12-16"
+    },
+    {
+      "item": {
+        "id": "638fe81155f9",
+        "title": "Zanubrutinib Better than Chemo in Untreated Mantle Cell Lymphoma",
+        "url": "https://www.insideprecisionmedicine.com/topics/oncology/zanubrutinib-better-than-chemo-in-untreated-mantle-cell-lymphoma/",
+        "sourceId": "inside-precision-medicine",
+        "sourceName": "Inside Precision Medicine",
+        "rssCategories": [
+          "Oncology",
+          "Patient Care",
+          "Precision Medicine",
+          "Topics",
+          "Translational Research"
+        ],
+        "publishedAt": "2026-12-15T20:27:55.000Z",
+        "description": "Results from a Phase III trial show BeOne Medicines' zanubrutinib, an oral Bruton's tyrosine kinase inhibitor, performs better than chemotherapy in untreated patients with mantle cell lymphoma.",
+        "detail": "Results from a Phase III trial show BeOne Medicines’ zanubrutinib, an oral, next-generation covalent Bruton’s tyrosine kinase (BTK) inhibitor, performs better than bendamustine chemotherapy in previously untreated patients with mantle cell lymphoma. Reporting the results at the 68 th American Society of Hematology Annual Meeting and Exposition in New Orleans, lead investigator Michael Wang, MD, a professor in the department of lymphoma and myeloma at MD Anderson Cancer Center, and colleagues found that 4-year overall survival was 75% in patients given zanubrutinib plus rituximab compared with 68% in patients treated with bendamustine plus rituximab. “For the first time in an international Phase III randomized controlled study, we proved that chemo-free therapy is better than bendamustine-based chemotherapy,” said Wang in a press statement. “This chemo-free regimen is likely to become a global standard for patients with newly diagnosed mantle cell lymphoma.” About 4,000 people in the U.S. are diagnosed with mantle cell carcinoma each year, most of whom are older with a median age at diagnosis of 70 years. Treatment depends on age, fitness, whether a stem cell transplant is possible, and whether the disease has relapsed. Chemotherapy has been the standard treatment for a while, but BTK inhibitors like zanubrutinib are now becoming an option. Three such drugs including zanubrutinib are currently approved by the FDA for secondary, but not first line, treatment of this blood cancer. The current study, known as MANGROVE, included 510 people with newly diagnosed mantle cell lymphoma who were randomly assigned to the zanubrutinib or bendamustine arm. Both arms had six cycles. After that, zanubrutinib patients stayed on daily treatment until progression, while bendamustine patients were observed. The trial’s primary endpoint was progression-free survival, which was 43% lower in the zanubrutinib group versus the bendamustine group after a median follow-up period of 44..."
+      },
+      "score": 6,
+      "category": "health",
+      "reason": "Phase III trial beats chemotherapy for a lymphoma",
+      "keptOn": "2026-12-16"
+    },
+    {
+      "item": {
+        "id": "b4b1ae0059c4",
+        "title": "Tokyo BCG strain could help ease a U.S. bladder cancer treatment shortage",
+        "url": "https://medicalxpress.com/news/2026-12-tokyo-bcg-strain-ease-bladder.html",
+        "sourceId": "medicalxpress",
+        "sourceName": "Medical Xpress",
+        "rssCategories": [],
+        "publishedAt": "2026-12-15T20:00:02.000Z",
+        "description": "Bacillus Calmette-Guérin (BCG), a bacterium, has long been the standard treatment for patients newly diagnosed with non-muscle-invasive bladder cancer (NMIBC). But the only available FDA-approved strain of BCG—the TICE strain—has been in chronically short supply. New results from the large SWOG S1602 clinical trial show that an alternative BCG strain now being produced in Japan—the Tokyo-172 strain (JBL)—is noninferior to TICE, opening the possibility that it might help relieve ongoing BCG shortages.",
+        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2025/male-patient.jpg"
+      },
+      "score": 6,
+      "category": "health",
+      "reason": "Large trial; alternative bladder cancer drug could ease a national",
+      "keptOn": "2026-12-16"
+    },
+    {
+      "item": {
+        "id": "05aa5bbb2a8e",
+        "title": "Scientists Help Tobacco Turn Over New Leaf as a Producer of Critical Chemo Drug",
+        "url": "https://www.goodnewsnetwork.org/scientists-help-tobacco-turn-over-new-leaf-as-a-producer-of-critical-chemo-drug/",
+        "sourceId": "gnn",
+        "sourceName": "Good News Network",
+        "rssCategories": [
+          "Science",
+          "Cancer",
+          "Drugs",
+          "Breakthroughs",
+          "Smoking",
+          "Plants"
+        ],
+        "publishedAt": "2026-12-15T19:30:52.000Z",
+        "description": "At the root of more cancer diagnoses than perhaps any other source, a new study is offering the tobacco plant a chance to turn over a new leaf by helping fight cancer rather than cause it. A team at the University of Copenhagen has successfully engineered a tobacco relative to produce paclitaxel, one of the..."
+      },
+      "score": 6,
+      "category": "health",
+      "reason": "Engineered tobacco relative makes a widely used chemo drug",
+      "keptOn": "2026-12-16"
+    },
+    {
+      "item": {
+        "id": "118d7b208e02",
+        "title": "Treprostinil (Atybry) approved to treat pulmonary hypertension associated with interstitial lung disease",
+        "url": "https://www.gov.uk/government/news/treprostinil-atybry-approved-to-treat-pulmonary-hypertension-associated-with-interstitial-lung-disease",
+        "sourceId": "mhra",
+        "sourceName": "MHRA",
+        "rssCategories": [],
+        "publishedAt": "2026-12-15T15:50:48.000Z",
+        "description": "Atybry is an inhaled medicine used to treat pulmonary hypertension associated with interstitial lung disease, helping patients improve their ability to exercise."
+      },
+      "score": 6,
+      "category": "health",
+      "reason": "New approved inhaled treatment for lung disease patients",
+      "keptOn": "2026-12-16"
+    },
+    {
+      "item": {
+        "id": "26245113c2e0",
+        "title": "Gilteritinib improves event-free survival in FLT3-mutated AML",
+        "url": "https://medicalxpress.com/news/2026-12-gilteritinib-event-free-survival-flt3.html",
+        "sourceId": "medicalxpress",
+        "sourceName": "Medical Xpress",
+        "rssCategories": [],
+        "publishedAt": "2026-12-15T15:20:06.000Z",
+        "description": "Relapse remains a concern for adults with newly diagnosed FLT3-mutated acute myeloid leukemia (AML) after first-line treatment. In the PrECOG PrE0905 randomized phase 2 trial, patients who received gilteritinib with intensive chemotherapy went longer without initial treatment failure, relapse or death than those who received midostaurin with the same chemotherapy, a standard first-line option.",
+        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/acute-myeloid-leukemia-1.jpg"
+      },
+      "score": 6,
+      "category": "health",
+      "reason": "Trial shows clear improvement over standard leukemia treatment",
+      "keptOn": "2026-12-16"
+    },
+    {
+      "item": {
+        "id": "aa2172e82d16",
+        "title": "Ancient Rocks in the Grand Canyon Reveal When Earth Had Just 19 Hours in a Day",
+        "url": "https://www.zmescience.com/science/news-science/ancient-rocks-in-the-grand-canyon-reveal-when-earth-had-just-19-hours-in-a-day/",
+        "sourceId": "zme-science",
+        "sourceName": "ZME Science",
+        "rssCategories": [
+          "Geology",
+          "News",
+          "Grand Canyon",
+          "proterozoic"
+        ],
+        "publishedAt": "2026-12-15T15:01:11.000Z",
+        "description": "Rhythmic patterns observed in layers of shale suggest that a day during the Proterozoic was only about 19 hours long.",
+        "imageUrl": "https://cdn.zmescience.com/wp-content/uploads/2026/12/hakatai-shale-grand-canyon.jpg"
+      },
+      "score": 6,
+      "category": "science",
+      "reason": "Rock layers reveal Earth's day was 19 hours long",
+      "keptOn": "2026-12-16"
+    },
+    {
+      "item": {
+        "id": "952b5f3fe183",
+        "title": "FDA Approves First Treatment for Severe Sjögren’s Disease, a Chronic Autoimmune Condition",
+        "url": "http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-severe-sjogrens-disease-chronic-autoimmune-condition",
+        "sourceId": "fda",
+        "sourceName": "FDA",
+        "rssCategories": [],
+        "publishedAt": "2026-12-15T14:52:27.000Z",
+        "description": "FDA Approves First Treatment for Severe Sjögren’s Disease, a Chronic Autoimmune Condition"
+      },
+      "score": 6,
+      "category": "health",
+      "reason": "First FDA-approved treatment for severe Sjogren's disease",
+      "keptOn": "2026-12-16"
+    },
+    {
+      "item": {
+        "id": "5afab52ddb04",
+        "title": "Multimedia: NASA Finds New Structures at Solar System’s Edge",
+        "url": "https://science.nasa.gov/svs/multimedia-nasa-finds-new-structures-at-solar-systems-edge/",
+        "sourceId": "nasa",
+        "sourceName": "NASA",
+        "rssCategories": [],
+        "publishedAt": "2026-12-15T14:49:30.000Z",
+        "description": "During the first six months of its mission, NASA’s IMAP (Interstellar Mapping and Acceleration Probe) found new structures and details about the shape of the heliosphere — the giant, windsock-shaped bubble created by the Sun that protects our solar system from the dangerous DNA-damaging radiation and particles that fills the cosmos. The data unveiled structures like...",
+        "detail": "SVS Science Scientific Visualization… Multimedia: NASA Finds New… SVS Home SVS Galleries SVS Search FAQ 2 min read Multimedia: NASA Finds New Structures at Solar System’s Edge During the first six months of its mission, NASA’s IMAP (Interstellar Mapping and Acceleration Probe) found new structures and details about the shape of the heliosphere — the giant, windsock-shaped bubble created by the Sun that protects our solar system from the dangerous DNA-damaging radiation and particles that fills the cosmos. The data unveiled structures like a wispy feature called the “filament,” which suggests the edges of the heliosphere are scalloped and change over time. The observations are also sharpening details of previously identified structures, offering insights about the heliosphere’s tail and the interstellar magnetic fields that surround the heliosphere. The results additionally pinpoint our location in our local stellar neighborhood with unprecedented precision, showing we’re situated where two interstellar clouds converge. Launched in 2025, IMAP charts the heliosphere from its location at Lagrange point 1, a million miles from Earth toward the Sun. These findings from IMAP were presented in multiple sessions at the American Geophysical Union’s 2026 Annual Meeting in San Francisco on December 8. Learn more about IMAP’s discoveries: https://science.nasa.gov/science-research/heliophysics/nasas-imap-reveals-new-structures-at-solar-systems-edge/ Show downloads Downloads 15125_IMAP_ScienceFindings_4K_YouTube.mp4 (Original) MP4 15125_IMAP_ScienceFindings_1080_YouTube.mp4 MP4 15125_IMAP_ScienceFindings_Thumbnail01.jpg JPG 1280 × 720 15125_IMAP_ScienceFindings_Captions.en_US.srt X-SUBRIP To view this video please enable JavaScript, and consider upgrading to a web browser that supports HTML5 video Produced Video. Credit: NASA/Lacey Young; Music credit: “Flowing with Time” and “Tradition-Innovation” by Philippe Lhommet [SACEM], “Design For Living” by Carsten Wegener and Timo...",
+        "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/imap/IMAP_Ribbon_Still.jpg?w=150&h=150&fit=clip"
+      },
+      "score": 6,
+      "category": "science",
+      "reason": "New structures found at solar system edge; a real discovery",
+      "keptOn": "2026-12-16"
+    },
+    {
+      "item": {
+        "id": "c0f11c3fa16d",
+        "title": "Grand Canyon Rocks Trace the Length of an Ancient Day",
+        "url": "https://eos.org/articles/grand-canyon-rocks-trace-the-length-of-an-ancient-day",
+        "sourceId": "eos",
+        "sourceName": "Eos",
+        "rssCategories": [
+          "News",
+          "Arizona",
+          "climate",
+          "Earth science",
+          "Grand Canyon",
+          "Milankovitch Cycle",
+          "Moon",
+          "national parks",
+          "orbits & rotations",
+          "planets",
+          "Proterozoic",
+          "shales"
+        ],
+        "publishedAt": "2026-12-15T14:05:58.000Z",
+        "description": "Rhythmic patterns observed in layers of shale suggest that a day during the Proterozoic was only about 19 hours long.",
+        "detail": "Thanks to the erosive power of water, the Grand Canyon is an open book when it comes to reading the history of our planet. Researchers doing fieldwork there have studied rocks more than a billion years old with depositional patterns that reflect changes in Earth’s orbital parameters. That ancient rock record suggests that a day was just 19 hours long during the Proterozoic and that the Moon was 10% closer than it is today, the team reported in Nature Geoscience . Down, Down to the River In 2023, Margriet Lantink , a geologist then at the University of Wisconsin–Madison, spent roughly 2 weeks with several of her collaborators in Grand Canyon National Park. The team hiked down nearly to the level of the Colorado River and its tributaries to reach sections of rock belonging to a formation known as the Hakatai Shale. The rocks were roughly 1.25 billion years old and consisted of reddish-orange mudstones shot through with layers of protruding whitish carbonate- and silica-rich rocks. Lantink and her collaborators noticed that the layers of whitish rocks were clustered together in groups of two to six layers, each separated by a few tens of centimeters. A few meters higher or lower, another cluster would appear. Both the spacing between layers and the degree to which they protruded varied. From the Sky to the Ground “You’re trying to connect astronomical variation to sedimentary analysis.” Lantink and her team believe that that complex patterning reveals something about the orbital parameters of ancient Earth. Variations in Earth’s orbit over time—the precise shape of its path around the Sun and its axial tilt, for instance—affect how much sunlight hits our planet. And because solar insolation has far-reaching implications for precipitation and other climatic processes, it’s not a stretch to presume that such astronomical forcing might be reflected in the geologic record, the researchers proposed. This kind of work is highly interdisciplinary but makes sense, said...",
+        "imageUrl": "https://eos.org/wp-content/uploads/2026/12/hakatai-shale-grand-canyon.jpg"
+      },
+      "score": 6,
+      "category": "science",
+      "reason": "Rock layers reveal ancient day was 19 hours, a real",
+      "keptOn": "2026-12-16"
+    },
+    {
+      "item": {
+        "id": "5692c94ce5ec",
+        "title": "Cell reprogramming could drive recovery after spinal cord injury",
+        "url": "https://medicalxpress.com/news/2026-12-cell-reprogramming-recovery-spinal-cord.html",
+        "sourceId": "medicalxpress",
+        "sourceName": "Medical Xpress",
+        "rssCategories": [],
+        "publishedAt": "2026-12-15T14:00:09.000Z",
+        "description": "Converting the spinal cord's support cells into neurons rebuilt damaged nerve pathways and restored significant limb movement after severe spinal cord injury (SCI) in a preclinical study by UT Southwestern Medical Center researchers. The findings, published in Nature Communications, could help advance efforts to repair spinal cord damage that now results in permanent disability.",
+        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/cell-reprogramming-cou.jpg"
+      },
+      "score": 6,
+      "category": "health",
+      "reason": "Spinal injury nerve repair restores limb movement in preclinical study",
+      "keptOn": "2026-12-16"
+    },
+    {
+      "item": {
+        "id": "03b455b48992",
+        "title": "Chinese supercomputer solves quantum-level problem in 105 minutes, wins Nobel-level prize",
+        "url": "https://interestingengineering.com/innovation/exascale-supercomputer-solves-quantum-problem",
+        "sourceId": "interesting-engineering",
+        "sourceName": "Interesting Engineering",
+        "rssCategories": [
+          "Innovation"
+        ],
+        "publishedAt": "2026-12-15T13:49:39.000Z",
+        "description": "Researchers from the University of Science and Technology of China (USTC) and Hefei National Laboratory...",
+        "detail": "Researchers from the University of Science and Technology of China (USTC) and Hefei National Laboratory used the LineShine exascale supercomputer to solve a chemistry problem long thought to require a quantum machine. The work earned the team the 2026 ACM Gordon Bell Prize, more commonly known as the Nobel Prize of high-performance computing. LineShine is an exascale supercomputer that debuted in June this year and took the No.1 spot in the TOP500 list of supercomputers from around the world. Reaching a sustained speed of 2.198 exaflops, LineShine surpassed El Capitan, which topped out at 1.809 exaflops. It is not just the only supercomputer to breach the 2 exaflops mark but also one that does not rely on separate graphics processing units (GPUs) to achieve this. The all-CPU design of the supercomputer features 13.79 million cores across Huawei’s LX2 304-core CPUs. Important to note is that the supercomputer was designed using domestic hardware and supports 22 full-machine applications. At the SC26 supercomputing conference in Chicago, the Chinese team demonstrated how it had used the exascale supercomputer to solve a chemistry problem that was reserved for quantum machines that arrive in the future. Why fixing nitrogen is a quantum problem The problem the scientists attempted to solve is one that affects us indirectly every single day. The Haber-Bosch process produces ammonia by fixing nitrogen from the atmosphere in an industrial process which is energy intensive. With a temperature requirement of 752 degrees Fahrenheit (400℃) and a pressure requirement of 200 atmospheres, the process consumes 2% of global energy demand. In sharp contrast, certain bacteria can convert nitrogen into ammonia at ambient temperature and pressure using the nitrogenase enzyme. The catalytic core of the enzyme consists of an iron-molybdenum cofactor or FeMoco, a metal cluster consisting of seven iron atoms, a molybdenum atom, sulfur and carbon. If we could replicate how the metal...",
+        "imageUrl": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/lineshine_5a0d02.jpg"
+      },
+      "score": 6,
+      "category": "science",
+      "reason": "Supercomputer solves hard quantum problem in record time",
+      "keptOn": "2026-12-16"
     },
     {
       "item": {
@@ -84,23 +458,6 @@
       "score": 6,
       "category": "health",
       "reason": "Trial beats standard on sickle cell pain crises",
-      "keptOn": "2026-12-15"
-    },
-    {
-      "item": {
-        "id": "b984af796de3",
-        "title": "Archaeologists Are Unearthing a Massive 1,000-Year-Old Cathedral in Sudan That May Have Been a Medieval Seat of Christian Power Along the Nile",
-        "url": "https://www.smithsonianmag.com/smart-news/archaeologists-are-unearthing-a-massive-1000-year-old-cathedral-in-sudan-a-medieval-seat-of-christian-power-along-the-nile-180990052/",
-        "sourceId": "smithsonian-smart-news",
-        "sourceName": "Smithsonian Magazine",
-        "rssCategories": [],
-        "publishedAt": "2026-12-15T13:15:00.000Z",
-        "description": "After a nearly three-year hiatus imposed by Sudan's civil war, researchers have resumed their excavations of the Great Church of Jesus. Their most recent dig uncovered a large staircase that allowed them to access the cathedral's original floor level for the first time",
-        "imageUrl": "https://th-thumbnailer.cdn-si-edu.com/EwFgWbAB3EMgen_4P2JuiL34IA4=/420x240/filters:focal(500x376:501x377)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/c2/35/c235b8cf-ddc3-41e7-95fd-0dc315b129f0/hwc-cccwaaad-7a.jpg"
-      },
-      "score": 6,
-      "category": "learning",
-      "reason": "Vivid archaeological find of a 1,000-year-old cathedral in Sudan",
       "keptOn": "2026-12-15"
     },
     {
@@ -258,6 +615,60 @@
       "category": "health",
       "reason": "Trial shows ibrutinib beats standard treatment for older CLL patients",
       "keptOn": "2026-12-15"
+    },
+    {
+      "item": {
+        "id": "1478f8942291",
+        "title": "ASH 2026: Elranatamab Improves Outcomes Over Triplet Therapy in Relapsed or Refractory Multiple Myeloma",
+        "url": "https://ascopost.com/articles/2026/12-december/elranatamab-improves-outcomes-over-triplet-therapy-in-relapsed-or-refractory-multiple-myeloma/",
+        "sourceId": "the-asco-post",
+        "sourceName": "The ASCO Post",
+        "rssCategories": [
+          "Multiple Myeloma"
+        ],
+        "publishedAt": "2026-12-15T00:00:00.000Z",
+        "description": "Elranatamab monotherapy led to a significant improvement in progression-free survival over daratumumab, pomalidomide, and dexamethasone in patients with relapsed or refractory multiple myeloma, according to findings from the phase III MagnetisMM-5 trial."
+      },
+      "score": 6,
+      "category": "health",
+      "reason": "Phase III trial beats standard myeloma therapy on progression",
+      "keptOn": "2026-12-16"
+    },
+    {
+      "item": {
+        "id": "893f329f139e",
+        "title": "ASH 2026: Loncastuximab Tesirine-lpyl Plus Rituximab as Second-Line Therapy for DLBCL",
+        "url": "https://ascopost.com/articles/2026/12-december/loncastuximab-tesirine-lpyl-plus-rituximab-as-second-line-therapy-for-dlbcl/",
+        "sourceId": "the-asco-post",
+        "sourceName": "The ASCO Post",
+        "rssCategories": [
+          "Lymphoma"
+        ],
+        "publishedAt": "2026-12-15T00:00:00.000Z",
+        "description": "A combination of loncastuximab tesirine-lpyl and rituximab outperformed a standard chemoimmunotherapy regimen for patients with diffuse large B-cell lymphoma (DLBCL) whose disease did not respond to or relapsed after their initial therapy, according to results from the phase III LOTIS-5 trial."
+      },
+      "score": 6,
+      "category": "health",
+      "reason": "Phase III combination beats standard chemo for lymphoma",
+      "keptOn": "2026-12-16"
+    },
+    {
+      "item": {
+        "id": "825d112b1e39",
+        "title": "ASH 2026: Addition of Ivosidenib to Intensive Chemotherapy in IDH1 -Mutated AML",
+        "url": "https://ascopost.com/articles/2026/12-december/addition-of-ivosidenib-to-intensive-chemotherapy-in-idh1-mutated-aml/",
+        "sourceId": "the-asco-post",
+        "sourceName": "The ASCO Post",
+        "rssCategories": [
+          "Leukemia"
+        ],
+        "publishedAt": "2026-12-15T00:00:00.000Z",
+        "description": "Adding ivosidenib to initial chemotherapy treatment substantially improved outcomes for patients with acute myeloid leukemia (AML) who had IDH1 mutations, according to the results of the phase III HOVON150/AMLSG29-18 trial presented at the 68th American Society of Hematology (ASH) Annual Meeting and Exposition."
+      },
+      "score": 6,
+      "category": "health",
+      "reason": "Phase III trial improves leukemia outcomes substantially",
+      "keptOn": "2026-12-16"
     },
     {
       "item": {
@@ -604,627 +1015,541 @@
     },
     {
       "item": {
-        "id": "5a0cd9f90619",
-        "title": "AgRadiance uses AI to map 284 GW of global agrivoltaics capacity, launches web tool",
-        "url": "https://pv-magazine-usa.com/2026/12/15/agradiance-uses-ai-to-map-284-gw-of-global-agrivoltaics-capacity-launches-web-tool/",
-        "sourceId": "pv-magazine-usa",
-        "sourceName": "pv magazine USA",
-        "rssCategories": [
-          "Research & Development",
-          "Technology & Products",
-          "Commercial & industrial",
-          "Utility-scale"
-        ],
-        "publishedAt": "2026-12-15T13:30:00.000Z",
-        "description": "Agrivoltaics consultancy AgRadiance has expanded its global database, leading to a fourfold increase in estimated operational and planned agrivoltaics capacity mapped worldwide. The company announced the figure as it launched a free project-screening tool for agrivoltaics developers.",
-        "detail": "AgRadiance has identified 284.2 GW of operational and planned agrivoltaics capacity worldwide through an expanded database, up from its earlier estimate of approximately 62 GW. The consultancy has also launched a free web-based project assessment tool for agrivoltaics developers which draws on data from mapped projects and other sources. The revised figure is the result of including additional data sources, registries and project information in the consultancy’s agrivoltaics world map. AgRadiance Atlas now contains around 6,700 agrivoltaics projects and is designed to provide a continuously updated global view of the agrivoltaics market. AgRadiance uses AI-assisted data collection to identify projects from a range of sources such as newspaper reports and national registries. When viewed on AgRadiance’s map, each project includes links to one or more source documents. “We have an agent running every night that looks at a different region or a couple of different regions,” Agradiance co-founder Constantin Klyk told pv magazine . The AgRadiance Atlas was created to address a lack of regularly updated global agrivoltaics mapping resources, according to Klyk, who said that while there are some existing databases, they often lack frequent updates or focus only on specific regions. The map lets users filter projects by agricultural application and explore historical development using a timeline function that shows where and when projects were built. The platform also includes operational, planned and cancelled projects, allowing users to review the reasons projects did not proceed. Fellow co-founder Jorrit Becking told pv magazine that developers can use AgRadiance Atlas to see activity in potential new markets, review previous project experiences and identify local permitting or community concerns. Atlas contains information on operational, planned an canceled projects, allowing users to review the reasons projects did not success. AgRadiance has also made its web tool...",
-        "imageUrl": "https://www.pv-magazine.com/wp-content/uploads/2026/12/agradiance-yield-impact.png"
+        "id": "d2393ce8e740",
+        "title": "The prickly grassland defender",
+        "url": "https://india.mongabay.com/short-article/2026/12/the-prickly-grassland-defender/",
+        "sourceId": "mongabay-india",
+        "sourceName": "Mongabay India",
+        "rssCategories": [],
+        "publishedAt": "2026-12-16T15:18:04.000Z",
+        "description": "Species File: Exploring India’s biodiversity, one species at a time. A new species of hedgehog, the Brandt’s hedgehog (Paraechinus hypomelas) has been described for the first time. It was identified in Jammu and Kashmir’s Rajouri-Poonch region through DNA analysis and morphological studies. Brandt’s hedgehog is native to parts of Central Asia and the Middle East....",
+        "detail": "Species File: Exploring India’s biodiversity, one species at a time. A new species of hedgehog, the Brandt’s hedgehog (Paraechinus hypomelas) has been described for the first time. It was identified in Jammu and Kashmir’s Rajouri-Poonch region through DNA analysis and morphological studies. Brandt’s hedgehog is native to parts of Central Asia and the Middle East. In India, so far, there are three other species: the Indian long-eared or collared hedgehog (Hemiechinus collaris); Indian hedgehog (Paraechinus micropus); and bare-bellied or Madras hedgehog (Paraechinus nudiventris). Hedgehogs are characterised by the abundance of small spines covering their entire body, excluding the face, legs, and underbelly, as well as their pig-like snout. Being an omnivore, they prey on insects and can consume up to 40 insects in an hour. Despite their spiky exterior, hedgehogs are prey for grassland, scrubland, and desert predators such as the Indian fox, jackal, and mongoose. The three species are listed as least concern on the IUCN’s Red List of Species, despite their population being largely unknown. In India, they are all listed in Schedule II of the Wildlife Protection Act, 1972, which prohibits their hunting. Hedgehogs play important roles in the ecosystem with their distinct ecology, dietary habits, and behaviour; they’re considered ecological indicators. They feed on soil invertebrates, so a significant decline in hedgehogs implies the quality of the environment has greatly decreased. While habitat fragmentation and land use change are the foremost threats to the species, they are also widely hunted, primarily due to superstitious beliefs surrounding...This article was originally published on Mongabay",
+        "imageUrl": "https://imgs.mongabay.com/wp-content/uploads/sites/30/2026/12/16135855/hedgehog-SF.jpg"
       },
       "score": 5,
-      "category": "energy",
-      "reason": "Mapping and a web tool, mostly data rather than a",
-      "keptOn": "2026-12-15"
+      "category": "animals",
+      "reason": "New hedgehog species described; real but a modest discovery",
+      "keptOn": "2026-12-16"
     },
     {
       "item": {
-        "id": "d7c06b04674e",
-        "title": "KAIST develops new trick to prevent lithium loss in anode-free batteries during charging",
-        "url": "https://interestingengineering.com/science/kaist-develops-new-trick-to-prevent-lithium-loss-in-anode-free-batteries-during-charging",
+        "id": "3375b95ae462",
+        "title": "Mayo Clinic researchers help cancer-fighting viruses slip past antibodies",
+        "url": "https://www.news-medical.net/news/20261216/Mayo-Clinic-researchers-help-cancer-fighting-viruses-slip-past-antibodies.aspx",
+        "sourceId": "news-medical",
+        "sourceName": "News-Medical",
+        "rssCategories": [],
+        "publishedAt": "2026-12-16T10:34:16.000Z",
+        "description": "Mayo Clinic researchers have developed an experimental approach that could help cancer-killing viruses reach tumors even after the immune system has learned to block them.",
+        "imageUrl": "https://www.news-medical.net/image-handler/picture/2014/7/174318220-620x480.jpg"
+      },
+      "score": 5,
+      "category": "health",
+      "reason": "Early cancer virus research; real but no striking result yet",
+      "keptOn": "2026-12-16"
+    },
+    {
+      "item": {
+        "id": "3a9b31c94e44",
+        "title": "Video: Rescue robot dog switches between feet and wheels to navigate disaster zones",
+        "url": "https://interestingengineering.com/ai-robotics/rescue-robot-switches-from-feet-to-wheels",
+        "sourceId": "interesting-engineering",
+        "sourceName": "Interesting Engineering",
+        "rssCategories": [
+          "AI and Robotics"
+        ],
+        "publishedAt": "2026-12-16T10:19:22.000Z",
+        "description": "Italian researchers have created a new type of four-legged robot that can assist during emergencies,...",
+        "detail": "Italian researchers have created a new type of four-legged robot that can assist during emergencies, among other non-military tasks. The Kyon robot, developed by a team at the Italian Institute of Technology (IIT), has two arms and can walk, sense and manipulate items. During trials in mountainous areas close to the city of Genoa, it successfully moved across muddy, rocky and grassy areas whilst carrying a 22 pounds (10kg) load. It altered its walking pattern to cope with varying ground types and inclines. Separately, Kyon lifted a 33-pound (15-kilogram) barbell off the ground and raised it to a height of 3.94 feet (1.2 meters) using both arms. Modular rescue robot Designed to work across a variety of environments, Kyon integrates walking, sensing, positioning and object manipulation facilities. All the robot’s hardware and software were designed and built in-house. As mentioned above, modularity plays an important role in Kyon’s design. On each of the four legs, there is a modular interface at the knee joint. Modules can then be attached to replace the lower part of each leg – some incorporating a steerable wheel. This allows Kyon to alternate between using its legs for walking and wheels for traveling, depending on the environment and the activity it is undertaking. Fully wheeled Kyon has a mass of 209 pounds (95 kilograms) and is around 2.6 feet (80cm) tall. Each of its legs can move forwards, backward and sideways – providing three degrees of freedom. With added functionality for rotating and steering wheels attached to the legs, each leg has five degrees of freedom. The 7.9 inches (20 cm diameter) wheels allow Kyon to move sideways (without rotating its body) and rotate in place. These functions are to enhance Kyon’s ability to navigate tight spaces. AI is used to help Kyon recognize and respond to environmental variations to optimize its walking pattern. It can also self-right itself. Should one of Kyon’s legs become faulty, it can still keep itself upright...",
+        "imageUrl": "https://www.youtube.com/embed/cQknnWcvPKI"
+      },
+      "score": 5,
+      "category": "science",
+      "reason": "Rescue robot prototype; impressive but single-prototype scale",
+      "keptOn": "2026-12-16"
+    },
+    {
+      "item": {
+        "id": "7ac4d8e2c317",
+        "title": "The World’s Oldest Known Book on Recreational Origami: Discover a Remarkable 1797 Japanese Guide to Folding Paper Cranes",
+        "url": "https://www.openculture.com/2026/12/the-worlds-oldest-known-book-on-recreational-origami.html",
+        "sourceId": "open-culture",
+        "sourceName": "Open Culture",
+        "rssCategories": [
+          "Books",
+          "History"
+        ],
+        "publishedAt": "2026-12-16T10:00:43.000Z",
+        "description": "Several generations of children around the world have now grown up hearing the story of Sadako Sasaki. Just two years old when the American atomic bomb detonated a mile from her home in Hiroshima in 1945, she at first seemed miraculously uninjured; only in early adolescence did she develop the symptoms of the leukemia locally...",
+        "detail": "Several generations of children around the world have now grown up hearing the story of Sadako Sasaki . Just two years old when the American atomic bomb detonated a mile from her home in Hiroshima in 1945, she at first seemed miraculously uninjured; only in early adolescence did she develop the symptoms of the leukemia locally common enough to be called “atomic bomb disease.” In the hospital, she set about folding 1,000 paper cranes, a goal inspired by promises of wish fulfillment in Japanese folklore. Popular culture remembers Sadako as falling short of her goal before her death at age twelve; according to her family, she far exceeded it. But however many cranes she folded, her project had deep cultural roots. At the web site of the Metropolitan Museum of Art and Wikimedia Commons , you can see digitized copies of Hiden Senbazuru Orikata , or “The Secret to Folding 1,000 Cranes.” First woodblock-printed in 1797, it’s now considered the world’s oldest known book on recreational origami. As David Mitchell’s Origami Heaven has it, the origami designs in the book were created by the Buddhist monk Rokoan, whose folding caught the eye of a Kyoto writer named Akisato Rito, known for his illustrated guides to famous places. Selecting about 50 of Rokoan’s folded works for inclusion, he accompanied each with kyoka , a comic and often faintly ribald form of poetry. The book also presents the technique of renzuru , which involves cutting and folding a single sheet of paper to create numerous interconnected figures: one design produces a chain of 97 cranes. If you’ve casually tried your hand at it just once or twice, you may be surprised to learn that cutting is permissible in origami, which literally means “folding paper.” But given Japan’s centuries-old traditions of both ceremonial and recreational paper folding, the development of countless variations across eras and regions is to be expected. Renzuru is itself a specialty of Kuwana City, Rokoan’s hometown, and the...",
+        "imageUrl": "https://cdn8.openculture.com/2026/12/15185133/Screenshot-2026-12-15-at-7.03.06-PM.png"
+      },
+      "score": 5,
+      "category": "learning",
+      "reason": "Historic origami book find; interesting but limited scale",
+      "keptOn": "2026-12-16"
+    },
+    {
+      "item": {
+        "id": "719ff198d920",
+        "title": "The global oil crisis is supercharging the EV transition—it's national policy that's pumping the brakes",
+        "url": "https://techxplore.com/news/2026-12-global-oil-crisis-supercharging-ev.html",
+        "sourceId": "techxplore",
+        "sourceName": "Tech Xplore",
+        "rssCategories": [
+          "Policy & Society"
+        ],
+        "publishedAt": "2026-12-16T10:00:06.000Z",
+        "description": "The world is shifting into \"Energy Transition 2.0\"—a new era in which clean technologies can compete economically with fossil-fuel alternatives. Striking national variations in the pace of transition are less influenced by cost and technology than by government choices, say researchers.",
+        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2025/ev-charge.jpg"
+      },
+      "score": 5,
+      "category": "energy",
+      "reason": "Analysis of EV transition, no counted result",
+      "keptOn": "2026-12-16"
+    },
+    {
+      "item": {
+        "id": "fa791a95c431",
+        "title": "Heat therapy has become the hot new thing for a healthy life",
+        "url": "https://www.newscientist.com/article/2596415-heat-therapy-has-become-the-hot-new-thing-for-a-healthy-life/",
+        "sourceId": "new-scientist",
+        "sourceName": "New Scientist",
+        "rssCategories": [
+          "Alzheimer’s disease and dementia",
+          "Health",
+          "2026 news review",
+          "Temperature"
+        ],
+        "publishedAt": "2026-12-16T10:00:00.000Z",
+        "description": "Good things happen to our bodies when we get hot, which can lower the risk of heart attacks and Alzheimer’s disease – and might even help us prepare for dangerous heatwaves",
+        "imageUrl": "https://www.newscientist.com/wp-content/uploads/2026/10/SEI_318482262_81efd2.jpg"
+      },
+      "score": 5,
+      "category": "wellbeing",
+      "reason": "Heat exposure health idea; no numbers or scale",
+      "keptOn": "2026-12-16"
+    },
+    {
+      "item": {
+        "id": "0cbd8651ef8e",
+        "title": "Elephants Using Medicinal Plants on Kenya’s Mount Elgon May Treat Illness and Dose Their Calves, Local Experts Say",
+        "url": "https://happyeconews.com/elephants-using-medicinal-plants/",
+        "sourceId": "happy-eco-news",
+        "sourceName": "Happy Eco News",
+        "rssCategories": [
+          "Africa",
+          "Science"
+        ],
+        "publishedAt": "2026-12-16T09:00:00.000Z",
+        "description": "Happy Eco News Elephants Using Medicinal Plants on Kenya’s Mount Elgon May Treat Illness and Dose Their Calves, Local Experts Say Elephants using medicinal plants on Kenya’s Mount Elgon may treat illness and dose their calves, according to eight Sabaot experts, who described 35 plant species in a study calling for laboratory and long-term field testing.",
+        "detail": "Happy Eco News Elephants Using Medicinal Plants on Kenya’s Mount Elgon May Treat Illness and Dose Their Calves, Local Experts Say Reading Time: 3 minutes Elephants using medicinal plants on Kenya’s Mount Elgon may treat illness and even dose their calves, according to Indigenous Sabaot experts who have watched them for decades. Elephants using medicinal plants may have more diverse medicinal habits than scientists previously recognized, according to a study of elephants on Kenya’s Mount Elgon published in Scientific Reports in September. Researchers interviewed eight members of the Sabaot Indigenous community, including wildlife community scouts, a retired ranger, guides, and elders, each with more than 20 years of experience watching the local elephants, and the experts described 35 plant species from 23 families that elephants may use for medicinal purposes. Mount Elgon, a volcanic mountain on the Kenya-Uganda border, is a promising place to study the question. It combines some of Kenya’s highest plant diversity with extensive caves that hold mineral deposits elephants are widely believed to have helped excavate. The interviews took place between October 2023 and September 2024 across seven locations in Trans-Nzoia and Bungoma counties. Of the 39 resources the experts mentioned, 25 were explicitly named as medicine for elephants, all of them plants, and 34 have traditional medicinal uses for people. Eight plant species stood out because the experts described elephants seeking them out when visibly sick, or giving them to their young: Aloe arborescens, Bersama abyssinica, Coleus barbatus, Dombeya burgessiae, Dombeya rotundifolia, Dombeya torrida, Ficus natalensis, and Kuloa usambarensis . The most striking accounts of elephants using medicinal plants involve mothers and calves. Experts described female elephants feeding calves Aloe arborescens to boost their appetite, and mixing Coleus barbatus , Ficus natalensis , and Bersama abyssinica into their milk before...",
+        "imageUrl": "https://happyeconews.com/wp-content/uploads/2026/11/41598_2026_53610_Fig5_HTML.webp"
+      },
+      "score": 5,
+      "category": "animals",
+      "reason": "Interesting elephant study, but preliminary and narrow in reach",
+      "keptOn": "2026-12-16"
+    },
+    {
+      "item": {
+        "id": "aa9ffb4972d5",
+        "title": "Energy sector creates 1.3 million new jobs in global hiring boom",
+        "url": "https://www.energylivenews.com/2026/12/16/energy-sector-creates-1-3-million-new-jobs-in-global-hiring-boom/",
+        "sourceId": "energy-live-news",
+        "sourceName": "Energy Live News",
+        "rssCategories": [
+          "Energy Markets",
+          "Policy",
+          "energy markets",
+          "Hiring",
+          "IEA",
+          "job market",
+          "jobs",
+          "report"
+        ],
+        "publishedAt": "2026-12-16T09:00:00.000Z",
+        "description": "The global energy workforce reached 78.2 million in 2025, with electricity-related employment growing three times faster than the sector average",
+        "detail": "The global energy sector added 1.3 million jobs in 2025, bringing its total workforce to 78.2 million , according to the IEA’s new energy employability report. Electricity-related employment grew by nearly 6% in 2025, more than three times the sector average. Renewable power accounted for the largest number of new jobs in the power sector, adding 400 000 positions, while nuclear and gas-fired power recorded some of their strongest hiring rates in a decade. Electricians and other trades workers have accounted for more than two million new energy jobs since 2019 , which is more than any other occupational group. Jess Ralston, Energy Analyst at the Energy and Climate Intelligence Unit (ECIU), said: “Renewable energy and electrification are creating jobs rapidly worldwide as countries seek energy independence and look to a clean energy future. This is clearly the direction of travel globally – the question is whether the UK keeps up. “Crucially, many of these are the kinds of skilled roles that AI can’t easily replace . Here in the UK, new research released last month from Futerra Solutions Union & ECIU with analysis from CBI Economics found that more than four in five green jobs are relatively resilient to AI, while 96% of young people on green apprenticeships are training for careers less vulnerable to automation. However, similarly to global trends, there is more to be done to ensure skills and training opportunities keep pace with demand for jobs and skills we know are set to grow.” Fifteen members of the G20, accounting for nearly 60% of global employment, introduced new energy employment policies in 2025, primarily focused on workforce planning and training."
+      },
+      "score": 5,
+      "category": "energy",
+      "reason": "Global energy jobs growth, real but ordinary",
+      "keptOn": "2026-12-16"
+    },
+    {
+      "item": {
+        "id": "25372d420fad",
+        "title": "World’s first 357,000-ton wind-assisted methanol ship to carry iron ore to Brazil route",
+        "url": "https://interestingengineering.com/energy/worlds-first-methanol-dual-fuel-ore-carrier",
+        "sourceId": "interesting-engineering",
+        "sourceName": "Interesting Engineering",
+        "rssCategories": [
+          "Energy"
+        ],
+        "publishedAt": "2026-12-16T08:05:23.000Z",
+        "description": "A massive ore carrier capable of transporting 357,149 tons (325,000 metric tons) of deadweight will...",
+        "detail": "A massive ore carrier capable of transporting 357,149 tons (325,000 metric tons) of deadweight will soon ply the waters between China and Brazil, using wind to reduce its dependence on conventional marine fuel. China delivered the world’s first ore carrier to combine sail-assisted propulsion with methanol dual-fuel technology on Tuesday in Qingdao, located in the country’s eastern Shandong Province. Built by Qingdao Beihai Shipbuilding Co., Ltd., a subsidiary of China State Shipbuilding Corporation (CSSC), the vessel will primarily transport iron ore for Brazilian mining giant Vale, according to its operator Shandong Shipping Corporation. Five giant sails to cut fuel consumption Measuring 1,115 feet (339.9 meters) long and 203 feet (62 meters) wide, the vessel features five massive tiltable rotor sails, each about 115 feet (35 meters) tall and 16 feet (5 meters) in diameter. Unlike conventional sails, these cylindrical structures rotate to harness wind energy and generate additional thrust, reducing the workload on the vessel’s main propulsion system. According to Ding Maojia, the vessel’s captain, the rotor sails are expected to save more than 2,205 tons (2,000 metric tons) of fuel and reduce carbon emissions by over 6,614 tons (6,000 metric tons) annually. The vessel can also save five metric tons of fuel per day compared with its predecessor when operating at the same sailing speed, according to China Media Group (CMG). With a cargo hold capacity of 7.8 million cubic feet (220,000 cubic meters), the vessel can accommodate lower-density ores and unload cargo across multiple ports. Enough methanol for a round trip One of the standout features of the ore carrier is its ability to complete a round trip between China and Brazil using either methanol or conventional fuel oil alone. The vessel features independent storage tanks for both fuels, allowing operators to switch between them depending on availability and operational requirements. Running on methanol can...",
+        "imageUrl": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/dual-fuel-ore-carrier.jpg"
+      },
+      "score": 5,
+      "category": "energy",
+      "reason": "Wind-assisted ship is a first, but route is future",
+      "keptOn": "2026-12-16"
+    },
+    {
+      "item": {
+        "id": "964cf0718130",
+        "title": "AI has completely turned mathematics on its head",
+        "url": "https://www.newscientist.com/article/2593905-ai-has-completely-turned-mathematics-on-its-head/",
+        "sourceId": "new-scientist",
+        "sourceName": "New Scientist",
+        "rssCategories": [
+          "Mathematics",
+          "2026 news review",
+          "Artificial intelligence"
+        ],
+        "publishedAt": "2026-12-16T08:00:00.000Z",
+        "description": "Mathematical problems of increasing difficulty fell to AI during 2026, with the pace picking up until the field was overwhelmed – and even more upheaval may be on the way",
+        "imageUrl": "https://www.newscientist.com/wp-content/uploads/2026/10/SEI_317700114.jpg"
+      },
+      "score": 5,
+      "category": "science",
+      "reason": "AI math progress, but framed as upheaval, not clear good",
+      "keptOn": "2026-12-16"
+    },
+    {
+      "item": {
+        "id": "94ce261f00ae",
+        "title": "Bacteria-made cellulose turns magnetic to pull ‘forever chemical’ PFOS out of water",
+        "url": "https://interestingengineering.com/science/bacterial-cellulose-pfos-forever-chemicals-water",
         "sourceId": "interesting-engineering",
         "sourceName": "Interesting Engineering",
         "rssCategories": [
           "Science"
         ],
-        "publishedAt": "2026-12-15T13:21:35.000Z",
-        "description": "Scientists at the Korea Advanced Institute of Science and Technology, known as KAIST, have developed...",
-        "detail": "Scientists at the Korea Advanced Institute of Science and Technology, known as KAIST, have developed a method to modify the electrolyte used in anode-free lithium metal batteries. This helps prevent lithium from being lost too soon and slows the rate at which batteries lose capacity. Before initial charging, they modify a copper current collector to promote the formation of a protective film. Unlike conventional batteries, anode-free batteries do not include metallic lithium on their anode. During initial charging, lithium is plated onto a copper foil from the cathode. Eliminating the standard anode allows lighter and smaller batteries – and potentially more stored energy for a given size and weight. However, lithium can plate unevenly onto the copper, increasing the copper area available to react with the electrolyte. These reactions cause lithium to be lost, reducing a battery’s ability to hold a charge. To overcome this issue, KAIST scientists added lithium tetrafluoroborate (LiBF₄) to the electrolyte. Using computer modeling, they determined that the negative ions in this substance would adhere to copper more strongly than typical electrolyte constituents. As demonstrated experimentally, before initial charging, a thin layer of these ions was deposited onto the copper. This helped to prevent electrons from moving from the copper to the electrolyte. Analysis showed lithium was plated more uniformly and compactly onto the copper. Reduced degradation and fewer unwanted side reactions were observed during charge and discharge cycles. Hence, modifying the copper surface before charging is crucial in optimizing anode-free batteries. Improved battery cycle performance The modified electrolyte was tested in various battery types. For a coin-type battery with a 90% nickel cathode, the battery maintained 80% of its discharge capacity following 200 charge and discharge cycles. Scientists analyzed a multilayered pouch-type battery (1.29 amp-hours capacity). Using the...",
-        "imageUrl": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/IE-ABxKK-30.jpg"
+        "publishedAt": "2026-12-16T07:44:34.000Z",
+        "description": "Researchers in Quebec have turned bacterial cellulose into a magnetic material that captures PFOS, one...",
+        "detail": "Researchers in Quebec have turned bacterial cellulose into a magnetic material that captures PFOS, one of the most widespread “forever chemicals,” from water. The team at the Institut national de la recherche scientifique (INRS) reported the work in Biochemical Engineering Journal, under the title “Magnetic choline-modified bacterial cellulose for efficient PFOS adsorption.” INRS announced the findings on December 15. PFOS belongs to the PFAS family, which appears in many consumer and industrial products. These compounds are so chemically stable that they can persist in the environment for decades, contaminating water sources and raising concerns for human health and ecosystems. Growing cellulose with bacteria Professors Tarek Rouissi and Marc A. Gauthier led the study, and PhD student Esther-Nwani Eze is the first author. Eze investigated bacterial cellulose , a natural material produced by certain microorganisms that forms a microscopic mesh of fibers and is both renewable and biodegradable. The team found that combining two cellulose-producing bacterial species significantly raised cellulose output. The paper’s abstract names the strains as Komagataeibacter saccharivorans and Acetobacter tropicalis, and it puts the co-culture yield at about 11 grams per liter (0.09 pounds per gallon). Choline and magnetic particles The researchers then modified the cellulose with choline, a compound associated with essential nutrients. According to the abstract, the process involved mesylation followed by choline grafting, which produced a positively charged, or cationic, cellulose. They also added iron oxide nanoparticles about 62 nanometers wide. Those particles give the material magnetic properties, so it can be pulled from water after use, which INRS calls an important advantage for any future treatment process. The paper reports a maximum PFOS adsorption capacity of 95 milligrams per gram of material. The abstract also says the adsorbent stayed effective over five...",
+        "imageUrl": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/INRS-researchers.jpg"
       },
       "score": 5,
       "category": "science",
-      "reason": "Lab battery advance, technical, no stated scale",
-      "keptOn": "2026-12-15"
+      "reason": "Lab material removes forever chemicals; early, not at scale",
+      "keptOn": "2026-12-16"
     },
     {
       "item": {
-        "id": "aceec3bd7d3f",
-        "title": "FDA puts myelin-repairing therapy for relapsing MS on development fast track",
-        "url": "https://multiplesclerosisnewstoday.com/news-posts/2026/12/15/fda-grants-fast-track-status-myelin-repairing-therapy-relapsing-ms/",
-        "sourceId": "multiple-sclerosis-news-today",
-        "sourceName": "Multiple Sclerosis News Today",
+        "id": "53825e5ab5e8",
+        "title": "Neolithic potter grave found in China",
+        "url": "https://www.thehistoryblog.com/archives/77591",
+        "sourceId": "the-history-blog",
+        "sourceName": "The History Blog",
         "rssCategories": [
+          "Ancient"
+        ],
+        "publishedAt": "2026-12-16T07:43:05.000Z",
+        "description": "The Neolithic grave of an individual buried with a complete set of pottery-making tools has been discovered at the Dawenkou archaeological site in Tai’an City eastern China’s Shandong Province. It is approximately 5,700 years old, a time when China’s early farming communities were beginning develop occupation specialization. The grave was unearthed in an excavation of … Read the full post →\"Neolithic potter grave found in China\"",
+        "detail": "The Neolithic grave of an individual buried with a complete set of pottery-making tools has been discovered at the Dawenkou archaeological site in Tai’an City eastern China’s Shandong Province. It is approximately 5,700 years old, a time when China’s early farming communities were beginning develop occupation specialization. The grave was unearthed in an excavation of the south bank of the Wen River which revealed the remains of settlement structures including walls, gates and postholes from the Neolithic Dawenkou culture. The excavation of the north bank found the remains of 25 dwellings from the period placed in a staggered, deliberate fashion that suggest the community made group decisions on the layout of the settlement even though the homes were built as independent spaces occupied by individuals and families, not as collective dwellings. In total, 20 graves were found in the excavation. There were a wide variety of furnishings and dimensions, from ordinary burials about the size of a body with only one of two grave goods, to large enclosures with dozens of grave goods. Tomb M78 is in the middle of the range in terms of quantity of objects buried with the deceased. Most of it was pottery placed around the head, with one large round piece with a wide upturned and a conical lid topped by a flat knob placed on top of the pelvis. The presence of a pottery-making tools are what identify him as a potter and make the grave unique.",
+        "imageUrl": "https://www.thehistoryblog.com/wp-content/uploads/2026/12/Pottery-grave.jpg"
+      },
+      "score": 5,
+      "category": "learning",
+      "reason": "One ancient grave found; interesting but a single find",
+      "keptOn": "2026-12-16"
+    },
+    {
+      "item": {
+        "id": "10f7dc0a9f59",
+        "title": "Suez wind project finishes turbines despite high-wind season",
+        "url": "https://www.esi-africa.com/news/suez-wind-project-finishes-turbines-despite-high-wind-season/",
+        "sourceId": "esi-africa",
+        "sourceName": "ESI Africa",
+        "rssCategories": [
+          "Features/Analysis",
+          "Generation",
           "News",
-          "Drug information",
-          "Experimental treatment",
-          "Myelin"
+          "North Africa",
+          "Press Releases",
+          "Renewable energy",
+          "Wind",
+          "ACWA Power",
+          "Egypt",
+          "Envision Energy",
+          "wind energy",
+          "wind farm",
+          "wind turbine"
         ],
-        "publishedAt": "2026-12-15T13:15:15.000Z",
-        "description": "The U.S. Food and Drug Administration (FDA) has granted fast track designation to Find Therapeutics’ experimental therapy tasronetide for the treatment of relapsing forms of multiple sclerosis (MS). This status aims to accelerate the development and review of treatments for serious conditions with unmet medical needs, enabling more frequent communication between the FDA and the...",
-        "imageUrl": "https://multiplesclerosisnewstoday.com/wp-content/uploads/2026/12/fast-track.jpg"
-      },
-      "score": 5,
-      "category": "health",
-      "reason": "MS therapy fast track designation; not yet approved",
-      "keptOn": "2026-12-15"
-    },
-    {
-      "item": {
-        "id": "271dc4b29d81",
-        "title": "Scientists find peculiar parallels between birdsong and human speech and song",
-        "url": "https://www.psypost.org/scientists-find-peculiar-parallels-between-birdsong-and-human-speech-and-song/",
-        "sourceId": "psypost",
-        "sourceName": "PsyPost",
-        "rssCategories": [
-          "Cognitive Science",
-          "Evolutionary Psychology"
-        ],
-        "publishedAt": "2026-12-15T13:00:47.000Z",
-        "description": "A new analysis of 367 bird species and 52 human languages suggests bird songs share basic pitch and rhythm patterns with human speech and singing, even in species that never learn their tunes.",
-        "detail": "Bird songs across hundreds of species share core pitch and rhythm patterns with human speech and singing, according to research published in Science . These patterns appear even in birds that never learn their songs, suggesting physical mechanics of sound production, rather than vocal learning alone, may shape vocal communication. Rethinking why birdsong sounds familiar Bird songs are rapid sequences of continuous sound units, called syllables, that birds use to attract mates and defend territory. In some lineages, young birds acquire these songs by listening to and imitating adults, a skill known as vocal learning. Other bird groups produce songs instinctively without learning them from others. Since humans also learn to speak and sing, the authors of a 2004 paper argued that birdsong parallels human language mainly because both depend on this rare ability. Both humans and birds generate sound by pushing air past vibrating tissues in their vocal tracts, imposing basic physical limits on how voices move. Pointing to these constraints, the authors of a 2011 paper proposed that small pitch steps and longer final notes emerge from vocal mechanics rather than learning. Scientists have also mapped consistent differences between speaking and singing worldwide. Across diverse languages and cultures, an earlier cross-cultural analysis of human vocal recordings found that songs tended to feature higher pitch, slower pacing, and steadier pitch than speech, alongside similar tone brightness and pitch step sizes. Testing whether vocal learning drives these patterns requires comparing hundreds of bird species, including nonlearners, against human vocalizations. Logan S. James , a postdoctoral fellow at McGill University, and Jon T. Sakata, a professor in McGill’s Department of Biology who runs a songbird lab , led the analysis. “We have long studied the structure of animal communication, with a particular interest in the patterning of vocalizations,” study co-author Logan James...",
-        "imageUrl": "https://www.psypost.org/wp-content/uploads/2026/12/songbird.jpg"
-      },
-      "score": 5,
-      "category": "science",
-      "reason": "Interesting birdsong study with broad data; ordinary, no practical change",
-      "keptOn": "2026-12-15"
-    },
-    {
-      "item": {
-        "id": "912b9364fcb4",
-        "title": "Suitcase-sized Flamingo light-sheet microscope brings 3D imaging out of specialized labs",
-        "url": "https://interestingengineering.com/innovation/portable-flamingo-light-sheet-microscope-embryos",
-        "sourceId": "interesting-engineering",
-        "sourceName": "Interesting Engineering",
-        "rssCategories": [
-          "Innovation"
-        ],
-        "publishedAt": "2026-12-15T12:48:51.000Z",
-        "description": "Researchers at the University of Göttingen have built a high-resolution microscope compact enough to fit...",
-        "detail": "Researchers at the University of Göttingen have built a high-resolution microscope compact enough to fit in a car trunk. Called Flamingo, the light-sheet instrument can image living embryos, cell clusters and tissue samples in 3D outside specialized optics labs, according to a Nature study published December 7. Flamingo is a light-sheet microscope that lights a sample in only a thin layer of the sample, so imaging is gentler on living material. By comparison, confocal microscopy lights the whole sample for every image slice. Until now, high-performance light-sheet systems have typically sat on vibration-damped tables in specialized labs, and researchers have had to deliver their samples to them. Microscope built around samples Flamingo reverses that arrangement, since the modular system fits into two transport cases and can be assembled in about an hour, then adapted to suit different samples. The team has made the assembly instructions and software openly available to other laboratories. Prof. Jan Huisken, Humboldt Professor of Multiscale Biology at Göttingen, initiated the design at the Morgridge Institute for Research in Madison, Wisconsin. Huisken said the guiding idea is to “build the microscope around the sample” instead of forcing the sample into the device. That approach also saves resources, Huisken said. A researcher who needs only one video or dataset would find it inefficient to buy a whole system. The robust, low-maintenance and expandable microscopes can instead be used by many groups in succession. Embryos at marine stations The team has already taken Flamingos into the field, carrying them to marine research stations to film tunicate, annelid, crustacean and squid embryos over several days. The Morgridge Institute says those stations were in France and the United States. The squid work included multi-day time-lapse imaging in seawater to follow cell division and spreading. Another project imaged a sea squirt about 3 millimeters (0.12 inches) long to...",
-        "imageUrl": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/Flamingo-microscope.jpg"
-      },
-      "score": 5,
-      "category": "science",
-      "reason": "Useful microscope tool, but scale is modest and unstated",
-      "keptOn": "2026-12-15"
-    },
-    {
-      "item": {
-        "id": "1b6d428bba72",
-        "title": "Tesla wins EU-wide approval vote for Assisted Driving, formerly ‘FSD’",
-        "url": "https://electrek.co/2026/12/15/tesla-assisted-driving-fsd-eu-approval-vote/",
-        "sourceId": "electrek",
-        "sourceName": "Electrek",
-        "rssCategories": [
-          "News",
-          "eu",
-          "europe",
-          "Tesla",
-          "Tesla Autopilot",
-          "Tesla FSD"
-        ],
-        "publishedAt": "2026-12-15T12:42:18.000Z",
-        "description": "Tesla Assisted Driving, the system Tesla sells as “Full Self-Driving (Supervised)” in the US, can now come to all 27 EU countries after member states voted in favor of an EU-wide approval today. It took eight months from the Dutch regulator’s provisional approval in April. And Tesla had to rename the system, cut its speed margin from 50% to 10% over the limit, and tighten driver monitoring to get there. more…",
-        "imageUrl": "https://electrek.co/wp-content/uploads/sites/3/2021/08/Tesla-Full-Self-Driving-Beta-Hero.jpg?quality=82&strip=all&w=1600"
-      },
-      "score": 5,
-      "category": "progress",
-      "reason": "Large EU approval, but company-centered and safety-related; borderline",
-      "keptOn": "2026-12-15"
-    },
-    {
-      "item": {
-        "id": "a7dd8c48d97f",
-        "title": "Interview with Gaurav Gupta: “Karnataka is adding about 5 GW of renewable capacity every year”",
-        "url": "https://renewablewatch.in/perspective/interview-with-gaurav-gupta-karnataka-is-adding-about-5-gw-of-renewable-capacity-every-year-12912031",
-        "sourceId": "renewable-watch",
-        "sourceName": "Renewable Watch",
-        "rssCategories": [
-          "Interviews"
-        ],
-        "publishedAt": "2026-12-15T12:34:03.000Z",
-        "description": "Karnataka stands at the forefront of India’s renewable energy transition. Driven by progressive policies, the state has effectively harnessed its solar and wind energy resources to build considerable renewable energy capacity. Complementing the renewables build-out, the state is now focusing on the development of green hydrogen hubs and pumped storage projects. On the sidelines of the Bharat RE Summit & Expo 2026, the Renewable Watch team interacted with Gaurav Gupta, IAS, Additional Chief Secretary, Energy Department, Government of Karnataka, and discussed the current status of the state’s...",
-        "detail": "Karnataka stands at the forefront of India's renewable energy transition. Driven by progressive policies, the state has effectively harnessed its solar and wind energy resources to build considerable renewable energy capacity. Complementing the renewables build-out, the state is now focusing on the development of green hydrogen hubs and pumped storage projects. On the sidelines of the Bharat RE Summit & Expo 2026, the Renewable Watch team interacted with Gaurav Gupta, IAS, Additional Chief Secretary, Energy Department, Government of Karnataka, and discussed the current status of the state's renewable energy sector. Gupta also spoke about Karnataka's renewable energy targets, key focus areas, upcoming storage and green hydrogen projects, investment opportunities, land leasing measures, power evacuation and plans for a new renewable energy policy in 2027. Edited excerpts... What are the key initiatives that have been taken by Karnataka in the renewable energy space over the past year? What are the specific targets under the state's clean energy policy? Karnataka has been a leader in the renewable energy sector for a long time. Currently, more than 65 per cent of the state's installed power capacity comes from renewable sources. Karnataka has a wind and solar capacity of 9,000-10,000 MW, along with hydropower and other renewable capacity. Karnataka has also introduced a floating solar policy and is taking up several floating solar projects on irrigation dams, barrages and other water bodies. The state introduced a renewable energy policy in 2022 that guides investment processes and provides investment incentives. The targets under the policy are relatively modest. In financial year 2025-26, Karnataka prepared a Resource Adequacy Plan, which projects that the state will need to add approximately 26 GW of renewable energy capacity by 2030-31, along with additional thermal power, storage and other capacity. Karnataka has substantial wind and solar potential, and its...",
-        "imageUrl": "https://img-cdn.publive.online/fit-in/1280x960/renewable-watch/media/media_files/2026/12/15/gaurav-gupta_rw-2026-12-15-17-57-30.jpg"
+        "publishedAt": "2026-12-16T07:31:59.000Z",
+        "description": "Crews installed 69 Italgen turbines in around 250 days on Egypt’s Red Sea coast, in a historic oil and gas hub, as the 1.1GW project moves towards full operation.",
+        "imageUrl": "https://www.esi-africa.com/wp-content/uploads/2026/12/ipiccy_image-29.jpg"
       },
       "score": 5,
       "category": "energy",
-      "reason": "State interview; real capacity but ordinary, no clear result",
-      "keptOn": "2026-12-15"
+      "reason": "Large wind project finishing turbines; ordinary construction milestone.",
+      "keptOn": "2026-12-16"
     },
     {
       "item": {
-        "id": "995e4a54e923",
-        "title": "Once thought unique to each individual, some cancer-fighting T cell sequences may be shared among people globally",
-        "url": "https://medicalxpress.com/news/2026-12-thought-unique-individual-cancer-cell.html",
-        "sourceId": "medicalxpress",
-        "sourceName": "Medical Xpress",
+        "id": "0b714dc22e8e",
+        "title": "‘A repository for knowledge’: rare Jurassic fossils from Dorset saved for UK",
+        "url": "https://www.theguardian.com/science/2026/dec/16/rare-jurassic-fossils--dorset-saved-for-uk",
+        "sourceId": "guardian-science",
+        "sourceName": "The Guardian",
+        "rssCategories": [
+          "Palaeontology",
+          "Fossils",
+          "Science",
+          "Museums",
+          "Dinosaurs",
+          "Dorset",
+          "England",
+          "UK news"
+        ],
+        "publishedAt": "2026-12-16T06:00:31.000Z",
+        "description": "Exclusive: five museums secure collection of 81 specimens, some of which may have been discovered by pioneering fossil hunter Mary Anning In a cramped museum storeroom in Lyme Regis, Paul Davis, a palaeontologist and geology curator, is sorting through boxes in search of an object that gives a glimpse into life millions of years ago. “Here it is!” he says. “Bingo! It may not look like much to the untrained eye, but it tells an incredible story.” In the plastic box, resting on bubble wrap, are the fossilised remains of an ichthyosaur, a marine reptile that once hunted in the seas here. In its...",
+        "imageUrl": "https://i.guim.co.uk/img/media/606e1af8c8e70b258425f79d539866a3ba763036/428_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=0e60ac48cb0297d6ea2b4bc11a7c3deb"
+      },
+      "score": 5,
+      "category": "learning",
+      "reason": "Fossil collection secured for museums, modest scale",
+      "keptOn": "2026-12-16"
+    },
+    {
+      "item": {
+        "id": "2340d0592693",
+        "title": "Fish, chicken, or beef? One is linked to a 17% lower risk of depression",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261215010427.htm",
+        "sourceId": "sciencedaily-health",
+        "sourceName": "ScienceDaily",
         "rssCategories": [],
-        "publishedAt": "2026-12-15T12:20:06.000Z",
-        "description": "Finding components of the immune system that fight cancer usually requires painstaking lab work—harvesting T cells from rare, frozen tumor biopsies or engineering synthetic receptors in the lab that risk attacking healthy tissue by mistake. It can be a pursuit fraught with uncertainty.",
-        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/t-cell.jpg"
+        "publishedAt": "2026-12-16T04:25:00.000Z",
+        "description": "Could the type of meat you eat influence your risk of depression and anxiety? A review of 22 studies found that fish consumption had the most consistent links to better mental health, while poultry generally showed favorable or neutral associations. Red and processed meats presented a more complicated picture."
+      },
+      "score": 5,
+      "category": "wellbeing",
+      "reason": "Food-link study from a review; ordinary finding, not strong enough",
+      "keptOn": "2026-12-16"
+    },
+    {
+      "item": {
+        "id": "88b6db6c70ea",
+        "title": "State’s biggest wind farm hits full operation, another five projects “under construction or in development”",
+        "url": "https://reneweconomy.com.au/states-biggest-wind-farm-hits-full-operation-another-five-projects-under-construction-or-in-development/",
+        "sourceId": "reneweconomy",
+        "sourceName": "RenewEconomy",
+        "rssCategories": [
+          "Renewables",
+          "Wind",
+          "Potentia Energy",
+          "synergy",
+          "Vestas"
+        ],
+        "publishedAt": "2026-12-16T03:46:09.000Z",
+        "description": "States biggest wind farm – and one of the best-performing in the country – is now fully operational, after the addition of another 30 Vestas turbines.",
+        "imageUrl": "https://reneweconomy.com.au/wp-content/uploads/2026/12/DJI_0864-copy.jpeg"
+      },
+      "score": 5,
+      "category": "energy",
+      "reason": "One wind farm fully running; routine project switch-on",
+      "keptOn": "2026-12-16"
+    },
+    {
+      "item": {
+        "id": "c531c93112ca",
+        "title": "Vanderbilt surgeons implant first FDA-approved treatment for macular telangiectasia type 2",
+        "url": "https://www.news-medical.net/news/20261215/Vanderbilt-surgeons-implant-first-FDA-approved-treatment-for-macular-telangiectasia-type-2.aspx",
+        "sourceId": "news-medical",
+        "sourceName": "News-Medical",
+        "rssCategories": [],
+        "publishedAt": "2026-12-16T03:14:00.000Z",
+        "description": "​In October, Vanderbilt Health surgeons performed their first surgical implantation of the Encelto device, a rice grain-sized implant that prevents worsening of a retinal condition called macular telangiectasia type 2, or MacTel type 2.",
+        "imageUrl": "https://www.news-medical.net/image-handler/picture/2014/7/Iris-620x480.jpg"
       },
       "score": 5,
       "category": "health",
-      "reason": "Promising cancer immunity lab finding; thin, early, jargon-heavy",
-      "keptOn": "2026-12-15"
+      "reason": "Real approval, but one hospital's first implant; narrow scale",
+      "keptOn": "2026-12-16"
     },
     {
       "item": {
-        "id": "1631497a4d52",
-        "title": "December's Christmas Eve 'Cold Moon' will be the biggest and brightest supermoon since 2018",
-        "url": "https://www.livescience.com/space/the-moon/decembers-full-cold-moon-arrives-just-in-time-for-christmas-how-to-see-the-biggest-and-brightest-supermoon-since-2018",
-        "sourceId": "live-science",
-        "sourceName": "Live Science",
+        "id": "fe190ef0d9eb",
+        "title": "Researchers develop rapid test to identify counterfeit antimalarial medicines",
+        "url": "https://www.news-medical.net/news/20261215/Researchers-develop-rapid-test-to-identify-counterfeit-antimalarial-medicines.aspx",
+        "sourceId": "news-medical",
+        "sourceName": "News-Medical",
+        "rssCategories": [],
+        "publishedAt": "2026-12-16T02:45:38.000Z",
+        "description": "Malaria, a severe disease caused by Plasmodium parasites, can be life-threatening if left untreated and causes 610,000 fatalities annually, which is why early detection and timely treatments with antimalarial medications are essential.",
+        "imageUrl": "https://www.news-medical.net/image-handler/picture/2014/7/Malaria_3-620x480.jpg"
+      },
+      "score": 5,
+      "category": "health",
+      "reason": "Useful rapid test against fake malaria drugs; not yet deployed",
+      "keptOn": "2026-12-16"
+    },
+    {
+      "item": {
+        "id": "aa8b20aea088",
+        "title": "BYD’s 1,500 kW flash chargers to bring five-minute EV charging to UK drivers",
+        "url": "https://interestingengineering.com/energy/byd-flash-ev-chargers-uk-five-minute-charging",
+        "sourceId": "interesting-engineering",
+        "sourceName": "Interesting Engineering",
         "rssCategories": [
-          "The Moon",
-          "Space",
-          "Astronomy"
+          "Energy",
+          "Transportation"
         ],
-        "publishedAt": "2026-12-15T12:00:00.000Z",
-        "description": "The final full moon of 2026 will be the biggest and brightest since January 2018, rising just before Christmas and appearing high in the winter night sky.",
-        "detail": "Skywatchers are in for a spectacular sight just before Christmas, when the closest full moon since January 2018 rises in the east at dusk. December's full moon, known as the Cold Moon, will be a \"supermoon,\" meaning it appears bigger and brighter than usual. In fact, this month's full moon will be the biggest and brightest of the year and will appear higher in the night sky than any other full moon for observers across much of the Northern Hemisphere. Officially full at 8:28 p.m. ET on Wednesday, Dec. 23, the Cold Moon will rise in the east around sunset and appear bright and full on Tuesday, Wednesday and Christmas Eve, giving skywatchers two opportunities to enjoy the spectacle. The Cold Moon will appear at moonrise on the eastern horizon during twilight on Dec. 23. It will rise slightly later on Christmas Eve, around an hour after sunset in many locations. Watching the moon rise near the horizon can make it appear unusually large — an effect known as the moon illusion . It will also appear orange as its light passes through more of Earth's atmosphere. A supermoon occurs when a full moon coincides with the moon's closest approach to Earth, called perigee. Because the moon's orbit around Earth is elliptical rather than circular, its distance changes throughout the month. When a full moon occurs near perigee, it appears slightly larger and brighter than usual, though the difference can be hard to notice without a direct comparison, according to NASA . The Cold Moon will be the second of four consecutive supermoons, following November's Beaver Moon. There are smaller supermoons on Jan. 22 and Feb. 20, 2027. According to calculations from the late astronomer Fred Espenak , December's full moon will be about 221,667 miles (356,740 kilometers) from Earth when it becomes full. That's closer than any full moon since Jan. 2, 2018, when the moon was approximately 221,583 miles (356,604 km) away. December's full moon will be about 2,503 miles (4,028 km) closer than...",
-        "imageUrl": "https://cdn.mos.cms.futurecdn.net/6agY84mxqf4ze2E7b3feQ6-1920-80.jpg"
+        "publishedAt": "2026-12-16T02:20:08.000Z",
+        "description": "Chinese EV giant BYD is bringing its FLASH Charging technology to the UK, promising to...",
+        "detail": "Chinese EV giant BYD is bringing its FLASH Charging technology to the UK, promising to charge compatible electric vehicles from 10 to 70 percent in just five minutes. The first installation will be at Manchester Charging Oasis. The rollout follows a partnership agreement with Be.EV, a UK public EV charging network operator. Dubbed “ready in 5, full in 9, cold add 3,” the technology delivers up to 1,500 kW through a single connector, over three times the output of the fastest EV chargers widely available in the UK today. It will be compatible with t Initially, the chargers will be compatible with three upcoming models from BYD Group’s premium brand DENZA, including the Z9GT, Z and D9 — which are expected to arrive in the UK in early 2027- as well as the BYD ATTO 8, due in spring 2027. Electric and plug-in hybrid vehicles from other automakers can also use the chargers, although charging speeds will depend on each vehicle’s maximum supported power. However, they cannot take full advantage of the technology, which requires BYD’s dedicated software and second-generation Blade Battery. Battery storage boosts charging The FLASH Charging stations use an ultra-fast-discharge energy storage system that helps to break through the local grid restrictions. The batteries recharge at lower power levels and store electricity until vehicles need a high-power boost. This allows the chargers to deliver up to 1,500 kW without requiring an equally powerful grid connection. The battery storage system can draw electricity from the grid at approximately 100 kW to 560 kW and supply the higher output needed for rapid charging. Each charging unit has two connectors and can deliver up to 1,500 kW to one vehicle or 1,000 kW per connector when charging two vehicles simultaneously. The green BYD FLASH Chargers also feature a T-shaped design with two vertically suspended cables . This arrangement keeps the connectors away from wet ground and reduces the risk of cables getting dirty or damaged...",
+        "imageUrl": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/BYD-1500-kW-flash-chargers.jpg"
+      },
+      "score": 5,
+      "category": "energy",
+      "reason": "Future UK rollout pitched by a company, not yet happened",
+      "keptOn": "2026-12-16"
+    },
+    {
+      "item": {
+        "id": "41b2c3f2a858",
+        "title": "Turkey’s autonomous underwater drone images sunken World War II-era C-47 aircraft",
+        "url": "https://interestingengineering.com/military/turkey-autonomous-underwater-drone-sunken-c47",
+        "sourceId": "interesting-engineering",
+        "sourceName": "Interesting Engineering",
+        "rssCategories": [
+          "Military"
+        ],
+        "publishedAt": "2026-12-16T01:34:47.000Z",
+        "description": "Turkey’s STM NETA 300 autonomous underwater vehicle (AUV) has captured images of a wrecked C-47...",
+        "detail": "Turkey’s STM NETA 300 autonomous underwater vehicle (AUV) has captured images of a wrecked C-47 military transport aircraft. The underwater drone, developed domestically by Turkey’s STM Defence, captured the images during a reconnaissance mission off the coast of Kaş, Antalya. With this, the vehicle has once again successfully demonstrated its ability to detect and image underwater objects in real sea conditions. STM had previously tested its underwater reconnaissance, object detection and imaging capabilities in the same area by capturing images of a submerged tank. NETA 300 captures submerged C-47 STM revealed on X that NETA 300’s recent adventure was a part of its ongoing exploration of the Mediterranean. The AUV photographed the C-47 aircraft resting off the coast of Kaş in Antalya, Turkey. The aircraft was deliberately submerged to create an artificial reef back in 2009. It initially served during the WWII era and was later transferred to the Turkish Air Force for Paratrooper drop missions. Since then, it has become a famous diving site, drawing roughly 100,000 divers per year. Previously, the underwater drone had captured images of a tank which served in the Turkish Armed Forces. The tank was deliberately submerged in 2017 after the end of its service lifecycle. STM NETA 300 ile Akdeniz’de keşif devam ediyor! İnsansız Otonom Sualtı Aracımız STM NETA 300’ün bu kez rotasında batık bir uçak vardı! Antalya – Kaş — Exploration in the Mediterranean continues with STM NETA 300! This time, our Autonomous Unmanned… pic.twitter.com/lQRtciEsTn , STM (@STMDefence) December 14, 2026 Speaking at the time, STM’s General Manager Özgür Güleryüz emphasized the growing importance of unmanned technology in future naval operations, stating : “The maritime security landscape is undergoing a significant transformation driven by advances in autonomous technologies. At STM, we combine our extensive naval engineering expertise with artificial intelligence and autonomy to develop...",
+        "imageUrl": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/Turkey-NETA-300-autonomous-unerwater-drone.jpg"
+      },
+      "score": 5,
+      "category": "learning",
+      "reason": "Single wreck image, modest discovery with little scale",
+      "keptOn": "2026-12-16"
+    },
+    {
+      "item": {
+        "id": "f5d054f587f5",
+        "title": "Tiny fossil hidden in Kansas sandstone may be the oldest known palm flower",
+        "url": "https://www.earth.com/plants/tiny-fossil-hidden-in-kansas-sandstone-may-be-the-oldest-known-palm-flower/",
+        "sourceId": "earth-com",
+        "sourceName": "Earth.com",
+        "rssCategories": [
+          "Plants"
+        ],
+        "publishedAt": "2026-12-16T01:04:06.000Z",
+        "description": "The oldest palm flower may be a fossil about 100 million years old, found by CT scan inside a Kansas rock collected over 130 years ago.",
+        "detail": "The parts of a lily or a tulip come in threes. A flower built the same way has been found inside a piece of Kansas sandstone that is about 100 million years old. The Kansas fossil is the oldest flower known to show that full pattern. The scientists who described it think it most likely came from a palm, which would make it the oldest palm flower found so far. At about 0.06 inches (1.5 millimeters) tall, the flower is no bigger than a grain of rice. It is sealed inside a rock that was collected more than 130 years ago, and it couldn’t be seen from the outside. Lilies and tulips belong to a large group of flowering plants called monocots. The group also includes palms , grasses, and orchids . “Lots of monocots have gone on to evolve more complicated variants on this, but this exhibits the features of the basic monocot flower,” said Bruce Tiffney, a professor emeritus of paleobotany at UC Santa Barbara and lead author of the study. “And we’ve got it a hundred million years ago.” Scanning for a fossil fruit The rock comes from the Dakota Sandstone of north-central Kansas , a formation best known for its fossil leaves. About 100 million years ago, the area was on the coast of a sea that stretched across today’s Great Plains. A paleobotanist named Leo Lesquereux described a fossil fruit on the rock’s surface in 1892. Today the rock is kept at the Smithsonian’s National Museum of Natural History . Steven Manchester, a paleobotanist at the Florida Museum of Natural History , borrowed it to scan that fruit. A micro-CT scanner uses X-rays to build a three-dimensional image of an object’s inside, much like a medical CT machine. Inside the sandstone, the scan showed more fossils that weren’t visible from the surface. One was a flower, about an eighth of an inch (3.2 millimeters) beneath the fruit. The flower itself decomposed long ago, according to UC Santa Barbara. Clay-rich sand had hardened around it first, which left a hollow in the rock in the shape of the flower. CT...",
+        "imageUrl": "https://cff2.earth.com/media-2026/2026/12/15200242/oldest-palm-flower.jpg"
       },
       "score": 5,
       "category": "science",
-      "reason": "Visible supermoon event, pleasant but ordinary, no discovery",
-      "keptOn": "2026-12-15"
+      "reason": "Fossil palm flower find; interesting but narrow and niche",
+      "keptOn": "2026-12-16"
     },
     {
       "item": {
-        "id": "8aff33ea081d",
-        "title": "Farmers can earn more by rethinking how they use the land they already have",
-        "url": "https://phys.org/news/2026-12-farmers-rethinking.html",
-        "sourceId": "physorg",
+        "id": "01d406dbccd1",
+        "title": "Local anesthetics, not painkillers, can make IUD placement less painful",
+        "url": "https://medicalxpress.com/news/2026-12-local-anesthetics-painkillers-iud-placement.html",
+        "sourceId": "medicalxpress",
+        "sourceName": "Medical Xpress",
+        "rssCategories": [
+          "Reproductive health"
+        ],
+        "publishedAt": "2026-12-16T01:00:02.000Z",
+        "description": "Pain during the placement of intrauterine devices can be effectively eased by local anesthetics, but not by painkillers, according to two new Cochrane reviews.",
+        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2022/iud.jpg"
+      },
+      "score": 5,
+      "category": "health",
+      "reason": "Useful pain relief finding, but narrow and ordinary",
+      "keptOn": "2026-12-16"
+    },
+    {
+      "item": {
+        "id": "77dacbaa0e5e",
+        "title": "World’s oldest saltwater crocodile fossil found in Taiwan",
+        "url": "https://www.newscientist.com/article/2604577-worlds-oldest-saltwater-crocodile-fossil-found-in-taiwan/",
+        "sourceId": "new-scientist",
+        "sourceName": "New Scientist",
+        "rssCategories": [
+          "Life",
+          "Palaeontology",
+          "Animals",
+          "fossils",
+          "reptiles"
+        ],
+        "publishedAt": "2026-12-16T00:01:00.000Z",
+        "description": "A fragment of jawbone matching modern saltwater crocodiles pushes back the known history of the species to more than 400,000 years ago and extends its range to the north",
+        "detail": "The world’s oldest saltwater crocodile fossil has been found in Taiwan, pushing back the species’ origins by hundreds of thousands of years. The location of the find has surprised palaeontologists because the closest living population of saltwater crocodiles is around 500 kilometres to the south in the Philippines. Read more Exquisite 66-million-year-old bird feather preserved in dinosaur dropping Saltwater crocodiles ( Crocodylus porosus ) are the world’s largest reptiles, with adult males reaching up to 6 metres long. One of the planet’s most feared predators, their modern range extends from northern Australia and New Guinea to India and Sri Lanka. Advertisement · Scroll to continue A fragment of a lower-right jawbone was found by a private collector two decades ago in Tainan City in south-western Taiwan. It was only recently donated to the Zuojhen Fossil Park, where it came to the attention of Cheng-Hsiu Tsai at the National Taiwan University and his colleagues. Previously, the oldest known saltwater crocodile fossil was from Queensland, Australia, and was dated to around 47,000 years ago. The new fossil, dated from the sediment deposits where it was collected, is thought to be between 400,000 and 800,000 years old. Free newsletter Sign up to The Earth Edition Sign up to newsletter The fossil came from an animal that would have been about 3 metres in length, meaning it was either an adult female or a sub-adult male. Although the jaw section is incomplete, the dental pattern is a match for a saltwater crocodile, says Tsai. “We confirm that this fossil is basically identical to a saltwater crocodile.” The discovery confirms that Taiwan was once a “crocodile island”, he says. All three families in the crocodilian order – Alligatoridae, Gavialidae and Crocodylidae – are present as fossils in Taiwan, but all went extinct on the island at some point. The shocking fossils that show T. rex wasn’t the king of the dinosaurs We’ve always thought that Tyrannosaurus rex was...",
+        "imageUrl": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_324213717.jpg"
+      },
+      "score": 5,
+      "category": "science",
+      "reason": "Oldest crocodile fossil; a modest scientific find",
+      "keptOn": "2026-12-16"
+    },
+    {
+      "item": {
+        "id": "60b41fb5eca8",
+        "title": "New feed database to guide climate-smart strategies in Asia, Africa",
+        "url": "https://phys.org/news/2026-12-database-climate-smart-strategies-asia.html",
+        "sourceId": "physorg-environment",
         "sourceName": "Phys.org",
         "rssCategories": [
           "Agriculture & Food"
         ],
-        "publishedAt": "2026-12-15T11:40:04.000Z",
-        "description": "Can farmers substantially increase their profits without new technologies, inputs or financial support? A randomized controlled trial (RCT) conducted by the Japan International Research Center for Agricultural Sciences (JIRCAS) and the Agricultural Research Institute of Mozambique (IIAM) suggests they can—with personalized crop plans that make better use of the resources they already have.",
-        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/simple-whole-farm-advi.jpg"
-      },
-      "score": 5,
-      "category": "poverty",
-      "reason": "Working farm trial, but scale and gains not stated",
-      "keptOn": "2026-12-15"
-    },
-    {
-      "item": {
-        "id": "da69566c1fe6",
-        "title": "Nurses and midwives warned off snooping patient records",
-        "url": "https://www.bbc.co.uk/news/articles/cmewve2p7xydo",
-        "sourceId": "bbc-health",
-        "sourceName": "BBC News",
-        "rssCategories": [],
-        "publishedAt": "2026-12-15T11:00:43.000Z",
-        "description": "Accessing patient records inappropriately will be a formal breach of ethical code of conduct, warns UK regulator in major update.",
-        "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2651/live/ef7a3390-f863-11f1-a177-cdd300155b36.jpg"
-      },
-      "score": 5,
-      "category": "progress",
-      "reason": "Regulator warning about conduct; ordinary policy update, mostly a warning",
-      "keptOn": "2026-12-15"
-    },
-    {
-      "item": {
-        "id": "19191a1c7090",
-        "title": "Scientists Built a Robot Out of Cookies and It Could One Day Feed Disaster Survivors",
-        "url": "https://www.zmescience.com/science/robotics/edible-robot-cookies-disaster-rescue/",
-        "sourceId": "zme-science",
-        "sourceName": "ZME Science",
-        "rssCategories": [
-          "Future",
-          "Robotics",
-          "Technology",
-          "edible robotics",
-          "edible robots",
-          "engineering",
-          "food technology",
-          "rescue robots",
-          "robotics",
-          "sustainable technology",
-          "tensegrity"
-        ],
-        "publishedAt": "2026-12-15T10:21:00.000Z",
-        "description": "The 1,075-calorie robot runs on baking soda and could one day feed disaster survivors.",
-        "imageUrl": "https://cdn.zmescience.com/wp-content/uploads/2026/12/DT-2026-12-10T080822.236.webp"
+        "publishedAt": "2026-12-15T23:20:04.000Z",
+        "description": "Improving dairy animal nutrition in the Global South would increase food security and reduce planet-warming methane emissions, but almost all of the leading models that farmers and feed companies use to formulate livestock diets are based on data from the U.S. and Europe. Ashish Kumar, a recent postdoctoral fellow with the Cornell Atkinson Center for Sustainability and now a research associate in animal science, is leading a team that's collecting data about feed and farming practices for dairy cattle and water buffalo in India, Nepal and eight other countries in Asia and Africa—the first...",
+        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/new-feed-database-to-g.jpg"
       },
       "score": 5,
       "category": "science",
-      "reason": "Cookie robot is a concept, not yet working at scale",
-      "keptOn": "2026-12-15"
+      "reason": "Database still being built; no result yet.",
+      "keptOn": "2026-12-16"
     },
     {
       "item": {
-        "id": "a9f41a46d7f5",
-        "title": "BMW’s new battery packs hit 765 Wh/L and support electric car range of over 621 miles",
-        "url": "https://interestingengineering.com/energy/bmws-battery-reach-765-wh-l-density",
-        "sourceId": "interesting-engineering",
-        "sourceName": "Interesting Engineering",
+        "id": "0005622da65e",
+        "title": "First new wind turbine starts spinning at Antarctic base – world’s southernmost wind farm",
+        "url": "https://reneweconomy.com.au/first-new-wind-turbine-starts-spinning-at-antarctic-base-worlds-southernmost-wind-farm/",
+        "sourceId": "reneweconomy",
+        "sourceName": "RenewEconomy",
         "rssCategories": [
-          "Energy"
+          "Renewables",
+          "Wind",
+          "Antarctic"
         ],
-        "publishedAt": "2026-12-15T10:08:23.000Z",
-        "description": "Covering more than 621 miles (1,000 kilometers) without stopping for a recharge is a feat...",
-        "detail": "Covering more than 621 miles (1,000 kilometers) without stopping for a recharge is a feat BMW has already achieved during long-distance drives across Europe and China. The automaker has now revealed the battery technology that helped make those journeys possible. On Monday, December 14, BMW shared new details about the development of its sixth-generation (Gen6) high-voltage battery, which features cylindrical lithium-ion cells capable of achieving a volumetric energy density of up to 765 watt-hours per liter (Wh/L). Developed at the company’s research and manufacturing facilities in Bavaria, the battery combines an 800-volt architecture with a redesigned internal structure to increase driving range, improve charging performance, and make more efficient use of available space. A shift to cylindrical battery cells For the first time, BMW has replaced the prismatic cells used in its previous battery generation with cylindrical ones. The company has also refined the nickel-manganese-cobalt (NMC) chemistry to improve energy storage and charging capabilities. The new cells measure 46 millimeters in diameter and come in two heights of 95 and 120 millimeters. Depending on their dimensions, the cells can store up to 765 Wh of energy per liter of volume. BMW has been developing battery cells at its Battery Cell Competence Center in Munich since 2019. Researchers initially work with small laboratory cells before developing larger cylindrical prototypes. Each design undergoes evaluations to determine how well it stores energy, delivers power, and withstands aging under different operating conditions. According to a BMW press release , the transition from the fifth to the sixth generation of its eDrive technology has prompted patent applications covering more than 500 innovations. Structural foam holds battery components together Another significant change concerns how BMW assembles the high-voltage battery. Engineers have integrated the cylindrical cells directly into the...",
-        "imageUrl": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/Battery-Cell-Competence-Center-BCCC.jpg"
+        "publishedAt": "2026-12-15T23:19:48.000Z",
+        "description": "The first of three wind turbines being installed at the Scott Base in Antarctica is now spinning, marking a new milestone for the world's southernmost wind farm.",
+        "imageUrl": "https://reneweconomy.com.au/wp-content/uploads/2026/12/Scott-Base-Antarctica-NZ-wind-farm.jpg"
       },
       "score": 5,
       "category": "energy",
-      "reason": "Battery announcement; not yet deployed to drivers",
-      "keptOn": "2026-12-15"
+      "reason": "One turbine spinning at Antarctic base; small scale",
+      "keptOn": "2026-12-16"
     },
     {
       "item": {
-        "id": "2fdfa5fb2055",
-        "title": "Electricity Jobs Drive Global Energy Employment Growth; India Records 7.7% Rise in 2025: IEA",
-        "url": "https://www.saurenergy.com/solar-energy-news/electricity-jobs-drive-global-energy-employment-growth-india-records-77-rise-in-2025-iea-12911309",
-        "sourceId": "saur-energy-international",
-        "sourceName": "Saur Energy International",
-        "rssCategories": [
-          "News"
-        ],
-        "publishedAt": "2026-12-15T10:01:24.000Z",
-        "description": "Geopolitical uncertainty has slowed global energy employment growth, although hiring has remained resilient, supported by expanding electricity-related jobs. According to the International Energy Agency's (IEA) World Energy Employment 2026 report, global energy employment growth declined from 2.5% to 1.6% in 2025. However, the sector outperformed the wider economy, which recorded 1% growth, adding 1.3 million jobs to reach 78.2 million. Uncertainty has deepened in 2026 following disruptions around the Strait of Hormuz, prompting countries to strengthen energy security and diversify their...",
-        "detail": "Geopolitical uncertainty has slowed global energy employment growth, although hiring has remained resilient, supported by expanding electricity-related jobs. According to the International Energy Agency's (IEA) World Energy Employment 2026 report, global energy employment growth declined from 2.5% to 1.6% in 2025. However, the sector outperformed the wider economy, which recorded 1% growth, adding 1.3 million jobs to reach 78.2 million. Uncertainty has deepened in 2026 following disruptions around the Strait of Hormuz, prompting countries to strengthen energy security and diversify their energy supplies. Companies have responded by making greater use of existing resources and workforce capabilities while remaining cautious about expanding headcounts. Early indicators suggest that energy employment growth could soften slightly in 2026. The IEA report identifies five key trends shaping global energy employment, spanning electricity-related jobs, the energy crisis, artificial intelligence (AI), regional employment growth and workforce development. 1. Electricity-Related Jobs Drive Employment Growth Employment across power generation, electricity networks and the electrification of end uses grew by 5.7% in 2025, more than three times the overall energy-sector average. Global power generation employment increased by 4.4% to 24.3 million, while employment in electric end uses surged by 13%, largely driven by electric vehicle (EV) production. Gas-fired power generation recorded nearly double-digit growth, partly due to the expansion of data centres in the United States. Nuclear power, electricity grids and energy storage also registered steady workforce growth. These gains offset relatively flat employment in oil and gas supply, coal supply and energy efficiency. 2. Energy Crisis to Reshape Employment Across Fuel and Electricity Sectors The 2026 energy crisis is expected to support fuel supply employment in the near term as countries diversify supply routes and energy...",
-        "imageUrl": "https://img-cdn.publive.online/fit-in/1280x960/saur-energy/media/media_files/2026/12/15/electricity-demand-2026-12-15-15-30-52.jpg"
-      },
-      "score": 5,
-      "category": "progress",
-      "reason": "Employment report; growth slowed and it is mostly statistics",
-      "keptOn": "2026-12-15"
-    },
-    {
-      "item": {
-        "id": "6501acf44288",
-        "title": "A cosmology contest shows how multi-agent AI can help scientists find new ways to model the universe",
-        "url": "https://phys.org/news/2026-12-cosmology-contest-multi-agent-ai.html",
-        "sourceId": "physorg",
+        "id": "23d6c29334a1",
+        "title": "Underground scans suggest Pompeii's first excavated villa is larger than previously thought",
+        "url": "https://phys.org/news/2026-12-underground-scans-pompeii-excavated-villa.html",
+        "sourceId": "physorg-archaeology",
         "sourceName": "Phys.org",
         "rssCategories": [
-          "Galaxies & Cosmology"
+          "Archaeology & Ancient History"
         ],
-        "publishedAt": "2026-12-15T10:00:03.000Z",
-        "description": "A team of researchers worked with a multi-agent AI system to top the leaderboard at a cosmology competition, beating a field of human experts and demonstrating both the promise and the caveats of working with AI to solve scientific problems.",
-        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/ai-and-human.jpg"
-      },
-      "score": 5,
-      "category": "science",
-      "reason": "AI beats experts at contest; interesting but ordinary",
-      "keptOn": "2026-12-15"
-    },
-    {
-      "item": {
-        "id": "9ece5910afcf",
-        "title": "Mapping a buried Roman city in southern Italy",
-        "url": "https://www.archaeology.wiki/blog/2026/12/15/mapping-a-buried-roman-city-in-southern-italy/",
-        "sourceId": "archaeology-wiki",
-        "sourceName": "Archaeology Wiki",
-        "rssCategories": [
-          "News",
-          "University of Salento",
-          "amphitheatre",
-          "geophysical surveys",
-          "Via Appia",
-          "LIDAR",
-          "Flumeri",
-          "Fioccaglia",
-          "Irpinia",
-          "Forum Aemilii",
-          "Roman Archaeology",
-          "urban planning"
-        ],
-        "publishedAt": "2026-12-15T09:39:44.000Z",
-        "description": "Non-invasive surveys are revealing the layout of a buried Roman city along the Via Appia, including traces of a possible amphitheatre.",
-        "imageUrl": "https://www.archaeology.wiki/wp-content/uploads/2026/12/Flumeri.jpg"
+        "publishedAt": "2026-12-15T22:20:01.000Z",
+        "description": "Nearly 250 years after it was reburied, the first site excavated at Pompeii is revealing new secrets. An international team of archaeologists has found evidence that \"Villa Cicero\" is larger and more complex than previously thought, with additional structures and potentially undiscovered artwork.",
+        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/mosaic-showing-a-theat.jpg"
       },
       "score": 5,
       "category": "learning",
-      "reason": "Buried Roman city mapped; ordinary, possible amphitheatre only",
-      "keptOn": "2026-12-15"
-    },
-    {
-      "item": {
-        "id": "0e449b55f763",
-        "title": "Anode-free lithium battery delivers 160% more capacity after 100 cycles with new design",
-        "url": "https://interestingengineering.com/energy/lithium-battery-keeps-80-capacity",
-        "sourceId": "interesting-engineering",
-        "sourceName": "Interesting Engineering",
-        "rssCategories": [
-          "Energy"
-        ],
-        "publishedAt": "2026-12-15T08:17:52.000Z",
-        "description": "Researchers have found that the lifespan of a lithium-metal battery could depend on what happens...",
-        "detail": "Researchers have found that the lifespan of a lithium-metal battery could depend on what happens inside it even before it is charged for the first time. A team at the Korea Advanced Institute of Science and Technology (KAIST) in South Korea discovered that controlling which electrolyte components attach to the copper surface of an anode-free lithium-metal battery before charging could significantly reduce lithium loss. Led by professors Choi Nam-soon and Hong Seung-bum, the researchers developed a test battery that retained 80 percent of its initial discharge capacity after 200 charge-discharge cycles. The university announced the findings on December 14. Why anode-free batteries lose capacity Unlike conventional lithium-ion batteries, anode-free lithium-metal batteries do not require a separate anode material during assembly. Instead, lithium from the cathode deposits onto a thin copper sheet during the first charge. The copper sheet serves as a current collector. Eliminating conventional anode materials frees up space and reduces weight, allowing batteries to store more energy without increasing their overall mass. However, lithium does not always accumulate evenly on the copper surface. Uneven deposits trigger unwanted chemical reactions with the electrolyte, gradually depleting the lithium available for energy storage. One way to minimize these losses is the form a protective layer known as the solid electrolyte interphase (SEI). This layer allows lithium ions to pass through while limiting direct contact between the metal and the electrolyte. The KAIST researchers investigated whether the condition of the copper surface before charging could influence how this protective layer develops. Preparing copper before the first charge Using a computational method called density functional theory (DFT), the researchers predicted that negatively charged ions from lithium tetrafluoroborate (LiBF₄) would bind more strongly to copper than the existing solvent molecules....",
-        "imageUrl": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/Lithium-battery-1.jpg"
-      },
-      "score": 5,
-      "category": "energy",
-      "reason": "Lab battery result; early and not yet at scale",
-      "keptOn": "2026-12-15"
-    },
-    {
-      "item": {
-        "id": "b1728a5aff30",
-        "title": "Wild Barley Genomes Reveal Untapped Diversity for Crop Breeding",
-        "url": "https://www.seedworld.com/europe/2026/12/15/barley-pan-genome-genetic-diversity-breeding/",
-        "sourceId": "seed-world",
-        "sourceName": "Seed World",
-        "rssCategories": [
-          "Europe",
-          "News",
-          "Research",
-          "Seed World Europe"
-        ],
-        "publishedAt": "2026-12-15T07:19:00.000Z",
-        "description": "An international research team has assembled the first barley pan-genome spanning the Hordeum genus, revealing how genetic exchange between species shaped barley evolution. The resource provides new insights into flowering, spike development and genetic diversity that breeders could investigate to improve crop adaptation to drought, pests and disease.",
-        "detail": "The first pan-genome to span the barley genus traces how cultivated barley and its wild relatives evolved and gives breeders a resource to search for traits that could help crops withstand drought, pests and disease. An international team that included researchers from The James Hutton Institute has assembled the first pan-genome spanning Hordeum, the genus that includes cultivated barley and its wild relatives. The study, published in Nature, found that genetic exchange between species helped shape barley over millions of years. Read the study in Nature Barley was among the first crops domesticated by humans and remains important for food, animal feed, brewing and distilling. Its wild relatives evolved in a wide range of environments, accumulating genetic diversity that is largely absent from cultivated varieties. Barley’s Evolution Crossed Species Boundaries The researchers assembled and compared the complete genomes of all known wild diploid barley species, which have two sets of chromosomes, and selected polyploid relatives, which have more than two. Comparing those genomes revealed evidence of widespread hybridisation and genetic exchange among species. Some genes appear to have entered barley lineages from more distantly related grasses. Many of those genes remain active today, suggesting they may have helped barley adapt to new environments. The team also identified chromosome inversions and other large-scale rearrangements that helped shape different lineages, according to a press release. Many genes remained stable over time, even as the way plants regulate those genes changed more rapidly. That difference could help explain why closely related species vary in flowering time, growth habit and floral structure. The researchers used the pan-genome to examine genes involved in flowering and spike development, two traits that influence how barley adapts to its environment and performs as a crop. A New Resource for Barley Breeders The pan-genome gives breeders...",
-        "imageUrl": "https://seedworld.com/cdn/wp-content/uploads/20261209142727/Wild-Barley-Genomes-AdobeStock_2070906270.jpeg"
-      },
-      "score": 5,
-      "category": "science",
-      "reason": "Useful crop genetics, but no striking number or immediate effect",
-      "keptOn": "2026-12-15"
-    },
-    {
-      "item": {
-        "id": "e9cd21312514",
-        "title": "Surplus solar, wind power could reshape US industrial energy use",
-        "url": "https://www.pv-magazine.com/2026/12/15/surplus-solar-wind-power-could-reshape-us-industrial-energy-use/",
-        "sourceId": "pv-magazine",
-        "sourceName": "pv magazine",
-        "rssCategories": [
-          "Research & Development",
-          "US",
-          "Utility-scale"
-        ],
-        "publishedAt": "2026-12-15T06:55:28.000Z",
-        "description": "MIT researchers found excess electricity generated by high-renewables energy systems could be available for long enough periods to support industrial processes and other flexible electricity users.",
-        "detail": "Surplus electricity from solar and wind power plants could become a significant resource for US industry as renewable energy deployment increases, according to new research. Researchers from the Massachusetts Institute of Technology investigated how excess renewable electricity in the United States could be used productively rather than curtailed. Their findings are presented in the research paper Dynamics of excess renewable energy and implications for its potential use , published in the journal Joule . The team modelled future electricity systems with different combinations of solar and wind capacity, all generating at least 50% of their electricity from renewables. The systems also included energy storage to help balance supply and demand. The researchers found considerable amounts of surplus electricity could remain available even in systems with substantial energy storage capacity. Corresponding author Micah Ziegler told pv magazine that the team identified significant potential for excess electricity in high-renewables energy systems, including those with substantial amounts of low-cost energy storage. “These excesses can be produced when solar and wind energy exceeds demand, and storage is either full or charging as fast as possible,” Ziegler explained. The research found that in cost-optimised systems where renewables and storage account for around 80% to 90% of energy supply, periods of excess generation can result in “at least a doubling of power availability”. Surplus electricity is more likely to occur from midday through the afternoon, and potentially during spring and autumn. These periods typically last several consecutive hours, but can sometimes extend over multiple days. The gaps between periods of excess generation tend to be shorter than 24 hours, the research paper adds. In the paper, the researchers suggest that industrial processes could be adapted to take advantage of these predictable periods of surplus generation. Continuous processes..."
-      },
-      "score": 5,
-      "category": "energy",
-      "reason": "Research finding on surplus power; no deployed result",
-      "keptOn": "2026-12-15"
-    },
-    {
-      "item": {
-        "id": "d4b2dae11af4",
-        "title": "Shakti Pumps commissions 500 MW solar module facility",
-        "url": "https://renewablewatch.in/news/shakti-pumps-commissions-500-mw-solar-module-facility-12910534",
-        "sourceId": "renewable-watch",
-        "sourceName": "Renewable Watch",
-        "rssCategories": [
-          "Solar Power",
-          "News",
-          "Projects"
-        ],
-        "publishedAt": "2026-12-15T06:45:10.000Z",
-        "description": "Shakti Pumps (India) Limited, through its wholly owned subsidiary, Shakti Energy Solutions Limited, has commissioned its 500 MW solar module manufacturing facility. The facility will cater to captive requirements, reduce reliance on external suppliers, and support the company’s expansion in the rooftop solar segment and domestic and international markets. Earlier this month, Shakti Pumps (India) Limited received a letter of empanelment from Maharashtra State Electricity Distribution Company Limited for supplying 20,000 off-grid solar photovoltaic (PV) water pumping systems across Maharashtra...",
-        "detail": "Shakti Pumps (India) Limited, through its wholly owned subsidiary, Shakti Energy Solutions Limited, has commissioned its 500 MW solar module manufacturing facility. The facility will cater to captive requirements, reduce reliance on external suppliers, and support the company's expansion in the rooftop solar segment and domestic and international markets. Earlier this month, Shakti Pumps (India) Limited received a letter of empanelment from Maharashtra State Electricity Distribution Company Limited for supplying 20,000 off-grid solar photovoltaic (PV) water pumping systems across Maharashtra under the Magel Tyala Saur Krushi Pump Yojana. Earlier, in September 2026, Shakti Pumps (India) Limited invested Rs 110 million in its wholly owned subsidiary, Shakti Energy Solutions Limited, through subscription to equity shares to support the establishment of a 2.2 GW high-efficiency solar domestic content requirement cell and solar PV module manufacturing plant in Pithampur, Madhya Pradesh.",
-        "imageUrl": "https://img-cdn.publive.online/fit-in/1280x960/renewable-watch/media/media_files/2026/10/22/rw-website-2026-10-22-14-03-08.png"
-      },
-      "score": 5,
-      "category": "energy",
-      "reason": "Factory commissioned; routine company business news",
-      "keptOn": "2026-12-15"
-    },
-    {
-      "item": {
-        "id": "c2abcf38c5e4",
-        "title": "8 Superfast Namo Bharat Trains along Delhi-Ghaziabad-Meerut RRTS Corridor Launched, Receives Progressive Footfall",
-        "url": "https://metrorailnews.in/8-superfast-namo-bharat-train-boost-rrts-footfall/",
-        "sourceId": "metro-rail-news",
-        "sourceName": "Metro Rail News",
-        "rssCategories": [
-          "RRTS",
-          "Latest News",
-          "Semi HSR & RRTS",
-          "Delhi-Ghaziabad-Meerut RRTS corridor",
-          "Namo Bharat Corridor",
-          "NCRTC",
-          "semi hig-speed rail"
-        ],
-        "publishedAt": "2026-12-15T05:51:00.000Z",
-        "description": "NEW DELHI (Metro Rail News): Since the introduction of eight additional Superfast Namo Bharat train services across the Delhi-Ghaziabad-Meerut Regional Rapid Transit System (RRTS) corridor, sustained and progressive passenger journeys have been registered. These Superfast trains will operate only during the peak hours in the morning and evening. In the morning, two trains will depart...",
-        "imageUrl": "https://metrorailnews.in/wp-content/uploads/2026/12/1d028bbb-90fe-43fd-9b26-63c4b6c9610a.jpg"
-      },
-      "score": 5,
-      "category": "community",
-      "reason": "New commuter train services; ordinary, no striking number",
-      "keptOn": "2026-12-15"
-    },
-    {
-      "item": {
-        "id": "9e857ab641c0",
-        "title": "One of the biggest assumptions about dark matter may be wrong",
-        "url": "https://www.sciencedaily.com/releases/2026/12/261211205701.htm",
-        "sourceId": "sciencedaily-science",
-        "sourceName": "ScienceDaily",
-        "rssCategories": [],
-        "publishedAt": "2026-12-15T04:26:28.000Z",
-        "description": "A physicist has challenged a decades-old assumption about dark matter, revealing that some primordial black hole models are more natural than widely favored particle theories. The findings could reopen promising avenues in the search for the universe’s elusive missing matter."
-      },
-      "score": 5,
-      "category": "science",
-      "reason": "Theory challenge on dark matter; ordinary, no striking result",
-      "keptOn": "2026-12-15"
-    },
-    {
-      "item": {
-        "id": "bbd55c950c00",
-        "title": "Beyond Generation: South Korea Tests a New Role for Solar Plants in Grid Stability",
-        "url": "https://www.saurenergy.com/solar-energy-news/beyond-generation-south-korea-tests-a-new-role-for-solar-plants-in-grid-stability-12910007",
-        "sourceId": "saur-energy-international",
-        "sourceName": "Saur Energy International",
-        "rssCategories": [
-          "News"
-        ],
-        "publishedAt": "2026-12-15T04:18:19.000Z",
-        "description": "As renewable energy penetration rises, the challenge for power system operators is shifting from adding generation capacity to managing its impact on grid stability. South Korea has taken an interesting step in this direction, successfully demonstrating remote voltage control at a utility-scale solar power plant, opening up the possibility of making renewable energy installations more active participants in grid management. The Korea Power Exchange (KPX), the country's electricity market and grid operator, announced on December 11 that it had successfully completed a remote-control trial at...",
-        "detail": "As renewable energy penetration rises, the challenge for power system operators is shifting from adding generation capacity to managing its impact on grid stability. South Korea has taken an interesting step in this direction, successfully demonstrating remote voltage control at a utility-scale solar power plant, opening up the possibility of making renewable energy installations more active participants in grid management. The Korea Power Exchange (KPX), the country's electricity market and grid operator, announced on December 11 that it had successfully completed a remote-control trial at the 49.8 MW GS Dangjin Solar Farm No. 2 in South Chungcheong province. The trial, conducted between November 25 and December 1, involved remotely controlling dozens of inverters through a domestically developed plant-level controller. The project brought together GS Energy as the power generator, Hanwha Solutions as the engineering, procurement and construction contractor, and Baekhyun E&S, which developed the plant controller. Using signals from KPX's Energy Management System (EMS), operators were able to regulate reactive power, power factor and voltage at the plant's grid connection point. Performance was assessed against response time, duration of control and accuracy across four operating modes, including constant voltage and voltage-reactive power control. KPX described the exercise as the country's first successful remote verification of a domestically developed solar plant controller meeting its grid voltage-control standards. Making solar plants grid-supportive The significance of the trial goes beyond the technology itself. Solar inverters have long possessed the technical capability to provide reactive power support, but coordinating multiple inverters across an entire power plant, and allowing a grid operator to remotely direct their response, is a different proposition. Reactive power is essential to maintaining voltage levels across electricity networks. Unlike...",
-        "imageUrl": "https://img-cdn.publive.online/fit-in/1280x960/saur-energy/media/post_attachments/2017/10/power-system.jpg"
-      },
-      "score": 5,
-      "category": "energy",
-      "reason": "Single-plant trial; interesting but limited scale",
-      "keptOn": "2026-12-15"
-    },
-    {
-      "item": {
-        "id": "3ebce05a427a",
-        "title": "Shakti Pumps Commissions 500 MW Solar Module Plant; Plans 2.2 GW Cell Capacity by FY28",
-        "url": "https://www.saurenergy.com/solar-energy-news/shakti-pumps-commissions-500-mw-solar-module-plant-plans-22-gw-cell-capacity-by-fy28-12910000",
-        "sourceId": "saur-energy-international",
-        "sourceName": "Saur Energy International",
-        "rssCategories": [
-          "News",
-          "Solar"
-        ],
-        "publishedAt": "2026-12-15T04:12:11.000Z",
-        "description": "Shakti Pumps (India) Limited has commissioned a 500 MW solar module manufacturing facility through its wholly owned subsidiary, Shakti Energy Solutions Limited, strengthening its backward integration strategy and expanding its presence across the solar energy value chain. The company announced that the facility had successfully completed trial production and become fully operational during December 2026. The development marks a step towards building in-house solar manufacturing capabilities to support its existing solar pumping business and expand into additional solar energy segments. The...",
-        "detail": "Shakti Pumps (India) Limited has commissioned a 500 MW solar module manufacturing facility through its wholly owned subsidiary, Shakti Energy Solutions Limited, strengthening its backward integration strategy and expanding its presence across the solar energy value chain. The company announced that the facility had successfully completed trial production and become fully operational during December 2026. The development marks a step towards building in-house solar manufacturing capabilities to support its existing solar pumping business and expand into additional solar energy segments. The newly operational facility is expected to progressively cater to the company's captive requirements, reduce dependence on external solar module suppliers and improve supply chain efficiencies. Shakti Pumps said the manufacturing capacity would also create opportunities to strengthen its presence in the solar rooftop segment and expand its product offerings across domestic and international markets. 2.2 GW Solar Cell and Module Facility Planned at Pithampur Alongside the commissioning of the 0.5 GW module plant, Shakti Pumps is advancing its planned 2.2 GW domestic content requirement (DCR) solar cell and solar PV module manufacturing facility at Pithampur, Madhya Pradesh. The proposed greenfield manufacturing facility is being developed through Shakti Energy Solutions Limited, the company's wholly owned subsidiary. The company said the planned 2.2 GW solar cell and module manufacturing capacities remain on track for commissioning by FY28, in line with its previously announced expansion roadmap. The planned investment is expected to further strengthen the company's manufacturing presence across the solar value chain, with the addition of cell manufacturing alongside module production. Backward Integration to Support Solar Pumping and Rooftop Business The commissioning of the 0.5 GW module plant is part of Shakti Pumps' broader strategy to develop an integrated renewable energy...",
-        "imageUrl": "https://img-cdn.publive.online/fit-in/1280x960/saur-energy/media/media_files/2026/12/15/shakti-pumps-solar-plant-launch-2026-12-15-09-42-04.png"
-      },
-      "score": 5,
-      "category": "energy",
-      "reason": "Factory commissioned; routine company business news",
-      "keptOn": "2026-12-15"
-    },
-    {
-      "item": {
-        "id": "7174843e37ea",
-        "title": "Sunlight-powered process recovers gold and other metals from e-waste at 99.8% purity",
-        "url": "https://interestingengineering.com/energy/liquid-gallium-sunlight-precious-metal-recovery-e-waste",
-        "sourceId": "interesting-engineering",
-        "sourceName": "Interesting Engineering",
-        "rssCategories": [
-          "Energy"
-        ],
-        "publishedAt": "2026-12-15T03:42:33.000Z",
-        "description": "Researchers at the University of Sydney have developed a sunlight-driven process that extracts gold, silver,...",
-        "detail": "Researchers at the University of Sydney have developed a sunlight-driven process that extracts gold, silver, platinum and palladium from electronic waste, recovering the metals at purities of up to 99.8 percent. The technique, called photothermal dealloying, replaces toxic mercury used in traditional metal recovery with liquid gallium. It uses sunlight and water to capture and separate valuable metals from discarded electronic components, potentially offering a less chemically intensive approach to e-waste recycling. The findings, published in Advanced Functional Materials , could help establish more sustainable ways to recover metals needed for renewable energy technologies and other electronics. The researchers tested the process on several types of electronic waste, including discarded photovoltaic solar panels, gold-plated electronic connectors and central processing units. Gallium captures precious metals The method draws inspiration from amalgamation, a traditional process that uses liquid mercury to capture gold and silver. The Sydney team replaced mercury with gallium, a metal that melts just above room temperature and has comparatively low toxicity. Researchers immersed the electronic components in liquid gallium and exposed them to sunlight. Within minutes, the liquid metal captured precious metals from thin metallic coatings. The team then used a light-driven reaction in water to separate and concentrate the captured metals. This allowed the researchers to recover gold, silver, platinum and palladium without relying on the aggressive chemicals commonly used in conventional extraction methods. The recovered metals had purities ranging from 95 percent to 99.8 percent. In a single recovery cycle, the process extracted an average of 95 percent of the gold, 85 percent of the silver, 84 percent of the platinum and 92 percent of the palladium present in the laboratory samples. The gallium used in the process was also recovered and reused, allowing it to...",
-        "imageUrl": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/sunlight-powered-precious-metals-recovery-electronic-waste.jpg"
-      },
-      "score": 5,
-      "category": "science",
-      "reason": "Lab recycling process; promising but not at scale",
-      "keptOn": "2026-12-15"
-    },
-    {
-      "item": {
-        "id": "dd14c51f2970",
-        "title": "This galaxy has lots of gas but refuses to form stars",
-        "url": "https://phys.org/news/2026-12-galaxy-lots-gas-stars.html",
-        "sourceId": "physorg",
-        "sourceName": "Phys.org",
-        "rssCategories": [
-          "Galaxies & Cosmology"
-        ],
-        "publishedAt": "2026-12-15T03:40:04.000Z",
-        "description": "Galaxies are like machines that take cold, dense molecular hydrogen and transform it into stars. Some galaxies are starburst galaxies, and they form stars at an extremely high rate, up to several hundred solar masses of stars every year. The Milky Way forms about 1 to 3 solar masses of stars per year, and that's considered to be a relatively normal star formation rate for a spiral galaxy.",
-        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/this-image-shows-the-g.jpg"
-      },
-      "score": 5,
-      "category": "science",
-      "reason": "Galaxy star formation finding; interesting but passing",
-      "keptOn": "2026-12-15"
-    },
-    {
-      "item": {
-        "id": "b0943fe7e384",
-        "title": "AI-powered wearable patch predicts heat-related kidney injury in outdoor workers",
-        "url": "https://www.news-medical.net/news/20261214/AI-powered-wearable-patch-predicts-heat-related-kidney-injury-in-outdoor-workers.aspx",
-        "sourceId": "news-medical",
-        "sourceName": "News-Medical",
-        "rssCategories": [],
-        "publishedAt": "2026-12-15T03:33:00.000Z",
-        "description": "As heat-related kidney injury impacts outdoor workers at a rate of 30 times the national average, Emory University researchers have helped develop a wearable patch to identify renal damage before health complications occur.",
-        "imageUrl": "https://www.news-medical.net/image-handler/picture/2016/12/3D_rendered_illustration_human_kidneys_-_Sebastian_Kaulitzki_0ca56cd511b54712b78c51b21af2a530-620x480.jpg"
-      },
-      "score": 5,
-      "category": "health",
-      "reason": "Early wearable device; promising but not yet deployed",
-      "keptOn": "2026-12-15"
-    },
-    {
-      "item": {
-        "id": "f720c352a16d",
-        "title": "US startup launches daily driverless freight service after 219-mile highway milestone",
-        "url": "https://interestingengineering.com/transportation/kodiak-driverless-truck-ikea-highway-delivery",
-        "sourceId": "interesting-engineering",
-        "sourceName": "Interesting Engineering",
-        "rssCategories": [
-          "Transportation"
-        ],
-        "publishedAt": "2026-12-15T03:05:31.000Z",
-        "description": "Driverless trucks have begun daily freight operations on a public highway in Texas after completing...",
-        "detail": "Driverless trucks have begun daily freight operations on a public highway in Texas after completing four years of supervised testing, marking a significant step towards commercial autonomous long-haul transportation. Autonomous trucking company Kodiak AI has launched the service between Dallas and Houston, removing human safety drivers from its semitrailers for the first time on the route. The initial operation involves five driverless trucks making a nightly trip, alongside a larger fleet of supervised vehicles serving other customers, according to The Verge. The first unsupervised delivery took place on December 5, covering a 219-mile route along Interstate 45. The trucks operate without anyone inside the cab, moving freight as part of a commercial arrangement with IKEA. The launch follows more than 800,000 miles of supervised autonomous driving and nearly 1,400 deliveries carrying IKEA products over four years. During that period, human safety drivers remained behind the wheel. From supervised testing to driverless service The company completed a highway safety case before removing the human operators. This involves assembling evidence and assessments to demonstrate that its autonomous driving system can operate safely within a defined environment. The Texas deployment also builds on earlier driverless operations in the Permian Basin, where the company has worked with Atlas Energy Solutions since December 2024. Those operations involved 37 trucks carrying freight on private industrial roads without anyone in the cab. The fleet accumulated approximately 300,000 unsupervised miles, providing experience that the company has since adapted for highway operations. The company has also transferred its round-the-clock command-center monitoring procedures from the industrial fleet to its highway operations. However, the two mileage figures represent different operating conditions. The 800,000 miles accumulated on the IKEA route involved human-supervised driving, while...",
-        "imageUrl": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/kodiak-driverless-truck.jpg"
-      },
-      "score": 5,
-      "category": "progress",
-      "reason": "Driverless freight milestone; modest scale so far",
-      "keptOn": "2026-12-15"
-    },
-    {
-      "item": {
-        "id": "4cd2acf01a12",
-        "title": "Chemistry textbooks may need rewriting after scientists challenge a century-old concept",
-        "url": "https://www.sciencedaily.com/releases/2026/12/261214203256.htm",
-        "sourceId": "sciencedaily-science",
-        "sourceName": "ScienceDaily",
-        "rssCategories": [],
-        "publishedAt": "2026-12-15T02:53:57.000Z",
-        "description": "A fundamental concept taught in chemistry classrooms around the world for nearly a century may be flawed. Using modern computer modeling, an Australian–U.K. research team discovered that the traditional explanation of how electrons behave inside molecules, known as the inductive effect, fails to match current evidence in important cases. The researchers propose a simpler and more consistent explanation that could reshape how students learn chemistry and how scientists understand chemical reactions."
-      },
-      "score": 5,
-      "category": "science",
-      "reason": "Reanalysis of textbook concept; real but modest, no numbers",
-      "keptOn": "2026-12-15"
-    },
-    {
-      "item": {
-        "id": "b5785fe7f30e",
-        "title": "Bluebottle forecast tool helps take sting out of beach days",
-        "url": "https://news.griffith.edu.au/2026/12/15/bluebottle-forecast-tool-helps-take-sting-out-of-beach-days/",
-        "sourceId": "griffith-university",
-        "sourceName": "Griffith University",
-        "rssCategories": [
-          "Environment + Sustainability",
-          "Griffith Sciences",
-          "Research",
-          "School of Environment and Science"
-        ],
-        "publishedAt": "2026-12-15T01:06:19.000Z",
-        "description": "Beachgoers can now plan their day before they hit the water with BluebottleWatch."
-      },
-      "score": 5,
-      "category": "science",
-      "reason": "Useful beach forecast tool; reach and results unstated",
-      "keptOn": "2026-12-15"
+      "reason": "Pompeii villa scans; interesting but one site, no finds",
+      "keptOn": "2026-12-16"
     }
   ]
 }
