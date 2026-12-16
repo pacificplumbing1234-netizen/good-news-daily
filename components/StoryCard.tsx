@@ -11,7 +11,6 @@ import {
   useLayoutEffect,
   useRef,
   useState,
-  type CSSProperties,
   type MouseEvent,
   type PointerEvent,
   type RefObject,
@@ -20,7 +19,7 @@ import { toast } from "sonner";
 import { buzz } from "@/lib/buzz";
 import { STAGE_LABELS } from "@/lib/categories";
 import { firstSentence, formatPublishedShort } from "@/lib/format";
-import { isSaved, toggleSaved } from "@/lib/saved";
+import { isSaved, popHeart, toggleSaved } from "@/lib/saved";
 import { APP_NAME } from "@/lib/share";
 import type { Story } from "@/lib/types";
 import { useTabs } from "./AppShell";
@@ -30,7 +29,6 @@ import { MasterVote } from "./MasterVote";
 import { StockCredit } from "./StockCredit";
 import { ThemeButton } from "./Theme";
 import { ProgressCount } from "./ProgressCount";
-import { LiquidHeart } from "./LiquidHeart";
 import { SaveButton } from "./SaveButton";
 import { ShareStory } from "./ShareStory";
 import { StageTag } from "./StageTag";
@@ -41,8 +39,6 @@ import { StageTag } from "./StageTag";
  */
 const DOUBLE_TAP_MS = 240;
 const DOUBLE_TAP_PX = 48;
-
-type Burst = { key: number; x: number; y: number; tilt: number };
 
 /**
  * The card column is at most 30rem wide; on phones the photo spans the screen.
@@ -436,12 +432,10 @@ export const StoryCard = memo(function StoryCard({
     return () => window.removeEventListener("resize", place);
   }, [shown]);
 
-  // One tap opens the card; two quick taps save the story and a heart
-  // bursts where the finger landed (it never unsaves, as on Instagram).
+  // One tap opens the card; two quick taps save the story, and the little heart
+  // at the foot of the card fills (it never unsaves, as on Instagram).
   const openTimer = useRef<number | undefined>(undefined);
   const lastTap = useRef<{ at: number; x: number; y: number } | null>(null);
-  const burstKey = useRef(0);
-  const [bursts, setBursts] = useState<Burst[]>([]);
   useEffect(() => () => window.clearTimeout(openTimer.current), []);
 
   const onTap = (e: MouseEvent<HTMLButtonElement>) => {
@@ -458,16 +452,7 @@ export const StoryCard = memo(function StoryCard({
       openTimer.current = window.setTimeout(() => onOpen(story), DOUBLE_TAP_MS);
       return;
     }
-    const box = e.currentTarget.getBoundingClientRect();
-    burstKey.current += 1;
-    const burst: Burst = {
-      key: burstKey.current,
-      x: e.clientX - box.left,
-      y: e.clientY - box.top,
-      tilt: Math.round(Math.random() * 36 - 18),
-    };
-    setBursts((list) => [...list.slice(-3), burst]);
-    if (isSaved(story.id)) return;
+    if (isSaved(story.id)) return popHeart(story.id);
     toggleSaved(story, shareDate);
     buzz(8);
     toast("Saved", {
@@ -495,21 +480,6 @@ export const StoryCard = memo(function StoryCard({
         aria-controls={built ? panelId : undefined}
         onClick={onTap}
       />
-
-      {bursts.map((b) => (
-        <span
-          key={b.key}
-          className="heart-burst"
-          aria-hidden="true"
-          style={{ left: b.x, top: b.y, "--tilt": `${b.tilt}deg` } as CSSProperties}
-          onAnimationEnd={(e) => {
-            // The liquid inside finishes first; the heart goes when its own flight ends.
-            if (e.target === e.currentTarget) setBursts((list) => list.filter((x) => x.key !== b.key));
-          }}
-        >
-          <LiquidHeart />
-        </span>
-      ))}
 
       {live ? (
         <Photo story={story} eager={eager} first={lead} />

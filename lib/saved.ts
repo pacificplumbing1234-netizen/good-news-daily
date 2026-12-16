@@ -56,6 +56,11 @@ const store = createLocalStore<SavedEntry[]>("gnd:saved", parse);
 /** Fired with the story id each time a story is saved, so its heart can pop. */
 export const SAVED_EVENT = "gnd:saved-now";
 
+/** Make the story's heart pop: it was just saved, or saved again by a double tap. */
+export function popHeart(id: string): void {
+  window.dispatchEvent(new CustomEvent(SAVED_EVENT, { detail: id }));
+}
+
 export function isSaved(id: string): boolean {
   return store.get().some((e) => e.story.id === id);
 }
@@ -68,7 +73,7 @@ export function toggleSaved(story: Story, date: string): boolean {
     return false;
   }
   store.set([{ story, date, savedAt: new Date().toISOString() }, ...list].slice(0, MAX_SAVED));
-  window.dispatchEvent(new CustomEvent(SAVED_EVENT, { detail: story.id }));
+  popHeart(story.id);
   return true;
 }
 
