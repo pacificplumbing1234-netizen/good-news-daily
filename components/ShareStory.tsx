@@ -9,6 +9,7 @@ import { copyLink, smsHref, storyPath } from "@/lib/share";
 import { drawStoryImage, type StoryImageStyle } from "@/lib/story-image";
 import type { Story } from "@/lib/types";
 import { CATEGORY_ICONS, categoryVars } from "./CategoryChip";
+import { Segmented } from "./Segmented";
 
 type Picture = { file: File; url: string };
 
@@ -165,20 +166,13 @@ export function ShareStory({
               </Drawer.Description>
 
               {styles.length > 1 && (
-                <div className="share-styles" role="radiogroup" aria-label="Picture style">
-                  {styles.map((s) => (
-                    <button
-                      key={s}
-                      type="button"
-                      role="radio"
-                      aria-checked={style === s}
-                      data-on={style === s ? "" : undefined}
-                      onClick={() => setStyle(s)}
-                    >
-                      {STYLE_LABELS[s]}
-                    </button>
-                  ))}
-                </div>
+                <Segmented
+                  className="share-styles"
+                  label="Picture style"
+                  options={styles.map((s) => ({ value: s, label: STYLE_LABELS[s] }))}
+                  value={style}
+                  onChange={setStyle}
+                />
               )}
 
               <div className="share-preview" data-style={style} data-ready={picture ? "" : undefined}>

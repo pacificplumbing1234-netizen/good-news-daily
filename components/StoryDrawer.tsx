@@ -127,7 +127,7 @@ export function StoryDrawer({
                 </div>
                 <div className="drawer-actions">
                   <div className="drawer-actions-row">
-                    <SaveButton story={story} date={shareDate} className="btn btn-quiet" showLabel />
+                    <SaveButton key={`save-${story.id}`} story={story} date={shareDate} className="btn btn-quiet" showLabel />
                     <ShareStory
                       story={story}
                       date={shareDate}

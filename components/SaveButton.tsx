@@ -1,14 +1,17 @@
 "use client";
 
-import { Heart } from "lucide-react";
 import { useEffect, useState } from "react";
 import { toast } from "sonner";
 import { buzz } from "@/lib/buzz";
 import { SAVED_EVENT, getSaved, restoreSaved, toggleSaved, useIsSaved } from "@/lib/saved";
 import type { Story } from "@/lib/types";
 import { useTabs } from "./AppShell";
+import { LiquidHeart } from "./LiquidHeart";
 
-/** Heart: keeps a story in the Saved tab (on this device only). */
+/**
+ * Heart: keeps a story in the Saved tab (on this device only). It fills like a
+ * glass when the story is saved and drains when it is taken back out.
+ */
 export function SaveButton({
   story,
   date,
@@ -27,9 +30,15 @@ export function SaveButton({
   // Pops only when the reader saves (here, or by double-tapping the card), not
   // when an already-saved heart first appears.
   const [pop, setPop] = useState(false);
+  // The liquid moves only once this heart has been used. Without it every saved
+  // heart on the page would fill itself up as the page opens.
+  const [live, setLive] = useState(false);
   useEffect(() => {
     const onSaved = (e: Event) => {
-      if ((e as CustomEvent<string>).detail === story.id) setPop(true);
+      if ((e as CustomEvent<string>).detail === story.id) {
+        setPop(true);
+        setLive(true);
+      }
     };
     window.addEventListener(SAVED_EVENT, onSaved);
     return () => window.removeEventListener(SAVED_EVENT, onSaved);
@@ -43,7 +52,10 @@ export function SaveButton({
       aria-label={saved ? `Saved: ${story.headline}. Tap to remove` : `Save: ${story.headline}`}
       data-saved={saved ? "" : undefined}
       data-pop={pop ? "" : undefined}
-      onAnimationEnd={() => setPop(false)}
+      data-live={live ? "" : undefined}
+      onAnimationEnd={(e) => {
+        if (e.animationName === "heart-pop") setPop(false); // the wave inside ends too
+      }}
       onClick={(e) => {
         e.stopPropagation();
         const before = getSaved();
@@ -59,6 +71,8 @@ export function SaveButton({
                 : undefined,
           });
         } else {
+          setPop(false);
+          setLive(true);
           const entry = before[index];
           toast("Removed from Saved", {
             id: "saved",
@@ -67,7 +81,7 @@ export function SaveButton({
         }
       }}
     >
-      <Heart aria-hidden="true" />
+      <LiquidHeart />
       {showLabel && <span aria-hidden="true">{saved ? "Saved" : "Save"}</span>}
     </button>
   );

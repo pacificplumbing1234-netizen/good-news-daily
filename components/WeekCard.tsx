@@ -13,7 +13,13 @@ import {
 import { useSavedStories } from "@/lib/saved";
 import { useStreak } from "@/lib/streak";
 import { RecapPlayer } from "./Recap";
+import { Segmented } from "./Segmented";
 import { FlameMark } from "./Streak";
+
+const VIEWS = [
+  { value: "week", label: "Week" },
+  { value: "month", label: "Month" },
+] as const;
 
 const plural = (n: number, one: string, many: string) => `${n} ${n === 1 ? one : many}`;
 
@@ -102,20 +108,7 @@ export function WeekCard({
                   : "A flame for every day you read."}
             </span>
           </div>
-          <div className="seg" role="radiogroup" aria-label="Show the week or the month">
-            {(["week", "month"] as const).map((v) => (
-              <button
-                key={v}
-                type="button"
-                role="radio"
-                aria-checked={view === v}
-                data-on={view === v ? "" : undefined}
-                onClick={() => setView(v)}
-              >
-                {v === "week" ? "Week" : "Month"}
-              </button>
-            ))}
-          </div>
+          <Segmented label="Show the week or the month" options={VIEWS} value={view} onChange={setView} />
         </div>
         {view === "week" ? (
           <div className="week-dots" role="img" aria-label={`Read on ${daysRead} of 7 days this week`}>

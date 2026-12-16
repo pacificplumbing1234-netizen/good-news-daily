@@ -2594,29 +2594,81 @@ html[data-filtered] .feed:not([data-ready]) {
 }
 
 .save-btn svg {
-  transition:
-    color 160ms ease,
-    fill 160ms ease;
+  transition: color 160ms ease;
 }
 
 .save-btn[data-saved] svg {
   color: var(--color-heart);
-  fill: var(--color-heart);
 }
 
+/* The liquid heart (components/LiquidHeart.tsx). Distances are in the drawing's
+   own units: the heart sits between 4 and 21 of 24. Empty is a wave just under
+   its tip, full is a wave just over its top.
+
+   The drawing's own edge must not cut anything: where that edge fell on part of
+   a pixel, a hairline of liquid showed beside the heart while it moved. */
+.liquid-heart {
+  overflow: visible;
+}
+
+.liquid-level {
+  fill: var(--color-heart);
+  transform: translateY(23.5px);
+}
+
+.save-btn[data-saved] .liquid-level {
+  transform: translateY(1.5px);
+}
+
+/* Draining is quick; filling takes long enough to see the wave. Both are
+   transitions, so a second tap turns the liquid around where it is. */
+.save-btn[data-live] .liquid-level {
+  transition: transform 240ms var(--ease-out);
+}
+
+.save-btn[data-live][data-saved] .liquid-level {
+  transition: transform 600ms cubic-bezier(0.3, 0.4, 0.35, 1);
+}
+
+.save-btn[data-pop] .liquid-wave {
+  animation: liquid-drift 700ms linear;
+}
+
+/* The glass gives a little as the liquid lands, then swells when it is full. */
 .save-btn[data-pop] svg {
-  animation: heart-pop 440ms var(--ease-out);
+  animation: heart-pop 700ms var(--ease-out);
+}
+
+@keyframes liquid-drift {
+  from {
+    transform: translateX(8px);
+  }
+  to {
+    transform: translateX(-8px);
+  }
+}
+
+@keyframes liquid-rise {
+  from {
+    transform: translateY(23.5px);
+  }
+  to {
+    transform: translateY(1.5px);
+  }
 }
 
 @keyframes heart-pop {
   0% {
     transform: scale(1);
   }
-  30% {
-    transform: scale(0.75);
+  16% {
+    transform: scale(0.84);
   }
-  65% {
-    transform: scale(1.25);
+  62% {
+    transform: scale(1.2);
+  }
+  82% {
+    transform: scale(0.96);
   }
   100% {
     transform: scale(1);
@@ -2726,37 +2778,6 @@ html[data-filtered] .feed:not([data-ready]) {
 
 .share-actions .btn {
   width: 100%;
-}
-
-/* Picture style: Big number or Headline. */
-.share-styles {
-  margin-top: 0.875rem;
-  display: inline-grid;
-  grid-auto-flow: column;
-  grid-auto-columns: 1fr;
-  padding: 0.1875rem;
-  border-radius: 999px;
-  background: var(--color-fill);
-  border: 1px solid var(--color-line);
-}
-
-.share-styles button {
-  min-height: 2.25rem;
-  padding: 0 1rem;
-  border-radius: 999px;
-  font-size: 0.8125rem;
-  font-weight: 600;
-  color: var(--color-paper-dim);
-  cursor: pointer;
-  white-space: nowrap;
-  transition:
-    background-color 160ms ease,
-    color 160ms ease;
-}
-
-.share-styles button[data-on] {
-  background: var(--color-paper);
-  color: var(--color-ink);
 }
 
 /* The bright "big number" picture sits on its own color while it loads. */
@@ -2925,6 +2946,7 @@ html[data-filtered] .feed:not([data-ready]) {
 
 /* Saved and Settings: two views of one tab, named side by side where the title sits. */
 .view-tabs {
+  position: relative;
   display: flex;
   align-items: stretch;
   gap: 1.375rem;
@@ -2949,26 +2971,21 @@ html[data-filtered] .feed:not([data-ready]) {
   color: var(--color-paper);
 }
 
-.view-tabs button::after {
-  content: "";
+/* One line under both words, cut to the chosen one (measured in SavedTab.tsx),
+   so it glides from word to word. Nothing shows until it has been measured. */
+.view-line {
   position: absolute;
   left: 0;
   right: 0;
   bottom: 0;
   height: 2px;
-  border-radius: 2px;
   background: var(--color-paper);
-  opacity: 0;
-  transform: scaleX(0.5);
-  transform-origin: left center;
-  transition:
-    transform 220ms var(--ease-out),
-    opacity 160ms ease;
+  clip-path: inset(0 100% 0 0);
+  pointer-events: none;
 }
 
-.view-tabs button[data-on]::after {
-  opacity: 1;
-  transform: scaleX(1);
+.view-line[data-ready] {
+  transition: clip-path 300ms var(--ease-drawer);
 }
 
 .view-tabs button:not([data-on]):active {
@@ -4066,34 +4083,61 @@ button.week-card:active {
   gap: 0.75rem;
 }
 
-/* Week / Month. The same pill as the picture-style switch in the share sheet. */
+/* Two choices in a pill, the chosen one lit (components/Segmented.tsx): Week /
+   Month, and the picture style in the share sheet. */
 .seg {
+  --seg-pad: 0.125rem;
+  position: relative;
   flex: none;
   display: inline-grid;
   grid-auto-flow: column;
   grid-auto-columns: 1fr;
-  padding: 0.125rem;
+  padding: var(--seg-pad);
   border-radius: 999px;
   background: var(--color-fill);
   border: 1px solid var(--color-line);
 }
 
-.seg button {
+.seg button,
+.seg-lit > span {
+  display: grid;
+  place-items: center;
   min-height: 2.25rem;
-  padding: 0 0.8125rem;
+  padding: 0 var(--seg-room, 0.8125rem);
   border-radius: 999px;
   font-size: 0.8125rem;
   font-weight: 600;
-  color: var(--color-paper-dim);
-  cursor: pointer;
-  transition:
-    background-color 160ms ease,
-    color 160ms ease;
+  white-space: nowrap;
 }
 
-.seg button[data-on] {
+.seg button {
+  color: var(--color-paper-dim);
+  cursor: pointer;
+  transition: color 160ms ease;
+}
+
+.seg button:active {
+  color: var(--color-paper);
+}
+
+/* The same words lit, cut down to the chosen one. The cut is what glides. */
+.seg-lit {
+  position: absolute;
+  inset: var(--seg-pad);
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: 1fr;
   background: var(--color-paper);
   color: var(--color-ink);
+  clip-path: inset(0 var(--seg-right) 0 var(--seg-left) round 999px);
+  transition: clip-path 280ms var(--ease-drawer);
+  pointer-events: none;
+}
+
+.share-styles {
+  --seg-pad: 0.1875rem;
+  --seg-room: 1rem;
+  margin-top: 0.875rem;
 }
 
 /* The recap before a first one exists: there, and quiet. */
@@ -4306,9 +4350,16 @@ button.week-card:active {
   .cal-day[data-celebrate],
   .sparks i,
   .save-btn[data-pop] svg,
+  .save-btn[data-pop] .liquid-wave,
   .share-loading,
   .panel-page {
     animation: none;
+  }
+  .save-btn[data-live] .liquid-level,
+  .save-btn[data-live][data-saved] .liquid-level,
+  .seg-lit,
+  .view-line[data-ready] {
+    transition: none;
   }
   .sparks i {
     opacity: 0;
@@ -4363,15 +4414,25 @@ button.week-card:active {
   pointer-events: none;
   color: var(--color-heart);
   filter: drop-shadow(0 0.4rem 1.1rem rgb(0 0 0 / 0.4));
-  animation: heart-burst 880ms var(--ease-out) both;
+  animation: heart-burst 1080ms var(--ease-out) both;
 }
 
+/* An empty glass heart lands under the finger, fills, and floats away. */
 .heart-burst svg {
   width: 100%;
   height: 100%;
+  fill: rgb(255 255 255 / 0.22);
+  stroke: rgb(255 255 255 / 0.92);
+  stroke-width: 0.9;
+}
+
+.heart-burst .liquid-level {
   fill: currentColor;
-  stroke: rgb(255 255 255 / 0.9);
-  stroke-width: 0.75;
+  animation: liquid-rise 540ms 40ms cubic-bezier(0.3, 0.4, 0.35, 1) both;
+}
+
+.heart-burst .liquid-wave {
+  animation: liquid-drift 640ms linear both;
 }
 
 @keyframes heart-burst {
@@ -4379,15 +4440,20 @@ button.week-card:active {
     opacity: 0;
     transform: rotate(var(--tilt)) scale(0.55);
   }
-  16% {
+  13% {
     opacity: 1;
-    transform: rotate(var(--tilt)) scale(1.16);
+    transform: rotate(var(--tilt)) scale(1.1);
   }
-  30% {
-    transform: rotate(var(--tilt)) scale(0.96);
+  25% {
+    transform: rotate(var(--tilt)) scale(0.97);
   }
-  42%,
-  62% {
+  42% {
+    transform: rotate(var(--tilt)) scale(1);
+  }
+  56% {
+    transform: rotate(var(--tilt)) scale(1.07);
+  }
+  70% {
     opacity: 1;
     transform: rotate(var(--tilt)) scale(1);
   }
@@ -4689,6 +4755,13 @@ html[data-text] .facts {
 @media (prefers-reduced-motion: reduce) {
   .heart-burst {
     animation-name: heart-fade;
+  }
+  .heart-burst .liquid-level,
+  .heart-burst .liquid-wave {
+    animation: none;
+  }
+  .heart-burst .liquid-level {
+    transform: translateY(1.5px);
   }
   .count-btn:active,
   .list-row:active {
@@ -6277,7 +6350,7 @@ html[data-text] .facts {
   background: var(--color-knob);
   box-shadow: 0 1px 3px rgb(0 0 0 / 0.4);
   transition:
-    transform 220ms var(--ease-out),
+    translate 260ms var(--ease-out),
     background-color 180ms ease;
 }
 
@@ -6287,8 +6360,59 @@ html[data-text] .facts {
 }
 
 .switch[data-on] i {
-  transform: translateX(1.25rem);
+  translate: 1.25rem;
   background: var(--color-on);
+}
+
+/* Under the finger the knob leans toward where it is about to go. */
+.switch:active i {
+  scale: 1.2 0.94;
+  transform-origin: 0 50%;
+}
+
+.switch[data-on]:active i {
+  transform-origin: 100% 50%;
+}
+
+/* After a tap it squashes as it slides and settles round. Two names for one
+   motion, so going back plays it again. The slide is `translate`, not
+   `transform`: a `scale` would stretch a transform's distance as well. */
+.switch[data-moved] i {
+  animation: knob-off 380ms var(--ease-out) backwards;
+}
+
+.switch[data-moved][data-on] i {
+  animation-name: knob-on;
+}
+
+@keyframes knob-on {
+  0% {
+    scale: 1.2 0.94;
+  }
+  18% {
+    scale: 1.27 0.84;
+  }
+  58% {
+    scale: 0.92 1.05;
+  }
+  100% {
+    scale: 1;
+  }
+}
+
+@keyframes knob-off {
+  0% {
+    scale: 1.2 0.94;
+  }
+  18% {
+    scale: 1.27 0.84;
+  }
+  58% {
+    scale: 0.92 1.05;
+  }
+  100% {
+    scale: 1;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -6326,8 +6450,13 @@ html[data-text] .facts {
       transform: none;
     }
   }
-  .switch i {
+  .switch i,
+  .switch[data-moved] i {
     transition: none;
+    animation: none;
+  }
+  .switch:active i {
+    scale: 1;
   }
 }
 

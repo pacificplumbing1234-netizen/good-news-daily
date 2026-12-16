@@ -12,6 +12,7 @@ import {
   updateProfile,
   useProfile,
 } from "@/lib/profile";
+import { Switch } from "./Switch";
 
 // The places a profile shows up outside its own sheet (components/ProfileSheet.tsx).
 // Every one of them renders nothing unless profiles are on for this device
@@ -103,17 +104,11 @@ export function ProfileSettings() {
           <strong id="morning-email">Morning email</strong>
           <span>The day&rsquo;s stories in your inbox.</span>
         </div>
-        <button
-          type="button"
-          role="switch"
-          aria-checked={p.morning}
-          aria-labelledby="morning-email"
-          className="switch"
-          data-on={p.morning ? "" : undefined}
-          onClick={() => updateProfile({ morning: !p.morning })}
-        >
-          <i aria-hidden="true" />
-        </button>
+        <Switch
+          checked={p.morning}
+          onChange={(morning) => updateProfile({ morning })}
+          labelledBy="morning-email"
+        />
       </div>
 
       {confirming ? (

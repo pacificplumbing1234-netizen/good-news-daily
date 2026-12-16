@@ -3,7 +3,7 @@
 import { ChevronRight, Heart, Search } from "lucide-react";
 import Link from "next/link";
 import { getImageProps } from "next/image";
-import { useEffect, useRef, useState, type KeyboardEvent } from "react";
+import { useEffect, useLayoutEffect, useRef, useState, type KeyboardEvent } from "react";
 import { CATEGORIES } from "@/lib/categories";
 import { photoLoader } from "@/lib/photo";
 import { usePrefs } from "@/lib/prefs";
@@ -166,6 +166,30 @@ export function SavedTab() {
   const [drawerOpen, setDrawerOpen] = useState(false);
   const [current, setCurrent] = useState<{ story: Story; date: string } | null>(null);
   const tabRefs = useRef<Partial<Record<View, HTMLButtonElement | null>>>({});
+  const lineRef = useRef<HTMLSpanElement>(null);
+
+  // One line under both words, cut to the width of the chosen one, so it glides
+  // across when the view changes. The words' widths are measured (they differ,
+  // and change when the font arrives). It is placed without gliding the first time.
+  useLayoutEffect(() => {
+    const line = lineRef.current;
+    const word = tabRefs.current[view];
+    if (!line || !word) return;
+    const place = () => {
+      const left = word.offsetLeft;
+      const right = line.offsetWidth - left - word.offsetWidth;
+      line.style.clipPath = `inset(0 ${right}px 0 ${left}px round 2px)`;
+    };
+    place();
+    const ready = requestAnimationFrame(() => line.setAttribute("data-ready", ""));
+    const watch = new ResizeObserver(place);
+    watch.observe(word);
+    watch.observe(line);
+    return () => {
+      cancelAnimationFrame(ready);
+      watch.disconnect();
+    };
+  }, [view]);
 
   // Saved copies gain what their editions have gained since (a longer summary).
   useEffect(() => {
@@ -211,6 +235,7 @@ export function SavedTab() {
               {v.label}
             </button>
           ))}
+          <span ref={lineRef} className="view-line" aria-hidden="true" />
         </div>
         {/* Every past story, searchable (app/editions/page.tsx). */}
         <Link href="/editions" className="icon-btn head-search" aria-label="Search past stories">

@@ -21,6 +21,7 @@ import { chooseTheme } from "@/lib/theme";
 import { CATEGORY_IDS, type CategoryId } from "@/lib/types";
 import { CATEGORY_ICONS, categoryVars } from "./CategoryChip";
 import { ProfileSettings } from "./Profile";
+import { Switch } from "./Switch";
 
 /** The twelve story types as on/off chips. At least one always stays on. */
 export function TypeGrid({
@@ -191,17 +192,7 @@ export function SettingsPanel({
       <section className="settings-section" aria-labelledby={gameId}>
         <div className="settings-head">
           <Heading id={gameId}>Today&rsquo;s number</Heading>
-          <button
-            type="button"
-            role="switch"
-            aria-checked={prefs.game}
-            aria-labelledby={gameId}
-            className="switch"
-            data-on={prefs.game ? "" : undefined}
-            onClick={() => setGameShown(!prefs.game)}
-          >
-            <i aria-hidden="true" />
-          </button>
+          <Switch checked={prefs.game} onChange={setGameShown} labelledBy={gameId} />
         </div>
         <p className="settings-help">A guessing game in each day&rsquo;s stories.</p>
       </section>

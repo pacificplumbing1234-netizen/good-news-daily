@@ -1,6 +1,6 @@
 "use client";
 
-import { ArrowUpRight, Heart, Sunrise } from "lucide-react";
+import { ArrowUpRight, Sunrise } from "lucide-react";
 import { getImageProps } from "next/image";
 import { isStock, photoLoader } from "@/lib/photo";
 import Link from "next/link";
@@ -30,6 +30,7 @@ import { MasterVote } from "./MasterVote";
 import { StockCredit } from "./StockCredit";
 import { ThemeButton } from "./Theme";
 import { ProgressCount } from "./ProgressCount";
+import { LiquidHeart } from "./LiquidHeart";
 import { SaveButton } from "./SaveButton";
 import { ShareStory } from "./ShareStory";
 import { StageTag } from "./StageTag";
@@ -501,9 +502,12 @@ export const StoryCard = memo(function StoryCard({
           className="heart-burst"
           aria-hidden="true"
           style={{ left: b.x, top: b.y, "--tilt": `${b.tilt}deg` } as CSSProperties}
-          onAnimationEnd={() => setBursts((list) => list.filter((x) => x.key !== b.key))}
+          onAnimationEnd={(e) => {
+            // The liquid inside finishes first; the heart goes when its own flight ends.
+            if (e.target === e.currentTarget) setBursts((list) => list.filter((x) => x.key !== b.key));
+          }}
         >
-          <Heart />
+          <LiquidHeart />
         </span>
       ))}
 
