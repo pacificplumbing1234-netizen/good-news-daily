@@ -2,40 +2,6 @@
   "items": [
     {
       "item": {
-        "id": "a3a66ebf60d6",
-        "title": "US approves a blood test that spots early signs of cancers",
-        "url": "https://medicalxpress.com/news/2026-12-blood-early-cancers.html",
-        "sourceId": "medicalxpress",
-        "sourceName": "Medical Xpress",
-        "rssCategories": [],
-        "publishedAt": "2026-12-15T19:41:29.000Z",
-        "description": "The U.S. Food and Drug Administration on Tuesday approved a prescription blood test that uses a single draw to screen for multiple types of cancer.",
-        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/blood-test-6.jpg"
-      },
-      "score": 7,
-      "category": "health",
-      "reason": "FDA approves one blood test screening many cancers; many will",
-      "keptOn": "2026-12-16"
-    },
-    {
-      "item": {
-        "id": "d14b9de9b56c",
-        "title": "Base-editing treatment for sickle cell disease significantly reduces severe pain episodes",
-        "url": "https://medicalxpress.com/news/2026-12-base-treatment-sickle-cell-disease.html",
-        "sourceId": "medicalxpress-genetics",
-        "sourceName": "Medical Xpress",
-        "rssCategories": [],
-        "publishedAt": "2026-12-14T12:20:01.000Z",
-        "description": "Individuals living with sickle cell disease who had experienced multiple severe pain episodes over a two-year period saw that number reduced to zero following treatment with a one-time, next-generation investigational gene therapy, according to new research presented at the 68th American Society of Hematology (ASH) Annual Meeting and Exposition. The trial is the first to use a cutting-edge tool known as base editing to treat sickle cell disease.",
-        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2015/1-sicklecelldi.jpg"
-      },
-      "score": 7,
-      "category": "health",
-      "reason": "Gene therapy ends severe pain episodes in sickle cell patients",
-      "keptOn": "2026-12-14"
-    },
-    {
-      "item": {
         "id": "acf9bfb154e6",
         "title": "Adding ivosidenib to acute myeloid leukemia treatment markedly improves outcomes",
         "url": "https://medicalxpress.com/news/2026-12-adding-ivosidenib-acute-myeloid-leukemia.html",
@@ -50,6 +16,771 @@
       "category": "health",
       "reason": "Phase 3 trial markedly improves leukemia outcomes for patients with",
       "keptOn": "2026-12-14"
+    },
+    {
+      "item": {
+        "id": "f97667efff43",
+        "title": "Offshore windfarm delivers power to UK grid for first time",
+        "url": "https://www.energylivenews.com/2026/12/17/offshore-windfarm-delivers-power-to-uk-grid-for-first-time/",
+        "sourceId": "energy-live-news",
+        "sourceName": "Energy Live News",
+        "rssCategories": [
+          "Generation",
+          "Infrastructure",
+          "Net Zero",
+          "Renewable Energy",
+          "East Anglia THREE",
+          "grid",
+          "National Grid",
+          "net-zero",
+          "offshore",
+          "Renewable energy",
+          "ScottishPower",
+          "UK",
+          "uk supply chain",
+          "windfarm"
+        ],
+        "publishedAt": "2026-12-17T09:00:00.000Z",
+        "description": "The milestone comes as construction continues with a goal of 1.4GW capacity",
+        "detail": "The first power from the East Anglia THREE offshore windfarm has been delivered to the UK grid. The milestone comes as construction of the £4 billion project, one of the largest in the world, continues with a total of 85 turbines and more than 1.2GW of the planned 1.4GW capacity installed. When fully operational, the turbines are expected to produce enough electricity to power more than 1.3 million homes , which joint owner ScottishPower Renewables says will provide greater energy security for the UK. Charlie Jordan, ScottishPower Renewables CEO, said: “Generating first power is a really special moment for ScottishPower, Masdar and everyone involved in East Anglia THREE as we begin that transition from windfarm construction to operation and all the different elements come together to bring the project to life. This milestone is what it’s all about – powering our homes and businesses with homegrown, clean energy.” Almost £2 billion has been invested in the UK supply chain across all stages of THREE’s construction. The facility is ScottishPower’s first windfarm to use high-voltage direct current (HVDC), with energy transmitted from the southern North Sea to the onshore converter station at Bramford, where it connects to the national grid."
+      },
+      "score": 6,
+      "category": "energy",
+      "reason": "Large offshore windfarm delivers first power to UK grid",
+      "keptOn": "2026-12-17"
+    },
+    {
+      "item": {
+        "id": "755ee11d2464",
+        "title": "Sevabertinib shows durable responses in advanced HER2-mutant lung cancer",
+        "url": "https://www.news-medical.net/news/20261217/Sevabertinib-shows-durable-responses-in-advanced-HER2-mutant-lung-cancer.aspx",
+        "sourceId": "news-medical",
+        "sourceName": "News-Medical",
+        "rssCategories": [],
+        "publishedAt": "2026-12-17T05:24:16.000Z",
+        "description": "The oral targeted therapy sevabertinib produced durable responses and prolonged disease control in patients with advanced HER2-mutant non-small cell lung cancer (NSCLC), according to research led by investigators at The University of Texas MD Anderson Cancer Center.",
+        "imageUrl": "https://www.news-medical.net/image-handler/picture/2014/7/174318220-620x480.jpg"
+      },
+      "score": 6,
+      "category": "health",
+      "reason": "Lung cancer drug gives durable responses in trial patients",
+      "keptOn": "2026-12-17"
+    },
+    {
+      "item": {
+        "id": "b743917c55ab",
+        "title": "US Moves to Lift Ban on Supersonic Land Flights",
+        "url": "https://humanprogress.org/us-moves-to-lift-ban-on-supersonic-land-flights/",
+        "sourceId": "human-progress",
+        "sourceName": "Human Progress",
+        "rssCategories": [],
+        "publishedAt": "2026-12-17T00:57:28.000Z",
+        "description": "“US lawmakers on Monday gave final approval to legislation requiring the ​government to lift the more than 50-year ban on supersonic air ‌travel over land. The legislation requires the Federal Aviation Administration to write rules ending the ban within two years, provided no sonic boom reaches the ground. In June, the FAA proposed ​the first..."
+      },
+      "score": 6,
+      "category": "progress",
+      "reason": "Congress passes bill ending 50-year supersonic land flight ban",
+      "keptOn": "2026-12-17"
+    },
+    {
+      "item": {
+        "id": "caa922ea108a",
+        "title": "Peptide cuts weight and appetite — without side effects of GLP-1 drugs",
+        "url": "https://www.nature.com/articles/d41586-026-04072-1",
+        "sourceId": "nature",
+        "sourceName": "Nature",
+        "rssCategories": [],
+        "publishedAt": "2026-12-17T00:00:00.000Z",
+        "description": "Nature, Published online: 17 December 2026; doi:10.1038/d41586-026-04072-1 Obese mice that were given a natural molecule reduced their food intake and lost body fat but did not exhibit behaviours thought to indicate nausea."
+      },
+      "score": 6,
+      "category": "health",
+      "reason": "Obesity peptide in mice without nausea side effects; early but",
+      "keptOn": "2026-12-17"
+    },
+    {
+      "item": {
+        "id": "b14bf13ccd04",
+        "title": "Researchers Found a Completely Different Way to Make Cement. It Takes 20 Seconds and Uses Microwaves",
+        "url": "https://www.zmescience.com/research/inventions/researchers-found-a-completely-different-way-to-make-cement-it-takes-20-seconds-and-uses-microwaves/",
+        "sourceId": "zme-science",
+        "sourceName": "ZME Science",
+        "rssCategories": [
+          "Inventions",
+          "News",
+          "cement",
+          "concrete"
+        ],
+        "publishedAt": "2026-12-16T23:16:31.000Z",
+        "description": "The technology could slash cement's enormous carbon footprint.",
+        "imageUrl": "https://cdn.zmescience.com/wp-content/uploads/2026/12/ricardo-gomez-angel-9AjwOAIdsII-unsplash.jpg"
+      },
+      "score": 6,
+      "category": "science",
+      "reason": "Microwave cement method in 20 seconds could cut carbon",
+      "keptOn": "2026-12-17"
+    },
+    {
+      "item": {
+        "id": "b04eef05c702",
+        "title": "Illinois becomes first state to shield biomarker data from discrimination",
+        "url": "https://medicalxpress.com/news/2026-12-illinois-state-shield-biomarker-discrimination.html",
+        "sourceId": "medicalxpress",
+        "sourceName": "Medical Xpress",
+        "rssCategories": [],
+        "publishedAt": "2026-12-16T23:00:05.000Z",
+        "description": "A law that makes Illinois the first state to extend privacy and anti-discrimination protections to patient biomarker information goes into effect in January, a landmark development that can provide an example for other states and federal policy.",
+        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/gsu-researcher-examine.jpg"
+      },
+      "score": 6,
+      "category": "progress",
+      "reason": "State law shields patients from biomarker discrimination, a first",
+      "keptOn": "2026-12-17"
+    },
+    {
+      "item": {
+        "id": "69dbe78d4fb1",
+        "title": "New TB antibiotic ‘just has to look at mycobacteria and they die’",
+        "url": "https://news.mcmaster.ca/tb-antibiotic-saskemycin-just-has-to-look-at-mycobacteria-and-they-die/",
+        "sourceId": "mcmaster-university",
+        "sourceName": "McMaster University",
+        "rssCategories": [
+          "Health & Medicine",
+          "Health Sciences"
+        ],
+        "publishedAt": "2026-12-16T21:09:35.000Z",
+        "description": "Researchers at McMaster University have discovered a new type of antibiotic that can selectively target mycobacteria, a group of bacteria responsible for tuberculosis and other serious infectious diseases. The new drug candidate, which researchers have named saskemycin after discovering it in a bacterial isolate from soil collected from a farmer’s field in Saskatchewan, is the [...] Read More...",
+        "detail": "Researchers at McMaster University have discovered a new type of antibiotic that can selectively target mycobacteria, a group of bacteria responsible for tuberculosis and other serious infectious diseases. The new drug candidate, which researchers have named saskemycin after discovering it in a bacterial isolate from soil collected from a farmer’s field in Saskatchewan, is the first of its kind: a completely new type of molecule that attacks bacteria in a way that no existing antibiotic does. Published today in the prestigious journal Nature , the findings show that saskemycin is exceptionally potent against Mycobacterium tuberculosis and related bacteria, offering a promising starting point in the development of more effective tuberculosis treatments. “Saskemycin is the most potent antibiotic that we’ve ever isolated in my lab,” says Gerry Wright, a professor of biochemistry and biomedical sciences at McMaster and principal investigator on the new study. “It just has to look at mycobacteria and they die.” Although tuberculosis is well-controlled in several parts of the world, “it remains the deadliest bacterial disease on the planet” due to its prevalence in under-resourced settings, including Northern Canada, Wright says. In fact, according to the World Health Organization , tuberculosis claimed 1.13 million lives last year, and it is estimated that one-quarter of the global population currently has a latent — or asymptomatic — tuberculosis infection. At the same time, Wright says the emergence of extensively drug-resistant tuberculosis threatens the effectiveness of our current treatments and underscores the need for new ones. Finding saskemycin The discovery of saskemycin was more than a dozen years in the making, dating back to the early 2010s. Wright had been in dialogue with collaborator Deborah Hung, co-director of the Infectious Disease and Microbiome Program at the Broad Institute of MIT and Harvard, about working together on solutions to address..."
+      },
+      "score": 6,
+      "category": "health",
+      "reason": "New antibiotic class kills tuberculosis bacteria in lab; early but",
+      "keptOn": "2026-12-17"
+    },
+    {
+      "item": {
+        "id": "aacd0a730ca2",
+        "title": "See Glen Canyon’s Stunning Ecosystem Reborn as Lake Powell Shrinks From Drought",
+        "url": "https://www.audubon.org/magazine/glen-canyon-ecosystem-reborn-lake-powell-drought",
+        "sourceId": "audubon",
+        "sourceName": "Audubon",
+        "rssCategories": [],
+        "publishedAt": "2026-12-16T20:45:08.000Z",
+        "description": "When ecologist Seth Arens first trekked through the Glen Canyon region in 2018, he wasn’t sure what to expect: Much of the landscape had been underwater for nearly a half-century. The federal..."
+      },
+      "score": 6,
+      "category": "planet",
+      "reason": "Glen Canyon ecosystem regrowing as a large reservoir shrinks",
+      "keptOn": "2026-12-17"
+    },
+    {
+      "item": {
+        "id": "4067e65a1352",
+        "title": "Landmark Study Reveals Most Detailed Whole-Brain Blueprint of Neuronal Connectivity",
+        "url": "https://www.genengnews.com/topics/translational-medicine/landmark-study-reveals-most-detailed-whole-brain-blueprint-of-neuronal-connectivity/",
+        "sourceId": "gen",
+        "sourceName": "GEN",
+        "rssCategories": [
+          "News",
+          "Topics",
+          "Translational Medicine"
+        ],
+        "publishedAt": "2026-12-16T20:39:01.000Z",
+        "description": "Researchers have created the most comprehensive blueprint of neuronal connectivity in mouse brains, revealing intricate circuit architecture and providing an unprecedented open-access resource for advancing neuroscience, medicine, and artificial intelligence.",
+        "detail": "For well over a century, scientists have worked to “map” different regions of the brain, starting by associating specific functions with certain brain regions. However, this simplified picture masks the brain’s underlying complexity. In each brain region, many different kinds of neurons exist, each with their own molecular profiles and tree-like branching patterns. Overlooking these characteristics creates an impediment to both science and medicine—and a technologically impactful knowledge gap. Now, Partha Mitra, PhD, professor of biomathematics at Cold Spring Harbor Laboratory (CSHL) and colleagues present the most comprehensive blueprint of neuronal connectivity ever assembled for vertebrate brains. Their analysis in adult mice achieves circuit resolution an order of magnitude greater than anything previously available at the whole-brain level. “The most important outcome is not just a better understanding of the complexity underlying vertebrate brain circuitry, but rather a tremendous amount of data now accessible to other researchers,” Mitra says. This work is published in a flagship paper in Nature entitled, “ The neuronal circuit architecture of mouse brains .” This research is the product of dozens of labs working together as part of the U.S. BRAIN Initiative Cell Census Network (BICCN). By making their data freely available, the team has enabled anyone to reconstruct roughly 100,000 neurons without conducting new experiments. To trace neuronal circuitry, researchers work at an intermediate “mesoscale,” examining structures every mouse brain shares. In an earlier study, Mitra and other BICCN researchers focused on one brain region, the primary motor cortex. Now, as technology has evolved, they are able to see neuron connectivity at the whole-brain level. Tracer experiments tracked regional connections with greater specificity than previously possible. In addition, advanced microscopy and machine learning techniques aided the reconstruction of more than..."
+      },
+      "score": 6,
+      "category": "science",
+      "reason": "Most detailed open brain wiring map, a real discovery",
+      "keptOn": "2026-12-17"
+    },
+    {
+      "item": {
+        "id": "75c9009942a4",
+        "title": "Injectable Hydrogel Enables Targeted Chemoimmunotherapy for Glioblastoma",
+        "url": "https://www.insideprecisionmedicine.com/topics/oncology/injectable-hydrogel-enables-targeted-chemoimmunotherapy-for-glioblastoma/",
+        "sourceId": "inside-precision-medicine",
+        "sourceName": "Inside Precision Medicine",
+        "rssCategories": [
+          "News & Features",
+          "Oncology",
+          "Topics",
+          "Translational Research"
+        ],
+        "publishedAt": "2026-12-16T20:32:24.000Z",
+        "description": "A single dose of the drug-loaded hydrogel eliminated established tumors in at least 86% of mice across two glioblastoma models and generated lasting immune protection against further tumor growth.",
+        "detail": "Scientists have developed an injectable hydrogel that delivers a combination of chemotherapy and immunotherapy drugs directly to brain tumors, bypassing the blood-brain barrier and stimulating an antitumor immune response. In a study published today in Science Translational Medicine , a single dose of the drug-loaded hydrogel eliminated established tumors in at least 86% of mice across two models of glioblastoma and generated lasting immune protection against further tumor growth. Glioblastoma is a highly aggressive form of brain cancer; despite treatment with surgery, chemotherapy and radiation therapy, median survival is still only 15 months. The cancer almost always recurs, as tumor cells infiltrate the surrounding brain tissue, making it difficult to eliminate them without damaging healthy tissue. Developing drug-based therapies to target these residual cancer cells is particularly challenging due to the blood-brain barrier, and existing local drug delivery technologies show limitations in their ability to control drug release and penetration into the surrounding tissue. In addition, glioblastoma creates an immunosuppressive environment that reduces the efficacy of immunotherapies. To overcome these barriers, researchers from the Massachusetts Institute of Technology (MIT), Brigham and Women’s Hospital and Johns Hopkins University developed a hydrogel that adheres to brain tissue and delivers three anticancer drugs with complementary mechanisms of action. The first component is doxorubicin, a chemotherapy drug that induces immunogenic cell death, causing dying cancer cells to release tumor antigens and signals that alert the immune system. The second consists of nanoparticles carrying cyclic dinucleotides, which activate the stimulator of interferon genes (STING) pathway to promote immune cell recruitment and activation. The third is an anti-PD-1 checkpoint inhibitor that restores the ability of T cells to recognize and attack cancer. Together, these three..."
+      },
+      "score": 6,
+      "category": "health",
+      "reason": "Single dose cleared glioblastoma tumors in most mice",
+      "keptOn": "2026-12-17"
+    },
+    {
+      "item": {
+        "id": "cdfc5a6ef6fc",
+        "title": "A finger prick and a smartphone could help track heart failure at home",
+        "url": "https://medicalxpress.com/news/2026-12-finger-smartphone-track-heart-failure.html",
+        "sourceId": "medicalxpress",
+        "sourceName": "Medical Xpress",
+        "rssCategories": [],
+        "publishedAt": "2026-12-16T19:20:04.000Z",
+        "description": "Researchers from the University of Copenhagen and Duke University have developed a nanotechnology that can detect signs of heart failure with a sensitivity comparable to that of advanced laboratory analyses, but the results can be read with a smartphone camera. The technology could pave the way for an inexpensive home test for heart patients.",
+        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/new-nanotechnology-cou.jpg"
+      },
+      "score": 6,
+      "category": "health",
+      "reason": "Smartphone-readable home test could reach many heart patients",
+      "keptOn": "2026-12-17"
+    },
+    {
+      "item": {
+        "id": "c82fc84b114e",
+        "title": "The theory that Neanderthals were cannibals may be all wrong",
+        "url": "https://www.scientificamerican.com/article/the-theory-that-neanderthals-were-cannibals-may-be-all-wrong/",
+        "sourceId": "scientific-american",
+        "sourceName": "Scientific American",
+        "rssCategories": [],
+        "publishedAt": "2026-12-16T19:00:00.000Z",
+        "description": "Cut marks on Neanderthal bones differ from those made on the bones of reindeer butchered by these ancient hominins"
+      },
+      "score": 6,
+      "category": "learning",
+      "reason": "Study revises a major long-held theory about Neanderthals",
+      "keptOn": "2026-12-17"
+    },
+    {
+      "item": {
+        "id": "faafe45dfb7f",
+        "title": "Submerged Bronze Age Harbor Town Mapped",
+        "url": "https://archaeology.org/news/2026/12/16/submerged-bronze-age-harbor-town-mapped/",
+        "sourceId": "archaeology-magazine",
+        "sourceName": "Archaeology Magazine",
+        "rssCategories": [
+          "News",
+          "Bronze Age",
+          "Israel",
+          "Tel Nami",
+          "underwater"
+        ],
+        "publishedAt": "2026-12-16T19:00:00.000Z",
+        "description": "HAIFA, ISRAEL—Researchers led by Marko Runjajić of the University of Haifa have surveyed Tel Nami,...",
+        "detail": "HAIFA, ISRAEL—Researchers led by Marko Runjajić of the University of Haifa have surveyed Tel Nami, a submerged Bronze Age town off the coast of Israel in Neve Yam Bay, Phys.org reports. Stone foundations thought to have supported the mudbrick walls of residences were identified in the shallow water. Recesses in these structures may have been used as doors. To the northeast, three stone tombs were found. The team thinks these may have been part of a larger cemetery, some of which is still above water. Ten stone anchors were uncovered near two walls made of large boulders that may have supported maritime activities. “Submerged structures in the Neve Yam Bay provide key elements for appreciating the spatial distribution of the multiperiod harbor town of Tel Nami,” the researchers explained. Read the original scholarly article about this research in Antiquity . To read about traces of a sunken port town along Greece’s Saronic Gulf, go to “ The Unexpected World of the Odyssey : Maritime Mycenaean s.”"
+      },
+      "score": 6,
+      "category": "learning",
+      "reason": "Mapped submerged Bronze Age harbor town, a vivid archaeology find",
+      "keptOn": "2026-12-17"
+    },
+    {
+      "item": {
+        "id": "1b4c0f48a8f4",
+        "title": "Whole-Brain Blueprint Maps Over 25,000 Individual Neurons",
+        "url": "https://neurosciencenews.com/25000-neuron-brain-map-32491/",
+        "sourceId": "neuroscience-news",
+        "sourceName": "Neuroscience News",
+        "rssCategories": [
+          "Featured",
+          "Neurology",
+          "Neuroscience",
+          "brain mapping",
+          "brain research",
+          "CSHL",
+          "neurobiology",
+          "neurons"
+        ],
+        "publishedAt": "2026-12-16T18:41:10.000Z",
+        "description": "Moving from simple regional brain maps to detailed architectural blueprints, a new study reconstructs more than 25,000 individual neurons across the adult mouse brain, unlocking open-access data for medicine and brain-inspired AI.",
+        "imageUrl": "https://neurosciencenews.com/files/2026/12/brain-mapping-neurons-neuroscience-1155x770.jpg"
+      },
+      "score": 6,
+      "category": "science",
+      "reason": "Largest detailed mouse brain map of individual neurons, open data",
+      "keptOn": "2026-12-17"
+    },
+    {
+      "item": {
+        "id": "5b0e3d793884",
+        "title": "UN health agency certifies Bhutan malaria-free",
+        "url": "https://medicalxpress.com/news/2026-12-bhutan-certified-malaria-free.html",
+        "sourceId": "medicalxpress",
+        "sourceName": "Medical Xpress",
+        "rssCategories": [
+          "Common illnesses & Prevention"
+        ],
+        "publishedAt": "2026-12-16T18:40:05.000Z",
+        "description": "The World Health Organization certified Bhutan as malaria-free on Wednesday, following six decades of work to get on top of the disease.",
+        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/malaria-2.jpg"
+      },
+      "score": 6,
+      "category": "health",
+      "reason": "Whole country certified malaria-free after six decades of work",
+      "keptOn": "2026-12-17"
+    },
+    {
+      "item": {
+        "id": "280ddf76c522",
+        "title": "More than 80 fungal species new to Finland and hundreds of unnamed fungi found",
+        "url": "https://phys.org/news/2026-12-fungal-species-finland-hundreds-unnamed.html",
+        "sourceId": "physorg-ecology",
+        "sourceName": "Phys.org",
+        "rssCategories": [
+          "Microbiology"
+        ],
+        "publishedAt": "2026-12-16T18:00:06.000Z",
+        "description": "More than 80 fungal species have been recorded in Finland for the first time as part of a nationwide DNA survey coordinated by the University of Oulu. In addition, more than 250 fungi were found that do not yet have scientific names. DNA research is sharpening our picture of the fungal world and revealing the hidden machinery of nature.",
+        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/more-than-80-fungal-sp-3.jpg"
+      },
+      "score": 6,
+      "category": "science",
+      "reason": "Nationwide DNA survey finds 80 new fungi and 250 unnamed",
+      "keptOn": "2026-12-17"
+    },
+    {
+      "item": {
+        "id": "f14ec4c5de82",
+        "title": "BMW can’t build the new iX3 fast enough after a record start",
+        "url": "https://electrek.co/2026/12/16/bmw-cant-build-new-ix3-fast-enough-after-record-start/",
+        "sourceId": "electrek",
+        "sourceName": "Electrek",
+        "rssCategories": [
+          "News"
+        ],
+        "publishedAt": "2026-12-16T17:29:14.000Z",
+        "description": "BMW’s new iX3 is off to a record-breaking start, and it looks like the automaker has its hands full trying to keep up. It took less than a year for BMW to build its 100,000th iX3, marking the fastest production ramp-up in company history. With 800-volt technology, 400 kW fast charging, and over 430 miles of range, it’s easy to see why BMW’s first Neue Klasse EV is getting so much attention. more…",
+        "imageUrl": "https://electrek.co/wp-content/uploads/sites/3/2026/11/BMW-iX3-real-world-range.jpg?quality=82&strip=all&w=1600"
+      },
+      "score": 6,
+      "category": "energy",
+      "reason": "Record 100,000 EV production ramp, fastest in company history",
+      "keptOn": "2026-12-17"
+    },
+    {
+      "item": {
+        "id": "8597ccb4b9fb",
+        "title": "Nanotechnology brings lab-grade heart failure testing to smartphones",
+        "url": "https://www.news-medical.net/news/20261216/Nanotechnology-brings-lab-grade-heart-failure-testing-to-smartphones.aspx",
+        "sourceId": "news-medical",
+        "sourceName": "News-Medical",
+        "rssCategories": [],
+        "publishedAt": "2026-12-16T17:21:33.000Z",
+        "description": "Researchers from the University of Copenhagen and Duke University have developed a nanotechnology that can detect signs of heart failure with a sensitivity comparable to advanced laboratory analyses but read with a smartphone camera.",
+        "imageUrl": "https://www.news-medical.net/image-handler/picture/2014/7/115947381-620x480.jpg"
+      },
+      "score": 6,
+      "category": "health",
+      "reason": "Smartphone heart failure test could reach many heart patients",
+      "keptOn": "2026-12-17"
+    },
+    {
+      "item": {
+        "id": "119c3344e14c",
+        "title": "An unexpected radio signal from one of our nearest planet-hosting stars",
+        "url": "https://phys.org/news/2026-12-unexpected-radio-nearest-planet-hosting.html",
+        "sourceId": "physorg",
+        "sourceName": "Phys.org",
+        "rssCategories": [
+          "Stellar Astronomy"
+        ],
+        "publishedAt": "2026-12-16T17:20:04.000Z",
+        "description": "Astronomers have detected an unexpected radio signal from a nearby planet-hosting star, GJ 725A, just 11.5 light-years from Earth. The international team, led by the Dutch radio astronomy research institute ASTRON, observed the star at 45 megahertz using the LOFAR telescope. The researchers say this is the lowest-frequency confirmed detection of coherent radio emission from a stellar system beyond our solar system.",
+        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/unexpected-radio-signa.jpg"
+      },
+      "score": 6,
+      "category": "science",
+      "reason": "Lowest-frequency stellar radio detection beyond our solar system",
+      "keptOn": "2026-12-17"
+    },
+    {
+      "item": {
+        "id": "897a31a6d21a",
+        "title": "Clearest evidence yet of Milky Way's last 'galactic firework'",
+        "url": "https://phys.org/news/2026-12-clearest-evidence-milky-galactic-firework.html",
+        "sourceId": "physorg",
+        "sourceName": "Phys.org",
+        "rssCategories": [
+          "Galaxies & Cosmology"
+        ],
+        "publishedAt": "2026-12-16T17:00:06.000Z",
+        "description": "Around 11 billion years ago, the Milky Way experienced one of the most dramatic events in its history: a collision with another galaxy known as Gaia-Sausage-Enceladus. Now, a new study published in Monthly Notices of the Royal Astronomical Society has uncovered evidence that this ancient impact triggered a spectacular but short-lived burst of star formation at the heart of our galaxy.",
+        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/clearest-evidence-yet-2.jpg"
+      },
+      "score": 6,
+      "category": "science",
+      "reason": "Evidence of an ancient galactic collision sparking star birth",
+      "keptOn": "2026-12-17"
+    },
+    {
+      "item": {
+        "id": "085320fae95d",
+        "title": "'Bioblitz' races to document the coast's hidden life",
+        "url": "https://phys.org/news/2026-12-bioblitz-document-coast-hidden-life.html",
+        "sourceId": "physorg-biology",
+        "sourceName": "Phys.org",
+        "rssCategories": [
+          "Marine Biology"
+        ],
+        "publishedAt": "2026-12-16T16:40:08.000Z",
+        "description": "Standing calf-deep in surging tides, scientists working out of Stanford's Hopkins Marine Station collected more than 2,000 specimens representing species from marine algae to tiny worms, amphipods and other invertebrates during a weeklong \"bioblitz\" earlier this month. The field sampling event was part of the California Intertidal Biodiversity DNA Barcode Library Project, a large-scale effort to catalog the diversity of life along the state's 1,100 miles (1,770 kilometers) of coastline.",
+        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/bioblitz-races-to-docu.jpg"
+      },
+      "score": 6,
+      "category": "planet",
+      "reason": "Statewide coastline biodiversity census across 1,100 miles of California",
+      "keptOn": "2026-12-17"
+    },
+    {
+      "item": {
+        "id": "ded40e55b858",
+        "title": "Instant Solar Farms Are Coming For Your Fossil Fuels (Just Add Robots)",
+        "url": "https://cleantechnica.com/2026/12/16/ai-robots-solar-farms-fast-construction-worker-safety/",
+        "sourceId": "cleantechnica",
+        "sourceName": "CleanTechnica",
+        "rssCategories": [
+          "Clean Power",
+          "Solar Energy",
+          "Solar Power Plants",
+          "AES",
+          "AI",
+          "Robotics"
+        ],
+        "publishedAt": "2026-12-16T16:36:19.000Z",
+        "description": "AI-enabled robots are building solar farms faster than ever before, signaling that the US solar industry will continue to outpace other energy resources for new capacity additions to the nation's grid."
+      },
+      "score": 6,
+      "category": "energy",
+      "reason": "Robots building solar farms faster across the US grid",
+      "keptOn": "2026-12-17"
+    },
+    {
+      "item": {
+        "id": "2775874100e9",
+        "title": "Hidden Atlantic 'chimney' lifts deep Antarctic water more than 6,600 feet",
+        "url": "https://phys.org/news/2026-12-hidden-atlantic-chimney-deep-antarctic.html",
+        "sourceId": "physorg-environment",
+        "sourceName": "Phys.org",
+        "rssCategories": [
+          "Oceanography"
+        ],
+        "publishedAt": "2026-12-16T16:00:43.000Z",
+        "description": "Scientists have discovered a \"chimney\" of Antarctic water that rises in the Atlantic Ocean, releasing cold, nutrient-rich water.",
+        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/scientists-discover-ch.jpg"
+      },
+      "score": 6,
+      "category": "science",
+      "reason": "Ocean discovery changing understanding of global circulation and nutrients",
+      "keptOn": "2026-12-17"
+    },
+    {
+      "item": {
+        "id": "4d004081a7f4",
+        "title": "Most detailed mouse brain map yet traces the branches of individual neurons",
+        "url": "https://medicalxpress.com/news/2026-12-mouse-brain-individual-neurons.html",
+        "sourceId": "medicalxpress",
+        "sourceName": "Medical Xpress",
+        "rssCategories": [],
+        "publishedAt": "2026-12-16T16:00:41.000Z",
+        "description": "An international consortium of research institutions, including UCLA Health, has developed the most detailed map of the wiring of the mouse brain to date, giving researchers a long-sought baseline of healthy brain circuitry and potential insights into the causes of human brain disorders.",
+        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2020/neuron.jpg"
+      },
+      "score": 6,
+      "category": "science",
+      "reason": "Landmark detailed map of mouse brain wiring, a lasting baseline",
+      "keptOn": "2026-12-17"
+    },
+    {
+      "item": {
+        "id": "159e9724eeb8",
+        "title": "Surgery associated with greater weight loss than GLP-1 drugs",
+        "url": "https://medicalxpress.com/news/2026-12-surgery-greater-weight-loss-glp.html",
+        "sourceId": "medicalxpress",
+        "sourceName": "Medical Xpress",
+        "rssCategories": [
+          "Weight management"
+        ],
+        "publishedAt": "2026-12-16T16:00:34.000Z",
+        "description": "In the largest study to directly compare obesity surgery with anti-obesity medications, researchers at the University of California San Diego School of Medicine found that metabolic and bariatric surgery were associated with significantly greater weight loss over two years than the anti-obesity medications included in the study.",
+        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2022/surgery-1.jpg"
+      },
+      "score": 6,
+      "category": "health",
+      "reason": "Large study: obesity surgery beats GLP-1 drugs for two-year weight",
+      "keptOn": "2026-12-17"
+    },
+    {
+      "item": {
+        "id": "b513bc0f2eff",
+        "title": "Spacecraft aids in search for seas beyond our solar system by spotting Earth's ocean glint",
+        "url": "https://phys.org/news/2026-12-spacecraft-aids-seas-solar-earth.html",
+        "sourceId": "physorg",
+        "sourceName": "Phys.org",
+        "rssCategories": [
+          "Exoplanets & Astrobiology"
+        ],
+        "publishedAt": "2026-12-16T16:00:28.000Z",
+        "description": "Light reflected from shimmering seas of exoplanets could signal habitability. Scientists tested the technique by turning the robotic gaze of NASA's OSIRIS-APEX spacecraft to Earth. The results were published in Nature.",
+        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/nasas-osiris-apex-aids.jpg"
+      },
+      "score": 6,
+      "category": "science",
+      "reason": "Spacecraft tests method for spotting exoplanet oceans, published in Nature",
+      "keptOn": "2026-12-17"
+    },
+    {
+      "item": {
+        "id": "da331151e662",
+        "title": "A lucky soil sample yields a potent new antibiotic against TB",
+        "url": "https://www.sciencenews.org/article/soil-potent-antibiotic-tuberculosis-tb",
+        "sourceId": "science-news",
+        "sourceName": "Science News",
+        "rssCategories": [
+          "Health & Medicine"
+        ],
+        "publishedAt": "2026-12-16T16:00:00.000Z",
+        "description": "The antibiotic could shorten treatment and potentially thwart antibiotic resistance. But first researchers need to tame its toxicity problem.",
+        "imageUrl": "https://media.sciencenews.org/wp-content/uploads/sites/2/2026/12/121526_ED_newTBantibiotic_main-rev.jpg?w=800"
+      },
+      "score": 6,
+      "category": "health",
+      "reason": "New TB antibiotic could shorten treatment; still early",
+      "keptOn": "2026-12-17"
+    },
+    {
+      "item": {
+        "id": "4ea8b4f78c48",
+        "title": "Astronomers find a ghostly galaxy filled with giant stars",
+        "url": "https://www.scientificamerican.com/article/astronomers-find-a-ghostly-galaxy-filled-with-giant-stars/",
+        "sourceId": "scientific-american",
+        "sourceName": "Scientific American",
+        "rssCategories": [],
+        "publishedAt": "2026-12-16T16:00:00.000Z",
+        "description": "Born in the first billion years after the big bang, this weird galaxy has the most pristine population of early stars that anyone has ever seen"
+      },
+      "score": 6,
+      "category": "science",
+      "reason": "Rare pristine early-star galaxy discovery, notable astronomy finding",
+      "keptOn": "2026-12-17"
+    },
+    {
+      "item": {
+        "id": "c2d32d8fd814",
+        "title": "Scientists discover ‘chimney’ of Antarctic water rising in Atlantic",
+        "url": "https://news.exeter.ac.uk/faculty-of-environment-science-and-economy/scientists-discover-chimney-of-antarctic-water-rising-in-atlantic/",
+        "sourceId": "university-of-exeter",
+        "sourceName": "University of Exeter",
+        "rssCategories": [
+          "Environment",
+          "Exeter Marine",
+          "Faculty of Environment, Science and Economy",
+          "Geography",
+          "Global Systems Institute",
+          "Research news",
+          "Science",
+          "Nature",
+          "Research"
+        ],
+        "publishedAt": "2026-12-16T16:00:00.000Z",
+        "description": "Scientists have discovered a “chimney” of Antarctic water that rises in the Atlantic Ocean, releasing... Scientists discover ‘chimney’ of Antarctic water rising in Atlantic appeared first on University of Exeter News.",
+        "detail": "Scientists have discovered a “chimney” of Antarctic water that rises in the Atlantic Ocean, releasing cold, nutrient-rich water. The water rises east of the Mid-Atlantic Ridge, a huge underwater mountain in the middle of the Atlantic. The study, published in the journal Nature , comes from 22 years of data on ocean currents called the Atlantic Meridional Overturning Circulation (AMOC). Water from Antarctica is known to sink to the “abyssal zone” that fills the bottom of the Atlantic, then travels north across the Brazil Basin and the Equator. But the new study shows some of this water takes a “shortcut” along a crack on the ocean floor called the Rio de Janeiro Fracture Zone between the Brazil Basin and the Angola Basin. Having risen more than 2,000 metres – the largest rise of abyssal waters ever discovered – the water emerges in the Angola Basin. “Since the 1960s, scientists have been trying to discover how, why and where abyssal waters rise towards the surface in the AMOC,” said Dr Marie-Jose Messias, from the University of Exeter. “Our study provides a crucial piece of the answer: deep internal waves, currents and the geography of the ocean floor combine to cause an ‘upwelling’ where dense abyssal water mixes with lighter water above. “In the ‘shortcut’ we discovered, the water is then buoyant enough to join the return flow towards the Southern Ocean in a shorter timescale than previously thought.” The paper highlights the complexity of the AMOC, which plays a key role in many aspects of global climate and weather patterns, including the relatively mild climate of north-west Europe. The study is based on the 1996 release of a “tracer” gas called sulfur hexafluoride in the Brazil Basin. The tracer was released 4,000 metres down, and its rare properties mean it can be detected at very low concentrations – so water samples at different locations and depths over 22 years have allowed scientists to track water movements. Dr Herlé Mercier, of Ifremer Centre de..."
+      },
+      "score": 6,
+      "category": "science",
+      "reason": "Discovery of Antarctic water rising across the Atlantic changes ocean",
+      "keptOn": "2026-12-17"
+    },
+    {
+      "item": {
+        "id": "3b15f84b6694",
+        "title": "These Asteroids Are Spinning So Fast, They Should Self-Destruct. Why Don’t They?",
+        "url": "https://www.quantamagazine.org/these-asteroids-are-spinning-so-fast-they-should-self-destruct-why-dont-they-20261216/",
+        "sourceId": "quanta",
+        "sourceName": "Quanta Magazine",
+        "rssCategories": [
+          "Physics"
+        ],
+        "publishedAt": "2026-12-16T14:55:43.000Z",
+        "description": "Newly discovered ‘superfast rotators’ are challenging what scientists assumed about the makeup of asteroids. The post These Asteroids Are Spinning So Fast, They Should Self-Destruct. Why Don’t They? first appeared on Quanta Magazine",
+        "detail": "Imagine spinning pizza dough around with your hands: Whirl too fast, and dough will splatter across the walls. The same is thought to be true of most asteroids. \"If you spin them fast, they just disappear,\" said Dmitrii Vavilov, an astronomer at the University of Washington. But new discoveries are upending this assumption in a big way. Astronomers recently spotted dozens of asteroids spinning… Source",
+        "imageUrl": "https://www.quantamagazine.org/wp-content/uploads/2026/12/Spinning-Asteroids-cr.Raven-Jiang-Default.webp"
+      },
+      "score": 6,
+      "category": "science",
+      "reason": "Superfast spinning asteroids challenge what scientists assumed",
+      "keptOn": "2026-12-17"
+    },
+    {
+      "item": {
+        "id": "75406d6870bc",
+        "title": "Researchers give old cement second life in 60 seconds",
+        "url": "https://techxplore.com/news/2026-12-cement-life-seconds.html",
+        "sourceId": "techxplore",
+        "sourceName": "Tech Xplore",
+        "rssCategories": [
+          "Climate Tech"
+        ],
+        "publishedAt": "2026-12-16T14:46:36.000Z",
+        "description": "Products made from recycled materials usually bring to mind small, everyday items like bottles, cans and paper. But Rice University professors Jim Tour and Kai Gong have taken this idea to a much larger scale: the concrete used in buildings, roads and bridges.",
+        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/pouring-cement.jpg"
+      },
+      "score": 6,
+      "category": "science",
+      "reason": "Rapid concrete recycling method that could scale to buildings and",
+      "keptOn": "2026-12-17"
+    },
+    {
+      "item": {
+        "id": "80c1c0ec2578",
+        "title": "A buzz-worthy map: California's bee diversity revealed",
+        "url": "https://phys.org/news/2026-12-worthy-california-bee-diversity-revealed.html",
+        "sourceId": "physorg-ecology",
+        "sourceName": "Phys.org",
+        "rssCategories": [
+          "Ecology & Conservation"
+        ],
+        "publishedAt": "2026-12-16T14:40:01.000Z",
+        "description": "California is home to more than 1,700 types of native bees, which pollinate not only the Golden State's iconic wildflowers but also the farms and orchards of the nation's most valuable agricultural regions. But until now no one had mapped where these species are found across the state.",
+        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/uc-santa-barbara-relea.jpg"
+      },
+      "score": 6,
+      "category": "science",
+      "reason": "First map of 1,700 California native bee species",
+      "keptOn": "2026-12-17"
+    },
+    {
+      "item": {
+        "id": "fd872358b4e4",
+        "title": "Thailand raises residential solar rebates by 50%, lowers minimum system size",
+        "url": "https://www.pv-magazine.com/2026/12/16/thailand-raises-residential-solar-rebates-by-50-lowers-minimum-system-size/",
+        "sourceId": "pv-magazine",
+        "sourceName": "pv magazine",
+        "rssCategories": [
+          "Markets & Policy",
+          "Asia-Pacific",
+          "Highlights",
+          "Residential"
+        ],
+        "publishedAt": "2026-12-16T13:33:24.000Z",
+        "description": "Thailand’s cabinet has increased the maximum subsidy for household solar installations to THB 75,000 ($2,380) and expanded eligibility to smaller PV systems.",
+        "detail": "Thailand’s cabinet has approved revised conditions for its residential solar subsidy program, increasing the maximum financial incentive from THB 50,000 to THB 75,000 ($2,380) per household. According to an official government announcement , the amendments were proposed by the Ministry of Interior to encourage greater participation in the program. The government has also lowered the minimum eligible PV system capacity from 5 kW to 3 kW, while maintaining the maximum capacity at 10 kW. The program covers new installations and capacity expansions of existing solar systems, including rooftop, ground-mounted and floating PV installations. Battery storage systems can also qualify for financial support within the revised subsidy ceiling. Households will receive subsidies based on actual eligible installation costs, up to a maximum of THB 75,000. The cabinet has extended the registration deadline from Jan. 31 to March 31, 2027, while reducing the financial guarantee required from participating installers from THB 50,000 to THB 30,000. The program’s overall budget remains unchanged at THB 50 billion. In September, Thailand paved the way for the deployment of up to 10 GW of residential solar capacity through the launch of its one-million-household solar program. Under the initiative, participating households can also sell surplus electricity to the grid at a rate of THB 2.20/kWh over a 20-year period. The revised conditions are intended to improve the affordability of residential solar installations and accelerate the uptake of distributed renewable energy generation across the country. Thailand had around 3.3 GW of rooftop solar capacity at the end of 2024, according to data from the country’s Department of Alternative Energy Development and Efficiency. The country’s cumulative solar capacity reached 6,842 MW at the end of 2025, according to figures from the International Renewable Energy Agency (IRENA), compared to 3,388 MW at the end of 2024."
+      },
+      "score": 6,
+      "category": "energy",
+      "reason": "Thai cabinet raises household solar subsidy nationwide by 50%",
+      "keptOn": "2026-12-17"
+    },
+    {
+      "item": {
+        "id": "f631e57d0e9a",
+        "title": "Australian Outback Ranch to Become Vast Wildlife Sanctuary After UK-Based Family’s Donation",
+        "url": "https://www.goodnewsnetwork.org/australian-outback-land-to-become-vast-wildlife-sanctuary-after-uk-based-familys-donation/",
+        "sourceId": "gnn",
+        "sourceName": "Good News Network",
+        "rssCategories": [
+          "Good Earth",
+          "Australia",
+          "UK",
+          "Donation",
+          "Endangered Species",
+          "Conservation",
+          "Inspiring",
+          "Philanthropy"
+        ],
+        "publishedAt": "2026-12-16T12:30:31.000Z",
+        "description": "A former outback ranch teeming with endangered wildlife is set to be turned into a vast wildlife sanctuary. The conversion was made possible thanks to the largest sum of money ever donated by a UK philanthropist to an Australian conservation project, highlighting not only the importance of the ranch to the surrounding ecosystem, but an..."
+      },
+      "score": 6,
+      "category": "planet",
+      "reason": "Large outback ranch becoming wildlife sanctuary, record donation",
+      "keptOn": "2026-12-17"
+    },
+    {
+      "item": {
+        "id": "82d6efdd23a4",
+        "title": "California's landmark plastics law could prevent millions of tons of waste",
+        "url": "https://phys.org/news/2026-12-california-landmark-plastics-law-millions.html",
+        "sourceId": "physorg-environment",
+        "sourceName": "Phys.org",
+        "rssCategories": [
+          "Pollution & Waste"
+        ],
+        "publishedAt": "2026-12-16T12:00:07.000Z",
+        "description": "Plastic has become nearly impossible to avoid. It covers our food and fills our homes and businesses. But the sheer amount we use has consequences that extend well beyond what we see in our trash cans or on our beaches. The growing amount of plastic we produce and consume contributes to greenhouse gas emissions, strains waste systems and can leave lasting pollution burdens for communities and the environment.",
+        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/californias-landmark-p.jpg"
+      },
+      "score": 6,
+      "category": "planet",
+      "reason": "State law could cut millions of tons of plastic waste",
+      "keptOn": "2026-12-17"
+    },
+    {
+      "item": {
+        "id": "c68c136aa2f1",
+        "title": "COVID-19 vaccines generated a stunning $809 in value for every dollar spent",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261213035437.htm",
+        "sourceId": "sciencedaily-health",
+        "sourceName": "ScienceDaily",
+        "rssCategories": [],
+        "publishedAt": "2026-12-16T11:50:03.000Z",
+        "description": "COVID-19 vaccines proved to be an extraordinary economic investment, generating up to $809 in value for every dollar spent during their first year of use. An analysis of 173 countries estimated that vaccination delivered trillions of dollars in benefits by saving lives, preventing hospitalizations, and preserving productivity."
+      },
+      "score": 6,
+      "category": "health",
+      "reason": "Vaccines saved lives across 173 countries, striking value figure",
+      "keptOn": "2026-12-17"
+    },
+    {
+      "item": {
+        "id": "d9443923fe83",
+        "title": "‘Deepfake’ and ‘AI slop’ among new terms added to British Sign Language",
+        "url": "https://www.theguardian.com/society/2026/dec/16/deepfake-ai-slop-new-terms-british-sign-language",
+        "sourceId": "guardian-science",
+        "sourceName": "The Guardian",
+        "rssCategories": [
+          "Deafness and hearing loss",
+          "Society",
+          "Technology",
+          "Language",
+          "Science",
+          "AI (artificial intelligence)",
+          "UK news",
+          "Scotland"
+        ],
+        "publishedAt": "2026-12-16T11:08:31.000Z",
+        "description": "Team behind 100 new AI-related signs hope they will give deaf people greater ability to discuss the technology “Deepfake”, “AI slop” and “machine learning” have been added as terms to British Sign Language, which has been updated with 100 new AI-related words and phrases. Previously, users of BSL had to fingerspell these terms, letter by letter. A group of deaf teachers, sign linguists and computer experts, supported by the Royal Society and the University of Edinburgh, has now developed the signs. Continue reading...",
+        "imageUrl": "https://i.guim.co.uk/img/media/675d5abdec6b3c036e504e7b9fec32795c22ccf4/53_0_425_340/master/425.jpg?width=700&quality=85&auto=format&fit=max&s=2dc725c6f5e38db975f4fa059cedcc15"
+      },
+      "score": 6,
+      "category": "learning",
+      "reason": "100 new AI signs help many deaf people discuss technology",
+      "keptOn": "2026-12-17"
+    },
+    {
+      "item": {
+        "id": "ae38cb4e1569",
+        "title": "Super-fast EV chargers hit the streets in UK first",
+        "url": "https://www.energylivenews.com/2026/12/16/super-fast-ev-chargers-hit-the-streets-in-uk-first/",
+        "sourceId": "energy-live-news",
+        "sourceName": "Energy Live News",
+        "rssCategories": [
+          "EVs",
+          "Net Zero",
+          "Transportation",
+          "Be.EV",
+          "BYD",
+          "car manufacturer",
+          "charging",
+          "net-zero",
+          "public charge points",
+          "UK"
+        ],
+        "publishedAt": "2026-12-16T11:00:00.000Z",
+        "description": "The technology can charge a car from 10% to 70% in just five minutes",
+        "detail": "A new public EV charger that can charge a car from 10% to 70% in just five minutes is soon to hit the UK streets. Car manufacturer BYD has signed an agreement with public charge-point operator Be.EV to bring the FLASH charger to the country. The manufacturer says the technology delivers up to 1,500kW through a single connector , which is more than three times the power of the fastest chargers currently available. Customers won’t have to wait long to try it out either as one model is expected to arrive in the UK in early 2027 and the other in spring 2027. The five minute charging equates to 223 miles of range being added and allows for 323 miles in nine minutes. Stella Li, BYD Executive Vice President, said: “The UK is one of our most significant markets in Europe, so we’re excited to announce our first public FLASH Charging agreement here, with Be.EV. British consumers will soon experience the incredible power and convenience of FLASH Charging, breaking down the last barrier to EV adoption.” The technology isn’t just reserved for fully-electric users as BYD says plug-in hybrid car users can also benefit from using the chargers . Beyond an initial 12 charging sites by April 2027, the charge point operator is aiming to rollout around 300 sites across the UK ."
+      },
+      "score": 6,
+      "category": "energy",
+      "reason": "Chargers add 10 to 70 percent in five minutes; clear",
+      "keptOn": "2026-12-17"
     },
     {
       "item": {
@@ -157,6 +888,120 @@
       "category": "science",
       "reason": "Transistor working at 600°C is a striking technical first",
       "keptOn": "2026-12-16"
+    },
+    {
+      "item": {
+        "id": "7855d626a5f3",
+        "title": "Study Identifies a Second BCG Strain Effective in Bladder Cancer",
+        "url": "https://ascopost.com/articles/2026/12-december/study-identifies-a-second-bcg-strain-effective-in-bladder-cancer/",
+        "sourceId": "the-asco-post",
+        "sourceName": "The ASCO Post",
+        "rssCategories": [
+          "Bladder Cancer"
+        ],
+        "publishedAt": "2026-12-16T00:00:00.000Z",
+        "description": "The bacterium bacillus Calmette-Guérin (BCG) has long been the standard treatment for patients newly diagnosed with non–muscle-invasive bladder cancer (NMIBC). But the only available FDA-approved strain of BCG in use—the TICE strain—has been in chronically short supply. New results from the large SWOG S1602 clinical trial show that an alternate BCG strain now being produced in Japan is noninferior to TICE, opening the possibility that it might help relieve ongoing BCG shortages."
+      },
+      "score": 6,
+      "category": "health",
+      "reason": "Second BCG strain matches standard, easing a shortage",
+      "keptOn": "2026-12-17"
+    },
+    {
+      "item": {
+        "id": "01566a70f3a4",
+        "title": "Old blood stem cells act young again after a course of a natural peptide",
+        "url": "https://www.nature.com/articles/d41586-026-04074-z",
+        "sourceId": "nature",
+        "sourceName": "Nature",
+        "rssCategories": [],
+        "publishedAt": "2026-12-16T00:00:00.000Z",
+        "description": "Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-04074-z A molecule made by pain-sensing nerves restores youthful function in aged blood stem cells."
+      },
+      "score": 6,
+      "category": "health",
+      "reason": "Peptide rejuvenates aged blood stem cells; aging research with early",
+      "keptOn": "2026-12-17"
+    },
+    {
+      "item": {
+        "id": "079983ea8805",
+        "title": "‘Alien’s-eye view’ of Earth could be used to find other habitable planets",
+        "url": "https://www.nature.com/articles/d41586-026-03857-8",
+        "sourceId": "nature",
+        "sourceName": "Nature",
+        "rssCategories": [],
+        "publishedAt": "2026-12-16T00:00:00.000Z",
+        "description": "Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-03857-8 Space-based telescope observations of Earth have identified the telltale glint of its ocean. Applying this discovery to distant planets could find those capable of supporting life."
+      },
+      "score": 6,
+      "category": "science",
+      "reason": "Earth's ocean glint could help find habitable exoplanets",
+      "keptOn": "2026-12-17"
+    },
+    {
+      "item": {
+        "id": "13add1c278aa",
+        "title": "Potent antibiotic that targets tuberculosis-causing bacteria found in farmer’s field",
+        "url": "https://www.nature.com/articles/d41586-026-04104-w",
+        "sourceId": "nature",
+        "sourceName": "Nature",
+        "rssCategories": [],
+        "publishedAt": "2026-12-16T00:00:00.000Z",
+        "description": "Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-04104-w The oddly shaped antimicrobial jams the protein-building machinery of deadly mycobacteria."
+      },
+      "score": 6,
+      "category": "health",
+      "reason": "New antibiotic class found against TB bacteria; early lab stage",
+      "keptOn": "2026-12-17"
+    },
+    {
+      "item": {
+        "id": "e23122805a4e",
+        "title": "Evidence for superconductivity onset close to 270 K in pressurized ternary La–Sc–H",
+        "url": "https://www.nature.com/articles/s41586-026-11367-w",
+        "sourceId": "nature",
+        "sourceName": "Nature",
+        "rssCategories": [],
+        "publishedAt": "2026-12-16T00:00:00.000Z",
+        "description": "Nature, Published online: 16 December 2026; doi:10.1038/s41586-026-11367-w An in situ fabrication and transfer process based on focused-ion-beam techniques is used to synthesize lanthanum–scandium hydrides at pressures of 240–260 GPa, and their near-room-temperature superconductivity is observed."
+      },
+      "score": 6,
+      "category": "science",
+      "reason": "Evidence of near-room-temperature superconductivity; a striking lab claim",
+      "keptOn": "2026-12-17"
+    },
+    {
+      "item": {
+        "id": "7756841636d0",
+        "title": "The neuronal circuit architecture of mouse brains",
+        "url": "https://www.nature.com/articles/s41586-026-11381-y",
+        "sourceId": "nature",
+        "sourceName": "Nature",
+        "rssCategories": [],
+        "publishedAt": "2026-12-16T00:00:00.000Z",
+        "description": "Nature, Published online: 16 December 2026; doi:10.1038/s41586-026-11381-y The Brain Initiative Cell Census Network maps the entire mouse brain, including projection mapping, reconstructions of single axons and dendrites, and distributions of somata, all with cell type specificity."
+      },
+      "score": 6,
+      "category": "science",
+      "reason": "Complete mouse brain circuit atlas; a major science resource",
+      "keptOn": "2026-12-17"
+    },
+    {
+      "item": {
+        "id": "8aa0dd2e6b42",
+        "title": "Nearly pristine gas in a galaxy one billion years after the Big Bang",
+        "url": "https://www.nature.com/articles/s41586-026-11349-y",
+        "sourceId": "nature",
+        "sourceName": "Nature",
+        "rssCategories": [],
+        "publishedAt": "2026-12-16T00:00:00.000Z",
+        "description": "Nature, Published online: 16 December 2026; doi:10.1038/s41586-026-11349-y Observations from the new GHOST instrument indicate the discovery of a galaxy containing the most chemically pristine gas ever found, suggesting a top-heavy initial mass function compared with that observed in the present day."
+      },
+      "score": 6,
+      "category": "science",
+      "reason": "Record for most pristine gas found in a distant galaxy",
+      "keptOn": "2026-12-17"
     },
     {
       "item": {
@@ -688,868 +1533,6 @@
       "category": "science",
       "reason": "Discovery of explosive underwater eruptions changes what we know",
       "keptOn": "2026-12-15"
-    },
-    {
-      "item": {
-        "id": "9285fc89c305",
-        "title": "New BCG strain from Japan proves effective for treating bladder cancer",
-        "url": "https://www.news-medical.net/news/20261214/New-BCG-strain-from-Japan-proves-effective-for-treating-bladder-cancer.aspx",
-        "sourceId": "news-medical",
-        "sourceName": "News-Medical",
-        "rssCategories": [],
-        "publishedAt": "2026-12-14T19:17:48.000Z",
-        "description": "The bacterium Bacillus Calmette-Guérin (BCG) has long been the standard treatment for patients newly diagnosed with non-muscle invasive bladder cancer (NMIBC). But the only available FDA-approved strain of BCG in use – the TICE strain – has been in chronically short supply.",
-        "imageUrl": "https://www.news-medical.net/images/tags/TagImage-1940-4583911460656255915-620x480.jpg"
-      },
-      "score": 6,
-      "category": "health",
-      "reason": "New BCG strain eases shortage for bladder cancer patients",
-      "keptOn": "2026-12-14"
-    },
-    {
-      "item": {
-        "id": "78ecc519a549",
-        "title": "Betelgeuse May Have a Hidden Companion Star That Is So Close It Plows Through Its Atmosphere",
-        "url": "https://www.zmescience.com/science/news-science/betelgeuse-companion-star-2/",
-        "sourceId": "zme-science",
-        "sourceName": "ZME Science",
-        "rssCategories": [
-          "News",
-          "Space",
-          "betelgeuse",
-          "orion",
-          "Siwarha",
-          "stars"
-        ],
-        "publishedAt": "2026-12-14T19:04:42.000Z",
-        "description": "The red supergiant that marks Orion’s shoulder, has a houseguest.",
-        "imageUrl": "https://cdn.zmescience.com/wp-content/uploads/2026/11/PIG452-companion_wake6D_lrg-1170x600-1.jpg"
-      },
-      "score": 6,
-      "category": "science",
-      "reason": "Striking space discovery of a hidden companion star",
-      "keptOn": "2026-12-14"
-    },
-    {
-      "item": {
-        "id": "992d2168843f",
-        "title": "Coin-sized helicopter can lift four times its weight—a first for tiny flying robots",
-        "url": "https://techxplore.com/news/2026-12-coin-sized-helicopter-weight-tiny.html",
-        "sourceId": "techxplore",
-        "sourceName": "Tech Xplore",
-        "rssCategories": [
-          "Robotics"
-        ],
-        "publishedAt": "2026-12-14T18:40:01.000Z",
-        "description": "In industries like farming and manufacturing, tiny flying robots offer all sorts of opportunities. They can disperse across farm fields to monitor soil humidity or tuck into hard-to-reach corners of a factory to check on a possible leak. But getting devices that weigh the same as a paper clip—around 1 gram (0.04 ounces)—to power their own flight is a challenge. Larger drones use four rotors to keep themselves upright and maneuver, but shrinking motors below a certain size makes them too inefficient for flight.",
-        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/coin-sized-helicopter.jpg"
-      },
-      "score": 6,
-      "category": "science",
-      "reason": "Tiny robot first: lifts four times its weight",
-      "keptOn": "2026-12-14"
-    },
-    {
-      "item": {
-        "id": "163fdd3fc147",
-        "title": "Bennu sample reveals life's phosphorus chemistry, answering a question pursued for nearly 30 years",
-        "url": "https://phys.org/news/2026-12-bennu-sample-reveals-life-phosphorus.html",
-        "sourceId": "physorg",
-        "sourceName": "Phys.org",
-        "rssCategories": [
-          "Solar System"
-        ],
-        "publishedAt": "2026-12-14T18:20:01.000Z",
-        "description": "In the years since NASA's OSIRIS-REx mission, led by the University of Arizona, delivered a sample of the asteroid Bennu to Earth, hundreds of scientists from across the world have identified a suite of organic molecules.",
-        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/bennu-sample-reveals-l.jpg"
-      },
-      "score": 6,
-      "category": "science",
-      "reason": "Asteroid sample reveals phosphorus chemistry linked to life's origins",
-      "keptOn": "2026-12-14"
-    },
-    {
-      "item": {
-        "id": "f27e80dcce1f",
-        "title": "Multiple sclerosis: New study points to cause and route to prevention",
-        "url": "https://medicalxpress.com/news/2026-12-multiple-sclerosis-route.html",
-        "sourceId": "medicalxpress",
-        "sourceName": "Medical Xpress",
-        "rssCategories": [],
-        "publishedAt": "2026-12-14T17:40:04.000Z",
-        "description": "Yale School of Medicine researchers may have finally uncovered a fundamental cause of multiple sclerosis, an autoimmune condition in which the immune system attacks cells in the brain and spinal cord.",
-        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/multiple-sclerosis-new.jpg"
-      },
-      "score": 6,
-      "category": "health",
-      "reason": "Possible cause of MS found; early but affects many",
-      "keptOn": "2026-12-14"
-    },
-    {
-      "item": {
-        "id": "7881ef6adc73",
-        "title": "Researchers recommend review of malaria chemoprevention for children with sickle cell in malaria-endemic settings",
-        "url": "https://medicalxpress.com/news/2026-12-malaria-chemoprevention-children-sickle-cell.html",
-        "sourceId": "medicalxpress",
-        "sourceName": "Medical Xpress",
-        "rssCategories": [],
-        "publishedAt": "2026-12-14T17:00:06.000Z",
-        "description": "A new study has compared two preventive malaria medicines and found a reduction in malaria-associated hospital admissions. This is the first result to be released from the H-PRIME trial, the biggest therapeutic trial that has ever been conducted in children living with sickle cell disease anywhere in the world.",
-        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/researchers-recommend-1.jpg"
-      },
-      "score": 6,
-      "category": "health",
-      "reason": "Largest sickle cell trial shows fewer malaria hospital admissions",
-      "keptOn": "2026-12-14"
-    },
-    {
-      "item": {
-        "id": "24691e8ff018",
-        "title": "Two supermassive black holes are unusually close together in the early universe",
-        "url": "https://www.earth.com/space/two-supermassive-black-holes-are-unusually-close-together-in-the-early-universe/",
-        "sourceId": "earth-com",
-        "sourceName": "Earth.com",
-        "rssCategories": [
-          "Space"
-        ],
-        "publishedAt": "2026-12-14T15:24:00.000Z",
-        "description": "A foreground galaxy acted as a lens, revealing two actively feeding supermassive black holes that appear just 570 light-years apart in the early universe.",
-        "detail": "Astronomers have confirmed the closest known pair of actively feeding supermassive black holes from the early universe. They appear about 570 light-years apart in light that has traveled roughly 11.8 billion years to reach us. At that distance, telescopes shouldn’t be able to tell two such objects apart at all. The only reason anyone can is that a galaxy happens to sit in the line of sight, bending the light and acting as a lens. Gas obscured one of the black holes , and earlier observations left open the possibility that the signal came from a jet. The work comes from NASA’s Chandra X-ray Observatory combined with observations from the Very Large Telescope’s MUSE instrument . A galaxy as a magnifying glass The system is called MG B2016+112. The light reaching us left it when the universe was around two billion years old. That’s roughly a seventh of its current age. Resolving two objects 570 light-years apart at that distance is far beyond what any telescope can do unaided. What makes it possible is gravitational lensing: a massive object sitting between us and the source bends the light passing by, amplifying it, and spreading it out. The effect does two useful things at once. It brightens a source that would otherwise be too faint, and it increases the apparent separation between things that would otherwise blur together. It also introduces a complication. In the combined image – Chandra’s X-rays in purple, Hubble ‘s infrared in orange – three distinct X-ray sources appear. But there are only two black holes. The lensing has produced two separate images of one of them, with the galaxy doing the lensing visible near the center. The one that wasn’t supposed to be a black hole Earlier observations had established that MG B2016+112 held at least one supermassive black hole. The second object was ambiguous. Black holes fire jets of material outward at enormous speeds. A magnified jet from the first black hole could plausibly account for what was being seen, and...",
-        "imageUrl": "https://cff2.earth.com/media-2026/2026/12/14112344/black-hole-pair.jpg"
-      },
-      "score": 6,
-      "category": "science",
-      "reason": "Two black holes unusually close in early universe, a real",
-      "keptOn": "2026-12-14"
-    },
-    {
-      "item": {
-        "id": "33e446de2368",
-        "title": "Forgotten 1930s vials reveal trials that paved the way for penicillin",
-        "url": "https://medicalxpress.com/news/2026-12-forgotten-1930s-vials-reveal-trials.html",
-        "sourceId": "medicalxpress",
-        "sourceName": "Medical Xpress",
-        "rssCategories": [
-          "Women's health"
-        ],
-        "publishedAt": "2026-12-14T15:20:07.000Z",
-        "description": "A box salvaged from a hospital demolition site in West London was found to contain hundreds of intact glass vials of freeze-dried samples alongside handwritten patient records.",
-        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/forgotten-1930s-vials.jpg"
-      },
-      "score": 6,
-      "category": "learning",
-      "reason": "Vivid historical find tied to penicillin's early trials",
-      "keptOn": "2026-12-14"
-    },
-    {
-      "item": {
-        "id": "49994921fe47",
-        "title": "Cosmic ray neutron sensors sound like sci-fi. They're real and a boon to humans",
-        "url": "https://www.npr.org/2026/12/14/nx-s1-6019128/water-drought-climate-change-cosmic-ray-neutron-sensors",
-        "sourceId": "npr-health",
-        "sourceName": "NPR",
-        "rssCategories": [],
-        "publishedAt": "2026-12-14T14:33:06.000Z",
-        "description": "This emerging technology can measure soil moisture — a tremendous benefit when it comes to recovery from wildfires and raising crops in a drought.",
-        "imageUrl": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x4000+0+0/resize/6000x4000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fa8%2F21%2F9628c6ca4ce8a16a83382a19d33b%2Fground-water-10.jpg"
-      },
-      "score": 6,
-      "category": "science",
-      "reason": "Practical sensors measuring soil moisture help farmers and wildfire recovery",
-      "keptOn": "2026-12-14"
-    },
-    {
-      "item": {
-        "id": "9ab18108286d",
-        "title": "Blood-replacing transfusions improve outcomes for patients with sickle cell disease",
-        "url": "https://medicalxpress.com/news/2026-12-blood-transfusions-outcomes-patients-sickle.html",
-        "sourceId": "medicalxpress",
-        "sourceName": "Medical Xpress",
-        "rssCategories": [],
-        "publishedAt": "2026-12-14T13:40:03.000Z",
-        "description": "Adults living with sickle cell disease at high risk of poor outcomes were significantly less likely to experience unplanned hospitalizations, emergency visits, infusion center visits or death if they received monthly exchange transfusions, according to the results of a phase 3 trial presented at the 68th American Society of Hematology (ASH) Annual Meeting and Exposition. The study is published in the New England Journal of Medicine.",
-        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/iron-transfusion.jpg"
-      },
-      "score": 6,
-      "category": "health",
-      "reason": "Phase 3 trial shows clear benefit for sickle cell patients",
-      "keptOn": "2026-12-14"
-    },
-    {
-      "item": {
-        "id": "3416ee57d845",
-        "title": "GBR Anglia uses passenger trains to get ahead of track problems",
-        "url": "https://news.railbusinessdaily.com/gbr-anglia-uses-passenger-trains-to-get-ahead-of-track-problems/",
-        "sourceId": "rail-business-daily",
-        "sourceName": "Rail Business Daily",
-        "rssCategories": [
-          "Technology",
-          "Train Operating Companies"
-        ],
-        "publishedAt": "2026-12-14T11:48:25.000Z",
-        "description": "Engineers across the GBR Anglia route are now using passenger trains to identify track problems before they affect journeys. Technology solution CEMIT OnTrack has been running on c2c’s Class 357 trains since June 2025. The installation began as a 12-month trial funded by fleet-owner Angel Trains. Following this successful trial, GBR Anglia contracted CEMIT to...",
-        "detail": "Engineers across the GBR Anglia route are now using passenger trains to identify track problems before they affect journeys. Technology solution CEMIT OnTrack has been running on c2c’s Class 357 trains since June 2025. The installation began as a 12-month trial funded by fleet-owner Angel Trains. Following this successful trial, GBR Anglia contracted CEMIT to continue the service, giving its infrastructure engineers more than a year of data to date. It has now been extended to Greater Anglia’s Class 720 fleet, giving engineers a view across both networks. Both fleets were built at Derby Litchurch Lane Works, now part of Alstom. Track condition is traditionally monitored by dedicated measurement trains on a planned schedule. Between runs, problems develop unseen until they show up as a fault report or a speed restriction. With OnTrack, Where track condition is traditionally monitored by dedicated measurements trains on a planned schedule, CEMIT enables trains already running the timetable to monitor tracks every day. CEMIT said this approach supported: • Earlier warning: track degradation caught before it needs a temporary speed restriction • Better use of maintenance teams: crews sent first to where the data shows the ride is deteriorating • Proof that repairs worked, measured by the trains that run over them • A year-round view: daily data in every season builds a long-term trend, helping engineers tell normal seasonal change apart from a section that’s deteriorating • A clearer split between vehicle and track issues, because the same data shows how each unit is riding in service Mark Walker, Head of Infrastructure Monitoring at GBR Anglia, said: “Having data from trains that run over our network every day has changed how we plan. Instead of waiting for a fault report or the next measurement run, our engineers can see where the ride is starting to deteriorate and decide where to send teams first. Over the past year, that’s helped us get ahead of problems on c2c..."
-      },
-      "score": 6,
-      "category": "science",
-      "reason": "Clever working fix using passenger trains to spot track faults",
-      "keptOn": "2026-12-14"
-    },
-    {
-      "item": {
-        "id": "6d985c407c55",
-        "title": "Motion capture technology and AI turn MRI scans into 3D movies of the heart",
-        "url": "https://www.news-medical.net/news/20261214/Motion-capture-technology-and-AI-turn-MRI-scans-into-3D-movies-of-the-heart.aspx",
-        "sourceId": "news-medical",
-        "sourceName": "News-Medical",
-        "rssCategories": [],
-        "publishedAt": "2026-12-14T11:44:28.000Z",
-        "description": "Researchers at the Medical Research Council (MRC) Laboratory of Medical Sciences have carried out the largest study of how hearts beat, working with a film visual effects company and using artificial intelligence (AI) to turn more than 78,000 people's MRI scans into 3D movies of the heart in motion.",
-        "imageUrl": "https://www.news-medical.net/image-handler/picture/2019/5/futuristic_techno_design_on_background_of_supercomputer_data_center_-_Image_-_Timofeev_Vladimir_M1_402c068791b640469e416c4f55d84afe-620x480.jpg"
-      },
-      "score": 6,
-      "category": "science",
-      "reason": "Largest heart-motion study, 78,000 MRI scans turned into 3D movies",
-      "keptOn": "2026-12-14"
-    },
-    {
-      "item": {
-        "id": "f9a058f58972",
-        "title": "A true blue rose finally exists",
-        "url": "https://www.snexplores.org/article/true-blue-rose-flower-genes",
-        "sourceId": "science-news-explores",
-        "sourceName": "Science News Explores",
-        "rssCategories": [
-          "Plants"
-        ],
-        "publishedAt": "2026-12-14T11:30:00.000Z",
-        "description": "Scientists engineered roses to make blue pigments. But it took colorless helper molecules to finally get blue blooms.",
-        "detail": "“Roses are red, violets are blue,” the old poem goes. But now, thanks to science, roses can be blue, too. True blue roses were once thought impossible. Roses make red and yellow pigments — the molecules that give plants and animals various colors. But roses lacked the enzymes needed to make blue pigments. (Enzymes are proteins that help carry out chemical reactions.) Irises are a good example of naturally blue flowers. blightylad-infocus/iStock/Getty Images Plus In 2004, researchers in Japan tried to make a blue rose. The scientists worked at the Suntory Global Innovation Center in Kyoto. With gene editing , they gave a rose an enzyme to make the blue pigment called delphinidin. But the new rose was purplish. Clearly, it would take more than a blue pigment to turn the flowers blue. Irises and other naturally blue flowers make blue pigments, such as delphinidin. But they also need nearly colorless “co-pigment” molecules for their blue hue. Those helper molecules are called flavone C -glycosides. They stabilize pigments and make them appear more deeply blue. Roses don’t have the genes to make those co-pigments. So the Suntory team has now given roses the genes for those molecules, too. The scientists inserted four genes from blue flowers into a light pink rose. One gene from Canterbury bells helped the rose make multiple blue pigments. Three genes for colorless helper molecules came from other flowers (two from wishbone flowers; a third from clustered gentian). Canterbury bells were the source of several blue pigments added to the new blue roses. Orthosie/iStock/Getty Images Plus A blue hue emerged when the roses got the blue pigment malvidin and a helper called isoorientin. And the more co-pigments in the rose petals, the bluer the flowers became. These blooms were bluer than in roses engineered only to make delphinidin. The researchers announced their success on August 25. They shared the work at the 32nd International Horticultural Congress in Kyoto, Japan....",
-        "imageUrl": "https://www.snexplores.org/wp-content/uploads/sites/3/2026/12/091626_TS_blueroses_main.jpg?w=800"
-      },
-      "score": 6,
-      "category": "science",
-      "reason": "First true blue roses created through a clever scientific method",
-      "keptOn": "2026-12-14"
-    },
-    {
-      "item": {
-        "id": "75021a110962",
-        "title": "In the hunt for dark matter, Earth has an unexpected advantage",
-        "url": "https://www.earth.com/space/in-the-hunt-for-dark-matter-earth-has-an-unexpected-advantage/",
-        "sourceId": "earth-com",
-        "sourceName": "Earth.com",
-        "rssCategories": [
-          "Space"
-        ],
-        "publishedAt": "2026-12-13T23:32:39.000Z",
-        "description": "Physicists used Earth, the Sun, Jupiter and white dwarfs as dark matter traps, and Earth set tight new limits on a tiny electric charge.",
-        "detail": "Dark matter hunters bury their detectors beneath a third of a mile or more of rock. Yet a slow-moving particle would transfer too little energy to be noticed there, and a slow particle is exactly the kind a planet or a star can capture. Three physicists used the Sun, Earth, Jupiter and white dwarf stars as traps. Earth set the strongest limits so far on one possible dark matter property, a tiny electric charge, for the heavier particles they considered. Alejandro Ibarra of the Technical University of Munich , Merlin Reichard of the Korea Institute for Advanced Study , and Gaurav Tomar of Sogang University in South Korea didn’t detect dark matter. Instead, they asked what a tiny electric or magnetic property would do inside each body, and checked the answer against measurements already in hand. In an interview with Earth.com, Tomar said the result is a set of limits rather than a discovery. “Since no signal showed up, we could say at most how large those properties can be for each possible dark matter mass,” he said. “That narrows down what dark matter could be and points experiments toward where to look next.” Planets trap slow particles Dark matter makes up about 85% of the matter in the Universe, and so far it has shown itself mainly through gravity. Its particles might also carry a tiny electric charge or act like miniature magnets, too weakly for any experiment to have caught. The team considered five such properties: a tiny electric charge, a magnet-like property, and three subtler ways a particle can respond to electric and magnetic fields. In a detector , a slow particle transfers too little energy in a collision to leave a signal. Inside a planet or a star, it only needs to lose a little energy to fall below escape speed. Gravity then keeps it. Over billions of years, captured particles would accumulate near the center of the body and meet more often. If their nature allows it, pairs would annihilate, turning into other particles that either escape or heat...",
-        "imageUrl": "https://cff2.earth.com/media-2026/2026/11/13183138/dark-matter-traps.jpg"
-      },
-      "score": 6,
-      "category": "science",
-      "reason": "Novel use of Earth and Sun as dark matter detectors",
-      "keptOn": "2026-12-14"
-    },
-    {
-      "item": {
-        "id": "8c14f76ca57f",
-        "title": "ESA’s Hera performs first 90-degree deep-space maneuver without commands from Earth",
-        "url": "https://interestingengineering.com/space/esa-hera-spacecraft-onboard-cameras-navigation",
-        "sourceId": "interesting-engineering",
-        "sourceName": "Interesting Engineering",
-        "rssCategories": [
-          "Space"
-        ],
-        "publishedAt": "2026-12-13T18:08:00.000Z",
-        "description": "For the first time, the European Space Agency’s Hera spacecraft has performed a self-directed space...",
-        "detail": "For the first time, the European Space Agency’s Hera spacecraft has performed a self-directed space maneuver – without receiving directions from Earth. Hera analyzed images taken by its onboard cameras and used these to direct itself. ESA announced on Dec. 9 that autonomously changed its trajectory by 90 degrees as it orbited the larger Didymos asteroid and its small moonlet Dimorphos. Hera is orbiting at a distance of 15.5 to 18.6 miles (25 to 30 kilometers) from Didymos. Every three to four days, it performs a 90-degree rotation. Rather than receiving instructions from Earth (as typically happens), Hera performed the self-directed rotation. Hera points its antenna away from Earth while carrying out the rotations. “We were confident this would work,” said Michael Mueller, an ESA flight dynamics specialist. “But we could only confirm success a few hours later, when we resumed our scheduled communication with the spacecraft.” Hera is analyzing data on NASA’s Double Asteroid Redirection Test, or DART, mission. In 2022, DART impacted Dimorphos to assess whether it was possible to change an asteroid’s trajectory by hitting it. Hera’s images revealed that Dimorphos had a stadium-sized crater and there were hundreds of rocks surrounding both asteroids. Spacecraft executes maneuvers without ground instructions As Hera rotates its antenna to communicate with Earth, Didymos moves out of sight of the spacecraft’s cameras. Once communication has finished, Hera repoints its cameras to face Didymos again. The spacecraft maintains Didymos in its central field of view. “Hera is the first deep-space mission with this level of autonomy,” explains ESA’s GNC engineer Jesus Gil Fernandez. “We were able to perform early brief tests after launch using the Earth and Moon as an equivalent to the Didymos-Dimorphos binary system and then also during Hera’s Mars flyby, when the system autonomously locked onto dozens of surface features of the Red Planet and tracked them throughout the...",
-        "imageUrl": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/IE-ABxKK-20.jpg"
-      },
-      "score": 6,
-      "category": "science",
-      "reason": "Spacecraft's first autonomous deep-space maneuver without Earth commands",
-      "keptOn": "2026-12-13"
-    },
-    {
-      "item": {
-        "id": "4965e00c215b",
-        "title": "Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year",
-        "url": "https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year/",
-        "sourceId": "nasa",
-        "sourceName": "NASA",
-        "rssCategories": [
-          "Artemis Accords",
-          "Office of International and Interagency Relations (OIIR)"
-        ],
-        "publishedAt": "2026-12-13T16:59:26.000Z",
-        "description": "The Republic of Kazakhstan became the 79th signatory to the Artemis Accords Sunday, expanding the coalition of like-minded nations working alongside the United States to advance safe and transparent space exploration. This signature brought the number of countries joining the Artemis Accords in 2026 to a record 20, the most in a single year. Kazakhstan...",
-        "detail": "NASA Administrator Jared Isaacman, right, President Kassym-Jomart Tokayev of the Republic of Kazakhstan, center left, and Zhaslan Madiyev, Deputy Prime Minister and Minister of Artificial Intelligence and Digital Development of the Republic of Kazakhstan, upper left, are seen during a bilateral meeting during the G20 following the signing of the Artemis Accords, Sunday, Dec. 13, 2026, in Miami Beach, Fla. NASA/Joel Kowsky The Republic of Kazakhstan became the 79th signatory to the Artemis Accords Sunday, expanding the coalition of like-minded nations working alongside the United States to advance safe and transparent space exploration. This signature brought the number of countries joining the Artemis Accords in 2026 to a record 20, the most in a single year. Kazakhstan Deputy Prime Minister and Minister of Artificial Intelligence and Digital Development Zhaslan Madiyev signed the accords in Miami Beach on the sidelines of the Group of 20 Leaders’ Summit. NASA Administrator Jared Isaacman and State Department Assistant Secretary for South and Central Asian Affairs S. Paul Kapur were also present. “Kazakhstan has been at the center of humanity’s journey into space from the very beginning, and today we are proud to welcome them to the Artemis Accords and the growing coalition helping shape the future of exploration,” said Isaacman. “As we return astronauts to the Moon, establish an enduring presence there, and prepare for Mars, we have an extraordinary opportunity to build upon that legacy. It is fitting that a nation with such a remarkable place in the history of human spaceflight will now help write its next great chapter.” The signing was an official G20 deliverable for the United States and Kazakhstan, underscoring their shared efforts to promote safer, more transparent, and better-coordinated activities in space. It took place prior to a meeting between Kazakhstan President Kassym-Jomart Tokayev and Isaacman, with the historic accession formally announced in...",
-        "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/nhq202612130004-14b767.jpg?w=2048"
-      },
-      "score": 6,
-      "category": "science",
-      "reason": "Record 20 countries joined Artemis Accords in one year",
-      "keptOn": "2026-12-13"
-    },
-    {
-      "item": {
-        "id": "b6447720b876",
-        "title": "Millions of tomato seeds spent nearly six years circling Earth, then went to schools to be planted",
-        "url": "https://www.earth.com/space/millions-of-tomato-seeds-spent-nearly-six-years-circling-earth-then-went-to-schools-to-be-planted/",
-        "sourceId": "earth-com",
-        "sourceName": "Earth.com",
-        "rssCategories": [
-          "Space"
-        ],
-        "publishedAt": "2026-12-13T12:00:00.000Z",
-        "description": "After nearly six years in space, millions of tomato seeds returned to Earth, where students discovered they could still germinate and grow.",
-        "detail": "In April 1984, the space shuttle Challenger set a large satellite loose in orbit. Packed inside were 12.5 million tomato seeds. The seeds were supposed to come back within a year. Instead, they stayed in space for almost six years before a shuttle crew brought them home. Then the seeds were mailed to schools, where millions of students planted them to see whether space had changed them. A 12-sided satellite They rode aboard NASA’s Long Duration Exposure Facility , or LDEF. The 12-sided spacecraft was 30 feet (9.1 meters) long and 14 feet (4.3 meters) wide. It carried 57 experiments in 86 bays. Most tested how spacecraft materials hold up to radiation, tiny meteoroids, space debris and atomic oxygen. Challenger launched on April 6, 1984, on mission STS-41C, and the crew released LDEF the next day. Another shuttle was meant to retrieve it about a year later. Fully loaded, it weighed about 21,400 pounds (9,700 kilograms) at launch, according to NASA. Its results later helped engineers choose materials for the International Space Station and Mars rovers. Stranded by delays and disaster A shuttle retrieval was first postponed in March 1985. Then the loss of Challenger in January 1986 grounded the shuttle fleet and delayed the pickup indefinitely. Meanwhile, LDEF kept sinking. Its altitude dropped from about 250 miles (400 kilometers) at deployment to about 179 miles (286 kilometers) by the time it was retrieved. On Jan. 20, 1990, the crew of the space shuttle Columbia caught the drifting satellite and brought it back on mission STS-32. In all, LDEF’s materials had been exposed to space for 5.7 years, far longer than planned. LDEF’s tomatoes were not the first seeds to leave Earth. In 1971, Apollo 14 carried tree seeds around the Moon, and no one recorded at first where the trees were planted . Seeds stacked in canisters The tomato seeds came from the George W. Park Seed Company in Greenwood, South Carolina. The company chose the Rutgers California Supreme variety for...",
-        "imageUrl": "https://cff2.earth.com/media-2026/2026/12/11073235/Space-experiments-aboard-the-ISS-%C2%A9-NASA_ESA_DLR.jpg"
-      },
-      "score": 6,
-      "category": "science",
-      "reason": "Millions of space-flown tomato seeds grow, shared with schools",
-      "keptOn": "2026-12-13"
-    },
-    {
-      "item": {
-        "id": "d2393ce8e740",
-        "title": "The prickly grassland defender",
-        "url": "https://india.mongabay.com/short-article/2026/12/the-prickly-grassland-defender/",
-        "sourceId": "mongabay-india",
-        "sourceName": "Mongabay India",
-        "rssCategories": [],
-        "publishedAt": "2026-12-16T15:18:04.000Z",
-        "description": "Species File: Exploring India’s biodiversity, one species at a time. A new species of hedgehog, the Brandt’s hedgehog (Paraechinus hypomelas) has been described for the first time. It was identified in Jammu and Kashmir’s Rajouri-Poonch region through DNA analysis and morphological studies. Brandt’s hedgehog is native to parts of Central Asia and the Middle East....",
-        "detail": "Species File: Exploring India’s biodiversity, one species at a time. A new species of hedgehog, the Brandt’s hedgehog (Paraechinus hypomelas) has been described for the first time. It was identified in Jammu and Kashmir’s Rajouri-Poonch region through DNA analysis and morphological studies. Brandt’s hedgehog is native to parts of Central Asia and the Middle East. In India, so far, there are three other species: the Indian long-eared or collared hedgehog (Hemiechinus collaris); Indian hedgehog (Paraechinus micropus); and bare-bellied or Madras hedgehog (Paraechinus nudiventris). Hedgehogs are characterised by the abundance of small spines covering their entire body, excluding the face, legs, and underbelly, as well as their pig-like snout. Being an omnivore, they prey on insects and can consume up to 40 insects in an hour. Despite their spiky exterior, hedgehogs are prey for grassland, scrubland, and desert predators such as the Indian fox, jackal, and mongoose. The three species are listed as least concern on the IUCN’s Red List of Species, despite their population being largely unknown. In India, they are all listed in Schedule II of the Wildlife Protection Act, 1972, which prohibits their hunting. Hedgehogs play important roles in the ecosystem with their distinct ecology, dietary habits, and behaviour; they’re considered ecological indicators. They feed on soil invertebrates, so a significant decline in hedgehogs implies the quality of the environment has greatly decreased. While habitat fragmentation and land use change are the foremost threats to the species, they are also widely hunted, primarily due to superstitious beliefs surrounding...This article was originally published on Mongabay",
-        "imageUrl": "https://imgs.mongabay.com/wp-content/uploads/sites/30/2026/12/16135855/hedgehog-SF.jpg"
-      },
-      "score": 5,
-      "category": "animals",
-      "reason": "New hedgehog species described; real but a modest discovery",
-      "keptOn": "2026-12-16"
-    },
-    {
-      "item": {
-        "id": "3375b95ae462",
-        "title": "Mayo Clinic researchers help cancer-fighting viruses slip past antibodies",
-        "url": "https://www.news-medical.net/news/20261216/Mayo-Clinic-researchers-help-cancer-fighting-viruses-slip-past-antibodies.aspx",
-        "sourceId": "news-medical",
-        "sourceName": "News-Medical",
-        "rssCategories": [],
-        "publishedAt": "2026-12-16T10:34:16.000Z",
-        "description": "Mayo Clinic researchers have developed an experimental approach that could help cancer-killing viruses reach tumors even after the immune system has learned to block them.",
-        "imageUrl": "https://www.news-medical.net/image-handler/picture/2014/7/174318220-620x480.jpg"
-      },
-      "score": 5,
-      "category": "health",
-      "reason": "Early cancer virus research; real but no striking result yet",
-      "keptOn": "2026-12-16"
-    },
-    {
-      "item": {
-        "id": "3a9b31c94e44",
-        "title": "Video: Rescue robot dog switches between feet and wheels to navigate disaster zones",
-        "url": "https://interestingengineering.com/ai-robotics/rescue-robot-switches-from-feet-to-wheels",
-        "sourceId": "interesting-engineering",
-        "sourceName": "Interesting Engineering",
-        "rssCategories": [
-          "AI and Robotics"
-        ],
-        "publishedAt": "2026-12-16T10:19:22.000Z",
-        "description": "Italian researchers have created a new type of four-legged robot that can assist during emergencies,...",
-        "detail": "Italian researchers have created a new type of four-legged robot that can assist during emergencies, among other non-military tasks. The Kyon robot, developed by a team at the Italian Institute of Technology (IIT), has two arms and can walk, sense and manipulate items. During trials in mountainous areas close to the city of Genoa, it successfully moved across muddy, rocky and grassy areas whilst carrying a 22 pounds (10kg) load. It altered its walking pattern to cope with varying ground types and inclines. Separately, Kyon lifted a 33-pound (15-kilogram) barbell off the ground and raised it to a height of 3.94 feet (1.2 meters) using both arms. Modular rescue robot Designed to work across a variety of environments, Kyon integrates walking, sensing, positioning and object manipulation facilities. All the robot’s hardware and software were designed and built in-house. As mentioned above, modularity plays an important role in Kyon’s design. On each of the four legs, there is a modular interface at the knee joint. Modules can then be attached to replace the lower part of each leg – some incorporating a steerable wheel. This allows Kyon to alternate between using its legs for walking and wheels for traveling, depending on the environment and the activity it is undertaking. Fully wheeled Kyon has a mass of 209 pounds (95 kilograms) and is around 2.6 feet (80cm) tall. Each of its legs can move forwards, backward and sideways – providing three degrees of freedom. With added functionality for rotating and steering wheels attached to the legs, each leg has five degrees of freedom. The 7.9 inches (20 cm diameter) wheels allow Kyon to move sideways (without rotating its body) and rotate in place. These functions are to enhance Kyon’s ability to navigate tight spaces. AI is used to help Kyon recognize and respond to environmental variations to optimize its walking pattern. It can also self-right itself. Should one of Kyon’s legs become faulty, it can still keep itself upright...",
-        "imageUrl": "https://www.youtube.com/embed/cQknnWcvPKI"
-      },
-      "score": 5,
-      "category": "science",
-      "reason": "Rescue robot prototype; impressive but single-prototype scale",
-      "keptOn": "2026-12-16"
-    },
-    {
-      "item": {
-        "id": "7ac4d8e2c317",
-        "title": "The World’s Oldest Known Book on Recreational Origami: Discover a Remarkable 1797 Japanese Guide to Folding Paper Cranes",
-        "url": "https://www.openculture.com/2026/12/the-worlds-oldest-known-book-on-recreational-origami.html",
-        "sourceId": "open-culture",
-        "sourceName": "Open Culture",
-        "rssCategories": [
-          "Books",
-          "History"
-        ],
-        "publishedAt": "2026-12-16T10:00:43.000Z",
-        "description": "Several generations of children around the world have now grown up hearing the story of Sadako Sasaki. Just two years old when the American atomic bomb detonated a mile from her home in Hiroshima in 1945, she at first seemed miraculously uninjured; only in early adolescence did she develop the symptoms of the leukemia locally...",
-        "detail": "Several generations of children around the world have now grown up hearing the story of Sadako Sasaki . Just two years old when the American atomic bomb detonated a mile from her home in Hiroshima in 1945, she at first seemed miraculously uninjured; only in early adolescence did she develop the symptoms of the leukemia locally common enough to be called “atomic bomb disease.” In the hospital, she set about folding 1,000 paper cranes, a goal inspired by promises of wish fulfillment in Japanese folklore. Popular culture remembers Sadako as falling short of her goal before her death at age twelve; according to her family, she far exceeded it. But however many cranes she folded, her project had deep cultural roots. At the web site of the Metropolitan Museum of Art and Wikimedia Commons , you can see digitized copies of Hiden Senbazuru Orikata , or “The Secret to Folding 1,000 Cranes.” First woodblock-printed in 1797, it’s now considered the world’s oldest known book on recreational origami. As David Mitchell’s Origami Heaven has it, the origami designs in the book were created by the Buddhist monk Rokoan, whose folding caught the eye of a Kyoto writer named Akisato Rito, known for his illustrated guides to famous places. Selecting about 50 of Rokoan’s folded works for inclusion, he accompanied each with kyoka , a comic and often faintly ribald form of poetry. The book also presents the technique of renzuru , which involves cutting and folding a single sheet of paper to create numerous interconnected figures: one design produces a chain of 97 cranes. If you’ve casually tried your hand at it just once or twice, you may be surprised to learn that cutting is permissible in origami, which literally means “folding paper.” But given Japan’s centuries-old traditions of both ceremonial and recreational paper folding, the development of countless variations across eras and regions is to be expected. Renzuru is itself a specialty of Kuwana City, Rokoan’s hometown, and the...",
-        "imageUrl": "https://cdn8.openculture.com/2026/12/15185133/Screenshot-2026-12-15-at-7.03.06-PM.png"
-      },
-      "score": 5,
-      "category": "learning",
-      "reason": "Historic origami book find; interesting but limited scale",
-      "keptOn": "2026-12-16"
-    },
-    {
-      "item": {
-        "id": "719ff198d920",
-        "title": "The global oil crisis is supercharging the EV transition—it's national policy that's pumping the brakes",
-        "url": "https://techxplore.com/news/2026-12-global-oil-crisis-supercharging-ev.html",
-        "sourceId": "techxplore",
-        "sourceName": "Tech Xplore",
-        "rssCategories": [
-          "Policy & Society"
-        ],
-        "publishedAt": "2026-12-16T10:00:06.000Z",
-        "description": "The world is shifting into \"Energy Transition 2.0\"—a new era in which clean technologies can compete economically with fossil-fuel alternatives. Striking national variations in the pace of transition are less influenced by cost and technology than by government choices, say researchers.",
-        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2025/ev-charge.jpg"
-      },
-      "score": 5,
-      "category": "energy",
-      "reason": "Analysis of EV transition, no counted result",
-      "keptOn": "2026-12-16"
-    },
-    {
-      "item": {
-        "id": "fa791a95c431",
-        "title": "Heat therapy has become the hot new thing for a healthy life",
-        "url": "https://www.newscientist.com/article/2596415-heat-therapy-has-become-the-hot-new-thing-for-a-healthy-life/",
-        "sourceId": "new-scientist",
-        "sourceName": "New Scientist",
-        "rssCategories": [
-          "Alzheimer’s disease and dementia",
-          "Health",
-          "2026 news review",
-          "Temperature"
-        ],
-        "publishedAt": "2026-12-16T10:00:00.000Z",
-        "description": "Good things happen to our bodies when we get hot, which can lower the risk of heart attacks and Alzheimer’s disease – and might even help us prepare for dangerous heatwaves",
-        "imageUrl": "https://www.newscientist.com/wp-content/uploads/2026/10/SEI_318482262_81efd2.jpg"
-      },
-      "score": 5,
-      "category": "wellbeing",
-      "reason": "Heat exposure health idea; no numbers or scale",
-      "keptOn": "2026-12-16"
-    },
-    {
-      "item": {
-        "id": "0cbd8651ef8e",
-        "title": "Elephants Using Medicinal Plants on Kenya’s Mount Elgon May Treat Illness and Dose Their Calves, Local Experts Say",
-        "url": "https://happyeconews.com/elephants-using-medicinal-plants/",
-        "sourceId": "happy-eco-news",
-        "sourceName": "Happy Eco News",
-        "rssCategories": [
-          "Africa",
-          "Science"
-        ],
-        "publishedAt": "2026-12-16T09:00:00.000Z",
-        "description": "Happy Eco News Elephants Using Medicinal Plants on Kenya’s Mount Elgon May Treat Illness and Dose Their Calves, Local Experts Say Elephants using medicinal plants on Kenya’s Mount Elgon may treat illness and dose their calves, according to eight Sabaot experts, who described 35 plant species in a study calling for laboratory and long-term field testing.",
-        "detail": "Happy Eco News Elephants Using Medicinal Plants on Kenya’s Mount Elgon May Treat Illness and Dose Their Calves, Local Experts Say Reading Time: 3 minutes Elephants using medicinal plants on Kenya’s Mount Elgon may treat illness and even dose their calves, according to Indigenous Sabaot experts who have watched them for decades. Elephants using medicinal plants may have more diverse medicinal habits than scientists previously recognized, according to a study of elephants on Kenya’s Mount Elgon published in Scientific Reports in September. Researchers interviewed eight members of the Sabaot Indigenous community, including wildlife community scouts, a retired ranger, guides, and elders, each with more than 20 years of experience watching the local elephants, and the experts described 35 plant species from 23 families that elephants may use for medicinal purposes. Mount Elgon, a volcanic mountain on the Kenya-Uganda border, is a promising place to study the question. It combines some of Kenya’s highest plant diversity with extensive caves that hold mineral deposits elephants are widely believed to have helped excavate. The interviews took place between October 2023 and September 2024 across seven locations in Trans-Nzoia and Bungoma counties. Of the 39 resources the experts mentioned, 25 were explicitly named as medicine for elephants, all of them plants, and 34 have traditional medicinal uses for people. Eight plant species stood out because the experts described elephants seeking them out when visibly sick, or giving them to their young: Aloe arborescens, Bersama abyssinica, Coleus barbatus, Dombeya burgessiae, Dombeya rotundifolia, Dombeya torrida, Ficus natalensis, and Kuloa usambarensis . The most striking accounts of elephants using medicinal plants involve mothers and calves. Experts described female elephants feeding calves Aloe arborescens to boost their appetite, and mixing Coleus barbatus , Ficus natalensis , and Bersama abyssinica into their milk before...",
-        "imageUrl": "https://happyeconews.com/wp-content/uploads/2026/11/41598_2026_53610_Fig5_HTML.webp"
-      },
-      "score": 5,
-      "category": "animals",
-      "reason": "Interesting elephant study, but preliminary and narrow in reach",
-      "keptOn": "2026-12-16"
-    },
-    {
-      "item": {
-        "id": "aa9ffb4972d5",
-        "title": "Energy sector creates 1.3 million new jobs in global hiring boom",
-        "url": "https://www.energylivenews.com/2026/12/16/energy-sector-creates-1-3-million-new-jobs-in-global-hiring-boom/",
-        "sourceId": "energy-live-news",
-        "sourceName": "Energy Live News",
-        "rssCategories": [
-          "Energy Markets",
-          "Policy",
-          "energy markets",
-          "Hiring",
-          "IEA",
-          "job market",
-          "jobs",
-          "report"
-        ],
-        "publishedAt": "2026-12-16T09:00:00.000Z",
-        "description": "The global energy workforce reached 78.2 million in 2025, with electricity-related employment growing three times faster than the sector average",
-        "detail": "The global energy sector added 1.3 million jobs in 2025, bringing its total workforce to 78.2 million , according to the IEA’s new energy employability report. Electricity-related employment grew by nearly 6% in 2025, more than three times the sector average. Renewable power accounted for the largest number of new jobs in the power sector, adding 400 000 positions, while nuclear and gas-fired power recorded some of their strongest hiring rates in a decade. Electricians and other trades workers have accounted for more than two million new energy jobs since 2019 , which is more than any other occupational group. Jess Ralston, Energy Analyst at the Energy and Climate Intelligence Unit (ECIU), said: “Renewable energy and electrification are creating jobs rapidly worldwide as countries seek energy independence and look to a clean energy future. This is clearly the direction of travel globally – the question is whether the UK keeps up. “Crucially, many of these are the kinds of skilled roles that AI can’t easily replace . Here in the UK, new research released last month from Futerra Solutions Union & ECIU with analysis from CBI Economics found that more than four in five green jobs are relatively resilient to AI, while 96% of young people on green apprenticeships are training for careers less vulnerable to automation. However, similarly to global trends, there is more to be done to ensure skills and training opportunities keep pace with demand for jobs and skills we know are set to grow.” Fifteen members of the G20, accounting for nearly 60% of global employment, introduced new energy employment policies in 2025, primarily focused on workforce planning and training."
-      },
-      "score": 5,
-      "category": "energy",
-      "reason": "Global energy jobs growth, real but ordinary",
-      "keptOn": "2026-12-16"
-    },
-    {
-      "item": {
-        "id": "25372d420fad",
-        "title": "World’s first 357,000-ton wind-assisted methanol ship to carry iron ore to Brazil route",
-        "url": "https://interestingengineering.com/energy/worlds-first-methanol-dual-fuel-ore-carrier",
-        "sourceId": "interesting-engineering",
-        "sourceName": "Interesting Engineering",
-        "rssCategories": [
-          "Energy"
-        ],
-        "publishedAt": "2026-12-16T08:05:23.000Z",
-        "description": "A massive ore carrier capable of transporting 357,149 tons (325,000 metric tons) of deadweight will...",
-        "detail": "A massive ore carrier capable of transporting 357,149 tons (325,000 metric tons) of deadweight will soon ply the waters between China and Brazil, using wind to reduce its dependence on conventional marine fuel. China delivered the world’s first ore carrier to combine sail-assisted propulsion with methanol dual-fuel technology on Tuesday in Qingdao, located in the country’s eastern Shandong Province. Built by Qingdao Beihai Shipbuilding Co., Ltd., a subsidiary of China State Shipbuilding Corporation (CSSC), the vessel will primarily transport iron ore for Brazilian mining giant Vale, according to its operator Shandong Shipping Corporation. Five giant sails to cut fuel consumption Measuring 1,115 feet (339.9 meters) long and 203 feet (62 meters) wide, the vessel features five massive tiltable rotor sails, each about 115 feet (35 meters) tall and 16 feet (5 meters) in diameter. Unlike conventional sails, these cylindrical structures rotate to harness wind energy and generate additional thrust, reducing the workload on the vessel’s main propulsion system. According to Ding Maojia, the vessel’s captain, the rotor sails are expected to save more than 2,205 tons (2,000 metric tons) of fuel and reduce carbon emissions by over 6,614 tons (6,000 metric tons) annually. The vessel can also save five metric tons of fuel per day compared with its predecessor when operating at the same sailing speed, according to China Media Group (CMG). With a cargo hold capacity of 7.8 million cubic feet (220,000 cubic meters), the vessel can accommodate lower-density ores and unload cargo across multiple ports. Enough methanol for a round trip One of the standout features of the ore carrier is its ability to complete a round trip between China and Brazil using either methanol or conventional fuel oil alone. The vessel features independent storage tanks for both fuels, allowing operators to switch between them depending on availability and operational requirements. Running on methanol can...",
-        "imageUrl": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/dual-fuel-ore-carrier.jpg"
-      },
-      "score": 5,
-      "category": "energy",
-      "reason": "Wind-assisted ship is a first, but route is future",
-      "keptOn": "2026-12-16"
-    },
-    {
-      "item": {
-        "id": "964cf0718130",
-        "title": "AI has completely turned mathematics on its head",
-        "url": "https://www.newscientist.com/article/2593905-ai-has-completely-turned-mathematics-on-its-head/",
-        "sourceId": "new-scientist",
-        "sourceName": "New Scientist",
-        "rssCategories": [
-          "Mathematics",
-          "2026 news review",
-          "Artificial intelligence"
-        ],
-        "publishedAt": "2026-12-16T08:00:00.000Z",
-        "description": "Mathematical problems of increasing difficulty fell to AI during 2026, with the pace picking up until the field was overwhelmed – and even more upheaval may be on the way",
-        "imageUrl": "https://www.newscientist.com/wp-content/uploads/2026/10/SEI_317700114.jpg"
-      },
-      "score": 5,
-      "category": "science",
-      "reason": "AI math progress, but framed as upheaval, not clear good",
-      "keptOn": "2026-12-16"
-    },
-    {
-      "item": {
-        "id": "94ce261f00ae",
-        "title": "Bacteria-made cellulose turns magnetic to pull ‘forever chemical’ PFOS out of water",
-        "url": "https://interestingengineering.com/science/bacterial-cellulose-pfos-forever-chemicals-water",
-        "sourceId": "interesting-engineering",
-        "sourceName": "Interesting Engineering",
-        "rssCategories": [
-          "Science"
-        ],
-        "publishedAt": "2026-12-16T07:44:34.000Z",
-        "description": "Researchers in Quebec have turned bacterial cellulose into a magnetic material that captures PFOS, one...",
-        "detail": "Researchers in Quebec have turned bacterial cellulose into a magnetic material that captures PFOS, one of the most widespread “forever chemicals,” from water. The team at the Institut national de la recherche scientifique (INRS) reported the work in Biochemical Engineering Journal, under the title “Magnetic choline-modified bacterial cellulose for efficient PFOS adsorption.” INRS announced the findings on December 15. PFOS belongs to the PFAS family, which appears in many consumer and industrial products. These compounds are so chemically stable that they can persist in the environment for decades, contaminating water sources and raising concerns for human health and ecosystems. Growing cellulose with bacteria Professors Tarek Rouissi and Marc A. Gauthier led the study, and PhD student Esther-Nwani Eze is the first author. Eze investigated bacterial cellulose , a natural material produced by certain microorganisms that forms a microscopic mesh of fibers and is both renewable and biodegradable. The team found that combining two cellulose-producing bacterial species significantly raised cellulose output. The paper’s abstract names the strains as Komagataeibacter saccharivorans and Acetobacter tropicalis, and it puts the co-culture yield at about 11 grams per liter (0.09 pounds per gallon). Choline and magnetic particles The researchers then modified the cellulose with choline, a compound associated with essential nutrients. According to the abstract, the process involved mesylation followed by choline grafting, which produced a positively charged, or cationic, cellulose. They also added iron oxide nanoparticles about 62 nanometers wide. Those particles give the material magnetic properties, so it can be pulled from water after use, which INRS calls an important advantage for any future treatment process. The paper reports a maximum PFOS adsorption capacity of 95 milligrams per gram of material. The abstract also says the adsorbent stayed effective over five...",
-        "imageUrl": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/INRS-researchers.jpg"
-      },
-      "score": 5,
-      "category": "science",
-      "reason": "Lab material removes forever chemicals; early, not at scale",
-      "keptOn": "2026-12-16"
-    },
-    {
-      "item": {
-        "id": "53825e5ab5e8",
-        "title": "Neolithic potter grave found in China",
-        "url": "https://www.thehistoryblog.com/archives/77591",
-        "sourceId": "the-history-blog",
-        "sourceName": "The History Blog",
-        "rssCategories": [
-          "Ancient"
-        ],
-        "publishedAt": "2026-12-16T07:43:05.000Z",
-        "description": "The Neolithic grave of an individual buried with a complete set of pottery-making tools has been discovered at the Dawenkou archaeological site in Tai’an City eastern China’s Shandong Province. It is approximately 5,700 years old, a time when China’s early farming communities were beginning develop occupation specialization. The grave was unearthed in an excavation of … Read the full post →\"Neolithic potter grave found in China\"",
-        "detail": "The Neolithic grave of an individual buried with a complete set of pottery-making tools has been discovered at the Dawenkou archaeological site in Tai’an City eastern China’s Shandong Province. It is approximately 5,700 years old, a time when China’s early farming communities were beginning develop occupation specialization. The grave was unearthed in an excavation of the south bank of the Wen River which revealed the remains of settlement structures including walls, gates and postholes from the Neolithic Dawenkou culture. The excavation of the north bank found the remains of 25 dwellings from the period placed in a staggered, deliberate fashion that suggest the community made group decisions on the layout of the settlement even though the homes were built as independent spaces occupied by individuals and families, not as collective dwellings. In total, 20 graves were found in the excavation. There were a wide variety of furnishings and dimensions, from ordinary burials about the size of a body with only one of two grave goods, to large enclosures with dozens of grave goods. Tomb M78 is in the middle of the range in terms of quantity of objects buried with the deceased. Most of it was pottery placed around the head, with one large round piece with a wide upturned and a conical lid topped by a flat knob placed on top of the pelvis. The presence of a pottery-making tools are what identify him as a potter and make the grave unique.",
-        "imageUrl": "https://www.thehistoryblog.com/wp-content/uploads/2026/12/Pottery-grave.jpg"
-      },
-      "score": 5,
-      "category": "learning",
-      "reason": "One ancient grave found; interesting but a single find",
-      "keptOn": "2026-12-16"
-    },
-    {
-      "item": {
-        "id": "10f7dc0a9f59",
-        "title": "Suez wind project finishes turbines despite high-wind season",
-        "url": "https://www.esi-africa.com/news/suez-wind-project-finishes-turbines-despite-high-wind-season/",
-        "sourceId": "esi-africa",
-        "sourceName": "ESI Africa",
-        "rssCategories": [
-          "Features/Analysis",
-          "Generation",
-          "News",
-          "North Africa",
-          "Press Releases",
-          "Renewable energy",
-          "Wind",
-          "ACWA Power",
-          "Egypt",
-          "Envision Energy",
-          "wind energy",
-          "wind farm",
-          "wind turbine"
-        ],
-        "publishedAt": "2026-12-16T07:31:59.000Z",
-        "description": "Crews installed 69 Italgen turbines in around 250 days on Egypt’s Red Sea coast, in a historic oil and gas hub, as the 1.1GW project moves towards full operation.",
-        "imageUrl": "https://www.esi-africa.com/wp-content/uploads/2026/12/ipiccy_image-29.jpg"
-      },
-      "score": 5,
-      "category": "energy",
-      "reason": "Large wind project finishing turbines; ordinary construction milestone.",
-      "keptOn": "2026-12-16"
-    },
-    {
-      "item": {
-        "id": "0b714dc22e8e",
-        "title": "‘A repository for knowledge’: rare Jurassic fossils from Dorset saved for UK",
-        "url": "https://www.theguardian.com/science/2026/dec/16/rare-jurassic-fossils--dorset-saved-for-uk",
-        "sourceId": "guardian-science",
-        "sourceName": "The Guardian",
-        "rssCategories": [
-          "Palaeontology",
-          "Fossils",
-          "Science",
-          "Museums",
-          "Dinosaurs",
-          "Dorset",
-          "England",
-          "UK news"
-        ],
-        "publishedAt": "2026-12-16T06:00:31.000Z",
-        "description": "Exclusive: five museums secure collection of 81 specimens, some of which may have been discovered by pioneering fossil hunter Mary Anning In a cramped museum storeroom in Lyme Regis, Paul Davis, a palaeontologist and geology curator, is sorting through boxes in search of an object that gives a glimpse into life millions of years ago. “Here it is!” he says. “Bingo! It may not look like much to the untrained eye, but it tells an incredible story.” In the plastic box, resting on bubble wrap, are the fossilised remains of an ichthyosaur, a marine reptile that once hunted in the seas here. In its...",
-        "imageUrl": "https://i.guim.co.uk/img/media/606e1af8c8e70b258425f79d539866a3ba763036/428_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=0e60ac48cb0297d6ea2b4bc11a7c3deb"
-      },
-      "score": 5,
-      "category": "learning",
-      "reason": "Fossil collection secured for museums, modest scale",
-      "keptOn": "2026-12-16"
-    },
-    {
-      "item": {
-        "id": "2340d0592693",
-        "title": "Fish, chicken, or beef? One is linked to a 17% lower risk of depression",
-        "url": "https://www.sciencedaily.com/releases/2026/12/261215010427.htm",
-        "sourceId": "sciencedaily-health",
-        "sourceName": "ScienceDaily",
-        "rssCategories": [],
-        "publishedAt": "2026-12-16T04:25:00.000Z",
-        "description": "Could the type of meat you eat influence your risk of depression and anxiety? A review of 22 studies found that fish consumption had the most consistent links to better mental health, while poultry generally showed favorable or neutral associations. Red and processed meats presented a more complicated picture."
-      },
-      "score": 5,
-      "category": "wellbeing",
-      "reason": "Food-link study from a review; ordinary finding, not strong enough",
-      "keptOn": "2026-12-16"
-    },
-    {
-      "item": {
-        "id": "88b6db6c70ea",
-        "title": "State’s biggest wind farm hits full operation, another five projects “under construction or in development”",
-        "url": "https://reneweconomy.com.au/states-biggest-wind-farm-hits-full-operation-another-five-projects-under-construction-or-in-development/",
-        "sourceId": "reneweconomy",
-        "sourceName": "RenewEconomy",
-        "rssCategories": [
-          "Renewables",
-          "Wind",
-          "Potentia Energy",
-          "synergy",
-          "Vestas"
-        ],
-        "publishedAt": "2026-12-16T03:46:09.000Z",
-        "description": "States biggest wind farm – and one of the best-performing in the country – is now fully operational, after the addition of another 30 Vestas turbines.",
-        "imageUrl": "https://reneweconomy.com.au/wp-content/uploads/2026/12/DJI_0864-copy.jpeg"
-      },
-      "score": 5,
-      "category": "energy",
-      "reason": "One wind farm fully running; routine project switch-on",
-      "keptOn": "2026-12-16"
-    },
-    {
-      "item": {
-        "id": "c531c93112ca",
-        "title": "Vanderbilt surgeons implant first FDA-approved treatment for macular telangiectasia type 2",
-        "url": "https://www.news-medical.net/news/20261215/Vanderbilt-surgeons-implant-first-FDA-approved-treatment-for-macular-telangiectasia-type-2.aspx",
-        "sourceId": "news-medical",
-        "sourceName": "News-Medical",
-        "rssCategories": [],
-        "publishedAt": "2026-12-16T03:14:00.000Z",
-        "description": "​In October, Vanderbilt Health surgeons performed their first surgical implantation of the Encelto device, a rice grain-sized implant that prevents worsening of a retinal condition called macular telangiectasia type 2, or MacTel type 2.",
-        "imageUrl": "https://www.news-medical.net/image-handler/picture/2014/7/Iris-620x480.jpg"
-      },
-      "score": 5,
-      "category": "health",
-      "reason": "Real approval, but one hospital's first implant; narrow scale",
-      "keptOn": "2026-12-16"
-    },
-    {
-      "item": {
-        "id": "fe190ef0d9eb",
-        "title": "Researchers develop rapid test to identify counterfeit antimalarial medicines",
-        "url": "https://www.news-medical.net/news/20261215/Researchers-develop-rapid-test-to-identify-counterfeit-antimalarial-medicines.aspx",
-        "sourceId": "news-medical",
-        "sourceName": "News-Medical",
-        "rssCategories": [],
-        "publishedAt": "2026-12-16T02:45:38.000Z",
-        "description": "Malaria, a severe disease caused by Plasmodium parasites, can be life-threatening if left untreated and causes 610,000 fatalities annually, which is why early detection and timely treatments with antimalarial medications are essential.",
-        "imageUrl": "https://www.news-medical.net/image-handler/picture/2014/7/Malaria_3-620x480.jpg"
-      },
-      "score": 5,
-      "category": "health",
-      "reason": "Useful rapid test against fake malaria drugs; not yet deployed",
-      "keptOn": "2026-12-16"
-    },
-    {
-      "item": {
-        "id": "aa8b20aea088",
-        "title": "BYD’s 1,500 kW flash chargers to bring five-minute EV charging to UK drivers",
-        "url": "https://interestingengineering.com/energy/byd-flash-ev-chargers-uk-five-minute-charging",
-        "sourceId": "interesting-engineering",
-        "sourceName": "Interesting Engineering",
-        "rssCategories": [
-          "Energy",
-          "Transportation"
-        ],
-        "publishedAt": "2026-12-16T02:20:08.000Z",
-        "description": "Chinese EV giant BYD is bringing its FLASH Charging technology to the UK, promising to...",
-        "detail": "Chinese EV giant BYD is bringing its FLASH Charging technology to the UK, promising to charge compatible electric vehicles from 10 to 70 percent in just five minutes. The first installation will be at Manchester Charging Oasis. The rollout follows a partnership agreement with Be.EV, a UK public EV charging network operator. Dubbed “ready in 5, full in 9, cold add 3,” the technology delivers up to 1,500 kW through a single connector, over three times the output of the fastest EV chargers widely available in the UK today. It will be compatible with t Initially, the chargers will be compatible with three upcoming models from BYD Group’s premium brand DENZA, including the Z9GT, Z and D9 — which are expected to arrive in the UK in early 2027- as well as the BYD ATTO 8, due in spring 2027. Electric and plug-in hybrid vehicles from other automakers can also use the chargers, although charging speeds will depend on each vehicle’s maximum supported power. However, they cannot take full advantage of the technology, which requires BYD’s dedicated software and second-generation Blade Battery. Battery storage boosts charging The FLASH Charging stations use an ultra-fast-discharge energy storage system that helps to break through the local grid restrictions. The batteries recharge at lower power levels and store electricity until vehicles need a high-power boost. This allows the chargers to deliver up to 1,500 kW without requiring an equally powerful grid connection. The battery storage system can draw electricity from the grid at approximately 100 kW to 560 kW and supply the higher output needed for rapid charging. Each charging unit has two connectors and can deliver up to 1,500 kW to one vehicle or 1,000 kW per connector when charging two vehicles simultaneously. The green BYD FLASH Chargers also feature a T-shaped design with two vertically suspended cables . This arrangement keeps the connectors away from wet ground and reduces the risk of cables getting dirty or damaged...",
-        "imageUrl": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/BYD-1500-kW-flash-chargers.jpg"
-      },
-      "score": 5,
-      "category": "energy",
-      "reason": "Future UK rollout pitched by a company, not yet happened",
-      "keptOn": "2026-12-16"
-    },
-    {
-      "item": {
-        "id": "41b2c3f2a858",
-        "title": "Turkey’s autonomous underwater drone images sunken World War II-era C-47 aircraft",
-        "url": "https://interestingengineering.com/military/turkey-autonomous-underwater-drone-sunken-c47",
-        "sourceId": "interesting-engineering",
-        "sourceName": "Interesting Engineering",
-        "rssCategories": [
-          "Military"
-        ],
-        "publishedAt": "2026-12-16T01:34:47.000Z",
-        "description": "Turkey’s STM NETA 300 autonomous underwater vehicle (AUV) has captured images of a wrecked C-47...",
-        "detail": "Turkey’s STM NETA 300 autonomous underwater vehicle (AUV) has captured images of a wrecked C-47 military transport aircraft. The underwater drone, developed domestically by Turkey’s STM Defence, captured the images during a reconnaissance mission off the coast of Kaş, Antalya. With this, the vehicle has once again successfully demonstrated its ability to detect and image underwater objects in real sea conditions. STM had previously tested its underwater reconnaissance, object detection and imaging capabilities in the same area by capturing images of a submerged tank. NETA 300 captures submerged C-47 STM revealed on X that NETA 300’s recent adventure was a part of its ongoing exploration of the Mediterranean. The AUV photographed the C-47 aircraft resting off the coast of Kaş in Antalya, Turkey. The aircraft was deliberately submerged to create an artificial reef back in 2009. It initially served during the WWII era and was later transferred to the Turkish Air Force for Paratrooper drop missions. Since then, it has become a famous diving site, drawing roughly 100,000 divers per year. Previously, the underwater drone had captured images of a tank which served in the Turkish Armed Forces. The tank was deliberately submerged in 2017 after the end of its service lifecycle. STM NETA 300 ile Akdeniz’de keşif devam ediyor! İnsansız Otonom Sualtı Aracımız STM NETA 300’ün bu kez rotasında batık bir uçak vardı! Antalya – Kaş — Exploration in the Mediterranean continues with STM NETA 300! This time, our Autonomous Unmanned… pic.twitter.com/lQRtciEsTn , STM (@STMDefence) December 14, 2026 Speaking at the time, STM’s General Manager Özgür Güleryüz emphasized the growing importance of unmanned technology in future naval operations, stating : “The maritime security landscape is undergoing a significant transformation driven by advances in autonomous technologies. At STM, we combine our extensive naval engineering expertise with artificial intelligence and autonomy to develop...",
-        "imageUrl": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/Turkey-NETA-300-autonomous-unerwater-drone.jpg"
-      },
-      "score": 5,
-      "category": "learning",
-      "reason": "Single wreck image, modest discovery with little scale",
-      "keptOn": "2026-12-16"
-    },
-    {
-      "item": {
-        "id": "f5d054f587f5",
-        "title": "Tiny fossil hidden in Kansas sandstone may be the oldest known palm flower",
-        "url": "https://www.earth.com/plants/tiny-fossil-hidden-in-kansas-sandstone-may-be-the-oldest-known-palm-flower/",
-        "sourceId": "earth-com",
-        "sourceName": "Earth.com",
-        "rssCategories": [
-          "Plants"
-        ],
-        "publishedAt": "2026-12-16T01:04:06.000Z",
-        "description": "The oldest palm flower may be a fossil about 100 million years old, found by CT scan inside a Kansas rock collected over 130 years ago.",
-        "detail": "The parts of a lily or a tulip come in threes. A flower built the same way has been found inside a piece of Kansas sandstone that is about 100 million years old. The Kansas fossil is the oldest flower known to show that full pattern. The scientists who described it think it most likely came from a palm, which would make it the oldest palm flower found so far. At about 0.06 inches (1.5 millimeters) tall, the flower is no bigger than a grain of rice. It is sealed inside a rock that was collected more than 130 years ago, and it couldn’t be seen from the outside. Lilies and tulips belong to a large group of flowering plants called monocots. The group also includes palms , grasses, and orchids . “Lots of monocots have gone on to evolve more complicated variants on this, but this exhibits the features of the basic monocot flower,” said Bruce Tiffney, a professor emeritus of paleobotany at UC Santa Barbara and lead author of the study. “And we’ve got it a hundred million years ago.” Scanning for a fossil fruit The rock comes from the Dakota Sandstone of north-central Kansas , a formation best known for its fossil leaves. About 100 million years ago, the area was on the coast of a sea that stretched across today’s Great Plains. A paleobotanist named Leo Lesquereux described a fossil fruit on the rock’s surface in 1892. Today the rock is kept at the Smithsonian’s National Museum of Natural History . Steven Manchester, a paleobotanist at the Florida Museum of Natural History , borrowed it to scan that fruit. A micro-CT scanner uses X-rays to build a three-dimensional image of an object’s inside, much like a medical CT machine. Inside the sandstone, the scan showed more fossils that weren’t visible from the surface. One was a flower, about an eighth of an inch (3.2 millimeters) beneath the fruit. The flower itself decomposed long ago, according to UC Santa Barbara. Clay-rich sand had hardened around it first, which left a hollow in the rock in the shape of the flower. CT...",
-        "imageUrl": "https://cff2.earth.com/media-2026/2026/12/15200242/oldest-palm-flower.jpg"
-      },
-      "score": 5,
-      "category": "science",
-      "reason": "Fossil palm flower find; interesting but narrow and niche",
-      "keptOn": "2026-12-16"
-    },
-    {
-      "item": {
-        "id": "01d406dbccd1",
-        "title": "Local anesthetics, not painkillers, can make IUD placement less painful",
-        "url": "https://medicalxpress.com/news/2026-12-local-anesthetics-painkillers-iud-placement.html",
-        "sourceId": "medicalxpress",
-        "sourceName": "Medical Xpress",
-        "rssCategories": [
-          "Reproductive health"
-        ],
-        "publishedAt": "2026-12-16T01:00:02.000Z",
-        "description": "Pain during the placement of intrauterine devices can be effectively eased by local anesthetics, but not by painkillers, according to two new Cochrane reviews.",
-        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2022/iud.jpg"
-      },
-      "score": 5,
-      "category": "health",
-      "reason": "Useful pain relief finding, but narrow and ordinary",
-      "keptOn": "2026-12-16"
-    },
-    {
-      "item": {
-        "id": "77dacbaa0e5e",
-        "title": "World’s oldest saltwater crocodile fossil found in Taiwan",
-        "url": "https://www.newscientist.com/article/2604577-worlds-oldest-saltwater-crocodile-fossil-found-in-taiwan/",
-        "sourceId": "new-scientist",
-        "sourceName": "New Scientist",
-        "rssCategories": [
-          "Life",
-          "Palaeontology",
-          "Animals",
-          "fossils",
-          "reptiles"
-        ],
-        "publishedAt": "2026-12-16T00:01:00.000Z",
-        "description": "A fragment of jawbone matching modern saltwater crocodiles pushes back the known history of the species to more than 400,000 years ago and extends its range to the north",
-        "detail": "The world’s oldest saltwater crocodile fossil has been found in Taiwan, pushing back the species’ origins by hundreds of thousands of years. The location of the find has surprised palaeontologists because the closest living population of saltwater crocodiles is around 500 kilometres to the south in the Philippines. Read more Exquisite 66-million-year-old bird feather preserved in dinosaur dropping Saltwater crocodiles ( Crocodylus porosus ) are the world’s largest reptiles, with adult males reaching up to 6 metres long. One of the planet’s most feared predators, their modern range extends from northern Australia and New Guinea to India and Sri Lanka. Advertisement · Scroll to continue A fragment of a lower-right jawbone was found by a private collector two decades ago in Tainan City in south-western Taiwan. It was only recently donated to the Zuojhen Fossil Park, where it came to the attention of Cheng-Hsiu Tsai at the National Taiwan University and his colleagues. Previously, the oldest known saltwater crocodile fossil was from Queensland, Australia, and was dated to around 47,000 years ago. The new fossil, dated from the sediment deposits where it was collected, is thought to be between 400,000 and 800,000 years old. Free newsletter Sign up to The Earth Edition Sign up to newsletter The fossil came from an animal that would have been about 3 metres in length, meaning it was either an adult female or a sub-adult male. Although the jaw section is incomplete, the dental pattern is a match for a saltwater crocodile, says Tsai. “We confirm that this fossil is basically identical to a saltwater crocodile.” The discovery confirms that Taiwan was once a “crocodile island”, he says. All three families in the crocodilian order – Alligatoridae, Gavialidae and Crocodylidae – are present as fossils in Taiwan, but all went extinct on the island at some point. The shocking fossils that show T. rex wasn’t the king of the dinosaurs We’ve always thought that Tyrannosaurus rex was...",
-        "imageUrl": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_324213717.jpg"
-      },
-      "score": 5,
-      "category": "science",
-      "reason": "Oldest crocodile fossil; a modest scientific find",
-      "keptOn": "2026-12-16"
-    },
-    {
-      "item": {
-        "id": "60b41fb5eca8",
-        "title": "New feed database to guide climate-smart strategies in Asia, Africa",
-        "url": "https://phys.org/news/2026-12-database-climate-smart-strategies-asia.html",
-        "sourceId": "physorg-environment",
-        "sourceName": "Phys.org",
-        "rssCategories": [
-          "Agriculture & Food"
-        ],
-        "publishedAt": "2026-12-15T23:20:04.000Z",
-        "description": "Improving dairy animal nutrition in the Global South would increase food security and reduce planet-warming methane emissions, but almost all of the leading models that farmers and feed companies use to formulate livestock diets are based on data from the U.S. and Europe. Ashish Kumar, a recent postdoctoral fellow with the Cornell Atkinson Center for Sustainability and now a research associate in animal science, is leading a team that's collecting data about feed and farming practices for dairy cattle and water buffalo in India, Nepal and eight other countries in Asia and Africa—the first...",
-        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/new-feed-database-to-g.jpg"
-      },
-      "score": 5,
-      "category": "science",
-      "reason": "Database still being built; no result yet.",
-      "keptOn": "2026-12-16"
-    },
-    {
-      "item": {
-        "id": "0005622da65e",
-        "title": "First new wind turbine starts spinning at Antarctic base – world’s southernmost wind farm",
-        "url": "https://reneweconomy.com.au/first-new-wind-turbine-starts-spinning-at-antarctic-base-worlds-southernmost-wind-farm/",
-        "sourceId": "reneweconomy",
-        "sourceName": "RenewEconomy",
-        "rssCategories": [
-          "Renewables",
-          "Wind",
-          "Antarctic"
-        ],
-        "publishedAt": "2026-12-15T23:19:48.000Z",
-        "description": "The first of three wind turbines being installed at the Scott Base in Antarctica is now spinning, marking a new milestone for the world's southernmost wind farm.",
-        "imageUrl": "https://reneweconomy.com.au/wp-content/uploads/2026/12/Scott-Base-Antarctica-NZ-wind-farm.jpg"
-      },
-      "score": 5,
-      "category": "energy",
-      "reason": "One turbine spinning at Antarctic base; small scale",
-      "keptOn": "2026-12-16"
-    },
-    {
-      "item": {
-        "id": "23d6c29334a1",
-        "title": "Underground scans suggest Pompeii's first excavated villa is larger than previously thought",
-        "url": "https://phys.org/news/2026-12-underground-scans-pompeii-excavated-villa.html",
-        "sourceId": "physorg-archaeology",
-        "sourceName": "Phys.org",
-        "rssCategories": [
-          "Archaeology & Ancient History"
-        ],
-        "publishedAt": "2026-12-15T22:20:01.000Z",
-        "description": "Nearly 250 years after it was reburied, the first site excavated at Pompeii is revealing new secrets. An international team of archaeologists has found evidence that \"Villa Cicero\" is larger and more complex than previously thought, with additional structures and potentially undiscovered artwork.",
-        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/mosaic-showing-a-theat.jpg"
-      },
-      "score": 5,
-      "category": "learning",
-      "reason": "Pompeii villa scans; interesting but one site, no finds",
-      "keptOn": "2026-12-16"
     }
   ]
 }
