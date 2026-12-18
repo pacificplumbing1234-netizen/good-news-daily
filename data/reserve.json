@@ -2,6 +2,57 @@
   "items": [
     {
       "item": {
+        "id": "92179a827a0f",
+        "title": "NASA’s Roman Space Telescope just captured 300 million stars in a single image",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261212012820.htm",
+        "sourceId": "sciencedaily-science",
+        "sourceName": "ScienceDaily",
+        "rssCategories": [],
+        "publishedAt": "2026-12-17T02:57:16.000Z",
+        "description": "NASA’s Roman Space Telescope captured an astonishing 300 million stars in a single 10-billion-pixel panorama of the Milky Way, and its vision has since become even sharper. The telescope will create unprecedented cosmic movies that could uncover more than 100,000 planets, wandering worlds, and a hidden population of black holes."
+      },
+      "score": 8,
+      "category": "science",
+      "reason": "Telescope image of 300 million stars; over 100,000 planets expected",
+      "keptOn": "2026-12-18"
+    },
+    {
+      "item": {
+        "id": "e95d96e217a5",
+        "title": "Scientists turn CO₂ from thin air into plastic—and it stiffens on impact",
+        "url": "https://phys.org/news/2026-12-scientists-thin-air-plastic-stiffens.html",
+        "sourceId": "physorg-environment",
+        "sourceName": "Phys.org",
+        "rssCategories": [
+          "Materials Science"
+        ],
+        "publishedAt": "2026-12-17T21:10:03.000Z",
+        "description": "Scientists have succeeded in the decades-old goal of using carbon dioxide (CO2) as a building block for plastics. Published in Science on Dec. 17, the study led by Takuzo Aida at the RIKEN Center for Emergent Matter Science (CEMS) in Japan details how a room-temperature mixture of two compounds can capture even dilute CO₂ from the air and convert it relatively quickly into plastic.",
+        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/sustainable-plastics-m.jpg"
+      },
+      "score": 7,
+      "category": "science",
+      "reason": "Plastic made from thin-air CO2 is a real chemistry first",
+      "keptOn": "2026-12-18"
+    },
+    {
+      "item": {
+        "id": "6705f2f6d07b",
+        "title": "This Moon rock could be long-sought piece of lunar mantle",
+        "url": "https://www.nature.com/articles/d41586-026-04158-w",
+        "sourceId": "nature",
+        "sourceName": "Nature",
+        "rssCategories": [],
+        "publishedAt": "2026-12-17T00:00:00.000Z",
+        "description": "Nature, Published online: 17 December 2026; doi:10.1038/d41586-026-04158-w The rock, observed by a Japanese lander, could help scientists to determine how the Moon formed."
+      },
+      "score": 7,
+      "category": "science",
+      "reason": "Probable lunar mantle rock found; could reshape Moon formation knowledge",
+      "keptOn": "2026-12-18"
+    },
+    {
+      "item": {
         "id": "acf9bfb154e6",
         "title": "Adding ivosidenib to acute myeloid leukemia treatment markedly improves outcomes",
         "url": "https://medicalxpress.com/news/2026-12-adding-ivosidenib-acute-myeloid-leukemia.html",
@@ -16,6 +67,650 @@
       "category": "health",
       "reason": "Phase 3 trial markedly improves leukemia outcomes for patients with",
       "keptOn": "2026-12-14"
+    },
+    {
+      "item": {
+        "id": "8c14cf57ba61",
+        "title": "UK's first plastic wet wipes ban begins in Wales but enforcement is limited",
+        "url": "https://www.bbc.co.uk/news/articles/cw1mddpmd47po",
+        "sourceId": "bbc-science-environment",
+        "sourceName": "BBC News",
+        "rssCategories": [],
+        "publishedAt": "2026-12-18T06:03:26.000Z",
+        "description": "Welsh ministers say enforcement will be limited until the rest of the UK introduces bans in 2027.",
+        "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6c31/live/f8b12a10-fab9-11f1-b462-6bbda1ac84cb.jpg"
+      },
+      "score": 6,
+      "category": "planet",
+      "reason": "Wales plastic wet wipe ban now in force nationally",
+      "keptOn": "2026-12-18"
+    },
+    {
+      "item": {
+        "id": "0ee800e2afae",
+        "title": "Newly designed Alzheimer's drug restores memory and learning in mice",
+        "url": "https://www.news-medical.net/news/20261217/Newly-designed-Alzheimers-drug-restores-memory-and-learning-in-mice.aspx",
+        "sourceId": "news-medical",
+        "sourceName": "News-Medical",
+        "rssCategories": [],
+        "publishedAt": "2026-12-18T04:16:24.000Z",
+        "description": "A newly designed Alzheimer's drug improves learning and memory to healthy levels in a mouse model of the disease.",
+        "imageUrl": "https://www.news-medical.net/image-handler/picture/2016/3/Artificially_Colored_MRI_Scan_Of_Human_Brain-Daisy_Daisy_a8c5d8bbbf824bc8932308e30187510f-620x480.jpg"
+      },
+      "score": 6,
+      "category": "health",
+      "reason": "Alzheimer's drug restores memory in mice, a striking early result",
+      "keptOn": "2026-12-18"
+    },
+    {
+      "item": {
+        "id": "b6d9ed9251d3",
+        "title": "Rituximab-cyclophosphamide combination speeds disease control in severe lupus",
+        "url": "https://www.news-medical.net/news/20261217/Rituximab-cyclophosphamide-combination-speeds-disease-control-in-severe-lupus.aspx",
+        "sourceId": "news-medical",
+        "sourceName": "News-Medical",
+        "rssCategories": [],
+        "publishedAt": "2026-12-18T03:16:17.000Z",
+        "description": "The findings, published in eClinicalMedicine, provide some of the strongest real-world evidence to date supporting the joint use of rituximab and cyclophosphamide in severe systemic lupus erythematosus (SLE), and suggest that this approach may help patients gain control of their disease more quickly while reducing exposure to steroids.",
+        "imageUrl": "https://www.news-medical.net/image-handler/picture/2014/9/heart_disease_1_12c3ff20f43b43d898bf18f5689e0c7c-620x480.jpg"
+      },
+      "score": 6,
+      "category": "health",
+      "reason": "Lupus treatment combo controls disease faster, reducing steroids",
+      "keptOn": "2026-12-18"
+    },
+    {
+      "item": {
+        "id": "72e48f26fd7d",
+        "title": "Multiple micronutrient supplements in pregnancy likely cut low birth weight risk",
+        "url": "https://medicalxpress.com/news/2026-12-multiple-micronutrient-supplements-pregnancy-birth.html",
+        "sourceId": "medicalxpress",
+        "sourceName": "Medical Xpress",
+        "rssCategories": [
+          "Pregnancy"
+        ],
+        "publishedAt": "2026-12-18T01:00:01.000Z",
+        "description": "An updated review published in the Cochrane Database of Systematic Reviews has found that taking multiple micronutrient supplements (MMS) containing iron and folic acid during pregnancy probably reduces the risk of babies being born with low birth weight or small for gestational age in low- and middle-income countries, compared with iron supplementation with or without folic acid.",
+        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/pregnant-medicine.jpg"
+      },
+      "score": 6,
+      "category": "women",
+      "reason": "Pregnancy micronutrient supplements likely cut low birth weight across developing",
+      "keptOn": "2026-12-18"
+    },
+    {
+      "item": {
+        "id": "94f959bba2d2",
+        "title": "'Exomoons' thought to orbit planets beyond the solar system could be places to look for alien life",
+        "url": "https://phys.org/news/2026-12-exomoons-thought-orbit-planets-solar.html",
+        "sourceId": "physorg",
+        "sourceName": "Phys.org",
+        "rssCategories": [
+          "Exoplanets & Astrobiology"
+        ],
+        "publishedAt": "2026-12-18T00:40:06.000Z",
+        "description": "In December 2026, astronomers claimed the detection of three exomoons—moons orbiting a distant exoplanet. The findings are published in The Astrophysical Journal Letters. If confirmed, this finding would show that moons orbiting planets are not limited to our solar system.",
+        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/an-illustration-of-a-l-1.jpg"
+      },
+      "score": 6,
+      "category": "science",
+      "reason": "Claimed exomoon detections, a space discovery; unconfirmed, date odd",
+      "keptOn": "2026-12-18"
+    },
+    {
+      "item": {
+        "id": "3a7076b5d682",
+        "title": "FDA approves first blood test to detect over 50 cancers—but caveats about its effectiveness remain",
+        "url": "https://phys.org/news/2026-12-fda-blood-cancers-caveats-effectiveness.html",
+        "sourceId": "physorg",
+        "sourceName": "Phys.org",
+        "rssCategories": [
+          "Biotechnology"
+        ],
+        "publishedAt": "2026-12-18T00:20:03.000Z",
+        "description": "When a blood test comes along that claims to be able to screen for over 50 cancers at once in a single blood draw before symptoms appear—as is the case for the Galleri test, by the biotech company GRAIL—it might seem like society has a holy grail of modern medicine at its fingertips, akin to the notorious claim from Elizabeth Holmes' defunct company Theranos that it could run multiple lab tests from one drop of blood.",
+        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2025/blood-test-1.jpg"
+      },
+      "score": 6,
+      "category": "health",
+      "reason": "FDA approval of multi-cancer blood test; caveats noted",
+      "keptOn": "2026-12-18"
+    },
+    {
+      "item": {
+        "id": "4c5bd3307de0",
+        "title": "Community service linked to fewer repeat court appearances",
+        "url": "https://phys.org/news/2026-12-community-linked-court.html",
+        "sourceId": "physorg",
+        "sourceName": "Phys.org",
+        "rssCategories": [
+          "Politics & Law"
+        ],
+        "publishedAt": "2026-12-17T23:40:04.000Z",
+        "description": "People who receive a community service order instead of a short prison term are less likely to be convicted again afterward and stay employed longer on average. This is shown by research by associate professor Hilde Wermink and colleagues involving more than 20,000 convicted individuals.",
+        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/fewer-repeat-court-app.jpg"
+      },
+      "score": 6,
+      "category": "progress",
+      "reason": "Study of over 20,000 people: community service reduces reconvictions",
+      "keptOn": "2026-12-18"
+    },
+    {
+      "item": {
+        "id": "a75326d664a3",
+        "title": "Audubon Celebrates the Protection of Kâpânyâw Sîpiy under Moose Cree Law",
+        "url": "https://www.audubon.org/canada/news/audubon-celebrates-protection-of-kapanyaw-sipiy-under-moose-cree-law",
+        "sourceId": "audubon",
+        "sourceName": "Audubon",
+        "rssCategories": [],
+        "publishedAt": "2026-12-17T22:51:37.000Z",
+        "description": "On December 9, 2026, The Moose Cree First Nation declared that Kâpânyâw Sîpiy (the North French River Watershed) will remain free from industrial development. It demonstrates the land..."
+      },
+      "score": 6,
+      "category": "planet",
+      "reason": "Large watershed declared protected from industrial development by First Nation",
+      "keptOn": "2026-12-18"
+    },
+    {
+      "item": {
+        "id": "063ff4740ae7",
+        "title": "Fossil burrow in Germany yields nearly complete tetrapod skeleton from 294 million years ago",
+        "url": "https://phys.org/news/2026-12-fossil-burrow-germany-yields-tetrapod.html",
+        "sourceId": "physorg",
+        "sourceName": "Phys.org",
+        "rssCategories": [
+          "Paleontology & Fossils"
+        ],
+        "publishedAt": "2026-12-17T20:50:02.000Z",
+        "description": "An extraordinary fossil discovery at the Bromacker fossil site in Thuringia offers new insights into the behavior of early tetrapods: the skeleton of an approximately one-meter-long Diadectes absitus was discovered in the fossilized fill of a burrow. The find shows that large terrestrial vertebrates were using burrows and underground chambers as early as 294 million years ago—around 40 million years earlier than previously documented by comparable fossils.",
+        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/bromacker-early-tetrap-1.jpg"
+      },
+      "score": 6,
+      "category": "science",
+      "reason": "Fossil find pushes early burrowing back 40 million years",
+      "keptOn": "2026-12-18"
+    },
+    {
+      "item": {
+        "id": "2536e755feb6",
+        "title": "Targeted Therapy Shows Durable Responses in HER2-Mutant Lung Cancer",
+        "url": "https://www.insideprecisionmedicine.com/topics/oncology/targeted-therapy-shows-durable-responses-in-her2-mutant-lung-cancer/",
+        "sourceId": "inside-precision-medicine",
+        "sourceName": "Inside Precision Medicine",
+        "rssCategories": [
+          "News & Features",
+          "Oncology",
+          "Precision Medicine",
+          "Topics"
+        ],
+        "publishedAt": "2026-12-17T20:40:58.000Z",
+        "description": "Sevabertinib achieved an objective response in 75% of previously untreated patients with advanced HER2-mutant non-small cell lung cancer.",
+        "detail": "Results from the Phase I/II SOHO-01 clinical trial showed that the oral targeted therapy sevabertinib achieved an objective response in 75% of previously untreated patients with advanced HER2-mutant non-small cell lung cancer (NSCLC). Published in The New England Journal of Medicine , the findings also demonstrated antitumor activity in patients with brain metastases and identified molecular changes that may contribute to treatment resistance. Mutations in the human epidermal growth factor receptor 2 ( HER2 ) gene, occurring in approximately 1–6% of patients with NSCLC, can drive cancer progression by activating signaling pathways that promote cell growth and survival. While the development of HER2-targeted therapies has expanded treatment options for these patients, many eventually experience disease progression. “Targeted therapies have transformed outcomes for patients with HER2-mutant lung cancer, but resistance remains the biggest challenge to achieving long-term disease control,” said principal investigator Xiuning Le, MD, PhD, associate professor of Thoracic/Head and Neck Medical Oncology at The University of Texas MD Anderson Cancer Center. “By identifying the molecular changes that emerge as tumors adapt to treatment, we can begin developing more precise strategies to extend the benefits of targeted therapy and improve outcomes for patients.” Sevabertinib is a tyrosine kinase inhibitor designed to selectively block mutant HER2 signaling while minimizing interference with normal epidermal growth factor receptor (EGFR) signaling. Earlier findings from the SOHO-01 trial supported the drug’s accelerated FDA approval for certain patients with locally advanced or metastatic HER2-mutant NSCLC. The latest results provide further evidence of its potential as a first-line treatment. In the SOHO-01 trial, patients with advanced HER2-mutant NSCLC received 20mg of sevabertinib twice daily. Among 73 previously untreated patients, more than 90% experienced some degree of..."
+      },
+      "score": 6,
+      "category": "health",
+      "reason": "Lung cancer drug shrinks tumors in 75% of patients",
+      "keptOn": "2026-12-18"
+    },
+    {
+      "item": {
+        "id": "60acdd43aee3",
+        "title": "Most Small Near-Earth Asteroids Are Spinning Wildly Fast",
+        "url": "https://www.universetoday.com/articles/most-small-near-earth-asteroids-are-spinning-wildly-fast",
+        "sourceId": "universe-today",
+        "sourceName": "Universe Today",
+        "rssCategories": [],
+        "publishedAt": "2026-12-17T20:39:47.000Z",
+        "description": "Traditionally, people think of asteroids as stoic pieces of rock slowly moving through space. They’re often depicted that way in videos, and for the bigger examples of them in the solar system, that image is largely correct. But at smaller scales, the rules change completely, at least according to a study published in Astronomy & Astrophysics earlier this year by astronomers using the newly commissioned Two-meter Twin Telescope (TTT) at the Teide Observatory in Spain. According to the paper, the vast majority of small asteroids near Earth are rotating extremely quickly.",
+        "imageUrl": "https://www.universetoday.com/article_images/PIA26587_20261217_203929.jpg"
+      },
+      "score": 6,
+      "category": "science",
+      "reason": "Study finds most small near-Earth asteroids spin surprisingly fast",
+      "keptOn": "2026-12-18"
+    },
+    {
+      "item": {
+        "id": "160eae465668",
+        "title": "Greater Weight Loss with Surgery over GLP-1 Medication",
+        "url": "https://www.insideprecisionmedicine.com/topics/precision-medicine/greater-weight-loss-with-surgery-over-glp-1-medication/",
+        "sourceId": "inside-precision-medicine",
+        "sourceName": "Inside Precision Medicine",
+        "rssCategories": [
+          "News & Features",
+          "Patient Care",
+          "Precision Medicine",
+          "Topics"
+        ],
+        "publishedAt": "2026-12-17T19:41:55.000Z",
+        "description": "The participants included over 2.3 million adults with severe obesity across the U.S. to compare the total body weight loss between the MBS and GLP-1 RA therapies in adults after two years.",
+        "detail": "Obesity is a challenging chronic health condition that is linked to heart disease, stroke, some cancers, and sleep apnea among other conditions. The number of options which can help individuals lose weight is growing. Comparisons of the effectiveness of these treatment options is vital for healthcare professionals as well as patients. Researchers from the University of California San Diego School of Medicine recently published a two-year study in JAMA Surgery comparing surgery for weight loss to medicinal intervention. The authors wrote, “Both metabolic and bariatric surgery (MBS) and glucagon-like peptide-1 receptor agonists (GLP-1 RAs) are effective treatments for obesity, but comparative effectiveness data across specific procedures and pharmacologic agents are limited.” “Patients and physicians have more effective anti-obesity treatment options than ever before, but there has been limited information comparing these therapies in real-world clinical settings,” said first author Nicholas Neel, MD, general surgery resident at UC San Diego School of Medicine. “This study provides a clearer picture of what patients can expect from surgery and medications outside highly controlled clinical trials.” Neel and his colleagues obtained and analyzed national electronic health records from the Epic Cosmos database from January 2016 through December 2025. The participants included over 2.3 million adults with severe obesity—defined in the study as a body mass index of over 35—across the United States to compare the total body weight loss between the MBS and GLP-1 RA therapies in adults after two years. Patients with prior MBS, diabetes, or concurrent dual-cohort membership were excluded from the analysis. Of the 2,350,768 patients in the study, “230,467 (9.8%) underwent MBS and 2,120,301 (90.2%) initiated GLP-1 RA therapy. Among those receiving GLP-1 RAs, semaglutide was most commonly prescribed (1,306,963 [61.6%]), followed by combination therapy (431,971 [20.4%]),..."
+      },
+      "score": 6,
+      "category": "health",
+      "reason": "Large study of 2.3 million adults on obesity treatments",
+      "keptOn": "2026-12-18"
+    },
+    {
+      "item": {
+        "id": "ea13e7893c7b",
+        "title": "Claude uncovers tens of thousands of wild biological clues across the tree of life",
+        "url": "https://interestingengineering.com/ai-robotics/claude-conjectures-genome-search-biological-discoveries",
+        "sourceId": "interesting-engineering",
+        "sourceName": "Interesting Engineering",
+        "rssCategories": [
+          "AI and Robotics",
+          "Health"
+        ],
+        "publishedAt": "2026-12-17T19:40:38.000Z",
+        "description": "Anthropic says its Claude models have identified tens of thousands of promising biological discoveries. They...",
+        "detail": "Anthropic says its Claude models have identified tens of thousands of promising biological discoveries. They were derived from publicly available genomic data and could point researchers towards new molecular tools and previously overlooked biological processes. The company has published a catalog called ‘Claude Conjectures’ covering organisms across the tree of life, spanning bacteria and viruses to animals and humans. Anthropic stresses that the findings remain unconfirmed. The entries present evidence supporting specific claims and outline experiments that could establish whether they hold up. Unusual genetic codes emerge Claude has identified potential biological systems that interpret genetic sequences differently. Most organisms read genetic information in groups of three DNA letters, but some candidates appear to read four, eight, or even 16 letters together. Other findings hint at viruses that use unfamiliar DNA letters and bacteria that incorporate previously unrecognized amino acids. We’ve worked with Claude to produce tens of thousands of candidate discoveries in molecular biology. We’re now sharing the first several hundred of these Claude Conjectures—and providing up to $100m in grant funding for scientists to test them. https://t.co/HtT3We1ZCj pic.twitter.com/kA71HFnQiu , Anthropic (@AnthropicAI) December 17, 2026 Another discovery involves human cells and their handling of RNA, which challenges our understanding. Researchers have long understood that viral enzymes break down RNA when cells detect viral infections. Anthropic’s research identified evidence that the human cells may actually stitch some of these RNA fragments together after antiviral enzymes break them apart. The newly formed molecule can then help alert the immune system to a viral infection. The catalog also identifies a bacterium that may rewrite sections of its genetic material using 137 stored DNA templates. Such biological mechanisms could offer researchers new approaches to...",
+        "imageUrl": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/Anthropic-claude-conjectures-biological-discoveries-genomic-research.jpg"
+      },
+      "score": 6,
+      "category": "science",
+      "reason": "AI finds tens of thousands of possible biological discoveries",
+      "keptOn": "2026-12-18"
+    },
+    {
+      "item": {
+        "id": "3dc2fedc0250",
+        "title": "Physicists Beamed Light From a Flying Plane to a Single Atom in a Quantum Internet First",
+        "url": "https://www.zmescience.com/science/physics/light-flying-plane-single-atom/",
+        "sourceId": "zme-science",
+        "sourceName": "ZME Science",
+        "rssCategories": [
+          "News",
+          "Physics",
+          "quantum computers",
+          "quantum encryption",
+          "quantum internet"
+        ],
+        "publishedAt": "2026-12-17T19:08:39.000Z",
+        "description": "It's a closer to building a quantum internet that spans the planet.",
+        "imageUrl": "https://cdn.zmescience.com/wp-content/uploads/2026/12/ross-parmly-rf6ywHVkrlY-unsplash.jpg"
+      },
+      "score": 6,
+      "category": "science",
+      "reason": "First light sent from a plane to an atom; quantum",
+      "keptOn": "2026-12-18"
+    },
+    {
+      "item": {
+        "id": "0017b149f647",
+        "title": "Ancient humans' failed escape from Africa reveals clues to our origins",
+        "url": "https://phys.org/news/2026-12-ancient-humans-africa-reveals-clues.html",
+        "sourceId": "physorg-archaeology",
+        "sourceName": "Phys.org",
+        "rssCategories": [
+          "Anthropology"
+        ],
+        "publishedAt": "2026-12-17T19:00:01.000Z",
+        "description": "An international study involving an Adelaide University researcher has uncovered new evidence of an ancient human migration that ended in failure, shedding light on one of the greatest mysteries of human evolution. Archaeologists have long wondered why the earliest human migrations out of Africa cannot be traced in the genetic ancestry of people living today.",
+        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/ancient-humans-failed.jpg"
+      },
+      "score": 6,
+      "category": "learning",
+      "reason": "Discovery reshaping knowledge of early human migration out of Africa",
+      "keptOn": "2026-12-18"
+    },
+    {
+      "item": {
+        "id": "d86c9ce16040",
+        "title": "AI May Have Solved Several Longstanding Math Problems",
+        "url": "https://humanprogress.org/ai-may-have-solved-several-longstanding-math-problems/",
+        "sourceId": "human-progress",
+        "sourceName": "Human Progress",
+        "rssCategories": [],
+        "publishedAt": "2026-12-17T18:46:06.000Z",
+        "description": "“OpenAI has released a remarkable series of preprints that seem to crack a series of outstanding problems in number theory. Posted on 12 December on GitHub, the preprints include a confirmation of the abc conjecture — a problem concerning addition and multiplication that has been the subject of a drawn-out drama for more than a...",
+        "detail": "“OpenAI has released a remarkable series of preprints that seem to crack a series of outstanding problems in number theory. Posted on 12 December on GitHub, the preprints include a confirmation of the abc conjecture — a problem concerning addition and multiplication that has been the subject of a drawn-out drama for more than a decade — as well as OpenAI’s own proof of an extended version of the Riemann hypothesis. As of 15 December, some of the results had been independently verified. Researchers say that the most surprising aspect of this latest batch is that all of the results seem to be interconnected, and they build upon work OpenAI had released in the field of computational complexity theory. This is a branch of theoretical computer science that studies the efficiency of algorithms, and the limits to how quickly a problem can be solved in principle — which has relevance for cybersecurity. Among OpenAI’s latest preprints is the strong form of a conjecture in algebraic geometry formulated in the 1980s by Paul Vojta of the University of California at Berkeley, which, if true, would simplify a large chunk of the theory of numbers. 'If you had asked me a year ago, I would have said this result was 200 years away,' says Taylor Dupuy, a mathematician at the University of Vermont in Burlington.” From Nature ."
+      },
+      "score": 6,
+      "category": "science",
+      "reason": "Possible major math breakthrough, though claims still need verification",
+      "keptOn": "2026-12-18"
+    },
+    {
+      "item": {
+        "id": "93c9ffed0af0",
+        "title": "mRNA Vaccine May Delay Bladder Cancer’s Return",
+        "url": "https://humanprogress.org/mrna-vaccine-may-delay-bladder-cancers-return/",
+        "sourceId": "human-progress",
+        "sourceName": "Human Progress",
+        "rssCategories": [],
+        "publishedAt": "2026-12-17T18:45:16.000Z",
+        "description": "“An experimental mRNA vaccine appeared to delay bladder cancer from returning in an early analysis of a clinical trial, the therapy’s developers, Merck and Moderna, announced on Thursday. The preliminary results come from an ongoing midstage study that is not designed to provide conclusive evidence of whether the therapy is effective. The early look at...",
+        "detail": "“An experimental mRNA vaccine appeared to delay bladder cancer from returning in an early analysis of a clinical trial, the therapy’s developers, Merck and Moderna, announced on Thursday. The preliminary results come from an ongoing midstage study that is not designed to provide conclusive evidence of whether the therapy is effective. The early look at the results offers hope — but not yet proof — that an approach that has generated huge investment and excitement may work against multiple cancers. Merck and Moderna announced the interim results in a news release, without providing numbers that would indicate how much patients appear to have benefited. The results have not yet undergone statistical analysis or peer review in a medical journal.” From New York Times ."
+      },
+      "score": 6,
+      "category": "health",
+      "reason": "Early cancer vaccine trial results for a common cancer, not",
+      "keptOn": "2026-12-18"
+    },
+    {
+      "item": {
+        "id": "a36dc4fe0667",
+        "title": "Simple treatment could help more women keep their breast implants after cancer surgery",
+        "url": "https://medicalxpress.com/news/2026-12-simple-treatment-women-breast-implants.html",
+        "sourceId": "medicalxpress",
+        "sourceName": "Medical Xpress",
+        "rssCategories": [
+          "Women's health"
+        ],
+        "publishedAt": "2026-12-17T18:00:13.000Z",
+        "description": "For women undergoing breast reconstruction after breast cancer or risk-reducing mastectomy, losing an implant can mean further surgery, prolonged recovery and sometimes abandoning reconstruction altogether. Now, researchers from the University of Copenhagen and six Danish hospitals have shown that washing the breast implant and surrounding tissue with antibiotics during surgery can reduce the risk of implant loss by approximately one-third.",
+        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/simple-treatment-could.jpg"
+      },
+      "score": 6,
+      "category": "health",
+      "reason": "Antibiotic washing cuts implant loss by a third for many",
+      "keptOn": "2026-12-18"
+    },
+    {
+      "item": {
+        "id": "21f1472df2a0",
+        "title": "Personal stories more effective than statistics in encouraging young adults to seek mental health help",
+        "url": "https://medicalxpress.com/news/2026-12-personal-stories-effective-statistics-young.html",
+        "sourceId": "medicalxpress",
+        "sourceName": "Medical Xpress",
+        "rssCategories": [
+          "Psychology & Mental health"
+        ],
+        "publishedAt": "2026-12-17T17:40:04.000Z",
+        "description": "A study of almost 5,000 young people found that watching a short video featuring someone of a similar age and background describing their own experience of seeking support reduced their sense of self-stigma and encouraged them to seek help.",
+        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/personal-stories-more.jpg"
+      },
+      "score": 6,
+      "category": "wellbeing",
+      "reason": "Study of 5,000 young people; helpful, numbered, broadly relevant",
+      "keptOn": "2026-12-18"
+    },
+    {
+      "item": {
+        "id": "83fb547c3848",
+        "title": "Selections from 2026: A Single Mysterious Emission Line",
+        "url": "https://aasnova.org/2026/12/17/selections-from-2026-a-single-mysterious-emission-line/",
+        "sourceId": "aas-nova",
+        "sourceName": "AAS Nova",
+        "rssCategories": [
+          "Features",
+          "Highlights",
+          "early universe",
+          "galaxies",
+          "JWST",
+          "spectroscopy"
+        ],
+        "publishedAt": "2026-12-17T17:00:56.000Z",
+        "description": "Using a new observing mode designed to spot faint high-redshift emission lines, JWST discovered a never-before-seen source in one of the best-studied patches of the sky.",
+        "detail": "Editor’s Note: For the remainder of 2026, we’ll be looking at a few selections that we haven’t yet discussed on AAS Nova from among the most-downloaded articles published in AAS journals this year. The usual posting schedule will resume on 4 January 2027. A Single Line Emitter Identified in an Unbiased Search with JWST/NIRSpec: Multiobject Coronagraphy for Slitless Spectroscopy Published September 2026 Main takeaway: Spectrum of the emission-line source (top) and detector images of the emission line in stacks of four exposures each (bottom). Click to enlarge. [Huberty et al 2026] Mason S. Huberty (University of Minnesota) and collaborators discovered an unknown object in one of the most studied areas of the sky: the Hubble Ultra Deep Field. Using a novel JWST observing mode that blocks light from bright nearby objects, the team recorded a single emission line from a new source on two occasions. The identity of this source is unknown. Why it’s interesting: The team detected a bright emission line at 1.60 microns using JWST’s Near-Infrared Spectrograph (NIRSpec). Earlier observations with JWST and the Hubble Space Telescope show no source at the same position. The authors explored possible identities for the emission-line source, considering transient phenomena like supernovae as well as steady sources like starburst galaxies. Despite considering scenarios ranging from a flaring star within the Milky Way to a galaxy at z = 12.2 (roughly 300–400 million years after the Big Bang), the team didn’t find any satisfactory explanations for the data. Follow-up spectroscopic observations that reveal other emission lines, or spectroscopy with NIRSpec’s integral field unit, may help to establish the identity of the source in the future. More about the novel observing mode: The newly described Multiobject Coronagraphy for Slitless Spectroscopy (MOCSS) observing mode uses NIRSpec in a new way. In NIRSpec’s standard multi-object spectroscopy mode, the instrument’s 250,000 tiny...",
+        "imageUrl": "https://aasnova.org/wp-content/uploads/2026/12/potm2507a.jpg"
+      },
+      "score": 6,
+      "category": "science",
+      "reason": "JWST finds never-before-seen cosmic source, a real discovery",
+      "keptOn": "2026-12-18"
+    },
+    {
+      "item": {
+        "id": "0c187af109aa",
+        "title": "MIT robot spins 10.7-foot seaweed dome using 175 times less material than foil",
+        "url": "https://interestingengineering.com/ai-robotics/mit-robot-seaweed-dome-aluminum-frame",
+        "sourceId": "interesting-engineering",
+        "sourceName": "Interesting Engineering",
+        "rssCategories": [
+          "AI and Robotics"
+        ],
+        "publishedAt": "2026-12-17T16:36:11.000Z",
+        "description": "Researchers at the MIT Media Lab have used a robotic arm to spin seaweed-derived fibers...",
+        "detail": "Researchers at the MIT Media Lab have used a robotic arm to spin seaweed-derived fibers into a translucent dome that needs roughly 175 times less material than a standard lightweight building film, MIT News said. However, the membrane is fragile and water-soluble, so it’s best used for interiors and exhibitions for now. The project is called Electrospun Architecture, and it is developed by the lab’s Critical Matter group, led by Assistant Professor Behnaz Farahi. A robot applies high voltage to a water-based solution containing sodium alginate, which is a substance extracted from brown algae. Electric fields pull the liquid into nanofibers, which settle across a reusable aluminum frame. The lab describes the work as scaling the technique up from laboratory samples under 3.3 feet (one meter). The result, called the Electrospun Pavilion, is a dome 10.7 feet (3.25 meters) wide and 7.4 feet (2.25 meters) tall. About 8.5 fluid ounces (250 milliliters) of solution made roughly 112 square feet (10.4 square meters) of membrane, according to the lab’s project page. MIT robot spins seaweed building material The team’s seaweed building material is a mixture of sodium alginate and polyethylene oxide in water. Bent aluminum rods in the frame concentrate the electric field, and the robot’s orbiting motion sets how the fibers line up, according to the ACADIA paper . The robot is a UR20 arm with a syringe pump, and the fibers measure 0.1 to 1.5 micrometers across, the lab’s page said. The shape of the membrane forms from electrostatic attraction and fiber tension rather than from a preset digital design. The robot’s power supply draws less than one watt, according to MIT’s release , and the project page says it reaches up to 20 kilovolts. The dome structure combines the seaweed-based fibers with fibers of polyvinyl alcohol, a synthetic polymer. It is split into 14 sections using 14 interlocking ribs and nylon cables. The lab’s light-transmission measurements show that the dome’s...",
+        "imageUrl": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/MIT.jpg"
+      },
+      "score": 6,
+      "category": "science",
+      "reason": "Seaweed-fiber dome uses 175 times less material than foil",
+      "keptOn": "2026-12-18"
+    },
+    {
+      "item": {
+        "id": "c7d1a1f13fee",
+        "title": "Part of the pituitary gland originated as a paired organ in the mouth, fish fossils suggest",
+        "url": "https://phys.org/news/2026-12-pituitary-gland-paired-mouth-fish.html",
+        "sourceId": "physorg",
+        "sourceName": "Phys.org",
+        "rssCategories": [
+          "Paleontology & Fossils"
+        ],
+        "publishedAt": "2026-12-17T16:20:13.000Z",
+        "description": "Uncovering fundamental new insights into the anatomy and evolutionary history of a key organ in vertebrates, including humans, is a rare feat in 21st-century biology. A Czech-led international research team has just achieved that. In a study published in Nature, researchers demonstrate that the glandular part of the pituitary originated as a paired structure on the roof of the mouth.",
+        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/evolutionary-discovery.jpg"
+      },
+      "score": 6,
+      "category": "science",
+      "reason": "Fossils show a key vertebrate gland's origin, changing textbook anatomy",
+      "keptOn": "2026-12-18"
+    },
+    {
+      "item": {
+        "id": "44a4958f33bf",
+        "title": "New TB antibiotic 'just has to look at mycobacteria and they die'",
+        "url": "https://medicalxpress.com/news/2026-12-tb-antibiotic-mycobacteria-die.html",
+        "sourceId": "medicalxpress",
+        "sourceName": "Medical Xpress",
+        "rssCategories": [],
+        "publishedAt": "2026-12-17T16:20:11.000Z",
+        "description": "Researchers at McMaster University have discovered a new type of antibiotic that can selectively target mycobacteria, a group of bacteria responsible for tuberculosis and other serious infectious diseases. The new drug candidate, which researchers have named saskemycin after discovering it in a bacterial isolate from soil collected from a farmer's field in Saskatchewan, is the first of its kind: a completely new type of molecule that attacks bacteria in a way that no existing antibiotic does.",
+        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/new-tb-antibiotic-just.jpg"
+      },
+      "score": 6,
+      "category": "health",
+      "reason": "New antibiotic class targeting tuberculosis bacteria, early stage",
+      "keptOn": "2026-12-18"
+    },
+    {
+      "item": {
+        "id": "c4e2ffb45461",
+        "title": "Rare 1,000-year-old 'magic bowls' unearthed in Ramla in central Israel",
+        "url": "https://phys.org/news/2026-12-rare-year-magic-bowls-unearthed.html",
+        "sourceId": "physorg-archaeology",
+        "sourceName": "Phys.org",
+        "rssCategories": [
+          "Archaeology & Ancient History"
+        ],
+        "publishedAt": "2026-12-17T15:20:04.000Z",
+        "description": "Archaeologists have uncovered two rare, approximately 1,000-year-old ceramic \"magic bowls\" in Ramla, marking the first discovery of their kind in a scientific archaeological excavation in Israel. Dating to the Abbasid period (eighth through 10th centuries CE), the bowls feature Arabic inscriptions and symbols believed to protect households against evil forces, illness and misfortune. The discovery offers a rare glimpse into the beliefs and everyday lives of the inhabitants while shedding new light on the evolution of magical practices across the Middle East.",
+        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/rare-1000-year-old-mag.jpg"
+      },
+      "score": 6,
+      "category": "learning",
+      "reason": "First scientifically excavated magic bowls in Israel, vivid find",
+      "keptOn": "2026-12-18"
+    },
+    {
+      "item": {
+        "id": "05c24db6edbb",
+        "title": "Asteroid Bennu sample contains molecules tied to DNA, RNA, and cellular energy",
+        "url": "https://www.thebrighterside.news/post/asteroid-bennu-sample-contains-molecules-tied-to-dna-rna-and-cellular-energy/",
+        "sourceId": "the-brighter-side-of-news",
+        "sourceName": "The Brighter Side of News",
+        "rssCategories": [
+          "Discoveries",
+          "Global Good",
+          "Good News",
+          "Space",
+          "asteroid Bennu",
+          "asteroid samples",
+          "astrobiology",
+          "ATP",
+          "DNA",
+          "NASA",
+          "organic molecules",
+          "origin of life",
+          "OSIRIS-REx",
+          "phosphoesters",
+          "Phosphorus",
+          "prebiotic chemistry",
+          "Research",
+          "RNA",
+          "Science",
+          "Space News",
+          "triphosphate",
+          "University of Arizona"
+        ],
+        "publishedAt": "2026-12-17T15:07:00.000Z",
+        "description": "Bennu samples contain triphosphate and phosphoester bonds, revealing how an ancient asteroid could assemble key building blocks for life.",
+        "detail": "Scientists have found phosphorus bonded into complex organic molecules in material returned from asteroid Bennu, completing a key part of the chemical inventory used by life on Earth. The sample contains triphosphate, the phosphate chain at the center of ATP, along with phosphoester bonds that help form DNA and RNA. The findings show that Bennu’s parent body hosted water-rich chemistry capable of assembling life’s building blocks, but they do not show that life existed there. Life depends on a precise chemical toolkit. Amino acids, nucleobases, sugars, phosphorus compounds: each has a job, and the system does not forgive substitutions. Bennu had supplied almost the whole set, but the phosphorus was still missing from the relevant structures. That gap mattered. Phosphorus stores energy in ATP and ties sugars together in DNA and RNA. Finding a phosphorus mineral would establish its presence. Finding phosphorus already bonded into biological-style molecules would be something much more interesting: chemistry that had begun doing useful work. The Ryugu sample offers a related comparison, with its own record of genetic building blocks. Researchers on NASA’s OSIRIS-REx sample team, led by the University of Arizona planetary scientist Dante Lauretta, now say they have found them. The results appear in Nature and Nature Astronomy . All the molecular building blocks of adenosine triphosphate (ATP), the primary energy-carrying molecule in living cells, have now been identified in samples collected from the asteroid Bennu by NASA’s OSIRIS-REx mission. (CREDIT: NASA Goddard/OSIRIS-REx/Dan Gallagher) The discovery builds on earlier Bennu work, including studies of its organic chemistry and the ancient salty water that altered its parent body. The new results push the story further, from raw materials toward molecular arrangements that biology could use. The missing phosphorus link OSIRIS-REx delivered 121.6 grams of Bennu material to Earth in 2023. That is a miserly serving by...",
+        "imageUrl": "https://www.thebrighterside.news/uploads/2026/12/Bennu-1.webp?auto=webp"
+      },
+      "score": 6,
+      "category": "science",
+      "reason": "Asteroid samples hold life-building molecules, a notable discovery about origins",
+      "keptOn": "2026-12-18"
+    },
+    {
+      "item": {
+        "id": "7d466ed5777a",
+        "title": "BYD takes Nürburgring production EV record back from Porsche in 6:50",
+        "url": "https://electrek.co/2026/12/17/byd-denza-z-nurburgring-production-ev-record-porsche/",
+        "sourceId": "electrek",
+        "sourceName": "Electrek",
+        "rssCategories": [
+          "News",
+          "byd",
+          "china",
+          "porsche"
+        ],
+        "publishedAt": "2026-12-17T14:09:34.000Z",
+        "description": "BYD holds the Nürburgring production EV record again. Its Denza Z lapped the Nordschleife in 6:50.964, which is 4.6 seconds quicker than the Porsche Taycan Turbo GT that took the title this spring. The Nürburgring confirmed the time today, but the lap happened back on September 23. It’s the second BYD car to hold the record in 14 months. more…",
+        "imageUrl": "https://electrek.co/wp-content/uploads/sites/3/2026/12/BYD-Denza-Z-Racing-Nurburgring-record.jpg?quality=82&strip=all&w=1600"
+      },
+      "score": 6,
+      "category": "energy",
+      "reason": "Record-setting production EV lap; striking but narrow",
+      "keptOn": "2026-12-18"
+    },
+    {
+      "item": {
+        "id": "ad08f1453c71",
+        "title": "Ancient galaxy holds gas made almost entirely of material from the Big Bang",
+        "url": "https://www.earth.com/space/ancient-galaxy-holds-gas-made-almost-entirely-of-material-from-the-big-bang/",
+        "sourceId": "earth-com",
+        "sourceName": "Earth.com",
+        "rssCategories": [
+          "Space"
+        ],
+        "publishedAt": "2026-12-17T14:07:22.000Z",
+        "description": "Astronomers found a pristine galaxy with 11,000 times less carbon than the Sun, seen just 1.1 billion years after the Big Bang.",
+        "detail": "The carbon in your body and the oxygen you breathe were all made in stars . Prior to the formation of the first stars, the universe was essentially just hydrogen and helium. Astronomers have now found a small, nearly pristine galaxy whose gas is still pretty much like that. It’s seen as it was about 1.1 billion years after the Big Bang. The gas has a carbon-to-hydrogen ratio about 11,000 times lower than the Sun’s, the lowest yet measured in a cloud of this type. The galaxy’s chemistry may well be our most direct record of what some of the very first stars left behind. The galaxy, UMP-DLA-1, was discovered by an international team. The study was co-led by Sarah Bosman of Heidelberg University and Frederick Davies of the Max Planck Institute for Astronomy . Sarah Bosman is also based at the Max Planck Institute. UMP-DLA-1 is far too faint to be seen at all in its own starlight. So the team looked at the gas instead. Reading a quasar’s light To do that they used a much brighter object behind the galaxy. That’s a quasar, the intensely bright center of a galaxy powered by gas falling toward a supermassive black hole. The quasar, J1941-4500, is a bit farther away than the galaxy and in pretty much the same direction. The quasar’s light passes through the gas in the galaxy. Each element in that gas will absorb its own very narrow slice of color. Spread that light out into a full rainbow. The missing bits show you which elements are in the gas and how much of each. To do this, the team used GHOST , a new instrument on the Gemini South telescope in Chile, operated by NSF NOIRLab . The researchers describe GHOST as the most sensitive high-resolution spectrograph ever built. Plainly speaking, GHOST can split even faint light into very fine slices of color. The quasar was observed over four nights in 2025, and in total GHOST collected about 5.8 hours of light. Finding the pristine galaxy by luck The team wasn’t looking for this galaxy at all. They were just doing a survey of...",
+        "imageUrl": "https://cff2.earth.com/media-2026/2026/12/17090319/UMP-DLA-1.jpg"
+      },
+      "score": 6,
+      "category": "science",
+      "reason": "Pristine Big Bang gas galaxy; a discovery changing knowledge",
+      "keptOn": "2026-12-18"
+    },
+    {
+      "item": {
+        "id": "e0f5fdc036b4",
+        "title": "MIT’s new method turns beach-clogging seaweed into lightweight building materials",
+        "url": "https://interestingengineering.com/innovation/seaweed-turned-into-ultralight-building-domes",
+        "sourceId": "interesting-engineering",
+        "sourceName": "Interesting Engineering",
+        "rssCategories": [
+          "Innovation"
+        ],
+        "publishedAt": "2026-12-17T13:22:37.000Z",
+        "description": "MIT Media Lab researchers have created a new building method that uses electricity to turn...",
+        "detail": "MIT Media Lab researchers have created a new building method that uses electricity to turn excess coastal seaweed into ultralight building skins. The team at the lab’s Critical Matter group, led by Assistant Professor Behnaz Farahi, is turning excess algae into paper-thin architectural membranes. The project has been dubbed Electrospun Architecture. It was recently unveiled at the 2026 Association for Computer Aided Design in Architecture (ACADIA) conference in late October. This circular building method relies on robotic electrospinning to weave waste brown algae into ultralight membranes stretched over reusable metal frames. “Electrospun Architecture shows that invisible forces, conditioned by a reusable metal structure and choreographed by a robot, can turn coastal surplus into interior architectural enclosures,” the researchers stated. Spinning seaweed into building Warming oceans are causing massive pileups of rotting brown seaweed on beaches worldwide, forcing coastal towns to spend heavily on cleanup. At the same time, the construction industry consumes nearly half of the planet’s extracted raw materials and accounts for 37 percent of global emissions. This raises the intriguing possibility of repurposing that coastal waste as a sustainable material for building our roofs. The MIT system looks more like a giant spider spinning a high-tech web than a regular construction site. A UR20 robotic arm moves inside a metal frame, carrying a syringe pump and a high-voltage power supply that can deliver up to 20 kilovolts. It shoots out a liquid blend of water, polyethylene oxide, and sodium alginate, which is a natural compound extracted from brown algae. Electric fields grab those microscopic, charged threads and pull them straight across the frame. Construction depends on digital blueprints and heavy materials like steel and concrete. Farahi’s method naturally shapes the structure through electrostatic attraction and fiber tension as it forms. Proof of concept The...",
+        "imageUrl": "https://www.youtube.com/embed/0PccVaeMCQM"
+      },
+      "score": 6,
+      "category": "science",
+      "reason": "Clever reuse of beach seaweed as building material",
+      "keptOn": "2026-12-18"
+    },
+    {
+      "item": {
+        "id": "7a807dea5da3",
+        "title": "Covid restrictions caused a major flu strain to go extinct",
+        "url": "https://www.newscientist.com/article/2605114-covid-restrictions-caused-a-major-flu-strain-to-go-extinct/",
+        "sourceId": "new-scientist",
+        "sourceName": "New Scientist",
+        "rssCategories": [
+          "Health",
+          "Infectious diseases",
+          "covid-19",
+          "Flu",
+          "infectious disease"
+        ],
+        "publishedAt": "2026-12-17T13:00:00.000Z",
+        "description": "A strain of flu that previously infected millions of people a year appeared to go extinct during the covid-19 pandemic",
+        "imageUrl": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI324504144.jpg"
+      },
+      "score": 6,
+      "category": "health",
+      "reason": "Flu strain that infected millions appears extinct; clear, scaled finding",
+      "keptOn": "2026-12-18"
+    },
+    {
+      "item": {
+        "id": "b112699390d4",
+        "title": "NASA’s IMAP finds a previously unseen structure hiding at the edge of the solar system",
+        "url": "https://www.thebrighterside.news/post/nasas-imap-finds-a-previously-unseen-structure-hiding-at-the-edge-of-the-solar-system/",
+        "sourceId": "the-brighter-side-of-news",
+        "sourceName": "The Brighter Side of News",
+        "rssCategories": [
+          "Discoveries",
+          "Global Good",
+          "Good News",
+          "Space",
+          "Astrophysics",
+          "Cosmic Rays",
+          "ENA",
+          "Energetic neutral atoms",
+          "heliopause",
+          "heliosphere",
+          "Heliotail",
+          "IBEX",
+          "interstellar medium",
+          "interstellar space",
+          "NASA IMAP",
+          "Parker Solar Probe",
+          "Research",
+          "Science",
+          "Solar System",
+          "solar wind",
+          "Space News",
+          "Space Weather"
+        ],
+        "publishedAt": "2026-12-17T12:51:00.000Z",
+        "description": "NASA’s IMAP mission has mapped new structures at the heliosphere, revealing a scalloped boundary, a mysterious tail feature, and a narrower ENA ribbon.",
+        "detail": "NASA’s IMAP mission has revealed previously unseen structures at the edge of the heliosphere, the bubble carved by the solar wind. A wispy filament, a new tail feature, and a narrower energetic-neutral-atom ribbon suggest that the boundary is scalloped, shifting, and shaped by turbulence. The maps improve estimates of how the heliosphere shields the planets from cosmic radiation, while leaving the exact cause of some structures unresolved. We live inside a bubble we cannot see. The solar wind pushes outward from the Sun, filling space with charged particles and magnetic fields until it meets the thin, hostile soup between stars. That frontier, the heliosphere, is our first line of defense against galactic cosmic rays. It is also one of the least familiar places in our own cosmic neighborhood. Astronomers can study galaxies billions of light-years away with relative confidence, yet the edge of our solar system has long looked like a smudged watercolor. Earlier maps from NASA’s Interstellar Boundary Explorer , or IBEX, showed broad ribbons and lobes but not the fine-grained geography. The older IBEX maps tracked change in the heliotail, but they could not settle whether the whole structure looked more like a sphere, a teardrop, or a windsock caught in a crosswind. That uncertainty matters because the heliosphere filters radiation, and its size changes with solar activity. A clearer map improves estimates of the radiation faced by spacecraft and planets. Earlier solar-edge mapping shows that the Sun’s boundary can move. IMAP brings a sharper camera to an invisible frontier NASA’s Interstellar Mapping and Acceleration Probe reached its operating location near the Sun-Earth L1 point in early 2026, about a million miles sunward of Earth. From there, its instruments watch particles arriving from the solar wind and the interstellar medium. Primary science began Feb. 1, after launch in September 2025. IMAP’s crucial trick is to detect energetic neutral atoms, or ENAs. These...",
+        "imageUrl": "https://www.thebrighterside.news/uploads/2026/12/filament-1.jpg?auto=webp"
+      },
+      "score": 6,
+      "category": "science",
+      "reason": "NASA maps previously unseen structures at the solar system's edge",
+      "keptOn": "2026-12-18"
+    },
+    {
+      "item": {
+        "id": "221cac6928c7",
+        "title": "Heaviest known 'sleeping' black hole may be a relic of the young Milky Way",
+        "url": "https://phys.org/news/2026-12-heaviest-black-hole-relic-young.html",
+        "sourceId": "physorg",
+        "sourceName": "Phys.org",
+        "rssCategories": [
+          "Black Holes"
+        ],
+        "publishedAt": "2026-12-17T12:40:04.000Z",
+        "description": "Most stellar-mass black holes detected in the Milky Way so far are pulling material from their companion stars in binary systems. They are primarily spotted because of their X-ray emission. But there are also inactive, nonaccreting or \"dormant\" black holes. These black holes are expected to outnumber the X-ray binary black holes, but far fewer have been found because they emit little to no light. Their presence can be inferred only from the gravitational tug they exert on their companions.",
+        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/heaviest-known-sleepin.jpg"
+      },
+      "score": 6,
+      "category": "science",
+      "reason": "Heaviest dormant black hole found, a notable record",
+      "keptOn": "2026-12-18"
     },
     {
       "item": {
@@ -48,6 +743,42 @@
       "category": "energy",
       "reason": "Large offshore windfarm delivers first power to UK grid",
       "keptOn": "2026-12-17"
+    },
+    {
+      "item": {
+        "id": "319e8c341469",
+        "title": "Webb finds unexpected flares among young worlds in Orion",
+        "url": "https://www.earth.com/space/webb-finds-unexpected-flares-among-young-worlds-in-orion/",
+        "sourceId": "earth-com",
+        "sourceName": "Earth.com",
+        "rssCategories": [
+          "Space"
+        ],
+        "publishedAt": "2026-12-17T07:36:02.000Z",
+        "description": "In 36 hours of watching Orion, Webb recorded what is likely the first flare from a planet-mass world, plus dusty dips and possible moons.",
+        "detail": "Astronomers routinely see stars flare, sending out intense bursts of light. In the Orion Nebula, the James Webb Space Telescope spotted a brief burst of infrared light that may be a flare from a young world about nine times Jupiter’s mass. If that interpretation holds, it would likely be the first reported flare from a planetary-mass world. Webb caught the burst while monitoring about 40 objects with estimated masses in the planetary range, more than doubling the number of such objects with published brightness records. Mary Anne Limbach, an assistant research scientist at the University of Michigan , led the survey. In an interview with Earth.com, Limbach said her team had predicted most of what it found fairly accurately. “Flares on free-floating planets were the one thing we did not expect – nor had they previously been predicted on planetary-mass worlds by any other studies,” she said. Free-floating planets are worlds that drift through space without orbiting a star. The team estimated each object’s mass by comparing its brightness with models of how young objects cool over time. Hundreds of worlds at once Limbach said this was the first time Webb had monitored how the brightness of objects in a young star-forming region changed over time. Her team aimed the telescope’s near-infrared camera at the Orion Nebula Cluster, a dense group of newborn stars more than 1,000 light-years from Earth. The part of the cluster that Webb observed is about 1 million years old. At that age, planets and brown dwarfs, which are sometimes called failed stars , are still hot from their formation. They give off enough infrared light for Webb to measure. Webb observed one small patch of the cluster from September 24 to 28, 2025. It watched for two periods of about 18 hours each and took a new image about once a minute. The patch is less than one light-year across, yet it is crowded with young objects. The team detected about 500 of them and built a record of changing brightness for...",
+        "imageUrl": "https://cff2.earth.com/media-2026/2026/12/17083448/Orion-flares.jpg"
+      },
+      "score": 6,
+      "category": "science",
+      "reason": "Webb spots likely first flare from a planet-mass world",
+      "keptOn": "2026-12-18"
+    },
+    {
+      "item": {
+        "id": "b520a24ca34e",
+        "title": "Goodbye plastic? Scientists grow a supermaterial that rivals metal in strength",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261216061907.htm",
+        "sourceId": "sciencedaily-science",
+        "sourceName": "ScienceDaily",
+        "rssCategories": [],
+        "publishedAt": "2026-12-17T05:50:58.000Z",
+        "description": "Scientists have engineered bacteria to grow biodegradable materials that are as strong as some metals yet remain flexible, transparent, and foldable. The breakthrough could unlock a new generation of sustainable alternatives to plastics, with applications ranging from everyday packaging to advanced electronics."
+      },
+      "score": 6,
+      "category": "science",
+      "reason": "Biodegradable material as strong as metal could replace plastics",
+      "keptOn": "2026-12-18"
     },
     {
       "item": {
@@ -215,6 +946,22 @@
       "category": "health",
       "reason": "Single dose cleared glioblastoma tumors in most mice",
       "keptOn": "2026-12-17"
+    },
+    {
+      "item": {
+        "id": "723d63eecc05",
+        "title": "How Gene Therapy Is Helping Deaf Children Hear for the First Time",
+        "url": "https://www.ucsf.edu/news/2026/12/433111/how-gene-therapy-helping-deaf-children-hear-first-time",
+        "sourceId": "ucsf-news",
+        "sourceName": "UCSF",
+        "rssCategories": [],
+        "publishedAt": "2026-12-16T20:06:29.000Z",
+        "description": "How Gene Therapy Is Helping Deaf Children Hear for the First Time kquintanilla Wed, 12/16/2026 - 12:06"
+      },
+      "score": 6,
+      "category": "health",
+      "reason": "First gene therapy restoring hearing in deaf children",
+      "keptOn": "2026-12-18"
     },
     {
       "item": {
@@ -853,686 +1600,6 @@
       "category": "planet",
       "reason": "PFAS-free textile coating works at industrial scale",
       "keptOn": "2026-12-16"
-    },
-    {
-      "item": {
-        "id": "63a619054256",
-        "title": "Seagrass meadows rebound when given a break from turtle grazing",
-        "url": "https://phys.org/news/2026-12-seagrass-meadows-rebound-turtle-grazing.html",
-        "sourceId": "physorg",
-        "sourceName": "Phys.org",
-        "rssCategories": [
-          "Marine Biology"
-        ],
-        "publishedAt": "2026-12-16T02:40:04.000Z",
-        "description": "New research from Edith Cowan University (ECU) has shown the remarkable recovery potential of seagrass meadows when given a reprieve from turtle grazing.",
-        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/keeling-islands.jpg"
-      },
-      "score": 6,
-      "category": "planet",
-      "reason": "Seagrass meadows recover when turtles stop grazing them",
-      "keptOn": "2026-12-16"
-    },
-    {
-      "item": {
-        "id": "839693541fc5",
-        "title": "A breakthrough transistor that keeps working at a blistering 1,112°F",
-        "url": "https://www.sciencedaily.com/releases/2026/12/261211205705.htm",
-        "sourceId": "sciencedaily-technology",
-        "sourceName": "ScienceDaily",
-        "rssCategories": [],
-        "publishedAt": "2026-12-16T01:53:22.000Z",
-        "description": "Researchers have developed a transistor capable of functioning at an astonishing 600°C (1,112°F), overcoming longstanding barriers to extreme-temperature electronics. The breakthrough could unlock a new generation of electronic devices capable of operating in environments far too hot for conventional silicon chips."
-      },
-      "score": 6,
-      "category": "science",
-      "reason": "Transistor working at 600°C is a striking technical first",
-      "keptOn": "2026-12-16"
-    },
-    {
-      "item": {
-        "id": "7855d626a5f3",
-        "title": "Study Identifies a Second BCG Strain Effective in Bladder Cancer",
-        "url": "https://ascopost.com/articles/2026/12-december/study-identifies-a-second-bcg-strain-effective-in-bladder-cancer/",
-        "sourceId": "the-asco-post",
-        "sourceName": "The ASCO Post",
-        "rssCategories": [
-          "Bladder Cancer"
-        ],
-        "publishedAt": "2026-12-16T00:00:00.000Z",
-        "description": "The bacterium bacillus Calmette-Guérin (BCG) has long been the standard treatment for patients newly diagnosed with non–muscle-invasive bladder cancer (NMIBC). But the only available FDA-approved strain of BCG in use—the TICE strain—has been in chronically short supply. New results from the large SWOG S1602 clinical trial show that an alternate BCG strain now being produced in Japan is noninferior to TICE, opening the possibility that it might help relieve ongoing BCG shortages."
-      },
-      "score": 6,
-      "category": "health",
-      "reason": "Second BCG strain matches standard, easing a shortage",
-      "keptOn": "2026-12-17"
-    },
-    {
-      "item": {
-        "id": "01566a70f3a4",
-        "title": "Old blood stem cells act young again after a course of a natural peptide",
-        "url": "https://www.nature.com/articles/d41586-026-04074-z",
-        "sourceId": "nature",
-        "sourceName": "Nature",
-        "rssCategories": [],
-        "publishedAt": "2026-12-16T00:00:00.000Z",
-        "description": "Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-04074-z A molecule made by pain-sensing nerves restores youthful function in aged blood stem cells."
-      },
-      "score": 6,
-      "category": "health",
-      "reason": "Peptide rejuvenates aged blood stem cells; aging research with early",
-      "keptOn": "2026-12-17"
-    },
-    {
-      "item": {
-        "id": "079983ea8805",
-        "title": "‘Alien’s-eye view’ of Earth could be used to find other habitable planets",
-        "url": "https://www.nature.com/articles/d41586-026-03857-8",
-        "sourceId": "nature",
-        "sourceName": "Nature",
-        "rssCategories": [],
-        "publishedAt": "2026-12-16T00:00:00.000Z",
-        "description": "Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-03857-8 Space-based telescope observations of Earth have identified the telltale glint of its ocean. Applying this discovery to distant planets could find those capable of supporting life."
-      },
-      "score": 6,
-      "category": "science",
-      "reason": "Earth's ocean glint could help find habitable exoplanets",
-      "keptOn": "2026-12-17"
-    },
-    {
-      "item": {
-        "id": "13add1c278aa",
-        "title": "Potent antibiotic that targets tuberculosis-causing bacteria found in farmer’s field",
-        "url": "https://www.nature.com/articles/d41586-026-04104-w",
-        "sourceId": "nature",
-        "sourceName": "Nature",
-        "rssCategories": [],
-        "publishedAt": "2026-12-16T00:00:00.000Z",
-        "description": "Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-04104-w The oddly shaped antimicrobial jams the protein-building machinery of deadly mycobacteria."
-      },
-      "score": 6,
-      "category": "health",
-      "reason": "New antibiotic class found against TB bacteria; early lab stage",
-      "keptOn": "2026-12-17"
-    },
-    {
-      "item": {
-        "id": "e23122805a4e",
-        "title": "Evidence for superconductivity onset close to 270 K in pressurized ternary La–Sc–H",
-        "url": "https://www.nature.com/articles/s41586-026-11367-w",
-        "sourceId": "nature",
-        "sourceName": "Nature",
-        "rssCategories": [],
-        "publishedAt": "2026-12-16T00:00:00.000Z",
-        "description": "Nature, Published online: 16 December 2026; doi:10.1038/s41586-026-11367-w An in situ fabrication and transfer process based on focused-ion-beam techniques is used to synthesize lanthanum–scandium hydrides at pressures of 240–260 GPa, and their near-room-temperature superconductivity is observed."
-      },
-      "score": 6,
-      "category": "science",
-      "reason": "Evidence of near-room-temperature superconductivity; a striking lab claim",
-      "keptOn": "2026-12-17"
-    },
-    {
-      "item": {
-        "id": "7756841636d0",
-        "title": "The neuronal circuit architecture of mouse brains",
-        "url": "https://www.nature.com/articles/s41586-026-11381-y",
-        "sourceId": "nature",
-        "sourceName": "Nature",
-        "rssCategories": [],
-        "publishedAt": "2026-12-16T00:00:00.000Z",
-        "description": "Nature, Published online: 16 December 2026; doi:10.1038/s41586-026-11381-y The Brain Initiative Cell Census Network maps the entire mouse brain, including projection mapping, reconstructions of single axons and dendrites, and distributions of somata, all with cell type specificity."
-      },
-      "score": 6,
-      "category": "science",
-      "reason": "Complete mouse brain circuit atlas; a major science resource",
-      "keptOn": "2026-12-17"
-    },
-    {
-      "item": {
-        "id": "8aa0dd2e6b42",
-        "title": "Nearly pristine gas in a galaxy one billion years after the Big Bang",
-        "url": "https://www.nature.com/articles/s41586-026-11349-y",
-        "sourceId": "nature",
-        "sourceName": "Nature",
-        "rssCategories": [],
-        "publishedAt": "2026-12-16T00:00:00.000Z",
-        "description": "Nature, Published online: 16 December 2026; doi:10.1038/s41586-026-11349-y Observations from the new GHOST instrument indicate the discovery of a galaxy containing the most chemically pristine gas ever found, suggesting a top-heavy initial mass function compared with that observed in the present day."
-      },
-      "score": 6,
-      "category": "science",
-      "reason": "Record for most pristine gas found in a distant galaxy",
-      "keptOn": "2026-12-17"
-    },
-    {
-      "item": {
-        "id": "0adf2a781f24",
-        "title": "Food and Drug Administration approves first blood-draw cancer-screening test",
-        "url": "https://www.theguardian.com/us-news/2026/dec/15/blood-cancer-screening-fda",
-        "sourceId": "guardian-medical-research",
-        "sourceName": "The Guardian",
-        "rssCategories": [
-          "US news",
-          "Cancer research",
-          "Cancer",
-          "Medical research",
-          "Regulators",
-          "Health"
-        ],
-        "publishedAt": "2026-12-15T23:03:14.000Z",
-        "description": "But experts caution that Galleri test missed 60% of cancers, gave false positives and should not replace other screenings The Food and Drug Administration (FDA) has approved the first screening test for cancer that uses a blood draw. The Galleri test, created by Grail, searches for cancer signals in “cell-free DNA”, or fragments of DNA that float freely in the bloodstream. Even as doctors expressed cautious optimism about the new test – most types of cancer have no screening – it remains unclear whether the new test will translate to improved cancer survival. Continue reading...",
-        "imageUrl": "https://i.guim.co.uk/img/media/d437e8b1086508127e54113cdb90385a2cf3b8e2/792_0_7920_6336/master/7920.jpg?width=700&quality=85&auto=format&fit=max&s=855bd8d9d398790f370986587a15c486"
-      },
-      "score": 6,
-      "category": "health",
-      "reason": "First FDA-approved blood cancer screening test, with clear caveats",
-      "keptOn": "2026-12-16"
-    },
-    {
-      "item": {
-        "id": "7bbdb757788e",
-        "title": "Farming methods that protect soil and cut fuel use can keep crop yields steady",
-        "url": "https://phys.org/news/2026-12-farming-methods-soil-fuel-crop.html",
-        "sourceId": "physorg-environment",
-        "sourceName": "Phys.org",
-        "rssCategories": [
-          "Agriculture & Food"
-        ],
-        "publishedAt": "2026-12-15T21:00:08.000Z",
-        "description": "Combining conservation and precision farming techniques cuts fuel use by 50% and CO2 emissions by 25% while maintaining yields of field crops in Andalusia's rolling farmland, according to a University of Córdoba (UCO) study in the Guadalquivir Valley, published in Frontiers in Agronomy.",
-        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/hard-data-show-that-co.jpg"
-      },
-      "score": 6,
-      "category": "planet",
-      "reason": "Farming cuts fuel 50% and CO2 25%, yields steady.",
-      "keptOn": "2026-12-16"
-    },
-    {
-      "item": {
-        "id": "ebd9ad4e62fe",
-        "title": "Fecal Microbiota Transplantation Nearly Halves Risk of Severe Graft-Versus-Host Disease",
-        "url": "https://www.insideprecisionmedicine.com/topics/patient-care/fecal-microbiota-transplantation-nearly-halves-risk-of-severe-graft-versus-host-disease/",
-        "sourceId": "inside-precision-medicine",
-        "sourceName": "Inside Precision Medicine",
-        "rssCategories": [
-          "News & Features",
-          "Patient Care",
-          "Topics",
-          "Translational Research"
-        ],
-        "publishedAt": "2026-12-15T20:42:10.000Z",
-        "description": "Fecal microbiota transplantation reduced the incidence of severe acute graft-versus-host disease by 48% in a randomized Phase II trial, supporting further investigation of microbiome restoration as a preventive strategy.",
-        "detail": "Restoring the gut microbiome following allogeneic hematopoietic cell transplantation (alloHCT) could help protect patients against one of the most serious complications of the potentially curative cancer treatment. Results from a randomized, double-blind, placebo-controlled Phase II clinical trial showed that fecal microbiota transplantation (FMT) nearly halved the incidence of severe acute graft-versus-host disease (GVHD). The findings, presented at the American Society of Hematology (ASH) Annual Meeting by Armin Rashidi, MD, PhD, of Fred Hutchinson Cancer Center, suggest that restoring beneficial gut bacteria could complement existing immunosuppressive strategies for preventing GVHD. GVHD occurs when transplanted donor immune cells attack a recipient’s healthy tissues, potentially damaging the gastrointestinal tract, skin, and liver. Antibiotics and chemotherapy administered during stem cell transplantation can substantially disrupt the gut microbiome, depleting beneficial bacteria that help maintain intestinal barrier integrity and regulate immune responses. Previous research has suggested that restoring these microbial communities could help mitigate the immune-mediated damage associated with GVHD. In a randomized Phase II trial published in the Journal of Clinical Oncology in 2023, Rashidi and colleagues showed that FMT restored gut microbial diversity but did not significantly reduce infections. A subsequent analysis by the group published in Clinical Cancer Research linked greater establishment of donor-derived bacteria in recipients’ intestines to a lower risk of severe acute GVHD. Other investigators have reported benefits in treating established disease. A 2020 Science Translational Medicine study found that 10 of 15 patients with steroid-refractory or steroid-dependent intestinal GVHD achieved complete clinical responses within one month of FMT. Evidence supporting its preventive use, however, has remained limited. The current Phase II trial was..."
-      },
-      "score": 6,
-      "category": "health",
-      "reason": "Randomized trial cuts severe GVHD risk by 48 percent",
-      "keptOn": "2026-12-16"
-    },
-    {
-      "item": {
-        "id": "638fe81155f9",
-        "title": "Zanubrutinib Better than Chemo in Untreated Mantle Cell Lymphoma",
-        "url": "https://www.insideprecisionmedicine.com/topics/oncology/zanubrutinib-better-than-chemo-in-untreated-mantle-cell-lymphoma/",
-        "sourceId": "inside-precision-medicine",
-        "sourceName": "Inside Precision Medicine",
-        "rssCategories": [
-          "Oncology",
-          "Patient Care",
-          "Precision Medicine",
-          "Topics",
-          "Translational Research"
-        ],
-        "publishedAt": "2026-12-15T20:27:55.000Z",
-        "description": "Results from a Phase III trial show BeOne Medicines' zanubrutinib, an oral Bruton's tyrosine kinase inhibitor, performs better than chemotherapy in untreated patients with mantle cell lymphoma.",
-        "detail": "Results from a Phase III trial show BeOne Medicines’ zanubrutinib, an oral, next-generation covalent Bruton’s tyrosine kinase (BTK) inhibitor, performs better than bendamustine chemotherapy in previously untreated patients with mantle cell lymphoma. Reporting the results at the 68 th American Society of Hematology Annual Meeting and Exposition in New Orleans, lead investigator Michael Wang, MD, a professor in the department of lymphoma and myeloma at MD Anderson Cancer Center, and colleagues found that 4-year overall survival was 75% in patients given zanubrutinib plus rituximab compared with 68% in patients treated with bendamustine plus rituximab. “For the first time in an international Phase III randomized controlled study, we proved that chemo-free therapy is better than bendamustine-based chemotherapy,” said Wang in a press statement. “This chemo-free regimen is likely to become a global standard for patients with newly diagnosed mantle cell lymphoma.” About 4,000 people in the U.S. are diagnosed with mantle cell carcinoma each year, most of whom are older with a median age at diagnosis of 70 years. Treatment depends on age, fitness, whether a stem cell transplant is possible, and whether the disease has relapsed. Chemotherapy has been the standard treatment for a while, but BTK inhibitors like zanubrutinib are now becoming an option. Three such drugs including zanubrutinib are currently approved by the FDA for secondary, but not first line, treatment of this blood cancer. The current study, known as MANGROVE, included 510 people with newly diagnosed mantle cell lymphoma who were randomly assigned to the zanubrutinib or bendamustine arm. Both arms had six cycles. After that, zanubrutinib patients stayed on daily treatment until progression, while bendamustine patients were observed. The trial’s primary endpoint was progression-free survival, which was 43% lower in the zanubrutinib group versus the bendamustine group after a median follow-up period of 44..."
-      },
-      "score": 6,
-      "category": "health",
-      "reason": "Phase III trial beats chemotherapy for a lymphoma",
-      "keptOn": "2026-12-16"
-    },
-    {
-      "item": {
-        "id": "b4b1ae0059c4",
-        "title": "Tokyo BCG strain could help ease a U.S. bladder cancer treatment shortage",
-        "url": "https://medicalxpress.com/news/2026-12-tokyo-bcg-strain-ease-bladder.html",
-        "sourceId": "medicalxpress",
-        "sourceName": "Medical Xpress",
-        "rssCategories": [],
-        "publishedAt": "2026-12-15T20:00:02.000Z",
-        "description": "Bacillus Calmette-Guérin (BCG), a bacterium, has long been the standard treatment for patients newly diagnosed with non-muscle-invasive bladder cancer (NMIBC). But the only available FDA-approved strain of BCG—the TICE strain—has been in chronically short supply. New results from the large SWOG S1602 clinical trial show that an alternative BCG strain now being produced in Japan—the Tokyo-172 strain (JBL)—is noninferior to TICE, opening the possibility that it might help relieve ongoing BCG shortages.",
-        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2025/male-patient.jpg"
-      },
-      "score": 6,
-      "category": "health",
-      "reason": "Large trial; alternative bladder cancer drug could ease a national",
-      "keptOn": "2026-12-16"
-    },
-    {
-      "item": {
-        "id": "05aa5bbb2a8e",
-        "title": "Scientists Help Tobacco Turn Over New Leaf as a Producer of Critical Chemo Drug",
-        "url": "https://www.goodnewsnetwork.org/scientists-help-tobacco-turn-over-new-leaf-as-a-producer-of-critical-chemo-drug/",
-        "sourceId": "gnn",
-        "sourceName": "Good News Network",
-        "rssCategories": [
-          "Science",
-          "Cancer",
-          "Drugs",
-          "Breakthroughs",
-          "Smoking",
-          "Plants"
-        ],
-        "publishedAt": "2026-12-15T19:30:52.000Z",
-        "description": "At the root of more cancer diagnoses than perhaps any other source, a new study is offering the tobacco plant a chance to turn over a new leaf by helping fight cancer rather than cause it. A team at the University of Copenhagen has successfully engineered a tobacco relative to produce paclitaxel, one of the..."
-      },
-      "score": 6,
-      "category": "health",
-      "reason": "Engineered tobacco relative makes a widely used chemo drug",
-      "keptOn": "2026-12-16"
-    },
-    {
-      "item": {
-        "id": "118d7b208e02",
-        "title": "Treprostinil (Atybry) approved to treat pulmonary hypertension associated with interstitial lung disease",
-        "url": "https://www.gov.uk/government/news/treprostinil-atybry-approved-to-treat-pulmonary-hypertension-associated-with-interstitial-lung-disease",
-        "sourceId": "mhra",
-        "sourceName": "MHRA",
-        "rssCategories": [],
-        "publishedAt": "2026-12-15T15:50:48.000Z",
-        "description": "Atybry is an inhaled medicine used to treat pulmonary hypertension associated with interstitial lung disease, helping patients improve their ability to exercise."
-      },
-      "score": 6,
-      "category": "health",
-      "reason": "New approved inhaled treatment for lung disease patients",
-      "keptOn": "2026-12-16"
-    },
-    {
-      "item": {
-        "id": "26245113c2e0",
-        "title": "Gilteritinib improves event-free survival in FLT3-mutated AML",
-        "url": "https://medicalxpress.com/news/2026-12-gilteritinib-event-free-survival-flt3.html",
-        "sourceId": "medicalxpress",
-        "sourceName": "Medical Xpress",
-        "rssCategories": [],
-        "publishedAt": "2026-12-15T15:20:06.000Z",
-        "description": "Relapse remains a concern for adults with newly diagnosed FLT3-mutated acute myeloid leukemia (AML) after first-line treatment. In the PrECOG PrE0905 randomized phase 2 trial, patients who received gilteritinib with intensive chemotherapy went longer without initial treatment failure, relapse or death than those who received midostaurin with the same chemotherapy, a standard first-line option.",
-        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/acute-myeloid-leukemia-1.jpg"
-      },
-      "score": 6,
-      "category": "health",
-      "reason": "Trial shows clear improvement over standard leukemia treatment",
-      "keptOn": "2026-12-16"
-    },
-    {
-      "item": {
-        "id": "aa2172e82d16",
-        "title": "Ancient Rocks in the Grand Canyon Reveal When Earth Had Just 19 Hours in a Day",
-        "url": "https://www.zmescience.com/science/news-science/ancient-rocks-in-the-grand-canyon-reveal-when-earth-had-just-19-hours-in-a-day/",
-        "sourceId": "zme-science",
-        "sourceName": "ZME Science",
-        "rssCategories": [
-          "Geology",
-          "News",
-          "Grand Canyon",
-          "proterozoic"
-        ],
-        "publishedAt": "2026-12-15T15:01:11.000Z",
-        "description": "Rhythmic patterns observed in layers of shale suggest that a day during the Proterozoic was only about 19 hours long.",
-        "imageUrl": "https://cdn.zmescience.com/wp-content/uploads/2026/12/hakatai-shale-grand-canyon.jpg"
-      },
-      "score": 6,
-      "category": "science",
-      "reason": "Rock layers reveal Earth's day was 19 hours long",
-      "keptOn": "2026-12-16"
-    },
-    {
-      "item": {
-        "id": "952b5f3fe183",
-        "title": "FDA Approves First Treatment for Severe Sjögren’s Disease, a Chronic Autoimmune Condition",
-        "url": "http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-severe-sjogrens-disease-chronic-autoimmune-condition",
-        "sourceId": "fda",
-        "sourceName": "FDA",
-        "rssCategories": [],
-        "publishedAt": "2026-12-15T14:52:27.000Z",
-        "description": "FDA Approves First Treatment for Severe Sjögren’s Disease, a Chronic Autoimmune Condition"
-      },
-      "score": 6,
-      "category": "health",
-      "reason": "First FDA-approved treatment for severe Sjogren's disease",
-      "keptOn": "2026-12-16"
-    },
-    {
-      "item": {
-        "id": "5afab52ddb04",
-        "title": "Multimedia: NASA Finds New Structures at Solar System’s Edge",
-        "url": "https://science.nasa.gov/svs/multimedia-nasa-finds-new-structures-at-solar-systems-edge/",
-        "sourceId": "nasa",
-        "sourceName": "NASA",
-        "rssCategories": [],
-        "publishedAt": "2026-12-15T14:49:30.000Z",
-        "description": "During the first six months of its mission, NASA’s IMAP (Interstellar Mapping and Acceleration Probe) found new structures and details about the shape of the heliosphere — the giant, windsock-shaped bubble created by the Sun that protects our solar system from the dangerous DNA-damaging radiation and particles that fills the cosmos. The data unveiled structures like...",
-        "detail": "SVS Science Scientific Visualization… Multimedia: NASA Finds New… SVS Home SVS Galleries SVS Search FAQ 2 min read Multimedia: NASA Finds New Structures at Solar System’s Edge During the first six months of its mission, NASA’s IMAP (Interstellar Mapping and Acceleration Probe) found new structures and details about the shape of the heliosphere — the giant, windsock-shaped bubble created by the Sun that protects our solar system from the dangerous DNA-damaging radiation and particles that fills the cosmos. The data unveiled structures like a wispy feature called the “filament,” which suggests the edges of the heliosphere are scalloped and change over time. The observations are also sharpening details of previously identified structures, offering insights about the heliosphere’s tail and the interstellar magnetic fields that surround the heliosphere. The results additionally pinpoint our location in our local stellar neighborhood with unprecedented precision, showing we’re situated where two interstellar clouds converge. Launched in 2025, IMAP charts the heliosphere from its location at Lagrange point 1, a million miles from Earth toward the Sun. These findings from IMAP were presented in multiple sessions at the American Geophysical Union’s 2026 Annual Meeting in San Francisco on December 8. Learn more about IMAP’s discoveries: https://science.nasa.gov/science-research/heliophysics/nasas-imap-reveals-new-structures-at-solar-systems-edge/ Show downloads Downloads 15125_IMAP_ScienceFindings_4K_YouTube.mp4 (Original) MP4 15125_IMAP_ScienceFindings_1080_YouTube.mp4 MP4 15125_IMAP_ScienceFindings_Thumbnail01.jpg JPG 1280 × 720 15125_IMAP_ScienceFindings_Captions.en_US.srt X-SUBRIP To view this video please enable JavaScript, and consider upgrading to a web browser that supports HTML5 video Produced Video. Credit: NASA/Lacey Young; Music credit: “Flowing with Time” and “Tradition-Innovation” by Philippe Lhommet [SACEM], “Design For Living” by Carsten Wegener and Timo...",
-        "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/imap/IMAP_Ribbon_Still.jpg?w=150&h=150&fit=clip"
-      },
-      "score": 6,
-      "category": "science",
-      "reason": "New structures found at solar system edge; a real discovery",
-      "keptOn": "2026-12-16"
-    },
-    {
-      "item": {
-        "id": "c0f11c3fa16d",
-        "title": "Grand Canyon Rocks Trace the Length of an Ancient Day",
-        "url": "https://eos.org/articles/grand-canyon-rocks-trace-the-length-of-an-ancient-day",
-        "sourceId": "eos",
-        "sourceName": "Eos",
-        "rssCategories": [
-          "News",
-          "Arizona",
-          "climate",
-          "Earth science",
-          "Grand Canyon",
-          "Milankovitch Cycle",
-          "Moon",
-          "national parks",
-          "orbits & rotations",
-          "planets",
-          "Proterozoic",
-          "shales"
-        ],
-        "publishedAt": "2026-12-15T14:05:58.000Z",
-        "description": "Rhythmic patterns observed in layers of shale suggest that a day during the Proterozoic was only about 19 hours long.",
-        "detail": "Thanks to the erosive power of water, the Grand Canyon is an open book when it comes to reading the history of our planet. Researchers doing fieldwork there have studied rocks more than a billion years old with depositional patterns that reflect changes in Earth’s orbital parameters. That ancient rock record suggests that a day was just 19 hours long during the Proterozoic and that the Moon was 10% closer than it is today, the team reported in Nature Geoscience . Down, Down to the River In 2023, Margriet Lantink , a geologist then at the University of Wisconsin–Madison, spent roughly 2 weeks with several of her collaborators in Grand Canyon National Park. The team hiked down nearly to the level of the Colorado River and its tributaries to reach sections of rock belonging to a formation known as the Hakatai Shale. The rocks were roughly 1.25 billion years old and consisted of reddish-orange mudstones shot through with layers of protruding whitish carbonate- and silica-rich rocks. Lantink and her collaborators noticed that the layers of whitish rocks were clustered together in groups of two to six layers, each separated by a few tens of centimeters. A few meters higher or lower, another cluster would appear. Both the spacing between layers and the degree to which they protruded varied. From the Sky to the Ground “You’re trying to connect astronomical variation to sedimentary analysis.” Lantink and her team believe that that complex patterning reveals something about the orbital parameters of ancient Earth. Variations in Earth’s orbit over time—the precise shape of its path around the Sun and its axial tilt, for instance—affect how much sunlight hits our planet. And because solar insolation has far-reaching implications for precipitation and other climatic processes, it’s not a stretch to presume that such astronomical forcing might be reflected in the geologic record, the researchers proposed. This kind of work is highly interdisciplinary but makes sense, said...",
-        "imageUrl": "https://eos.org/wp-content/uploads/2026/12/hakatai-shale-grand-canyon.jpg"
-      },
-      "score": 6,
-      "category": "science",
-      "reason": "Rock layers reveal ancient day was 19 hours, a real",
-      "keptOn": "2026-12-16"
-    },
-    {
-      "item": {
-        "id": "5692c94ce5ec",
-        "title": "Cell reprogramming could drive recovery after spinal cord injury",
-        "url": "https://medicalxpress.com/news/2026-12-cell-reprogramming-recovery-spinal-cord.html",
-        "sourceId": "medicalxpress",
-        "sourceName": "Medical Xpress",
-        "rssCategories": [],
-        "publishedAt": "2026-12-15T14:00:09.000Z",
-        "description": "Converting the spinal cord's support cells into neurons rebuilt damaged nerve pathways and restored significant limb movement after severe spinal cord injury (SCI) in a preclinical study by UT Southwestern Medical Center researchers. The findings, published in Nature Communications, could help advance efforts to repair spinal cord damage that now results in permanent disability.",
-        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/cell-reprogramming-cou.jpg"
-      },
-      "score": 6,
-      "category": "health",
-      "reason": "Spinal injury nerve repair restores limb movement in preclinical study",
-      "keptOn": "2026-12-16"
-    },
-    {
-      "item": {
-        "id": "03b455b48992",
-        "title": "Chinese supercomputer solves quantum-level problem in 105 minutes, wins Nobel-level prize",
-        "url": "https://interestingengineering.com/innovation/exascale-supercomputer-solves-quantum-problem",
-        "sourceId": "interesting-engineering",
-        "sourceName": "Interesting Engineering",
-        "rssCategories": [
-          "Innovation"
-        ],
-        "publishedAt": "2026-12-15T13:49:39.000Z",
-        "description": "Researchers from the University of Science and Technology of China (USTC) and Hefei National Laboratory...",
-        "detail": "Researchers from the University of Science and Technology of China (USTC) and Hefei National Laboratory used the LineShine exascale supercomputer to solve a chemistry problem long thought to require a quantum machine. The work earned the team the 2026 ACM Gordon Bell Prize, more commonly known as the Nobel Prize of high-performance computing. LineShine is an exascale supercomputer that debuted in June this year and took the No.1 spot in the TOP500 list of supercomputers from around the world. Reaching a sustained speed of 2.198 exaflops, LineShine surpassed El Capitan, which topped out at 1.809 exaflops. It is not just the only supercomputer to breach the 2 exaflops mark but also one that does not rely on separate graphics processing units (GPUs) to achieve this. The all-CPU design of the supercomputer features 13.79 million cores across Huawei’s LX2 304-core CPUs. Important to note is that the supercomputer was designed using domestic hardware and supports 22 full-machine applications. At the SC26 supercomputing conference in Chicago, the Chinese team demonstrated how it had used the exascale supercomputer to solve a chemistry problem that was reserved for quantum machines that arrive in the future. Why fixing nitrogen is a quantum problem The problem the scientists attempted to solve is one that affects us indirectly every single day. The Haber-Bosch process produces ammonia by fixing nitrogen from the atmosphere in an industrial process which is energy intensive. With a temperature requirement of 752 degrees Fahrenheit (400℃) and a pressure requirement of 200 atmospheres, the process consumes 2% of global energy demand. In sharp contrast, certain bacteria can convert nitrogen into ammonia at ambient temperature and pressure using the nitrogenase enzyme. The catalytic core of the enzyme consists of an iron-molybdenum cofactor or FeMoco, a metal cluster consisting of seven iron atoms, a molybdenum atom, sulfur and carbon. If we could replicate how the metal...",
-        "imageUrl": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/lineshine_5a0d02.jpg"
-      },
-      "score": 6,
-      "category": "science",
-      "reason": "Supercomputer solves hard quantum problem in record time",
-      "keptOn": "2026-12-16"
-    },
-    {
-      "item": {
-        "id": "f0521cb42218",
-        "title": "Etavopivat reduces pain crises and improves hemoglobin in people with sickle cell disease",
-        "url": "https://medicalxpress.com/news/2026-12-etavopivat-pain-crises-hemoglobin-people.html",
-        "sourceId": "medicalxpress",
-        "sourceName": "Medical Xpress",
-        "rssCategories": [],
-        "publishedAt": "2026-12-15T13:30:03.000Z",
-        "description": "People living with sickle cell disease who received the experimental drug etavopivat had a significantly lower annual rate of vaso-occlusive crises (VOCs) and were more likely to experience an increase in hemoglobin levels, meeting the co-primary endpoints of a phase 3 trial presented at the 68th American Society of Hematology (ASH) Annual Meeting and Exposition.",
-        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2021/sickle-cell-disease.jpg"
-      },
-      "score": 6,
-      "category": "health",
-      "reason": "Trial beats standard on sickle cell pain crises",
-      "keptOn": "2026-12-15"
-    },
-    {
-      "item": {
-        "id": "7d4516f98475",
-        "title": "A massive galaxy cluster discovered in the early universe sets a new distance record",
-        "url": "https://phys.org/news/2026-12-massive-galaxy-cluster-early-universe.html",
-        "sourceId": "physorg",
-        "sourceName": "Phys.org",
-        "rssCategories": [
-          "Galaxies & Cosmology"
-        ],
-        "publishedAt": "2026-12-15T13:00:04.000Z",
-        "description": "The study of galaxy clusters reveals how large structures formed in the universe. Massive galaxies in the cores of local galaxy clusters are mostly \"quiet\" because they don't make new stars so often. Studies suggest that most of the star formation in a typical galaxy cluster happened in the early universe by redshift 3. However, very distant clusters are hard to find and also rare.",
-        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/a-massive-galaxy-clust.jpg"
-      },
-      "score": 6,
-      "category": "science",
-      "reason": "Record-distance galaxy cluster discovery in the early universe",
-      "keptOn": "2026-12-15"
-    },
-    {
-      "item": {
-        "id": "78760fa9c9f9",
-        "title": "A scorpion the size of a coffee table roamed Earth before trees existed",
-        "url": "https://www.sciencedaily.com/releases/2026/12/261214203434.htm",
-        "sourceId": "sciencedaily-science",
-        "sourceName": "ScienceDaily",
-        "rssCategories": [],
-        "publishedAt": "2026-12-15T12:52:46.000Z",
-        "description": "Scientists have confirmed that a meter-long prehistoric predator was the largest scorpion ever known to exist, solving a fossil mystery that lasted more than 150 years. The enormous creature lived 415 million years ago, before trees had even evolved. Fossil evidence suggests it may have moved between water and land. Its remarkable size challenges long-standing assumptions about what allowed prehistoric creatures to become giants."
-      },
-      "score": 6,
-      "category": "science",
-      "reason": "Largest scorpion ever known, a record-setting fossil discovery",
-      "keptOn": "2026-12-15"
-    },
-    {
-      "item": {
-        "id": "d5e370baf8ec",
-        "title": "Earth’s oldest crystals are rewriting our planet’s origin story",
-        "url": "https://www.sciencedaily.com/releases/2026/12/261212075415.htm",
-        "sourceId": "sciencedaily-science",
-        "sourceName": "ScienceDaily",
-        "rssCategories": [],
-        "publishedAt": "2026-12-15T12:37:07.000Z",
-        "description": "Ancient crystals from Western Australia have revealed compelling evidence that Earth may have been forming continents and recycling its crust more than 4 billion years ago. The discovery challenges longstanding theories about the young planet and suggests that habitable environments emerged remarkably early in Earth's history."
-      },
-      "score": 6,
-      "category": "science",
-      "reason": "Oldest crystals suggest early continents; changes origin understanding",
-      "keptOn": "2026-12-15"
-    },
-    {
-      "item": {
-        "id": "45b5718dbe90",
-        "title": "Scientists give robots glowing skin that lights up with every move",
-        "url": "https://www.sciencedaily.com/releases/2026/12/261211205618.htm",
-        "sourceId": "sciencedaily-technology",
-        "sourceName": "ScienceDaily",
-        "rssCategories": [],
-        "publishedAt": "2026-12-15T12:17:26.000Z",
-        "description": "Scientists have developed flexible fibers that make soft robots glow as they move, allowing their movements to be tracked without batteries or complex electronics. The breakthrough could transform everything from wearable technology and artificial skin to medical and rescue robots."
-      },
-      "score": 6,
-      "category": "science",
-      "reason": "Striking lab invention for soft robots, early but a clear",
-      "keptOn": "2026-12-15"
-    },
-    {
-      "item": {
-        "id": "abc589091869",
-        "title": "China’s Deep-Sea Warrior submersible makes 1,000 dives, reaches depths of 1.4 miles",
-        "url": "https://interestingengineering.com/innovation/china-submersible-makes-1000-dives",
-        "sourceId": "interesting-engineering",
-        "sourceName": "Interesting Engineering",
-        "rssCategories": [
-          "Innovation"
-        ],
-        "publishedAt": "2026-12-15T11:46:57.000Z",
-        "description": "Two of China’s crewed submersibles have collectively spent more than 2,000 hours underwater so far...",
-        "detail": "Two of China’s crewed submersibles have collectively spent more than 2,000 hours underwater so far in 2026, completing 235 dives to explore some of the deepest regions of the world’s oceans. The country’s Shenhai Yongshi, also known as Deep-Sea Warrior, completed 113 dives at an average depth of 2,266.6 meters (7,435 feet). Meanwhile, its full-ocean-depth submersible Fendouzhe, or Striver, recorded 122 dives at an average depth of 5,237 meters (17,181 feet). The Institute of Deep-sea Science and Engineering under the Chinese Academy of Sciences released the figures on Monday at an annual meeting in Ningbo, Zhejiang province. It shows China’s efforts to sustain deep-sea exploration and expand international scientific cooperation. Nearly 10 hours underwater per dive Deep-Sea Warrior spent an average of seven hours and 23 minutes underwater per dive this year. Striver, which can explore considerably greater depths, averaged nine hours and 45 minutes underwater. The difference in their average operating depths also suggests the varying levels of pressure the two submersibles encounter during their missions. Underwater pressure increases by approximately one atmosphere for every 10 meters of descent. At Striver’s average diving depth this year, the pressure would be more than 500 times the atmospheric pressure at sea level. The deep sea , which generally begins at depths of 200 meters (656 feet), covers nearly two-thirds of the Earth’s surface. Regions extending beyond 6,000 meters (19, 685 feet) constitute the hadal zone, where permanent darkness, extremely low temperatures and crushing pressure make scientific exploration particularly challenging. China operates three research vessels belonging to its Tansuo series to support such missions. The vessels, Tansuo 1, Tansuo 2 and Tansuo 3, also enable researchers from other institutions to access the country’s deep-sea exploration facilities. Exploring the world’s longest ocean trench Striver’s ability to reach extreme...",
-        "imageUrl": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/IE-9.jpg"
-      },
-      "score": 6,
-      "category": "science",
-      "reason": "Submersible reaches 1,000 dives, a stated milestone record",
-      "keptOn": "2026-12-15"
-    },
-    {
-      "item": {
-        "id": "daeecf8a06a4",
-        "title": "Triplet regimen yields strong remission rates in hard-to-treat acute myeloid leukemia",
-        "url": "https://medicalxpress.com/news/2026-12-triplet-regimen-yields-strong-remission.html",
-        "sourceId": "medicalxpress",
-        "sourceName": "Medical Xpress",
-        "rssCategories": [],
-        "publishedAt": "2026-12-15T10:40:01.000Z",
-        "description": "A three-drug targeted therapy combination produced a remission rate of more than 75%, including a complete remission rate of more than 50%, under the study's response criteria in older or medically fragile patients with FLT3-mutated acute myeloid leukemia (AML), according to researchers at The University of Texas MD Anderson Cancer Center. These findings offer a promising option for this group of patients, who are not eligible to receive traditional intensive chemotherapy regimens used for FLT3-mutated AML.",
-        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/triplet-regimen-yields.jpg"
-      },
-      "score": 6,
-      "category": "health",
-      "reason": "Trial shows strong leukemia remission in patients ineligible for chemo",
-      "keptOn": "2026-12-15"
-    },
-    {
-      "item": {
-        "id": "21cccf90bf4d",
-        "title": "Stepping stone to amino acids discovered on Titan",
-        "url": "https://phys.org/news/2026-12-stone-amino-acids-titan.html",
-        "sourceId": "physorg",
-        "sourceName": "Phys.org",
-        "rssCategories": [
-          "Solar System"
-        ],
-        "publishedAt": "2026-12-15T09:33:58.000Z",
-        "description": "For the first time, astronomers have detected the prebiotic molecule methanimine in the atmosphere of Titan using the Atacama Large Millimeter/submillimeter Array (ALMA). The results have been published in The Astrophysical Journal Letters. Molecules like this were predicted to exist on Titan but not identified—until now. This reinforces the idea of a chemical environment on Titan where abiotic synthesis of organics essential for life—including amino acids and nucleotide bases—may naturally occur.",
-        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/an-illustration-of-the-3.jpg"
-      },
-      "score": 6,
-      "category": "science",
-      "reason": "First detection of a prebiotic molecule on Titan",
-      "keptOn": "2026-12-15"
-    },
-    {
-      "item": {
-        "id": "9fba0a342f7a",
-        "title": "Bizarre “fire amoeba” thrives at temperatures once thought impossible for complex life",
-        "url": "https://www.sciencedaily.com/releases/2026/12/261211205703.htm",
-        "sourceId": "sciencedaily-science",
-        "sourceName": "ScienceDaily",
-        "rssCategories": [],
-        "publishedAt": "2026-12-15T03:49:38.000Z",
-        "description": "A newly discovered “fire amoeba” living in California’s volcanic hot springs can thrive at temperatures previously thought impossible for organisms with complex cells. The microscopic creature reproduces at 145°F and can survive exposure to 158°F by forming a protective outer layer. Scientists uncovered special genetic and molecular adaptations that may explain its extraordinary heat tolerance."
-      },
-      "score": 6,
-      "category": "science",
-      "reason": "New discovery overturns heat limits for complex life",
-      "keptOn": "2026-12-15"
-    },
-    {
-      "item": {
-        "id": "732adf85e138",
-        "title": "Ibrutinib treatment slows disease progression over the long term in older patients with chronic lymphocytic leukemia",
-        "url": "https://medicalxpress.com/news/2026-12-ibrutinib-treatment-disease-term-older.html",
-        "sourceId": "medicalxpress",
-        "sourceName": "Medical Xpress",
-        "rssCategories": [],
-        "publishedAt": "2026-12-15T00:40:01.000Z",
-        "description": "In older patients with chronic lymphocytic leukemia (CLL), ibrutinib outperformed chemoimmunotherapy, improving progression-free survival over the long term across CLL subgroups. The findings, presented today at the 68th American Society of Hematology Annual Meeting, were the results of a 10-year follow-up of the Alliance A041702 phase 3 clinical trial led by a research team including UPMC Hillman Cancer Center director John Byrd, M.D.",
-        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/capsule-1.jpg"
-      },
-      "score": 6,
-      "category": "health",
-      "reason": "Trial shows ibrutinib beats standard treatment for older CLL patients",
-      "keptOn": "2026-12-15"
-    },
-    {
-      "item": {
-        "id": "1478f8942291",
-        "title": "ASH 2026: Elranatamab Improves Outcomes Over Triplet Therapy in Relapsed or Refractory Multiple Myeloma",
-        "url": "https://ascopost.com/articles/2026/12-december/elranatamab-improves-outcomes-over-triplet-therapy-in-relapsed-or-refractory-multiple-myeloma/",
-        "sourceId": "the-asco-post",
-        "sourceName": "The ASCO Post",
-        "rssCategories": [
-          "Multiple Myeloma"
-        ],
-        "publishedAt": "2026-12-15T00:00:00.000Z",
-        "description": "Elranatamab monotherapy led to a significant improvement in progression-free survival over daratumumab, pomalidomide, and dexamethasone in patients with relapsed or refractory multiple myeloma, according to findings from the phase III MagnetisMM-5 trial."
-      },
-      "score": 6,
-      "category": "health",
-      "reason": "Phase III trial beats standard myeloma therapy on progression",
-      "keptOn": "2026-12-16"
-    },
-    {
-      "item": {
-        "id": "893f329f139e",
-        "title": "ASH 2026: Loncastuximab Tesirine-lpyl Plus Rituximab as Second-Line Therapy for DLBCL",
-        "url": "https://ascopost.com/articles/2026/12-december/loncastuximab-tesirine-lpyl-plus-rituximab-as-second-line-therapy-for-dlbcl/",
-        "sourceId": "the-asco-post",
-        "sourceName": "The ASCO Post",
-        "rssCategories": [
-          "Lymphoma"
-        ],
-        "publishedAt": "2026-12-15T00:00:00.000Z",
-        "description": "A combination of loncastuximab tesirine-lpyl and rituximab outperformed a standard chemoimmunotherapy regimen for patients with diffuse large B-cell lymphoma (DLBCL) whose disease did not respond to or relapsed after their initial therapy, according to results from the phase III LOTIS-5 trial."
-      },
-      "score": 6,
-      "category": "health",
-      "reason": "Phase III combination beats standard chemo for lymphoma",
-      "keptOn": "2026-12-16"
-    },
-    {
-      "item": {
-        "id": "825d112b1e39",
-        "title": "ASH 2026: Addition of Ivosidenib to Intensive Chemotherapy in IDH1 -Mutated AML",
-        "url": "https://ascopost.com/articles/2026/12-december/addition-of-ivosidenib-to-intensive-chemotherapy-in-idh1-mutated-aml/",
-        "sourceId": "the-asco-post",
-        "sourceName": "The ASCO Post",
-        "rssCategories": [
-          "Leukemia"
-        ],
-        "publishedAt": "2026-12-15T00:00:00.000Z",
-        "description": "Adding ivosidenib to initial chemotherapy treatment substantially improved outcomes for patients with acute myeloid leukemia (AML) who had IDH1 mutations, according to the results of the phase III HOVON150/AMLSG29-18 trial presented at the 68th American Society of Hematology (ASH) Annual Meeting and Exposition."
-      },
-      "score": 6,
-      "category": "health",
-      "reason": "Phase III trial improves leukemia outcomes substantially",
-      "keptOn": "2026-12-16"
-    },
-    {
-      "item": {
-        "id": "1f62e9d873ff",
-        "title": "Researchers find evidence of explosive volcanic eruptions deep in the Pacific",
-        "url": "https://phys.org/news/2026-12-evidence-explosive-volcanic-eruptions-deep.html",
-        "sourceId": "physorg",
-        "sourceName": "Phys.org",
-        "rssCategories": [
-          "Geology & Hydrology"
-        ],
-        "publishedAt": "2026-12-14T22:40:04.000Z",
-        "description": "The Pacific Ocean is known for the numerous volcanoes that make up its Ring of Fire. While volcanoes on land often feature explosive eruptions, high pressure makes these eruptions unlikely underwater.",
-        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/researchers-find-evide-3.jpg"
-      },
-      "score": 6,
-      "category": "science",
-      "reason": "Discovery of explosive underwater eruptions changes what we know",
-      "keptOn": "2026-12-15"
     }
   ]
 }
