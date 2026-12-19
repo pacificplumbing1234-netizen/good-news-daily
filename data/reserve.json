@@ -2,22 +2,6 @@
   "items": [
     {
       "item": {
-        "id": "92179a827a0f",
-        "title": "NASA’s Roman Space Telescope just captured 300 million stars in a single image",
-        "url": "https://www.sciencedaily.com/releases/2026/12/261212012820.htm",
-        "sourceId": "sciencedaily-science",
-        "sourceName": "ScienceDaily",
-        "rssCategories": [],
-        "publishedAt": "2026-12-17T02:57:16.000Z",
-        "description": "NASA’s Roman Space Telescope captured an astonishing 300 million stars in a single 10-billion-pixel panorama of the Milky Way, and its vision has since become even sharper. The telescope will create unprecedented cosmic movies that could uncover more than 100,000 planets, wandering worlds, and a hidden population of black holes."
-      },
-      "score": 8,
-      "category": "science",
-      "reason": "Telescope image of 300 million stars; over 100,000 planets expected",
-      "keptOn": "2026-12-18"
-    },
-    {
-      "item": {
         "id": "e95d96e217a5",
         "title": "Scientists turn CO₂ from thin air into plastic—and it stiffens on impact",
         "url": "https://phys.org/news/2026-12-scientists-thin-air-plastic-stiffens.html",
@@ -37,36 +21,229 @@
     },
     {
       "item": {
-        "id": "6705f2f6d07b",
-        "title": "This Moon rock could be long-sought piece of lunar mantle",
-        "url": "https://www.nature.com/articles/d41586-026-04158-w",
-        "sourceId": "nature",
-        "sourceName": "Nature",
-        "rssCategories": [],
-        "publishedAt": "2026-12-17T00:00:00.000Z",
-        "description": "Nature, Published online: 17 December 2026; doi:10.1038/d41586-026-04158-w The rock, observed by a Japanese lander, could help scientists to determine how the Moon formed."
-      },
-      "score": 7,
-      "category": "science",
-      "reason": "Probable lunar mantle rock found; could reshape Moon formation knowledge",
-      "keptOn": "2026-12-18"
-    },
-    {
-      "item": {
-        "id": "acf9bfb154e6",
-        "title": "Adding ivosidenib to acute myeloid leukemia treatment markedly improves outcomes",
-        "url": "https://medicalxpress.com/news/2026-12-adding-ivosidenib-acute-myeloid-leukemia.html",
+        "id": "6b04603d89a9",
+        "title": "FDA approves Khondaya for severe Sjögren disease",
+        "url": "https://medicalxpress.com/news/2026-12-fda-khondaya-severe-sjgren-disease.html",
         "sourceId": "medicalxpress",
         "sourceName": "Medical Xpress",
         "rssCategories": [],
-        "publishedAt": "2026-12-14T12:08:28.000Z",
-        "description": "Adding the drug ivosidenib to initial chemotherapy treatment substantially improved outcomes for patients with acute myeloid leukemia (AML) who had IDH1 mutations, according to the results of a phase 3 trial presented at the 68th American Society of Hematology (ASH) Annual Meeting and Exposition.",
-        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2023/patient.jpg"
+        "publishedAt": "2026-12-18T23:00:03.000Z",
+        "description": "The U.S. Food and Drug Administration has approved Khondaya (ianalumab-bdux) for adults with severe Sjögren disease. The Khondaya injection is given once every four weeks and reduces the number of B cells, helping to calm the immune system's attack on the body's tissues.",
+        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/rub-eyes.jpg"
       },
-      "score": 7,
+      "score": 6,
       "category": "health",
-      "reason": "Phase 3 trial markedly improves leukemia outcomes for patients with",
-      "keptOn": "2026-12-14"
+      "reason": "FDA approval of new treatment for a rheumatic disease",
+      "keptOn": "2026-12-19"
+    },
+    {
+      "item": {
+        "id": "98d7a02d9d58",
+        "title": "We excavated fireplaces deep in the Gulf of Carpentaria and found evidence of Indonesian seafarers from 275 years ago",
+        "url": "https://phys.org/news/2026-12-excavated-fireplaces-deep-gulf-carpentaria.html",
+        "sourceId": "physorg",
+        "sourceName": "Phys.org",
+        "rssCategories": [
+          "Archaeology & Ancient History"
+        ],
+        "publishedAt": "2026-12-18T22:00:01.000Z",
+        "description": "The precolonial trepang (sea cucumber) industry in the Gulf of Carpentaria, in Australia's far north, was of a huge scale. By the 19th century, 40 or 50 ships from Indonesia carrying around 1,000 men undertook the two-week voyage to Arnhem Land and the Gulf of Carpentaria each year.",
+        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/we-excavated-fireplace.jpg"
+      },
+      "score": 6,
+      "category": "learning",
+      "reason": "Archaeology reveals large centuries-old Indonesian trepang trade with vivid evidence",
+      "keptOn": "2026-12-19"
+    },
+    {
+      "item": {
+        "id": "8e969c445cbb",
+        "title": "China’s pollination robot transfers pollen in 10 seconds with over 70% success",
+        "url": "https://interestingengineering.com/ai-robotics/geair-pollination-gene-edited-flowers",
+        "sourceId": "interesting-engineering",
+        "sourceName": "Interesting Engineering",
+        "rssCategories": [
+          "AI and Robotics"
+        ],
+        "publishedAt": "2026-12-18T20:28:04.000Z",
+        "description": "Chinese scientists have created a process to automate cross-pollination using gene editing and artificial intelligence....",
+        "detail": "Chinese scientists have created a process to automate cross-pollination using gene editing and artificial intelligence. Scientists from the Chinese Academy of Sciences’ Institute of Genetics and Developmental Biology designed the system, known as Genome Editing with Artificial-Intelligence-based Robots (GEAIR), to modify flowers to allow easy pollen transfer by robots. Hybrid crops are produced by cross-pollinating two parent plants. In China, more than 25% of the cost associated with breeding fresh market tomatoes comes from manual pollination. Of this, 40% relates to labor costs incurred during emasculation, manually removing male components from flowers to avoid plants self-pollinating. CRISPR gene editing creates flowers designed for robotic pollination Using CRISPR-Cas9 gene editing technology, the scientists modified key genes including GLO2 involved in controlling tomato flower formation. As a result, they created male-sterile plants with extended female flower components (stigmas). Again, the need for manual removal of male flower components is avoided. Robots can then easily apply pollen to these extended stigmas. “Human hands can navigate these flowers, but at a steep price,” said Prof. Xu Cao, the study’s corresponding author. Xu also said, “We gave flowers a makeover for machines.” GEAIR recognizes flowers that are suitable for pollination using advanced computerized vision technology. A finely controlled robot then applies pollen to the extended stigmas. A December 2026 report by CGTN said an upgraded version of GEAIR can transfer pollen in about 10 seconds, with a pollination success rate of more than 70% in a single pass. It added that the robot can also assess plant growth, detect changes in leaf color and send data to a laboratory in real time. The academy notes that GEAIR can work continuously, 24 hours a day, seven days a week, achieving similar efficiency to people performing pollination. As well as enabling automatic self-pollination (for...",
+        "imageUrl": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/IE-ABxKK-42.jpg"
+      },
+      "score": 6,
+      "category": "science",
+      "reason": "Robot automates crop pollination quickly; useful machine solving a farm",
+      "keptOn": "2026-12-19"
+    },
+    {
+      "item": {
+        "id": "bef085cafabf",
+        "title": "Scientists in Japan Have Figured Out How to Turn CO₂ From the Air Into Recyclable Plastic",
+        "url": "https://www.zmescience.com/science/chemistry/scientists-in-japan-have-figured-out-how-to-turn-co%e2%82%82-from-the-air-into-recyclable-plastic/",
+        "sourceId": "zme-science",
+        "sourceName": "ZME Science",
+        "rssCategories": [
+          "Chemistry",
+          "Environment",
+          "News",
+          "carbon dioxide",
+          "co2",
+          "plastic"
+        ],
+        "publishedAt": "2026-12-18T20:24:14.000Z",
+        "description": "The new plastics can capture atmospheric carbon dioxide and has remarkable mechanical properties.",
+        "imageUrl": "https://cdn.zmescience.com/wp-content/uploads/2026/12/d5ed5362-6f6c-4e29-bb6f-71d1bca48809.png"
+      },
+      "score": 6,
+      "category": "science",
+      "reason": "Captures air CO2 into recyclable plastic; clever green tech",
+      "keptOn": "2026-12-19"
+    },
+    {
+      "item": {
+        "id": "48610114eba6",
+        "title": "Breakthrough Simulation of High-Energy Particle Collisions on a Quantum Computer",
+        "url": "https://www.caltech.edu/about/news/breakthrough-simulation-of-high-energy-particle-collisions-on-a-quantum-computer",
+        "sourceId": "caltech",
+        "sourceName": "Caltech",
+        "rssCategories": [],
+        "publishedAt": "2026-12-18T18:18:00.000Z",
+        "description": "To study the fundamental properties of matter, physicists accelerate subatomic particles to nearly the speed of light and smash them together. The resulting impacts unleash tremendous bursts of energy that can create new particles. These new particles typically last only a tiny fraction of a second before decaying into lighter, more stable bits of matter. By analyzing the resulting shower of debris from an enormous number of collisions, physicists can measure the properties of the newly created particles. This directly tests our understanding of the fundamental forces of nature. However,...",
+        "detail": "To study the fundamental properties of matter, physicists accelerate subatomic particles to nearly the speed of light and smash them together. The resulting impacts unleash tremendous bursts of energy that can create new particles. These new particles typically last only a tiny fraction of a second before decaying into lighter, more stable bits of matter. By analyzing the resulting shower of debris from an enormous number of collisions, physicists can measure the properties of the newly created particles. This directly tests our understanding of the fundamental forces of nature. However, predicting the outcomes of these collisions is, in many cases, too complex even for the largest supercomputers. Quantum computers, which obey the same quantum rules as the particles themselves, are expected to be able to make such predictions more efficiently. In a pioneering demonstration, a team of researchers, led by Caltech physicists Roland Farrell and Nikita Zemlevskiy, has developed a novel quantum computational method that successfully simulates so-called inelastic particle collisions—impacts that convert kinetic energy into matter. Their results are published in the journal Nature Physics . Initializing the Collision with Entanglement and Quantum Teleportation Entanglement is a quantum phenomenon in which two or more objects share correlations that cannot be explained by classical physics even when they are far apart. Preparing the initial state of a particle collision on a quantum computer requires establishing a particular type of entanglement among many qubits, which is computationally challenging. The researchers developed an efficient way to establish this entanglement throughout the system by harnessing the principles of quantum teleportation—a technique for transferring quantum information between objects without physically moving them. The new method involves measuring certain qubits partway through the computation and using the results to guide subsequent..."
+      },
+      "score": 6,
+      "category": "science",
+      "reason": "Real first: quantum computer simulates particle collisions",
+      "keptOn": "2026-12-19"
+    },
+    {
+      "item": {
+        "id": "beea8f516150",
+        "title": "The DNA hard drive",
+        "url": "https://showme.missouri.edu/2026/the-dna-hard-drive/",
+        "sourceId": "university-of-missouri",
+        "sourceName": "University of Missouri",
+        "rssCategories": [
+          "MIZZOU Magazine",
+          "Research",
+          "MIZZOU magazine Winter 2027"
+        ],
+        "publishedAt": "2026-12-18T18:00:42.000Z",
+        "description": "A DNA storage device could hold numerous sprawling data centers’ worth of information in something that fits in your hand.",
+        "detail": "A DNA storage device could hold numerous sprawling data centers’ worth of information in something that fits in your hand. Published on Show Me Mizzou Dec. 18, 2026 Story by Chris Blose, MA ’04 DNA stores the data that is your life. This instantly recognizable double-helix structure is responsible for generating the proteins that guide various aspects of your being. What your eyes look like. How tall you’ll be. How your organs develop and function. It’s a robust system, evolved and optimized over 3.5... Source"
+      },
+      "score": 6,
+      "category": "science",
+      "reason": "Hand-sized DNA storage device could hold huge data volumes",
+      "keptOn": "2026-12-19"
+    },
+    {
+      "item": {
+        "id": "c17bac83c85d",
+        "title": "Four decades of fieldwork uncover 79 new fly species in Costa Rica's tropical forests",
+        "url": "https://phys.org/news/2026-12-decades-fieldwork-uncover-fly-species.html",
+        "sourceId": "physorg-ecology",
+        "sourceName": "Phys.org",
+        "rssCategories": [
+          "Animals"
+        ],
+        "publishedAt": "2026-12-18T17:20:01.000Z",
+        "description": "A new study from Costa Rica's Área de Conservación Guanacaste (ACG) has identified 79 species of parasitoid fly previously unknown to science, nearly doubling the number of known species worldwide in the genus Lespesia. The discoveries are the result of more than four decades of painstaking fieldwork, scientific collaboration and biodiversity inventory in one of the world's most biologically diverse protected areas.",
+        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/hidden-in-plain-sight-5.jpg"
+      },
+      "score": 6,
+      "category": "science",
+      "reason": "79 new fly species found, nearly doubling known genus",
+      "keptOn": "2026-12-19"
+    },
+    {
+      "item": {
+        "id": "1b5de8cd1a20",
+        "title": "In Israel, using wastewater to bring back the birds",
+        "url": "https://www.csmonitor.com/World/Middle-East/2026/1218/israel-birds-migration-wastewater?icid=rss",
+        "sourceId": "csmonitor",
+        "sourceName": "The Christian Science Monitor",
+        "rssCategories": [],
+        "publishedAt": "2026-12-18T17:00:10.000Z",
+        "description": "Half a billion birds traverse the flyway that connects Africa with Europe and Asia. On the Red Sea coast, they're rebuilding their resting spots along that journey."
+      },
+      "score": 6,
+      "category": "planet",
+      "reason": "Wastewater-fed habitats for a major migratory bird flyway",
+      "keptOn": "2026-12-19"
+    },
+    {
+      "item": {
+        "id": "4906a62cab02",
+        "title": "Patients with inherited vision loss retain 100-fold gain in light sensitivity 3 years after gene therapy",
+        "url": "https://medicalxpress.com/news/2026-12-patients-inherited-vision-loss-retain.html",
+        "sourceId": "medicalxpress-genetics",
+        "sourceName": "Medical Xpress",
+        "rssCategories": [],
+        "publishedAt": "2026-12-18T17:00:01.000Z",
+        "description": "The majority of those who received an elevated dose of a gene therapy for a genetic form of blindness called Leber congenital amaurosis type 1 (LCA1) had a 100-fold improvement in light sensitivity that lasted at least three years after treatment, according to data from an ongoing clinical trial. The results were published in JAMA Ophthalmology.",
+        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/sight-1.jpg"
+      },
+      "score": 6,
+      "category": "health",
+      "reason": "Gene therapy gives 100-fold sight sensitivity gain lasting three years",
+      "keptOn": "2026-12-19"
+    },
+    {
+      "item": {
+        "id": "af3c51d9a95a",
+        "title": "‘Built by Galileo’–the Newly-Discovered Words Changing the History of the Telescope",
+        "url": "https://www.goodnewsnetwork.org/built-by-galileo-the-newly-discovered-words-changing-the-history-of-the-telescope/",
+        "sourceId": "gnn",
+        "sourceName": "Good News Network",
+        "rssCategories": [
+          "Science",
+          "History",
+          "Celebrities",
+          "Astronomy"
+        ],
+        "publishedAt": "2026-12-18T16:30:28.000Z",
+        "description": "A potentially history-altering finding by researchers suggests that the famous astronomer Galileo Galilei built, or at least conceived of, the 4-lens telescope decades before its eventual adoption across Europe. The finding comes in the form of a previously unknown, 17th-century description of a 4-lens telescope attributed to Galileo, discovered in the National Archives of Spain...."
+      },
+      "score": 6,
+      "category": "science",
+      "reason": "Newly found document may rewrite telescope history; a real discovery",
+      "keptOn": "2026-12-19"
+    },
+    {
+      "item": {
+        "id": "3c5c0d0a6a32",
+        "title": "Evidence stacks up: researchers detail some of the universe’s first stars",
+        "url": "https://www.cam.ac.uk/research/news/evidence-stacks-up-researchers-detail-some-of-the-universes-first-stars",
+        "sourceId": "cambridge-news",
+        "sourceName": "University of Cambridge",
+        "rssCategories": [],
+        "publishedAt": "2026-12-18T13:00:00.000Z",
+        "description": "Evidence stacks up: researchers detail some of the universe’s first stars Sarah Collins Fri, 12/18/2026 - 13:00 An international team of astronomers, including researchers from the University of Cambridge, may have provided the first look at some of the earliest stars to form in the universe — ‘pristine’ stars without elements heavier than hydrogen and helium. Researchers have long waited for direct evidence about the universe’s oldest stars, known as Population III stars, because what’s known to date about them is based on theory and simulations. “When they exploded as supernovae, the first...",
+        "detail": "Evidence stacks up: researchers detail some of the universe’s first stars Sarah Collins Fri, 12/18/2026 - 13:00 An international team of astronomers, including researchers from the University of Cambridge, may have provided the first look at some of the earliest stars to form in the universe — ‘pristine’ stars without elements heavier than hydrogen and helium. Researchers have long waited for direct evidence about the universe’s oldest stars, known as Population III stars, because what’s known to date about them is based on theory and simulations. “When they exploded as supernovae, the first stars scattered heavier chemical elements that went on to be incorporated into later generations of stars,” said Hannah Übler, a lead author of one of three papers detailing the new findings from the Max Planck Institute for Extraterrestrial Physics in Garching, Germany. It’s unlikely that the first stars and galaxies enriched all the pristine gas at the dawn of the universe, however — like polite partygoers, these cosmic titans are thought to have left some tasty ‘snacks’ behind for the next guests. Now, Webb has provided compelling evidence of an ‘after party’ with its observations of Hebe, a primordial galaxy that existed when the cosmos was 440 million years old, named for the Greek goddess of youth. New research has shown that Hebe is likely brimming with these Population III stars. They are incredibly bright, massive, and made primarily of hydrogen and helium, with no heavier elements. And, like those first stars, Hebe’s stars also went on to enrich the space around them. The researchers’ findings are described in three papers: the first in Astronomy & Astrophysics Letters by Übler, the second in the Monthly Notices of the Royal Astronomical Society by Professor Roberto Maiolino from Cambridge, and the third in the Astrophysical Journal Letters by Elka Rusta, a PhD student at the University of Florence in Italy. “Webb’s observations of Hebe offer the first direct evidence...",
+        "imageUrl": "https://www.cam.ac.uk/sites/default/files/styles/content-580x288/public/2026-12/STScI-01M4RGS3PFXAEE5JMDFB6FPFNV.jpg.webp?h=658d3859&itok=hkcCcKCa"
+      },
+      "score": 6,
+      "category": "science",
+      "reason": "Possible direct evidence of universe's first stars",
+      "keptOn": "2026-12-19"
+    },
+    {
+      "item": {
+        "id": "81fc97f60ea7",
+        "title": "Ancient star with unique chemistry gives clues about first stars in the Universe",
+        "url": "https://www.eso.org/public/news/eso2616/",
+        "sourceId": "eso",
+        "sourceName": "European Southern Observatory",
+        "rssCategories": [],
+        "publishedAt": "2026-12-18T11:00:00.000Z",
+        "description": "Using a fleet of telescopes, including the European Southern Observatory’s Very Large Telescope (ESO’s VLT), astronomers have identified an ancient star with a peculiar composition. The star, named DESI 1917, contains less than one-millionth of the Sun’s iron, making it one of the most iron-poor stars ever observed. At the same time, however, it has high amounts of heavier elements, a combination never seen before. DESI 1917 is thought to be a direct descendant of the first stars in the Universe, but how it got its chemical pattern is a mystery.",
+        "imageUrl": "https://cdn.eso.org/images/screen/eso2616a.jpg"
+      },
+      "score": 6,
+      "category": "science",
+      "reason": "Ancient star hints at first stars; real discovery",
+      "keptOn": "2026-12-19"
     },
     {
       "item": {
@@ -117,25 +294,6 @@
       "score": 6,
       "category": "health",
       "reason": "Lupus treatment combo controls disease faster, reducing steroids",
-      "keptOn": "2026-12-18"
-    },
-    {
-      "item": {
-        "id": "72e48f26fd7d",
-        "title": "Multiple micronutrient supplements in pregnancy likely cut low birth weight risk",
-        "url": "https://medicalxpress.com/news/2026-12-multiple-micronutrient-supplements-pregnancy-birth.html",
-        "sourceId": "medicalxpress",
-        "sourceName": "Medical Xpress",
-        "rssCategories": [
-          "Pregnancy"
-        ],
-        "publishedAt": "2026-12-18T01:00:01.000Z",
-        "description": "An updated review published in the Cochrane Database of Systematic Reviews has found that taking multiple micronutrient supplements (MMS) containing iron and folic acid during pregnancy probably reduces the risk of babies being born with low birth weight or small for gestational age in low- and middle-income countries, compared with iron supplementation with or without folic acid.",
-        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/pregnant-medicine.jpg"
-      },
-      "score": 6,
-      "category": "women",
-      "reason": "Pregnancy micronutrient supplements likely cut low birth weight across developing",
       "keptOn": "2026-12-18"
     },
     {
@@ -405,25 +563,6 @@
       "score": 6,
       "category": "health",
       "reason": "Antibiotic washing cuts implant loss by a third for many",
-      "keptOn": "2026-12-18"
-    },
-    {
-      "item": {
-        "id": "21f1472df2a0",
-        "title": "Personal stories more effective than statistics in encouraging young adults to seek mental health help",
-        "url": "https://medicalxpress.com/news/2026-12-personal-stories-effective-statistics-young.html",
-        "sourceId": "medicalxpress",
-        "sourceName": "Medical Xpress",
-        "rssCategories": [
-          "Psychology & Mental health"
-        ],
-        "publishedAt": "2026-12-17T17:40:04.000Z",
-        "description": "A study of almost 5,000 young people found that watching a short video featuring someone of a similar age and background describing their own experience of seeking support reduced their sense of self-stigma and encouraged them to seek help.",
-        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/personal-stories-more.jpg"
-      },
-      "score": 6,
-      "category": "wellbeing",
-      "reason": "Study of 5,000 young people; helpful, numbered, broadly relevant",
       "keptOn": "2026-12-18"
     },
     {
@@ -1458,148 +1597,6 @@
       "category": "planet",
       "reason": "State law could cut millions of tons of plastic waste",
       "keptOn": "2026-12-17"
-    },
-    {
-      "item": {
-        "id": "c68c136aa2f1",
-        "title": "COVID-19 vaccines generated a stunning $809 in value for every dollar spent",
-        "url": "https://www.sciencedaily.com/releases/2026/12/261213035437.htm",
-        "sourceId": "sciencedaily-health",
-        "sourceName": "ScienceDaily",
-        "rssCategories": [],
-        "publishedAt": "2026-12-16T11:50:03.000Z",
-        "description": "COVID-19 vaccines proved to be an extraordinary economic investment, generating up to $809 in value for every dollar spent during their first year of use. An analysis of 173 countries estimated that vaccination delivered trillions of dollars in benefits by saving lives, preventing hospitalizations, and preserving productivity."
-      },
-      "score": 6,
-      "category": "health",
-      "reason": "Vaccines saved lives across 173 countries, striking value figure",
-      "keptOn": "2026-12-17"
-    },
-    {
-      "item": {
-        "id": "d9443923fe83",
-        "title": "‘Deepfake’ and ‘AI slop’ among new terms added to British Sign Language",
-        "url": "https://www.theguardian.com/society/2026/dec/16/deepfake-ai-slop-new-terms-british-sign-language",
-        "sourceId": "guardian-science",
-        "sourceName": "The Guardian",
-        "rssCategories": [
-          "Deafness and hearing loss",
-          "Society",
-          "Technology",
-          "Language",
-          "Science",
-          "AI (artificial intelligence)",
-          "UK news",
-          "Scotland"
-        ],
-        "publishedAt": "2026-12-16T11:08:31.000Z",
-        "description": "Team behind 100 new AI-related signs hope they will give deaf people greater ability to discuss the technology “Deepfake”, “AI slop” and “machine learning” have been added as terms to British Sign Language, which has been updated with 100 new AI-related words and phrases. Previously, users of BSL had to fingerspell these terms, letter by letter. A group of deaf teachers, sign linguists and computer experts, supported by the Royal Society and the University of Edinburgh, has now developed the signs. Continue reading...",
-        "imageUrl": "https://i.guim.co.uk/img/media/675d5abdec6b3c036e504e7b9fec32795c22ccf4/53_0_425_340/master/425.jpg?width=700&quality=85&auto=format&fit=max&s=2dc725c6f5e38db975f4fa059cedcc15"
-      },
-      "score": 6,
-      "category": "learning",
-      "reason": "100 new AI signs help many deaf people discuss technology",
-      "keptOn": "2026-12-17"
-    },
-    {
-      "item": {
-        "id": "ae38cb4e1569",
-        "title": "Super-fast EV chargers hit the streets in UK first",
-        "url": "https://www.energylivenews.com/2026/12/16/super-fast-ev-chargers-hit-the-streets-in-uk-first/",
-        "sourceId": "energy-live-news",
-        "sourceName": "Energy Live News",
-        "rssCategories": [
-          "EVs",
-          "Net Zero",
-          "Transportation",
-          "Be.EV",
-          "BYD",
-          "car manufacturer",
-          "charging",
-          "net-zero",
-          "public charge points",
-          "UK"
-        ],
-        "publishedAt": "2026-12-16T11:00:00.000Z",
-        "description": "The technology can charge a car from 10% to 70% in just five minutes",
-        "detail": "A new public EV charger that can charge a car from 10% to 70% in just five minutes is soon to hit the UK streets. Car manufacturer BYD has signed an agreement with public charge-point operator Be.EV to bring the FLASH charger to the country. The manufacturer says the technology delivers up to 1,500kW through a single connector , which is more than three times the power of the fastest chargers currently available. Customers won’t have to wait long to try it out either as one model is expected to arrive in the UK in early 2027 and the other in spring 2027. The five minute charging equates to 223 miles of range being added and allows for 323 miles in nine minutes. Stella Li, BYD Executive Vice President, said: “The UK is one of our most significant markets in Europe, so we’re excited to announce our first public FLASH Charging agreement here, with Be.EV. British consumers will soon experience the incredible power and convenience of FLASH Charging, breaking down the last barrier to EV adoption.” The technology isn’t just reserved for fully-electric users as BYD says plug-in hybrid car users can also benefit from using the chargers . Beyond an initial 12 charging sites by April 2027, the charge point operator is aiming to rollout around 300 sites across the UK ."
-      },
-      "score": 6,
-      "category": "energy",
-      "reason": "Chargers add 10 to 70 percent in five minutes; clear",
-      "keptOn": "2026-12-17"
-    },
-    {
-      "item": {
-        "id": "6b5d29ee0761",
-        "title": "Blood exchange therapy reduces hospitalizations and death in sickle cell patients",
-        "url": "https://www.news-medical.net/news/20261216/Blood-exchange-therapy-reduces-hospitalizations-and-death-in-sickle-cell-patients.aspx",
-        "sourceId": "news-medical",
-        "sourceName": "News-Medical",
-        "rssCategories": [],
-        "publishedAt": "2026-12-16T10:48:11.000Z",
-        "description": "A large clinical trial co-led by researchers at the University of Illinois Chicago found that regular red blood cell exchange transfusions can significantly reduce the number of hospitalizations, complications and deaths among adults with sickle cell disease who are at high risk for serious organ damage.",
-        "imageUrl": "https://www.news-medical.net/image-handler/picture/2017/1/Red_blood_cells_of_sickle_cell_anaemia_disease_and_normal_cells-extender_01_0d9c43794bdf4739a4b36572e609f2c7-620x480.jpg"
-      },
-      "score": 6,
-      "category": "health",
-      "reason": "Large trial shows transfusion therapy cuts sickle cell hospitalizations and",
-      "keptOn": "2026-12-16"
-    },
-    {
-      "item": {
-        "id": "a49095ac3151",
-        "title": "Chemical clue leads custom AI model to new family of superconductors",
-        "url": "https://phys.org/news/2026-12-chemical-clue-custom-ai-family.html",
-        "sourceId": "physorg",
-        "sourceName": "Phys.org",
-        "rssCategories": [
-          "Condensed Matter"
-        ],
-        "publishedAt": "2026-12-16T10:00:04.000Z",
-        "description": "After more than a century of experiments in superconductivity, physicists still have no general rule for knowing how cold any given crystal must be before electricity can flow through it without resistance—or whether the crystal will reach that state at all. Now, a machine-learning model trained on a century of experimental data, designed by researchers with the National Science Foundation AI Materials Institute (NSF AI-MI) at Cornell University, has handed chemists a target that worked.",
-        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/chemical-clue-leads-cu.jpg"
-      },
-      "score": 6,
-      "category": "science",
-      "reason": "AI model finds a new superconductor family, a real discovery",
-      "keptOn": "2026-12-16"
-    },
-    {
-      "item": {
-        "id": "900d64e18f2a",
-        "title": "Phase 3 trial demonstrates elranatamab's benefits in relapsed multiple myeloma",
-        "url": "https://www.news-medical.net/news/20261215/Phase-3-trial-demonstrates-elranatamabs-benefits-in-relapsed-multiple-myeloma.aspx",
-        "sourceId": "news-medical",
-        "sourceName": "News-Medical",
-        "rssCategories": [],
-        "publishedAt": "2026-12-16T04:48:54.000Z",
-        "description": "The phase 3 MagnetisMM-32 clinical trial found that the immunotherapy elranatamab significantly improved progression-free survival in patients with previously treated multiple myeloma.",
-        "imageUrl": "https://www.news-medical.net/image-handler/picture/2018/7/antibody_in_pink_and_red_background_selective_focus_3d_art_-_Mirror-Images_A1_71b890c58eb74b42a6490cfe1b003dce-620x480.jpg"
-      },
-      "score": 6,
-      "category": "health",
-      "reason": "Phase 3 trial shows a new myeloma treatment beats the",
-      "keptOn": "2026-12-16"
-    },
-    {
-      "item": {
-        "id": "563b36035702",
-        "title": "PFAS-free textile coating proved at industrial scale",
-        "url": "https://phys.org/news/2026-12-pfas-free-textile-coating-industrial.html",
-        "sourceId": "physorg",
-        "sourceName": "Phys.org",
-        "rssCategories": [
-          "Materials Science"
-        ],
-        "publishedAt": "2026-12-16T03:20:01.000Z",
-        "description": "PFAS are considered problematic due to their persistence and high mobility in the environment. They have been linked, among other things, to cancer and reduced fertility. The European Union is therefore tightening regulations governing their use. PFAS have been widely used in the textile industry to date: A 2024 report by the European Environment Agency estimates that approximately 35% of global PFAS demand comes from the textile industry. Several research approaches for PFAS-free coatings already exist. In practice, however, many fail due to limited durability on the fabric, the use of...",
-        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/pfas-free-textile-coat.jpg"
-      },
-      "score": 6,
-      "category": "planet",
-      "reason": "PFAS-free textile coating works at industrial scale",
-      "keptOn": "2026-12-16"
     }
   ]
 }

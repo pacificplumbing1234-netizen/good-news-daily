@@ -1,894 +1,28 @@
 {
-  "date": "2026-12-18",
-  "generatedAt": "2026-12-18T11:16:09.399Z",
+  "date": "2026-12-19",
+  "generatedAt": "2026-12-19T11:08:16.841Z",
   "stories": [
     {
-      "id": "5195ddfb47e0",
-      "slug": "brazil-refuge-links-jaguar-habitat-across-an-area-the-size-o",
-      "category": "planet",
-      "headline": "Brazil refuge links jaguar habitat across an area the size of Belgium",
-      "summary": "A newly created wildlife refuge in Brazil connects a jaguar corridor that is home to an estimated 1,000 of the big cats. The refuge lets jaguars roam from Brazil's border with Paraguay into Bolivia, and the wider corridor covers 8.6 million acres.",
-      "more": "The Mato Grosso state government announced the refuge in December, with partners including Panthera, Rainforest Trust and FUNBIO. Low-impact grazing is permitted, a method credited with keeping 82% of the Pantanal's native vegetation intact. A coalition of backers pooled $15 million to create the refuge and manage it over the long term.",
-      "whyItMatters": "The refuge links two existing parks, and it sits beside a Bolivian reserve.",
-      "keywords": [
-        "jaguar",
-        "brazil",
-        "pantanal",
-        "wildlife refuge",
-        "panthera",
-        "rainforest trust",
-        "wildlife corridor"
-      ],
-      "stage": "milestone",
-      "keyNumber": {
-        "value": "1,000",
-        "label": "jaguars estimated to live in the area"
-      },
-      "location": {
-        "label": "Mato Grosso, Brazil",
-        "countryCode": "BR",
-        "isGlobal": false
-      },
-      "source": {
-        "name": "Good News Network",
-        "url": "https://www.goodnewsnetwork.org/key-missing-link-now-connects-belgium-sized-area-of-jaguar-habitat-containing-over-1000-cats/"
-      },
-      "publishedAt": "2026-12-17T19:30:42.000Z",
-      "image": {
-        "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/credit-Steve-WinterPanthera.jpg",
-        "kind": "publisher",
-        "credit": "Photo: Good News Network",
-        "creditUrl": "https://www.goodnewsnetwork.org/key-missing-link-now-connects-belgium-sized-area-of-jaguar-habitat-containing-over-1000-cats/",
-        "alt": "Photo from the Good News Network story",
-        "width": 1128,
-        "height": 750
-      },
-      "score": 9
-    },
-    {
-      "id": "e976d1e79c83",
-      "slug": "byd-s-denza-z-racing-sets-electric-car-lap-record-at-nurburg",
-      "category": "energy",
-      "headline": "BYD's Denza Z Racing sets electric car lap record at Nürburgring",
-      "summary": "BYD's Denza Z Racing has set the production electric car lap record at Germany's Nürburgring Nordschleife. It covered the 20.832 km loop in 6 minutes 50.964 seconds, faster than the 6:55.533 posted by Porsche's Taycan Turbo GT.",
-      "more": "The car is a track-focused version of the Z, with a combined 1,582 hp from three motors. Frank Stippler, a three-time Nürburgring 24 Hours winner, drove the car. BYD spent six months preparing, including 44 days of testing at the circuit, though rain hit 11 of those days.",
-      "keywords": [
-        "electric supercar",
-        "nürburgring",
-        "byd",
-        "denza z",
-        "porsche taycan",
-        "lap record",
-        "china",
-        "electric cars"
-      ],
-      "stage": "milestone",
-      "keyNumber": {
-        "value": "1,582 hp",
-        "label": "from a three-motor powertrain"
-      },
-      "location": {
-        "label": "Nürburgring, Germany",
-        "countryCode": "DE",
-        "isGlobal": false
-      },
-      "source": {
-        "name": "Interesting Engineering",
-        "url": "https://interestingengineering.com/transportation/byd-denza-z-racing-nurburgring-ev-lap-record"
-      },
-      "publishedAt": "2026-12-18T02:45:26.000Z",
-      "image": {
-        "url": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/byd-denza-z-racing-nurburgring-ev-lap-record.jpg",
-        "kind": "publisher",
-        "credit": "Photo: Interesting Engineering",
-        "creditUrl": "https://interestingengineering.com/transportation/byd-denza-z-racing-nurburgring-ev-lap-record",
-        "alt": "Photo from the Interesting Engineering story",
-        "width": 1920,
-        "height": 1080
-      },
-      "score": 6
-    },
-    {
-      "id": "df042003b788",
-      "slug": "billionaire-gifts-land-for-scottish-rewilding-reserve",
-      "category": "planet",
-      "headline": "Billionaire gifts land for Scottish rewilding reserve",
-      "summary": "Financier Alex Gerko has given the Scottish Wildlife Trust land valued at £40m for a vast reserve near Ullapool. The gift will let the charity revive forest, bog and salmon rivers on the estates.",
-      "more": "The charity hopes the site will become one of the largest nature reserves in the UK.",
-      "keywords": [
-        "rewilding",
-        "scotland",
-        "scottish wildlife trust",
-        "highlands",
-        "land donation",
-        "peatland",
-        "salmon rivers",
-        "wildlife reserve"
-      ],
-      "stage": "milestone",
-      "keyNumber": {
-        "value": "£40m",
-        "label": "in land given to the Scottish Wildlife Trust"
-      },
-      "location": {
-        "label": "North-west Highlands, Scotland",
-        "countryCode": "GB",
-        "isGlobal": false
-      },
-      "source": {
-        "name": "The Guardian",
-        "url": "https://www.theguardian.com/uk-news/2026/dec/18/billionaire-40m-land-gift-rewilding-reserve-scotland"
-      },
-      "publishedAt": "2026-12-18T06:00:03.000Z",
-      "image": {
-        "url": "https://i.guim.co.uk/img/media/ca2bdd34d7f503cfa4a5cf1967fec2ef011dec4a/92_0_4560_3648/master/4560.jpg?width=700&quality=85&auto=format&fit=max&s=5d1adff24779795ba02af23b8d39bacc",
-        "kind": "publisher",
-        "credit": "Photo: The Guardian",
-        "creditUrl": "https://www.theguardian.com/uk-news/2026/dec/18/billionaire-40m-land-gift-rewilding-reserve-scotland",
-        "alt": "Photo from the The Guardian story",
-        "width": 700,
-        "height": 560
-      },
-      "score": 8
-    },
-    {
-      "id": "43f6340fe30f",
-      "slug": "chinese-coal-hides-specks-of-amber-about-385-million-years-o",
-      "category": "learning",
-      "headline": "Chinese coal hides specks of amber about 385 million years old",
-      "summary": "Researchers pulled hundreds of tiny blue particles from Xinjiang coal, and lab checks showed they are amber. At about 385 million years old, they top the record and push it back roughly 65 million years.",
-      "more": "Because the resin predates seed plants, other kinds of plants likely made it, which challenges a long-held view. The particles range from light yellow to dark brown and give off a blue glow against black coal. Working by hand under ultraviolet light, the team sifted through about 22 pounds of coal, and most particles measure just 0.1 to 0.5 millimeters.",
-      "whyItMatters": "Amber from West Antarctica, about 90 million years old, pointed to a forested polar coast.",
-      "keywords": [
-        "amber",
-        "fossil resin",
-        "xinjiang china",
-        "ancient coal",
-        "oldest amber",
-        "devonian period"
-      ],
-      "stage": "milestone",
-      "keyNumber": {
-        "value": "385 million",
-        "label": "years old, the oldest amber confirmed"
-      },
-      "location": {
-        "label": "Xinjiang, China",
-        "countryCode": "CN",
-        "isGlobal": false
-      },
-      "source": {
-        "name": "Earth.com",
-        "url": "https://www.earth.com/science/tiny-blue-specks-glowing-in-chinese-coal-turned-out-to-be-the-oldest-amber-ever-found-about-385-million-years-old/"
-      },
-      "publishedAt": "2026-12-17T12:00:00.000Z",
-      "image": {
-        "url": "https://cff2.earth.com/media-2026/2026/12/15070920/Ancient-amber-fossil-pieces-%C2%A9-tanya_morozz.jpg",
-        "kind": "publisher",
-        "credit": "Photo: Earth.com",
-        "creditUrl": "https://www.earth.com/science/tiny-blue-specks-glowing-in-chinese-coal-turned-out-to-be-the-oldest-amber-ever-found-about-385-million-years-old/",
-        "alt": "Photo from the Earth.com story",
-        "width": 2000,
-        "height": 1200
-      },
-      "score": 7
-    },
-    {
-      "id": "edd3651f69e5",
-      "slug": "vietnam-protects-a-second-forest-for-rare-white-rumped-langu",
-      "category": "planet",
-      "headline": "Vietnam protects a second forest for rare white-rumped langur",
-      "summary": "Kim Bang forest in Ninh Binh province now has legal protection as a second refuge for Delacour's langur. Covering 3,182 hectares, about 32 square kilometers, it is roughly half of Manhattan's area.",
-      "more": "Its numbers have slid from roughly 300 in the early 1990s to fewer than 250 by 2016. Dozens of quarries now surround the forest, squeezing the space where the animals find food and cover. Researchers spotted about 40 there, including babies, showing the group is still reproducing.",
-      "keywords": [
-        "delacour langur",
-        "vietnam",
-        "kim bang forest",
-        "primate conservation",
-        "limestone forest",
-        "endangered monkey",
-        "ninh binh",
-        "forest protection"
-      ],
-      "stage": "approved",
-      "keyNumber": {
-        "value": "3,182 hectares",
-        "label": "of forest protected for a rare langur"
-      },
-      "location": {
-        "label": "Ninh Binh, Vietnam",
-        "countryCode": "VN",
-        "isGlobal": false
-      },
-      "source": {
-        "name": "Happy Eco News",
-        "url": "https://happyeconews.com/delacours-langur-conservation/"
-      },
-      "publishedAt": "2026-12-18T07:00:00.000Z",
-      "image": {
-        "url": "https://happyeconews.com/wp-content/uploads/2026/11/florian-delee-KM4xHuYgn18-unsplash.jpg",
-        "kind": "publisher",
-        "credit": "Photo: Happy Eco News",
-        "creditUrl": "https://happyeconews.com/delacours-langur-conservation/",
-        "alt": "Photo from the Happy Eco News story",
-        "width": 4000,
-        "height": 3000
-      },
-      "score": 7
-    },
-    {
-      "id": "02068f2c578a",
-      "slug": "australia-s-green-bank-nearly-doubles-renewables-funding-thi",
-      "category": "energy",
-      "headline": "Australia's green bank nearly doubles renewables funding this financial year",
-      "summary": "Australia's Clean Energy Finance Corporation has committed more than $670 million to new wind, solar and battery projects in the six months to December. That is close to double its full commitment to large-scale renewables across all of 2025-26.",
-      "more": "Recent backing reached wind farms in Western Australia, including the 130 MW Kondain and 179 MW Narrogin projects. The largest recent commitment went to Victoria's Yanara Mortlake Energy Hub, a $1.1 billion solar-hybrid project set to start construction in January 2027. Stage one pairs 333 MW of solar with a 316 MW battery, and the bank steps in where markets cannot close funding gaps alone.",
-      "whyItMatters": "The bank is focusing on an estimated 9 GW wind shortfall expected by 2030.",
-      "keywords": [
-        "green bank",
-        "renewable energy",
-        "solar power",
-        "wind farms",
-        "battery storage",
-        "australia",
-        "energy investment"
-      ],
-      "stage": "happening-now",
-      "keyNumber": {
-        "value": "$670 million",
-        "label": "committed to new renewables and batteries in six months"
-      },
-      "location": {
-        "label": "Australia",
-        "countryCode": "AU",
-        "isGlobal": false
-      },
-      "source": {
-        "name": "RenewEconomy",
-        "url": "https://reneweconomy.com.au/green-bank-doubles-down-on-solar-wind-and-battery-investment-to-get-projects-built/"
-      },
-      "publishedAt": "2026-12-18T01:02:01.000Z",
-      "image": {
-        "url": "https://reneweconomy.com.au/wp-content/uploads/2026/12/DJI_0726-copy.jpeg",
-        "kind": "publisher",
-        "credit": "Photo: RenewEconomy",
-        "creditUrl": "https://reneweconomy.com.au/green-bank-doubles-down-on-solar-wind-and-battery-investment-to-get-projects-built/",
-        "alt": "Photo from the RenewEconomy story",
-        "width": 2000,
-        "height": 1125
-      },
-      "score": 6
-    },
-    {
-      "id": "1b0fe8bf88a6",
-      "slug": "indonesian-court-orders-pulp-suppliers-to-restore-south-suma",
-      "category": "planet",
-      "headline": "Indonesian court orders pulp suppliers to restore South Sumatra peatlands",
-      "summary": "Indonesia's top court has told three pulpwood suppliers to rehabilitate peatland in South Sumatra after fires. The court found them strictly liable for fire damage and acknowledged their role in smoke haze that hit nearby areas.",
-      "more": "The lawsuit was filed in 2024 by 11 residents and Greenpeace Indonesia over recurring haze. The fires burned a total of 254,787 hectares across the three concessions from 2015 to 2020. The full judgment has not yet been released, and the excerpt does not settle the residents' demands for compensation.",
-      "keywords": [
-        "indonesia",
-        "peatlands",
-        "haze pollution",
-        "south sumatra",
-        "supreme court",
-        "forest fires",
-        "greenpeace indonesia"
-      ],
-      "stage": "approved",
-      "keyNumber": {
-        "value": "254,787",
-        "label": "hectares burned across three concessions from 2015 to 2020"
-      },
-      "location": {
-        "label": "South Sumatra, Indonesia",
-        "countryCode": "ID",
-        "isGlobal": false
-      },
-      "source": {
-        "name": "Mongabay",
-        "url": "https://news.mongabay.com/2026/12/indonesian-residents-win-landmark-supreme-court-ruling-over-haze-causing-fires/"
-      },
-      "publishedAt": "2026-12-18T04:03:28.000Z",
-      "image": {
-        "url": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2024/09/09115238/GP0SU2675_Medium-res-1200px.jpg",
-        "kind": "publisher",
-        "credit": "Photo: Mongabay",
-        "creditUrl": "https://news.mongabay.com/2026/12/indonesian-residents-win-landmark-supreme-court-ruling-over-haze-causing-fires/",
-        "alt": "Photo from the Mongabay story",
-        "width": 1200,
-        "height": 800
-      },
-      "score": 7
-    },
-    {
-      "id": "7455424b1d8c",
-      "slug": "researchers-detect-a-new-electromagnetic-force-in-charged-li",
+      "id": "92179a827a0f",
+      "slug": "roman-telescope-maps-300-million-stars-in-one-milky-way-view",
       "category": "science",
-      "headline": "Researchers detect a new electromagnetic force in charged liquids",
-      "summary": "Researchers have at last detected an electromagnetic force long suspected to exist in charged liquids. For decades, charged liquids had been the suspected source of this force.",
+      "headline": "Roman telescope maps 300 million stars in one Milky Way view",
+      "summary": "NASA's Roman Space Telescope has captured a Milky Way panorama holding 300 million stars in one image. Its coming surveys are expected to spot an estimated 100,000 planets that pass in front of their host stars.",
+      "more": "The picture was gathered in under a day, before the telescope's mirrors had been fully aligned. Microlensing, in which a nearer object bends and magnifies a distant star's light, is especially good at finding planets like those in our solar system. Astronomers will also study 300,000 red giant stars by reading the waves inside them, which reveal their ages, masses and sizes.",
+      "whyItMatters": "Unlike most telescopes, it combines fine detail with a wide view of the sky.",
       "keywords": [
-        "electromagnetic force",
-        "charged liquids",
-        "physics",
-        "electromagnetism",
-        "new force"
-      ],
-      "stage": "milestone",
-      "location": {
-        "label": null,
-        "isGlobal": false
-      },
-      "source": {
-        "name": "New Scientist",
-        "url": "https://www.newscientist.com/article/2604883-a-new-kind-of-force-has-been-directly-measured-for-the-first-time/"
-      },
-      "publishedAt": "2026-12-18T10:30:00.000Z",
-      "image": {
-        "url": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_324401413.jpg",
-        "kind": "publisher",
-        "credit": "Photo: New Scientist",
-        "creditUrl": "https://www.newscientist.com/article/2604883-a-new-kind-of-force-has-been-directly-measured-for-the-first-time/",
-        "alt": "Photo from the New Scientist story",
-        "width": 2520,
-        "height": 1679
-      },
-      "score": 7
-    },
-    {
-      "id": "9f166be98304",
-      "slug": "native-seaweed-flourishes-again-along-sydney-s-coastline",
-      "category": "planet",
-      "headline": "Native seaweed flourishes again along Sydney's coastline",
-      "summary": "A native seaweed that once disappeared from 70km of Sydney's coastline is flourishing again. Operation Crayweed is credited with the revival.",
-      "keywords": [
-        "native seaweed",
-        "sydney",
-        "operation crayweed",
-        "underwater forest",
-        "marine conservation",
-        "coastline"
+        "roman space telescope",
+        "milky way",
+        "nasa",
+        "exoplanets",
+        "rogue planets",
+        "black holes",
+        "astronomy"
       ],
       "stage": "milestone",
       "keyNumber": {
-        "value": "70km",
-        "label": "of coastline where the seaweed had been lost"
-      },
-      "location": {
-        "label": "Sydney, Australia",
-        "countryCode": "AU",
-        "isGlobal": false
-      },
-      "source": {
-        "name": "Australian Geographic",
-        "url": "https://www.australiangeographic.com.au/nature-wildlife/2026/12/an-underwater-forest-reborn/"
-      },
-      "publishedAt": "2026-12-18T00:24:58.000Z",
-      "image": {
-        "url": "https://www.australiangeographic.com.au/wp-content/uploads/2026/12/2026-11-27-UNSW-Operation-Crayweed-SH02-1191resize-1800x1200.jpg",
-        "kind": "publisher",
-        "credit": "Photo: Australian Geographic",
-        "creditUrl": "https://www.australiangeographic.com.au/nature-wildlife/2026/12/an-underwater-forest-reborn/",
-        "alt": "Photo from the Australian Geographic story",
-        "width": 1800,
-        "height": 1200
-      },
-      "score": 7
-    },
-    {
-      "id": "9e2d058ef38c",
-      "slug": "gold-funeral-mask-found-in-macedonia-first-of-its-kind-there",
-      "category": "learning",
-      "headline": "Gold funeral mask found in Macedonia, first of its kind there",
-      "summary": "A flat gold foil serving as a funeral mask was discovered at the Rasnica necropolis, the first of its kind in Macedonia. It sat in a warrior's grave with a bronze helmet, shield, spears and sword, dating to the 6th century B.C.",
-      "more": "Scientists will test the remains with radiocarbon dating and DNA to see if the man was born locally and related to others. The mask was shown in a Skopje museum for only a few hours, drawing strong public interest. The museum will open a section that displays this grave and a monumental tomb found in 2024 as tomb complexes in their original setting.",
-      "keywords": [
-        "gold mask",
-        "funeral mask",
-        "macedonia",
-        "rasnica",
-        "archaic necropolis",
-        "skopje museum",
-        "ancient warrior grave"
-      ],
-      "stage": "milestone",
-      "location": {
-        "label": "Rasnica, Macedonia",
-        "countryCode": "MK",
-        "isGlobal": false
-      },
-      "source": {
-        "name": "The History Blog",
-        "url": "https://www.thehistoryblog.com/archives/77600"
-      },
-      "publishedAt": "2026-12-18T05:05:00.000Z",
-      "image": {
-        "url": "https://www.thehistoryblog.com/wp-content/uploads/2026/12/Gold-foil-mask.jpg",
-        "kind": "publisher",
-        "credit": "Photo: The History Blog",
-        "creditUrl": "https://www.thehistoryblog.com/archives/77600",
-        "alt": "Photo from the The History Blog story",
-        "width": 1500,
-        "height": 657
-      },
-      "score": 6
-    },
-    {
-      "id": "9e1312f81e6c",
-      "slug": "four-klamath-river-dams-removed-as-salmon-return-home",
-      "category": "planet",
-      "headline": "Four Klamath River dams removed as salmon return home",
-      "summary": "Four dams came down on California's Klamath River in 2023 and 2024, the largest salmon restoration effort in history. The Yurok Tribe reached a $200 million settlement with the power company behind the dams, and salmon returned within three days of their removal.",
-      "more": "By the early 2000s, dams, habitat loss and pollution had left salmon runs as low as 3% of their former size. In 2019 the tribe passed an ordinance granting the river legal personhood, so it can sue anyone who harms it. Amy Bowers Cordalis, the tribe's legal counsel, also wrote a book about the project, called The Water Remembers.",
-      "whyItMatters": "Its model is beginning to shape other Indigenous restoration projects across the US.",
-      "keywords": [
-        "salmon restoration",
-        "klamath river",
-        "dam removal",
-        "yurok tribe",
-        "river personhood",
-        "northern california",
-        "salmon",
-        "indigenous conservation"
-      ],
-      "stage": "milestone",
-      "keyNumber": {
-        "value": "$200 million",
-        "label": "settlement with the power company behind the dams"
-      },
-      "location": {
-        "label": "Northern California, United States",
-        "countryCode": "US",
-        "isGlobal": false
-      },
-      "source": {
-        "name": "Good Good Good",
-        "url": "https://www.goodgoodgood.co/articles/undam-the-klamath-river-restoration-project"
-      },
-      "publishedAt": "2026-12-17T18:07:00.000Z",
-      "image": {
-        "url": "https://cdn.prod.website-files.com/6ac7f2e22eaacd2873850a17/6b24243629c09ac133fe995e_6b24243429c09ac133fe984b_undam-the-klamath-river-restoration-project-featured.webp",
-        "kind": "publisher",
-        "credit": "Photo: Good Good Good",
-        "creditUrl": "https://www.goodgoodgood.co/articles/undam-the-klamath-river-restoration-project",
-        "alt": "Photo from the Good Good Good story",
-        "width": 1200,
-        "height": 675
-      },
-      "score": 7
-    },
-    {
-      "id": "be492e637219",
-      "slug": "joby-air-taxi-flies-first-dubai-flights-between-two-new-vert",
-      "category": "energy",
-      "headline": "Joby air taxi flies first Dubai flights between two new vertiports",
-      "summary": "Joby Aviation's electric air taxi has made its first flights between two Dubai vertiports, one at the airport and one at Dubai Marina. The trip is put at about 10 minutes, against up to 45 minutes by taxi at rush hour.",
-      "more": "Once in service, the aircraft can carry four passengers and four bags, though these first flights had only a pilot on board. Paid service is targeted for later in 2027, pending sign-off from UAE and US regulators, and it is over a year behind schedule. Bookings will run through Uber's app, though no fares have been set yet.",
-      "whyItMatters": "Joby holds exclusive rights to run air taxi passenger service in Dubai for six years.",
-      "keywords": [
-        "joby aviation",
-        "air taxi",
-        "electric aircraft",
-        "dubai",
-        "vertiports",
-        "evtol",
-        "urban air mobility",
-        "dubai airport"
-      ],
-      "stage": "milestone",
-      "keyNumber": {
-        "value": "10 minutes",
-        "label": "airport to Dubai Marina, versus up to 45 by taxi"
-      },
-      "location": {
-        "label": "Dubai, United Arab Emirates",
-        "countryCode": "AE",
-        "isGlobal": false
-      },
-      "source": {
-        "name": "New Atlas",
-        "url": "https://newatlas.com/aircraft/joby-electric-air-taxi-dubai-marina-vertiport-flights/"
-      },
-      "publishedAt": "2026-12-17T15:57:10.000Z",
-      "image": {
-        "url": "https://assets.newatlas.com/dims4/default/2f55a9d/2147483647/strip/true/crop/6000x4000+0+0/resize/1440x960!/format/webp/quality/85/?url=https%3A%2F%2Fnewatlas-brightspot.s3.ap-southeast-2.amazonaws.com%2Fdd%2F69%2F5e48d2a84840bb6dca2d9ae76c2c%2F20261211-dubai-burj-al-arab-1.jpg",
-        "kind": "publisher",
-        "credit": "Photo: New Atlas",
-        "creditUrl": "https://newatlas.com/aircraft/joby-electric-air-taxi-dubai-marina-vertiport-flights/",
-        "alt": "Photo from the New Atlas story",
-        "width": 1440,
-        "height": 960
-      },
-      "score": 6
-    },
-    {
-      "id": "983c3c512a8d",
-      "slug": "forest-service-secures-7-539-acres-of-land-near-lake-tahoe",
-      "category": "planet",
-      "headline": "Forest Service secures 7,539 acres of land near Lake Tahoe",
-      "summary": "Federal officials bought 7,539 acres near Lake Tahoe, California, in one of the area's largest conservation deals. The open space had been eyed for luxury homes, and the purchase blocks development in its forests and meadows.",
-      "more": "The land will also support wildlife habitat and ecological restoration. Public lands advocates had rallied to keep the plot open. Federal officials announced the move on Tuesday.",
-      "keywords": [
-        "lake tahoe",
-        "forest service",
-        "conservation",
-        "wildlife habitat",
-        "california",
-        "public land"
-      ],
-      "stage": "milestone",
-      "keyNumber": {
-        "value": "7,539 acres",
-        "label": "of open space saved from luxury home developers"
-      },
-      "location": {
-        "label": "Lake Tahoe, California",
-        "countryCode": "US",
-        "isGlobal": false
-      },
-      "source": {
-        "name": "The Guardian",
-        "url": "https://www.theguardian.com/us-news/2026/dec/17/us-forest-service-lake-tahoe-conservation-deal"
-      },
-      "publishedAt": "2026-12-17T14:00:41.000Z",
-      "image": {
-        "url": "https://i.guim.co.uk/img/media/2a247e609a6905319fece7f57c2b0b37e53a927a/359_0_4313_3450/master/4313.jpg?width=700&quality=85&auto=format&fit=max&s=fe5a97e3aa6a9bd98054db77029853ef",
-        "kind": "publisher",
-        "credit": "Photo: The Guardian",
-        "creditUrl": "https://www.theguardian.com/us-news/2026/dec/17/us-forest-service-lake-tahoe-conservation-deal",
-        "alt": "Photo from the The Guardian story",
-        "width": 700,
-        "height": 560
-      },
-      "score": 7
-    },
-    {
-      "id": "82848929d15c",
-      "slug": "japan-s-lander-finds-first-moon-rock-from-the-mantle",
-      "category": "science",
-      "headline": "Japan's lander finds first moon rock from the mantle",
-      "summary": "Japan's SLIM lunar lander has found a rock from the moon's mantle, a first. The rock, nicknamed Dalmatian, came from a varied area that should help scientists piece together the moon's past.",
-      "more": "Despite landing on its side and facing the cold of the lunar night, the lander still gathered plenty of data on nearby rocks. The landing spot near the Shioli crater was chosen from satellite images that showed plentiful olivine, a mineral expected to make up much of the mantle. High magnesium in the olivine fits models of how the mantle formed, though the measurements alone do not prove the moon is richer in magnesium than Earth.",
-      "keywords": [
-        "moon rock",
-        "lunar mantle",
-        "japan lander",
-        "slim lander",
-        "olivine",
-        "moon exploration",
-        "space"
-      ],
-      "stage": "milestone",
-      "location": {
-        "label": null,
-        "isGlobal": false
-      },
-      "source": {
-        "name": "New Scientist",
-        "url": "https://www.newscientist.com/article/2605109-japans-moon-lander-has-found-a-rock-from-the-lunar-mantle-for-the-first-time/"
-      },
-      "publishedAt": "2026-12-17T19:00:00.000Z",
-      "image": {
-        "url": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_324510157.jpg",
-        "kind": "publisher",
-        "credit": "Photo: New Scientist",
-        "creditUrl": "https://www.newscientist.com/article/2605109-japans-moon-lander-has-found-a-rock-from-the-lunar-mantle-for-the-first-time/",
-        "alt": "Photo from the New Scientist story",
-        "width": 2520,
-        "height": 1677
-      },
-      "score": 7
-    },
-    {
-      "id": "39c565ec8b2d",
-      "slug": "california-bans-high-silica-countertop-stone-a-first-in-the",
-      "category": "progress",
-      "headline": "California bans high-silica countertop stone, a first in the US",
-      "summary": "California's workplace regulators voted unanimously to phase out high-silica engineered stone, a first for the nation. The move targets silicosis, a deadly lung disease that has left young stoneworkers waiting for transplants.",
-      "more": "The ban applies to any engineered stone with 1% or more crystalline silica, across making, cutting and fitting. A former countertop worker, now 30, had a lung transplant in 2023 and needs daily drugs to prevent rejection. He travelled five hours from Los Angeles with his wife to address the board in person.",
-      "whyItMatters": "The board chair urged other states and the federal government to act too.",
-      "keywords": [
-        "silicosis",
-        "engineered stone",
-        "countertops",
-        "california",
-        "lung disease",
-        "silica ban",
-        "workplace safety",
-        "stoneworkers"
-      ],
-      "stage": "approved",
-      "keyNumber": {
-        "value": "1%",
-        "label": "or more crystalline silica is banned in engineered stone"
-      },
-      "location": {
-        "label": "California, United States",
-        "countryCode": "US",
-        "isGlobal": false
-      },
-      "source": {
-        "name": "KQED",
-        "url": "https://ww2.kqed.org/news/2026/12/17/california-regulators-approve-nations-first-engineered-stone-ban-amid-silicosis-deaths/"
-      },
-      "publishedAt": "2026-12-18T05:59:06.000Z",
-      "image": {
-        "url": "https://cdn.kqed.org/wp-content/uploads/sites/10/2026/12/20261217_CASILICABAN_GC-10-KQED-851d0ccc.jpg",
-        "kind": "publisher",
-        "credit": "Photo: KQED",
-        "creditUrl": "https://ww2.kqed.org/news/2026/12/17/california-regulators-approve-nations-first-engineered-stone-ban-amid-silicosis-deaths/",
-        "alt": "Photo from the KQED story",
-        "width": 2000,
-        "height": 1333
-      },
-      "score": 7
-    },
-    {
-      "id": "43150b00380e",
-      "slug": "volunteering-in-the-us-hits-a-24-year-high-in-2025",
-      "category": "kindness",
-      "headline": "Volunteering in the US hits a 24-year high in 2025",
-      "summary": "More than 83.8 million Americans, or 30.6% of them, volunteered in 2025, according to new federal data. It is the highest rate recorded in the 24 years AmeriCorps has tracked volunteering.",
-      "keywords": [
-        "volunteering",
-        "volunteer rate",
-        "points of light",
-        "americorps",
-        "united states",
-        "nonprofits",
-        "community service"
-      ],
-      "stage": "milestone",
-      "keyNumber": {
-        "value": "83.8 million",
-        "label": "Americans volunteered in 2025, an all-time high"
-      },
-      "location": {
-        "label": "United States",
-        "countryCode": "US",
-        "isGlobal": false
-      },
-      "source": {
-        "name": "Good Good Good",
-        "url": "https://www.goodgoodgood.co/articles/new-study-points-of-light-volunteering-rates"
-      },
-      "publishedAt": "2026-12-17T20:28:00.000Z",
-      "image": {
-        "url": "https://cdn.prod.website-files.com/6ac7f2e22eaacd2873850a17/6b24454fc7387764a4a4d0cd_6b24454e094abd9f5b332782_new-study-points-of-light-volunteering-rates-featured-2.webp",
-        "kind": "publisher",
-        "credit": "Photo: Good Good Good",
-        "creditUrl": "https://www.goodgoodgood.co/articles/new-study-points-of-light-volunteering-rates",
-        "alt": "Photo from the Good Good Good story",
-        "width": 1200,
-        "height": 675
-      },
-      "score": 7
-    },
-    {
-      "id": "04bdc19f3381",
-      "slug": "gene-therapy-keeps-vision-gains-for-three-years-in-rare-blin",
-      "category": "health",
-      "headline": "Gene therapy keeps vision gains for three years in rare blindness",
-      "summary": "Most patients who got a high dose of the ATSN-101 gene therapy kept a 100-fold vision gain for at least three years. Across 15 participants, the follow-up found no serious side effects, and a 30-person Phase 3 study is next.",
-      "more": "Roughly 20,000 people worldwide have this condition, which often shows up in infancy. A surgical injection beneath the retina delivers a working copy of the GUCY2D gene, which the condition's mutations disrupt. Before treatment, many patients needed bright daylight to see, and now they can manage in twilight.",
-      "whyItMatters": "Only one FDA approval so far for gene augmentation in inherited retinal disease.",
-      "keywords": [
-        "gene therapy",
-        "blindness",
-        "inherited eye disease",
-        "retina",
-        "vision loss",
-        "clinical trial",
-        "lca1"
-      ],
-      "stage": "clinical-trial",
-      "keyNumber": {
-        "value": "100-fold",
-        "label": "vision improvement lasting at least three years"
-      },
-      "location": {
-        "label": null,
-        "isGlobal": false
-      },
-      "source": {
-        "name": "Neuroscience News",
-        "url": "https://neurosciencenews.com/gene-therapy-visual-restoration-32501/"
-      },
-      "publishedAt": "2026-12-17T19:58:07.000Z",
-      "image": {
-        "url": "https://neurosciencenews.com/files/2026/12/One-Time-Eye-Injection-Restores-Twilight-Vision-for-Three-Years-1155x770.jpg",
-        "kind": "publisher",
-        "credit": "Photo: Neuroscience News",
-        "creditUrl": "https://neurosciencenews.com/gene-therapy-visual-restoration-32501/",
-        "alt": "Photo from the Neuroscience News story",
-        "width": 1155,
-        "height": 770
-      },
-      "score": 7
-    },
-    {
-      "id": "3e236c799acb",
-      "slug": "researchers-restore-120-lost-lines-of-ancient-babylonian-epi",
-      "category": "learning",
-      "headline": "Researchers restore 120 lost lines of ancient Babylonian epic poem",
-      "summary": "Scholars have restored 120 missing lines of the 3,000-year-old Erra Epic, using four clay tablets from Iraq and an AI-assisted database. Around 90 percent of the poem is readable again, and the new lines reveal Babylon's own god ordering the city's destruction.",
-      "more": "The poem's central figures are Marduk, Babylon's top deity, and Erra, a god of war and destruction. Earlier scholars thought Erra tricked Marduk, but the new text shows Marduk ordering the destruction himself. Three of those tablets had sat unstudied in Baghdad's national museum while conflict kept foreign scholars away.",
-      "keywords": [
-        "erra epic",
-        "babylon",
-        "cuneiform tablets",
-        "ancient literature",
-        "iraq",
-        "lmu munich",
-        "artificial intelligence",
-        "babylonian poetry"
-      ],
-      "stage": "milestone",
-      "keyNumber": {
-        "value": "120",
-        "label": "lost lines recovered from the poem's mid-section"
-      },
-      "location": {
-        "label": "Iraq",
-        "countryCode": "IQ",
-        "isGlobal": false
-      },
-      "source": {
-        "name": "Smithsonian Magazine",
-        "url": "https://www.smithsonianmag.com/smart-news/for-decades-modern-wars-prevented-researchers-from-learning-more-about-this-bloody-3000-year-old-babylonian-epic-poem-they-recovered-120-lost-lines-and-a-plot-twist-for-the-ages-180990078/"
-      },
-      "publishedAt": "2026-12-17T22:51:51.000Z",
-      "image": {
-        "url": "https://th-thumbnailer.cdn-si-edu.com/-xuZYgNk5HJi_ypz1eUo7-r9K3g=/fit-in/1600x0/filters:focal(1200x800:1201x801)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/65/94/65943088-8fd2-41fd-9edc-8080e1197c84/enrique-jimenez_id348159_flex_gr_format_l.jpg",
-        "kind": "publisher",
-        "credit": "Photo: Smithsonian Magazine",
-        "creditUrl": "https://www.smithsonianmag.com/smart-news/for-decades-modern-wars-prevented-researchers-from-learning-more-about-this-bloody-3000-year-old-babylonian-epic-poem-they-recovered-120-lost-lines-and-a-plot-twist-for-the-ages-180990078/",
-        "alt": "Photo from the Smithsonian Magazine story",
-        "width": 1599,
-        "height": 1061
-      },
-      "score": 6
-    },
-    {
-      "id": "7447b1b35371",
-      "slug": "greater-manchester-freezes-bee-network-fares-for-all-of-2027",
-      "category": "poverty",
-      "headline": "Greater Manchester freezes Bee Network fares for all of 2027",
-      "summary": "Fares on every bus, tram and bike across Greater Manchester's Bee Network stay unchanged for all of 2027. Mayor Bev Craig is also launching Our Pass, free bus travel for young people through secondary school, expected to save families £500 per child a year.",
-      "more": "Single bus fares stay at £2 and single-zone tram fares at £2.80. Riders tapping on across buses and trams are capped at £9.50 daily. From the new year, the £2 cap will spread across the rest of the country.",
-      "keywords": [
-        "greater manchester",
-        "bee network",
-        "bus fares",
-        "tram fares",
-        "public transport",
-        "cost of living",
-        "our pass"
-      ],
-      "stage": "approved",
-      "keyNumber": {
-        "value": "£500",
-        "label": "a year saved per child through Our Pass"
-      },
-      "location": {
-        "label": "Greater Manchester, United Kingdom",
-        "countryCode": "GB",
-        "isGlobal": false
-      },
-      "source": {
-        "name": "RailAdvent",
-        "url": "https://www.railadvent.co.uk/2026/12/mayor-announces-all-bee-network-fares-to-be-frozen-for-2027.html"
-      },
-      "publishedAt": "2026-12-18T10:20:00.000Z",
-      "image": {
-        "url": "https://www.railadvent.co.uk/wp-content/uploads/2026/02/TfGM-Bee-Network-buses.jpg",
-        "kind": "publisher",
-        "credit": "Photo: RailAdvent",
-        "creditUrl": "https://www.railadvent.co.uk/2026/12/mayor-announces-all-bee-network-fares-to-be-frozen-for-2027.html",
-        "alt": "Photo from the RailAdvent story",
-        "width": 1280,
-        "height": 853
-      },
-      "score": 6
-    },
-    {
-      "id": "52cf88648558",
-      "slug": "stacked-solar-cells-estimated-to-add-7-400-km-a-year-to-suvs",
-      "category": "energy",
-      "headline": "Stacked solar cells estimated to add 7,400 km a year to SUVs",
-      "summary": "A team from Tsinghua University and the Chinese Academy of Sciences made stacked silicon and perovskite solar cells more stable. The researchers estimate an average gain of 7,400 kilometers a year in an SUV's driving range.",
-      "more": "Among several additives the team tried, one made the perovskite layer more orderly and cut down defects that trap charge. Perovskite cells are cheap and flexible, but they lack the durability needed to be sold alone. The findings appeared in the journal Nature.",
-      "keywords": [
-        "solar cars",
-        "solar cells",
-        "perovskite",
-        "electric vehicles",
-        "silicon solar cells",
-        "tsinghua university"
-      ],
-      "stage": "early-research",
-      "keyNumber": {
-        "value": "7,400 km",
-        "label": "added to an SUV's average driving range each year"
-      },
-      "location": {
-        "label": null,
-        "isGlobal": false
-      },
-      "source": {
-        "name": "Anthropocene Magazine",
-        "url": "https://www.anthropocenemagazine.org/2026/12/the-solar-car-was-an-appealing-idea-now-its-a-plausible-one/"
-      },
-      "publishedAt": "2026-12-17T13:00:38.000Z",
-      "image": {
-        "url": "https://www.anthropocenemagazine.org/wp-content/uploads/2026/12/solar-car5.jpg",
-        "kind": "publisher",
-        "credit": "Photo: Anthropocene Magazine",
-        "creditUrl": "https://www.anthropocenemagazine.org/2026/12/the-solar-car-was-an-appealing-idea-now-its-a-plausible-one/",
-        "alt": "Photo from the Anthropocene Magazine story",
-        "width": 795,
-        "height": 525
-      },
-      "score": 6
-    },
-    {
-      "id": "63aa07f92bbb",
-      "slug": "pregnancy-leaves-long-term-lung-function-intact-in-women-wit",
-      "category": "women",
-      "headline": "Pregnancy leaves long-term lung function intact in women with cystic fibrosis",
-      "summary": "Researchers tracking thousands of women with cystic fibrosis found pregnancy did not lower long-term lung function. Flare-ups of the lungs were no more common in women who had been pregnant than in those who had not.",
-      "more": "Lung function was tracked over time for women who had been pregnant and for those who had not. Doctors can now give women with cystic fibrosis clearer guidance on lung outcomes when they plan a pregnancy. Findings appeared in the Journal of Cystic Fibrosis.",
-      "keywords": [
-        "cystic fibrosis",
-        "pregnancy",
-        "lung function",
-        "lung health",
-        "pregnancy risk",
-        "united states"
-      ],
-      "stage": "happening-now",
-      "location": {
-        "label": "United States",
-        "countryCode": "US",
-        "isGlobal": false
-      },
-      "source": {
-        "name": "Cystic Fibrosis News Today",
-        "url": "https://cysticfibrosisnewstoday.com/news/pregnancy-doesnt-harm-cf-long-term-lung-health-large-us-study/"
-      },
-      "publishedAt": "2026-12-17T13:00:24.000Z",
-      "image": {
-        "url": "https://cysticfibrosisnewstoday.com/wp-content/uploads/2026/12/iStock-2224807849.jpg",
-        "kind": "publisher",
-        "credit": "Photo: Cystic Fibrosis News Today",
-        "creditUrl": "https://cysticfibrosisnewstoday.com/news/pregnancy-doesnt-harm-cf-long-term-lung-health-large-us-study/",
-        "alt": "Photo from the Cystic Fibrosis News Today story",
-        "width": 1800,
-        "height": 1201
-      },
-      "score": 6
-    },
-    {
-      "id": "3cc2202b044e",
-      "slug": "cave-walls-keep-traces-of-prehistoric-human-dna",
-      "category": "science",
-      "headline": "Cave walls keep traces of prehistoric human DNA",
-      "summary": "Scientists have shown that human DNA can survive on cave walls for thousands of years. Traces were recovered from cave rock in Portugal and Spain, offering a new way to study prehistoric people.",
-      "more": "Two samples held human DNA and no detectable animal DNA, strong evidence that people left it directly on the rock, possibly through saliva. The most surprising results came from unpainted rock that had been collected only as a comparison. Of 54 samples examined, five held authentic ancient human mitochondrial DNA, a type found in structures that help cells produce energy.",
-      "whyItMatters": "Rock art now joins bones and sediments as a source of ancient DNA.",
-      "keywords": [
-        "ancient dna",
-        "cave art",
-        "prehistoric humans",
-        "escoural cave",
-        "covarón cave",
-        "rock art",
-        "iberian peninsula"
-      ],
-      "stage": "early-research",
-      "keyNumber": {
-        "value": "54 samples",
-        "label": "examined, and five held authentic ancient human DNA"
+        "value": "300 million",
+        "label": "stars in a single image"
       },
       "location": {
         "label": null,
@@ -896,36 +30,167 @@
       },
       "source": {
         "name": "ScienceDaily",
-        "url": "https://www.sciencedaily.com/releases/2026/12/261213004702.htm"
+        "url": "https://www.sciencedaily.com/releases/2026/12/261212012820.htm"
       },
-      "publishedAt": "2026-12-17T02:04:31.000Z",
+      "publishedAt": "2026-12-17T02:57:16.000Z",
       "image": {
-        "url": "https://www.sciencedaily.com/images/1920/cave-pigment-sampling-in-tebellin-spain.webp",
+        "url": "https://www.sciencedaily.com/images/1920/roman-galactic-center.webp",
         "kind": "publisher",
         "credit": "Photo: ScienceDaily",
-        "creditUrl": "https://www.sciencedaily.com/releases/2026/12/261213004702.htm",
+        "creditUrl": "https://www.sciencedaily.com/releases/2026/12/261212012820.htm",
         "alt": "Photo from the ScienceDaily story",
+        "width": 1920,
+        "height": 1080
+      },
+      "score": 8
+    },
+    {
+      "id": "529191d6122c",
+      "slug": "canada-lets-celiac-patients-claim-a-flat-sum-for-gluten-free",
+      "category": "health",
+      "headline": "Canada lets celiac patients claim a flat sum for gluten-free food",
+      "summary": "Canada's 2026 federal budget includes an optional flat $1,000 claim for extra gluten-free food costs faced by people with celiac disease. The change followed more than a decade of McMaster research and advocacy, carried out with Celiac Canada.",
+      "more": "Before this, people had to save every receipt, work out the extra costs by hand and file a detailed claim. Maria Ines Pinto-Sanchez, a McMaster associate professor, said the old process was burdensome and not always worth the effort. Celiac disease affects more than 1 per cent of Canadians, over 400,000 people, and many of them remain undiagnosed.",
+      "whyItMatters": "Gluten-free food is treatment here, and it typically costs more",
+      "keywords": [
+        "celiac disease",
+        "gluten-free diet",
+        "canada tax credit",
+        "mcmaster university",
+        "celiac canada",
+        "gluten-free food costs"
+      ],
+      "stage": "approved",
+      "keyNumber": {
+        "value": "$1,000",
+        "label": "optional flat claim for extra gluten-free food costs"
+      },
+      "location": {
+        "label": "Canada",
+        "countryCode": "CA",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "McMaster University",
+        "url": "https://news.mcmaster.ca/mcmaster-celiac-research-helps-drive-major-policy-change/"
+      },
+      "publishedAt": "2026-12-18T18:26:47.000Z",
+      "image": {
+        "url": "https://news.mcmaster.ca/app/uploads/2026/12/MP-Sonia-Sidhu-Farncombe-institute.png",
+        "kind": "publisher",
+        "credit": "Photo: McMaster University",
+        "creditUrl": "https://news.mcmaster.ca/mcmaster-celiac-research-helps-drive-major-policy-change/",
+        "alt": "Photo from the McMaster University story",
+        "width": 1800,
+        "height": 1066
+      },
+      "score": 7
+    },
+    {
+      "id": "4380664b8bbf",
+      "slug": "china-launches-satellite-with-world-s-largest-umbrella-anten",
+      "category": "science",
+      "headline": "China launches satellite with world's largest umbrella antenna",
+      "summary": "China has put the Taijing-6 radar satellite into orbit, carrying an umbrella-shaped antenna over 30 square meters when fully open. The developer, MicroNano Space, says the antenna has more than twice the area of comparable international products.",
+      "more": "The satellite is built to photograph the ground at any hour and in any weather, and to track faint shifts in the surface. Engineers used a multi-stage folding design that cuts the antenna's folded height by about 45% compared with standard designs. Once open, the antenna keeps its surface accurate to within 0.8 millimeters despite space's microgravity and temperature swings.",
+      "whyItMatters": "Its new folding design lets a big antenna fit inside small and medium rocket fairings.",
+      "keywords": [
+        "china satellite",
+        "taijing-6",
+        "umbrella antenna",
+        "radar satellite",
+        "micronano space",
+        "earth observation",
+        "satellite antenna"
+      ],
+      "stage": "milestone",
+      "keyNumber": {
+        "value": "30 sq meters",
+        "label": "antenna area when fully open, over twice rival designs"
+      },
+      "location": {
+        "label": "China",
+        "countryCode": "CN",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Interesting Engineering",
+        "url": "https://interestingengineering.com/space/china-taijing-6-satellite-30-sq-m-umbrella-radar-antenna"
+      },
+      "publishedAt": "2026-12-19T02:31:56.000Z",
+      "image": {
+        "url": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/Taijing-6-satellites-umbrella-antenna_025479.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Interesting Engineering",
+        "creditUrl": "https://interestingengineering.com/space/china-taijing-6-satellite-30-sq-m-umbrella-radar-antenna",
+        "alt": "Photo from the Interesting Engineering story",
         "width": 1920,
         "height": 1080
       },
       "score": 7
     },
     {
-      "id": "3cd95e520760",
-      "slug": "study-links-rising-schooling-to-lower-dementia-rates-among-o",
-      "category": "health",
-      "headline": "Study links rising schooling to lower dementia rates among older Americans",
-      "summary": "UCLA researchers say rising education across the 20th century points to less dementia among older Americans. They estimate dementia would be up to a quarter lower among Americans born 1900 to 1941 had they matched the schooling of those born 1942 to 1947.",
-      "more": "Faculty at the UCLA Fielding School of Public Health led the work. The findings appear in the journal Epidemiology.",
+      "id": "6e7c16aadb48",
+      "slug": "nickel-assisted-graphite-speeds-battery-charging-in-lab-test",
+      "category": "energy",
+      "headline": "Nickel-assisted graphite speeds battery charging in lab tests",
+      "summary": "Rice University researchers have developed a faster graphite process that they estimate cuts cost, energy use and emissions by roughly 80%. In lab tests, the graphite stayed useful at a rate theoretically enough to fully charge a battery in four minutes.",
+      "more": "The method takes 200 milliseconds, where conventional furnace heating can take several days or even weeks. Nickel widens the gaps between carbon layers by 1.5%, giving lithium ions more room to move during charging. In lab tests, the new graphite beat both commercial graphite and graphite made without nickel in battery tests.",
       "keywords": [
-        "dementia",
-        "education",
-        "older americans",
-        "ucla",
-        "public health",
-        "epidemiology"
+        "graphite",
+        "fast charging batteries",
+        "lithium-ion batteries",
+        "electric vehicles",
+        "rice university",
+        "synthetic graphite",
+        "nickel"
       ],
       "stage": "early-research",
+      "keyNumber": {
+        "value": "80%",
+        "label": "estimated cut in cost, energy and emissions"
+      },
+      "location": {
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "New Atlas",
+        "url": "https://newatlas.com/energy/tmf-graphite-production-process/"
+      },
+      "publishedAt": "2026-12-19T02:03:00.000Z",
+      "image": {
+        "url": "https://assets.newatlas.com/dims4/default/359a809/2147483647/strip/true/crop/8000x5500+0+0/resize/1396x960!/format/webp/quality/85/?url=https%3A%2F%2Fnewatlas-brightspot.s3.ap-southeast-2.amazonaws.com%2Fa8%2F33%2F76b088554304a77519d2dd19290d%2Flithium-ion-batteries-form-battery-depositphotos-702393748-xl.jpg",
+        "kind": "publisher",
+        "credit": "Photo: New Atlas",
+        "creditUrl": "https://newatlas.com/energy/tmf-graphite-production-process/",
+        "alt": "Photo from the New Atlas story",
+        "width": 1396,
+        "height": 960
+      },
+      "score": 7
+    },
+    {
+      "id": "c0546144e875",
+      "slug": "overdose-deaths-among-us-teens-fall-sharply-after-2022-peak",
+      "category": "health",
+      "headline": "Overdose deaths among US teens fall sharply after 2022 peak",
+      "summary": "Deaths from overdose among US teenagers surged 176% after 2018, peaking at 721 in 2022. They have since fallen 38.8%, with the drop running from 2022 to 2024.",
+      "more": "Much of the surge came from fentanyl-linked deaths among young people. The findings appear in JAMA Pediatrics.",
+      "keywords": [
+        "teen overdose",
+        "fentanyl",
+        "united states",
+        "drug deaths",
+        "adolescents",
+        "jama pediatrics",
+        "overdose trends"
+      ],
+      "stage": "happening-now",
+      "keyNumber": {
+        "value": "38.8%",
+        "label": "drop in teen overdose deaths from 2022 to 2024"
+      },
       "location": {
         "label": "United States",
         "countryCode": "US",
@@ -933,14 +198,14 @@
       },
       "source": {
         "name": "Medical Xpress",
-        "url": "https://medicalxpress.com/news/2026-12-century-gains-dementia-america.html"
+        "url": "https://medicalxpress.com/news/2026-12-years-teen-overdose-deaths-sharply.html"
       },
-      "publishedAt": "2026-12-17T15:00:03.000Z",
+      "publishedAt": "2026-12-18T16:20:06.000Z",
       "image": {
-        "url": "https://scx1.b-cdn.net/csz/news/800a/2023/dementia-1.jpg",
+        "url": "https://scx1.b-cdn.net/csz/news/800a/2026/after-years-of-rising.jpg",
         "kind": "publisher",
         "credit": "Photo: Medical Xpress",
-        "creditUrl": "https://medicalxpress.com/news/2026-12-century-gains-dementia-america.html",
+        "creditUrl": "https://medicalxpress.com/news/2026-12-years-teen-overdose-deaths-sharply.html",
         "alt": "Photo from the Medical Xpress story",
         "width": 800,
         "height": 530
@@ -948,399 +213,1002 @@
       "score": 7
     },
     {
-      "id": "96f11ea6044d",
-      "slug": "most-us-teens-avoid-marijuana-alcohol-and-nicotine-survey-fi",
-      "category": "wellbeing",
-      "headline": "Most US teens avoid marijuana, alcohol and nicotine, survey finds",
-      "summary": "A national survey by University of Michigan researchers finds US teens are abstaining from marijuana, alcohol and nicotine at or near record levels. Roughly nine in ten eighth graders and seven in ten 12th graders reported no use in the past 12 months.",
-      "more": "Alcohol use fell significantly among 10th graders, with 20% reporting use in the past year. Cannabis use dropped among 12th graders to 21%, while use among eighth and 10th graders held steady. Hemp-derived cannabis products, which can be intoxicating, were used by 7% of 12th graders.",
+      "id": "94a126447f6d",
+      "slug": "anthropic-s-ai-claude-proposes-solution-to-decades-old-math",
+      "category": "science",
+      "headline": "Anthropic's AI Claude proposes solution to decades-old math problem",
+      "summary": "Claude, an AI model from Anthropic, generated a 70-page paper that offers a solution to a math problem nearly 50 years old. OpenAI followed hours later with results that were similar.",
       "keywords": [
-        "teen substance use",
-        "marijuana",
-        "alcohol use",
-        "nicotine vaping",
-        "university of michigan",
-        "monitoring the future",
-        "us teens"
+        "ai model",
+        "anthropic",
+        "claude",
+        "openai",
+        "mathematics",
+        "math proof",
+        "large language model"
       ],
-      "stage": "happening-now",
-      "keyNumber": {
-        "value": "91%",
-        "label": "of eighth graders reported no use in the past year"
-      },
+      "stage": "early-research",
       "location": {
-        "label": "United States",
-        "countryCode": "US",
+        "label": null,
         "isGlobal": false
       },
       "source": {
-        "name": "Human Progress",
-        "url": "https://humanprogress.org/us-teens-abstinence-from-substances-near-record-highs/"
+        "name": "Phys.org",
+        "url": "https://phys.org/news/2026-12-ai-proof-valiant-year-conjecture.html"
       },
-      "publishedAt": "2026-12-17T17:03:06.000Z",
+      "publishedAt": "2026-12-18T15:00:01.000Z",
       "image": {
-        "url": "https://humanprogress.org/wp-content/uploads/2026/12/image-66.png",
+        "url": "https://scx1.b-cdn.net/csz/news/800a/2026/math-problem-1.jpg",
         "kind": "publisher",
-        "credit": "Photo: Human Progress",
-        "creditUrl": "https://humanprogress.org/us-teens-abstinence-from-substances-near-record-highs/",
-        "alt": "Photo from the Human Progress story",
-        "width": 1024,
-        "height": 1024
+        "credit": "Photo: Phys.org",
+        "creditUrl": "https://phys.org/news/2026-12-ai-proof-valiant-year-conjecture.html",
+        "alt": "Photo from the Phys.org story",
+        "width": 800,
+        "height": 450
       },
       "score": 7
     },
     {
-      "id": "88086a40cc60",
-      "slug": "goan-villages-see-streams-clear-and-farms-thrive-after-minin",
-      "category": "planet",
-      "headline": "Goan villages see streams clear and farms thrive after mining ends",
-      "summary": "Ever since 2003, when mining ended in Netravali Wildlife Sanctuary, nearby villages in Goa have reported clearer waterways and stronger harvests. Some former mining households have switched to paddy, vegetables and cashew.",
-      "more": "Court action halted mining inside the sanctuary on 7 November 2003. Recovery required years of repair, from fixing damaged ground to bringing back plant cover. Wildlife has begun using the restored habitats as plants return to hills that mining once scarred.",
+      "id": "4282c0d36550",
+      "slug": "rsted-s-hornsea-3-starts-sending-power-to-uk-grid",
+      "category": "energy",
+      "headline": "Ørsted's Hornsea 3 starts sending power to UK grid",
+      "summary": "Ørsted's Hornsea 3 offshore wind farm has produced its first electricity and started feeding the UK national grid. Once complete, the site will hold 197 turbines and reach 2.9 gigawatts, enough for over 3.3 million UK homes.",
+      "more": "Hornsea 3 lies roughly 75 miles, or 120 kilometers, out from England's Norfolk shore. Every turbine has a 15 megawatt rating and stands on a steel foundation set into the seabed. Among the Hornsea sites, this one is the first to use HVDC transmission, which carries power over long routes.",
+      "whyItMatters": "Its capacity is about 2.2 times that of Ørsted's existing Hornsea 2 farm.",
       "keywords": [
-        "goa mining",
-        "netravali",
-        "manganese",
-        "western ghats",
-        "wildlife sanctuary",
-        "cashew farming",
-        "mine restoration"
+        "offshore wind",
+        "hornsea 3",
+        "ørsted",
+        "norfolk coast",
+        "wind turbines",
+        "uk power grid",
+        "renewable energy"
       ],
       "stage": "happening-now",
       "keyNumber": {
-        "value": "34",
-        "label": "mining leases within its boundaries in 1999"
+        "value": "3.3 million",
+        "label": "UK homes it will power when fully operational"
       },
       "location": {
-        "label": "South Goa, India",
-        "countryCode": "IN",
+        "label": "Norfolk, England",
+        "countryCode": "GB",
         "isGlobal": false
       },
       "source": {
-        "name": "The Better India",
-        "url": "https://thebetterindia.com/governance/goa-netravali-villages-mining-stopped-cleaner-streams-better-crops-12917930"
+        "name": "Interesting Engineering",
+        "url": "https://interestingengineering.com/energy/offshore-wind-farm-first-power-uk"
       },
-      "publishedAt": "2026-12-17T12:30:56.000Z",
+      "publishedAt": "2026-12-18T11:25:55.000Z",
       "image": {
-        "url": "https://img-cdn.publive.online/fit-in/1280x960/english-betterindia/media/media_files/2026/12/17/1-2026-12-17-16-16-23.png",
+        "url": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/Hornsea-3.jpg",
         "kind": "publisher",
-        "credit": "Photo: The Better India",
-        "creditUrl": "https://thebetterindia.com/governance/goa-netravali-villages-mining-stopped-cleaner-streams-better-crops-12917930",
-        "alt": "Photo from the The Better India story"
+        "credit": "Photo: Interesting Engineering",
+        "creditUrl": "https://interestingengineering.com/energy/offshore-wind-farm-first-power-uk",
+        "alt": "Photo from the Interesting Engineering story",
+        "width": 1920,
+        "height": 1080
+      },
+      "score": 7
+    },
+    {
+      "id": "84de4f39b5ed",
+      "slug": "new-breast-cancer-drug-beats-standard-hormone-therapy-in-lar",
+      "category": "health",
+      "headline": "New breast cancer drug beats standard hormone therapy in large trial",
+      "summary": "In a phase III trial, the oral drug giredestrant kept early-stage breast cancer from returning better than standard hormone therapy. Recurrence or death happened in 6.7% of patients on giredestrant compared with 9.4% on standard therapy.",
+      "more": "Patients at 622 sites in 54 countries took part, and most had already received chemotherapy. Slow heart rate was more common on giredestrant, at 11.3% versus 3.2%, though most cases were mild. Overall survival data are still immature, so longer follow-up is needed to show a lasting survival benefit.",
+      "whyItMatters": "Fewer patients quit treatment due to side effects, 5.3% versus 8.2%.",
+      "keywords": [
+        "breast cancer",
+        "giredestrant",
+        "hormone therapy",
+        "lidera trial",
+        "roche",
+        "early breast cancer",
+        "cancer drugs"
+      ],
+      "stage": "clinical-trial",
+      "keyNumber": {
+        "value": "6.7%",
+        "label": "of patients on giredestrant had recurrence or death"
+      },
+      "location": {
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "The ASCO Post",
+        "url": "https://ascopost.com/articles/2026/12-december/giredestrant-improves-invasive-disease-free-survival-in-early-breast-cancer/"
+      },
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "image": {
+        "url": "https://res.cloudinary.com/broadcastmed/image/fetch/c_limit,w_1200,q_auto,f_auto/https://ascopost.com/media/rcpne4x4/breast-cancer.jpeg",
+        "kind": "publisher",
+        "credit": "Photo: The ASCO Post",
+        "creditUrl": "https://ascopost.com/articles/2026/12-december/giredestrant-improves-invasive-disease-free-survival-in-early-breast-cancer/",
+        "alt": "Photo from the The ASCO Post story",
+        "width": 1200,
+        "height": 670
+      },
+      "score": 7
+    },
+    {
+      "id": "50a90c2d0cd6",
+      "slug": "webb-telescope-finds-some-of-the-universe-s-first-stars",
+      "category": "science",
+      "headline": "Webb telescope finds some of the universe's first stars",
+      "summary": "NASA's James Webb Space Telescope has identified an object called Hebe that existed just 440 million years after the big bang. Researchers say it hosts some of the earliest stars that ever formed.",
+      "more": "Hebe lies within the halo surrounding the huge galaxy GN-z11. Such stars would be made of hydrogen and helium alone, with nothing heavier mixed in. Until now, knowledge of these oldest stars, called Population III, has relied on theory and computer models.",
+      "keywords": [
+        "james webb telescope",
+        "first stars",
+        "big bang",
+        "galaxy gn-z11",
+        "early universe",
+        "population iii stars",
+        "astronomy",
+        "nasa"
+      ],
+      "stage": "early-research",
+      "keyNumber": {
+        "value": "440 million",
+        "label": "years after the big bang"
+      },
+      "location": {
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "NASA",
+        "url": "https://science.nasa.gov/missions/webb/evidence-stacks-up-nasas-webb-details-some-of-first-stars-to-form/"
+      },
+      "publishedAt": "2026-12-18T13:00:00.000Z",
+      "image": {
+        "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/webb/science/2026/12/STScI-01M4RGRNK1RM91ZMJHWVPRT7C6.jpg?w=1280&h=620&fit=clip",
+        "kind": "publisher",
+        "credit": "Photo: NASA",
+        "creditUrl": "https://science.nasa.gov/missions/webb/evidence-stacks-up-nasas-webb-details-some-of-first-stars-to-form/",
+        "alt": "Photo from the NASA story",
+        "width": 1280,
+        "height": 620
+      },
+      "score": 7
+    },
+    {
+      "id": "ccb60c9808ec",
+      "slug": "indiana-plant-turns-ethanol-into-hydrogen-on-site",
+      "category": "energy",
+      "headline": "Indiana plant turns ethanol into hydrogen on site",
+      "summary": "The Stardust Plant in Cloverdale, Indiana, began operating on December 11 and converts ethanol directly into hydrogen. Its developer, PCC Hydrogen, claims industrial hydrogen costs can drop by more than 50 percent.",
+      "more": "Rather than shipping compressed hydrogen, the company moves ethanol through the existing fuel network and converts it locally. An advanced materials manufacturer already buys hydrogen from the plant after changing suppliers. The process produces no nitrogen oxide or particulate emissions, according to the company.",
+      "whyItMatters": "Hydrogen is made where it is used, avoiding long-distance shipping",
+      "keywords": [
+        "hydrogen",
+        "ethanol",
+        "indiana",
+        "pcc hydrogen",
+        "stardust plant",
+        "clean fuel",
+        "catalytic reforming"
+      ],
+      "stage": "milestone",
+      "keyNumber": {
+        "value": "50 percent",
+        "label": "claimed cut in industrial hydrogen costs"
+      },
+      "location": {
+        "label": "Cloverdale, Indiana",
+        "countryCode": "US",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Interesting Engineering",
+        "url": "https://interestingengineering.com/energy/first-commercial-ethanol-to-hydrogen-plant"
+      },
+      "publishedAt": "2026-12-18T19:12:56.000Z",
+      "image": {
+        "url": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/first-commercial-ethanol-to-hydrogen-plant-indiana.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Interesting Engineering",
+        "creditUrl": "https://interestingengineering.com/energy/first-commercial-ethanol-to-hydrogen-plant",
+        "alt": "Photo from the Interesting Engineering story",
+        "width": 1920,
+        "height": 1080
       },
       "score": 6
     },
     {
-      "id": "13fc673f830e",
-      "slug": "meta-agrees-to-about-17-billion-settlement-over-child-safety",
-      "category": "progress",
-      "headline": "Meta agrees to about $17 billion settlement over child safety",
-      "summary": "Meta settled a major federal case over child safety on its social media apps, and a judge approved it a day later. Meta is set to pay about $17 billion to the states over 10 years and add protections for children on its platforms.",
-      "more": "Co-led by California, Colorado, Kentucky and New Jersey, the coalition of 47 states argued that the apps were built to hook users. Several states plan to direct their share toward mental health efforts, digital skills training, and out-of-school activities. Whistleblowers and researchers have revealed internal Meta efforts to play down the harms its platforms could cause to girls.",
+      "id": "8122341a9ad8",
+      "slug": "fda-authorizes-first-xylazine-detection-tests-for-people",
+      "category": "health",
+      "headline": "FDA authorizes first xylazine detection tests for people",
+      "summary": "The FDA has cleared two tests that give a preliminary read for xylazine, a veterinary sedative found in illicit drugs. One runs in labs, and the other is a urine strip giving results in five minutes.",
+      "more": "Naloxone, the opioid overdose drug, has no effect on xylazine, making those overdoses harder to treat. The rapid test needs no specialized equipment and can be used at the point of care or at home. Both tests give only a preliminary result, so a positive needs confirmation by a more specific chemical method.",
+      "whyItMatters": "Gives first responders and clinicians quicker readings during overdose cases.",
       "keywords": [
-        "meta",
-        "social media settlement",
-        "child safety",
-        "social media addiction",
-        "youth mental health",
-        "digital literacy",
-        "federal lawsuit"
+        "xylazine",
+        "drug overdose tests",
+        "fentanyl",
+        "naloxone",
+        "drug testing",
+        "fda authorization",
+        "urine test"
       ],
       "stage": "approved",
-      "keyNumber": {
-        "value": "$17 billion",
-        "label": "to the states over 10 years"
-      },
       "location": {
         "label": "United States",
         "countryCode": "US",
         "isGlobal": false
       },
       "source": {
-        "name": "Ms. Magazine",
-        "url": "https://msmagazine.com/2026/12/17/we-cant-sacrifice-another-generation-of-girls-mental-health-for-big-tech/"
+        "name": "FDA",
+        "url": "http://www.fda.gov/news-events/press-announcements/fda-grants-first-authorizations-xylazine-detection-tests-human-use"
       },
-      "publishedAt": "2026-12-17T12:00:00.000Z",
+      "publishedAt": "2026-12-18T22:34:36.000Z",
       "image": {
-        "url": "https://msmagazine.com/wp-content/uploads/2026/11/GettyImages-2298895527.jpg",
+        "url": "https://www.fda.gov/themes/custom/preview/img/FDA-Social-Graphic.png",
         "kind": "publisher",
-        "credit": "Photo: Ms. Magazine",
-        "creditUrl": "https://msmagazine.com/2026/12/17/we-cant-sacrifice-another-generation-of-girls-mental-health-for-big-tech/",
-        "alt": "Photo from the Ms. Magazine story",
-        "width": 2120,
-        "height": 1414
+        "credit": "Photo: FDA",
+        "creditUrl": "http://www.fda.gov/news-events/press-announcements/fda-grants-first-authorizations-xylazine-detection-tests-human-use",
+        "alt": "Photo from the FDA story",
+        "width": 1200,
+        "height": 675
       },
       "score": 6
     },
     {
-      "id": "49d465838f6f",
-      "slug": "givewell-grants-top-1-billion-in-2026-estimated-to-save-200",
-      "category": "kindness",
-      "headline": "GiveWell grants top $1 billion in 2026, estimated to save 200,000 lives",
-      "summary": "GiveWell's 2026 grants total more than $1 billion, up from about $420 million in 2025. Its estimate puts lives saved at more than 200,000, alongside gains such as more vaccinated children.",
-      "more": "A grant of up to $214 million to Gavi will help buy malaria vaccines for 31 countries. Partnerships with governments now include work with the Global Fund and Gavi to scale malaria grantmaking. Researchers can now take on harder problems and test their approach across a broader set of strategies.",
+      "id": "e5243a5be0de",
+      "slug": "mathematicians-confirm-ai-assisted-proof-of-riemann-hypothes",
+      "category": "science",
+      "headline": "Mathematicians confirm AI-assisted proof of Riemann hypothesis",
+      "summary": "A proof of the Riemann hypothesis, a puzzle unsolved for over a century, was posted by a mathematician who worked with Claude, an AI tool. Other mathematicians confirmed the proof works, though they do not yet fully understand all of it.",
+      "more": "Ken Ono of the University of Virginia says he cannot think of a more important proof in mathematics history. The hypothesis sets out how prime numbers, the whole numbers with no factors besides 1 and themselves, are spaced. Northwestern mathematician Bryna Kra stressed that the result did not come from AI alone.",
+      "whyItMatters": "Other results in math depend on the hypothesis, so the proof reaches far.",
       "keywords": [
-        "givewell",
-        "charity grants",
-        "malaria vaccines",
-        "global health",
-        "gavi",
-        "global fund",
-        "lives saved"
+        "riemann hypothesis",
+        "prime numbers",
+        "ai proof",
+        "claude",
+        "anthropic",
+        "mathematics"
       ],
       "stage": "milestone",
       "keyNumber": {
-        "value": "200,000",
-        "label": "lives its grants are estimated to save"
+        "value": "170 years",
+        "label": "before anyone proved Riemann's idea"
+      },
+      "location": {
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Science News Explores",
+        "url": "https://www.snexplores.org/article/ai-solved-riemann-proof-math-mystery"
+      },
+      "publishedAt": "2026-12-18T11:30:00.000Z",
+      "image": {
+        "url": "https://www.snexplores.org/wp-content/uploads/sites/3/2026/12/1440_Reimann_proof_AI_feat.jpg?w=800",
+        "kind": "publisher",
+        "credit": "Photo: Science News Explores",
+        "creditUrl": "https://www.snexplores.org/article/ai-solved-riemann-proof-math-mystery",
+        "alt": "Photo from the Science News Explores story",
+        "width": 800,
+        "height": 450
+      },
+      "score": 7
+    },
+    {
+      "id": "d1931feff19d",
+      "slug": "trees-boost-photosynthesis-as-carbon-pollution-rises-study-f",
+      "category": "planet",
+      "headline": "Trees boost photosynthesis as carbon pollution rises, study finds",
+      "summary": "Trees have been photosynthesizing faster over the past century, tree ring records show. Tree rings from 144 species worldwide show a 25% gain in leaf photosynthesis from 1901 to 2014.",
+      "more": "That faster photosynthesis is also making trees more efficient with water. Researchers describe the finding as a hopeful sign for efforts to limit global heating.",
+      "keywords": [
+        "forests",
+        "tree rings",
+        "photosynthesis",
+        "global heating",
+        "carbon emissions",
+        "climate change",
+        "tree species"
+      ],
+      "stage": "early-research",
+      "keyNumber": {
+        "value": "25%",
+        "label": "rise in leaf photosynthesis from 1901 to 2014"
       },
       "location": {
         "label": "Global",
         "isGlobal": true
       },
       "source": {
-        "name": "GiveWell",
-        "url": "https://blog.givewell.org/2026/12/17/our-researchers-reflect-on-a-year-of-grantmaking/"
+        "name": "The Guardian",
+        "url": "https://www.theguardian.com/environment/2026/dec/18/tree-ring-data-study-forests-global-heating"
       },
-      "publishedAt": "2026-12-18T00:47:38.000Z",
+      "publishedAt": "2026-12-18T19:00:15.000Z",
       "image": {
-        "url": "https://images.unsplash.com/photo-1618015360024-ccee40620891?ixid=M3wxMTYzMzIxfDB8MXxzZWFyY2h8MXx8dmFjY2luZSUyMHZpYWxzJTIwY2xpbmljfGVufDF8MXx8fDE3OTc1OTI1NjJ8MA&ixlib=rb-4.1.0",
-        "kind": "unsplash",
-        "credit": "Photo by Spencer Davis on Unsplash",
-        "creditUrl": "https://unsplash.com/photos/white-and-blue-labeled-bottle-zMTt2v2IeX8?utm_source=good_news_daily&utm_medium=referral",
-        "photographerUrl": "https://unsplash.com/@spencerbdavis?utm_source=good_news_daily&utm_medium=referral",
-        "alt": "white and blue labeled bottle",
-        "width": 3211,
-        "height": 4849
-      },
-      "score": 6
-    },
-    {
-      "id": "1c5dbf339ff1",
-      "slug": "vinton-elementary-earns-an-a-under-indiana-s-new-school-grad",
-      "category": "learning",
-      "headline": "Vinton Elementary earns an A under Indiana's new school grades",
-      "summary": "Vinton Elementary in Lafayette earned an A under Indiana's new grading system, the state's only public school on a 4-day schedule. Only nine public schools in the state earned an A while serving more than 70 percent of students in poverty.",
-      "more": "Principal Cindy Preston said the schedule cut discipline referrals by 40 percent and gives students 200 more instructional minutes than the state requires. Before the change, Vinton had consistently earned Cs under the state's old system, which was last used in 2018. State lawmakers are expected to decide in the 2027 session what happens to schools that receive Ds and Fs.",
-      "whyItMatters": "The A-F grades carry no formal consequences yet under state law.",
-      "keywords": [
-        "indiana school grades",
-        "a-f school grades",
-        "vinton elementary",
-        "lafayette indiana",
-        "four-day school week",
-        "school discipline",
-        "school accountability"
-      ],
-      "stage": "milestone",
-      "keyNumber": {
-        "value": "40%",
-        "label": "reduction in discipline referrals from the 4-day schedule"
-      },
-      "location": {
-        "label": "Lafayette, Indiana",
-        "countryCode": "US",
-        "isGlobal": false
-      },
-      "source": {
-        "name": "Chalkbeat",
-        "url": "https://www.chalkbeat.org/indiana/2026/12/17/indiana-a-f-school-grades-3-takeaways-on-test-scores-diplomas-poverty/"
-      },
-      "publishedAt": "2026-12-17T20:28:14.000Z",
-      "image": {
-        "url": "https://www.chalkbeat.org/resizer/v2/RFSDYWIPSNAJRPORWDVXXRLJ6E.JPG?auth=cb187bad4403b24b460792baf53d5770562c46a4c630104702204dcfd0fa86b3&smart=true&width=1440&height=960",
+        "url": "https://i.guim.co.uk/img/media/2c47ae950b4e27a9f7e6d8f118e09cbe12c1fe9b/79_0_1120_896/master/1120.jpg?width=700&quality=85&auto=format&fit=max&s=078923a62d802ee9068ff11a1fad2820",
         "kind": "publisher",
-        "credit": "Photo: Chalkbeat",
-        "creditUrl": "https://www.chalkbeat.org/indiana/2026/12/17/indiana-a-f-school-grades-3-takeaways-on-test-scores-diplomas-poverty/",
-        "alt": "Photo from the Chalkbeat story",
-        "width": 1440,
-        "height": 960
+        "credit": "Photo: The Guardian",
+        "creditUrl": "https://www.theguardian.com/environment/2026/dec/18/tree-ring-data-study-forests-global-heating",
+        "alt": "Photo from the The Guardian story",
+        "width": 700,
+        "height": 560
       },
-      "score": 6
+      "score": 7
     },
     {
-      "id": "a78042f323d5",
-      "slug": "us-households-spend-a-smaller-share-of-income-on-home-energy",
-      "category": "poverty",
-      "headline": "US households spend a smaller share of income on home energy",
-      "summary": "The share of income that US households spend on home energy fell from 6.6% to 5.1% between 1994 and 2023. Households spending more than 10% of income on energy were nearly halved, dropping from 18% to 9.5%.",
-      "more": "The drop appeared across the whole range of households, from the 10th to the 90th percentile. Median US household incomes rose 30% in real terms over those years, while home energy spending rose only 5%. A working paper from the Energy Institute at Haas credits the change mainly to total household spending growing alongside incomes.",
-      "keywords": [
-        "home energy",
-        "energy affordability",
-        "household energy costs",
-        "energy burden",
-        "united states",
-        "household income",
-        "energy institute"
-      ],
-      "stage": "happening-now",
-      "keyNumber": {
-        "value": "6.6% to 5.1%",
-        "label": "of income spent on home energy, 1994 to 2023"
-      },
-      "location": {
-        "label": "United States",
-        "countryCode": "US",
-        "isGlobal": false
-      },
-      "source": {
-        "name": "Human Progress",
-        "url": "https://humanprogress.org/us-households-home-energy-burden-has-fallen/"
-      },
-      "publishedAt": "2026-12-17T17:02:33.000Z",
-      "image": {
-        "url": "https://humanprogress.org/wp-content/uploads/2026/12/image-65.png",
-        "kind": "publisher",
-        "credit": "Photo: Human Progress",
-        "creditUrl": "https://humanprogress.org/us-households-home-energy-burden-has-fallen/",
-        "alt": "Photo from the Human Progress story",
-        "width": 1024,
-        "height": 1024
-      },
-      "score": 6
-    },
-    {
-      "id": "4069d4edd42b",
-      "slug": "solar-lifts-uk-renewables-to-a-record-56-3-of-generation",
-      "category": "energy",
-      "headline": "Solar lifts UK renewables to a record 56.3% of generation",
-      "summary": "Renewables made up a record 56.3% of total UK generation between July and September, with solar providing 12.3%. Solar output rose 20% to 8.3 TWh, helped by more sunshine hours and 2.5 GW of added capacity.",
-      "more": "Wind was weaker than in 2025, yet total wind output still climbed 3.7% to 18.5 TWh. Solar made up 82% of the new renewable capacity, which now totals 67.7 GW. The UK reached 2.2 million solar installations by late November 2026, with 2026 a record year so far.",
-      "whyItMatters": "Home rooftop systems make up most installations but only 31% of capacity.",
-      "keywords": [
-        "uk solar",
-        "renewable energy",
-        "solar power",
-        "wind power",
-        "uk electricity",
-        "rooftop solar",
-        "clean energy record"
-      ],
-      "stage": "milestone",
-      "keyNumber": {
-        "value": "56.3%",
-        "label": "of total UK generation came from renewables, a record"
-      },
-      "location": {
-        "label": "United Kingdom",
-        "countryCode": "GB",
-        "isGlobal": false
-      },
-      "source": {
-        "name": "pv magazine",
-        "url": "https://www.pv-magazine.com/2026/12/17/solar-drives-generation-record-for-uk-renewables/"
-      },
-      "publishedAt": "2026-12-17T11:58:56.000Z",
-      "image": {
-        "url": "https://www.pv-magazine.com/wp-content/uploads/2026/12/DESNZ-uk-solar-nov-26.png",
-        "kind": "publisher",
-        "credit": "Photo: pv magazine",
-        "creditUrl": "https://www.pv-magazine.com/2026/12/17/solar-drives-generation-record-for-uk-renewables/",
-        "alt": "Photo from the pv magazine story",
-        "width": 1437,
-        "height": 886
-      },
-      "score": 6
-    },
-    {
-      "id": "81f1b2628f03",
-      "slug": "senate-passes-bill-shielding-donors-of-expired-pet-food",
+      "id": "9e9ebdc983a9",
+      "slug": "colombia-releases-19-critically-endangered-orinoco-crocodile",
       "category": "animals",
-      "headline": "Senate passes bill shielding donors of expired pet food",
-      "summary": "A bill called the BARK Act passed the Senate and now awaits executive signature to become law. It shields donors from civil and criminal liability for expired or used pet food and supplies given in good faith.",
-      "more": "Large businesses that would normally throw out expired cat and dog food are expected to find it easier to pass surplus to shelters. Around 20 million pets live in poverty with their owners, by one estimate from Humane World for Animals. For some families, donated food can decide whether they keep a pet or surrender it to a shelter.",
+      "headline": "Colombia releases 19 critically endangered Orinoco crocodiles into the wild",
+      "summary": "Colombia has put 19 adult Orinoco crocodiles back into the river, a first for animals this large and mature. Officials call it the Miracle on the Orinoco, and the reptiles were freed in El Tuparro National Natural Park.",
+      "more": "Beyond keeping fish numbers in check, the crocodile clears carrion and sick animals and digs burrows that help wetlands stay healthy. A Hercules C-130 from the Colombian Air Force flew the animals, which weigh more than 550 pounds each. Further releases are planned in the River Tomo and the Maturin Nature Reserve, 15 years after the species became a conservation priority.",
+      "whyItMatters": "Stable crocodile numbers signal that the river ecosystem's water, plants and wildlife are healthy.",
       "keywords": [
-        "pet food donations",
-        "animal shelters",
-        "bark act",
-        "pet supplies",
-        "expired food",
-        "senate",
-        "pet poverty"
+        "orinoco crocodile",
+        "crocodile reintroduction",
+        "colombia",
+        "endangered reptiles",
+        "wildlife conservation",
+        "el tuparro",
+        "wetlands"
       ],
-      "stage": "approved",
+      "stage": "milestone",
       "keyNumber": {
-        "value": "20 million",
-        "label": "pets estimated to live in poverty with owners"
+        "value": "19",
+        "label": "adult Orinoco crocodiles returned to the river"
       },
       "location": {
-        "label": "United States",
-        "countryCode": "US",
+        "label": "El Tuparro National Natural Park, Colombia",
+        "countryCode": "CO",
         "isGlobal": false
       },
       "source": {
         "name": "Good News Network",
-        "url": "https://www.goodnewsnetwork.org/congress-clears-way-for-pet-shelters-to-receive-donations-that-would-otherwise-be-thrown-out/"
+        "url": "https://www.goodnewsnetwork.org/critically-endangered-crocodile-reintroduction-celebrated-as-miracle-on-the-orinoco/"
       },
-      "publishedAt": "2026-12-17T14:00:31.000Z",
+      "publishedAt": "2026-12-18T14:00:32.000Z",
       "image": {
-        "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/20261009_HWA_071-Andy-Manis_Original-file-2.jpg",
+        "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Cocodrilo-74-scaled-1.jpg",
         "kind": "publisher",
         "credit": "Photo: Good News Network",
-        "creditUrl": "https://www.goodnewsnetwork.org/congress-clears-way-for-pet-shelters-to-receive-donations-that-would-otherwise-be-thrown-out/",
+        "creditUrl": "https://www.goodnewsnetwork.org/critically-endangered-crocodile-reintroduction-celebrated-as-miracle-on-the-orinoco/",
         "alt": "Photo from the Good News Network story",
-        "width": 1278,
+        "width": 1368,
         "height": 750
+      },
+      "score": 7
+    },
+    {
+      "id": "2fc5ea58d683",
+      "slug": "germany-clears-new-renewable-power-law-and-grid-rules",
+      "category": "energy",
+      "headline": "Germany clears new renewable power law and grid rules",
+      "summary": "Germany's upper house has cleared a 2027 renewable energy law and a grid connection package, so both can now take effect. Key parts of the renewables law still need European Commission approval on state aid, and no deadline has been set.",
+      "more": "Lawmakers in the governing coalition won changes to the original draft during Bundestag negotiations. Christian Meyer, Lower Saxony's energy minister, praised the revisions, while Daniel Günther of Schleswig-Holstein asked for further improvements. Thuringia's energy minister, Tilo Kummer, said that avoiding a gap in support was the state's top priority.",
+      "keywords": [
+        "renewable energy law",
+        "grid connection",
+        "germany",
+        "bundesrat",
+        "state aid",
+        "energy policy"
+      ],
+      "stage": "approved",
+      "location": {
+        "label": "Germany",
+        "countryCode": "DE",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "pv magazine",
+        "url": "https://www.pv-magazine.com/2026/12/18/german-bundesrat-approves-2027-renewables-law-and-grid-package/"
+      },
+      "publishedAt": "2026-12-18T15:27:16.000Z",
+      "image": {
+        "url": "https://www.pv-magazine.com/wp-content/uploads/2026/12/Bundesrat_Sitzung_Berlin_2022-scaled-e1665139747376.jpg",
+        "kind": "publisher",
+        "credit": "Photo: pv magazine",
+        "creditUrl": "https://www.pv-magazine.com/2026/12/18/german-bundesrat-approves-2027-renewables-law-and-grid-package/",
+        "alt": "Photo from the pv magazine story",
+        "width": 1200,
+        "height": 600
       },
       "score": 6
     },
     {
-      "id": "5a86319e4792",
-      "slug": "liberia-s-girls-now-enroll-in-nearly-equal-numbers-to-boys",
-      "category": "women",
-      "headline": "Liberia's girls now enroll in nearly equal numbers to boys",
-      "summary": "Liberia's 2025/26 school report shows 656,704 girls enrolled, 50.5% of all learners, with boys and girls near equal at every level. The report also flags teenage pregnancy, school gender-based violence and weak education funding as ongoing challenges.",
-      "more": "Just 15.2% of six-year-old children start Grade One at the official age. Of 2,457 pregnancies recorded among female learners, 36.4% of the affected girls dropped out. Only 7.2% of schools have a safeguarding focal person.",
-      "whyItMatters": "Its findings will guide the next national girls' education policy framework.",
+      "id": "b1081545d818",
+      "slug": "new-soil-found-antibiotic-targets-tuberculosis-bacteria-in-l",
+      "category": "health",
+      "headline": "New soil-found antibiotic targets tuberculosis bacteria in lab tests",
+      "summary": "Researchers isolated a compound named saskemycin from a soil bacterium collected from a Saskatchewan farm field over 20 years ago. Unlike antibiotics in clinical use, it hits tuberculosis bacteria by a different route and seems to spare most other bacteria.",
+      "more": "Out of roughly 4,000 microbial extracts screened, one stood out as over 1,000 times stronger than its closest rivals. It works on ribosomes, the cell machines that build proteins, by binding a site that no current antibiotic targets. Its safety in people is still unproven, and the team is first refining the molecule before preclinical work.",
+      "whyItMatters": "Tuberculosis killed 1.13 million people in 2025, per WHO estimates",
       "keywords": [
-        "liberia",
-        "girls education",
-        "school enrollment",
-        "gender parity",
-        "educateher",
-        "education policy",
-        "school dropout"
+        "antibiotic",
+        "tuberculosis",
+        "saskemycin",
+        "soil bacteria",
+        "saskatchewan",
+        "mcmaster university",
+        "drug-resistant infections"
+      ],
+      "stage": "early-research",
+      "keyNumber": {
+        "value": "1,000 times",
+        "label": "more potent than other promising candidates"
+      },
+      "location": {
+        "label": "Saskatchewan, Canada",
+        "countryCode": "CA",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "ZME Science",
+        "url": "https://www.zmescience.com/medicine/scientists-found-a-powerful-new-antibiotic-in-a-canadian-farmers-field/"
+      },
+      "publishedAt": "2026-12-18T18:18:04.000Z",
+      "image": {
+        "url": "https://cdn.zmescience.com/wp-content/uploads/2026/12/elly-m-y7mLAsTztQs-unsplash.jpg",
+        "kind": "publisher",
+        "credit": "Photo: ZME Science",
+        "creditUrl": "https://www.zmescience.com/medicine/scientists-found-a-powerful-new-antibiotic-in-a-canadian-farmers-field/",
+        "alt": "Photo from the ZME Science story",
+        "width": 5568,
+        "height": 3712
+      },
+      "score": 6
+    },
+    {
+      "id": "8571dee4e7cf",
+      "slug": "namo-bharat-passes-50-million-passenger-journeys-as-ridershi",
+      "category": "community",
+      "headline": "Namo Bharat passes 50 million passenger journeys as ridership grows",
+      "summary": "Namo Bharat, the regional rapid transit system serving Delhi, Ghaziabad and Meerut, has passed 50 million passenger journeys since its phased launch. Average daily ridership more than doubled over the past year after the full Delhi-Meerut corridor opened.",
+      "more": "The latest 10 million journeys took only 93 days to complete.",
+      "keywords": [
+        "namo bharat",
+        "delhi-meerut corridor",
+        "regional rapid transit",
+        "ncrtc",
+        "delhi metro",
+        "meerut",
+        "passenger ridership"
+      ],
+      "stage": "milestone",
+      "keyNumber": {
+        "value": "50 million",
+        "label": "passenger journeys since phased operations began"
+      },
+      "location": {
+        "label": "Delhi-Meerut, India",
+        "countryCode": "IN",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Metro Rail News",
+        "url": "https://metrorailnews.in/namo-bharat-delhi-meerut-corridor-ridership/"
+      },
+      "publishedAt": "2026-12-19T07:36:49.000Z",
+      "image": {
+        "url": "https://metrorailnews.in/wp-content/uploads/2026/12/HTYSfNNbsAAmRr8.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Metro Rail News",
+        "creditUrl": "https://metrorailnews.in/namo-bharat-delhi-meerut-corridor-ridership/",
+        "alt": "Photo from the Metro Rail News story",
+        "width": 1600,
+        "height": 1067
+      },
+      "score": 6
+    },
+    {
+      "id": "843e308ed00d",
+      "slug": "san-francisco-adds-three-new-renter-protections-against-evic",
+      "category": "progress",
+      "headline": "San Francisco adds three new renter protections against evictions",
+      "summary": "San Francisco has signed three new laws that limit when landlords can evict tenants, after the mayor declared a rent emergency. The laws change how much unpaid rent triggers an eviction, require full prices in listings, and narrow what counts as a nuisance eviction.",
+      "more": "Two of the three laws, from Supervisors Jackie Fielder and Bilal Mahmood, are already in effect. The third, from Supervisor Myrna Melgar, takes effect on January 17. Eviction filings are now at their highest point since before the pandemic.",
+      "keywords": [
+        "san francisco",
+        "tenant protections",
+        "evictions",
+        "rent emergency",
+        "renters",
+        "landlords",
+        "california housing"
+      ],
+      "stage": "approved",
+      "keyNumber": {
+        "value": "1,488",
+        "label": "eviction notices filed in the previous 12 months"
+      },
+      "location": {
+        "label": "San Francisco, California",
+        "countryCode": "US",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "KQED",
+        "url": "https://ww2.kqed.org/news/2026/12/18/san-francisco-rent-new-laws-renters-landlords-2026-2027/"
+      },
+      "publishedAt": "2026-12-18T23:32:37.000Z",
+      "image": {
+        "url": "https://cdn.kqed.org/wp-content/uploads/sites/10/2025/05/031_KQED_SanFrancisco_COVIDShutdown_12062020_qed.jpg",
+        "kind": "publisher",
+        "credit": "Photo: KQED",
+        "creditUrl": "https://ww2.kqed.org/news/2026/12/18/san-francisco-rent-new-laws-renters-landlords-2026-2027/",
+        "alt": "Photo from the KQED story",
+        "width": 1999,
+        "height": 1333
+      },
+      "score": 6
+    },
+    {
+      "id": "8575762f2776",
+      "slug": "solar-plant-survey-in-spain-uncovers-5-000-year-old-fortifie",
+      "category": "learning",
+      "headline": "Solar plant survey in Spain uncovers 5,000-year-old fortified settlement",
+      "summary": "Archaeologists checking land before solar panels were built near Almendralejo, Spain, found a fortified Copper Age settlement now called Cortijo Lobato. Later, a Roman-era man was buried at the site with a military dagger, and nobody knows who he was.",
+      "more": "The land was set aside for three solar complexes, Extremadura I, II and III, built by Acciona Energía and supplying 125 megawatts. A preliminary report says the enclosure, about 3.2 acres, was defended by three walls and four ditches cut into bedrock. The company rearranged the panel layout to fit around the finds, and the protected zone later grew to about 86 acres (35 hectares).",
+      "whyItMatters": "Eleven archaeological sites turned up across the complex, six of them from the Copper Age.",
+      "keywords": [
+        "archaeology",
+        "spain",
+        "copper age",
+        "roman era",
+        "solar plant",
+        "almendralejo",
+        "cortijo lobato",
+        "acciona energía"
+      ],
+      "stage": "milestone",
+      "keyNumber": {
+        "value": "5,000 years",
+        "label": "ago when the Copper Age settlement was occupied"
+      },
+      "location": {
+        "label": "Almendralejo, Spain",
+        "countryCode": "ES",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Earth.com",
+        "url": "https://www.earth.com/science/surveyors-at-a-solar-plant-site-in-spain-found-a-5000-year-old-fortress-and-a-roman-era-man-buried-by-its-wall/"
+      },
+      "publishedAt": "2026-12-18T13:00:00.000Z",
+      "image": {
+        "url": "https://cff2.earth.com/media-2026/2026/12/15074712/Ancient-fortress-found-in-Spain-%C2%A9-Acciona-Tera.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Earth.com",
+        "creditUrl": "https://www.earth.com/science/surveyors-at-a-solar-plant-site-in-spain-found-a-5000-year-old-fortress-and-a-roman-era-man-buried-by-its-wall/",
+        "alt": "Photo from the Earth.com story",
+        "width": 2000,
+        "height": 1200
+      },
+      "score": 6
+    },
+    {
+      "id": "6968d3201c92",
+      "slug": "small-sensor-patch-spots-spoiled-food-on-contact",
+      "category": "science",
+      "headline": "Small sensor patch spots spoiled food on contact",
+      "summary": "Researchers at the California Institute of Technology and Sungkyunkwan University in South Korea built FOOD, a patch that checks food safety by touch. It uses machine learning on tiny liquid samples from a food's surface to detect spoilage.",
+      "more": "The patch collects small liquid samples and renews them through micropillars, so it can be reused without a powered pump. It pairs chemical sensors for taste and spoilage compounds with a mechanical sensor that measures texture. The device can tell apart look-alike drinks or fish species, and spot spoilage that an inspector using only eyes might miss.",
+      "keywords": [
+        "food safety",
+        "food spoilage",
+        "food sensor",
+        "machine learning",
+        "food waste",
+        "sungkyunkwan university"
+      ],
+      "stage": "early-research",
+      "keyNumber": {
+        "value": "866 million",
+        "label": "people sickened by contaminated food each year"
+      },
+      "location": {
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "New Atlas",
+        "url": "https://newatlas.com/good-thinking/tiny-sensor-detects-spoiled-food-on-the-spot/"
+      },
+      "publishedAt": "2026-12-19T08:03:00.000Z",
+      "image": {
+        "url": "https://assets.newatlas.com/dims4/default/8332284/2147483647/strip/true/crop/1244x830+0+0/resize/1244x830!/format/webp/quality/85/?url=https%3A%2F%2Fnewatlas-brightspot.s3.ap-southeast-2.amazonaws.com%2F81%2F91%2Fd8e41ccc48a3b64af9e39a54bb5f%2F%25EC%2597%25B0%25EA%25B5%25AC%25EA%25B7%25B8%25EB%25A6%25BC-1-700.jpeg",
+        "kind": "publisher",
+        "credit": "Photo: New Atlas",
+        "creditUrl": "https://newatlas.com/good-thinking/tiny-sensor-detects-spoiled-food-on-the-spot/",
+        "alt": "Photo from the New Atlas story",
+        "width": 1244,
+        "height": 830
+      },
+      "score": 6
+    },
+    {
+      "id": "3abc3794f482",
+      "slug": "over-300-homes-in-dhamner-village-adopt-rooftop-solar",
+      "category": "energy",
+      "headline": "Over 300 homes in Dhamner village adopt rooftop solar",
+      "summary": "More than 300 homes in Dhamner, Satara, now have rooftop solar under the 'Mera Gaon Mera Solar' drive. The effort spans over 100 villages in India, and Dhamner's adoption is set to double soon.",
+      "more": "Three Satara villages are set to reach 50 or 100 installs each by next month. Tie-ups with major banks, government subsidies and over 700 channel partners are meant to bring panels within reach of village families. Dhamner is also getting two digital learning labs and an e-rickshaw, linking solar with digital skills.",
+      "whyItMatters": "Moves rooftop solar from single homes to whole village communities.",
+      "keywords": [
+        "rooftop solar",
+        "rural india",
+        "maharashtra",
+        "tata power",
+        "village solar",
+        "energy self-reliance"
       ],
       "stage": "happening-now",
       "keyNumber": {
-        "value": "50.5%",
-        "label": "of learners enrolled in 2025/26 were girls"
+        "value": "300 households",
+        "label": "in Dhamner village adopting rooftop solar"
       },
       "location": {
-        "label": "Liberia",
-        "countryCode": "LR",
+        "label": "Maharashtra, India",
+        "countryCode": "IN",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Renewable Watch",
+        "url": "https://renewablewatch.in/company-release/tprel-drives-village-level-solarisation-across-100-villages-through-mera-gaon-mera-solar-initiative-boosting-energy-self-reliance-12921958"
+      },
+      "publishedAt": "2026-12-18T11:17:05.000Z",
+      "image": {
+        "url": "https://img-cdn.publive.online/fit-in/1280x960/renewable-watch/media/media_files/2026/12/18/cr_rw-tprel-2026-12-18-16-38-59.png",
+        "kind": "publisher",
+        "credit": "Photo: Renewable Watch",
+        "creditUrl": "https://renewablewatch.in/company-release/tprel-drives-village-level-solarisation-across-100-villages-through-mera-gaon-mera-solar-initiative-boosting-energy-self-reliance-12921958",
+        "alt": "Photo from the Renewable Watch story"
+      },
+      "score": 6
+    },
+    {
+      "id": "cfbccc674cc9",
+      "slug": "congress-passes-farm-bill-with-new-protections-for-bird-habi",
+      "category": "planet",
+      "headline": "Congress passes Farm Bill with new protections for bird habitat",
+      "summary": "Congress has passed the Farm, Food, and National Security Act of 2026, which now goes to the president for signature. It includes conservation measures backed by Audubon to restore wildlife habitat on working lands.",
+      "more": "Grassland birds have declined 43% since 1970, and the bill's changes to the Conservation Reserve Program aim to reverse that. Seasonal flooding of rice fields and other cropland will offer resting and feeding spots to migrating Long-billed Dowitchers. A new voluntary easement scheme will protect private woodland while owners keep managing it, a step that matters for forest birds like the Wood Thrush.",
+      "whyItMatters": "Audubon's ranch program already covers 170 ranches and 4.7 million acres.",
+      "keywords": [
+        "farm bill",
+        "conservation reserve",
+        "bird habitat",
+        "grassland birds",
+        "audubon",
+        "farmland conservation",
+        "forest birds"
+      ],
+      "stage": "approved",
+      "keyNumber": {
+        "value": "43%",
+        "label": "drop in grassland bird numbers since 1970"
+      },
+      "location": {
+        "label": "United States",
+        "countryCode": "US",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Audubon",
+        "url": "https://www.audubon.org/news/new-farm-bill-win-birds-and-working-lands"
+      },
+      "publishedAt": "2026-12-18T21:54:11.000Z",
+      "image": {
+        "url": "https://media.audubon.org/2026-12/Aud_Bobolink_240501-33_Photo-Brady-Karg.jpg?width=1200&height=630&auto=webp&quality=90&fit=crop&enable=upscale",
+        "kind": "publisher",
+        "credit": "Photo: Audubon",
+        "creditUrl": "https://www.audubon.org/news/new-farm-bill-win-birds-and-working-lands",
+        "alt": "Photo from the Audubon story",
+        "width": 1200,
+        "height": 630
+      },
+      "score": 6
+    },
+    {
+      "id": "5d58e47b6960",
+      "slug": "leukemia-drug-beats-standard-option-at-holding-back-relapse",
+      "category": "health",
+      "headline": "Leukemia drug beats standard option at holding back relapse",
+      "summary": "A trial of 180 adults with newly diagnosed FLT3-mutated leukemia found that gilteritinib with chemotherapy kept patients free of relapse or death longer than midostaurin. At the four-year mark, an estimated 54.4% of gilteritinib patients were event-free, versus 37.9% on midostaurin.",
+      "more": "The oral drug works by blocking FLT3, a protein that helps leukemia cells grow. Overall survival at four years was 66.2% with gilteritinib and 55% with midostaurin, though the study was not designed to test that endpoint. Among patients who reached remission, relapse occurred in 19.7% on gilteritinib versus 31.7% on midostaurin.",
+      "whyItMatters": "Gilteritinib is FDA-approved only for relapsed or non-responding cases, so this trial tests first-line use.",
+      "keywords": [
+        "leukemia",
+        "gilteritinib",
+        "acute myeloid leukemia",
+        "flt3 mutation",
+        "blood cancer",
+        "clinical trial",
+        "midostaurin"
+      ],
+      "stage": "clinical-trial",
+      "keyNumber": {
+        "value": "54.4%",
+        "label": "of gilteritinib patients event-free at four years"
+      },
+      "location": {
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "The ASCO Post",
+        "url": "https://ascopost.com/articles/2026/12-december/gilteritinib-improves-event-free-survival-in-patients-with-flt3-mutated-aml/"
+      },
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "image": {
+        "url": "https://res.cloudinary.com/broadcastmed/image/fetch/c_limit,w_1200,q_auto,f_auto/https://ascopost.com/media/kaofto0f/aml.jpeg",
+        "kind": "publisher",
+        "credit": "Photo: The ASCO Post",
+        "creditUrl": "https://ascopost.com/articles/2026/12-december/gilteritinib-improves-event-free-survival-in-patients-with-flt3-mutated-aml/",
+        "alt": "Photo from the The ASCO Post story",
+        "width": 1200,
+        "height": 792
+      },
+      "score": 6
+    },
+    {
+      "id": "a04ae13b838e",
+      "slug": "acids-in-male-honeybee-semen-fight-a-gut-parasite-in-lab-tes",
+      "category": "animals",
+      "headline": "Acids in male honeybee semen fight a gut parasite in lab tests",
+      "summary": "UC Riverside researchers found that male honeybees carry protective acids in their seminal fluid that help hold back Nosema, a gut parasite. Bees given extra acids in lab tests had about 73% less infection.",
+      "more": "In one Spanish field study, untreated colonies made about half as much honey as treated ones. Infected bees can look healthy while the parasite cuts their lifespan short. Baer said extra acids should only be needed during major outbreaks, and the team next plans to test them in working hives.",
+      "whyItMatters": "Threatens colonies worldwide, and the acids are not toxic to humans.",
+      "keywords": [
+        "honeybees",
+        "nosema parasite",
+        "bee parasite",
+        "honeybee semen",
+        "beekeeping",
+        "bee health",
+        "uc riverside"
+      ],
+      "stage": "early-research",
+      "keyNumber": {
+        "value": "73%",
+        "label": "less infection in lab-tested bees given extra acids"
+      },
+      "location": {
+        "label": "Riverside, California",
+        "countryCode": "US",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "ScienceDaily",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261217005639.htm"
+      },
+      "publishedAt": "2026-12-19T04:11:40.000Z",
+      "image": {
+        "url": "https://www.sciencedaily.com/images/1920/honey-bee-close-up.webp",
+        "kind": "publisher",
+        "credit": "Photo: ScienceDaily",
+        "creditUrl": "https://www.sciencedaily.com/releases/2026/12/261217005639.htm",
+        "alt": "Photo from the ScienceDaily story",
+        "width": 1920,
+        "height": 1080
+      },
+      "score": 6
+    },
+    {
+      "id": "0b97dc61cfd5",
+      "slug": "red-line-extension-now-connects-lambert-and-midamerica-airpo",
+      "category": "community",
+      "headline": "Red Line extension now connects Lambert and MidAmerica airports",
+      "summary": "The St. Clair County Transit District has finished a 5.2-mile extension of the Red Line in the St. Louis area. The line now links Lambert Airport in Missouri with MidAmerica Airport in Illinois, at a cost of $192 million.",
+      "more": "The extension includes a 2.4-mile access road linking the airport to Interstate 64. The project also adds a 4.5-mile bike trail beside the rail line. Officials expect the project to spur economic growth across the region.",
+      "keywords": [
+        "light rail",
+        "st louis",
+        "lambert airport",
+        "midamerica airport",
+        "red line",
+        "public transit",
+        "illinois"
+      ],
+      "stage": "milestone",
+      "keyNumber": {
+        "value": "$192 million",
+        "label": "for the airport link, access road and bike trail"
+      },
+      "location": {
+        "label": "St. Louis, Missouri",
+        "countryCode": "US",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Planetizen",
+        "url": "https://www.planetizen.com/news/2026/12/139093-light-rail-now-connects-airports-illinois-missouri"
+      },
+      "publishedAt": "2026-12-18T14:20:00.000Z",
+      "image": {
+        "url": "https://www.planetizen.com/files/styles/large/public/images/Screenshot%202026-12-16%20at%2011.09.32%E2%80%AFAM.png.webp?itok=_nfnwJlv",
+        "kind": "publisher",
+        "credit": "Photo: Planetizen",
+        "creditUrl": "https://www.planetizen.com/news/2026/12/139093-light-rail-now-connects-airports-illinois-missouri",
+        "alt": "Photo from the Planetizen story",
+        "width": 960,
+        "height": 486
+      },
+      "score": 6
+    },
+    {
+      "id": "8f9e746a4082",
+      "slug": "south-africa-s-top-court-boosts-protection-for-sexual-violen",
+      "category": "progress",
+      "headline": "South Africa's top court boosts protection for sexual violence survivors",
+      "summary": "A ruling by South Africa's Constitutional Court has made survivors of sexual violence better protected under the law. The Department of Women, Youth and Persons with Disabilities has welcomed the decision.",
+      "keywords": [
+        "south africa",
+        "constitutional court",
+        "sexual violence",
+        "survivors",
+        "court ruling",
+        "consent"
+      ],
+      "stage": "approved",
+      "location": {
+        "label": "South Africa",
+        "countryCode": "ZA",
         "isGlobal": false
       },
       "source": {
         "name": "AllAfrica",
-        "url": "https://allafrica.com/stories/202612170285.html"
+        "url": "https://allafrica.com/stories/202612180401.html"
       },
-      "publishedAt": "2026-12-17T11:09:42.000Z",
+      "publishedAt": "2026-12-18T12:36:36.000Z",
       "image": {
-        "url": "https://images.unsplash.com/photo-1759143103113-6696d40598bf?ixid=M3wxMTYzMzIxfDB8MXxzZWFyY2h8MXx8Z2lybHMlMjBjbGFzc3Jvb20lMjBzY2hvb2x8ZW58MXwxfHx8MTc5NzU5MjU2Mnww&ixlib=rb-4.1.0",
+        "url": "https://images.unsplash.com/photo-1687289133469-b2a07a13b78b?ixid=M3wxMTYzMzIxfDB8MXxzZWFyY2h8MXx8Y291cnRyb29tJTIwZ2F2ZWwlMjBqdXN0aWNlfGVufDF8MXx8fDE3OTc2Nzg0OTF8MA&ixlib=rb-4.1.0",
         "kind": "unsplash",
-        "credit": "Photo by Sushanta Rokka on Unsplash",
-        "creditUrl": "https://unsplash.com/photos/young-girl-with-hands-on-cheeks-looks-surprised-zLbYAAz6F4U?utm_source=good_news_daily&utm_medium=referral",
-        "photographerUrl": "https://unsplash.com/@sanoyatra?utm_source=good_news_daily&utm_medium=referral",
-        "alt": "Young girl with hands on cheeks looks surprised",
-        "width": 3780,
-        "height": 5670
+        "credit": "Photo by Nellie Adamyan on Unsplash",
+        "creditUrl": "https://unsplash.com/photos/a-golden-scale-with-an-eagle-on-top-of-it-I2Ge7bLAhV4?utm_source=good_news_daily&utm_medium=referral",
+        "photographerUrl": "https://unsplash.com/@nellie_adamyan?utm_source=good_news_daily&utm_medium=referral",
+        "alt": "a golden scale with an eagle on top of it",
+        "width": 4160,
+        "height": 6240
+      },
+      "score": 6
+    },
+    {
+      "id": "024d1b7e952d",
+      "slug": "detroit-schools-cut-chronic-absenteeism-with-attendance-gift",
+      "category": "learning",
+      "headline": "Detroit schools cut chronic absenteeism with attendance gift cards",
+      "summary": "Detroit's school district gave high school students a $100 gift card for every week of perfect attendance during a 10-week stretch. The approach lowered the district's chronic absenteeism rate by 10 percentage points.",
+      "more": "Before the incentive, the district had tried robo calls, attendance agents, and more counselors, which produced only small gains. Chronic absenteeism fell from 70% to 60% after the program launched in 2025-26. The $13 million cost over two years came from interest earned on $700 million in state surplus funds.",
+      "whyItMatters": "Students earning at least one gift card rose from 7,445 to 12,559 in a year.",
+      "keywords": [
+        "detroit",
+        "chronic absenteeism",
+        "school attendance",
+        "gift cards",
+        "attendance incentive",
+        "detroit public schools",
+        "students"
+      ],
+      "stage": "happening-now",
+      "keyNumber": {
+        "value": "10 points",
+        "label": "drop in chronic absenteeism rate"
+      },
+      "location": {
+        "label": "Detroit, Michigan",
+        "countryCode": "US",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "The 74",
+        "url": "https://www.the74million.org/article/perfect-attendance-incentives-bring-chronic-absenteeism-down-in-detroit/"
+      },
+      "publishedAt": "2026-12-18T11:30:00.000Z",
+      "image": {
+        "url": "https://www.the74million.org/wp-content/uploads/2026/12/Detroit-attendance-incentives-825x495.jpg?cb=1043961",
+        "kind": "publisher",
+        "credit": "Photo: The 74",
+        "creditUrl": "https://www.the74million.org/article/perfect-attendance-incentives-bring-chronic-absenteeism-down-in-detroit/",
+        "alt": "Photo from the The 74 story",
+        "width": 825,
+        "height": 495
+      },
+      "score": 6
+    },
+    {
+      "id": "72e48f26fd7d",
+      "slug": "nutrient-pills-in-pregnancy-probably-lower-odds-of-small-new",
+      "category": "women",
+      "headline": "Nutrient pills in pregnancy probably lower odds of small newborns",
+      "summary": "A fresh review in the Cochrane Database of Systematic Reviews looked at pregnancy pills with several nutrients, including iron and folic acid. They probably cut the odds of low birth weight or small-for-gestation babies in low- and middle-income countries.",
+      "more": "The comparison group took iron pills, with or without folic acid.",
+      "keywords": [
+        "prenatal supplements",
+        "low birth weight",
+        "folic acid",
+        "maternal nutrition",
+        "cochrane review",
+        "low-income countries"
+      ],
+      "stage": "clinical-trial",
+      "location": {
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Medical Xpress",
+        "url": "https://medicalxpress.com/news/2026-12-multiple-micronutrient-supplements-pregnancy-birth.html"
+      },
+      "publishedAt": "2026-12-18T01:00:01.000Z",
+      "image": {
+        "url": "https://scx1.b-cdn.net/csz/news/800a/2026/pregnant-medicine.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Medical Xpress",
+        "creditUrl": "https://medicalxpress.com/news/2026-12-multiple-micronutrient-supplements-pregnancy-birth.html",
+        "alt": "Photo from the Medical Xpress story",
+        "width": 800,
+        "height": 450
+      },
+      "score": 6
+    },
+    {
+      "id": "21f1472df2a0",
+      "slug": "short-peer-videos-push-young-adults-toward-mental-health-hel",
+      "category": "wellbeing",
+      "headline": "Short peer videos push young adults toward mental health help",
+      "summary": "Almost 5,000 young people took part in a study where they watched a brief clip of a peer, close to them in age and background, talking about getting support. Viewers felt less ashamed of seeking help and were more ready to reach out.",
+      "keywords": [
+        "mental health",
+        "young adults",
+        "help seeking",
+        "self-stigma",
+        "peer videos",
+        "youth wellbeing"
+      ],
+      "stage": "clinical-trial",
+      "keyNumber": {
+        "value": "5,000",
+        "label": "young people in the study"
+      },
+      "location": {
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Medical Xpress",
+        "url": "https://medicalxpress.com/news/2026-12-personal-stories-effective-statistics-young.html"
+      },
+      "publishedAt": "2026-12-17T17:40:04.000Z",
+      "image": {
+        "url": "https://scx1.b-cdn.net/csz/news/800a/2026/personal-stories-more.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Medical Xpress",
+        "creditUrl": "https://medicalxpress.com/news/2026-12-personal-stories-effective-statistics-young.html",
+        "alt": "Photo from the Medical Xpress story",
+        "width": 800,
+        "height": 451
       },
       "score": 6
     }
   ],
-  "affirmation": "Four dams are gone from the Klamath, and the salmon found their way home.",
+  "affirmation": "Colombia's 19 Orinoco crocodiles now swim free, and Detroit's students are showing up more often.",
   "counts": {
-    "health": 2,
-    "science": 3,
-    "planet": 8,
+    "health": 6,
+    "science": 6,
+    "planet": 2,
     "energy": 5,
     "progress": 2,
-    "community": 0,
+    "community": 2,
     "wellbeing": 1,
-    "kindness": 2,
-    "animals": 1,
-    "learning": 4,
-    "women": 2,
-    "poverty": 2
+    "kindness": 0,
+    "animals": 2,
+    "learning": 2,
+    "women": 1,
+    "poverty": 0
   }
 }
