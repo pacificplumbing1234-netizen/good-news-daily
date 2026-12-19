@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "generatedAt": "2026-12-19T11:08:16.841Z",
+  "generatedAt": "2026-12-19T13:36:05.591Z",
   "stories": [
     {
       "id": "92179a827a0f",
@@ -1194,12 +1194,51 @@
         "height": 451
       },
       "score": 6
+    },
+    {
+      "id": "e95d96e217a5",
+      "slug": "scientists-in-japan-turn-air-s-carbon-dioxide-into-plastic",
+      "category": "science",
+      "headline": "Scientists in Japan turn air's carbon dioxide into plastic",
+      "summary": "A team led by Takuzo Aida at RIKEN has made plastic from carbon dioxide, a goal chemists have chased for decades. Two compounds mixed at room temperature can draw even dilute CO2 from the air and form plastic in a fairly short time.",
+      "more": "The findings were published in the journal Science.",
+      "keywords": [
+        "carbon dioxide plastic",
+        "carbon capture",
+        "plastics",
+        "japan",
+        "riken",
+        "chemistry",
+        "carbon capture plastic"
+      ],
+      "stage": "early-research",
+      "location": {
+        "label": "Japan",
+        "countryCode": "JP",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Phys.org",
+        "url": "https://phys.org/news/2026-12-scientists-thin-air-plastic-stiffens.html"
+      },
+      "publishedAt": "2026-12-17T21:10:03.000Z",
+      "image": {
+        "url": "https://scx1.b-cdn.net/csz/news/800a/2026/sustainable-plastics-m.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Phys.org",
+        "creditUrl": "https://phys.org/news/2026-12-scientists-thin-air-plastic-stiffens.html",
+        "alt": "Photo from the Phys.org story",
+        "width": 800,
+        "height": 450
+      },
+      "score": 7
     }
   ],
   "affirmation": "Colombia's 19 Orinoco crocodiles now swim free, and Detroit's students are showing up more often.",
+  "firstCount": 29,
   "counts": {
     "health": 6,
-    "science": 6,
+    "science": 7,
     "planet": 2,
     "energy": 5,
     "progress": 2,

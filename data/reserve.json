@@ -2,22 +2,59 @@
   "items": [
     {
       "item": {
-        "id": "e95d96e217a5",
-        "title": "Scientists turn CO₂ from thin air into plastic—and it stiffens on impact",
-        "url": "https://phys.org/news/2026-12-scientists-thin-air-plastic-stiffens.html",
-        "sourceId": "physorg-environment",
+        "id": "d997d8f6ab4b",
+        "title": "China’s Galactic Energy lands reusable rocket within 5.6 feet after 3.1-mile test",
+        "url": "https://interestingengineering.com/space/chinas-galactic-energy-lands-reusable-rocket",
+        "sourceId": "interesting-engineering",
+        "sourceName": "Interesting Engineering",
+        "rssCategories": [
+          "Space"
+        ],
+        "publishedAt": "2026-12-19T13:05:54.000Z",
+        "description": "Chinese private space company Galactic Energy has completed a vertical takeoff and landing test of...",
+        "detail": "Chinese private space company Galactic Energy has completed a vertical takeoff and landing test of Firebird-6, a demonstrator designed to validate recovery technologies for the first stage of its reusable Pallas-1 rocket. The vehicle reached an altitude of 3.1 miles during a flight lasting about 163 seconds and landed approximately 5.6 feet from its designated target, according to the company. The test included a programmed turn, grid-fin deployment, an unpowered descent phase and an engine restart before touchdown. The result adds Galactic Energy to a growing group of Chinese commercial launch companies working on reusable rockets , following LandSpace’s controlled recovery of a Zhuque-3 first stage after an orbital mission in August 2026. Firebird-6 demonstrates vertical landing sequence The flight followed a sequence intended to simulate key parts of a returning rocket stage’s descent. After ignition checks and liftoff, Firebird-6 performed a programmed turn, reduced thrust, deployed its grid fins, and shut down its engine for an unpowered descent. It then restarted the engine at 80 percent thrust, adjusted its descent and deployed four landing legs for touchdown. The demonstrator is based on the Pallas-1’s second stage. It stands about 49.8 feet tall, measures 11 feet in diameter and has a reported liftoff mass of approximately 101,400 pounds. Its equipment includes four deployable landing legs, four grid-fin assemblies and a cold-gas attitude-control system, Global Times reported . Galactic Energy’s technical description identifies a single CQ-50T liquid-oxygen and kerosene engine, rated in the 50-metric-ton thrust class, as the vehicle’s powerplant. The company says the engine can restart multiple times, gimbal in two directions and vary thrust across a wide range. The test is also intended to inform the work required after a booster returns, including inspection, maintenance and preparation for another flight. Those processes are essential to making reuse...",
+        "imageUrl": "https://www.youtube.com/embed/6mQOU8In-Aw"
+      },
+      "score": 6,
+      "category": "science",
+      "reason": "Reusable rocket landing test, a space milestone with a clear",
+      "keptOn": "2026-12-19"
+    },
+    {
+      "item": {
+        "id": "b61b33dc6723",
+        "title": "A woman buried in France 23,000 years ago carried Siberian DNA, revealing long-distance contacts during the ice age",
+        "url": "https://phys.org/news/2026-12-woman-france-years-siberian-dna.html",
+        "sourceId": "physorg",
         "sourceName": "Phys.org",
         "rssCategories": [
-          "Materials Science"
+          "Anthropology"
         ],
-        "publishedAt": "2026-12-17T21:10:03.000Z",
-        "description": "Scientists have succeeded in the decades-old goal of using carbon dioxide (CO2) as a building block for plastics. Published in Science on Dec. 17, the study led by Takuzo Aida at the RIKEN Center for Emergent Matter Science (CEMS) in Japan details how a room-temperature mixture of two compounds can capture even dilute CO₂ from the air and convert it relatively quickly into plastic.",
-        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/sustainable-plastics-m.jpg"
+        "publishedAt": "2026-12-19T13:00:04.000Z",
+        "description": "At the peak of the last glacial maximum—25,000–20,000 years ago—ice sheets covered much of northern Europe, bordered by frozen tundra and arid steppe grasslands.",
+        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/the-cap-blanc-rock-she.jpg"
       },
-      "score": 7,
+      "score": 6,
+      "category": "learning",
+      "reason": "Ancient discovery reveals ice age contacts; a real finding that",
+      "keptOn": "2026-12-19"
+    },
+    {
+      "item": {
+        "id": "6d1501f86730",
+        "title": "NASA’s New Sun-Watching Quartet Just Nailed a Solar Storm Arrival Time to Within 30 Minutes",
+        "url": "https://www.universetoday.com/articles/nasas-new-sun-watching-quartet-just-nailed-a-solar-storm-arrival-time-to-within-30-minutes",
+        "sourceId": "universe-today",
+        "sourceName": "Universe Today",
+        "rssCategories": [],
+        "publishedAt": "2026-12-19T12:41:52.000Z",
+        "description": "Despite potentially being one of the most hazardous things to come at us from space, we’ve long had trouble tracking solar storms. For decades, space forecasters have been unable to predict exactly when a severe solar storm will hit the Earth, largely because they only had the equivalent of a relatively blurry, small window to look through. Now, a new paper from Craig DeForest of the Southwest Research Institute (SwRI) and his co-authors, submitted to the journal Space Weather, shows how NASA’s Polarimeter to Unify the Corona and Heliosphere (PUNCH) mission can narrow down a storm’s arrival...",
+        "imageUrl": "https://www.universetoday.com/article_images/PUNCH_WFI_20250603-0304_20261219_124136.png"
+      },
+      "score": 6,
       "category": "science",
-      "reason": "Plastic made from thin-air CO2 is a real chemistry first",
-      "keptOn": "2026-12-18"
+      "reason": "Solar storm arrival forecast narrowed to 30 minutes",
+      "keptOn": "2026-12-19"
     },
     {
       "item": {
@@ -73,30 +110,6 @@
       "score": 6,
       "category": "science",
       "reason": "Robot automates crop pollination quickly; useful machine solving a farm",
-      "keptOn": "2026-12-19"
-    },
-    {
-      "item": {
-        "id": "bef085cafabf",
-        "title": "Scientists in Japan Have Figured Out How to Turn CO₂ From the Air Into Recyclable Plastic",
-        "url": "https://www.zmescience.com/science/chemistry/scientists-in-japan-have-figured-out-how-to-turn-co%e2%82%82-from-the-air-into-recyclable-plastic/",
-        "sourceId": "zme-science",
-        "sourceName": "ZME Science",
-        "rssCategories": [
-          "Chemistry",
-          "Environment",
-          "News",
-          "carbon dioxide",
-          "co2",
-          "plastic"
-        ],
-        "publishedAt": "2026-12-18T20:24:14.000Z",
-        "description": "The new plastics can capture atmospheric carbon dioxide and has remarkable mechanical properties.",
-        "imageUrl": "https://cdn.zmescience.com/wp-content/uploads/2026/12/d5ed5362-6f6c-4e29-bb6f-71d1bca48809.png"
-      },
-      "score": 6,
-      "category": "science",
-      "reason": "Captures air CO2 into recyclable plastic; clever green tech",
       "keptOn": "2026-12-19"
     },
     {
@@ -208,24 +221,6 @@
       "score": 6,
       "category": "science",
       "reason": "Newly found document may rewrite telescope history; a real discovery",
-      "keptOn": "2026-12-19"
-    },
-    {
-      "item": {
-        "id": "3c5c0d0a6a32",
-        "title": "Evidence stacks up: researchers detail some of the universe’s first stars",
-        "url": "https://www.cam.ac.uk/research/news/evidence-stacks-up-researchers-detail-some-of-the-universes-first-stars",
-        "sourceId": "cambridge-news",
-        "sourceName": "University of Cambridge",
-        "rssCategories": [],
-        "publishedAt": "2026-12-18T13:00:00.000Z",
-        "description": "Evidence stacks up: researchers detail some of the universe’s first stars Sarah Collins Fri, 12/18/2026 - 13:00 An international team of astronomers, including researchers from the University of Cambridge, may have provided the first look at some of the earliest stars to form in the universe — ‘pristine’ stars without elements heavier than hydrogen and helium. Researchers have long waited for direct evidence about the universe’s oldest stars, known as Population III stars, because what’s known to date about them is based on theory and simulations. “When they exploded as supernovae, the first...",
-        "detail": "Evidence stacks up: researchers detail some of the universe’s first stars Sarah Collins Fri, 12/18/2026 - 13:00 An international team of astronomers, including researchers from the University of Cambridge, may have provided the first look at some of the earliest stars to form in the universe — ‘pristine’ stars without elements heavier than hydrogen and helium. Researchers have long waited for direct evidence about the universe’s oldest stars, known as Population III stars, because what’s known to date about them is based on theory and simulations. “When they exploded as supernovae, the first stars scattered heavier chemical elements that went on to be incorporated into later generations of stars,” said Hannah Übler, a lead author of one of three papers detailing the new findings from the Max Planck Institute for Extraterrestrial Physics in Garching, Germany. It’s unlikely that the first stars and galaxies enriched all the pristine gas at the dawn of the universe, however — like polite partygoers, these cosmic titans are thought to have left some tasty ‘snacks’ behind for the next guests. Now, Webb has provided compelling evidence of an ‘after party’ with its observations of Hebe, a primordial galaxy that existed when the cosmos was 440 million years old, named for the Greek goddess of youth. New research has shown that Hebe is likely brimming with these Population III stars. They are incredibly bright, massive, and made primarily of hydrogen and helium, with no heavier elements. And, like those first stars, Hebe’s stars also went on to enrich the space around them. The researchers’ findings are described in three papers: the first in Astronomy & Astrophysics Letters by Übler, the second in the Monthly Notices of the Royal Astronomical Society by Professor Roberto Maiolino from Cambridge, and the third in the Astrophysical Journal Letters by Elka Rusta, a PhD student at the University of Florence in Italy. “Webb’s observations of Hebe offer the first direct evidence...",
-        "imageUrl": "https://www.cam.ac.uk/sites/default/files/styles/content-580x288/public/2026-12/STScI-01M4RGS3PFXAEE5JMDFB6FPFNV.jpg.webp?h=658d3859&itok=hkcCcKCa"
-      },
-      "score": 6,
-      "category": "science",
-      "reason": "Possible direct evidence of universe's first stars",
       "keptOn": "2026-12-19"
     },
     {
