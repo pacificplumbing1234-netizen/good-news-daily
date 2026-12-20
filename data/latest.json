@@ -1,112 +1,185 @@
 {
-  "date": "2026-12-19",
-  "generatedAt": "2026-12-19T13:36:05.591Z",
+  "date": "2026-12-20",
+  "generatedAt": "2026-12-20T11:13:26.759Z",
   "stories": [
     {
-      "id": "92179a827a0f",
-      "slug": "roman-telescope-maps-300-million-stars-in-one-milky-way-view",
-      "category": "science",
-      "headline": "Roman telescope maps 300 million stars in one Milky Way view",
-      "summary": "NASA's Roman Space Telescope has captured a Milky Way panorama holding 300 million stars in one image. Its coming surveys are expected to spot an estimated 100,000 planets that pass in front of their host stars.",
-      "more": "The picture was gathered in under a day, before the telescope's mirrors had been fully aligned. Microlensing, in which a nearer object bends and magnifies a distant star's light, is especially good at finding planets like those in our solar system. Astronomers will also study 300,000 red giant stars by reading the waves inside them, which reveal their ages, masses and sizes.",
-      "whyItMatters": "Unlike most telescopes, it combines fine detail with a wide view of the sky.",
+      "id": "c8c009ced3e3",
+      "slug": "chesapeake-bay-s-dead-zone-is-among-its-smallest-and-shortes",
+      "category": "planet",
+      "headline": "Chesapeake Bay's dead zone is among its smallest and shortest-lived",
+      "summary": "Chesapeake Bay's yearly low-oxygen zone was unusually small and short-lived in 2026, ranking among the best years since 1985. Its peak size and overall severity fell in the lowest 10 percent of past years, while its duration was among the shortest 20 percent.",
+      "more": "Across parts of Maryland and Virginia, deep water with oxygen below 2 milligrams per liter is too low for fish and blue crabs. Stronger winds and a cold snap in late July and early August helped shrink it, and a late-September nor'easter ended it. A mild season kept low oxygen arriving late and peaking in July.",
       "keywords": [
-        "roman space telescope",
-        "milky way",
-        "nasa",
-        "exoplanets",
-        "rogue planets",
-        "black holes",
-        "astronomy"
+        "chesapeake bay",
+        "dead zone",
+        "low oxygen",
+        "hypoxia",
+        "maryland",
+        "virginia",
+        "blue crabs",
+        "water quality"
       ],
-      "stage": "milestone",
+      "stage": "happening-now",
       "keyNumber": {
-        "value": "300 million",
-        "label": "stars in a single image"
+        "value": "10%",
+        "label": "bottom group of past years for peak size and severity"
       },
+      "location": {
+        "label": "Chesapeake Bay, United States",
+        "countryCode": "US",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Popular Science",
+        "url": "https://www.popsci.com/environment/chesapeake-bay-dead-zone-report-2026/"
+      },
+      "publishedAt": "2026-12-19T15:35:00.000Z",
+      "image": {
+        "url": "https://www.popsci.com/wp-content/uploads/2026/12/chesapeake-bay-report-card.png?quality=85",
+        "kind": "publisher",
+        "credit": "Photo: Popular Science",
+        "creditUrl": "https://www.popsci.com/environment/chesapeake-bay-dead-zone-report-2026/",
+        "alt": "Photo from the Popular Science story",
+        "width": 2000,
+        "height": 1125
+      },
+      "score": 8
+    },
+    {
+      "id": "6b04603d89a9",
+      "slug": "us-regulators-clear-khondaya-a-new-treatment-for-severe-sjog",
+      "category": "health",
+      "headline": "US regulators clear Khondaya, a new treatment for severe Sjögren disease",
+      "summary": "US regulators have cleared Khondaya (ianalumab-bdux) for adults with severe Sjögren disease. A shot arrives every four weeks, and it lowers the number of B cells so the immune system stops attacking body tissue.",
+      "keywords": [
+        "khondaya",
+        "ianalumab",
+        "sjögren disease",
+        "b cells",
+        "immune system",
+        "fda approval"
+      ],
+      "stage": "approved",
+      "location": {
+        "label": "United States",
+        "countryCode": "US",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Medical Xpress",
+        "url": "https://medicalxpress.com/news/2026-12-fda-khondaya-severe-sjgren-disease.html"
+      },
+      "publishedAt": "2026-12-18T23:00:03.000Z",
+      "image": {
+        "url": "https://scx1.b-cdn.net/csz/news/800a/2026/rub-eyes.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Medical Xpress",
+        "creditUrl": "https://medicalxpress.com/news/2026-12-fda-khondaya-severe-sjgren-disease.html",
+        "alt": "Photo from the Medical Xpress story",
+        "width": 800,
+        "height": 530
+      },
+      "score": 6
+    },
+    {
+      "id": "1652e0902319",
+      "slug": "nasa-s-europa-clipper-shares-infrared-images-of-earth",
+      "category": "science",
+      "headline": "NASA's Europa Clipper shares infrared images of Earth",
+      "summary": "NASA has released infrared views of Earth captured by its Europa Clipper spacecraft during a close pass in early December. The spacecraft was about 2,000 miles away, and it used Earth's gravity to reshape its route toward Jupiter.",
+      "more": "In one picture, hotter ground glows pink and chilly zones turn dark blue. The flyby let the mission team check nine science tools before the craft arrives at Jupiter in April 2030. Its curving course, which leans on other planets' gravity, saves fuel compared with a direct line.",
+      "keywords": [
+        "europa clipper",
+        "nasa",
+        "infrared images",
+        "earth from space",
+        "jupiter mission",
+        "patagonia",
+        "spacecraft flyby",
+        "space",
+        "space and astronomy"
+      ],
+      "stage": "happening-now",
+      "keyNumber": {
+        "value": "2,000 miles",
+        "label": "away when the images were taken"
+      },
+      "location": {
+        "label": "Global",
+        "isGlobal": true
+      },
+      "source": {
+        "name": "Live Science",
+        "url": "https://www.livescience.com/space/nasas-europa-clipper-spacecraft-takes-a-stunning-snap-of-earth-on-its-way-to-jupiter-space-photo-of-the-week"
+      },
+      "publishedAt": "2026-12-20T11:00:00.000Z",
+      "image": {
+        "url": "https://cdn.mos.cms.futurecdn.net/HDBdyaBtMpjLwFFS8JKota-1920-80.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Live Science",
+        "creditUrl": "https://www.livescience.com/space/nasas-europa-clipper-spacecraft-takes-a-stunning-snap-of-earth-on-its-way-to-jupiter-space-photo-of-the-week",
+        "alt": "Photo from the Live Science story",
+        "width": 1600,
+        "height": 900
+      },
+      "score": 6
+    },
+    {
+      "id": "0ee800e2afae",
+      "slug": "redesigned-alzheimer-s-drug-brings-memory-back-to-healthy-le",
+      "category": "health",
+      "headline": "Redesigned Alzheimer's drug brings memory back to healthy levels in mice",
+      "summary": "In a mouse model of Alzheimer's, a newly designed drug raised learning and memory to healthy levels. The results were seen in mice, not in people yet.",
+      "keywords": [
+        "alzheimer's",
+        "alzheimer's drug",
+        "memory",
+        "learning",
+        "mouse model",
+        "brain health"
+      ],
+      "stage": "early-research",
       "location": {
         "label": null,
         "isGlobal": false
       },
       "source": {
-        "name": "ScienceDaily",
-        "url": "https://www.sciencedaily.com/releases/2026/12/261212012820.htm"
+        "name": "News-Medical",
+        "url": "https://www.news-medical.net/news/20261217/Newly-designed-Alzheimers-drug-restores-memory-and-learning-in-mice.aspx"
       },
-      "publishedAt": "2026-12-17T02:57:16.000Z",
+      "publishedAt": "2026-12-18T04:16:24.000Z",
       "image": {
-        "url": "https://www.sciencedaily.com/images/1920/roman-galactic-center.webp",
+        "url": "https://www.news-medical.net/image-handler/picture/2016/3/Artificially_Colored_MRI_Scan_Of_Human_Brain-Daisy_Daisy_a8c5d8bbbf824bc8932308e30187510f-620x480.jpg",
         "kind": "publisher",
-        "credit": "Photo: ScienceDaily",
-        "creditUrl": "https://www.sciencedaily.com/releases/2026/12/261212012820.htm",
-        "alt": "Photo from the ScienceDaily story",
-        "width": 1920,
-        "height": 1080
+        "credit": "Photo: News-Medical",
+        "creditUrl": "https://www.news-medical.net/news/20261217/Newly-designed-Alzheimers-drug-restores-memory-and-learning-in-mice.aspx",
+        "alt": "Photo from the News-Medical story",
+        "width": 620,
+        "height": 480
       },
-      "score": 8
+      "score": 6
     },
     {
-      "id": "529191d6122c",
-      "slug": "canada-lets-celiac-patients-claim-a-flat-sum-for-gluten-free",
-      "category": "health",
-      "headline": "Canada lets celiac patients claim a flat sum for gluten-free food",
-      "summary": "Canada's 2026 federal budget includes an optional flat $1,000 claim for extra gluten-free food costs faced by people with celiac disease. The change followed more than a decade of McMaster research and advocacy, carried out with Celiac Canada.",
-      "more": "Before this, people had to save every receipt, work out the extra costs by hand and file a detailed claim. Maria Ines Pinto-Sanchez, a McMaster associate professor, said the old process was burdensome and not always worth the effort. Celiac disease affects more than 1 per cent of Canadians, over 400,000 people, and many of them remain undiagnosed.",
-      "whyItMatters": "Gluten-free food is treatment here, and it typically costs more",
-      "keywords": [
-        "celiac disease",
-        "gluten-free diet",
-        "canada tax credit",
-        "mcmaster university",
-        "celiac canada",
-        "gluten-free food costs"
-      ],
-      "stage": "approved",
-      "keyNumber": {
-        "value": "$1,000",
-        "label": "optional flat claim for extra gluten-free food costs"
-      },
-      "location": {
-        "label": "Canada",
-        "countryCode": "CA",
-        "isGlobal": false
-      },
-      "source": {
-        "name": "McMaster University",
-        "url": "https://news.mcmaster.ca/mcmaster-celiac-research-helps-drive-major-policy-change/"
-      },
-      "publishedAt": "2026-12-18T18:26:47.000Z",
-      "image": {
-        "url": "https://news.mcmaster.ca/app/uploads/2026/12/MP-Sonia-Sidhu-Farncombe-institute.png",
-        "kind": "publisher",
-        "credit": "Photo: McMaster University",
-        "creditUrl": "https://news.mcmaster.ca/mcmaster-celiac-research-helps-drive-major-policy-change/",
-        "alt": "Photo from the McMaster University story",
-        "width": 1800,
-        "height": 1066
-      },
-      "score": 7
-    },
-    {
-      "id": "4380664b8bbf",
-      "slug": "china-launches-satellite-with-world-s-largest-umbrella-anten",
+      "id": "8e969c445cbb",
+      "slug": "chinese-robot-pollinates-gene-edited-tomato-flowers-in-10-se",
       "category": "science",
-      "headline": "China launches satellite with world's largest umbrella antenna",
-      "summary": "China has put the Taijing-6 radar satellite into orbit, carrying an umbrella-shaped antenna over 30 square meters when fully open. The developer, MicroNano Space, says the antenna has more than twice the area of comparable international products.",
-      "more": "The satellite is built to photograph the ground at any hour and in any weather, and to track faint shifts in the surface. Engineers used a multi-stage folding design that cuts the antenna's folded height by about 45% compared with standard designs. Once open, the antenna keeps its surface accurate to within 0.8 millimeters despite space's microgravity and temperature swings.",
-      "whyItMatters": "Its new folding design lets a big antenna fit inside small and medium rocket fairings.",
+      "headline": "Chinese robot pollinates gene-edited tomato flowers in 10 seconds",
+      "summary": "Chinese scientists built a robot that pollinates gene-edited tomato flowers, sparing growers the costly hand work. An upgraded version, according to a December 2026 CGTN report, transfers pollen in about 10 seconds with over 70% success.",
+      "more": "Editing genes such as GLO2 left plants unable to make working male parts, leaving longer stigmas for robots to reach. Hand pollination eats up over 25% of breeding costs for fresh-market tomatoes in China. Unlike workers, the robot runs day and night, every day of the week, and matches human efficiency.",
       "keywords": [
-        "china satellite",
-        "taijing-6",
-        "umbrella antenna",
-        "radar satellite",
-        "micronano space",
-        "earth observation",
-        "satellite antenna"
+        "tomato breeding",
+        "pollination robot",
+        "gene editing",
+        "crispr",
+        "china",
+        "hybrid crops",
+        "geair",
+        "farm robots"
       ],
-      "stage": "milestone",
+      "stage": "early-research",
       "keyNumber": {
-        "value": "30 sq meters",
-        "label": "antenna area when fully open, over twice rival designs"
+        "value": "Over 70%",
+        "label": "pollination success rate in a single pass"
       },
       "location": {
         "label": "China",
@@ -115,782 +188,243 @@
       },
       "source": {
         "name": "Interesting Engineering",
-        "url": "https://interestingengineering.com/space/china-taijing-6-satellite-30-sq-m-umbrella-radar-antenna"
+        "url": "https://interestingengineering.com/ai-robotics/geair-pollination-gene-edited-flowers"
       },
-      "publishedAt": "2026-12-19T02:31:56.000Z",
+      "publishedAt": "2026-12-18T20:28:04.000Z",
       "image": {
-        "url": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/Taijing-6-satellites-umbrella-antenna_025479.jpg",
+        "url": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/IE-ABxKK-42.jpg",
         "kind": "publisher",
         "credit": "Photo: Interesting Engineering",
-        "creditUrl": "https://interestingengineering.com/space/china-taijing-6-satellite-30-sq-m-umbrella-radar-antenna",
+        "creditUrl": "https://interestingengineering.com/ai-robotics/geair-pollination-gene-edited-flowers",
         "alt": "Photo from the Interesting Engineering story",
         "width": 1920,
         "height": 1080
       },
-      "score": 7
+      "score": 6
     },
     {
-      "id": "6e7c16aadb48",
-      "slug": "nickel-assisted-graphite-speeds-battery-charging-in-lab-test",
-      "category": "energy",
-      "headline": "Nickel-assisted graphite speeds battery charging in lab tests",
-      "summary": "Rice University researchers have developed a faster graphite process that they estimate cuts cost, energy use and emissions by roughly 80%. In lab tests, the graphite stayed useful at a rate theoretically enough to fully charge a battery in four minutes.",
-      "more": "The method takes 200 milliseconds, where conventional furnace heating can take several days or even weeks. Nickel widens the gaps between carbon layers by 1.5%, giving lithium ions more room to move during charging. In lab tests, the new graphite beat both commercial graphite and graphite made without nickel in battery tests.",
+      "id": "b6d9ed9251d3",
+      "slug": "lupus-drug-pairing-brings-severe-cases-under-control-sooner",
+      "category": "health",
+      "headline": "Lupus drug pairing brings severe cases under control sooner",
+      "summary": "Findings published in eClinicalMedicine offer strong real-world support for pairing rituximab with cyclophosphamide in severe lupus. Using the two together helps people reach control of the disease sooner while lowering their steroid exposure.",
       "keywords": [
-        "graphite",
-        "fast charging batteries",
-        "lithium-ion batteries",
-        "electric vehicles",
-        "rice university",
-        "synthetic graphite",
-        "nickel"
+        "lupus",
+        "rituximab",
+        "cyclophosphamide",
+        "steroids",
+        "autoimmune disease",
+        "real-world evidence",
+        "eclinicalmedicine"
       ],
-      "stage": "early-research",
-      "keyNumber": {
-        "value": "80%",
-        "label": "estimated cut in cost, energy and emissions"
-      },
+      "stage": "happening-now",
       "location": {
         "label": null,
         "isGlobal": false
       },
       "source": {
-        "name": "New Atlas",
-        "url": "https://newatlas.com/energy/tmf-graphite-production-process/"
+        "name": "News-Medical",
+        "url": "https://www.news-medical.net/news/20261217/Rituximab-cyclophosphamide-combination-speeds-disease-control-in-severe-lupus.aspx"
       },
-      "publishedAt": "2026-12-19T02:03:00.000Z",
+      "publishedAt": "2026-12-18T03:16:17.000Z",
       "image": {
-        "url": "https://assets.newatlas.com/dims4/default/359a809/2147483647/strip/true/crop/8000x5500+0+0/resize/1396x960!/format/webp/quality/85/?url=https%3A%2F%2Fnewatlas-brightspot.s3.ap-southeast-2.amazonaws.com%2Fa8%2F33%2F76b088554304a77519d2dd19290d%2Flithium-ion-batteries-form-battery-depositphotos-702393748-xl.jpg",
+        "url": "https://www.news-medical.net/image-handler/picture/2014/9/heart_disease_1_12c3ff20f43b43d898bf18f5689e0c7c-620x480.jpg",
         "kind": "publisher",
-        "credit": "Photo: New Atlas",
-        "creditUrl": "https://newatlas.com/energy/tmf-graphite-production-process/",
-        "alt": "Photo from the New Atlas story",
-        "width": 1396,
-        "height": 960
+        "credit": "Photo: News-Medical",
+        "creditUrl": "https://www.news-medical.net/news/20261217/Rituximab-cyclophosphamide-combination-speeds-disease-control-in-severe-lupus.aspx",
+        "alt": "Photo from the News-Medical story",
+        "width": 620,
+        "height": 480
       },
-      "score": 7
+      "score": 6
     },
     {
-      "id": "c0546144e875",
-      "slug": "overdose-deaths-among-us-teens-fall-sharply-after-2022-peak",
-      "category": "health",
-      "headline": "Overdose deaths among US teens fall sharply after 2022 peak",
-      "summary": "Deaths from overdose among US teenagers surged 176% after 2018, peaking at 721 in 2022. They have since fallen 38.8%, with the drop running from 2022 to 2024.",
-      "more": "Much of the surge came from fentanyl-linked deaths among young people. The findings appear in JAMA Pediatrics.",
-      "keywords": [
-        "teen overdose",
-        "fentanyl",
-        "united states",
-        "drug deaths",
-        "adolescents",
-        "jama pediatrics",
-        "overdose trends"
-      ],
-      "stage": "happening-now",
-      "keyNumber": {
-        "value": "38.8%",
-        "label": "drop in teen overdose deaths from 2022 to 2024"
-      },
-      "location": {
-        "label": "United States",
-        "countryCode": "US",
-        "isGlobal": false
-      },
-      "source": {
-        "name": "Medical Xpress",
-        "url": "https://medicalxpress.com/news/2026-12-years-teen-overdose-deaths-sharply.html"
-      },
-      "publishedAt": "2026-12-18T16:20:06.000Z",
-      "image": {
-        "url": "https://scx1.b-cdn.net/csz/news/800a/2026/after-years-of-rising.jpg",
-        "kind": "publisher",
-        "credit": "Photo: Medical Xpress",
-        "creditUrl": "https://medicalxpress.com/news/2026-12-years-teen-overdose-deaths-sharply.html",
-        "alt": "Photo from the Medical Xpress story",
-        "width": 800,
-        "height": 530
-      },
-      "score": 7
-    },
-    {
-      "id": "94a126447f6d",
-      "slug": "anthropic-s-ai-claude-proposes-solution-to-decades-old-math",
+      "id": "60acdd43aee3",
+      "slug": "most-small-near-earth-asteroids-spin-surprisingly-fast-study",
       "category": "science",
-      "headline": "Anthropic's AI Claude proposes solution to decades-old math problem",
-      "summary": "Claude, an AI model from Anthropic, generated a 70-page paper that offers a solution to a math problem nearly 50 years old. OpenAI followed hours later with results that were similar.",
+      "headline": "Most small near-Earth asteroids spin surprisingly fast, study finds",
+      "summary": "Astronomers using a new telescope in Spain found that most small asteroids passing near Earth spin at very high speeds. Of 161 asteroids timed, 156 spun faster than the 2.2-hour limit that would tear apart most larger rocks.",
+      "more": "One asteroid, named 2025 WR7, completes a full spin every 5.44 seconds. Smaller rocks are more often fast spinners, and 94-96% of those under 25 meters are. Knowing how fast a rock spins helps tell a solid chunk from a loose rubble pile, which matters for planetary defense.",
       "keywords": [
-        "ai model",
-        "anthropic",
-        "claude",
-        "openai",
-        "mathematics",
-        "math proof",
-        "large language model"
+        "asteroids",
+        "near-earth asteroids",
+        "asteroid spin",
+        "teide observatory",
+        "spain",
+        "planetary defense",
+        "space",
+        "telescope"
       ],
       "stage": "early-research",
-      "location": {
-        "label": null,
-        "isGlobal": false
-      },
-      "source": {
-        "name": "Phys.org",
-        "url": "https://phys.org/news/2026-12-ai-proof-valiant-year-conjecture.html"
-      },
-      "publishedAt": "2026-12-18T15:00:01.000Z",
-      "image": {
-        "url": "https://scx1.b-cdn.net/csz/news/800a/2026/math-problem-1.jpg",
-        "kind": "publisher",
-        "credit": "Photo: Phys.org",
-        "creditUrl": "https://phys.org/news/2026-12-ai-proof-valiant-year-conjecture.html",
-        "alt": "Photo from the Phys.org story",
-        "width": 800,
-        "height": 450
-      },
-      "score": 7
-    },
-    {
-      "id": "4282c0d36550",
-      "slug": "rsted-s-hornsea-3-starts-sending-power-to-uk-grid",
-      "category": "energy",
-      "headline": "Ørsted's Hornsea 3 starts sending power to UK grid",
-      "summary": "Ørsted's Hornsea 3 offshore wind farm has produced its first electricity and started feeding the UK national grid. Once complete, the site will hold 197 turbines and reach 2.9 gigawatts, enough for over 3.3 million UK homes.",
-      "more": "Hornsea 3 lies roughly 75 miles, or 120 kilometers, out from England's Norfolk shore. Every turbine has a 15 megawatt rating and stands on a steel foundation set into the seabed. Among the Hornsea sites, this one is the first to use HVDC transmission, which carries power over long routes.",
-      "whyItMatters": "Its capacity is about 2.2 times that of Ørsted's existing Hornsea 2 farm.",
-      "keywords": [
-        "offshore wind",
-        "hornsea 3",
-        "ørsted",
-        "norfolk coast",
-        "wind turbines",
-        "uk power grid",
-        "renewable energy"
-      ],
-      "stage": "happening-now",
       "keyNumber": {
-        "value": "3.3 million",
-        "label": "UK homes it will power when fully operational"
+        "value": "87",
+        "label": "of asteroids complete a full spin in under 10 minutes"
       },
       "location": {
-        "label": "Norfolk, England",
-        "countryCode": "GB",
+        "label": "Spain",
+        "countryCode": "ES",
         "isGlobal": false
       },
       "source": {
-        "name": "Interesting Engineering",
-        "url": "https://interestingengineering.com/energy/offshore-wind-farm-first-power-uk"
+        "name": "Universe Today",
+        "url": "https://www.universetoday.com/articles/most-small-near-earth-asteroids-are-spinning-wildly-fast"
       },
-      "publishedAt": "2026-12-18T11:25:55.000Z",
+      "publishedAt": "2026-12-17T20:39:47.000Z",
       "image": {
-        "url": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/Hornsea-3.jpg",
+        "url": "https://www.universetoday.com/article_images/PIA26587_20261217_203929.jpg",
         "kind": "publisher",
-        "credit": "Photo: Interesting Engineering",
-        "creditUrl": "https://interestingengineering.com/energy/offshore-wind-farm-first-power-uk",
-        "alt": "Photo from the Interesting Engineering story",
-        "width": 1920,
-        "height": 1080
+        "credit": "Photo: Universe Today",
+        "creditUrl": "https://www.universetoday.com/articles/most-small-near-earth-asteroids-are-spinning-wildly-fast",
+        "alt": "Photo from the Universe Today story",
+        "width": 1293,
+        "height": 1219
       },
-      "score": 7
+      "score": 6
     },
     {
-      "id": "84de4f39b5ed",
-      "slug": "new-breast-cancer-drug-beats-standard-hormone-therapy-in-lar",
+      "id": "2536e755feb6",
+      "slug": "targeted-pill-produces-responses-in-75-of-untreated-lung-can",
       "category": "health",
-      "headline": "New breast cancer drug beats standard hormone therapy in large trial",
-      "summary": "In a phase III trial, the oral drug giredestrant kept early-stage breast cancer from returning better than standard hormone therapy. Recurrence or death happened in 6.7% of patients on giredestrant compared with 9.4% on standard therapy.",
-      "more": "Patients at 622 sites in 54 countries took part, and most had already received chemotherapy. Slow heart rate was more common on giredestrant, at 11.3% versus 3.2%, though most cases were mild. Overall survival data are still immature, so longer follow-up is needed to show a lasting survival benefit.",
-      "whyItMatters": "Fewer patients quit treatment due to side effects, 5.3% versus 8.2%.",
+      "headline": "Targeted pill produces responses in 75% of untreated lung cancer patients",
+      "summary": "A trial of the oral drug sevabertinib saw tumors respond to treatment in 75% of previously untreated patients with advanced HER2-mutant lung cancer. The results, published in The New England Journal of Medicine, also showed effects against brain metastases.",
+      "more": "The drug is built to block the faulty HER2 signal while interfering less with normal EGFR signaling. Researchers also identified molecular changes linked to treatment resistance.",
+      "whyItMatters": "Only about 1 to 6% of lung cancer patients carry HER2 mutations.",
       "keywords": [
-        "breast cancer",
-        "giredestrant",
-        "hormone therapy",
-        "lidera trial",
-        "roche",
-        "early breast cancer",
-        "cancer drugs"
+        "lung cancer",
+        "her2 mutation",
+        "sevabertinib",
+        "targeted therapy",
+        "clinical trial",
+        "oral cancer drug",
+        "nsclc"
       ],
       "stage": "clinical-trial",
       "keyNumber": {
-        "value": "6.7%",
-        "label": "of patients on giredestrant had recurrence or death"
+        "value": "75%",
+        "label": "of previously untreated patients saw tumors respond"
       },
       "location": {
         "label": null,
         "isGlobal": false
       },
       "source": {
-        "name": "The ASCO Post",
-        "url": "https://ascopost.com/articles/2026/12-december/giredestrant-improves-invasive-disease-free-survival-in-early-breast-cancer/"
+        "name": "Inside Precision Medicine",
+        "url": "https://www.insideprecisionmedicine.com/topics/oncology/targeted-therapy-shows-durable-responses-in-her2-mutant-lung-cancer/"
       },
-      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "publishedAt": "2026-12-17T20:40:58.000Z",
       "image": {
-        "url": "https://res.cloudinary.com/broadcastmed/image/fetch/c_limit,w_1200,q_auto,f_auto/https://ascopost.com/media/rcpne4x4/breast-cancer.jpeg",
-        "kind": "publisher",
-        "credit": "Photo: The ASCO Post",
-        "creditUrl": "https://ascopost.com/articles/2026/12-december/giredestrant-improves-invasive-disease-free-survival-in-early-breast-cancer/",
-        "alt": "Photo from the The ASCO Post story",
-        "width": 1200,
-        "height": 670
-      },
-      "score": 7
-    },
-    {
-      "id": "50a90c2d0cd6",
-      "slug": "webb-telescope-finds-some-of-the-universe-s-first-stars",
-      "category": "science",
-      "headline": "Webb telescope finds some of the universe's first stars",
-      "summary": "NASA's James Webb Space Telescope has identified an object called Hebe that existed just 440 million years after the big bang. Researchers say it hosts some of the earliest stars that ever formed.",
-      "more": "Hebe lies within the halo surrounding the huge galaxy GN-z11. Such stars would be made of hydrogen and helium alone, with nothing heavier mixed in. Until now, knowledge of these oldest stars, called Population III, has relied on theory and computer models.",
-      "keywords": [
-        "james webb telescope",
-        "first stars",
-        "big bang",
-        "galaxy gn-z11",
-        "early universe",
-        "population iii stars",
-        "astronomy",
-        "nasa"
-      ],
-      "stage": "early-research",
-      "keyNumber": {
-        "value": "440 million",
-        "label": "years after the big bang"
-      },
-      "location": {
-        "label": null,
-        "isGlobal": false
-      },
-      "source": {
-        "name": "NASA",
-        "url": "https://science.nasa.gov/missions/webb/evidence-stacks-up-nasas-webb-details-some-of-first-stars-to-form/"
-      },
-      "publishedAt": "2026-12-18T13:00:00.000Z",
-      "image": {
-        "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/webb/science/2026/12/STScI-01M4RGRNK1RM91ZMJHWVPRT7C6.jpg?w=1280&h=620&fit=clip",
-        "kind": "publisher",
-        "credit": "Photo: NASA",
-        "creditUrl": "https://science.nasa.gov/missions/webb/evidence-stacks-up-nasas-webb-details-some-of-first-stars-to-form/",
-        "alt": "Photo from the NASA story",
-        "width": 1280,
-        "height": 620
-      },
-      "score": 7
-    },
-    {
-      "id": "ccb60c9808ec",
-      "slug": "indiana-plant-turns-ethanol-into-hydrogen-on-site",
-      "category": "energy",
-      "headline": "Indiana plant turns ethanol into hydrogen on site",
-      "summary": "The Stardust Plant in Cloverdale, Indiana, began operating on December 11 and converts ethanol directly into hydrogen. Its developer, PCC Hydrogen, claims industrial hydrogen costs can drop by more than 50 percent.",
-      "more": "Rather than shipping compressed hydrogen, the company moves ethanol through the existing fuel network and converts it locally. An advanced materials manufacturer already buys hydrogen from the plant after changing suppliers. The process produces no nitrogen oxide or particulate emissions, according to the company.",
-      "whyItMatters": "Hydrogen is made where it is used, avoiding long-distance shipping",
-      "keywords": [
-        "hydrogen",
-        "ethanol",
-        "indiana",
-        "pcc hydrogen",
-        "stardust plant",
-        "clean fuel",
-        "catalytic reforming"
-      ],
-      "stage": "milestone",
-      "keyNumber": {
-        "value": "50 percent",
-        "label": "claimed cut in industrial hydrogen costs"
-      },
-      "location": {
-        "label": "Cloverdale, Indiana",
-        "countryCode": "US",
-        "isGlobal": false
-      },
-      "source": {
-        "name": "Interesting Engineering",
-        "url": "https://interestingengineering.com/energy/first-commercial-ethanol-to-hydrogen-plant"
-      },
-      "publishedAt": "2026-12-18T19:12:56.000Z",
-      "image": {
-        "url": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/first-commercial-ethanol-to-hydrogen-plant-indiana.jpg",
-        "kind": "publisher",
-        "credit": "Photo: Interesting Engineering",
-        "creditUrl": "https://interestingengineering.com/energy/first-commercial-ethanol-to-hydrogen-plant",
-        "alt": "Photo from the Interesting Engineering story",
-        "width": 1920,
-        "height": 1080
+        "url": "https://images.unsplash.com/photo-1512069772995-ec65ed45afd6?ixid=M3wxMTYzMzIxfDB8MXxzZWFyY2h8MXx8b3JhbCUyMHBpbGxzJTIwbWVkaWNpbmUlMjBib3R0bGV8ZW58MXwxfHx8MTc5Nzc2NTIwMHww&ixlib=rb-4.1.0",
+        "kind": "unsplash",
+        "credit": "Photo by pina messina on Unsplash",
+        "creditUrl": "https://unsplash.com/photos/assorted-color-medication-pills-kfJkpeI6Lgc?utm_source=good_news_daily&utm_medium=referral",
+        "photographerUrl": "https://unsplash.com/@pinamessina?utm_source=good_news_daily&utm_medium=referral",
+        "alt": "assorted-color medication pills",
+        "width": 2596,
+        "height": 3448
       },
       "score": 6
     },
     {
-      "id": "8122341a9ad8",
-      "slug": "fda-authorizes-first-xylazine-detection-tests-for-people",
-      "category": "health",
-      "headline": "FDA authorizes first xylazine detection tests for people",
-      "summary": "The FDA has cleared two tests that give a preliminary read for xylazine, a veterinary sedative found in illicit drugs. One runs in labs, and the other is a urine strip giving results in five minutes.",
-      "more": "Naloxone, the opioid overdose drug, has no effect on xylazine, making those overdoses harder to treat. The rapid test needs no specialized equipment and can be used at the point of care or at home. Both tests give only a preliminary result, so a positive needs confirmation by a more specific chemical method.",
-      "whyItMatters": "Gives first responders and clinicians quicker readings during overdose cases.",
+      "id": "1b5de8cd1a20",
+      "slug": "israel-uses-wastewater-to-rebuild-bird-stopovers-on-red-sea",
+      "category": "planet",
+      "headline": "Israel uses wastewater to rebuild bird stopovers on Red Sea",
+      "summary": "Wastewater is being used to rebuild resting spots for birds on Israel's Red Sea coast. The site lies on a flyway that half a billion birds travel between Africa, Europe and Asia.",
       "keywords": [
-        "xylazine",
-        "drug overdose tests",
-        "fentanyl",
-        "naloxone",
-        "drug testing",
-        "fda authorization",
-        "urine test"
+        "wastewater",
+        "bird migration",
+        "israel",
+        "red sea coast",
+        "flyway",
+        "birds",
+        "bird habitat"
       ],
-      "stage": "approved",
+      "stage": "happening-now",
       "location": {
-        "label": "United States",
-        "countryCode": "US",
+        "label": "Red Sea coast, Israel",
+        "countryCode": "IL",
         "isGlobal": false
       },
       "source": {
-        "name": "FDA",
-        "url": "http://www.fda.gov/news-events/press-announcements/fda-grants-first-authorizations-xylazine-detection-tests-human-use"
+        "name": "The Christian Science Monitor",
+        "url": "https://www.csmonitor.com/World/Middle-East/2026/1218/israel-birds-migration-wastewater?icid=rss"
       },
-      "publishedAt": "2026-12-18T22:34:36.000Z",
+      "publishedAt": "2026-12-18T17:00:10.000Z",
       "image": {
-        "url": "https://www.fda.gov/themes/custom/preview/img/FDA-Social-Graphic.png",
+        "url": "https://images.csmonitor.com/csm/2026/12/OMARSHBIRDS_lede.jpg?alias=standard_900x600",
         "kind": "publisher",
-        "credit": "Photo: FDA",
-        "creditUrl": "http://www.fda.gov/news-events/press-announcements/fda-grants-first-authorizations-xylazine-detection-tests-human-use",
-        "alt": "Photo from the FDA story",
-        "width": 1200,
-        "height": 675
+        "credit": "Photo: The Christian Science Monitor",
+        "creditUrl": "https://www.csmonitor.com/World/Middle-East/2026/1218/israel-birds-migration-wastewater?icid=rss",
+        "alt": "Photo from the The Christian Science Monitor story",
+        "width": 900,
+        "height": 600
       },
       "score": 6
     },
     {
-      "id": "e5243a5be0de",
-      "slug": "mathematicians-confirm-ai-assisted-proof-of-riemann-hypothes",
+      "id": "ea13e7893c7b",
+      "slug": "claude-ai-suggests-tens-of-thousands-of-biology-leads-to-tes",
       "category": "science",
-      "headline": "Mathematicians confirm AI-assisted proof of Riemann hypothesis",
-      "summary": "A proof of the Riemann hypothesis, a puzzle unsolved for over a century, was posted by a mathematician who worked with Claude, an AI tool. Other mathematicians confirmed the proof works, though they do not yet fully understand all of it.",
-      "more": "Ken Ono of the University of Virginia says he cannot think of a more important proof in mathematics history. The hypothesis sets out how prime numbers, the whole numbers with no factors besides 1 and themselves, are spaced. Northwestern mathematician Bryna Kra stressed that the result did not come from AI alone.",
-      "whyItMatters": "Other results in math depend on the hypothesis, so the proof reaches far.",
+      "headline": "Claude AI suggests tens of thousands of biology leads to test",
+      "summary": "Anthropic says its Claude AI models have flagged tens of thousands of possible biology discoveries from public genetic data. A catalog called Claude Conjectures lists the findings, and grants of up to $100 million will fund scientists to test them.",
+      "more": "Most organisms read DNA in groups of three letters, but some candidates seem to read longer groups. The catalog proposes that human cells stitch some RNA fragments back together after antiviral enzymes cut them apart. A bacterium flagged by the catalog appears to rewrite parts of its genetic material using 137 stored DNA templates.",
       "keywords": [
-        "riemann hypothesis",
-        "prime numbers",
-        "ai proof",
         "claude",
         "anthropic",
-        "mathematics"
-      ],
-      "stage": "milestone",
-      "keyNumber": {
-        "value": "170 years",
-        "label": "before anyone proved Riemann's idea"
-      },
-      "location": {
-        "label": null,
-        "isGlobal": false
-      },
-      "source": {
-        "name": "Science News Explores",
-        "url": "https://www.snexplores.org/article/ai-solved-riemann-proof-math-mystery"
-      },
-      "publishedAt": "2026-12-18T11:30:00.000Z",
-      "image": {
-        "url": "https://www.snexplores.org/wp-content/uploads/sites/3/2026/12/1440_Reimann_proof_AI_feat.jpg?w=800",
-        "kind": "publisher",
-        "credit": "Photo: Science News Explores",
-        "creditUrl": "https://www.snexplores.org/article/ai-solved-riemann-proof-math-mystery",
-        "alt": "Photo from the Science News Explores story",
-        "width": 800,
-        "height": 450
-      },
-      "score": 7
-    },
-    {
-      "id": "d1931feff19d",
-      "slug": "trees-boost-photosynthesis-as-carbon-pollution-rises-study-f",
-      "category": "planet",
-      "headline": "Trees boost photosynthesis as carbon pollution rises, study finds",
-      "summary": "Trees have been photosynthesizing faster over the past century, tree ring records show. Tree rings from 144 species worldwide show a 25% gain in leaf photosynthesis from 1901 to 2014.",
-      "more": "That faster photosynthesis is also making trees more efficient with water. Researchers describe the finding as a hopeful sign for efforts to limit global heating.",
-      "keywords": [
-        "forests",
-        "tree rings",
-        "photosynthesis",
-        "global heating",
-        "carbon emissions",
-        "climate change",
-        "tree species"
+        "ai biology",
+        "genetic code",
+        "rna",
+        "viruses",
+        "bacteria",
+        "biology discoveries",
+        "artificial intelligence"
       ],
       "stage": "early-research",
       "keyNumber": {
-        "value": "25%",
-        "label": "rise in leaf photosynthesis from 1901 to 2014"
+        "value": "$100 million",
+        "label": "in grants to test the candidate discoveries"
       },
       "location": {
         "label": "Global",
         "isGlobal": true
       },
       "source": {
-        "name": "The Guardian",
-        "url": "https://www.theguardian.com/environment/2026/dec/18/tree-ring-data-study-forests-global-heating"
+        "name": "Interesting Engineering",
+        "url": "https://interestingengineering.com/ai-robotics/claude-conjectures-genome-search-biological-discoveries"
       },
-      "publishedAt": "2026-12-18T19:00:15.000Z",
+      "publishedAt": "2026-12-17T19:40:38.000Z",
       "image": {
-        "url": "https://i.guim.co.uk/img/media/2c47ae950b4e27a9f7e6d8f118e09cbe12c1fe9b/79_0_1120_896/master/1120.jpg?width=700&quality=85&auto=format&fit=max&s=078923a62d802ee9068ff11a1fad2820",
+        "url": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/Anthropic-claude-conjectures-biological-discoveries-genomic-research.jpg",
         "kind": "publisher",
-        "credit": "Photo: The Guardian",
-        "creditUrl": "https://www.theguardian.com/environment/2026/dec/18/tree-ring-data-study-forests-global-heating",
-        "alt": "Photo from the The Guardian story",
-        "width": 700,
-        "height": 560
-      },
-      "score": 7
-    },
-    {
-      "id": "9e9ebdc983a9",
-      "slug": "colombia-releases-19-critically-endangered-orinoco-crocodile",
-      "category": "animals",
-      "headline": "Colombia releases 19 critically endangered Orinoco crocodiles into the wild",
-      "summary": "Colombia has put 19 adult Orinoco crocodiles back into the river, a first for animals this large and mature. Officials call it the Miracle on the Orinoco, and the reptiles were freed in El Tuparro National Natural Park.",
-      "more": "Beyond keeping fish numbers in check, the crocodile clears carrion and sick animals and digs burrows that help wetlands stay healthy. A Hercules C-130 from the Colombian Air Force flew the animals, which weigh more than 550 pounds each. Further releases are planned in the River Tomo and the Maturin Nature Reserve, 15 years after the species became a conservation priority.",
-      "whyItMatters": "Stable crocodile numbers signal that the river ecosystem's water, plants and wildlife are healthy.",
-      "keywords": [
-        "orinoco crocodile",
-        "crocodile reintroduction",
-        "colombia",
-        "endangered reptiles",
-        "wildlife conservation",
-        "el tuparro",
-        "wetlands"
-      ],
-      "stage": "milestone",
-      "keyNumber": {
-        "value": "19",
-        "label": "adult Orinoco crocodiles returned to the river"
-      },
-      "location": {
-        "label": "El Tuparro National Natural Park, Colombia",
-        "countryCode": "CO",
-        "isGlobal": false
-      },
-      "source": {
-        "name": "Good News Network",
-        "url": "https://www.goodnewsnetwork.org/critically-endangered-crocodile-reintroduction-celebrated-as-miracle-on-the-orinoco/"
-      },
-      "publishedAt": "2026-12-18T14:00:32.000Z",
-      "image": {
-        "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Cocodrilo-74-scaled-1.jpg",
-        "kind": "publisher",
-        "credit": "Photo: Good News Network",
-        "creditUrl": "https://www.goodnewsnetwork.org/critically-endangered-crocodile-reintroduction-celebrated-as-miracle-on-the-orinoco/",
-        "alt": "Photo from the Good News Network story",
-        "width": 1368,
-        "height": 750
-      },
-      "score": 7
-    },
-    {
-      "id": "2fc5ea58d683",
-      "slug": "germany-clears-new-renewable-power-law-and-grid-rules",
-      "category": "energy",
-      "headline": "Germany clears new renewable power law and grid rules",
-      "summary": "Germany's upper house has cleared a 2027 renewable energy law and a grid connection package, so both can now take effect. Key parts of the renewables law still need European Commission approval on state aid, and no deadline has been set.",
-      "more": "Lawmakers in the governing coalition won changes to the original draft during Bundestag negotiations. Christian Meyer, Lower Saxony's energy minister, praised the revisions, while Daniel Günther of Schleswig-Holstein asked for further improvements. Thuringia's energy minister, Tilo Kummer, said that avoiding a gap in support was the state's top priority.",
-      "keywords": [
-        "renewable energy law",
-        "grid connection",
-        "germany",
-        "bundesrat",
-        "state aid",
-        "energy policy"
-      ],
-      "stage": "approved",
-      "location": {
-        "label": "Germany",
-        "countryCode": "DE",
-        "isGlobal": false
-      },
-      "source": {
-        "name": "pv magazine",
-        "url": "https://www.pv-magazine.com/2026/12/18/german-bundesrat-approves-2027-renewables-law-and-grid-package/"
-      },
-      "publishedAt": "2026-12-18T15:27:16.000Z",
-      "image": {
-        "url": "https://www.pv-magazine.com/wp-content/uploads/2026/12/Bundesrat_Sitzung_Berlin_2022-scaled-e1665139747376.jpg",
-        "kind": "publisher",
-        "credit": "Photo: pv magazine",
-        "creditUrl": "https://www.pv-magazine.com/2026/12/18/german-bundesrat-approves-2027-renewables-law-and-grid-package/",
-        "alt": "Photo from the pv magazine story",
-        "width": 1200,
-        "height": 600
+        "credit": "Photo: Interesting Engineering",
+        "creditUrl": "https://interestingengineering.com/ai-robotics/claude-conjectures-genome-search-biological-discoveries",
+        "alt": "Photo from the Interesting Engineering story",
+        "width": 1920,
+        "height": 1080
       },
       "score": 6
     },
     {
-      "id": "b1081545d818",
-      "slug": "new-soil-found-antibiotic-targets-tuberculosis-bacteria-in-l",
+      "id": "160eae465668",
+      "slug": "study-compares-weight-loss-surgery-with-glp-1-drugs-in-2-3-m",
       "category": "health",
-      "headline": "New soil-found antibiotic targets tuberculosis bacteria in lab tests",
-      "summary": "Researchers isolated a compound named saskemycin from a soil bacterium collected from a Saskatchewan farm field over 20 years ago. Unlike antibiotics in clinical use, it hits tuberculosis bacteria by a different route and seems to spare most other bacteria.",
-      "more": "Out of roughly 4,000 microbial extracts screened, one stood out as over 1,000 times stronger than its closest rivals. It works on ribosomes, the cell machines that build proteins, by binding a site that no current antibiotic targets. Its safety in people is still unproven, and the team is first refining the molecule before preclinical work.",
-      "whyItMatters": "Tuberculosis killed 1.13 million people in 2025, per WHO estimates",
+      "headline": "Study compares weight loss surgery with GLP-1 drugs in 2.3 million adults",
+      "summary": "University of California San Diego researchers compared weight loss surgery with GLP-1 medicines in a two-year study published in JAMA Surgery. It drew on electronic health records from over 2.3 million adults with severe obesity across the United States.",
+      "more": "Among GLP-1 users, semaglutide was prescribed most often, to 61.6% of them. Of the 2,350,768 patients, 230,467 had metabolic and bariatric surgery and 2,120,301 started GLP-1 medicines. Patients with diabetes or earlier bariatric surgery were excluded from the analysis.",
       "keywords": [
-        "antibiotic",
-        "tuberculosis",
-        "saskemycin",
-        "soil bacteria",
-        "saskatchewan",
-        "mcmaster university",
-        "drug-resistant infections"
-      ],
-      "stage": "early-research",
-      "keyNumber": {
-        "value": "1,000 times",
-        "label": "more potent than other promising candidates"
-      },
-      "location": {
-        "label": "Saskatchewan, Canada",
-        "countryCode": "CA",
-        "isGlobal": false
-      },
-      "source": {
-        "name": "ZME Science",
-        "url": "https://www.zmescience.com/medicine/scientists-found-a-powerful-new-antibiotic-in-a-canadian-farmers-field/"
-      },
-      "publishedAt": "2026-12-18T18:18:04.000Z",
-      "image": {
-        "url": "https://cdn.zmescience.com/wp-content/uploads/2026/12/elly-m-y7mLAsTztQs-unsplash.jpg",
-        "kind": "publisher",
-        "credit": "Photo: ZME Science",
-        "creditUrl": "https://www.zmescience.com/medicine/scientists-found-a-powerful-new-antibiotic-in-a-canadian-farmers-field/",
-        "alt": "Photo from the ZME Science story",
-        "width": 5568,
-        "height": 3712
-      },
-      "score": 6
-    },
-    {
-      "id": "8571dee4e7cf",
-      "slug": "namo-bharat-passes-50-million-passenger-journeys-as-ridershi",
-      "category": "community",
-      "headline": "Namo Bharat passes 50 million passenger journeys as ridership grows",
-      "summary": "Namo Bharat, the regional rapid transit system serving Delhi, Ghaziabad and Meerut, has passed 50 million passenger journeys since its phased launch. Average daily ridership more than doubled over the past year after the full Delhi-Meerut corridor opened.",
-      "more": "The latest 10 million journeys took only 93 days to complete.",
-      "keywords": [
-        "namo bharat",
-        "delhi-meerut corridor",
-        "regional rapid transit",
-        "ncrtc",
-        "delhi metro",
-        "meerut",
-        "passenger ridership"
-      ],
-      "stage": "milestone",
-      "keyNumber": {
-        "value": "50 million",
-        "label": "passenger journeys since phased operations began"
-      },
-      "location": {
-        "label": "Delhi-Meerut, India",
-        "countryCode": "IN",
-        "isGlobal": false
-      },
-      "source": {
-        "name": "Metro Rail News",
-        "url": "https://metrorailnews.in/namo-bharat-delhi-meerut-corridor-ridership/"
-      },
-      "publishedAt": "2026-12-19T07:36:49.000Z",
-      "image": {
-        "url": "https://metrorailnews.in/wp-content/uploads/2026/12/HTYSfNNbsAAmRr8.jpg",
-        "kind": "publisher",
-        "credit": "Photo: Metro Rail News",
-        "creditUrl": "https://metrorailnews.in/namo-bharat-delhi-meerut-corridor-ridership/",
-        "alt": "Photo from the Metro Rail News story",
-        "width": 1600,
-        "height": 1067
-      },
-      "score": 6
-    },
-    {
-      "id": "843e308ed00d",
-      "slug": "san-francisco-adds-three-new-renter-protections-against-evic",
-      "category": "progress",
-      "headline": "San Francisco adds three new renter protections against evictions",
-      "summary": "San Francisco has signed three new laws that limit when landlords can evict tenants, after the mayor declared a rent emergency. The laws change how much unpaid rent triggers an eviction, require full prices in listings, and narrow what counts as a nuisance eviction.",
-      "more": "Two of the three laws, from Supervisors Jackie Fielder and Bilal Mahmood, are already in effect. The third, from Supervisor Myrna Melgar, takes effect on January 17. Eviction filings are now at their highest point since before the pandemic.",
-      "keywords": [
-        "san francisco",
-        "tenant protections",
-        "evictions",
-        "rent emergency",
-        "renters",
-        "landlords",
-        "california housing"
-      ],
-      "stage": "approved",
-      "keyNumber": {
-        "value": "1,488",
-        "label": "eviction notices filed in the previous 12 months"
-      },
-      "location": {
-        "label": "San Francisco, California",
-        "countryCode": "US",
-        "isGlobal": false
-      },
-      "source": {
-        "name": "KQED",
-        "url": "https://ww2.kqed.org/news/2026/12/18/san-francisco-rent-new-laws-renters-landlords-2026-2027/"
-      },
-      "publishedAt": "2026-12-18T23:32:37.000Z",
-      "image": {
-        "url": "https://cdn.kqed.org/wp-content/uploads/sites/10/2025/05/031_KQED_SanFrancisco_COVIDShutdown_12062020_qed.jpg",
-        "kind": "publisher",
-        "credit": "Photo: KQED",
-        "creditUrl": "https://ww2.kqed.org/news/2026/12/18/san-francisco-rent-new-laws-renters-landlords-2026-2027/",
-        "alt": "Photo from the KQED story",
-        "width": 1999,
-        "height": 1333
-      },
-      "score": 6
-    },
-    {
-      "id": "8575762f2776",
-      "slug": "solar-plant-survey-in-spain-uncovers-5-000-year-old-fortifie",
-      "category": "learning",
-      "headline": "Solar plant survey in Spain uncovers 5,000-year-old fortified settlement",
-      "summary": "Archaeologists checking land before solar panels were built near Almendralejo, Spain, found a fortified Copper Age settlement now called Cortijo Lobato. Later, a Roman-era man was buried at the site with a military dagger, and nobody knows who he was.",
-      "more": "The land was set aside for three solar complexes, Extremadura I, II and III, built by Acciona Energía and supplying 125 megawatts. A preliminary report says the enclosure, about 3.2 acres, was defended by three walls and four ditches cut into bedrock. The company rearranged the panel layout to fit around the finds, and the protected zone later grew to about 86 acres (35 hectares).",
-      "whyItMatters": "Eleven archaeological sites turned up across the complex, six of them from the Copper Age.",
-      "keywords": [
-        "archaeology",
-        "spain",
-        "copper age",
-        "roman era",
-        "solar plant",
-        "almendralejo",
-        "cortijo lobato",
-        "acciona energía"
-      ],
-      "stage": "milestone",
-      "keyNumber": {
-        "value": "5,000 years",
-        "label": "ago when the Copper Age settlement was occupied"
-      },
-      "location": {
-        "label": "Almendralejo, Spain",
-        "countryCode": "ES",
-        "isGlobal": false
-      },
-      "source": {
-        "name": "Earth.com",
-        "url": "https://www.earth.com/science/surveyors-at-a-solar-plant-site-in-spain-found-a-5000-year-old-fortress-and-a-roman-era-man-buried-by-its-wall/"
-      },
-      "publishedAt": "2026-12-18T13:00:00.000Z",
-      "image": {
-        "url": "https://cff2.earth.com/media-2026/2026/12/15074712/Ancient-fortress-found-in-Spain-%C2%A9-Acciona-Tera.jpg",
-        "kind": "publisher",
-        "credit": "Photo: Earth.com",
-        "creditUrl": "https://www.earth.com/science/surveyors-at-a-solar-plant-site-in-spain-found-a-5000-year-old-fortress-and-a-roman-era-man-buried-by-its-wall/",
-        "alt": "Photo from the Earth.com story",
-        "width": 2000,
-        "height": 1200
-      },
-      "score": 6
-    },
-    {
-      "id": "6968d3201c92",
-      "slug": "small-sensor-patch-spots-spoiled-food-on-contact",
-      "category": "science",
-      "headline": "Small sensor patch spots spoiled food on contact",
-      "summary": "Researchers at the California Institute of Technology and Sungkyunkwan University in South Korea built FOOD, a patch that checks food safety by touch. It uses machine learning on tiny liquid samples from a food's surface to detect spoilage.",
-      "more": "The patch collects small liquid samples and renews them through micropillars, so it can be reused without a powered pump. It pairs chemical sensors for taste and spoilage compounds with a mechanical sensor that measures texture. The device can tell apart look-alike drinks or fish species, and spot spoilage that an inspector using only eyes might miss.",
-      "keywords": [
-        "food safety",
-        "food spoilage",
-        "food sensor",
-        "machine learning",
-        "food waste",
-        "sungkyunkwan university"
-      ],
-      "stage": "early-research",
-      "keyNumber": {
-        "value": "866 million",
-        "label": "people sickened by contaminated food each year"
-      },
-      "location": {
-        "label": null,
-        "isGlobal": false
-      },
-      "source": {
-        "name": "New Atlas",
-        "url": "https://newatlas.com/good-thinking/tiny-sensor-detects-spoiled-food-on-the-spot/"
-      },
-      "publishedAt": "2026-12-19T08:03:00.000Z",
-      "image": {
-        "url": "https://assets.newatlas.com/dims4/default/8332284/2147483647/strip/true/crop/1244x830+0+0/resize/1244x830!/format/webp/quality/85/?url=https%3A%2F%2Fnewatlas-brightspot.s3.ap-southeast-2.amazonaws.com%2F81%2F91%2Fd8e41ccc48a3b64af9e39a54bb5f%2F%25EC%2597%25B0%25EA%25B5%25AC%25EA%25B7%25B8%25EB%25A6%25BC-1-700.jpeg",
-        "kind": "publisher",
-        "credit": "Photo: New Atlas",
-        "creditUrl": "https://newatlas.com/good-thinking/tiny-sensor-detects-spoiled-food-on-the-spot/",
-        "alt": "Photo from the New Atlas story",
-        "width": 1244,
-        "height": 830
-      },
-      "score": 6
-    },
-    {
-      "id": "3abc3794f482",
-      "slug": "over-300-homes-in-dhamner-village-adopt-rooftop-solar",
-      "category": "energy",
-      "headline": "Over 300 homes in Dhamner village adopt rooftop solar",
-      "summary": "More than 300 homes in Dhamner, Satara, now have rooftop solar under the 'Mera Gaon Mera Solar' drive. The effort spans over 100 villages in India, and Dhamner's adoption is set to double soon.",
-      "more": "Three Satara villages are set to reach 50 or 100 installs each by next month. Tie-ups with major banks, government subsidies and over 700 channel partners are meant to bring panels within reach of village families. Dhamner is also getting two digital learning labs and an e-rickshaw, linking solar with digital skills.",
-      "whyItMatters": "Moves rooftop solar from single homes to whole village communities.",
-      "keywords": [
-        "rooftop solar",
-        "rural india",
-        "maharashtra",
-        "tata power",
-        "village solar",
-        "energy self-reliance"
+        "obesity",
+        "weight loss surgery",
+        "glp-1 drugs",
+        "semaglutide",
+        "electronic health records",
+        "uc san diego",
+        "united states",
+        "weight loss"
       ],
       "stage": "happening-now",
       "keyNumber": {
-        "value": "300 households",
-        "label": "in Dhamner village adopting rooftop solar"
-      },
-      "location": {
-        "label": "Maharashtra, India",
-        "countryCode": "IN",
-        "isGlobal": false
-      },
-      "source": {
-        "name": "Renewable Watch",
-        "url": "https://renewablewatch.in/company-release/tprel-drives-village-level-solarisation-across-100-villages-through-mera-gaon-mera-solar-initiative-boosting-energy-self-reliance-12921958"
-      },
-      "publishedAt": "2026-12-18T11:17:05.000Z",
-      "image": {
-        "url": "https://img-cdn.publive.online/fit-in/1280x960/renewable-watch/media/media_files/2026/12/18/cr_rw-tprel-2026-12-18-16-38-59.png",
-        "kind": "publisher",
-        "credit": "Photo: Renewable Watch",
-        "creditUrl": "https://renewablewatch.in/company-release/tprel-drives-village-level-solarisation-across-100-villages-through-mera-gaon-mera-solar-initiative-boosting-energy-self-reliance-12921958",
-        "alt": "Photo from the Renewable Watch story"
-      },
-      "score": 6
-    },
-    {
-      "id": "cfbccc674cc9",
-      "slug": "congress-passes-farm-bill-with-new-protections-for-bird-habi",
-      "category": "planet",
-      "headline": "Congress passes Farm Bill with new protections for bird habitat",
-      "summary": "Congress has passed the Farm, Food, and National Security Act of 2026, which now goes to the president for signature. It includes conservation measures backed by Audubon to restore wildlife habitat on working lands.",
-      "more": "Grassland birds have declined 43% since 1970, and the bill's changes to the Conservation Reserve Program aim to reverse that. Seasonal flooding of rice fields and other cropland will offer resting and feeding spots to migrating Long-billed Dowitchers. A new voluntary easement scheme will protect private woodland while owners keep managing it, a step that matters for forest birds like the Wood Thrush.",
-      "whyItMatters": "Audubon's ranch program already covers 170 ranches and 4.7 million acres.",
-      "keywords": [
-        "farm bill",
-        "conservation reserve",
-        "bird habitat",
-        "grassland birds",
-        "audubon",
-        "farmland conservation",
-        "forest birds"
-      ],
-      "stage": "approved",
-      "keyNumber": {
-        "value": "43%",
-        "label": "drop in grassland bird numbers since 1970"
+        "value": "2.3 million",
+        "label": "adults with severe obesity in the study"
       },
       "location": {
         "label": "United States",
@@ -898,15 +432,219 @@
         "isGlobal": false
       },
       "source": {
-        "name": "Audubon",
-        "url": "https://www.audubon.org/news/new-farm-bill-win-birds-and-working-lands"
+        "name": "Inside Precision Medicine",
+        "url": "https://www.insideprecisionmedicine.com/topics/precision-medicine/greater-weight-loss-with-surgery-over-glp-1-medication/"
       },
-      "publishedAt": "2026-12-18T21:54:11.000Z",
+      "publishedAt": "2026-12-17T19:41:55.000Z",
       "image": {
-        "url": "https://media.audubon.org/2026-12/Aud_Bobolink_240501-33_Photo-Brady-Karg.jpg?width=1200&height=630&auto=webp&quality=90&fit=crop&enable=upscale",
+        "url": "https://www.insideprecisionmedicine.com/wp-content/uploads/2025/12/IPM_Dec2025_GettyImages_1611218697_WeightLoss-e1765298137405.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Inside Precision Medicine",
+        "creditUrl": "https://www.insideprecisionmedicine.com/topics/precision-medicine/greater-weight-loss-with-surgery-over-glp-1-medication/",
+        "alt": "Photo from the Inside Precision Medicine story",
+        "width": 1258,
+        "height": 896
+      },
+      "score": 6
+    },
+    {
+      "id": "8c14cf57ba61",
+      "slug": "wales-starts-banning-plastic-wet-wipes-first-in-uk",
+      "category": "planet",
+      "headline": "Wales starts banning plastic wet wipes, first in UK",
+      "summary": "Wales has started the first ban on plastic wet wipes in the UK. Ministers there say policing of the rule will be restricted until other parts of the UK add their own bans in 2027.",
+      "keywords": [
+        "plastic wet wipes",
+        "wales",
+        "plastic ban",
+        "single-use plastics",
+        "uk ban",
+        "wet wipes",
+        "plastic"
+      ],
+      "stage": "happening-now",
+      "location": {
+        "label": "Wales, United Kingdom",
+        "countryCode": "GB",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "BBC News",
+        "url": "https://www.bbc.co.uk/news/articles/cw1mddpmd47po"
+      },
+      "publishedAt": "2026-12-18T06:03:26.000Z",
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/6c31/live/f8b12a10-fab9-11f1-b462-6bbda1ac84cb.jpg",
+        "kind": "publisher",
+        "credit": "Photo: BBC News",
+        "creditUrl": "https://www.bbc.co.uk/news/articles/cw1mddpmd47po",
+        "alt": "Photo from the BBC News story",
+        "width": 1200,
+        "height": 675
+      },
+      "score": 6
+    },
+    {
+      "id": "3dc2fedc0250",
+      "slug": "physicists-beam-light-from-a-flying-plane-to-a-single-atom",
+      "category": "science",
+      "headline": "Physicists beam light from a flying plane to a single atom",
+      "summary": "A research aircraft flying three kilometers above Erlangen, Germany, sent light down to one trapped atom in a lab. The atom changed its energy state despite vibrations, turbulence and clouds, a step toward a quantum internet.",
+      "more": "The ion lit up more often when the aircraft sent light, confirming the interaction worked. Clouds sometimes cut the link entirely, and about three of every million photons made it through. A lithium niobate crystal just 1.5 millimeters across tuned the light to the wavelength the atom absorbs.",
+      "whyItMatters": "Researchers still need to show quantum information itself survives such a trip.",
+      "keywords": [
+        "quantum internet",
+        "quantum physics",
+        "single atom",
+        "aircraft light",
+        "photons",
+        "erlangen",
+        "germany",
+        "quantum networks"
+      ],
+      "stage": "milestone",
+      "keyNumber": {
+        "value": "1.2 million",
+        "label": "measurements per six-minute pass"
+      },
+      "location": {
+        "label": "Erlangen, Germany",
+        "countryCode": "DE",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "ZME Science",
+        "url": "https://www.zmescience.com/science/physics/light-flying-plane-single-atom/"
+      },
+      "publishedAt": "2026-12-17T19:08:39.000Z",
+      "image": {
+        "url": "https://cdn.zmescience.com/wp-content/uploads/2026/12/ross-parmly-rf6ywHVkrlY-unsplash.jpg",
+        "kind": "publisher",
+        "credit": "Photo: ZME Science",
+        "creditUrl": "https://www.zmescience.com/science/physics/light-flying-plane-single-atom/",
+        "alt": "Photo from the ZME Science story",
+        "width": 1920,
+        "height": 1275
+      },
+      "score": 6
+    },
+    {
+      "id": "5ea7396d2d38",
+      "slug": "texas-bone-find-uncovers-nation-s-only-recorded-mammoth-nurs",
+      "category": "learning",
+      "headline": "Texas bone find uncovers nation's only recorded mammoth nursery herd",
+      "summary": "Two men hunting for arrowheads near Waco, Texas, found a large bone in 1978 that led to an excavation. The site is the only recorded nursery herd of Pleistocene mammoths in the nation.",
+      "more": "Museum staff identified it as a femur from a Columbian mammoth, which lived from southern Canada down to Costa Rica. Digging by hand recovered 16 of them, mostly females and young that seem to have died together in one event. These mammoths could reach over 14 feet at the shoulder and weigh up to 10 tons.",
+      "keywords": [
+        "mammoth fossils",
+        "columbian mammoth",
+        "waco texas",
+        "ice age",
+        "nursery herd",
+        "mayborn museum",
+        "pleistocene",
+        "fossil discovery",
+        "fossils"
+      ],
+      "stage": "milestone",
+      "keyNumber": {
+        "value": "24 mammoths",
+        "label": "found at one Texas site, a nursery herd"
+      },
+      "location": {
+        "label": "Waco, Texas",
+        "countryCode": "US",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Earth.com",
+        "url": "https://www.earth.com/earth-science/waco-mammoth-arrowheads-1978-nursery-herd/"
+      },
+      "publishedAt": "2026-12-19T16:24:27.000Z",
+      "image": {
+        "url": "https://cff2.earth.com/media-2026/2026/12/12115039/waco-mammoth-volunteer-ralph-vinson-fossils.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Earth.com",
+        "creditUrl": "https://www.earth.com/earth-science/waco-mammoth-arrowheads-1978-nursery-herd/",
+        "alt": "Photo from the Earth.com story",
+        "width": 1800,
+        "height": 1013
+      },
+      "score": 6
+    },
+    {
+      "id": "93c9ffed0af0",
+      "slug": "early-trial-hints-mrna-vaccine-delays-bladder-cancer-s-retur",
+      "category": "health",
+      "headline": "Early trial hints mRNA vaccine delays bladder cancer's return",
+      "summary": "Merck and Moderna shared interim results from a midstage trial of an experimental mRNA vaccine for bladder cancer. The early data suggest the vaccine appeared to hold back the cancer's return, though this is not yet proof.",
+      "more": "The trial was not designed to show conclusively whether the therapy works. The companies gave no figures on how much patients appear to have benefited, sharing the results in a news release. Neither statistical analysis nor peer review of these findings has been completed yet.",
+      "keywords": [
+        "mrna vaccine",
+        "bladder cancer",
+        "merck",
+        "moderna",
+        "cancer vaccine",
+        "clinical trial",
+        "cancer"
+      ],
+      "stage": "clinical-trial",
+      "location": {
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Human Progress",
+        "url": "https://humanprogress.org/mrna-vaccine-may-delay-bladder-cancers-return/"
+      },
+      "publishedAt": "2026-12-17T18:45:16.000Z",
+      "image": {
+        "url": "https://humanprogress.org/wp-content/uploads/2026/12/image-89.png",
+        "kind": "publisher",
+        "credit": "Photo: Human Progress",
+        "creditUrl": "https://humanprogress.org/mrna-vaccine-may-delay-bladder-cancers-return/",
+        "alt": "Photo from the Human Progress story",
+        "width": 1024,
+        "height": 1024
+      },
+      "score": 6
+    },
+    {
+      "id": "a75326d664a3",
+      "slug": "moose-cree-first-nation-protects-ontario-watershed-from-indu",
+      "category": "planet",
+      "headline": "Moose Cree First Nation protects Ontario watershed from industrial development",
+      "summary": "The Moose Cree First Nation has declared that the 1.8-million-acre North French River Watershed in Ontario stays free of industrial development. Home to hundreds of bird species, the land near James Bay also shelters woodland caribou, black bear and lake sturgeon.",
+      "more": "Audubon's Canada program applauded the move, saying the river is among the continent's few that remain undammed. Some migrating birds, including Yellow-rumped Warblers, fly in each year from as far as Panama or Mexico to breed. The Moose Cree people have looked after this land for millennia.",
+      "keywords": [
+        "ontario",
+        "north french river",
+        "james bay",
+        "indigenous conservation",
+        "watershed protection",
+        "migratory birds",
+        "land conservation"
+      ],
+      "stage": "happening-now",
+      "keyNumber": {
+        "value": "1.8 million",
+        "label": "acres of watershed kept free of industrial development"
+      },
+      "location": {
+        "label": "Ontario, Canada",
+        "countryCode": "CA",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Audubon",
+        "url": "https://www.audubon.org/canada/news/audubon-celebrates-protection-of-kapanyaw-sipiy-under-moose-cree-law"
+      },
+      "publishedAt": "2026-12-17T22:51:37.000Z",
+      "image": {
+        "url": "https://media.audubon.org/2026-12/Aud_APA-2015_Yellow-rumped-Warbler_276752_Photo-Megumi-Williamson-Web%20size.jpg?width=1200&height=630&auto=webp&quality=90&fit=crop&enable=upscale",
         "kind": "publisher",
         "credit": "Photo: Audubon",
-        "creditUrl": "https://www.audubon.org/news/new-farm-bill-win-birds-and-working-lands",
+        "creditUrl": "https://www.audubon.org/canada/news/audubon-celebrates-protection-of-kapanyaw-sipiy-under-moose-cree-law",
         "alt": "Photo from the Audubon story",
         "width": 1200,
         "height": 630
@@ -914,340 +652,596 @@
       "score": 6
     },
     {
-      "id": "5d58e47b6960",
-      "slug": "leukemia-drug-beats-standard-option-at-holding-back-relapse",
-      "category": "health",
-      "headline": "Leukemia drug beats standard option at holding back relapse",
-      "summary": "A trial of 180 adults with newly diagnosed FLT3-mutated leukemia found that gilteritinib with chemotherapy kept patients free of relapse or death longer than midostaurin. At the four-year mark, an estimated 54.4% of gilteritinib patients were event-free, versus 37.9% on midostaurin.",
-      "more": "The oral drug works by blocking FLT3, a protein that helps leukemia cells grow. Overall survival at four years was 66.2% with gilteritinib and 55% with midostaurin, though the study was not designed to test that endpoint. Among patients who reached remission, relapse occurred in 19.7% on gilteritinib versus 31.7% on midostaurin.",
-      "whyItMatters": "Gilteritinib is FDA-approved only for relapsed or non-responding cases, so this trial tests first-line use.",
+      "id": "4c5bd3307de0",
+      "slug": "community-service-linked-to-fewer-repeat-convictions-than-sh",
+      "category": "progress",
+      "headline": "Community service linked to fewer repeat convictions than short jail terms",
+      "summary": "Compared with a brief prison stay, community service leaves people less likely to be reconvicted. They also tend to remain in work for longer on average, according to an analysis of more than 20,000 convicted people.",
       "keywords": [
-        "leukemia",
-        "gilteritinib",
-        "acute myeloid leukemia",
-        "flt3 mutation",
-        "blood cancer",
-        "clinical trial",
-        "midostaurin"
+        "community service",
+        "prison sentence",
+        "reoffending",
+        "repeat convictions",
+        "criminal justice",
+        "employment",
+        "court sentencing"
       ],
-      "stage": "clinical-trial",
+      "stage": "happening-now",
       "keyNumber": {
-        "value": "54.4%",
-        "label": "of gilteritinib patients event-free at four years"
+        "value": "20,000",
+        "label": "convicted individuals in the study"
       },
       "location": {
         "label": null,
         "isGlobal": false
       },
       "source": {
-        "name": "The ASCO Post",
-        "url": "https://ascopost.com/articles/2026/12-december/gilteritinib-improves-event-free-survival-in-patients-with-flt3-mutated-aml/"
+        "name": "Phys.org",
+        "url": "https://phys.org/news/2026-12-community-linked-court.html"
       },
-      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "publishedAt": "2026-12-17T23:40:04.000Z",
       "image": {
-        "url": "https://res.cloudinary.com/broadcastmed/image/fetch/c_limit,w_1200,q_auto,f_auto/https://ascopost.com/media/kaofto0f/aml.jpeg",
-        "kind": "publisher",
-        "credit": "Photo: The ASCO Post",
-        "creditUrl": "https://ascopost.com/articles/2026/12-december/gilteritinib-improves-event-free-survival-in-patients-with-flt3-mutated-aml/",
-        "alt": "Photo from the The ASCO Post story",
-        "width": 1200,
-        "height": 792
+        "url": "https://images.unsplash.com/photo-1613859286149-af9e9ba60744?ixid=M3wxMTYzMzIxfDB8MXxzZWFyY2h8MXx8Y29tbXVuaXR5JTIwc2VydmljZSUyMHdvcmt8ZW58MXwxfHx8MTc5Nzc2NTIwMXww&ixlib=rb-4.1.0",
+        "kind": "unsplash",
+        "credit": "Photo by Sally on Unsplash",
+        "creditUrl": "https://unsplash.com/photos/man-in-yellow-jacket-and-black-pants-sitting-on-black-steel-bench-near-pedestrian-lane-during-6nh_HBdUTQQ?utm_source=good_news_daily&utm_medium=referral",
+        "photographerUrl": "https://unsplash.com/@its_sally?utm_source=good_news_daily&utm_medium=referral",
+        "alt": "man in yellow jacket and black pants sitting on black steel bench near pedestrian lane during",
+        "width": 2799,
+        "height": 3499
       },
       "score": 6
     },
     {
-      "id": "a04ae13b838e",
-      "slug": "acids-in-male-honeybee-semen-fight-a-gut-parasite-in-lab-tes",
-      "category": "animals",
-      "headline": "Acids in male honeybee semen fight a gut parasite in lab tests",
-      "summary": "UC Riverside researchers found that male honeybees carry protective acids in their seminal fluid that help hold back Nosema, a gut parasite. Bees given extra acids in lab tests had about 73% less infection.",
-      "more": "In one Spanish field study, untreated colonies made about half as much honey as treated ones. Infected bees can look healthy while the parasite cuts their lifespan short. Baer said extra acids should only be needed during major outbreaks, and the team next plans to test them in working hives.",
-      "whyItMatters": "Threatens colonies worldwide, and the acids are not toxic to humans.",
+      "id": "f14ec4c5de82",
+      "slug": "bmw-builds-100-000-ix3-evs-in-under-a-year",
+      "category": "energy",
+      "headline": "BMW builds 100,000 iX3 EVs in under a year",
+      "summary": "BMW reached its 100,000th built iX3 in less than a year, its quickest production ramp-up ever. The iX3 is the first Neue Klasse EV from the company, and it is drawing strong interest.",
+      "more": "The car runs on 800 volt technology, which supports 400 kW fast charging. Its range is over 430 miles.",
       "keywords": [
-        "honeybees",
-        "nosema parasite",
-        "bee parasite",
-        "honeybee semen",
-        "beekeeping",
-        "bee health",
-        "uc riverside"
+        "bmw",
+        "ix3",
+        "electric cars",
+        "neue klasse",
+        "fast charging",
+        "ev production",
+        "800 volt charging",
+        "electric vehicles"
+      ],
+      "stage": "milestone",
+      "keyNumber": {
+        "value": "100,000",
+        "label": "iX3 cars built in less than a year"
+      },
+      "location": {
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Electrek",
+        "url": "https://electrek.co/2026/12/16/bmw-cant-build-new-ix3-fast-enough-after-record-start/"
+      },
+      "publishedAt": "2026-12-16T17:29:14.000Z",
+      "image": {
+        "url": "https://electrek.co/wp-content/uploads/sites/3/2026/11/BMW-iX3-real-world-range.jpg?quality=82&strip=all&w=1600",
+        "kind": "publisher",
+        "credit": "Photo: Electrek",
+        "creditUrl": "https://electrek.co/2026/12/16/bmw-cant-build-new-ix3-fast-enough-after-record-start/",
+        "alt": "Photo from the Electrek story",
+        "width": 1600,
+        "height": 800
+      },
+      "score": 6
+    },
+    {
+      "id": "83fb547c3848",
+      "slug": "researchers-find-an-unidentified-object-in-the-hubble-ultra",
+      "category": "science",
+      "headline": "Researchers find an unidentified object in the Hubble Ultra Deep Field",
+      "summary": "Using a new JWST observing mode that blocks nearby bright light, a University of Minnesota team recorded a single emission line from an unknown object. The line is at 1.60 microns, and earlier images show no source there, so its identity is unknown.",
+      "more": "The authors weighed a flaring star in the Milky Way, a supernova, and a very distant galaxy, but none fit the data. A new mode called MOCSS blocks light from bright nearby objects during observations. Follow-up spectroscopy that picks up other lines would help identify the source.",
+      "keywords": [
+        "jwst",
+        "emission line",
+        "unknown object",
+        "deep space",
+        "nirspec",
+        "astronomy",
+        "distant galaxies"
       ],
       "stage": "early-research",
       "keyNumber": {
-        "value": "73%",
-        "label": "less infection in lab-tested bees given extra acids"
+        "value": "1.60 microns",
+        "label": "wavelength of the unexplained emission line"
       },
       "location": {
-        "label": "Riverside, California",
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "AAS Nova",
+        "url": "https://aasnova.org/2026/12/17/selections-from-2026-a-single-mysterious-emission-line/"
+      },
+      "publishedAt": "2026-12-17T17:00:56.000Z",
+      "image": {
+        "url": "https://aasnova.org/wp-content/uploads/2026/12/potm2507a.jpg",
+        "kind": "publisher",
+        "credit": "Photo: AAS Nova",
+        "creditUrl": "https://aasnova.org/2026/12/17/selections-from-2026-a-single-mysterious-emission-line/",
+        "alt": "Photo from the AAS Nova story",
+        "width": 1280,
+        "height": 1083
+      },
+      "score": 6
+    },
+    {
+      "id": "faafe45dfb7f",
+      "slug": "team-maps-submerged-bronze-age-harbor-town-off-israel",
+      "category": "learning",
+      "headline": "Team maps submerged Bronze Age harbor town off Israel",
+      "summary": "Researchers led by Marko Runjajić mapped Tel Nami, a Bronze Age town now submerged in shallow water off Israel's coast. Stone foundations, thought to have supported mudbrick walls, plus three stone tombs and ten anchors turned up in the bay.",
+      "more": "Tombs to the northeast are believed to be part of a larger cemetery, some of it still above water. Two walls built of large boulders are thought to have supported maritime activity nearby. Published in Antiquity, the work helps show how the harbor town was spread out across the bay.",
+      "keywords": [
+        "tel nami",
+        "bronze age",
+        "israel",
+        "underwater archaeology",
+        "harbor town",
+        "neve yam bay",
+        "ancient tombs",
+        "archaeology"
+      ],
+      "stage": "early-research",
+      "location": {
+        "label": "Neve Yam Bay, Israel",
+        "countryCode": "IL",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Archaeology Magazine",
+        "url": "https://archaeology.org/news/2026/12/16/submerged-bronze-age-harbor-town-mapped/"
+      },
+      "publishedAt": "2026-12-16T19:00:00.000Z",
+      "image": {
+        "url": "https://images.unsplash.com/photo-1794991649435-952a91d1bd19?ixid=M3wxMTYzMzIxfDB8MXxzZWFyY2h8MXx8YW5jaWVudCUyMHN0b25lJTIwcnVpbnMlMjBzZWFiZWR8ZW58MXwxfHx8MTc5Nzc2NTIwMHww&ixlib=rb-4.1.0",
+        "kind": "unsplash",
+        "credit": "Photo by Claire Brear on Unsplash",
+        "creditUrl": "https://unsplash.com/photos/tide-pool-with-rocks-and-seaweed-wYPhtS0d1d0?utm_source=good_news_daily&utm_medium=referral",
+        "photographerUrl": "https://unsplash.com/@clairebrear?utm_source=good_news_daily&utm_medium=referral",
+        "alt": "Clear water in a tide pool with smooth rocks and purple seaweed",
+        "width": 4000,
+        "height": 6000
+      },
+      "score": 6
+    },
+    {
+      "id": "75c9009942a4",
+      "slug": "injectable-gel-clears-brain-tumors-in-most-mice-tested",
+      "category": "health",
+      "headline": "Injectable gel clears brain tumors in most mice tested",
+      "summary": "A gel that can be injected into the brain delivers three cancer drugs straight to tumors, tested in mice. One dose cleared established tumors in 86% or more of the mice, in two glioblastoma models, and left lasting immune protection.",
+      "more": "The gel sticks to brain tissue and carries doxorubicin, a chemotherapy drug, plus nanoparticles and a checkpoint inhibitor. Glioblastoma almost always comes back, and patients live a median of only 15 months even after surgery, chemo and radiation. Results appeared in Science Translational Medicine.",
+      "keywords": [
+        "glioblastoma",
+        "brain tumor",
+        "hydrogel",
+        "immunotherapy",
+        "chemotherapy",
+        "mice",
+        "cancer gel",
+        "cancer"
+      ],
+      "stage": "early-research",
+      "keyNumber": {
+        "value": "86%",
+        "label": "of mice with established brain tumors eliminated"
+      },
+      "location": {
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Inside Precision Medicine",
+        "url": "https://www.insideprecisionmedicine.com/topics/oncology/injectable-hydrogel-enables-targeted-chemoimmunotherapy-for-glioblastoma/"
+      },
+      "publishedAt": "2026-12-16T20:32:24.000Z",
+      "image": {
+        "url": "https://www.insideprecisionmedicine.com/wp-content/uploads/2025/08/GettyImages-940800024.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Inside Precision Medicine",
+        "creditUrl": "https://www.insideprecisionmedicine.com/topics/oncology/injectable-hydrogel-enables-targeted-chemoimmunotherapy-for-glioblastoma/",
+        "alt": "Photo from the Inside Precision Medicine story",
+        "width": 709,
+        "height": 493
+      },
+      "score": 6
+    },
+    {
+      "id": "aacd0a730ca2",
+      "slug": "native-plants-return-to-glen-canyon-as-lake-powell-shrinks",
+      "category": "planet",
+      "headline": "Native plants return to Glen Canyon as Lake Powell shrinks",
+      "summary": "Native plants are returning to side canyons of Glen Canyon as drought drops the level of Lake Powell. Ecologist Seth Arens's survey of 25 locations found native species thriving within three to five years of the land reappearing.",
+      "more": "Peregrine falcons, beavers and a rare Mexican spotted owl have been seen in the returning canyons. Invasive plants such as tamarisk and cheatgrass arrive soon after the land emerges, but native plants later take over. Jennifer Pitt of Audubon says the seasonal water pulses that shaped these green strips have become scarce since people built infrastructure on the river.",
+      "keywords": [
+        "glen canyon",
+        "lake powell",
+        "colorado river",
+        "native plants",
+        "drought",
+        "desert ecosystem",
+        "utah",
+        "land conservation"
+      ],
+      "stage": "happening-now",
+      "keyNumber": {
+        "value": "3 to 5 years",
+        "label": "for native plants to thrive after land reemerges"
+      },
+      "location": {
+        "label": "Glen Canyon region, United States",
         "countryCode": "US",
         "isGlobal": false
       },
       "source": {
-        "name": "ScienceDaily",
-        "url": "https://www.sciencedaily.com/releases/2026/12/261217005639.htm"
+        "name": "Audubon",
+        "url": "https://www.audubon.org/magazine/glen-canyon-ecosystem-reborn-lake-powell-drought"
       },
-      "publishedAt": "2026-12-19T04:11:40.000Z",
+      "publishedAt": "2026-12-16T20:45:08.000Z",
       "image": {
-        "url": "https://www.sciencedaily.com/images/1920/honey-bee-close-up.webp",
+        "url": "https://media.audubon.org/2026-12/McBride_LakePowell_GlenCanyon__May_8-12_2025-2633.jpg?width=1200&height=630&auto=webp&quality=90&fit=crop&enable=upscale",
         "kind": "publisher",
-        "credit": "Photo: ScienceDaily",
-        "creditUrl": "https://www.sciencedaily.com/releases/2026/12/261217005639.htm",
-        "alt": "Photo from the ScienceDaily story",
+        "credit": "Photo: Audubon",
+        "creditUrl": "https://www.audubon.org/magazine/glen-canyon-ecosystem-reborn-lake-powell-drought",
+        "alt": "Photo from the Audubon story",
+        "width": 1200,
+        "height": 630
+      },
+      "score": 6
+    },
+    {
+      "id": "b743917c55ab",
+      "slug": "us-lawmakers-approve-lifting-ban-on-supersonic-flight-over-l",
+      "category": "progress",
+      "headline": "US lawmakers approve lifting ban on supersonic flight over land",
+      "summary": "US lawmakers gave final approval to a bill that tells the government to end the ban of more than 50 years on faster-than-sound flights over land. The Federal Aviation Administration has two years to write rules, as long as no sonic boom reaches the ground.",
+      "keywords": [
+        "supersonic flight",
+        "sonic boom",
+        "federal aviation administration",
+        "supersonic ban",
+        "us lawmakers",
+        "aviation law"
+      ],
+      "stage": "approved",
+      "keyNumber": {
+        "value": "50+ years",
+        "label": "ban on supersonic travel over land"
+      },
+      "location": {
+        "label": "United States",
+        "countryCode": "US",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Human Progress",
+        "url": "https://humanprogress.org/us-moves-to-lift-ban-on-supersonic-land-flights/"
+      },
+      "publishedAt": "2026-12-17T00:57:28.000Z",
+      "image": {
+        "url": "https://humanprogress.org/wp-content/uploads/2026/12/image-80.png",
+        "kind": "publisher",
+        "credit": "Photo: Human Progress",
+        "creditUrl": "https://humanprogress.org/us-moves-to-lift-ban-on-supersonic-land-flights/",
+        "alt": "Photo from the Human Progress story",
+        "width": 1024,
+        "height": 1024
+      },
+      "score": 6
+    },
+    {
+      "id": "ded40e55b858",
+      "slug": "robots-build-solar-farms-faster-in-us-projects",
+      "category": "energy",
+      "headline": "Robots build solar farms faster in US projects",
+      "summary": "AI-enabled robots are installing solar modules at US farms faster, with help from SOLV Energy and the startup Gritt AI. The companies say robotic installation costs 50% less than full manual work.",
+      "more": "Gritt's EPC clients report a fourfold productivity gain and say heavy-load injuries fell 80%. The partnership began in 2024 with a 1-megawatt demonstration and now covers more than 350,000 modules, installed or planned. Fewer workers are left exposed to unhealthy heat on open-air sites when robots take over installation.",
+      "whyItMatters": "Solar has dominated new US utility-scale capacity additions in recent years by a wide margin.",
+      "keywords": [
+        "solar farms",
+        "solar robots",
+        "solv energy",
+        "gritt ai",
+        "solar construction",
+        "robotic installation",
+        "renewable energy",
+        "solar power"
+      ],
+      "stage": "happening-now",
+      "keyNumber": {
+        "value": "50%",
+        "label": "cheaper than full manual installation, companies say"
+      },
+      "location": {
+        "label": "United States",
+        "countryCode": "US",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "CleanTechnica",
+        "url": "https://cleantechnica.com/2026/12/16/ai-robots-solar-farms-fast-construction-worker-safety/"
+      },
+      "publishedAt": "2026-12-16T16:36:19.000Z",
+      "image": {
+        "url": "https://cleantechnica.com/wp-content/uploads/2026/12/solar-robot-SOLV.jpg",
+        "kind": "publisher",
+        "credit": "Photo: CleanTechnica",
+        "creditUrl": "https://cleantechnica.com/2026/12/16/ai-robots-solar-farms-fast-construction-worker-safety/",
+        "alt": "Photo from the CleanTechnica story",
+        "width": 1200,
+        "height": 667
+      },
+      "score": 6
+    },
+    {
+      "id": "0c187af109aa",
+      "slug": "mit-robot-spins-seaweed-fibers-into-a-10-7-foot-dome",
+      "category": "science",
+      "headline": "MIT robot spins seaweed fibers into a 10.7-foot dome",
+      "summary": "Researchers at MIT's Media Lab used a robotic arm to spin seaweed-derived fibers into a see-through dome 10.7 feet wide. The membrane uses roughly 175 times less material than typical lightweight film for buildings, yet it is fragile and dissolves in water.",
+      "more": "A high-voltage electric field draws a water-based sodium alginate mix, taken from brown algae, into threads that settle on a reusable frame. Rather than following a digital blueprint, its form emerges from electrical attraction and tension in the fibers. Its 14 sections are joined by interlocking ribs and nylon cables, and some fibers are made from polyvinyl alcohol, a synthetic polymer.",
+      "whyItMatters": "Its fragility limits it to interiors and exhibitions for now.",
+      "keywords": [
+        "seaweed building material",
+        "mit media lab",
+        "robotic arm",
+        "electrospun architecture",
+        "sodium alginate",
+        "lightweight membrane",
+        "architecture",
+        "seaweed"
+      ],
+      "stage": "early-research",
+      "keyNumber": {
+        "value": "175 times",
+        "label": "less material than typical building film"
+      },
+      "location": {
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Interesting Engineering",
+        "url": "https://interestingengineering.com/ai-robotics/mit-robot-seaweed-dome-aluminum-frame"
+      },
+      "publishedAt": "2026-12-17T16:36:11.000Z",
+      "image": {
+        "url": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/MIT.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Interesting Engineering",
+        "creditUrl": "https://interestingengineering.com/ai-robotics/mit-robot-seaweed-dome-aluminum-frame",
+        "alt": "Photo from the Interesting Engineering story",
         "width": 1920,
         "height": 1080
       },
       "score": 6
     },
     {
-      "id": "0b97dc61cfd5",
-      "slug": "red-line-extension-now-connects-lambert-and-midamerica-airpo",
-      "category": "community",
-      "headline": "Red Line extension now connects Lambert and MidAmerica airports",
-      "summary": "The St. Clair County Transit District has finished a 5.2-mile extension of the Red Line in the St. Louis area. The line now links Lambert Airport in Missouri with MidAmerica Airport in Illinois, at a cost of $192 million.",
-      "more": "The extension includes a 2.4-mile access road linking the airport to Interstate 64. The project also adds a 4.5-mile bike trail beside the rail line. Officials expect the project to spur economic growth across the region.",
-      "keywords": [
-        "light rail",
-        "st louis",
-        "lambert airport",
-        "midamerica airport",
-        "red line",
-        "public transit",
-        "illinois"
-      ],
-      "stage": "milestone",
-      "keyNumber": {
-        "value": "$192 million",
-        "label": "for the airport link, access road and bike trail"
-      },
-      "location": {
-        "label": "St. Louis, Missouri",
-        "countryCode": "US",
-        "isGlobal": false
-      },
-      "source": {
-        "name": "Planetizen",
-        "url": "https://www.planetizen.com/news/2026/12/139093-light-rail-now-connects-airports-illinois-missouri"
-      },
-      "publishedAt": "2026-12-18T14:20:00.000Z",
-      "image": {
-        "url": "https://www.planetizen.com/files/styles/large/public/images/Screenshot%202026-12-16%20at%2011.09.32%E2%80%AFAM.png.webp?itok=_nfnwJlv",
-        "kind": "publisher",
-        "credit": "Photo: Planetizen",
-        "creditUrl": "https://www.planetizen.com/news/2026/12/139093-light-rail-now-connects-airports-illinois-missouri",
-        "alt": "Photo from the Planetizen story",
-        "width": 960,
-        "height": 486
-      },
-      "score": 6
-    },
-    {
-      "id": "8f9e746a4082",
-      "slug": "south-africa-s-top-court-boosts-protection-for-sexual-violen",
-      "category": "progress",
-      "headline": "South Africa's top court boosts protection for sexual violence survivors",
-      "summary": "A ruling by South Africa's Constitutional Court has made survivors of sexual violence better protected under the law. The Department of Women, Youth and Persons with Disabilities has welcomed the decision.",
-      "keywords": [
-        "south africa",
-        "constitutional court",
-        "sexual violence",
-        "survivors",
-        "court ruling",
-        "consent"
-      ],
-      "stage": "approved",
-      "location": {
-        "label": "South Africa",
-        "countryCode": "ZA",
-        "isGlobal": false
-      },
-      "source": {
-        "name": "AllAfrica",
-        "url": "https://allafrica.com/stories/202612180401.html"
-      },
-      "publishedAt": "2026-12-18T12:36:36.000Z",
-      "image": {
-        "url": "https://images.unsplash.com/photo-1687289133469-b2a07a13b78b?ixid=M3wxMTYzMzIxfDB8MXxzZWFyY2h8MXx8Y291cnRyb29tJTIwZ2F2ZWwlMjBqdXN0aWNlfGVufDF8MXx8fDE3OTc2Nzg0OTF8MA&ixlib=rb-4.1.0",
-        "kind": "unsplash",
-        "credit": "Photo by Nellie Adamyan on Unsplash",
-        "creditUrl": "https://unsplash.com/photos/a-golden-scale-with-an-eagle-on-top-of-it-I2Ge7bLAhV4?utm_source=good_news_daily&utm_medium=referral",
-        "photographerUrl": "https://unsplash.com/@nellie_adamyan?utm_source=good_news_daily&utm_medium=referral",
-        "alt": "a golden scale with an eagle on top of it",
-        "width": 4160,
-        "height": 6240
-      },
-      "score": 6
-    },
-    {
-      "id": "024d1b7e952d",
-      "slug": "detroit-schools-cut-chronic-absenteeism-with-attendance-gift",
+      "id": "c82fc84b114e",
+      "slug": "neanderthal-bone-marks-cast-doubt-on-cannibalism-theory",
       "category": "learning",
-      "headline": "Detroit schools cut chronic absenteeism with attendance gift cards",
-      "summary": "Detroit's school district gave high school students a $100 gift card for every week of perfect attendance during a 10-week stretch. The approach lowered the district's chronic absenteeism rate by 10 percentage points.",
-      "more": "Before the incentive, the district had tried robo calls, attendance agents, and more counselors, which produced only small gains. Chronic absenteeism fell from 70% to 60% after the program launched in 2025-26. The $13 million cost over two years came from interest earned on $700 million in state surplus funds.",
-      "whyItMatters": "Students earning at least one gift card rose from 7,445 to 12,559 in a year.",
+      "headline": "Neanderthal bone marks cast doubt on cannibalism theory",
+      "summary": "Neanderthal bones show a different pattern of cuts than reindeer carcasses that the same hominins processed. The difference casts doubt on the idea that Neanderthals were cannibals.",
       "keywords": [
-        "detroit",
-        "chronic absenteeism",
-        "school attendance",
-        "gift cards",
-        "attendance incentive",
-        "detroit public schools",
-        "students"
-      ],
-      "stage": "happening-now",
-      "keyNumber": {
-        "value": "10 points",
-        "label": "drop in chronic absenteeism rate"
-      },
-      "location": {
-        "label": "Detroit, Michigan",
-        "countryCode": "US",
-        "isGlobal": false
-      },
-      "source": {
-        "name": "The 74",
-        "url": "https://www.the74million.org/article/perfect-attendance-incentives-bring-chronic-absenteeism-down-in-detroit/"
-      },
-      "publishedAt": "2026-12-18T11:30:00.000Z",
-      "image": {
-        "url": "https://www.the74million.org/wp-content/uploads/2026/12/Detroit-attendance-incentives-825x495.jpg?cb=1043961",
-        "kind": "publisher",
-        "credit": "Photo: The 74",
-        "creditUrl": "https://www.the74million.org/article/perfect-attendance-incentives-bring-chronic-absenteeism-down-in-detroit/",
-        "alt": "Photo from the The 74 story",
-        "width": 825,
-        "height": 495
-      },
-      "score": 6
-    },
-    {
-      "id": "72e48f26fd7d",
-      "slug": "nutrient-pills-in-pregnancy-probably-lower-odds-of-small-new",
-      "category": "women",
-      "headline": "Nutrient pills in pregnancy probably lower odds of small newborns",
-      "summary": "A fresh review in the Cochrane Database of Systematic Reviews looked at pregnancy pills with several nutrients, including iron and folic acid. They probably cut the odds of low birth weight or small-for-gestation babies in low- and middle-income countries.",
-      "more": "The comparison group took iron pills, with or without folic acid.",
-      "keywords": [
-        "prenatal supplements",
-        "low birth weight",
-        "folic acid",
-        "maternal nutrition",
-        "cochrane review",
-        "low-income countries"
-      ],
-      "stage": "clinical-trial",
-      "location": {
-        "label": null,
-        "isGlobal": false
-      },
-      "source": {
-        "name": "Medical Xpress",
-        "url": "https://medicalxpress.com/news/2026-12-multiple-micronutrient-supplements-pregnancy-birth.html"
-      },
-      "publishedAt": "2026-12-18T01:00:01.000Z",
-      "image": {
-        "url": "https://scx1.b-cdn.net/csz/news/800a/2026/pregnant-medicine.jpg",
-        "kind": "publisher",
-        "credit": "Photo: Medical Xpress",
-        "creditUrl": "https://medicalxpress.com/news/2026-12-multiple-micronutrient-supplements-pregnancy-birth.html",
-        "alt": "Photo from the Medical Xpress story",
-        "width": 800,
-        "height": 450
-      },
-      "score": 6
-    },
-    {
-      "id": "21f1472df2a0",
-      "slug": "short-peer-videos-push-young-adults-toward-mental-health-hel",
-      "category": "wellbeing",
-      "headline": "Short peer videos push young adults toward mental health help",
-      "summary": "Almost 5,000 young people took part in a study where they watched a brief clip of a peer, close to them in age and background, talking about getting support. Viewers felt less ashamed of seeking help and were more ready to reach out.",
-      "keywords": [
-        "mental health",
-        "young adults",
-        "help seeking",
-        "self-stigma",
-        "peer videos",
-        "youth wellbeing"
-      ],
-      "stage": "clinical-trial",
-      "keyNumber": {
-        "value": "5,000",
-        "label": "young people in the study"
-      },
-      "location": {
-        "label": null,
-        "isGlobal": false
-      },
-      "source": {
-        "name": "Medical Xpress",
-        "url": "https://medicalxpress.com/news/2026-12-personal-stories-effective-statistics-young.html"
-      },
-      "publishedAt": "2026-12-17T17:40:04.000Z",
-      "image": {
-        "url": "https://scx1.b-cdn.net/csz/news/800a/2026/personal-stories-more.jpg",
-        "kind": "publisher",
-        "credit": "Photo: Medical Xpress",
-        "creditUrl": "https://medicalxpress.com/news/2026-12-personal-stories-effective-statistics-young.html",
-        "alt": "Photo from the Medical Xpress story",
-        "width": 800,
-        "height": 451
-      },
-      "score": 6
-    },
-    {
-      "id": "e95d96e217a5",
-      "slug": "scientists-in-japan-turn-air-s-carbon-dioxide-into-plastic",
-      "category": "science",
-      "headline": "Scientists in Japan turn air's carbon dioxide into plastic",
-      "summary": "A team led by Takuzo Aida at RIKEN has made plastic from carbon dioxide, a goal chemists have chased for decades. Two compounds mixed at room temperature can draw even dilute CO2 from the air and form plastic in a fairly short time.",
-      "more": "The findings were published in the journal Science.",
-      "keywords": [
-        "carbon dioxide plastic",
-        "carbon capture",
-        "plastics",
-        "japan",
-        "riken",
-        "chemistry",
-        "carbon capture plastic"
+        "neanderthals",
+        "cannibalism",
+        "cut marks",
+        "reindeer",
+        "hominins",
+        "archaeology"
       ],
       "stage": "early-research",
       "location": {
-        "label": "Japan",
-        "countryCode": "JP",
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Scientific American",
+        "url": "https://www.scientificamerican.com/article/the-theory-that-neanderthals-were-cannibals-may-be-all-wrong/"
+      },
+      "publishedAt": "2026-12-16T19:00:00.000Z",
+      "image": {
+        "url": "https://static.scientificamerican.com/dam/asset/d2c49ea9-cfeb-465a-947c-34239cb96841/shutterstock_2380503675.jpg?m=1797366332.637&w=1200",
+        "kind": "publisher",
+        "credit": "Photo: Scientific American",
+        "creditUrl": "https://www.scientificamerican.com/article/the-theory-that-neanderthals-were-cannibals-may-be-all-wrong/",
+        "alt": "Photo from the Scientific American story",
+        "width": 1200,
+        "height": 801
+      },
+      "score": 6
+    },
+    {
+      "id": "723d63eecc05",
+      "slug": "gene-therapy-helps-deaf-infants-hear-first-treated-at-ucsf",
+      "category": "health",
+      "headline": "Gene therapy helps deaf infants hear, first treated at UCSF",
+      "summary": "A new gene therapy can enable natural hearing in young children with otoferlin-related deafness, a genetic condition hearing aids cannot fix. UC San Francisco treated the first two infants, about 6 months old, and each gained measurable hearing at follow-up visits.",
+      "more": "Before treatment neither infant reacted to sound, but at follow-up one responded to a voice and the other turned to her name. A faulty otoferlin gene stops sound messages from reaching the brain, even though the inner ear looks normal. The work began more than a decade ago at UCSF, with mouse studies that later led pharmaceutical companies to build the treatment.",
+      "whyItMatters": "Hearing aids and implants only amplify sound, while this therapy targets the underlying cause.",
+      "keywords": [
+        "gene therapy",
+        "deafness",
+        "hearing loss children",
+        "otoferlin",
+        "cochlear implants",
+        "ucsf",
+        "san francisco"
+      ],
+      "stage": "milestone",
+      "keyNumber": {
+        "value": "Nearly 200,000",
+        "label": "adults and children with otoferlin-related deafness worldwide"
+      },
+      "location": {
+        "label": "San Francisco, California",
+        "countryCode": "US",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "UCSF",
+        "url": "https://www.ucsf.edu/news/2026/12/433111/how-gene-therapy-helping-deaf-children-hear-first-time"
+      },
+      "publishedAt": "2026-12-16T20:06:29.000Z",
+      "image": {
+        "url": "https://images.unsplash.com/photo-1757041036433-e26807bda7be?ixid=M3wxMTYzMzIxfDB8MXxzZWFyY2h8MXx8Y29jaGxlYXIlMjBpbXBsYW50JTIwZWFyfGVufDF8MXx8fDE3OTc3NjUyMDB8MA&ixlib=rb-4.1.0",
+        "kind": "unsplash",
+        "credit": "Photo by Aurora K on Unsplash",
+        "creditUrl": "https://unsplash.com/photos/a-person-cupping-their-ear-to-listen-closely-O-FoUsmqzbY?utm_source=good_news_daily&utm_medium=referral",
+        "photographerUrl": "https://unsplash.com/@dawnoftime?utm_source=good_news_daily&utm_medium=referral",
+        "alt": "A person cupping their ear to listen closely",
+        "width": 2304,
+        "height": 3688
+      },
+      "score": 6
+    },
+    {
+      "id": "085320fae95d",
+      "slug": "scientists-log-over-2-000-coastal-specimens-in-weeklong-biob",
+      "category": "planet",
+      "headline": "Scientists log over 2,000 coastal specimens in weeklong bioblitz",
+      "summary": "Scientists at Stanford's Hopkins Marine Station gathered more than 2,000 specimens of sea life during a weeklong field blitz on the California coast. The effort feeds a statewide project that is cataloguing the varied life across the state's 1,100 miles of shoreline.",
+      "more": "Specimens spanned everything from algae to microscopic worms and amphipods.",
+      "keywords": [
+        "intertidal life",
+        "california coast",
+        "marine biodiversity",
+        "dna barcode library",
+        "bioblitz",
+        "hopkins marine station",
+        "coastal species"
+      ],
+      "stage": "happening-now",
+      "keyNumber": {
+        "value": "2,000",
+        "label": "specimens collected in one weeklong field blitz"
+      },
+      "location": {
+        "label": "California, United States",
+        "countryCode": "US",
         "isGlobal": false
       },
       "source": {
         "name": "Phys.org",
-        "url": "https://phys.org/news/2026-12-scientists-thin-air-plastic-stiffens.html"
+        "url": "https://phys.org/news/2026-12-bioblitz-document-coast-hidden-life.html"
       },
-      "publishedAt": "2026-12-17T21:10:03.000Z",
+      "publishedAt": "2026-12-16T16:40:08.000Z",
       "image": {
-        "url": "https://scx1.b-cdn.net/csz/news/800a/2026/sustainable-plastics-m.jpg",
+        "url": "https://scx1.b-cdn.net/csz/news/800a/2026/bioblitz-races-to-docu.jpg",
         "kind": "publisher",
         "credit": "Photo: Phys.org",
-        "creditUrl": "https://phys.org/news/2026-12-scientists-thin-air-plastic-stiffens.html",
+        "creditUrl": "https://phys.org/news/2026-12-bioblitz-document-coast-hidden-life.html",
         "alt": "Photo from the Phys.org story",
         "width": 800,
-        "height": 450
+        "height": 530
       },
-      "score": 7
+      "score": 6
+    },
+    {
+      "id": "b04eef05c702",
+      "slug": "illinois-law-shields-patient-biomarker-data-from-discriminat",
+      "category": "progress",
+      "headline": "Illinois law shields patient biomarker data from discrimination",
+      "summary": "A new law in Illinois extends privacy and anti-discrimination protections to patient biomarker information, making it the first state to do so. Taking effect in January, it offers a template for other states and federal lawmakers.",
+      "keywords": [
+        "illinois",
+        "biomarker data",
+        "patient privacy",
+        "anti-discrimination law",
+        "state law",
+        "medical data"
+      ],
+      "stage": "approved",
+      "location": {
+        "label": "Illinois, United States",
+        "countryCode": "US",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Medical Xpress",
+        "url": "https://medicalxpress.com/news/2026-12-illinois-state-shield-biomarker-discrimination.html"
+      },
+      "publishedAt": "2026-12-16T23:00:05.000Z",
+      "image": {
+        "url": "https://scx1.b-cdn.net/csz/news/800a/2026/gsu-researcher-examine.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Medical Xpress",
+        "creditUrl": "https://medicalxpress.com/news/2026-12-illinois-state-shield-biomarker-discrimination.html",
+        "alt": "Photo from the Medical Xpress story",
+        "width": 800,
+        "height": 530
+      },
+      "score": 6
+    },
+    {
+      "id": "fd872358b4e4",
+      "slug": "thailand-boosts-home-solar-subsidy-and-lowers-system-size-li",
+      "category": "energy",
+      "headline": "Thailand boosts home solar subsidy and lowers system size limit",
+      "summary": "Thailand's cabinet has raised the maximum home solar subsidy to THB 75,000 (about $2,380) per household. The minimum system size for eligibility has also dropped from 5 kW to 3 kW.",
+      "more": "Households are paid based on actual eligible installation costs, up to that cap, and battery storage can also qualify. The registration deadline is now March 31, 2027, and the overall budget stays at THB 50 billion. Total solar capacity reached 6,842 MW by the end of 2025, up from 3,388 MW a year earlier.",
+      "whyItMatters": "Smaller home systems from 3 kW now qualify for the subsidy",
+      "keywords": [
+        "solar subsidy",
+        "rooftop solar",
+        "thailand solar",
+        "home solar",
+        "renewable energy",
+        "solar capacity",
+        "distributed solar",
+        "solar power"
+      ],
+      "stage": "approved",
+      "keyNumber": {
+        "value": "THB 75,000",
+        "label": "maximum subsidy per household"
+      },
+      "location": {
+        "label": "Thailand",
+        "countryCode": "TH",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "pv magazine",
+        "url": "https://www.pv-magazine.com/2026/12/16/thailand-raises-residential-solar-rebates-by-50-lowers-minimum-system-size/"
+      },
+      "publishedAt": "2026-12-16T13:33:24.000Z",
+      "image": {
+        "url": "https://www.pv-magazine.com/wp-content/uploads/2018/12/city-2108532_1920.jpg",
+        "kind": "publisher",
+        "credit": "Photo: pv magazine",
+        "creditUrl": "https://www.pv-magazine.com/2026/12/16/thailand-raises-residential-solar-rebates-by-50-lowers-minimum-system-size/",
+        "alt": "Photo from the pv magazine story",
+        "width": 1920,
+        "height": 1080
+      },
+      "score": 6
     }
   ],
-  "affirmation": "Colombia's 19 Orinoco crocodiles now swim free, and Detroit's students are showing up more often.",
-  "firstCount": 29,
+  "affirmation": "Lake Powell shrank and native plants came back to Glen Canyon, the land answering when given room.",
   "counts": {
-    "health": 6,
+    "health": 8,
     "science": 7,
-    "planet": 2,
-    "energy": 5,
-    "progress": 2,
-    "community": 2,
-    "wellbeing": 1,
+    "planet": 6,
+    "energy": 3,
+    "progress": 3,
+    "community": 0,
+    "wellbeing": 0,
     "kindness": 0,
-    "animals": 2,
-    "learning": 2,
-    "women": 1,
+    "animals": 0,
+    "learning": 3,
+    "women": 0,
     "poverty": 0
   }
 }

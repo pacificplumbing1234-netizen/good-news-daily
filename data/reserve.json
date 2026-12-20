@@ -2,6 +2,45 @@
   "items": [
     {
       "item": {
+        "id": "19bca94cbf46",
+        "title": "First images from Roman telescope foretell bright future",
+        "url": "https://phys.org/news/2026-12-images-roman-telescope-bright-future.html",
+        "sourceId": "physorg",
+        "sourceName": "Phys.org",
+        "rssCategories": [
+          "Space Exploration"
+        ],
+        "publishedAt": "2026-12-19T20:00:02.000Z",
+        "description": "The first images from NASA's new flagship observatory, the Nancy Grace Roman Space Telescope, demonstrate how productive the telescope is going to be, according to a Cornell researcher who is leading part of the project.",
+        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/carina-nebula-image-fr-1.jpg"
+      },
+      "score": 6,
+      "category": "science",
+      "reason": "First images from major new space telescope, promising start",
+      "keptOn": "2026-12-20"
+    },
+    {
+      "item": {
+        "id": "ad83f3b07238",
+        "title": "Japan’s Moon lander may have found the mantle rock scientists have sought for decades",
+        "url": "https://interestingengineering.com/space/lunar-impacts-unearthed-rocks-from-mantle",
+        "sourceId": "interesting-engineering",
+        "sourceName": "Interesting Engineering",
+        "rssCategories": [
+          "Space"
+        ],
+        "publishedAt": "2026-12-19T15:07:12.000Z",
+        "description": "A series of lunar impacts unearthed material from deep within the Moon, and Japan’s first...",
+        "detail": "A series of lunar impacts unearthed material from deep within the Moon, and Japan’s first lunar lander has identified a rock from its interior. Researchers led by Kazuto Saiki identified five rock types near the landing site of Japan’s Smart Lander for Investigating Moon (SLIM). A rock nicknamed Dalmatian contained fragments that likely came from the lunar mantle. Numerical models suggest the rock originated from material once located about 40 miles beneath the lunar surface. This discovery may show how the Moon’s interior evolved and how material from its deeper layers eventually reached the surface. Three impacts uncovered deep lunar rocks According to the study, SLIM successfully executed a pinpoint landing on January 19, 2024, near Shioli, a relatively new lunar crater about 886 feet in diameter. Scientists chose the location based on earlier observations from Japan’s Kaguya lunar orbiter, which indicated rocks rich in olivine, which is a mineral associated with the lunar mantle. Shioli is located near the southwestern rim of the Theophilus crater in the Mare Nectaris region. Based on these three impact sites, the researchers proposed that a series of impacts may have brought material from deep within the Moon to its surface. The first created the Mare Nectaris basin and unearthed material from the crust and mantle. The next two impacts formed the Theophilus and Shioli craters, respectively, and may have redistributed previously excavated material. SLIM’s Multi-Band Camera captured high-resolution images to examine 10 rocks across its landing site. It captured high-resolution images across different wavelengths of light, which allowed researchers to examine rock textures and mineral compositions. Among them, Dalmatian contained fragments measuring 1.2 to 1.6 inches that consisted almost entirely of olivine. The researchers estimated a magnesium number of 92, with a 6-unit margin of uncertainty. That shows the proportion of magnesium relative to the combined...",
+        "imageUrl": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/Depiction-of-Japans-SLIM-on-the-lunar-surface.jpg"
+      },
+      "score": 6,
+      "category": "science",
+      "reason": "Possible discovery of deep Moon rock long sought",
+      "keptOn": "2026-12-20"
+    },
+    {
+      "item": {
         "id": "d997d8f6ab4b",
         "title": "China’s Galactic Energy lands reusable rocket within 5.6 feet after 3.1-mile test",
         "url": "https://interestingengineering.com/space/chinas-galactic-energy-lands-reusable-rocket",
@@ -58,23 +97,6 @@
     },
     {
       "item": {
-        "id": "6b04603d89a9",
-        "title": "FDA approves Khondaya for severe Sjögren disease",
-        "url": "https://medicalxpress.com/news/2026-12-fda-khondaya-severe-sjgren-disease.html",
-        "sourceId": "medicalxpress",
-        "sourceName": "Medical Xpress",
-        "rssCategories": [],
-        "publishedAt": "2026-12-18T23:00:03.000Z",
-        "description": "The U.S. Food and Drug Administration has approved Khondaya (ianalumab-bdux) for adults with severe Sjögren disease. The Khondaya injection is given once every four weeks and reduces the number of B cells, helping to calm the immune system's attack on the body's tissues.",
-        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/rub-eyes.jpg"
-      },
-      "score": 6,
-      "category": "health",
-      "reason": "FDA approval of new treatment for a rheumatic disease",
-      "keptOn": "2026-12-19"
-    },
-    {
-      "item": {
         "id": "98d7a02d9d58",
         "title": "We excavated fireplaces deep in the Gulf of Carpentaria and found evidence of Indonesian seafarers from 275 years ago",
         "url": "https://phys.org/news/2026-12-excavated-fireplaces-deep-gulf-carpentaria.html",
@@ -90,26 +112,6 @@
       "score": 6,
       "category": "learning",
       "reason": "Archaeology reveals large centuries-old Indonesian trepang trade with vivid evidence",
-      "keptOn": "2026-12-19"
-    },
-    {
-      "item": {
-        "id": "8e969c445cbb",
-        "title": "China’s pollination robot transfers pollen in 10 seconds with over 70% success",
-        "url": "https://interestingengineering.com/ai-robotics/geair-pollination-gene-edited-flowers",
-        "sourceId": "interesting-engineering",
-        "sourceName": "Interesting Engineering",
-        "rssCategories": [
-          "AI and Robotics"
-        ],
-        "publishedAt": "2026-12-18T20:28:04.000Z",
-        "description": "Chinese scientists have created a process to automate cross-pollination using gene editing and artificial intelligence....",
-        "detail": "Chinese scientists have created a process to automate cross-pollination using gene editing and artificial intelligence. Scientists from the Chinese Academy of Sciences’ Institute of Genetics and Developmental Biology designed the system, known as Genome Editing with Artificial-Intelligence-based Robots (GEAIR), to modify flowers to allow easy pollen transfer by robots. Hybrid crops are produced by cross-pollinating two parent plants. In China, more than 25% of the cost associated with breeding fresh market tomatoes comes from manual pollination. Of this, 40% relates to labor costs incurred during emasculation, manually removing male components from flowers to avoid plants self-pollinating. CRISPR gene editing creates flowers designed for robotic pollination Using CRISPR-Cas9 gene editing technology, the scientists modified key genes including GLO2 involved in controlling tomato flower formation. As a result, they created male-sterile plants with extended female flower components (stigmas). Again, the need for manual removal of male flower components is avoided. Robots can then easily apply pollen to these extended stigmas. “Human hands can navigate these flowers, but at a steep price,” said Prof. Xu Cao, the study’s corresponding author. Xu also said, “We gave flowers a makeover for machines.” GEAIR recognizes flowers that are suitable for pollination using advanced computerized vision technology. A finely controlled robot then applies pollen to the extended stigmas. A December 2026 report by CGTN said an upgraded version of GEAIR can transfer pollen in about 10 seconds, with a pollination success rate of more than 70% in a single pass. It added that the robot can also assess plant growth, detect changes in leaf color and send data to a laboratory in real time. The academy notes that GEAIR can work continuously, 24 hours a day, seven days a week, achieving similar efficiency to people performing pollination. As well as enabling automatic self-pollination (for...",
-        "imageUrl": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/IE-ABxKK-42.jpg"
-      },
-      "score": 6,
-      "category": "science",
-      "reason": "Robot automates crop pollination quickly; useful machine solving a farm",
       "keptOn": "2026-12-19"
     },
     {
@@ -171,39 +173,6 @@
     },
     {
       "item": {
-        "id": "1b5de8cd1a20",
-        "title": "In Israel, using wastewater to bring back the birds",
-        "url": "https://www.csmonitor.com/World/Middle-East/2026/1218/israel-birds-migration-wastewater?icid=rss",
-        "sourceId": "csmonitor",
-        "sourceName": "The Christian Science Monitor",
-        "rssCategories": [],
-        "publishedAt": "2026-12-18T17:00:10.000Z",
-        "description": "Half a billion birds traverse the flyway that connects Africa with Europe and Asia. On the Red Sea coast, they're rebuilding their resting spots along that journey."
-      },
-      "score": 6,
-      "category": "planet",
-      "reason": "Wastewater-fed habitats for a major migratory bird flyway",
-      "keptOn": "2026-12-19"
-    },
-    {
-      "item": {
-        "id": "4906a62cab02",
-        "title": "Patients with inherited vision loss retain 100-fold gain in light sensitivity 3 years after gene therapy",
-        "url": "https://medicalxpress.com/news/2026-12-patients-inherited-vision-loss-retain.html",
-        "sourceId": "medicalxpress-genetics",
-        "sourceName": "Medical Xpress",
-        "rssCategories": [],
-        "publishedAt": "2026-12-18T17:00:01.000Z",
-        "description": "The majority of those who received an elevated dose of a gene therapy for a genetic form of blindness called Leber congenital amaurosis type 1 (LCA1) had a 100-fold improvement in light sensitivity that lasted at least three years after treatment, according to data from an ongoing clinical trial. The results were published in JAMA Ophthalmology.",
-        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/sight-1.jpg"
-      },
-      "score": 6,
-      "category": "health",
-      "reason": "Gene therapy gives 100-fold sight sensitivity gain lasting three years",
-      "keptOn": "2026-12-19"
-    },
-    {
-      "item": {
         "id": "af3c51d9a95a",
         "title": "‘Built by Galileo’–the Newly-Discovered Words Changing the History of the Telescope",
         "url": "https://www.goodnewsnetwork.org/built-by-galileo-the-newly-discovered-words-changing-the-history-of-the-telescope/",
@@ -239,57 +208,6 @@
       "category": "science",
       "reason": "Ancient star hints at first stars; real discovery",
       "keptOn": "2026-12-19"
-    },
-    {
-      "item": {
-        "id": "8c14cf57ba61",
-        "title": "UK's first plastic wet wipes ban begins in Wales but enforcement is limited",
-        "url": "https://www.bbc.co.uk/news/articles/cw1mddpmd47po",
-        "sourceId": "bbc-science-environment",
-        "sourceName": "BBC News",
-        "rssCategories": [],
-        "publishedAt": "2026-12-18T06:03:26.000Z",
-        "description": "Welsh ministers say enforcement will be limited until the rest of the UK introduces bans in 2027.",
-        "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6c31/live/f8b12a10-fab9-11f1-b462-6bbda1ac84cb.jpg"
-      },
-      "score": 6,
-      "category": "planet",
-      "reason": "Wales plastic wet wipe ban now in force nationally",
-      "keptOn": "2026-12-18"
-    },
-    {
-      "item": {
-        "id": "0ee800e2afae",
-        "title": "Newly designed Alzheimer's drug restores memory and learning in mice",
-        "url": "https://www.news-medical.net/news/20261217/Newly-designed-Alzheimers-drug-restores-memory-and-learning-in-mice.aspx",
-        "sourceId": "news-medical",
-        "sourceName": "News-Medical",
-        "rssCategories": [],
-        "publishedAt": "2026-12-18T04:16:24.000Z",
-        "description": "A newly designed Alzheimer's drug improves learning and memory to healthy levels in a mouse model of the disease.",
-        "imageUrl": "https://www.news-medical.net/image-handler/picture/2016/3/Artificially_Colored_MRI_Scan_Of_Human_Brain-Daisy_Daisy_a8c5d8bbbf824bc8932308e30187510f-620x480.jpg"
-      },
-      "score": 6,
-      "category": "health",
-      "reason": "Alzheimer's drug restores memory in mice, a striking early result",
-      "keptOn": "2026-12-18"
-    },
-    {
-      "item": {
-        "id": "b6d9ed9251d3",
-        "title": "Rituximab-cyclophosphamide combination speeds disease control in severe lupus",
-        "url": "https://www.news-medical.net/news/20261217/Rituximab-cyclophosphamide-combination-speeds-disease-control-in-severe-lupus.aspx",
-        "sourceId": "news-medical",
-        "sourceName": "News-Medical",
-        "rssCategories": [],
-        "publishedAt": "2026-12-18T03:16:17.000Z",
-        "description": "The findings, published in eClinicalMedicine, provide some of the strongest real-world evidence to date supporting the joint use of rituximab and cyclophosphamide in severe systemic lupus erythematosus (SLE), and suggest that this approach may help patients gain control of their disease more quickly while reducing exposure to steroids.",
-        "imageUrl": "https://www.news-medical.net/image-handler/picture/2014/9/heart_disease_1_12c3ff20f43b43d898bf18f5689e0c7c-620x480.jpg"
-      },
-      "score": 6,
-      "category": "health",
-      "reason": "Lupus treatment combo controls disease faster, reducing steroids",
-      "keptOn": "2026-12-18"
     },
     {
       "item": {
@@ -331,41 +249,6 @@
     },
     {
       "item": {
-        "id": "4c5bd3307de0",
-        "title": "Community service linked to fewer repeat court appearances",
-        "url": "https://phys.org/news/2026-12-community-linked-court.html",
-        "sourceId": "physorg",
-        "sourceName": "Phys.org",
-        "rssCategories": [
-          "Politics & Law"
-        ],
-        "publishedAt": "2026-12-17T23:40:04.000Z",
-        "description": "People who receive a community service order instead of a short prison term are less likely to be convicted again afterward and stay employed longer on average. This is shown by research by associate professor Hilde Wermink and colleagues involving more than 20,000 convicted individuals.",
-        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/fewer-repeat-court-app.jpg"
-      },
-      "score": 6,
-      "category": "progress",
-      "reason": "Study of over 20,000 people: community service reduces reconvictions",
-      "keptOn": "2026-12-18"
-    },
-    {
-      "item": {
-        "id": "a75326d664a3",
-        "title": "Audubon Celebrates the Protection of Kâpânyâw Sîpiy under Moose Cree Law",
-        "url": "https://www.audubon.org/canada/news/audubon-celebrates-protection-of-kapanyaw-sipiy-under-moose-cree-law",
-        "sourceId": "audubon",
-        "sourceName": "Audubon",
-        "rssCategories": [],
-        "publishedAt": "2026-12-17T22:51:37.000Z",
-        "description": "On December 9, 2026, The Moose Cree First Nation declared that Kâpânyâw Sîpiy (the North French River Watershed) will remain free from industrial development. It demonstrates the land..."
-      },
-      "score": 6,
-      "category": "planet",
-      "reason": "Large watershed declared protected from industrial development by First Nation",
-      "keptOn": "2026-12-18"
-    },
-    {
-      "item": {
         "id": "063ff4740ae7",
         "title": "Fossil burrow in Germany yields nearly complete tetrapod skeleton from 294 million years ago",
         "url": "https://phys.org/news/2026-12-fossil-burrow-germany-yields-tetrapod.html",
@@ -381,111 +264,6 @@
       "score": 6,
       "category": "science",
       "reason": "Fossil find pushes early burrowing back 40 million years",
-      "keptOn": "2026-12-18"
-    },
-    {
-      "item": {
-        "id": "2536e755feb6",
-        "title": "Targeted Therapy Shows Durable Responses in HER2-Mutant Lung Cancer",
-        "url": "https://www.insideprecisionmedicine.com/topics/oncology/targeted-therapy-shows-durable-responses-in-her2-mutant-lung-cancer/",
-        "sourceId": "inside-precision-medicine",
-        "sourceName": "Inside Precision Medicine",
-        "rssCategories": [
-          "News & Features",
-          "Oncology",
-          "Precision Medicine",
-          "Topics"
-        ],
-        "publishedAt": "2026-12-17T20:40:58.000Z",
-        "description": "Sevabertinib achieved an objective response in 75% of previously untreated patients with advanced HER2-mutant non-small cell lung cancer.",
-        "detail": "Results from the Phase I/II SOHO-01 clinical trial showed that the oral targeted therapy sevabertinib achieved an objective response in 75% of previously untreated patients with advanced HER2-mutant non-small cell lung cancer (NSCLC). Published in The New England Journal of Medicine , the findings also demonstrated antitumor activity in patients with brain metastases and identified molecular changes that may contribute to treatment resistance. Mutations in the human epidermal growth factor receptor 2 ( HER2 ) gene, occurring in approximately 1–6% of patients with NSCLC, can drive cancer progression by activating signaling pathways that promote cell growth and survival. While the development of HER2-targeted therapies has expanded treatment options for these patients, many eventually experience disease progression. “Targeted therapies have transformed outcomes for patients with HER2-mutant lung cancer, but resistance remains the biggest challenge to achieving long-term disease control,” said principal investigator Xiuning Le, MD, PhD, associate professor of Thoracic/Head and Neck Medical Oncology at The University of Texas MD Anderson Cancer Center. “By identifying the molecular changes that emerge as tumors adapt to treatment, we can begin developing more precise strategies to extend the benefits of targeted therapy and improve outcomes for patients.” Sevabertinib is a tyrosine kinase inhibitor designed to selectively block mutant HER2 signaling while minimizing interference with normal epidermal growth factor receptor (EGFR) signaling. Earlier findings from the SOHO-01 trial supported the drug’s accelerated FDA approval for certain patients with locally advanced or metastatic HER2-mutant NSCLC. The latest results provide further evidence of its potential as a first-line treatment. In the SOHO-01 trial, patients with advanced HER2-mutant NSCLC received 20mg of sevabertinib twice daily. Among 73 previously untreated patients, more than 90% experienced some degree of..."
-      },
-      "score": 6,
-      "category": "health",
-      "reason": "Lung cancer drug shrinks tumors in 75% of patients",
-      "keptOn": "2026-12-18"
-    },
-    {
-      "item": {
-        "id": "60acdd43aee3",
-        "title": "Most Small Near-Earth Asteroids Are Spinning Wildly Fast",
-        "url": "https://www.universetoday.com/articles/most-small-near-earth-asteroids-are-spinning-wildly-fast",
-        "sourceId": "universe-today",
-        "sourceName": "Universe Today",
-        "rssCategories": [],
-        "publishedAt": "2026-12-17T20:39:47.000Z",
-        "description": "Traditionally, people think of asteroids as stoic pieces of rock slowly moving through space. They’re often depicted that way in videos, and for the bigger examples of them in the solar system, that image is largely correct. But at smaller scales, the rules change completely, at least according to a study published in Astronomy & Astrophysics earlier this year by astronomers using the newly commissioned Two-meter Twin Telescope (TTT) at the Teide Observatory in Spain. According to the paper, the vast majority of small asteroids near Earth are rotating extremely quickly.",
-        "imageUrl": "https://www.universetoday.com/article_images/PIA26587_20261217_203929.jpg"
-      },
-      "score": 6,
-      "category": "science",
-      "reason": "Study finds most small near-Earth asteroids spin surprisingly fast",
-      "keptOn": "2026-12-18"
-    },
-    {
-      "item": {
-        "id": "160eae465668",
-        "title": "Greater Weight Loss with Surgery over GLP-1 Medication",
-        "url": "https://www.insideprecisionmedicine.com/topics/precision-medicine/greater-weight-loss-with-surgery-over-glp-1-medication/",
-        "sourceId": "inside-precision-medicine",
-        "sourceName": "Inside Precision Medicine",
-        "rssCategories": [
-          "News & Features",
-          "Patient Care",
-          "Precision Medicine",
-          "Topics"
-        ],
-        "publishedAt": "2026-12-17T19:41:55.000Z",
-        "description": "The participants included over 2.3 million adults with severe obesity across the U.S. to compare the total body weight loss between the MBS and GLP-1 RA therapies in adults after two years.",
-        "detail": "Obesity is a challenging chronic health condition that is linked to heart disease, stroke, some cancers, and sleep apnea among other conditions. The number of options which can help individuals lose weight is growing. Comparisons of the effectiveness of these treatment options is vital for healthcare professionals as well as patients. Researchers from the University of California San Diego School of Medicine recently published a two-year study in JAMA Surgery comparing surgery for weight loss to medicinal intervention. The authors wrote, “Both metabolic and bariatric surgery (MBS) and glucagon-like peptide-1 receptor agonists (GLP-1 RAs) are effective treatments for obesity, but comparative effectiveness data across specific procedures and pharmacologic agents are limited.” “Patients and physicians have more effective anti-obesity treatment options than ever before, but there has been limited information comparing these therapies in real-world clinical settings,” said first author Nicholas Neel, MD, general surgery resident at UC San Diego School of Medicine. “This study provides a clearer picture of what patients can expect from surgery and medications outside highly controlled clinical trials.” Neel and his colleagues obtained and analyzed national electronic health records from the Epic Cosmos database from January 2016 through December 2025. The participants included over 2.3 million adults with severe obesity—defined in the study as a body mass index of over 35—across the United States to compare the total body weight loss between the MBS and GLP-1 RA therapies in adults after two years. Patients with prior MBS, diabetes, or concurrent dual-cohort membership were excluded from the analysis. Of the 2,350,768 patients in the study, “230,467 (9.8%) underwent MBS and 2,120,301 (90.2%) initiated GLP-1 RA therapy. Among those receiving GLP-1 RAs, semaglutide was most commonly prescribed (1,306,963 [61.6%]), followed by combination therapy (431,971 [20.4%]),..."
-      },
-      "score": 6,
-      "category": "health",
-      "reason": "Large study of 2.3 million adults on obesity treatments",
-      "keptOn": "2026-12-18"
-    },
-    {
-      "item": {
-        "id": "ea13e7893c7b",
-        "title": "Claude uncovers tens of thousands of wild biological clues across the tree of life",
-        "url": "https://interestingengineering.com/ai-robotics/claude-conjectures-genome-search-biological-discoveries",
-        "sourceId": "interesting-engineering",
-        "sourceName": "Interesting Engineering",
-        "rssCategories": [
-          "AI and Robotics",
-          "Health"
-        ],
-        "publishedAt": "2026-12-17T19:40:38.000Z",
-        "description": "Anthropic says its Claude models have identified tens of thousands of promising biological discoveries. They...",
-        "detail": "Anthropic says its Claude models have identified tens of thousands of promising biological discoveries. They were derived from publicly available genomic data and could point researchers towards new molecular tools and previously overlooked biological processes. The company has published a catalog called ‘Claude Conjectures’ covering organisms across the tree of life, spanning bacteria and viruses to animals and humans. Anthropic stresses that the findings remain unconfirmed. The entries present evidence supporting specific claims and outline experiments that could establish whether they hold up. Unusual genetic codes emerge Claude has identified potential biological systems that interpret genetic sequences differently. Most organisms read genetic information in groups of three DNA letters, but some candidates appear to read four, eight, or even 16 letters together. Other findings hint at viruses that use unfamiliar DNA letters and bacteria that incorporate previously unrecognized amino acids. We’ve worked with Claude to produce tens of thousands of candidate discoveries in molecular biology. We’re now sharing the first several hundred of these Claude Conjectures—and providing up to $100m in grant funding for scientists to test them. https://t.co/HtT3We1ZCj pic.twitter.com/kA71HFnQiu , Anthropic (@AnthropicAI) December 17, 2026 Another discovery involves human cells and their handling of RNA, which challenges our understanding. Researchers have long understood that viral enzymes break down RNA when cells detect viral infections. Anthropic’s research identified evidence that the human cells may actually stitch some of these RNA fragments together after antiviral enzymes break them apart. The newly formed molecule can then help alert the immune system to a viral infection. The catalog also identifies a bacterium that may rewrite sections of its genetic material using 137 stored DNA templates. Such biological mechanisms could offer researchers new approaches to...",
-        "imageUrl": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/Anthropic-claude-conjectures-biological-discoveries-genomic-research.jpg"
-      },
-      "score": 6,
-      "category": "science",
-      "reason": "AI finds tens of thousands of possible biological discoveries",
-      "keptOn": "2026-12-18"
-    },
-    {
-      "item": {
-        "id": "3dc2fedc0250",
-        "title": "Physicists Beamed Light From a Flying Plane to a Single Atom in a Quantum Internet First",
-        "url": "https://www.zmescience.com/science/physics/light-flying-plane-single-atom/",
-        "sourceId": "zme-science",
-        "sourceName": "ZME Science",
-        "rssCategories": [
-          "News",
-          "Physics",
-          "quantum computers",
-          "quantum encryption",
-          "quantum internet"
-        ],
-        "publishedAt": "2026-12-17T19:08:39.000Z",
-        "description": "It's a closer to building a quantum internet that spans the planet.",
-        "imageUrl": "https://cdn.zmescience.com/wp-content/uploads/2026/12/ross-parmly-rf6ywHVkrlY-unsplash.jpg"
-      },
-      "score": 6,
-      "category": "science",
-      "reason": "First light sent from a plane to an atom; quantum",
       "keptOn": "2026-12-18"
     },
     {
@@ -526,23 +304,6 @@
     },
     {
       "item": {
-        "id": "93c9ffed0af0",
-        "title": "mRNA Vaccine May Delay Bladder Cancer’s Return",
-        "url": "https://humanprogress.org/mrna-vaccine-may-delay-bladder-cancers-return/",
-        "sourceId": "human-progress",
-        "sourceName": "Human Progress",
-        "rssCategories": [],
-        "publishedAt": "2026-12-17T18:45:16.000Z",
-        "description": "“An experimental mRNA vaccine appeared to delay bladder cancer from returning in an early analysis of a clinical trial, the therapy’s developers, Merck and Moderna, announced on Thursday. The preliminary results come from an ongoing midstage study that is not designed to provide conclusive evidence of whether the therapy is effective. The early look at...",
-        "detail": "“An experimental mRNA vaccine appeared to delay bladder cancer from returning in an early analysis of a clinical trial, the therapy’s developers, Merck and Moderna, announced on Thursday. The preliminary results come from an ongoing midstage study that is not designed to provide conclusive evidence of whether the therapy is effective. The early look at the results offers hope — but not yet proof — that an approach that has generated huge investment and excitement may work against multiple cancers. Merck and Moderna announced the interim results in a news release, without providing numbers that would indicate how much patients appear to have benefited. The results have not yet undergone statistical analysis or peer review in a medical journal.” From New York Times ."
-      },
-      "score": 6,
-      "category": "health",
-      "reason": "Early cancer vaccine trial results for a common cancer, not",
-      "keptOn": "2026-12-18"
-    },
-    {
-      "item": {
         "id": "a36dc4fe0667",
         "title": "Simple treatment could help more women keep their breast implants after cancer surgery",
         "url": "https://medicalxpress.com/news/2026-12-simple-treatment-women-breast-implants.html",
@@ -558,51 +319,6 @@
       "score": 6,
       "category": "health",
       "reason": "Antibiotic washing cuts implant loss by a third for many",
-      "keptOn": "2026-12-18"
-    },
-    {
-      "item": {
-        "id": "83fb547c3848",
-        "title": "Selections from 2026: A Single Mysterious Emission Line",
-        "url": "https://aasnova.org/2026/12/17/selections-from-2026-a-single-mysterious-emission-line/",
-        "sourceId": "aas-nova",
-        "sourceName": "AAS Nova",
-        "rssCategories": [
-          "Features",
-          "Highlights",
-          "early universe",
-          "galaxies",
-          "JWST",
-          "spectroscopy"
-        ],
-        "publishedAt": "2026-12-17T17:00:56.000Z",
-        "description": "Using a new observing mode designed to spot faint high-redshift emission lines, JWST discovered a never-before-seen source in one of the best-studied patches of the sky.",
-        "detail": "Editor’s Note: For the remainder of 2026, we’ll be looking at a few selections that we haven’t yet discussed on AAS Nova from among the most-downloaded articles published in AAS journals this year. The usual posting schedule will resume on 4 January 2027. A Single Line Emitter Identified in an Unbiased Search with JWST/NIRSpec: Multiobject Coronagraphy for Slitless Spectroscopy Published September 2026 Main takeaway: Spectrum of the emission-line source (top) and detector images of the emission line in stacks of four exposures each (bottom). Click to enlarge. [Huberty et al 2026] Mason S. Huberty (University of Minnesota) and collaborators discovered an unknown object in one of the most studied areas of the sky: the Hubble Ultra Deep Field. Using a novel JWST observing mode that blocks light from bright nearby objects, the team recorded a single emission line from a new source on two occasions. The identity of this source is unknown. Why it’s interesting: The team detected a bright emission line at 1.60 microns using JWST’s Near-Infrared Spectrograph (NIRSpec). Earlier observations with JWST and the Hubble Space Telescope show no source at the same position. The authors explored possible identities for the emission-line source, considering transient phenomena like supernovae as well as steady sources like starburst galaxies. Despite considering scenarios ranging from a flaring star within the Milky Way to a galaxy at z = 12.2 (roughly 300–400 million years after the Big Bang), the team didn’t find any satisfactory explanations for the data. Follow-up spectroscopic observations that reveal other emission lines, or spectroscopy with NIRSpec’s integral field unit, may help to establish the identity of the source in the future. More about the novel observing mode: The newly described Multiobject Coronagraphy for Slitless Spectroscopy (MOCSS) observing mode uses NIRSpec in a new way. In NIRSpec’s standard multi-object spectroscopy mode, the instrument’s 250,000 tiny...",
-        "imageUrl": "https://aasnova.org/wp-content/uploads/2026/12/potm2507a.jpg"
-      },
-      "score": 6,
-      "category": "science",
-      "reason": "JWST finds never-before-seen cosmic source, a real discovery",
-      "keptOn": "2026-12-18"
-    },
-    {
-      "item": {
-        "id": "0c187af109aa",
-        "title": "MIT robot spins 10.7-foot seaweed dome using 175 times less material than foil",
-        "url": "https://interestingengineering.com/ai-robotics/mit-robot-seaweed-dome-aluminum-frame",
-        "sourceId": "interesting-engineering",
-        "sourceName": "Interesting Engineering",
-        "rssCategories": [
-          "AI and Robotics"
-        ],
-        "publishedAt": "2026-12-17T16:36:11.000Z",
-        "description": "Researchers at the MIT Media Lab have used a robotic arm to spin seaweed-derived fibers...",
-        "detail": "Researchers at the MIT Media Lab have used a robotic arm to spin seaweed-derived fibers into a translucent dome that needs roughly 175 times less material than a standard lightweight building film, MIT News said. However, the membrane is fragile and water-soluble, so it’s best used for interiors and exhibitions for now. The project is called Electrospun Architecture, and it is developed by the lab’s Critical Matter group, led by Assistant Professor Behnaz Farahi. A robot applies high voltage to a water-based solution containing sodium alginate, which is a substance extracted from brown algae. Electric fields pull the liquid into nanofibers, which settle across a reusable aluminum frame. The lab describes the work as scaling the technique up from laboratory samples under 3.3 feet (one meter). The result, called the Electrospun Pavilion, is a dome 10.7 feet (3.25 meters) wide and 7.4 feet (2.25 meters) tall. About 8.5 fluid ounces (250 milliliters) of solution made roughly 112 square feet (10.4 square meters) of membrane, according to the lab’s project page. MIT robot spins seaweed building material The team’s seaweed building material is a mixture of sodium alginate and polyethylene oxide in water. Bent aluminum rods in the frame concentrate the electric field, and the robot’s orbiting motion sets how the fibers line up, according to the ACADIA paper . The robot is a UR20 arm with a syringe pump, and the fibers measure 0.1 to 1.5 micrometers across, the lab’s page said. The shape of the membrane forms from electrostatic attraction and fiber tension rather than from a preset digital design. The robot’s power supply draws less than one watt, according to MIT’s release , and the project page says it reaches up to 20 kilovolts. The dome structure combines the seaweed-based fibers with fibers of polyvinyl alcohol, a synthetic polymer. It is split into 14 sections using 14 interlocking ribs and nylon cables. The lab’s light-transmission measurements show that the dome’s...",
-        "imageUrl": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/MIT.jpg"
-      },
-      "score": 6,
-      "category": "science",
-      "reason": "Seaweed-fiber dome uses 175 times less material than foil",
       "keptOn": "2026-12-18"
     },
     {
@@ -662,69 +378,6 @@
     },
     {
       "item": {
-        "id": "05c24db6edbb",
-        "title": "Asteroid Bennu sample contains molecules tied to DNA, RNA, and cellular energy",
-        "url": "https://www.thebrighterside.news/post/asteroid-bennu-sample-contains-molecules-tied-to-dna-rna-and-cellular-energy/",
-        "sourceId": "the-brighter-side-of-news",
-        "sourceName": "The Brighter Side of News",
-        "rssCategories": [
-          "Discoveries",
-          "Global Good",
-          "Good News",
-          "Space",
-          "asteroid Bennu",
-          "asteroid samples",
-          "astrobiology",
-          "ATP",
-          "DNA",
-          "NASA",
-          "organic molecules",
-          "origin of life",
-          "OSIRIS-REx",
-          "phosphoesters",
-          "Phosphorus",
-          "prebiotic chemistry",
-          "Research",
-          "RNA",
-          "Science",
-          "Space News",
-          "triphosphate",
-          "University of Arizona"
-        ],
-        "publishedAt": "2026-12-17T15:07:00.000Z",
-        "description": "Bennu samples contain triphosphate and phosphoester bonds, revealing how an ancient asteroid could assemble key building blocks for life.",
-        "detail": "Scientists have found phosphorus bonded into complex organic molecules in material returned from asteroid Bennu, completing a key part of the chemical inventory used by life on Earth. The sample contains triphosphate, the phosphate chain at the center of ATP, along with phosphoester bonds that help form DNA and RNA. The findings show that Bennu’s parent body hosted water-rich chemistry capable of assembling life’s building blocks, but they do not show that life existed there. Life depends on a precise chemical toolkit. Amino acids, nucleobases, sugars, phosphorus compounds: each has a job, and the system does not forgive substitutions. Bennu had supplied almost the whole set, but the phosphorus was still missing from the relevant structures. That gap mattered. Phosphorus stores energy in ATP and ties sugars together in DNA and RNA. Finding a phosphorus mineral would establish its presence. Finding phosphorus already bonded into biological-style molecules would be something much more interesting: chemistry that had begun doing useful work. The Ryugu sample offers a related comparison, with its own record of genetic building blocks. Researchers on NASA’s OSIRIS-REx sample team, led by the University of Arizona planetary scientist Dante Lauretta, now say they have found them. The results appear in Nature and Nature Astronomy . All the molecular building blocks of adenosine triphosphate (ATP), the primary energy-carrying molecule in living cells, have now been identified in samples collected from the asteroid Bennu by NASA’s OSIRIS-REx mission. (CREDIT: NASA Goddard/OSIRIS-REx/Dan Gallagher) The discovery builds on earlier Bennu work, including studies of its organic chemistry and the ancient salty water that altered its parent body. The new results push the story further, from raw materials toward molecular arrangements that biology could use. The missing phosphorus link OSIRIS-REx delivered 121.6 grams of Bennu material to Earth in 2023. That is a miserly serving by...",
-        "imageUrl": "https://www.thebrighterside.news/uploads/2026/12/Bennu-1.webp?auto=webp"
-      },
-      "score": 6,
-      "category": "science",
-      "reason": "Asteroid samples hold life-building molecules, a notable discovery about origins",
-      "keptOn": "2026-12-18"
-    },
-    {
-      "item": {
-        "id": "7d466ed5777a",
-        "title": "BYD takes Nürburgring production EV record back from Porsche in 6:50",
-        "url": "https://electrek.co/2026/12/17/byd-denza-z-nurburgring-production-ev-record-porsche/",
-        "sourceId": "electrek",
-        "sourceName": "Electrek",
-        "rssCategories": [
-          "News",
-          "byd",
-          "china",
-          "porsche"
-        ],
-        "publishedAt": "2026-12-17T14:09:34.000Z",
-        "description": "BYD holds the Nürburgring production EV record again. Its Denza Z lapped the Nordschleife in 6:50.964, which is 4.6 seconds quicker than the Porsche Taycan Turbo GT that took the title this spring. The Nürburgring confirmed the time today, but the lap happened back on September 23. It’s the second BYD car to hold the record in 14 months. more…",
-        "imageUrl": "https://electrek.co/wp-content/uploads/sites/3/2026/12/BYD-Denza-Z-Racing-Nurburgring-record.jpg?quality=82&strip=all&w=1600"
-      },
-      "score": 6,
-      "category": "energy",
-      "reason": "Record-setting production EV lap; striking but narrow",
-      "keptOn": "2026-12-18"
-    },
-    {
-      "item": {
         "id": "ad08f1453c71",
         "title": "Ancient galaxy holds gas made almost entirely of material from the Big Bang",
         "url": "https://www.earth.com/space/ancient-galaxy-holds-gas-made-almost-entirely-of-material-from-the-big-bang/",
@@ -741,26 +394,6 @@
       "score": 6,
       "category": "science",
       "reason": "Pristine Big Bang gas galaxy; a discovery changing knowledge",
-      "keptOn": "2026-12-18"
-    },
-    {
-      "item": {
-        "id": "e0f5fdc036b4",
-        "title": "MIT’s new method turns beach-clogging seaweed into lightweight building materials",
-        "url": "https://interestingengineering.com/innovation/seaweed-turned-into-ultralight-building-domes",
-        "sourceId": "interesting-engineering",
-        "sourceName": "Interesting Engineering",
-        "rssCategories": [
-          "Innovation"
-        ],
-        "publishedAt": "2026-12-17T13:22:37.000Z",
-        "description": "MIT Media Lab researchers have created a new building method that uses electricity to turn...",
-        "detail": "MIT Media Lab researchers have created a new building method that uses electricity to turn excess coastal seaweed into ultralight building skins. The team at the lab’s Critical Matter group, led by Assistant Professor Behnaz Farahi, is turning excess algae into paper-thin architectural membranes. The project has been dubbed Electrospun Architecture. It was recently unveiled at the 2026 Association for Computer Aided Design in Architecture (ACADIA) conference in late October. This circular building method relies on robotic electrospinning to weave waste brown algae into ultralight membranes stretched over reusable metal frames. “Electrospun Architecture shows that invisible forces, conditioned by a reusable metal structure and choreographed by a robot, can turn coastal surplus into interior architectural enclosures,” the researchers stated. Spinning seaweed into building Warming oceans are causing massive pileups of rotting brown seaweed on beaches worldwide, forcing coastal towns to spend heavily on cleanup. At the same time, the construction industry consumes nearly half of the planet’s extracted raw materials and accounts for 37 percent of global emissions. This raises the intriguing possibility of repurposing that coastal waste as a sustainable material for building our roofs. The MIT system looks more like a giant spider spinning a high-tech web than a regular construction site. A UR20 robotic arm moves inside a metal frame, carrying a syringe pump and a high-voltage power supply that can deliver up to 20 kilovolts. It shoots out a liquid blend of water, polyethylene oxide, and sodium alginate, which is a natural compound extracted from brown algae. Electric fields grab those microscopic, charged threads and pull them straight across the frame. Construction depends on digital blueprints and heavy materials like steel and concrete. Farahi’s method naturally shapes the structure through electrostatic attraction and fiber tension as it forms. Proof of concept The...",
-        "imageUrl": "https://www.youtube.com/embed/0PccVaeMCQM"
-      },
-      "score": 6,
-      "category": "science",
-      "reason": "Clever reuse of beach seaweed as building material",
       "keptOn": "2026-12-18"
     },
     {
@@ -848,38 +481,6 @@
     },
     {
       "item": {
-        "id": "f97667efff43",
-        "title": "Offshore windfarm delivers power to UK grid for first time",
-        "url": "https://www.energylivenews.com/2026/12/17/offshore-windfarm-delivers-power-to-uk-grid-for-first-time/",
-        "sourceId": "energy-live-news",
-        "sourceName": "Energy Live News",
-        "rssCategories": [
-          "Generation",
-          "Infrastructure",
-          "Net Zero",
-          "Renewable Energy",
-          "East Anglia THREE",
-          "grid",
-          "National Grid",
-          "net-zero",
-          "offshore",
-          "Renewable energy",
-          "ScottishPower",
-          "UK",
-          "uk supply chain",
-          "windfarm"
-        ],
-        "publishedAt": "2026-12-17T09:00:00.000Z",
-        "description": "The milestone comes as construction continues with a goal of 1.4GW capacity",
-        "detail": "The first power from the East Anglia THREE offshore windfarm has been delivered to the UK grid. The milestone comes as construction of the £4 billion project, one of the largest in the world, continues with a total of 85 turbines and more than 1.2GW of the planned 1.4GW capacity installed. When fully operational, the turbines are expected to produce enough electricity to power more than 1.3 million homes , which joint owner ScottishPower Renewables says will provide greater energy security for the UK. Charlie Jordan, ScottishPower Renewables CEO, said: “Generating first power is a really special moment for ScottishPower, Masdar and everyone involved in East Anglia THREE as we begin that transition from windfarm construction to operation and all the different elements come together to bring the project to life. This milestone is what it’s all about – powering our homes and businesses with homegrown, clean energy.” Almost £2 billion has been invested in the UK supply chain across all stages of THREE’s construction. The facility is ScottishPower’s first windfarm to use high-voltage direct current (HVDC), with energy transmitted from the southern North Sea to the onshore converter station at Bramford, where it connects to the national grid."
-      },
-      "score": 6,
-      "category": "energy",
-      "reason": "Large offshore windfarm delivers first power to UK grid",
-      "keptOn": "2026-12-17"
-    },
-    {
-      "item": {
         "id": "319e8c341469",
         "title": "Webb finds unexpected flares among young worlds in Orion",
         "url": "https://www.earth.com/space/webb-finds-unexpected-flares-among-young-worlds-in-orion/",
@@ -933,22 +534,6 @@
     },
     {
       "item": {
-        "id": "b743917c55ab",
-        "title": "US Moves to Lift Ban on Supersonic Land Flights",
-        "url": "https://humanprogress.org/us-moves-to-lift-ban-on-supersonic-land-flights/",
-        "sourceId": "human-progress",
-        "sourceName": "Human Progress",
-        "rssCategories": [],
-        "publishedAt": "2026-12-17T00:57:28.000Z",
-        "description": "“US lawmakers on Monday gave final approval to legislation requiring the ​government to lift the more than 50-year ban on supersonic air ‌travel over land. The legislation requires the Federal Aviation Administration to write rules ending the ban within two years, provided no sonic boom reaches the ground. In June, the FAA proposed ​the first..."
-      },
-      "score": 6,
-      "category": "progress",
-      "reason": "Congress passes bill ending 50-year supersonic land flight ban",
-      "keptOn": "2026-12-17"
-    },
-    {
-      "item": {
         "id": "caa922ea108a",
         "title": "Peptide cuts weight and appetite — without side effects of GLP-1 drugs",
         "url": "https://www.nature.com/articles/d41586-026-04072-1",
@@ -987,59 +572,6 @@
     },
     {
       "item": {
-        "id": "b04eef05c702",
-        "title": "Illinois becomes first state to shield biomarker data from discrimination",
-        "url": "https://medicalxpress.com/news/2026-12-illinois-state-shield-biomarker-discrimination.html",
-        "sourceId": "medicalxpress",
-        "sourceName": "Medical Xpress",
-        "rssCategories": [],
-        "publishedAt": "2026-12-16T23:00:05.000Z",
-        "description": "A law that makes Illinois the first state to extend privacy and anti-discrimination protections to patient biomarker information goes into effect in January, a landmark development that can provide an example for other states and federal policy.",
-        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/gsu-researcher-examine.jpg"
-      },
-      "score": 6,
-      "category": "progress",
-      "reason": "State law shields patients from biomarker discrimination, a first",
-      "keptOn": "2026-12-17"
-    },
-    {
-      "item": {
-        "id": "69dbe78d4fb1",
-        "title": "New TB antibiotic ‘just has to look at mycobacteria and they die’",
-        "url": "https://news.mcmaster.ca/tb-antibiotic-saskemycin-just-has-to-look-at-mycobacteria-and-they-die/",
-        "sourceId": "mcmaster-university",
-        "sourceName": "McMaster University",
-        "rssCategories": [
-          "Health & Medicine",
-          "Health Sciences"
-        ],
-        "publishedAt": "2026-12-16T21:09:35.000Z",
-        "description": "Researchers at McMaster University have discovered a new type of antibiotic that can selectively target mycobacteria, a group of bacteria responsible for tuberculosis and other serious infectious diseases. The new drug candidate, which researchers have named saskemycin after discovering it in a bacterial isolate from soil collected from a farmer’s field in Saskatchewan, is the [...] Read More...",
-        "detail": "Researchers at McMaster University have discovered a new type of antibiotic that can selectively target mycobacteria, a group of bacteria responsible for tuberculosis and other serious infectious diseases. The new drug candidate, which researchers have named saskemycin after discovering it in a bacterial isolate from soil collected from a farmer’s field in Saskatchewan, is the first of its kind: a completely new type of molecule that attacks bacteria in a way that no existing antibiotic does. Published today in the prestigious journal Nature , the findings show that saskemycin is exceptionally potent against Mycobacterium tuberculosis and related bacteria, offering a promising starting point in the development of more effective tuberculosis treatments. “Saskemycin is the most potent antibiotic that we’ve ever isolated in my lab,” says Gerry Wright, a professor of biochemistry and biomedical sciences at McMaster and principal investigator on the new study. “It just has to look at mycobacteria and they die.” Although tuberculosis is well-controlled in several parts of the world, “it remains the deadliest bacterial disease on the planet” due to its prevalence in under-resourced settings, including Northern Canada, Wright says. In fact, according to the World Health Organization , tuberculosis claimed 1.13 million lives last year, and it is estimated that one-quarter of the global population currently has a latent — or asymptomatic — tuberculosis infection. At the same time, Wright says the emergence of extensively drug-resistant tuberculosis threatens the effectiveness of our current treatments and underscores the need for new ones. Finding saskemycin The discovery of saskemycin was more than a dozen years in the making, dating back to the early 2010s. Wright had been in dialogue with collaborator Deborah Hung, co-director of the Infectious Disease and Microbiome Program at the Broad Institute of MIT and Harvard, about working together on solutions to address..."
-      },
-      "score": 6,
-      "category": "health",
-      "reason": "New antibiotic class kills tuberculosis bacteria in lab; early but",
-      "keptOn": "2026-12-17"
-    },
-    {
-      "item": {
-        "id": "aacd0a730ca2",
-        "title": "See Glen Canyon’s Stunning Ecosystem Reborn as Lake Powell Shrinks From Drought",
-        "url": "https://www.audubon.org/magazine/glen-canyon-ecosystem-reborn-lake-powell-drought",
-        "sourceId": "audubon",
-        "sourceName": "Audubon",
-        "rssCategories": [],
-        "publishedAt": "2026-12-16T20:45:08.000Z",
-        "description": "When ecologist Seth Arens first trekked through the Glen Canyon region in 2018, he wasn’t sure what to expect: Much of the landscape had been underwater for nearly a half-century. The federal..."
-      },
-      "score": 6,
-      "category": "planet",
-      "reason": "Glen Canyon ecosystem regrowing as a large reservoir shrinks",
-      "keptOn": "2026-12-17"
-    },
-    {
-      "item": {
         "id": "4067e65a1352",
         "title": "Landmark Study Reveals Most Detailed Whole-Brain Blueprint of Neuronal Connectivity",
         "url": "https://www.genengnews.com/topics/translational-medicine/landmark-study-reveals-most-detailed-whole-brain-blueprint-of-neuronal-connectivity/",
@@ -1061,44 +593,6 @@
     },
     {
       "item": {
-        "id": "75c9009942a4",
-        "title": "Injectable Hydrogel Enables Targeted Chemoimmunotherapy for Glioblastoma",
-        "url": "https://www.insideprecisionmedicine.com/topics/oncology/injectable-hydrogel-enables-targeted-chemoimmunotherapy-for-glioblastoma/",
-        "sourceId": "inside-precision-medicine",
-        "sourceName": "Inside Precision Medicine",
-        "rssCategories": [
-          "News & Features",
-          "Oncology",
-          "Topics",
-          "Translational Research"
-        ],
-        "publishedAt": "2026-12-16T20:32:24.000Z",
-        "description": "A single dose of the drug-loaded hydrogel eliminated established tumors in at least 86% of mice across two glioblastoma models and generated lasting immune protection against further tumor growth.",
-        "detail": "Scientists have developed an injectable hydrogel that delivers a combination of chemotherapy and immunotherapy drugs directly to brain tumors, bypassing the blood-brain barrier and stimulating an antitumor immune response. In a study published today in Science Translational Medicine , a single dose of the drug-loaded hydrogel eliminated established tumors in at least 86% of mice across two models of glioblastoma and generated lasting immune protection against further tumor growth. Glioblastoma is a highly aggressive form of brain cancer; despite treatment with surgery, chemotherapy and radiation therapy, median survival is still only 15 months. The cancer almost always recurs, as tumor cells infiltrate the surrounding brain tissue, making it difficult to eliminate them without damaging healthy tissue. Developing drug-based therapies to target these residual cancer cells is particularly challenging due to the blood-brain barrier, and existing local drug delivery technologies show limitations in their ability to control drug release and penetration into the surrounding tissue. In addition, glioblastoma creates an immunosuppressive environment that reduces the efficacy of immunotherapies. To overcome these barriers, researchers from the Massachusetts Institute of Technology (MIT), Brigham and Women’s Hospital and Johns Hopkins University developed a hydrogel that adheres to brain tissue and delivers three anticancer drugs with complementary mechanisms of action. The first component is doxorubicin, a chemotherapy drug that induces immunogenic cell death, causing dying cancer cells to release tumor antigens and signals that alert the immune system. The second consists of nanoparticles carrying cyclic dinucleotides, which activate the stimulator of interferon genes (STING) pathway to promote immune cell recruitment and activation. The third is an anti-PD-1 checkpoint inhibitor that restores the ability of T cells to recognize and attack cancer. Together, these three..."
-      },
-      "score": 6,
-      "category": "health",
-      "reason": "Single dose cleared glioblastoma tumors in most mice",
-      "keptOn": "2026-12-17"
-    },
-    {
-      "item": {
-        "id": "723d63eecc05",
-        "title": "How Gene Therapy Is Helping Deaf Children Hear for the First Time",
-        "url": "https://www.ucsf.edu/news/2026/12/433111/how-gene-therapy-helping-deaf-children-hear-first-time",
-        "sourceId": "ucsf-news",
-        "sourceName": "UCSF",
-        "rssCategories": [],
-        "publishedAt": "2026-12-16T20:06:29.000Z",
-        "description": "How Gene Therapy Is Helping Deaf Children Hear for the First Time kquintanilla Wed, 12/16/2026 - 12:06"
-      },
-      "score": 6,
-      "category": "health",
-      "reason": "First gene therapy restoring hearing in deaf children",
-      "keptOn": "2026-12-18"
-    },
-    {
-      "item": {
         "id": "cdfc5a6ef6fc",
         "title": "A finger prick and a smartphone could help track heart failure at home",
         "url": "https://medicalxpress.com/news/2026-12-finger-smartphone-track-heart-failure.html",
@@ -1112,45 +606,6 @@
       "score": 6,
       "category": "health",
       "reason": "Smartphone-readable home test could reach many heart patients",
-      "keptOn": "2026-12-17"
-    },
-    {
-      "item": {
-        "id": "c82fc84b114e",
-        "title": "The theory that Neanderthals were cannibals may be all wrong",
-        "url": "https://www.scientificamerican.com/article/the-theory-that-neanderthals-were-cannibals-may-be-all-wrong/",
-        "sourceId": "scientific-american",
-        "sourceName": "Scientific American",
-        "rssCategories": [],
-        "publishedAt": "2026-12-16T19:00:00.000Z",
-        "description": "Cut marks on Neanderthal bones differ from those made on the bones of reindeer butchered by these ancient hominins"
-      },
-      "score": 6,
-      "category": "learning",
-      "reason": "Study revises a major long-held theory about Neanderthals",
-      "keptOn": "2026-12-17"
-    },
-    {
-      "item": {
-        "id": "faafe45dfb7f",
-        "title": "Submerged Bronze Age Harbor Town Mapped",
-        "url": "https://archaeology.org/news/2026/12/16/submerged-bronze-age-harbor-town-mapped/",
-        "sourceId": "archaeology-magazine",
-        "sourceName": "Archaeology Magazine",
-        "rssCategories": [
-          "News",
-          "Bronze Age",
-          "Israel",
-          "Tel Nami",
-          "underwater"
-        ],
-        "publishedAt": "2026-12-16T19:00:00.000Z",
-        "description": "HAIFA, ISRAEL—Researchers led by Marko Runjajić of the University of Haifa have surveyed Tel Nami,...",
-        "detail": "HAIFA, ISRAEL—Researchers led by Marko Runjajić of the University of Haifa have surveyed Tel Nami, a submerged Bronze Age town off the coast of Israel in Neve Yam Bay, Phys.org reports. Stone foundations thought to have supported the mudbrick walls of residences were identified in the shallow water. Recesses in these structures may have been used as doors. To the northeast, three stone tombs were found. The team thinks these may have been part of a larger cemetery, some of which is still above water. Ten stone anchors were uncovered near two walls made of large boulders that may have supported maritime activities. “Submerged structures in the Neve Yam Bay provide key elements for appreciating the spatial distribution of the multiperiod harbor town of Tel Nami,” the researchers explained. Read the original scholarly article about this research in Antiquity . To read about traces of a sunken port town along Greece’s Saronic Gulf, go to “ The Unexpected World of the Odyssey : Maritime Mycenaean s.”"
-      },
-      "score": 6,
-      "category": "learning",
-      "reason": "Mapped submerged Bronze Age harbor town, a vivid archaeology find",
       "keptOn": "2026-12-17"
     },
     {
@@ -1219,25 +674,6 @@
     },
     {
       "item": {
-        "id": "f14ec4c5de82",
-        "title": "BMW can’t build the new iX3 fast enough after a record start",
-        "url": "https://electrek.co/2026/12/16/bmw-cant-build-new-ix3-fast-enough-after-record-start/",
-        "sourceId": "electrek",
-        "sourceName": "Electrek",
-        "rssCategories": [
-          "News"
-        ],
-        "publishedAt": "2026-12-16T17:29:14.000Z",
-        "description": "BMW’s new iX3 is off to a record-breaking start, and it looks like the automaker has its hands full trying to keep up. It took less than a year for BMW to build its 100,000th iX3, marking the fastest production ramp-up in company history. With 800-volt technology, 400 kW fast charging, and over 430 miles of range, it’s easy to see why BMW’s first Neue Klasse EV is getting so much attention. more…",
-        "imageUrl": "https://electrek.co/wp-content/uploads/sites/3/2026/11/BMW-iX3-real-world-range.jpg?quality=82&strip=all&w=1600"
-      },
-      "score": 6,
-      "category": "energy",
-      "reason": "Record 100,000 EV production ramp, fastest in company history",
-      "keptOn": "2026-12-17"
-    },
-    {
-      "item": {
         "id": "8597ccb4b9fb",
         "title": "Nanotechnology brings lab-grade heart failure testing to smartphones",
         "url": "https://www.news-medical.net/news/20261216/Nanotechnology-brings-lab-grade-heart-failure-testing-to-smartphones.aspx",
@@ -1289,48 +725,6 @@
       "score": 6,
       "category": "science",
       "reason": "Evidence of an ancient galactic collision sparking star birth",
-      "keptOn": "2026-12-17"
-    },
-    {
-      "item": {
-        "id": "085320fae95d",
-        "title": "'Bioblitz' races to document the coast's hidden life",
-        "url": "https://phys.org/news/2026-12-bioblitz-document-coast-hidden-life.html",
-        "sourceId": "physorg-biology",
-        "sourceName": "Phys.org",
-        "rssCategories": [
-          "Marine Biology"
-        ],
-        "publishedAt": "2026-12-16T16:40:08.000Z",
-        "description": "Standing calf-deep in surging tides, scientists working out of Stanford's Hopkins Marine Station collected more than 2,000 specimens representing species from marine algae to tiny worms, amphipods and other invertebrates during a weeklong \"bioblitz\" earlier this month. The field sampling event was part of the California Intertidal Biodiversity DNA Barcode Library Project, a large-scale effort to catalog the diversity of life along the state's 1,100 miles (1,770 kilometers) of coastline.",
-        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/bioblitz-races-to-docu.jpg"
-      },
-      "score": 6,
-      "category": "planet",
-      "reason": "Statewide coastline biodiversity census across 1,100 miles of California",
-      "keptOn": "2026-12-17"
-    },
-    {
-      "item": {
-        "id": "ded40e55b858",
-        "title": "Instant Solar Farms Are Coming For Your Fossil Fuels (Just Add Robots)",
-        "url": "https://cleantechnica.com/2026/12/16/ai-robots-solar-farms-fast-construction-worker-safety/",
-        "sourceId": "cleantechnica",
-        "sourceName": "CleanTechnica",
-        "rssCategories": [
-          "Clean Power",
-          "Solar Energy",
-          "Solar Power Plants",
-          "AES",
-          "AI",
-          "Robotics"
-        ],
-        "publishedAt": "2026-12-16T16:36:19.000Z",
-        "description": "AI-enabled robots are building solar farms faster than ever before, signaling that the US solar industry will continue to outpace other energy resources for new capacity additions to the nation's grid."
-      },
-      "score": 6,
-      "category": "energy",
-      "reason": "Robots building solar farms faster across the US grid",
       "keptOn": "2026-12-17"
     },
     {
@@ -1529,28 +923,6 @@
     },
     {
       "item": {
-        "id": "fd872358b4e4",
-        "title": "Thailand raises residential solar rebates by 50%, lowers minimum system size",
-        "url": "https://www.pv-magazine.com/2026/12/16/thailand-raises-residential-solar-rebates-by-50-lowers-minimum-system-size/",
-        "sourceId": "pv-magazine",
-        "sourceName": "pv magazine",
-        "rssCategories": [
-          "Markets & Policy",
-          "Asia-Pacific",
-          "Highlights",
-          "Residential"
-        ],
-        "publishedAt": "2026-12-16T13:33:24.000Z",
-        "description": "Thailand’s cabinet has increased the maximum subsidy for household solar installations to THB 75,000 ($2,380) and expanded eligibility to smaller PV systems.",
-        "detail": "Thailand’s cabinet has approved revised conditions for its residential solar subsidy program, increasing the maximum financial incentive from THB 50,000 to THB 75,000 ($2,380) per household. According to an official government announcement , the amendments were proposed by the Ministry of Interior to encourage greater participation in the program. The government has also lowered the minimum eligible PV system capacity from 5 kW to 3 kW, while maintaining the maximum capacity at 10 kW. The program covers new installations and capacity expansions of existing solar systems, including rooftop, ground-mounted and floating PV installations. Battery storage systems can also qualify for financial support within the revised subsidy ceiling. Households will receive subsidies based on actual eligible installation costs, up to a maximum of THB 75,000. The cabinet has extended the registration deadline from Jan. 31 to March 31, 2027, while reducing the financial guarantee required from participating installers from THB 50,000 to THB 30,000. The program’s overall budget remains unchanged at THB 50 billion. In September, Thailand paved the way for the deployment of up to 10 GW of residential solar capacity through the launch of its one-million-household solar program. Under the initiative, participating households can also sell surplus electricity to the grid at a rate of THB 2.20/kWh over a 20-year period. The revised conditions are intended to improve the affordability of residential solar installations and accelerate the uptake of distributed renewable energy generation across the country. Thailand had around 3.3 GW of rooftop solar capacity at the end of 2024, according to data from the country’s Department of Alternative Energy Development and Efficiency. The country’s cumulative solar capacity reached 6,842 MW at the end of 2025, according to figures from the International Renewable Energy Agency (IRENA), compared to 3,388 MW at the end of 2024."
-      },
-      "score": 6,
-      "category": "energy",
-      "reason": "Thai cabinet raises household solar subsidy nationwide by 50%",
-      "keptOn": "2026-12-17"
-    },
-    {
-      "item": {
         "id": "f631e57d0e9a",
         "title": "Australian Outback Ranch to Become Vast Wildlife Sanctuary After UK-Based Family’s Donation",
         "url": "https://www.goodnewsnetwork.org/australian-outback-land-to-become-vast-wildlife-sanctuary-after-uk-based-familys-donation/",
@@ -1576,22 +948,363 @@
     },
     {
       "item": {
-        "id": "82d6efdd23a4",
-        "title": "California's landmark plastics law could prevent millions of tons of waste",
-        "url": "https://phys.org/news/2026-12-california-landmark-plastics-law-millions.html",
-        "sourceId": "physorg-environment",
+        "id": "3584787bea6a",
+        "title": "Cryogenic chip handles 3,000× more light, paving way for quantum internet",
+        "url": "https://interestingengineering.com/science/chip-handles-light-effectively-quantum-network",
+        "sourceId": "interesting-engineering",
+        "sourceName": "Interesting Engineering",
+        "rssCategories": [
+          "Science"
+        ],
+        "publishedAt": "2026-12-20T09:17:30.000Z",
+        "description": "Building a powerful quantum computer is very difficult, and connecting several of them so they...",
+        "detail": "Building a powerful quantum computer is very difficult, and connecting several of them so they can exchange information without losing their delicate quantum states is even harder—but not impossible. Researchers at Chalmers University of Technology in Sweden have now demonstrated a tiny component that could help overcome one major obstacle in establishing quantum computer networks. They have figured out a way to reduce the heat generated by light carrying quantum information. In their latest study, the Chalmers team demonstrated that an optomechanical crystal can handle substantially stronger light signals while keeping unwanted thermal noise low, even at temperatures close to absolute zero. The achievement could help scientists build larger quantum networks by connecting multiple smaller quantum computers instead of continually adding qubits to a single machine. We have come one step closer to building “a kind of quantum internet that could provide access to greater computational capacity and create entirely new possibilities for secure communication,” Johan Kolvik, lead researcher and a former doctoral student at Chalmers, said . Bridging quantum computers Quantum computers use qubits to process information, but increasing their number makes it harder to protect their fragile quantum states from interference and errors. Connecting separate quantum computers could offer another way to increase their combined computing power. Such networks would need to transfer quantum information between machines, potentially over long distances. Optical fibers are promising for this because they carry information using light, as demonstrated by research into sending quantum signals over standard internet fiber . However, many quantum computers, particularly those based on superconducting circuits, process information using microwave signals. Converting these signals into light without destroying the information is therefore essential, a challenge researchers are addressing with...",
+        "imageUrl": "https://www.youtube.com/embed/g8Qav3vIv9s"
+      },
+      "score": 5,
+      "category": "science",
+      "reason": "Lab chip result, technical and early",
+      "keptOn": "2026-12-20"
+    },
+    {
+      "item": {
+        "id": "0ff0b91f49c9",
+        "title": "Ancient woodland purchase expands nature reserve",
+        "url": "https://www.bbc.co.uk/news/articles/ckvg22q6wl24o",
+        "sourceId": "bbc-science-environment",
+        "sourceName": "BBC News",
+        "rssCategories": [],
+        "publishedAt": "2026-12-20T07:05:49.000Z",
+        "description": "Kent Wildlife Trust says the move is about \"giving nature more space to recover and thrive\".",
+        "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ccb8/live/a9e5f310-fbc3-11f1-9370-d5018922a27d.jpg"
+      },
+      "score": 5,
+      "category": "planet",
+      "reason": "Woodland purchase is real but modest and unquantified",
+      "keptOn": "2026-12-20"
+    },
+    {
+      "item": {
+        "id": "73a78e7c8f52",
+        "title": "Natural antibiotic tackles tuberculosis bacteria by hitting a newfound target",
+        "url": "https://medicalxpress.com/news/2026-12-natural-antibiotic-tackles-tuberculosis-bacteria.html",
+        "sourceId": "medicalxpress",
+        "sourceName": "Medical Xpress",
+        "rssCategories": [],
+        "publishedAt": "2026-12-19T22:00:05.000Z",
+        "description": "Tuberculosis is the deadliest bacterial infectious disease worldwide, and it is caused by mycobacteria. An international research team has discovered a promising natural antibiotic against this disease and deciphered its mechanism of action. The compound could provide a basis for the development of new drugs.",
+        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/new-compound-found-to.jpg"
+      },
+      "score": 5,
+      "category": "health",
+      "reason": "Promising TB compound, early lab stage without numbers",
+      "keptOn": "2026-12-20"
+    },
+    {
+      "item": {
+        "id": "a29ce7b73066",
+        "title": "A community project trains women to become grassroots paralegals in Brazil",
+        "url": "https://globalvoices.org/2026/12/19/a-project-that-turns-women-into-grassroots-paralegals-in-brazil/",
+        "sourceId": "global-voices",
+        "sourceName": "Global Voices",
+        "rssCategories": [
+          "Brazil",
+          "Digital Activism",
+          "Feature",
+          "Good News",
+          "Human Rights",
+          "Latin America",
+          "Law",
+          "Women & Gender"
+        ],
+        "publishedAt": "2026-12-19T20:12:25.000Z",
+        "description": "Inspired by community paralegal projects in other Latin American countries, Brazilians created a program to train women on legal empowerment and how to ensure access to justice",
+        "detail": "An estimated 50,000 women have been trained by different organizations for over three decades Originally published on Global Voices A community paralegal class of women in Porto Alegre, southern Brazil. Image by Themis . Used with permission In 1992, less than a decade into its redemocratization process after two decades of military dictatorship , Brazil was reaching important milestones. In Rio de Janeiro, ECO92, the United Nations Earth Summit , established the UN Framework Convention on Climate Change (UNFCCC). It was the year Brazil finally signed the San José Pact (American Convention on Human Rights) to protect human rights. Also, in São Paulo, a group of feminist advocates from Chile, Argentina, Peru, and other countries gathered in a meeting organized by Cladem (Latin American and Caribbean Committee in Defense of Women’s Rights) to discuss popular legal education with a feminist lens. It was the seed of a project that has been going on for over 30 years and which has trained an estimated 50,000 women , through different organizations in different regions, to work as effective community paralegals, instructing, guiding, and teaching other women about their rights, the law, and how to access and guarantee them. Entitled “ Promotoras Legais Populares ,” the idea was developed by Themis , a feminist NGO specializing in legal assistance and gender studies, based in Porto Alegre, the capital of Brazil’s southernmost state. “The project’s idea for legal empowerment, with a methodology for accessing the justice system, is to shorten the path traveled by women to guarantee their rights and also to cut barriers to this access,” explains Rafaela Caporal, coordinator of the Gender Violence Confrontation Area at Themis. “It is intended to train women who are already leaders in their communities and to give them knowledge about rights from a feminist and popular education perspective. These leaders then go on to act in an organized way in their territories to face...",
+        "imageUrl": "https://globalvoices.org/wp-content/uploads/2026/12/IMG_8066.webp"
+      },
+      "score": 5,
+      "category": "women",
+      "reason": "Good women-focused project, but scale is not stated",
+      "keptOn": "2026-12-20"
+    },
+    {
+      "item": {
+        "id": "df60360cc553",
+        "title": "Could Titan be brewing life’s ingredients? ALMA finds a key precursor on Saturn’s moon",
+        "url": "https://interestingengineering.com/space/alma-methanimine-titan-atmosphere-detection",
+        "sourceId": "interesting-engineering",
+        "sourceName": "Interesting Engineering",
+        "rssCategories": [
+          "Space"
+        ],
+        "publishedAt": "2026-12-19T19:29:22.000Z",
+        "description": "A Caltech-led team used ALMA, the Atacama Large Millimeter/submillimeter Array, to confirm methanimine in Titan’s...",
+        "detail": "A Caltech-led team used ALMA, the Atacama Large Millimeter/submillimeter Array, to confirm methanimine in Titan’s atmosphere, the first direct identification of the molecule on Saturn’s largest moon. Methanimine can act as a precursor to glycine, the simplest amino acid, and to adenine, a building block of DNA and RNA, though the study detected neither compound. The ALMA Observatory announced the result on December 15, and the paper appears in The Astrophysical Journal Letters. Why direct proof mattered NASA’s Cassini spacecraft had only hinted at the molecule. Its mass spectrometer picked up a signal consistent with protonated methanimine in Titan’s upper atmosphere. Mass alone cannot show how atoms are arranged, so the neutral molecule stayed unconfirmed. ALMA, a 66-antenna array in Chile, reads radio waves that gas molecules emit as they rotate, and each molecule radiates at its own set of frequencies. Lead author Alexander Thelen, a Caltech staff scientist, says that lets researchers “say with a high degree of confidence exactly what we’re looking at.” The team calls methanimine the first stable imine, a molecule with a carbon-nitrogen double bond, found on Titan. Detecting three spectral lines Thelen’s team first spotted one methanimine line in ALMA observations from December 2024 and January 2025. Follow-up observations in December 2025 and April 2026 revealed two more transitions, for three in total. The release says that work used a different wavelength than the first detection. According to the paper’s abstract, methanimine makes up roughly 0.1 to 1 part per billion of Titan’s mesosphere, or middle atmosphere, depending on the profile assumed. ALMA’s release says that estimate is comparable to values reported in some interstellar environments. Testing atmospheric chemistry models The detection doubles as a check on how Titan’s haze chemistry works. Models of ion and neutral reactions in the middle and upper atmosphere matched the data. Models that add...",
+        "imageUrl": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/Titan-surface.jpg"
+      },
+      "score": 5,
+      "category": "science",
+      "reason": "Titan chemistry finding, real but niche and jargon-heavy",
+      "keptOn": "2026-12-20"
+    },
+    {
+      "item": {
+        "id": "0691e552f795",
+        "title": "New optics sharpen a ground-based telescope's view by countering atmospheric blur",
+        "url": "https://phys.org/news/2026-12-optics-sharpen-ground-based-telescope.html",
+        "sourceId": "physorg",
         "sourceName": "Phys.org",
         "rssCategories": [
-          "Pollution & Waste"
+          "Optics & Photonics"
         ],
-        "publishedAt": "2026-12-16T12:00:07.000Z",
-        "description": "Plastic has become nearly impossible to avoid. It covers our food and fills our homes and businesses. But the sheer amount we use has consequences that extend well beyond what we see in our trash cans or on our beaches. The growing amount of plastic we produce and consume contributes to greenhouse gas emissions, strains waste systems and can leave lasting pollution burdens for communities and the environment.",
-        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/californias-landmark-p.jpg"
+        "publishedAt": "2026-12-19T19:00:06.000Z",
+        "description": "Observing the night sky from the ground is like looking at an object at the bottom of a swimming pool: its image becomes blurred due to the turbulence of the water. In the same way, images of celestial bodies lose their sharpness when their light passes through Earth's atmosphere, due to variations in temperature, humidity and pressure.",
+        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/the-gtc-achieves-its-h.jpg"
       },
-      "score": 6,
-      "category": "planet",
-      "reason": "State law could cut millions of tons of plastic waste",
-      "keptOn": "2026-12-17"
+      "score": 5,
+      "category": "science",
+      "reason": "Telescope optics tool, useful but ordinary and niche",
+      "keptOn": "2026-12-20"
+    },
+    {
+      "item": {
+        "id": "6214b35f833a",
+        "title": "JWST spots three possible exomoons orbiting a young planet in the Orion Nebula",
+        "url": "https://www.thebrighterside.news/post/jwst-spots-three-possible-exomoons-orbiting-a-young-planet-in-the-orion-nebula/",
+        "sourceId": "the-brighter-side-of-news",
+        "sourceName": "The Brighter Side of News",
+        "rssCategories": [
+          "Global Good",
+          "Good News",
+          "Space",
+          "Astronomy",
+          "circumplanetary disks",
+          "Cosmology",
+          "exomoons",
+          "Exoplanets",
+          "James Webb Space Telescope",
+          "JWST",
+          "Moons",
+          "Orion Nebula",
+          "Orion Nebula Cluster",
+          "Planetary Formation",
+          "Planetary Science",
+          "Research",
+          "Science",
+          "space discoveries",
+          "Space News",
+          "STORM 58",
+          "transit method"
+        ],
+        "publishedAt": "2026-12-19T17:07:00.000Z",
+        "description": "JWST found four dips around STORM 58 that may reveal three young exomoons, but dust and other explanations remain possible.",
+        "detail": "JWST observations of the young planetary-mass object STORM 58 show four significant dips in brightness that may be caused by three orbiting exomoons. The candidate moons appear unusually large, young and fast-moving, with likely orbital periods ranging from less than a day to about three days. The signals are astrophysical and survive several checks, but dust clumps and other explanations remain possible until more transits are observed. For more than 30 years, exoplanets have gone from suspicious wobbles in starlight to a catalog of thousands of confirmed worlds. Exomoons have not enjoyed that clean progression. Astronomers have proposed several candidates, but none has crossed the line from intriguing to unambiguous. Now the James Webb Space Telescope has delivered one of the strongest possible exomoon signals yet. In a study published in The Astrophysical Journal Letters , researchers report four short-lived dips in the infrared light of STORM 58, a planetary-mass object in the Orion Nebula Cluster. The system is young, hot and messy in exactly the way astronomers like when they are trying to catch something difficult. STORM 58 is about 8.5 times the mass of Jupiter and still shines from heat left over from its formation. That glow gives Webb something to measure directly, without a nearby star washing out the signal. The proposed explanation is a compact system of three moons. The language matters. These are candidates, not confirmed satellites, and the authors are careful to leave room for dust, rings and other forms of astrophysical mischief. An artist’s illustration of three candidate exomoons believed to orbit a Jupiter-like planet in the Orion Nebula, approximately 1,500 light-years from Earth. (CREDIT: Melissa Weiss/Center for Astrophysics | Harvard & Smithsonian) Four dips, three possible moons The observations came from 36 hours of JWST time-series imaging in two infrared bands. Researchers watched STORM 58 brighten and fade while extracting its light...",
+        "imageUrl": "https://www.thebrighterside.news/uploads/2026/12/3-exomoons-main.png?auto=webp"
+      },
+      "score": 5,
+      "category": "science",
+      "reason": "Tentative exomoon detection; dust explanations remain possible, not yet confirmed",
+      "keptOn": "2026-12-20"
+    },
+    {
+      "item": {
+        "id": "189609d59613",
+        "title": "Webb looks past a brilliant star and finds a faint orange glow",
+        "url": "https://www.earth.com/space/webb-looks-past-a-brilliant-star-and-finds-a-faint-orange-glow/",
+        "sourceId": "earth-com",
+        "sourceName": "Earth.com",
+        "rssCategories": [
+          "Space"
+        ],
+        "publishedAt": "2026-12-19T16:45:27.000Z",
+        "description": "Webb’s infrared view of NGC 602 reveals a glowing cloud where several stars may be forming in the Small Magellanic Cloud.",
+        "detail": "Today’s Image of the Day is full of bright stars, but one of its most interesting features looks like a smudge. Just right of center, above a dark band of dust, a small oval glows orange. It is easy to miss among the red clouds and jagged blue ridges that surround it. In pictures taken at other wavelengths, that same patch is dominated by a star about 46 times as massive as the Sun. Here, the star barely shows up. The orange glow comes from a dense cloud where several stars may be taking shape. The scene lies about 200,000 light-years away in the Small Magellanic Cloud, a small galaxy that orbits the Milky Way . The James Webb Space Telescope captured this view of the young star cluster NGC 602 and the cloud from which it grew. What the bright stars left behind Start with the two bright white stars near the middle of the picture. Below them is the most prominent grouping in NGC 602. It sits in a broad cavity bordered by dark blue ridges, some rising into narrow peaks that point into the opening. The cavity is roughly 100 light-years across. It took millions of years for winds from massive young stars to clear out so much of the surrounding cloud. These winds are streams of particles that flow outward from the stars, pushing against the gas around them. Over time, the winds swept away some of that material and sculpted what remained into the ridges and compact knots visible along the cavity’s edges. Diffuse red clouds still stretch across the opening. Look closely at the darker ridges and you can see thin greenish highlights along parts of their edges. Webb’s image assigns visible colors to different wavelengths of infrared light, so the colors let us trace fine structures that our eyes could never see directly. A cloud with something inside Follow the dark band to the right of the cluster and look just above it. The orange oval spans about eight light-years, a distance nearly twice as far as the gap between the Sun and its nearest neighboring star. Astronomers...",
+        "imageUrl": "https://cff2.earth.com/media-2026/2026/12/19113416/NGC-602.jpg"
+      },
+      "score": 5,
+      "category": "science",
+      "reason": "Routine Webb image of a star-forming cloud; no striking result",
+      "keptOn": "2026-12-20"
+    },
+    {
+      "item": {
+        "id": "dfad5897186d",
+        "title": "Scientists engineer ready-to-use T cells that recognize solid tumors in 3 distinct ways",
+        "url": "https://medicalxpress.com/news/2026-12-scientists-ready-cells-solid-tumors.html",
+        "sourceId": "medicalxpress",
+        "sourceName": "Medical Xpress",
+        "rssCategories": [],
+        "publishedAt": "2026-12-19T16:40:01.000Z",
+        "description": "Scientists at the UCLA Broad Stem Cell Research Center have developed an experimental, off-the-shelf T-cell therapy that can recognize cancer in three distinct ways. The approach aims to address a major challenge in treating solid tumors: Cancer cells within a single tumor can display different molecular markers, allowing some to evade targeted therapies. The study was published in the Proceedings of the National Academy of Sciences.",
+        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2025/t-cell.jpg"
+      },
+      "score": 5,
+      "category": "health",
+      "reason": "Lab-stage cancer T cell approach, no striking results yet",
+      "keptOn": "2026-12-20"
+    },
+    {
+      "item": {
+        "id": "beca2d25597c",
+        "title": "Liquid electrodes in silicone tubes offer new opportunities for soft, self-sensing artificial muscles",
+        "url": "https://techxplore.com/news/2026-12-liquid-electrodes-silicone-tubes-opportunities.html",
+        "sourceId": "techxplore",
+        "sourceName": "Tech Xplore",
+        "rssCategories": [
+          "Robotics"
+        ],
+        "publishedAt": "2026-12-19T16:10:01.000Z",
+        "description": "Transparent, fluid-filled tubes shaped like spaghetti form the structure of newly designed artificial muscles, or actuators, developed by Northwestern University researchers. Using a simplified manufacturing method, engineers rapidly design and 3D print customizable artificial muscles in a multitude of shapes and sizes, allowing robots, such as underwater robots with fish fins, to be designed to better fit their environments.",
+        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/rapid-manufacturing-me.jpg"
+      },
+      "score": 5,
+      "category": "science",
+      "reason": "Interesting soft robotics lab design, but no stated scale yet",
+      "keptOn": "2026-12-20"
+    },
+    {
+      "item": {
+        "id": "f201141b8a56",
+        "title": "No moon has been confirmed beyond our solar system, and one young planet may have three",
+        "url": "https://www.earth.com/space/no-moon-has-been-confirmed-beyond-our-solar-system-and-one-young-planet-may-have-three/",
+        "sourceId": "earth-com",
+        "sourceName": "Earth.com",
+        "rssCategories": [
+          "Space"
+        ],
+        "publishedAt": "2026-12-19T15:10:43.000Z",
+        "description": "Webb saw a young planet in Orion dim four times. Three moons outside the solar system may be the cause, though dust is not ruled out.",
+        "detail": "Moons far outnumber planets in our solar system. Astronomers have confirmed thousands of planets around other stars, but they haven’t confirmed a single moon around any of them. A young giant planet in the Orion Nebula, called STORM 58, may have three moons. NASA’s James Webb Space Telescope recorded the planet dimming four times during 36 hours of observations. The astronomers who analyzed those dips concluded that moons passing in front of the planet are the best explanation. For now, the three moons are only candidates. Clumps of dust crossing in front of the planet could cause similar dips, and the team can’t rule that out with the data it has. If the moons are confirmed, they would give astronomers a first look at a very young moon system beyond our solar system. The analysis was led by Andrew Vanderburg, an associate professor of astronomy at Harvard University and the Center for Astrophysics . Mary Anne Limbach, an assistant research scientist at the University of Michigan , led the Webb observing program. Hunting moons without a star Astronomers find most planets around other stars by watching a star’s light dip briefly as a planet crosses in front of it. They call that crossing a transit. Moons outside the solar system, called exomoons, are probably too small and dim for astronomers to see from a distance. Limbach proposed a way around the problem in 2021, as a Ph.D. student. Her idea was to look for the same dips around young free-floating planets , which drift through space with no star. A newborn planet is still hot from its formation and glows in infrared light, which Webb’s camera records. A moon crossing the planet blocks some of that glow, and the dimming could be easier to spot with no star’s glare in the way. Limbach and Vanderburg’s first request for telescope time was rejected. For Webb, they rewrote the pitch to emphasize the weather and spin of free-floating planets. “I only mentioned the transit search briefly in one sentence at the end,”...",
+        "imageUrl": "https://cff2.earth.com/media-2026/2026/12/19100932/moons-outside-solar-system.jpg"
+      },
+      "score": 5,
+      "category": "science",
+      "reason": "Tentative possible moons; not confirmed, mostly speculative",
+      "keptOn": "2026-12-20"
+    },
+    {
+      "item": {
+        "id": "14c1f4c7956a",
+        "title": "'Farting' comet does something never seen before",
+        "url": "https://www.livescience.com/space/comets/farting-comet-does-something-never-seen-before",
+        "sourceId": "live-science",
+        "sourceName": "Live Science",
+        "rssCategories": [
+          "Comets",
+          "Space",
+          "Astronomy"
+        ],
+        "publishedAt": "2026-12-19T15:00:00.000Z",
+        "description": "In 2017, the Hubble Space Telescope saw something strange happening to Comet 41P Tuttle-Giacobini-Kresák.",
+        "detail": "In 2017, the Hubble Space Telescope saw something strange happening to Comet 41P Tuttle-Giacobini-Kresák. During a flyby of Earth, the object's spin suddenly slowed and then sped back up again, hinting at an exceptionally strong bout of \"outgassing,\" essentially making it a \"farting\" comet . Watch the video to find out what this means for the comet. Want to see more videos from Live Science? If you liked what you watched, there are plenty more Live Science videos on YouTube , Instagram and TikTok , so head on over and subscribe to get the latest videos as soon as they drop.",
+        "imageUrl": "https://cdn.mos.cms.futurecdn.net/UGBTkWSkPvM89uTKapRFbK-1920-80.png"
+      },
+      "score": 5,
+      "category": "science",
+      "reason": "Comet oddity is a passing astronomical fact",
+      "keptOn": "2026-12-20"
+    },
+    {
+      "item": {
+        "id": "7f9f4eafa6f3",
+        "title": "US researchers fire up MARVEL reactor to test a new wave of nuclear technology",
+        "url": "https://interestingengineering.com/energy/marvel-microreactor-achieves-criticality",
+        "sourceId": "interesting-engineering",
+        "sourceName": "Interesting Engineering",
+        "rssCategories": [
+          "Energy"
+        ],
+        "publishedAt": "2026-12-19T14:21:05.000Z",
+        "description": "Nuclear reactors are usually associated with massive power stations, complicated cooling systems, and years of...",
+        "detail": "Nuclear reactors are usually associated with massive power stations, complicated cooling systems, and years of development before they become commercially viable. However, what if researchers could test the next generation of nuclear technology on a much smaller scale before building full-sized plants? The U.S. Department of Energy (DOE) is attempting to change that with MARVEL. Its MARVEL microreactor achieved its first self-sustaining nuclear chain reaction at Idaho National Laboratory (INL) on December 17, 2026, becoming the first new research reactor to begin operations at the facility in more than 50 years. “MARVEL will provide a dedicated testing platform for researchers and industry partners to explore a wide range of potential uses for microreactors,” the DOE said in a press release. Inside MARVEL microreactor Developed by researchers at INL, MARVEL (Microreactor Applications Research Validation and Evaluation) is a sodium-potassium-cooled reactor designed to produce 85 kilowatts (kWt) of thermal power and approximately 10 kilowatts of electrical power (kWe). Unlike conventional nuclear power plants, which generate electricity on a much larger scale, MARVEL is primarily intended for research and technology demonstrations. The reactor uses uranium zirconium hydride (UZrH) fuel, a type also used in TRIGA research reactors at universities across the US. Its uranium is enriched to 19.75 percent uranium-235, placing it in the high-assay, low-enriched uranium (HALEU) category. While UZrH describes the fuel type, HALEU refers to the uranium’s enrichment level. MARVEL’s cooling system relies on natural circulation. Temperature and density differences in the liquid sodium-potassium coolant help move heat away from the reactor core. A single control rod and four control drums regulate the nuclear reaction. The reactor was built and installed at INL’s Transient Reactor Test (TREAT) facility. Carolina Fabricators manufactured its vessel, while TRIGA International, a...",
+        "imageUrl": "https://www.youtube.com/embed/R2QxLy-xq38"
+      },
+      "score": 5,
+      "category": "science",
+      "reason": "Test reactor startup, technical and not yet widely felt",
+      "keptOn": "2026-12-20"
+    },
+    {
+      "item": {
+        "id": "1f33d540ccf1",
+        "title": "AI chatbots can weaken belief in conspiracy theories as they spread",
+        "url": "https://www.earth.com/science/ai-chatbots-can-weaken-belief-in-conspiracy-theories-as-they-spread/",
+        "sourceId": "earth-com",
+        "sourceName": "Earth.com",
+        "rssCategories": [
+          "Science"
+        ],
+        "publishedAt": "2026-12-19T14:03:00.000Z",
+        "description": "A short chatbot conversation lowered belief in conspiracy theories days after two shootings, and a list of verified facts did much less.",
+        "detail": "Conspiracy theories about a staged shooting or a cover-up often spread within days of a public attack, while little is known for certain. An AI chatbot that argues from evidence would seem to have little to work with that early. Yet a short conversation with a chatbot lowered people’s belief in such theories in two experiments. The conversations took place within days of the 2024 attempt to assassinate Donald Trump and the 2025 assassination of Charlie Kirk. Thomas Costello of Carnegie Mellon University and Nathaniel Rabb of the Massachusetts Institute of Technology were part of the research team. David Rand, a professor of information science and marketing at Cornell University , also worked on the study. “There’s clear evidence that it is possible to use AI to debunk conspiracies about events immediately afterwards by intervening in an evidence-based way,” Rand said. The participants were U.S. adults recruited online. The results cover only people classified as believing, or possibly believing, a conspiracy theory about the event. Little was known at first Three of the same researchers reported in Science in 2024 that chatbot conversations reduced belief in long-running conspiracy theories . Theories about UFO cover-ups or the Illuminati have been around for decades or longer. “For all these classic conspiracies, there’s a lot of debunking information around, and the model is good at pulling it all together and showing people the relevant facts and evidence,” Rand said. A gunman fired on Trump at a campaign rally in Butler, Pennsylvania, on July 13, 2024. In the days that followed, virtually nothing was publicly known about the shooter or his motives. Within a week, half of the people in a separate national survey had heard the claim that the shooting was staged. In that survey, 11% of people believed it. Somewhat more was known in the days after Kirk was shot and killed at Utah Valley University in September 2025. Prosecutors said the man accused of killing Kirk...",
+        "imageUrl": "https://cff2.earth.com/media-2026/2026/12/19110313/chatbot-conspiracy-theories.jpg"
+      },
+      "score": 5,
+      "category": "science",
+      "reason": "Small study on chatbots and conspiracy beliefs; limited scale",
+      "keptOn": "2026-12-20"
+    },
+    {
+      "item": {
+        "id": "000332820716",
+        "title": "Accidental discovery leads to a flu test that uses an airborne signal",
+        "url": "https://phys.org/news/2026-12-accidental-discovery-flu-airborne.html",
+        "sourceId": "physorg",
+        "sourceName": "Phys.org",
+        "rssCategories": [
+          "Biotechnology"
+        ],
+        "publishedAt": "2026-12-19T14:00:01.000Z",
+        "description": "Imagine a small device—much like a smoke detector—mounted on the ceiling, keeping watch for airborne influenza particles. The technology could be installed in classrooms, hospitals or livestock barns to help prevent unnecessary transmission—perhaps even sending a notification to your phone if particle levels cross a certain threshold.",
+        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/researchers-invent-tec-2.jpg"
+      },
+      "score": 5,
+      "category": "science",
+      "reason": "Flu detection device idea, not yet deployed at scale",
+      "keptOn": "2026-12-20"
+    },
+    {
+      "item": {
+        "id": "1f38fae9d1a0",
+        "title": "California Compels Big Tech to Label Media to Reveal Deepfakes",
+        "url": "https://spectrum.ieee.org/california-deepfake-law",
+        "sourceId": "ieee-spectrum",
+        "sourceName": "IEEE Spectrum",
+        "rssCategories": [
+          "Deepfake-detection",
+          "Generative-ai",
+          "Deepfake-videos",
+          "Social-media",
+          "Deepfakes"
+        ],
+        "publishedAt": "2026-12-19T14:00:01.000Z",
+        "description": "Generative AI has led to a global blight of deepfake media. In 2025, deepfake video impersonation scams on social media cost consumers and businesses an estimated US $1.73 billion, cybersecurity firm Surfshark says. The chairman of an Italian private bank mistakenly transferred € 95 million (US $107 million) in one recent case. The technology is so easy to use that schoolchildren bully each other with deepfake videos that officials can’t distinguish from the real thing. Legislatures around the world have been responding to public outrage about deepfakes. Starting in January 2027, the...",
+        "detail": "Generative AI has led to a global blight of deepfake media. In 2025, deepfake video impersonation scams on social media cost consumers and businesses an estimated US $1.73 billion , cybersecurity firm Surfshark says. The chairman of an Italian private bank mistakenly transferred € 95 million (US $107 million) in one recent case. The technology is so easy to use that schoolchildren bully each other with deepfake videos that officials can’t distinguish from the real thing. Legislatures around the world have been responding to public outrage about deepfakes. Starting in January 2027, the California AI Transparency Act (CAITA) is requiring large online platforms such as Meta to detect industry-standard generative-AI labels embedded in audio, images, and video, and ensure that users can read them. These machine-readable labels are relatively new: Since last August, CAITA has required the large generative AI providers, such as OpenAI, to add such labels to AI-generated images, audio, and video. California plans to keep ratcheting up the pressure: As of January 2028, it will require camera and smartphone makers to offer watermarking on their devices. Because California is central to technology markets worldwide, 2027 is the year that engineers will have to field the software and hardware needed to reveal deepfakes and ensure that it’s durable enough to survive the rough and tumble of the internet. From metadata to durable provenance CAITA requires companies to make the origin of a file and any unauthorized modifications easy for end users to see, but the law’s wording allows multiple ways of achieving that. One way is to add metadata to media files that the creator cryptographically signs. But because that metadata layer is accessible to anyone, it’s also easy to remove or modify. Another method, called watermarking, secretly modifies data inside the media file, unlike a conventional photographer’s visible watermark on a photo. A consumer is unlikely to notice this type...",
+        "imageUrl": "https://spectrum.ieee.org/media-library/abstract-portrait-of-a-bespectacled-person-fragmented-by-digital-glitch-blocks.png?id=68899479&width=980"
+      },
+      "score": 5,
+      "category": "progress",
+      "reason": "Deepfake law framed mostly around harm and scams",
+      "keptOn": "2026-12-20"
+    },
+    {
+      "item": {
+        "id": "23e5ec878712",
+        "title": "New salt battery design cuts reliance on critical materials for grid storage",
+        "url": "https://techxplore.com/news/2026-12-salt-battery-reliance-critical-materials.html",
+        "sourceId": "techxplore",
+        "sourceName": "Tech Xplore",
+        "rssCategories": [
+          "Energy"
+        ],
+        "publishedAt": "2026-12-19T13:40:01.000Z",
+        "description": "High-performance power storage systems that use as few critical raw materials as possible are a prerequisite for the energy transition. Together with the Swiss Federal Laboratories for Materials Science and Technology (Empa) and the battery manufacturer HORIEN, a research team at the Helmholtz-Zentrum Dresden-Rossendorf (HZDR) has driven the development of a storage technology that is already on the market. Instead of nickel, the new variant uses iron and zinc. Several test series demonstrated that the batteries can also function as modules and be operated under real-world conditions. Two...",
+        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/new-materials-for-trie.jpg"
+      },
+      "score": 5,
+      "category": "energy",
+      "reason": "Cheaper grid battery design; real but no stated scale",
+      "keptOn": "2026-12-20"
     }
   ]
 }
