@@ -1,0 +1,1185 @@
+{
+  "date": "2026-12-21",
+  "generatedAt": "2026-12-21T11:18:47.818Z",
+  "stories": [
+    {
+      "id": "acb751cc0961",
+      "slug": "us-regulator-approves-first-dual-action-weight-loss-injectio",
+      "category": "health",
+      "headline": "US regulator approves first dual-action weight-loss injection",
+      "summary": "The US Food and Drug Administration has approved a once-weekly injection combining two appetite-reducing ingredients, the first drug of its kind. In a key trial, people lost on average 22.7% of their body weight, and it should reach pharmacies within weeks.",
+      "more": "Glemway pairs semaglutide, already in Ozempic and Wegovy, with cagrilintide, a peptide made in the pancreas that curbs appetite by a separate route. In a 68-week trial, participants also showed double the improvement in physical functioning compared with placebo. Side effects resembled those of semaglutide alone, and introductory out-of-pocket pricing starts at US$149 before rising to $299 a month.",
+      "whyItMatters": "Adults with obesity, or overweight plus a related condition, can get it from early January.",
+      "keywords": [
+        "weight-loss drug",
+        "obesity treatment",
+        "glemway",
+        "cagrilintide",
+        "novo nordisk",
+        "fda approval",
+        "semaglutide",
+        "weight-loss drugs"
+      ],
+      "stage": "approved",
+      "keyNumber": {
+        "value": "22.7%",
+        "label": "average body weight lost in key trial"
+      },
+      "location": {
+        "label": "United States",
+        "countryCode": "US",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "New Atlas",
+        "url": "https://newatlas.com/diet-nutrition/first-next-gen-weight-loss-drug/"
+      },
+      "publishedAt": "2026-12-21T02:40:46.000Z",
+      "image": {
+        "url": "https://assets.newatlas.com/dims4/default/a7c29ac/2147483647/strip/true/crop/5472x3648+0+0/resize/1440x960!/format/webp/quality/85/?url=https%3A%2F%2Fnewatlas-brightspot.s3.ap-southeast-2.amazonaws.com%2Fb3%2Fbb%2Fa568409c407bb456bf907c60afc9%2Fozempic-injector-drug-measuring-tape-depositphotos-731541868-xl.jpg",
+        "kind": "publisher",
+        "credit": "Photo: New Atlas",
+        "creditUrl": "https://newatlas.com/diet-nutrition/first-next-gen-weight-loss-drug/",
+        "alt": "Photo from the New Atlas story",
+        "width": 1440,
+        "height": 960
+      },
+      "score": 8
+    },
+    {
+      "id": "15f7027ef01a",
+      "slug": "gaia-telescope-data-reveals-thousands-of-possible-new-planet",
+      "category": "science",
+      "headline": "Gaia telescope data reveals thousands of possible new planets",
+      "summary": "The Gaia space telescope has released a large batch of data pointing to thousands of potential new planets beyond our solar system. Astronomers usually find only hundreds of exoplanets in a year, so this release is a huge jump.",
+      "keywords": [
+        "exoplanets",
+        "gaia telescope",
+        "astronomy",
+        "space telescope",
+        "planet discovery",
+        "data release",
+        "space and astronomy"
+      ],
+      "stage": "early-research",
+      "location": {
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Phys.org",
+        "url": "https://phys.org/news/2026-12-thousands-potential-planets-solar-huge.html"
+      },
+      "publishedAt": "2026-12-20T20:30:01.000Z",
+      "image": {
+        "url": "https://scx1.b-cdn.net/csz/news/800a/2026/thousands-of-new-poten.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Phys.org",
+        "creditUrl": "https://phys.org/news/2026-12-thousands-potential-planets-solar-huge.html",
+        "alt": "Photo from the Phys.org story",
+        "width": 800,
+        "height": 530
+      },
+      "score": 7
+    },
+    {
+      "id": "11b4800c1a4b",
+      "slug": "donor-marrow-transplants-beat-standard-treatment-for-childre",
+      "category": "health",
+      "headline": "Donor marrow transplants beat standard treatment for children with severe anemia",
+      "summary": "In a large trial, young patients with newly diagnosed severe aplastic anemia fared better with a transplant from a closely matched unrelated donor than with standard drug therapy. Failure-free survival was markedly higher, and the transplant carried a low risk of graft-versus-host disease.",
+      "more": "The trial is the largest prospective, randomized phase 3 study of this kind yet. Immunosuppressive therapy had been the standard for this patient group for four decades.",
+      "keywords": [
+        "bone marrow transplant",
+        "aplastic anemia",
+        "unrelated donor",
+        "phase 3 trial",
+        "blood disorder",
+        "medical trial"
+      ],
+      "stage": "clinical-trial",
+      "location": {
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Medical Xpress",
+        "url": "https://medicalxpress.com/news/2026-12-phase-trial-unrelated-donor-transplants.html"
+      },
+      "publishedAt": "2026-12-20T22:00:04.000Z",
+      "image": {
+        "url": "https://scx1.b-cdn.net/csz/news/800a/2026/surgery-13.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Medical Xpress",
+        "creditUrl": "https://medicalxpress.com/news/2026-12-phase-trial-unrelated-donor-transplants.html",
+        "alt": "Photo from the Medical Xpress story",
+        "width": 800,
+        "height": 530
+      },
+      "score": 6
+    },
+    {
+      "id": "44bea2cc6df5",
+      "slug": "openai-solves-a-famous-million-dollar-math-problem",
+      "category": "science",
+      "headline": "OpenAI solves a famous million-dollar math problem",
+      "summary": "OpenAI has solved the Birch and Swinnerton-Dyer conjecture, one of the famous million-dollar Clay math problems. Just one of the seven famous Clay problems was solved by a human alone.",
+      "keywords": [
+        "openai",
+        "math problem",
+        "clay problems",
+        "swinnerton dyer",
+        "artificial intelligence",
+        "mathematics",
+        "million dollar prize"
+      ],
+      "stage": "milestone",
+      "location": {
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Scientific American",
+        "url": "https://www.scientificamerican.com/article/openai-solves-million-dollar-math-problem-the-birch-and-swinnerton-dyer-conjecture/"
+      },
+      "publishedAt": "2026-12-20T14:30:00.000Z",
+      "image": {
+        "url": "https://static.scientificamerican.com/dam/asset/5cef9a66-f682-43cb-83f0-26c71a92b0c3/shutterstock_2056801592.jpg?m=1797776888.98&w=1200",
+        "kind": "publisher",
+        "credit": "Photo: Scientific American",
+        "creditUrl": "https://www.scientificamerican.com/article/openai-solves-million-dollar-math-problem-the-birch-and-swinnerton-dyer-conjecture/",
+        "alt": "Photo from the Scientific American story",
+        "width": 1200,
+        "height": 758
+      },
+      "score": 6
+    },
+    {
+      "id": "3b9d08cca9d3",
+      "slug": "giant-pebble-mosaic-uncovered-at-ancient-royal-gymnasium-in",
+      "category": "learning",
+      "headline": "Giant pebble mosaic uncovered at ancient royal gymnasium in Mieza",
+      "summary": "Excavators have uncovered a large pebble mosaic of flowers at the Royal Gymnasium of ancient Mieza, a school linked to Aristotle. Dating to the mid-4th century BC, the artwork is by far the largest known from the Classical period, covering 150 sq metres.",
+      "more": "A circle of flowers with figures in the corners repeats a theme found at the Palace of Aigai, but this mosaic is three times as large. Excavators think the room was a formal banqueting hall that Philip II built for school ceremonies, with 24 couches. Work to free the mosaic from hard ash covers about half its surface so far, with the rest due next season.",
+      "keywords": [
+        "mieza mosaic",
+        "pebble mosaic",
+        "royal gymnasium",
+        "aristotle",
+        "macedonia",
+        "ancient art",
+        "archaeology"
+      ],
+      "stage": "milestone",
+      "keyNumber": {
+        "value": "150 sq metres",
+        "label": "covered by a Classical-era mosaic found in Mieza"
+      },
+      "location": {
+        "label": "Mieza, Greece",
+        "countryCode": "GR",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Archaeology Wiki",
+        "url": "https://www.archaeology.wiki/blog/2026/12/21/mieza-a-150-square-metre-mosaic-has-come-to-light/"
+      },
+      "publishedAt": "2026-12-21T09:46:59.000Z",
+      "image": {
+        "url": "https://www.archaeology.wiki/wp-content/uploads/2026/12/Mieza_6.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Archaeology Wiki",
+        "creditUrl": "https://www.archaeology.wiki/blog/2026/12/21/mieza-a-150-square-metre-mosaic-has-come-to-light/",
+        "alt": "Photo from the Archaeology Wiki story",
+        "width": 1222,
+        "height": 1830
+      },
+      "score": 6
+    },
+    {
+      "id": "48610114eba6",
+      "slug": "caltech-team-simulates-particle-collisions-on-a-quantum-comp",
+      "category": "science",
+      "headline": "Caltech team simulates particle collisions on a quantum computer",
+      "summary": "Physicists at Caltech used a quantum computer to simulate collisions in which motion energy turns into new matter. The method, developed by Roland Farrell and Nikita Zemlevskiy, was published in Nature Physics.",
+      "more": "The team first prepares the collision's starting state by creating a special entanglement across many qubits, a link classical physics cannot explain. It does this by measuring some qubits partway through and using the results to guide the rest of the computation.",
+      "keywords": [
+        "quantum computing",
+        "particle collisions",
+        "quantum simulation",
+        "entanglement",
+        "quantum teleportation",
+        "nature physics",
+        "caltech",
+        "quantum physics"
+      ],
+      "stage": "early-research",
+      "location": {
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Caltech",
+        "url": "https://www.caltech.edu/about/news/breakthrough-simulation-of-high-energy-particle-collisions-on-a-quantum-computer"
+      },
+      "publishedAt": "2026-12-18T18:18:00.000Z",
+      "image": {
+        "url": "https://images.unsplash.com/photo-1676724155952-ed4da43987ee?ixid=M3wxMTYzMzIxfDB8MXxzZWFyY2h8MXx8cGFydGljbGUlMjBjb2xsaWRlciUyMGRldGVjdG9yfGVufDF8MXx8fDE3OTc4NTE5MjF8MA&ixlib=rb-4.1.0",
+        "kind": "unsplash",
+        "credit": "Photo by Antonio Vivace on Unsplash",
+        "creditUrl": "https://unsplash.com/photos/a-large-metal-object-with-a-clock-on-its-side-sorv8yNYE6g?utm_source=good_news_daily&utm_medium=referral",
+        "photographerUrl": "https://unsplash.com/@avivace?utm_source=good_news_daily&utm_medium=referral",
+        "alt": "a large metal object with a clock on it's side",
+        "width": 3754,
+        "height": 5631
+      },
+      "score": 6
+    },
+    {
+      "id": "eb61c89f4252",
+      "slug": "weekly-weight-loss-shot-eases-knee-arthritis-pain-in-trials",
+      "category": "health",
+      "headline": "Weekly weight-loss shot eases knee arthritis pain in trials",
+      "summary": "Among adults with knee arthritis and overweight or obesity, about two in three given the experimental weekly shot in two trials had pain fall by half or more. About 38% of those given placebo saw a similar drop.",
+      "more": "Some 1,019 adults took part, recruited from 115 clinics in Australia, Europe and North America. The drug, retatrutide, is made by Eli Lilly, which funded both trials and employs five of the ten authors. Retatrutide acts on three hormone receptors, unlike related drugs that target one or two, and it is not approved yet.",
+      "keywords": [
+        "knee arthritis",
+        "weight-loss shot",
+        "retatrutide",
+        "eli lilly",
+        "knee osteoarthritis",
+        "obesity drug",
+        "clinical trials",
+        "weight-loss drugs"
+      ],
+      "stage": "clinical-trial",
+      "keyNumber": {
+        "value": "38%",
+        "label": "of placebo patients saw a similar pain drop"
+      },
+      "location": {
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Earth.com",
+        "url": "https://www.earth.com/lifestyle/experimental-weight-loss-shot-eased-knee-arthritis-pain-in-two-trials/"
+      },
+      "publishedAt": "2026-12-20T15:49:00.000Z",
+      "image": {
+        "url": "https://cff2.earth.com/media-2026/2026/11/20184921/retatrutide-knee-pain.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Earth.com",
+        "creditUrl": "https://www.earth.com/lifestyle/experimental-weight-loss-shot-eased-knee-arthritis-pain-in-two-trials/",
+        "alt": "Photo from the Earth.com story",
+        "width": 2500,
+        "height": 1804
+      },
+      "score": 6
+    },
+    {
+      "id": "beea8f516150",
+      "slug": "missouri-researchers-make-dna-data-storage-rewritable",
+      "category": "science",
+      "headline": "Missouri researchers make DNA data storage rewritable",
+      "summary": "Researchers at the University of Missouri have shown a way to make DNA storage rewritable, so stored data can be erased and replaced. The method uses universal DNA built through gene synthesis, which can be cut into segments and rewritten.",
+      "more": "Until now, DNA storage has been write-once, so information stored in it cannot be altered. Instead of one fixed strand, the team builds a long chain of segments called staples, and a new staple replaces an old one to rewrite. The team gave up some information density in exchange, according to first author Kai Tian.",
+      "whyItMatters": "Data storage demand is rising fast because of large language models and AI.",
+      "keywords": [
+        "dna storage",
+        "dna data storage",
+        "rewritable dna",
+        "university of missouri",
+        "gene synthesis",
+        "data storage",
+        "dna hard drive"
+      ],
+      "stage": "early-research",
+      "location": {
+        "label": "Missouri, United States",
+        "countryCode": "US",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "University of Missouri",
+        "url": "https://showme.missouri.edu/2026/the-dna-hard-drive/"
+      },
+      "publishedAt": "2026-12-18T18:00:42.000Z",
+      "image": {
+        "url": "https://showme.missouri.edu/wp-content/uploads/2026/12/121826_DNAdata_tn-940x529.jpg",
+        "kind": "publisher",
+        "credit": "Photo: University of Missouri",
+        "creditUrl": "https://showme.missouri.edu/2026/the-dna-hard-drive/",
+        "alt": "Photo from the University of Missouri story",
+        "width": 940,
+        "height": 529
+      },
+      "score": 6
+    },
+    {
+      "id": "b61b33dc6723",
+      "slug": "ice-age-burial-in-france-holds-siberian-dna",
+      "category": "learning",
+      "headline": "Ice age burial in France holds Siberian DNA",
+      "summary": "Remains of a woman buried in France 23,000 years ago were found to carry DNA from Siberia. The find points to long-distance contact across the ice age, when ice sheets covered much of northern Europe.",
+      "keywords": [
+        "ancient dna",
+        "france",
+        "siberia",
+        "ice age",
+        "ancient humans",
+        "archaeology"
+      ],
+      "stage": "early-research",
+      "keyNumber": {
+        "value": "23,000",
+        "label": "years ago when she was buried in France"
+      },
+      "location": {
+        "label": "France",
+        "countryCode": "FR",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Phys.org",
+        "url": "https://phys.org/news/2026-12-woman-france-years-siberian-dna.html"
+      },
+      "publishedAt": "2026-12-19T13:00:04.000Z",
+      "image": {
+        "url": "https://scx1.b-cdn.net/csz/news/800a/2026/the-cap-blanc-rock-she.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Phys.org",
+        "creditUrl": "https://phys.org/news/2026-12-woman-france-years-siberian-dna.html",
+        "alt": "Photo from the Phys.org story",
+        "width": 800,
+        "height": 530
+      },
+      "score": 6
+    },
+    {
+      "id": "d86c9ce16040",
+      "slug": "openai-preprints-claim-solutions-to-long-standing-math-probl",
+      "category": "science",
+      "headline": "OpenAI preprints claim solutions to long-standing math problems",
+      "summary": "OpenAI has posted a set of preprints on GitHub that appear to settle several long-standing problems in number theory. Among them is a confirmation of the abc conjecture, a puzzle about addition and multiplication that has been debated for more than a decade.",
+      "more": "Researchers say the results are all connected, and the batch includes OpenAI's own proof of an extended Riemann hypothesis, building on its earlier work. That field studies how efficiently algorithms run and how fast a problem can be solved in principle, which matters for cybersecurity. Taylor Dupuy, a mathematician at the University of Vermont, said a year ago he would have put this result 200 years away.",
+      "keywords": [
+        "openai",
+        "abc conjecture",
+        "riemann hypothesis",
+        "number theory",
+        "ai mathematics",
+        "math proofs",
+        "preprints",
+        "artificial intelligence"
+      ],
+      "stage": "early-research",
+      "keyNumber": {
+        "value": "200 years",
+        "label": "how far away one mathematician thought this result was"
+      },
+      "location": {
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Human Progress",
+        "url": "https://humanprogress.org/ai-may-have-solved-several-longstanding-math-problems/"
+      },
+      "publishedAt": "2026-12-17T18:46:06.000Z",
+      "image": {
+        "url": "https://humanprogress.org/wp-content/uploads/2026/12/image-90.png",
+        "kind": "publisher",
+        "credit": "Photo: Human Progress",
+        "creditUrl": "https://humanprogress.org/ai-may-have-solved-several-longstanding-math-problems/",
+        "alt": "Photo from the Human Progress story",
+        "width": 1024,
+        "height": 1024
+      },
+      "score": 6
+    },
+    {
+      "id": "a36dc4fe0667",
+      "slug": "antibiotic-wash-in-surgery-lowers-risk-of-losing-breast-impl",
+      "category": "health",
+      "headline": "Antibiotic wash in surgery lowers risk of losing breast implants",
+      "summary": "Researchers at the University of Copenhagen and six Danish hospitals found washing the implant with antibiotics during surgery cuts the chance of losing it by about a third. Losing one can bring extra operations, a longer recovery and, at times, an end to reconstruction.",
+      "keywords": [
+        "breast implants",
+        "breast cancer surgery",
+        "antibiotics",
+        "breast reconstruction",
+        "university of copenhagen",
+        "denmark",
+        "cancer"
+      ],
+      "stage": "clinical-trial",
+      "location": {
+        "label": "Denmark",
+        "countryCode": "DK",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Medical Xpress",
+        "url": "https://medicalxpress.com/news/2026-12-simple-treatment-women-breast-implants.html"
+      },
+      "publishedAt": "2026-12-17T18:00:13.000Z",
+      "image": {
+        "url": "https://scx1.b-cdn.net/csz/news/800a/2026/simple-treatment-could.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Medical Xpress",
+        "creditUrl": "https://medicalxpress.com/news/2026-12-simple-treatment-women-breast-implants.html",
+        "alt": "Photo from the Medical Xpress story",
+        "width": 800,
+        "height": 530
+      },
+      "score": 6
+    },
+    {
+      "id": "b520a24ca34e",
+      "slug": "engineered-bacteria-grow-biodegradable-material-as-strong-as",
+      "category": "science",
+      "headline": "Engineered bacteria grow biodegradable material as strong as metal",
+      "summary": "Researchers at Rice University and the University of Houston guided bacteria to grow cellulose sheets that approach the strength of some metals while staying flexible and transparent. The material is biodegradable, offering a possible replacement for plastics in packaging and electronics.",
+      "more": "The team steered the bacteria's movement in a rotating bioreactor, so the cellulose fibers line up rather than growing at random. Adding thin boron nitride sheets during growth lifted tensile strength to about 553 megapascals, roughly 27% above the best plain sheets. The hybrid also shed heat three times as fast as control samples, a useful trait where excess heat must be managed to keep devices reliable.",
+      "whyItMatters": "Made from a renewable base rather than petroleum-based plastics.",
+      "keywords": [
+        "bacterial cellulose",
+        "biodegradable material",
+        "plastic alternative",
+        "bacteria",
+        "supermaterial",
+        "rice university",
+        "cellulose sheets"
+      ],
+      "stage": "early-research",
+      "keyNumber": {
+        "value": "27% higher",
+        "label": "tensile strength than the best plain cellulose sheets"
+      },
+      "location": {
+        "label": "Houston, Texas, United States",
+        "countryCode": "US",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "ScienceDaily",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261216061907.htm"
+      },
+      "publishedAt": "2026-12-17T05:50:58.000Z",
+      "image": {
+        "url": "https://www.sciencedaily.com/images/1920/superstrong-material-from-bacteria.webp",
+        "kind": "publisher",
+        "credit": "Photo: ScienceDaily",
+        "creditUrl": "https://www.sciencedaily.com/releases/2026/12/261216061907.htm",
+        "alt": "Photo from the ScienceDaily story",
+        "width": 1920,
+        "height": 1080
+      },
+      "score": 6
+    },
+    {
+      "id": "98d7a02d9d58",
+      "slug": "old-fireplaces-show-indonesian-sea-cucumber-trade-reached-au",
+      "category": "learning",
+      "headline": "Old fireplaces show Indonesian sea cucumber trade reached Australia's north",
+      "summary": "Fireplaces dug up in the Gulf of Carpentaria point to Indonesian seafarers working there about 275 years ago. In the 19th century, 40 or 50 ships a year sailed from Indonesia on two-week voyages, carrying around 1,000 men.",
+      "keywords": [
+        "trepang",
+        "sea cucumber",
+        "gulf of carpentaria",
+        "indonesia",
+        "australia",
+        "archaeology",
+        "arnhem land",
+        "ancient humans"
+      ],
+      "stage": "milestone",
+      "keyNumber": {
+        "value": "40 or 50 ships",
+        "label": "from Indonesia each year on two-week voyages"
+      },
+      "location": {
+        "label": "Gulf of Carpentaria, Australia",
+        "countryCode": "AU",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Phys.org",
+        "url": "https://phys.org/news/2026-12-excavated-fireplaces-deep-gulf-carpentaria.html"
+      },
+      "publishedAt": "2026-12-18T22:00:01.000Z",
+      "image": {
+        "url": "https://scx1.b-cdn.net/csz/news/800a/2026/we-excavated-fireplace.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Phys.org",
+        "creditUrl": "https://phys.org/news/2026-12-excavated-fireplaces-deep-gulf-carpentaria.html",
+        "alt": "Photo from the Phys.org story",
+        "width": 800,
+        "height": 530
+      },
+      "score": 6
+    },
+    {
+      "id": "7a807dea5da3",
+      "slug": "covid-measures-appear-to-have-wiped-out-a-flu-strain",
+      "category": "health",
+      "headline": "Covid measures appear to have wiped out a flu strain",
+      "summary": "Covid restrictions seem to have wiped out a flu strain that once infected millions of people each year. It appears to have vanished during the covid-19 pandemic.",
+      "keywords": [
+        "influenza strain",
+        "covid restrictions",
+        "flu extinction",
+        "pandemic",
+        "virus",
+        "flu",
+        "influenza"
+      ],
+      "stage": "happening-now",
+      "location": {
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "New Scientist",
+        "url": "https://www.newscientist.com/article/2605114-covid-restrictions-caused-a-major-flu-strain-to-go-extinct/"
+      },
+      "publishedAt": "2026-12-17T13:00:00.000Z",
+      "image": {
+        "url": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI324504144.jpg",
+        "kind": "publisher",
+        "credit": "Photo: New Scientist",
+        "creditUrl": "https://www.newscientist.com/article/2605114-covid-restrictions-caused-a-major-flu-strain-to-go-extinct/",
+        "alt": "Photo from the New Scientist story",
+        "width": 2520,
+        "height": 1681
+      },
+      "score": 6
+    },
+    {
+      "id": "b14bf13ccd04",
+      "slug": "researchers-make-cement-in-20-seconds-using-microwaves",
+      "category": "science",
+      "headline": "Researchers make cement in 20 seconds using microwaves",
+      "summary": "A team from UC Berkeley, Stanford and Lawrence Berkeley National Laboratory made clinker, cement's main ingredient, in 20 seconds using microwaves. The method melts minerals with microwave-driven sparks reaching 2,400°C, far hotter than standard kilns.",
+      "more": "Fuel burned to make heat causes about 40% of the industry's emissions, while limestone breakdown makes up the other 60%. Over 28 days, the new cement performed much like conventional Portland cement during testing. Hardened cement can be melted and recrystallized, which the researchers say restores the binding properties that made it useful.",
+      "keywords": [
+        "cement",
+        "microwaves",
+        "clinker",
+        "carbon emissions",
+        "concrete recycling",
+        "uc berkeley",
+        "plasma heating"
+      ],
+      "stage": "early-research",
+      "keyNumber": {
+        "value": "7.5%",
+        "label": "of humanity's carbon dioxide emissions come from cement production"
+      },
+      "location": {
+        "label": "Berkeley, California",
+        "countryCode": "US",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "ZME Science",
+        "url": "https://www.zmescience.com/research/inventions/researchers-found-a-completely-different-way-to-make-cement-it-takes-20-seconds-and-uses-microwaves/"
+      },
+      "publishedAt": "2026-12-16T23:16:31.000Z",
+      "image": {
+        "url": "https://cdn.zmescience.com/wp-content/uploads/2026/12/ricardo-gomez-angel-9AjwOAIdsII-unsplash.jpg",
+        "kind": "publisher",
+        "credit": "Photo: ZME Science",
+        "creditUrl": "https://www.zmescience.com/research/inventions/researchers-found-a-completely-different-way-to-make-cement-it-takes-20-seconds-and-uses-microwaves/",
+        "alt": "Photo from the ZME Science story",
+        "width": 7087,
+        "height": 5737
+      },
+      "score": 6
+    },
+    {
+      "id": "0017b149f647",
+      "slug": "new-study-finds-an-ancient-migration-out-of-africa-failed",
+      "category": "learning",
+      "headline": "New study finds an ancient migration out of Africa failed",
+      "summary": "A study with an Adelaide University researcher has found new evidence of an early human migration that ended in failure. The earliest moves out of Africa leave no trace in the genetic ancestry of people alive today, which has puzzled archaeologists for years.",
+      "keywords": [
+        "ancient humans",
+        "human evolution",
+        "out of africa",
+        "human migration",
+        "genetic ancestry",
+        "adelaide university",
+        "archaeology"
+      ],
+      "stage": "early-research",
+      "location": {
+        "label": "Africa",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Phys.org",
+        "url": "https://phys.org/news/2026-12-ancient-humans-africa-reveals-clues.html"
+      },
+      "publishedAt": "2026-12-17T19:00:01.000Z",
+      "image": {
+        "url": "https://scx1.b-cdn.net/csz/news/800a/2026/ancient-humans-failed.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Phys.org",
+        "creditUrl": "https://phys.org/news/2026-12-ancient-humans-africa-reveals-clues.html",
+        "alt": "Photo from the Phys.org story",
+        "width": 800,
+        "height": 530
+      },
+      "score": 6
+    },
+    {
+      "id": "755ee11d2464",
+      "slug": "oral-drug-sevabertinib-shows-lasting-benefit-in-advanced-lun",
+      "category": "health",
+      "headline": "Oral drug sevabertinib shows lasting benefit in advanced lung cancer",
+      "summary": "Researchers at The University of Texas MD Anderson Cancer Center report that sevabertinib, a drug taken by mouth, produced long-lasting responses in patients with advanced HER2-mutant non-small cell lung cancer. Disease also stayed under control for longer in these patients.",
+      "keywords": [
+        "sevabertinib",
+        "lung cancer",
+        "her2 mutation",
+        "targeted therapy",
+        "oral cancer drug",
+        "md anderson",
+        "cancer"
+      ],
+      "stage": "clinical-trial",
+      "location": {
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "News-Medical",
+        "url": "https://www.news-medical.net/news/20261217/Sevabertinib-shows-durable-responses-in-advanced-HER2-mutant-lung-cancer.aspx"
+      },
+      "publishedAt": "2026-12-17T05:24:16.000Z",
+      "image": {
+        "url": "https://www.news-medical.net/image-handler/picture/2014/7/174318220-620x480.jpg",
+        "kind": "publisher",
+        "credit": "Photo: News-Medical",
+        "creditUrl": "https://www.news-medical.net/news/20261217/Sevabertinib-shows-durable-responses-in-advanced-HER2-mutant-lung-cancer.aspx",
+        "alt": "Photo from the News-Medical story",
+        "width": 620,
+        "height": 480
+      },
+      "score": 6
+    },
+    {
+      "id": "65f95c9a2154",
+      "slug": "plug-in-vehicles-reach-record-73-of-china-s-car-sales-in-nov",
+      "category": "energy",
+      "headline": "Plug-in vehicles reach record 73% of China's car sales in November",
+      "summary": "In November, 73% of cars sold in China had a plug, a record, including battery-electric cars and plug-in hybrids. Total sales fell 23% from a year earlier, but battery-electric sales still rose 8% to 899,000 units.",
+      "more": "Domestic brands took 74% of November sales, up from 67% a year earlier. Cars without a plug fell 48% year on year, while plug-in hybrids dropped 41%. Geely's Xingyuan led the rankings with 58,527 registrations, a 39% rise on last year.",
+      "keywords": [
+        "china ev sales",
+        "electric cars",
+        "plug-in hybrids",
+        "battery-electric",
+        "geely",
+        "byd",
+        "xiaomi",
+        "electric vehicles"
+      ],
+      "stage": "milestone",
+      "keyNumber": {
+        "value": "73%",
+        "label": "of cars sold in China had a plug in November"
+      },
+      "location": {
+        "label": "China",
+        "countryCode": "CN",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "CleanTechnica",
+        "url": "https://cleantechnica.com/2026/12/20/ev-share-jumps-to-73-and-chinese-startups-shine-china-ev-sales-report-for-november/"
+      },
+      "publishedAt": "2026-12-21T04:55:23.000Z",
+      "image": {
+        "url": "https://cleantechnica.com/wp-content/uploads/2026/12/2026-11-OG-Image-China-November.png",
+        "kind": "publisher",
+        "credit": "Photo: CleanTechnica",
+        "creditUrl": "https://cleantechnica.com/2026/12/20/ev-share-jumps-to-73-and-chinese-startups-shine-china-ev-sales-report-for-november/",
+        "alt": "Photo from the CleanTechnica story",
+        "width": 1600,
+        "height": 890
+      },
+      "score": 7
+    },
+    {
+      "id": "1b4c0f48a8f4",
+      "slug": "researchers-map-more-than-25-000-nerve-cells-in-a-mouse-brai",
+      "category": "science",
+      "headline": "Researchers map more than 25,000 nerve cells in a mouse brain",
+      "summary": "Scientists traced the branching wiring of more than 25,000 individual neurons throughout a fully grown mouse brain, a far finer map than earlier regional views. Free public data lets other teams rebuild about 100,000 neurons from the shared data, skipping new experiments.",
+      "more": "Dozens of labs combined tracer experiments, advanced microscopy and machine learning to trace both short local links and long-range axons. The blueprint offers a reference point for studying autism and Alzheimer's, where long-range connections can be disrupted. Professor Partha Mitra of Cold Spring Harbor Laboratory calls it a significant milestone toward understanding how complex intelligence evolved.",
+      "keywords": [
+        "brain map",
+        "neurons",
+        "mouse brain",
+        "neuroscience",
+        "open data",
+        "cold spring harbor",
+        "artificial intelligence",
+        "the brain"
+      ],
+      "stage": "early-research",
+      "keyNumber": {
+        "value": "25,000",
+        "label": "individual neurons mapped in the adult mouse brain"
+      },
+      "location": {
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Neuroscience News",
+        "url": "https://neurosciencenews.com/25000-neuron-brain-map-32491/"
+      },
+      "publishedAt": "2026-12-16T18:41:10.000Z",
+      "image": {
+        "url": "https://neurosciencenews.com/files/2026/12/brain-mapping-neurons-neuroscience-1155x770.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Neuroscience News",
+        "creditUrl": "https://neurosciencenews.com/25000-neuron-brain-map-32491/",
+        "alt": "Photo from the Neuroscience News story",
+        "width": 1155,
+        "height": 770
+      },
+      "score": 6
+    },
+    {
+      "id": "c4e2ffb45461",
+      "slug": "two-1-000-year-old-magic-bowls-found-in-ramla-israel",
+      "category": "learning",
+      "headline": "Two 1,000-year-old magic bowls found in Ramla, Israel",
+      "summary": "Archaeologists in Ramla have dug up two ceramic bowls about 1,000 years old, the first such finds in a scientific excavation in Israel. The Arabic writing and symbols on them were thought to shield homes from evil, illness and misfortune.",
+      "more": "Dating to the Abbasid period, the bowls span the eighth to 10th centuries CE.",
+      "keywords": [
+        "magic bowls",
+        "ramla",
+        "israel",
+        "archaeology",
+        "abbasid period",
+        "ceramic bowls",
+        "excavation"
+      ],
+      "stage": "milestone",
+      "keyNumber": {
+        "value": "1,000 years",
+        "label": "old ceramic bowls found in Ramla"
+      },
+      "location": {
+        "label": "Ramla, Israel",
+        "countryCode": "IL",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Phys.org",
+        "url": "https://phys.org/news/2026-12-rare-year-magic-bowls-unearthed.html"
+      },
+      "publishedAt": "2026-12-17T15:20:04.000Z",
+      "image": {
+        "url": "https://scx1.b-cdn.net/csz/news/800a/2026/rare-1000-year-old-mag.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Phys.org",
+        "creditUrl": "https://phys.org/news/2026-12-rare-year-magic-bowls-unearthed.html",
+        "alt": "Photo from the Phys.org story",
+        "width": 800,
+        "height": 530
+      },
+      "score": 6
+    },
+    {
+      "id": "395a87079ed4",
+      "slug": "village-women-bring-mental-healthcare-to-doorsteps-in-india",
+      "category": "women",
+      "headline": "Village women bring mental healthcare to doorsteps in India",
+      "summary": "In Maharashtra, Parivartan Trust's Janman Swasthya programme has reached 4,130 patients with care delivered at their homes. Its 58 trained lay counsellors support rural communities where distress is often read as a curse.",
+      "more": "The Trust began in 1991 as a counselling centre for addiction in Satara, set up by Dr Narendra Dabholkar and Dr Shaila Dabholkar. Dr Hamid Dabholkar, a psychiatrist, continues this work and links mental healthcare with the wider movement against superstition.",
+      "keywords": [
+        "mental healthcare",
+        "rural india",
+        "maharashtra",
+        "parivartan trust",
+        "village women",
+        "lay counsellors",
+        "superstition",
+        "doorstep healthcare"
+      ],
+      "stage": "happening-now",
+      "keyNumber": {
+        "value": "4,130",
+        "label": "patients reached through doorstep mental healthcare"
+      },
+      "location": {
+        "label": "Maharashtra, India",
+        "countryCode": "IN",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "The Better India",
+        "url": "https://thebetterindia.com/health-care/parivartan-trust-rural-mental-health-volunteers-12922451"
+      },
+      "publishedAt": "2026-12-21T02:30:37.000Z",
+      "image": {
+        "url": "https://img-cdn.publive.online/fit-in/1280x960/english-betterindia/media/media_files/2026/12/18/1-2026-12-18-18-12-57.png",
+        "kind": "publisher",
+        "credit": "Photo: The Better India",
+        "creditUrl": "https://thebetterindia.com/health-care/parivartan-trust-rural-mental-health-volunteers-12922451",
+        "alt": "Photo from the The Better India story"
+      },
+      "score": 6
+    },
+    {
+      "id": "caa922ea108a",
+      "slug": "peptide-in-mice-cuts-weight-and-appetite-with-no-sign-of-nau",
+      "category": "health",
+      "headline": "Peptide in mice cuts weight and appetite with no sign of nausea",
+      "summary": "Obese mice given a natural molecule ate less and lost body fat. The mice showed no signs of nausea, a side effect linked to GLP-1 drugs.",
+      "keywords": [
+        "peptide",
+        "weight loss",
+        "appetite",
+        "glp-1 drugs",
+        "obesity",
+        "lab mice",
+        "nausea",
+        "weight-loss drugs"
+      ],
+      "stage": "early-research",
+      "location": {
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Nature",
+        "url": "https://www.nature.com/articles/d41586-026-04072-1"
+      },
+      "publishedAt": "2026-12-17T00:00:00.000Z",
+      "image": {
+        "url": "https://images.unsplash.com/photo-1626456246585-13acf937be12?ixid=M3wxMTYzMzIxfDB8MXxzZWFyY2h8MXx8bGFib3JhdG9yeSUyMG1pY2V8ZW58MXwxfHx8MTc5Nzg1MTkyMnww&ixlib=rb-4.1.0",
+        "kind": "unsplash",
+        "credit": "Photo by Marcus Ganahl on Unsplash",
+        "creditUrl": "https://unsplash.com/photos/brown-and-white-rodent-on-orange-textile-ngbQ2aRMYYQ?utm_source=good_news_daily&utm_medium=referral",
+        "photographerUrl": "https://unsplash.com/@marcus_ganahl?utm_source=good_news_daily&utm_medium=referral",
+        "alt": "brown and white rodent on orange textile",
+        "width": 2333,
+        "height": 3500
+      },
+      "score": 6
+    },
+    {
+      "id": "b4abef9402b1",
+      "slug": "canada-s-electric-car-sales-rise-nearly-50-through-third-qua",
+      "category": "energy",
+      "headline": "Canada's electric car sales rise nearly 50% through third quarter",
+      "summary": "Electric vehicle registrations in Canada rose nearly 50% through Q3 compared with a year earlier, according to Statistics Canada. EVs now account for close to one of every seven new cars registered, and some provinces broke records for zero-emission sales.",
+      "keywords": [
+        "electric vehicles",
+        "ev sales",
+        "canada",
+        "statistics canada",
+        "zero emission",
+        "car registrations"
+      ],
+      "stage": "happening-now",
+      "keyNumber": {
+        "value": "50%",
+        "label": "rise in EV registrations through Q3"
+      },
+      "location": {
+        "label": "Canada",
+        "countryCode": "CA",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Electrek",
+        "url": "https://electrek.co/2026/12/20/ev-sales-are-surging-in-canada-up-nearly-50-through-q3/"
+      },
+      "publishedAt": "2026-12-21T01:42:29.000Z",
+      "image": {
+        "url": "https://electrek.co/wp-content/uploads/sites/3/2026/12/canada_MAIN.jpg?quality=82&strip=all&w=1500",
+        "kind": "publisher",
+        "credit": "Photo: Electrek",
+        "creditUrl": "https://electrek.co/2026/12/20/ev-sales-are-surging-in-canada-up-nearly-50-through-q3/",
+        "alt": "Photo from the Electrek story",
+        "width": 1500,
+        "height": 750
+      },
+      "score": 7
+    },
+    {
+      "id": "c2d32d8fd814",
+      "slug": "scientists-find-antarctic-water-rising-up-in-the-atlantic",
+      "category": "science",
+      "headline": "Scientists find Antarctic water rising up in the Atlantic",
+      "summary": "Scientists have found a 'chimney' in the Atlantic through which Antarctic water rises toward the surface, bringing nutrients up with it. Climbing more than 2,000 metres, it is the largest rise of deep water ever recorded.",
+      "more": "Normally this water drops to the seafloor and flows north, but some takes a shortcut along a crack called the Rio de Janeiro Fracture Zone. Tracking came from a tracer gas, sulfur hexafluoride, released in the Brazil Basin in 1996 and sampled over 22 years. This overturning current helps shape weather worldwide, including the mild climate of north-west Europe.",
+      "keywords": [
+        "antarctic water",
+        "atlantic ocean",
+        "ocean currents",
+        "amoc",
+        "mid-atlantic ridge",
+        "climate",
+        "ocean circulation"
+      ],
+      "stage": "early-research",
+      "keyNumber": {
+        "value": "2,000 metres",
+        "label": "climb of abyssal water, the largest ever discovered"
+      },
+      "location": {
+        "label": "Atlantic Ocean",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "University of Exeter",
+        "url": "https://news.exeter.ac.uk/faculty-of-environment-science-and-economy/scientists-discover-chimney-of-antarctic-water-rising-in-atlantic/"
+      },
+      "publishedAt": "2026-12-16T16:00:00.000Z",
+      "image": {
+        "url": "https://images.unsplash.com/photo-1552405864-740bc8281f69?ixid=M3wxMTYzMzIxfDB8MXxzZWFyY2h8MXx8QXRsYW50aWMlMjBvY2VhbiUyMHdhdmVzfGVufDF8MXx8fDE3OTc4NTE5MjN8MA&ixlib=rb-4.1.0",
+        "kind": "unsplash",
+        "credit": "Photo by Cristian Palmer on Unsplash",
+        "creditUrl": "https://unsplash.com/photos/waves-of-sea-water-during-daytime-hF00owlYoxs?utm_source=good_news_daily&utm_medium=referral",
+        "photographerUrl": "https://unsplash.com/@cristianpalmer?utm_source=good_news_daily&utm_medium=referral",
+        "alt": "waves of sea water during daytime",
+        "width": 3264,
+        "height": 4928
+      },
+      "score": 6
+    },
+    {
+      "id": "cdfc5a6ef6fc",
+      "slug": "nanotech-test-reads-heart-failure-signs-with-a-smartphone-ca",
+      "category": "health",
+      "headline": "Nanotech test reads heart failure signs with a smartphone camera",
+      "summary": "A nanotechnology test from the University of Copenhagen and Duke University spots heart failure signs in a finger-prick sample. Its accuracy rivals advanced laboratory analyses, and a smartphone camera reads the result.",
+      "more": "The technology is aimed at an inexpensive home test for heart patients.",
+      "keywords": [
+        "heart failure",
+        "nanotechnology",
+        "smartphone test",
+        "home testing",
+        "finger prick",
+        "heart patients",
+        "university of copenhagen",
+        "duke university",
+        "heart failure testing"
+      ],
+      "stage": "early-research",
+      "location": {
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Medical Xpress",
+        "url": "https://medicalxpress.com/news/2026-12-finger-smartphone-track-heart-failure.html"
+      },
+      "publishedAt": "2026-12-16T19:20:04.000Z",
+      "image": {
+        "url": "https://scx1.b-cdn.net/csz/news/800a/2026/new-nanotechnology-cou.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Medical Xpress",
+        "creditUrl": "https://medicalxpress.com/news/2026-12-finger-smartphone-track-heart-failure.html",
+        "alt": "Photo from the Medical Xpress story",
+        "width": 800,
+        "height": 530
+      },
+      "score": 6
+    },
+    {
+      "id": "c4318bd1a57f",
+      "slug": "leafy-greens-linked-to-lower-dementia-risk-in-older-adults",
+      "category": "wellbeing",
+      "headline": "Leafy greens linked to lower dementia risk in older adults",
+      "summary": "Older adults who eat more vegetables and fruit appear less likely to develop dementia, with leafy greens showing the strongest link. A pooled analysis of more than a dozen earlier studies tied higher produce intake to about 20% lower dementia risk.",
+      "more": "The team examined diet and health records from three large long-term studies, along with more than a dozen earlier ones. Few medical treatments can halt or reverse dementia, so everyday factors like diet are drawing close attention. Because the work tracks patterns rather than testing a cause, it cannot confirm that produce itself protects the brain.",
+      "keywords": [
+        "dementia",
+        "leafy greens",
+        "vegetables",
+        "fruit intake",
+        "brain health",
+        "healthy aging",
+        "diet",
+        "dementia and alzheimer's"
+      ],
+      "stage": "early-research",
+      "keyNumber": {
+        "value": "20%",
+        "label": "lower dementia risk tied to higher produce intake"
+      },
+      "location": {
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "PsyPost",
+        "url": "https://www.psypost.org/diets-rich-in-vegetables-especially-leafy-greens-are-linked-to-lower-dementia-ri/"
+      },
+      "publishedAt": "2026-12-20T21:00:36.000Z",
+      "image": {
+        "url": "https://www.psypost.org/wp-content/uploads/2026/12/vegetables.jpg",
+        "kind": "publisher",
+        "credit": "Photo: PsyPost",
+        "creditUrl": "https://www.psypost.org/diets-rich-in-vegetables-especially-leafy-greens-are-linked-to-lower-dementia-ri/",
+        "alt": "Photo from the PsyPost story",
+        "width": 1600,
+        "height": 900
+      },
+      "score": 6
+    },
+    {
+      "id": "f631e57d0e9a",
+      "slug": "former-western-australian-station-set-to-become-a-wildlife-r",
+      "category": "planet",
+      "headline": "Former Western Australian station set to become a wildlife refuge",
+      "summary": "An old cattle station in Western Australia is being converted into a large refuge for wildlife, funded by a UK family. It is the biggest gift a UK donor has made to an Australian conservation project, and the land supports 228 bird species.",
+      "more": "Of 51 mammal species once recorded in the region, 21 are now locally or globally extinct, and AWC will assess bringing back bilbies and numbats. The 498-square-mile property sits in Western Australia's Murchison region and is the latest addition to a network that aims to protect 5% of the country by 2035. Former owners David and Frances Pollock paired cattle ranching with regenerative land care and tourism, helping the degraded ranch recover.",
+      "keywords": [
+        "australia outback",
+        "wildlife sanctuary",
+        "wooleen station",
+        "australian wildlife conservancy",
+        "western australia",
+        "bilby",
+        "bird species",
+        "nature reserves"
+      ],
+      "stage": "happening-now",
+      "keyNumber": {
+        "value": "228",
+        "label": "bird species supported on the property"
+      },
+      "location": {
+        "label": "Western Australia, Australia",
+        "countryCode": "AU",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Good News Network",
+        "url": "https://www.goodnewsnetwork.org/australian-outback-land-to-become-vast-wildlife-sanctuary-after-uk-based-familys-donation/"
+      },
+      "publishedAt": "2026-12-16T12:30:31.000Z",
+      "image": {
+        "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Wooleen-stations-wetlands-are-a-haven-for-birds-credit-Brad-Leue-AWC-released-e1797425465965.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Good News Network",
+        "creditUrl": "https://www.goodnewsnetwork.org/australian-outback-land-to-become-vast-wildlife-sanctuary-after-uk-based-familys-donation/",
+        "alt": "Photo from the Good News Network story",
+        "width": 1125,
+        "height": 634
+      },
+      "score": 6
+    },
+    {
+      "id": "9fd7c5cf9699",
+      "slug": "a-1-300-year-old-gold-wedding-ring-shows-scenes-from-jesus-s",
+      "category": "learning",
+      "headline": "A 1,300-year-old gold wedding ring shows scenes from Jesus's life",
+      "summary": "A gold wedding ring from Egypt, made some 1,300 years ago, is carved with eight scenes from the life of Jesus Christ. Its flat top shows the Ascension, and a Greek inscription circles it, now held by the Walters Art Museum in Baltimore.",
+      "more": "Byzantine couples often exchanged rings, with the woman given a betrothal ring and both wearing a marriage ring. Its Greek inscription comes from Isaiah 6:3, where angels praise God's holiness. Such rings often showed the couple's profiles or clasped hands, and the top was likely used as a seal.",
+      "keywords": [
+        "wedding ring",
+        "byzantine",
+        "egypt",
+        "walters art museum",
+        "gold ring",
+        "ancient jewelry",
+        "archaeology"
+      ],
+      "stage": "milestone",
+      "keyNumber": {
+        "value": "1,300",
+        "label": "years old, from Egypt's sixth to seventh century"
+      },
+      "location": {
+        "label": "Egypt",
+        "countryCode": "EG",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Live Science",
+        "url": "https://www.livescience.com/archaeology/marriage-ring-with-scenes-from-the-life-of-christ-a-1-300-year-old-wedding-ring-featuring-a-prayer-in-pictures"
+      },
+      "publishedAt": "2026-12-21T11:00:00.000Z",
+      "image": {
+        "url": "https://cdn.mos.cms.futurecdn.net/UZAHoGbb3cCQ8gKwGiwNb9-1920-80.png",
+        "kind": "publisher",
+        "credit": "Photo: Live Science",
+        "creditUrl": "https://www.livescience.com/archaeology/marriage-ring-with-scenes-from-the-life-of-christ-a-1-300-year-old-wedding-ring-featuring-a-prayer-in-pictures",
+        "alt": "Photo from the Live Science story",
+        "width": 1920,
+        "height": 1080
+      },
+      "score": 5
+    },
+    {
+      "id": "b02483a7eeb0",
+      "slug": "free-emergency-ambulances-carry-pregnant-women-to-clinics-in",
+      "category": "women",
+      "headline": "Free emergency ambulances carry pregnant women to clinics in Bauchi",
+      "summary": "A free emergency transport service in Bauchi State, Nigeria, now collects pregnant women and takes them to a rural health centre. A mother who called the line in labour was collected from home within 15 to 20 minutes, at no charge.",
+      "more": "Nigeria records 993 deaths per 100,000 live births, one of the countries with the highest number of maternal deaths. Three kinds of delay drive these deaths: deciding to seek care, reaching a facility, and getting proper treatment there. Her phone battery was low, so she had written the emergency number on paper before going into labour.",
+      "keywords": [
+        "maternal health",
+        "bauchi",
+        "nigeria",
+        "ambulance service",
+        "rural mothers",
+        "childbirth",
+        "emergency transport"
+      ],
+      "stage": "happening-now",
+      "keyNumber": {
+        "value": "15 to 20 minutes",
+        "label": "for an ambulance to reach a mother in labour"
+      },
+      "location": {
+        "label": "Bauchi State, Nigeria",
+        "countryCode": "NG",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Nigeria Health Watch",
+        "url": "https://nigeriahealthwatch.com/articles/torchlight/a-rural-emergency-transport-system-is-saving-mothers-and-babies-in-bauchi/"
+      },
+      "publishedAt": "2026-12-21T10:06:07.000Z",
+      "image": {
+        "url": "https://nigeriahealthwatch.com/wp-content/uploads/2026/12/0KBo0nglJ0f-JhIB9.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Nigeria Health Watch",
+        "creditUrl": "https://nigeriahealthwatch.com/articles/torchlight/a-rural-emergency-transport-system-is-saving-mothers-and-babies-in-bauchi/",
+        "alt": "Photo from the Nigeria Health Watch story",
+        "width": 1200,
+        "height": 800
+      },
+      "score": 5
+    }
+  ],
+  "affirmation": "Children with severe anemia have a better chance, and pregnant women in Bauchi have a ride.",
+  "counts": {
+    "health": 8,
+    "science": 9,
+    "planet": 1,
+    "energy": 2,
+    "progress": 0,
+    "community": 0,
+    "wellbeing": 1,
+    "kindness": 0,
+    "animals": 0,
+    "learning": 6,
+    "women": 2,
+    "poverty": 0
+  }
+}

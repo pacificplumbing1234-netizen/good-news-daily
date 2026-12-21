@@ -21,26 +21,6 @@
     },
     {
       "item": {
-        "id": "ad83f3b07238",
-        "title": "Japan’s Moon lander may have found the mantle rock scientists have sought for decades",
-        "url": "https://interestingengineering.com/space/lunar-impacts-unearthed-rocks-from-mantle",
-        "sourceId": "interesting-engineering",
-        "sourceName": "Interesting Engineering",
-        "rssCategories": [
-          "Space"
-        ],
-        "publishedAt": "2026-12-19T15:07:12.000Z",
-        "description": "A series of lunar impacts unearthed material from deep within the Moon, and Japan’s first...",
-        "detail": "A series of lunar impacts unearthed material from deep within the Moon, and Japan’s first lunar lander has identified a rock from its interior. Researchers led by Kazuto Saiki identified five rock types near the landing site of Japan’s Smart Lander for Investigating Moon (SLIM). A rock nicknamed Dalmatian contained fragments that likely came from the lunar mantle. Numerical models suggest the rock originated from material once located about 40 miles beneath the lunar surface. This discovery may show how the Moon’s interior evolved and how material from its deeper layers eventually reached the surface. Three impacts uncovered deep lunar rocks According to the study, SLIM successfully executed a pinpoint landing on January 19, 2024, near Shioli, a relatively new lunar crater about 886 feet in diameter. Scientists chose the location based on earlier observations from Japan’s Kaguya lunar orbiter, which indicated rocks rich in olivine, which is a mineral associated with the lunar mantle. Shioli is located near the southwestern rim of the Theophilus crater in the Mare Nectaris region. Based on these three impact sites, the researchers proposed that a series of impacts may have brought material from deep within the Moon to its surface. The first created the Mare Nectaris basin and unearthed material from the crust and mantle. The next two impacts formed the Theophilus and Shioli craters, respectively, and may have redistributed previously excavated material. SLIM’s Multi-Band Camera captured high-resolution images to examine 10 rocks across its landing site. It captured high-resolution images across different wavelengths of light, which allowed researchers to examine rock textures and mineral compositions. Among them, Dalmatian contained fragments measuring 1.2 to 1.6 inches that consisted almost entirely of olivine. The researchers estimated a magnesium number of 92, with a 6-unit margin of uncertainty. That shows the proportion of magnesium relative to the combined...",
-        "imageUrl": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/Depiction-of-Japans-SLIM-on-the-lunar-surface.jpg"
-      },
-      "score": 6,
-      "category": "science",
-      "reason": "Possible discovery of deep Moon rock long sought",
-      "keptOn": "2026-12-20"
-    },
-    {
-      "item": {
         "id": "d997d8f6ab4b",
         "title": "China’s Galactic Energy lands reusable rocket within 5.6 feet after 3.1-mile test",
         "url": "https://interestingengineering.com/space/chinas-galactic-energy-lands-reusable-rocket",
@@ -61,25 +41,6 @@
     },
     {
       "item": {
-        "id": "b61b33dc6723",
-        "title": "A woman buried in France 23,000 years ago carried Siberian DNA, revealing long-distance contacts during the ice age",
-        "url": "https://phys.org/news/2026-12-woman-france-years-siberian-dna.html",
-        "sourceId": "physorg",
-        "sourceName": "Phys.org",
-        "rssCategories": [
-          "Anthropology"
-        ],
-        "publishedAt": "2026-12-19T13:00:04.000Z",
-        "description": "At the peak of the last glacial maximum—25,000–20,000 years ago—ice sheets covered much of northern Europe, bordered by frozen tundra and arid steppe grasslands.",
-        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/the-cap-blanc-rock-she.jpg"
-      },
-      "score": 6,
-      "category": "learning",
-      "reason": "Ancient discovery reveals ice age contacts; a real finding that",
-      "keptOn": "2026-12-19"
-    },
-    {
-      "item": {
         "id": "6d1501f86730",
         "title": "NASA’s New Sun-Watching Quartet Just Nailed a Solar Storm Arrival Time to Within 30 Minutes",
         "url": "https://www.universetoday.com/articles/nasas-new-sun-watching-quartet-just-nailed-a-solar-storm-arrival-time-to-within-30-minutes",
@@ -93,63 +54,6 @@
       "score": 6,
       "category": "science",
       "reason": "Solar storm arrival forecast narrowed to 30 minutes",
-      "keptOn": "2026-12-19"
-    },
-    {
-      "item": {
-        "id": "98d7a02d9d58",
-        "title": "We excavated fireplaces deep in the Gulf of Carpentaria and found evidence of Indonesian seafarers from 275 years ago",
-        "url": "https://phys.org/news/2026-12-excavated-fireplaces-deep-gulf-carpentaria.html",
-        "sourceId": "physorg",
-        "sourceName": "Phys.org",
-        "rssCategories": [
-          "Archaeology & Ancient History"
-        ],
-        "publishedAt": "2026-12-18T22:00:01.000Z",
-        "description": "The precolonial trepang (sea cucumber) industry in the Gulf of Carpentaria, in Australia's far north, was of a huge scale. By the 19th century, 40 or 50 ships from Indonesia carrying around 1,000 men undertook the two-week voyage to Arnhem Land and the Gulf of Carpentaria each year.",
-        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/we-excavated-fireplace.jpg"
-      },
-      "score": 6,
-      "category": "learning",
-      "reason": "Archaeology reveals large centuries-old Indonesian trepang trade with vivid evidence",
-      "keptOn": "2026-12-19"
-    },
-    {
-      "item": {
-        "id": "48610114eba6",
-        "title": "Breakthrough Simulation of High-Energy Particle Collisions on a Quantum Computer",
-        "url": "https://www.caltech.edu/about/news/breakthrough-simulation-of-high-energy-particle-collisions-on-a-quantum-computer",
-        "sourceId": "caltech",
-        "sourceName": "Caltech",
-        "rssCategories": [],
-        "publishedAt": "2026-12-18T18:18:00.000Z",
-        "description": "To study the fundamental properties of matter, physicists accelerate subatomic particles to nearly the speed of light and smash them together. The resulting impacts unleash tremendous bursts of energy that can create new particles. These new particles typically last only a tiny fraction of a second before decaying into lighter, more stable bits of matter. By analyzing the resulting shower of debris from an enormous number of collisions, physicists can measure the properties of the newly created particles. This directly tests our understanding of the fundamental forces of nature. However,...",
-        "detail": "To study the fundamental properties of matter, physicists accelerate subatomic particles to nearly the speed of light and smash them together. The resulting impacts unleash tremendous bursts of energy that can create new particles. These new particles typically last only a tiny fraction of a second before decaying into lighter, more stable bits of matter. By analyzing the resulting shower of debris from an enormous number of collisions, physicists can measure the properties of the newly created particles. This directly tests our understanding of the fundamental forces of nature. However, predicting the outcomes of these collisions is, in many cases, too complex even for the largest supercomputers. Quantum computers, which obey the same quantum rules as the particles themselves, are expected to be able to make such predictions more efficiently. In a pioneering demonstration, a team of researchers, led by Caltech physicists Roland Farrell and Nikita Zemlevskiy, has developed a novel quantum computational method that successfully simulates so-called inelastic particle collisions—impacts that convert kinetic energy into matter. Their results are published in the journal Nature Physics . Initializing the Collision with Entanglement and Quantum Teleportation Entanglement is a quantum phenomenon in which two or more objects share correlations that cannot be explained by classical physics even when they are far apart. Preparing the initial state of a particle collision on a quantum computer requires establishing a particular type of entanglement among many qubits, which is computationally challenging. The researchers developed an efficient way to establish this entanglement throughout the system by harnessing the principles of quantum teleportation—a technique for transferring quantum information between objects without physically moving them. The new method involves measuring certain qubits partway through the computation and using the results to guide subsequent..."
-      },
-      "score": 6,
-      "category": "science",
-      "reason": "Real first: quantum computer simulates particle collisions",
-      "keptOn": "2026-12-19"
-    },
-    {
-      "item": {
-        "id": "beea8f516150",
-        "title": "The DNA hard drive",
-        "url": "https://showme.missouri.edu/2026/the-dna-hard-drive/",
-        "sourceId": "university-of-missouri",
-        "sourceName": "University of Missouri",
-        "rssCategories": [
-          "MIZZOU Magazine",
-          "Research",
-          "MIZZOU magazine Winter 2027"
-        ],
-        "publishedAt": "2026-12-18T18:00:42.000Z",
-        "description": "A DNA storage device could hold numerous sprawling data centers’ worth of information in something that fits in your hand.",
-        "detail": "A DNA storage device could hold numerous sprawling data centers’ worth of information in something that fits in your hand. Published on Show Me Mizzou Dec. 18, 2026 Story by Chris Blose, MA ’04 DNA stores the data that is your life. This instantly recognizable double-helix structure is responsible for generating the proteins that guide various aspects of your being. What your eyes look like. How tall you’ll be. How your organs develop and function. It’s a robust system, evolved and optimized over 3.5... Source"
-      },
-      "score": 6,
-      "category": "science",
-      "reason": "Hand-sized DNA storage device could hold huge data volumes",
       "keptOn": "2026-12-19"
     },
     {
@@ -230,25 +134,6 @@
     },
     {
       "item": {
-        "id": "3a7076b5d682",
-        "title": "FDA approves first blood test to detect over 50 cancers—but caveats about its effectiveness remain",
-        "url": "https://phys.org/news/2026-12-fda-blood-cancers-caveats-effectiveness.html",
-        "sourceId": "physorg",
-        "sourceName": "Phys.org",
-        "rssCategories": [
-          "Biotechnology"
-        ],
-        "publishedAt": "2026-12-18T00:20:03.000Z",
-        "description": "When a blood test comes along that claims to be able to screen for over 50 cancers at once in a single blood draw before symptoms appear—as is the case for the Galleri test, by the biotech company GRAIL—it might seem like society has a holy grail of modern medicine at its fingertips, akin to the notorious claim from Elizabeth Holmes' defunct company Theranos that it could run multiple lab tests from one drop of blood.",
-        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2025/blood-test-1.jpg"
-      },
-      "score": 6,
-      "category": "health",
-      "reason": "FDA approval of multi-cancer blood test; caveats noted",
-      "keptOn": "2026-12-18"
-    },
-    {
-      "item": {
         "id": "063ff4740ae7",
         "title": "Fossil burrow in Germany yields nearly complete tetrapod skeleton from 294 million years ago",
         "url": "https://phys.org/news/2026-12-fossil-burrow-germany-yields-tetrapod.html",
@@ -264,61 +149,6 @@
       "score": 6,
       "category": "science",
       "reason": "Fossil find pushes early burrowing back 40 million years",
-      "keptOn": "2026-12-18"
-    },
-    {
-      "item": {
-        "id": "0017b149f647",
-        "title": "Ancient humans' failed escape from Africa reveals clues to our origins",
-        "url": "https://phys.org/news/2026-12-ancient-humans-africa-reveals-clues.html",
-        "sourceId": "physorg-archaeology",
-        "sourceName": "Phys.org",
-        "rssCategories": [
-          "Anthropology"
-        ],
-        "publishedAt": "2026-12-17T19:00:01.000Z",
-        "description": "An international study involving an Adelaide University researcher has uncovered new evidence of an ancient human migration that ended in failure, shedding light on one of the greatest mysteries of human evolution. Archaeologists have long wondered why the earliest human migrations out of Africa cannot be traced in the genetic ancestry of people living today.",
-        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/ancient-humans-failed.jpg"
-      },
-      "score": 6,
-      "category": "learning",
-      "reason": "Discovery reshaping knowledge of early human migration out of Africa",
-      "keptOn": "2026-12-18"
-    },
-    {
-      "item": {
-        "id": "d86c9ce16040",
-        "title": "AI May Have Solved Several Longstanding Math Problems",
-        "url": "https://humanprogress.org/ai-may-have-solved-several-longstanding-math-problems/",
-        "sourceId": "human-progress",
-        "sourceName": "Human Progress",
-        "rssCategories": [],
-        "publishedAt": "2026-12-17T18:46:06.000Z",
-        "description": "“OpenAI has released a remarkable series of preprints that seem to crack a series of outstanding problems in number theory. Posted on 12 December on GitHub, the preprints include a confirmation of the abc conjecture — a problem concerning addition and multiplication that has been the subject of a drawn-out drama for more than a...",
-        "detail": "“OpenAI has released a remarkable series of preprints that seem to crack a series of outstanding problems in number theory. Posted on 12 December on GitHub, the preprints include a confirmation of the abc conjecture — a problem concerning addition and multiplication that has been the subject of a drawn-out drama for more than a decade — as well as OpenAI’s own proof of an extended version of the Riemann hypothesis. As of 15 December, some of the results had been independently verified. Researchers say that the most surprising aspect of this latest batch is that all of the results seem to be interconnected, and they build upon work OpenAI had released in the field of computational complexity theory. This is a branch of theoretical computer science that studies the efficiency of algorithms, and the limits to how quickly a problem can be solved in principle — which has relevance for cybersecurity. Among OpenAI’s latest preprints is the strong form of a conjecture in algebraic geometry formulated in the 1980s by Paul Vojta of the University of California at Berkeley, which, if true, would simplify a large chunk of the theory of numbers. 'If you had asked me a year ago, I would have said this result was 200 years away,' says Taylor Dupuy, a mathematician at the University of Vermont in Burlington.” From Nature ."
-      },
-      "score": 6,
-      "category": "science",
-      "reason": "Possible major math breakthrough, though claims still need verification",
-      "keptOn": "2026-12-18"
-    },
-    {
-      "item": {
-        "id": "a36dc4fe0667",
-        "title": "Simple treatment could help more women keep their breast implants after cancer surgery",
-        "url": "https://medicalxpress.com/news/2026-12-simple-treatment-women-breast-implants.html",
-        "sourceId": "medicalxpress",
-        "sourceName": "Medical Xpress",
-        "rssCategories": [
-          "Women's health"
-        ],
-        "publishedAt": "2026-12-17T18:00:13.000Z",
-        "description": "For women undergoing breast reconstruction after breast cancer or risk-reducing mastectomy, losing an implant can mean further surgery, prolonged recovery and sometimes abandoning reconstruction altogether. Now, researchers from the University of Copenhagen and six Danish hospitals have shown that washing the breast implant and surrounding tissue with antibiotics during surgery can reduce the risk of implant loss by approximately one-third.",
-        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/simple-treatment-could.jpg"
-      },
-      "score": 6,
-      "category": "health",
-      "reason": "Antibiotic washing cuts implant loss by a third for many",
       "keptOn": "2026-12-18"
     },
     {
@@ -342,42 +172,6 @@
     },
     {
       "item": {
-        "id": "44a4958f33bf",
-        "title": "New TB antibiotic 'just has to look at mycobacteria and they die'",
-        "url": "https://medicalxpress.com/news/2026-12-tb-antibiotic-mycobacteria-die.html",
-        "sourceId": "medicalxpress",
-        "sourceName": "Medical Xpress",
-        "rssCategories": [],
-        "publishedAt": "2026-12-17T16:20:11.000Z",
-        "description": "Researchers at McMaster University have discovered a new type of antibiotic that can selectively target mycobacteria, a group of bacteria responsible for tuberculosis and other serious infectious diseases. The new drug candidate, which researchers have named saskemycin after discovering it in a bacterial isolate from soil collected from a farmer's field in Saskatchewan, is the first of its kind: a completely new type of molecule that attacks bacteria in a way that no existing antibiotic does.",
-        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/new-tb-antibiotic-just.jpg"
-      },
-      "score": 6,
-      "category": "health",
-      "reason": "New antibiotic class targeting tuberculosis bacteria, early stage",
-      "keptOn": "2026-12-18"
-    },
-    {
-      "item": {
-        "id": "c4e2ffb45461",
-        "title": "Rare 1,000-year-old 'magic bowls' unearthed in Ramla in central Israel",
-        "url": "https://phys.org/news/2026-12-rare-year-magic-bowls-unearthed.html",
-        "sourceId": "physorg-archaeology",
-        "sourceName": "Phys.org",
-        "rssCategories": [
-          "Archaeology & Ancient History"
-        ],
-        "publishedAt": "2026-12-17T15:20:04.000Z",
-        "description": "Archaeologists have uncovered two rare, approximately 1,000-year-old ceramic \"magic bowls\" in Ramla, marking the first discovery of their kind in a scientific archaeological excavation in Israel. Dating to the Abbasid period (eighth through 10th centuries CE), the bowls feature Arabic inscriptions and symbols believed to protect households against evil forces, illness and misfortune. The discovery offers a rare glimpse into the beliefs and everyday lives of the inhabitants while shedding new light on the evolution of magical practices across the Middle East.",
-        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/rare-1000-year-old-mag.jpg"
-      },
-      "score": 6,
-      "category": "learning",
-      "reason": "First scientifically excavated magic bowls in Israel, vivid find",
-      "keptOn": "2026-12-18"
-    },
-    {
-      "item": {
         "id": "ad08f1453c71",
         "title": "Ancient galaxy holds gas made almost entirely of material from the Big Bang",
         "url": "https://www.earth.com/space/ancient-galaxy-holds-gas-made-almost-entirely-of-material-from-the-big-bang/",
@@ -394,29 +188,6 @@
       "score": 6,
       "category": "science",
       "reason": "Pristine Big Bang gas galaxy; a discovery changing knowledge",
-      "keptOn": "2026-12-18"
-    },
-    {
-      "item": {
-        "id": "7a807dea5da3",
-        "title": "Covid restrictions caused a major flu strain to go extinct",
-        "url": "https://www.newscientist.com/article/2605114-covid-restrictions-caused-a-major-flu-strain-to-go-extinct/",
-        "sourceId": "new-scientist",
-        "sourceName": "New Scientist",
-        "rssCategories": [
-          "Health",
-          "Infectious diseases",
-          "covid-19",
-          "Flu",
-          "infectious disease"
-        ],
-        "publishedAt": "2026-12-17T13:00:00.000Z",
-        "description": "A strain of flu that previously infected millions of people a year appeared to go extinct during the covid-19 pandemic",
-        "imageUrl": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI324504144.jpg"
-      },
-      "score": 6,
-      "category": "health",
-      "reason": "Flu strain that infected millions appears extinct; clear, scaled finding",
       "keptOn": "2026-12-18"
     },
     {
@@ -501,160 +272,6 @@
     },
     {
       "item": {
-        "id": "b520a24ca34e",
-        "title": "Goodbye plastic? Scientists grow a supermaterial that rivals metal in strength",
-        "url": "https://www.sciencedaily.com/releases/2026/12/261216061907.htm",
-        "sourceId": "sciencedaily-science",
-        "sourceName": "ScienceDaily",
-        "rssCategories": [],
-        "publishedAt": "2026-12-17T05:50:58.000Z",
-        "description": "Scientists have engineered bacteria to grow biodegradable materials that are as strong as some metals yet remain flexible, transparent, and foldable. The breakthrough could unlock a new generation of sustainable alternatives to plastics, with applications ranging from everyday packaging to advanced electronics."
-      },
-      "score": 6,
-      "category": "science",
-      "reason": "Biodegradable material as strong as metal could replace plastics",
-      "keptOn": "2026-12-18"
-    },
-    {
-      "item": {
-        "id": "755ee11d2464",
-        "title": "Sevabertinib shows durable responses in advanced HER2-mutant lung cancer",
-        "url": "https://www.news-medical.net/news/20261217/Sevabertinib-shows-durable-responses-in-advanced-HER2-mutant-lung-cancer.aspx",
-        "sourceId": "news-medical",
-        "sourceName": "News-Medical",
-        "rssCategories": [],
-        "publishedAt": "2026-12-17T05:24:16.000Z",
-        "description": "The oral targeted therapy sevabertinib produced durable responses and prolonged disease control in patients with advanced HER2-mutant non-small cell lung cancer (NSCLC), according to research led by investigators at The University of Texas MD Anderson Cancer Center.",
-        "imageUrl": "https://www.news-medical.net/image-handler/picture/2014/7/174318220-620x480.jpg"
-      },
-      "score": 6,
-      "category": "health",
-      "reason": "Lung cancer drug gives durable responses in trial patients",
-      "keptOn": "2026-12-17"
-    },
-    {
-      "item": {
-        "id": "caa922ea108a",
-        "title": "Peptide cuts weight and appetite — without side effects of GLP-1 drugs",
-        "url": "https://www.nature.com/articles/d41586-026-04072-1",
-        "sourceId": "nature",
-        "sourceName": "Nature",
-        "rssCategories": [],
-        "publishedAt": "2026-12-17T00:00:00.000Z",
-        "description": "Nature, Published online: 17 December 2026; doi:10.1038/d41586-026-04072-1 Obese mice that were given a natural molecule reduced their food intake and lost body fat but did not exhibit behaviours thought to indicate nausea."
-      },
-      "score": 6,
-      "category": "health",
-      "reason": "Obesity peptide in mice without nausea side effects; early but",
-      "keptOn": "2026-12-17"
-    },
-    {
-      "item": {
-        "id": "b14bf13ccd04",
-        "title": "Researchers Found a Completely Different Way to Make Cement. It Takes 20 Seconds and Uses Microwaves",
-        "url": "https://www.zmescience.com/research/inventions/researchers-found-a-completely-different-way-to-make-cement-it-takes-20-seconds-and-uses-microwaves/",
-        "sourceId": "zme-science",
-        "sourceName": "ZME Science",
-        "rssCategories": [
-          "Inventions",
-          "News",
-          "cement",
-          "concrete"
-        ],
-        "publishedAt": "2026-12-16T23:16:31.000Z",
-        "description": "The technology could slash cement's enormous carbon footprint.",
-        "imageUrl": "https://cdn.zmescience.com/wp-content/uploads/2026/12/ricardo-gomez-angel-9AjwOAIdsII-unsplash.jpg"
-      },
-      "score": 6,
-      "category": "science",
-      "reason": "Microwave cement method in 20 seconds could cut carbon",
-      "keptOn": "2026-12-17"
-    },
-    {
-      "item": {
-        "id": "4067e65a1352",
-        "title": "Landmark Study Reveals Most Detailed Whole-Brain Blueprint of Neuronal Connectivity",
-        "url": "https://www.genengnews.com/topics/translational-medicine/landmark-study-reveals-most-detailed-whole-brain-blueprint-of-neuronal-connectivity/",
-        "sourceId": "gen",
-        "sourceName": "GEN",
-        "rssCategories": [
-          "News",
-          "Topics",
-          "Translational Medicine"
-        ],
-        "publishedAt": "2026-12-16T20:39:01.000Z",
-        "description": "Researchers have created the most comprehensive blueprint of neuronal connectivity in mouse brains, revealing intricate circuit architecture and providing an unprecedented open-access resource for advancing neuroscience, medicine, and artificial intelligence.",
-        "detail": "For well over a century, scientists have worked to “map” different regions of the brain, starting by associating specific functions with certain brain regions. However, this simplified picture masks the brain’s underlying complexity. In each brain region, many different kinds of neurons exist, each with their own molecular profiles and tree-like branching patterns. Overlooking these characteristics creates an impediment to both science and medicine—and a technologically impactful knowledge gap. Now, Partha Mitra, PhD, professor of biomathematics at Cold Spring Harbor Laboratory (CSHL) and colleagues present the most comprehensive blueprint of neuronal connectivity ever assembled for vertebrate brains. Their analysis in adult mice achieves circuit resolution an order of magnitude greater than anything previously available at the whole-brain level. “The most important outcome is not just a better understanding of the complexity underlying vertebrate brain circuitry, but rather a tremendous amount of data now accessible to other researchers,” Mitra says. This work is published in a flagship paper in Nature entitled, “ The neuronal circuit architecture of mouse brains .” This research is the product of dozens of labs working together as part of the U.S. BRAIN Initiative Cell Census Network (BICCN). By making their data freely available, the team has enabled anyone to reconstruct roughly 100,000 neurons without conducting new experiments. To trace neuronal circuitry, researchers work at an intermediate “mesoscale,” examining structures every mouse brain shares. In an earlier study, Mitra and other BICCN researchers focused on one brain region, the primary motor cortex. Now, as technology has evolved, they are able to see neuron connectivity at the whole-brain level. Tracer experiments tracked regional connections with greater specificity than previously possible. In addition, advanced microscopy and machine learning techniques aided the reconstruction of more than..."
-      },
-      "score": 6,
-      "category": "science",
-      "reason": "Most detailed open brain wiring map, a real discovery",
-      "keptOn": "2026-12-17"
-    },
-    {
-      "item": {
-        "id": "cdfc5a6ef6fc",
-        "title": "A finger prick and a smartphone could help track heart failure at home",
-        "url": "https://medicalxpress.com/news/2026-12-finger-smartphone-track-heart-failure.html",
-        "sourceId": "medicalxpress",
-        "sourceName": "Medical Xpress",
-        "rssCategories": [],
-        "publishedAt": "2026-12-16T19:20:04.000Z",
-        "description": "Researchers from the University of Copenhagen and Duke University have developed a nanotechnology that can detect signs of heart failure with a sensitivity comparable to that of advanced laboratory analyses, but the results can be read with a smartphone camera. The technology could pave the way for an inexpensive home test for heart patients.",
-        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/new-nanotechnology-cou.jpg"
-      },
-      "score": 6,
-      "category": "health",
-      "reason": "Smartphone-readable home test could reach many heart patients",
-      "keptOn": "2026-12-17"
-    },
-    {
-      "item": {
-        "id": "1b4c0f48a8f4",
-        "title": "Whole-Brain Blueprint Maps Over 25,000 Individual Neurons",
-        "url": "https://neurosciencenews.com/25000-neuron-brain-map-32491/",
-        "sourceId": "neuroscience-news",
-        "sourceName": "Neuroscience News",
-        "rssCategories": [
-          "Featured",
-          "Neurology",
-          "Neuroscience",
-          "brain mapping",
-          "brain research",
-          "CSHL",
-          "neurobiology",
-          "neurons"
-        ],
-        "publishedAt": "2026-12-16T18:41:10.000Z",
-        "description": "Moving from simple regional brain maps to detailed architectural blueprints, a new study reconstructs more than 25,000 individual neurons across the adult mouse brain, unlocking open-access data for medicine and brain-inspired AI.",
-        "imageUrl": "https://neurosciencenews.com/files/2026/12/brain-mapping-neurons-neuroscience-1155x770.jpg"
-      },
-      "score": 6,
-      "category": "science",
-      "reason": "Largest detailed mouse brain map of individual neurons, open data",
-      "keptOn": "2026-12-17"
-    },
-    {
-      "item": {
-        "id": "5b0e3d793884",
-        "title": "UN health agency certifies Bhutan malaria-free",
-        "url": "https://medicalxpress.com/news/2026-12-bhutan-certified-malaria-free.html",
-        "sourceId": "medicalxpress",
-        "sourceName": "Medical Xpress",
-        "rssCategories": [
-          "Common illnesses & Prevention"
-        ],
-        "publishedAt": "2026-12-16T18:40:05.000Z",
-        "description": "The World Health Organization certified Bhutan as malaria-free on Wednesday, following six decades of work to get on top of the disease.",
-        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/malaria-2.jpg"
-      },
-      "score": 6,
-      "category": "health",
-      "reason": "Whole country certified malaria-free after six decades of work",
-      "keptOn": "2026-12-17"
-    },
-    {
-      "item": {
         "id": "280ddf76c522",
         "title": "More than 80 fungal species new to Finland and hundreds of unnamed fungi found",
         "url": "https://phys.org/news/2026-12-fungal-species-finland-hundreds-unnamed.html",
@@ -670,23 +287,6 @@
       "score": 6,
       "category": "science",
       "reason": "Nationwide DNA survey finds 80 new fungi and 250 unnamed",
-      "keptOn": "2026-12-17"
-    },
-    {
-      "item": {
-        "id": "8597ccb4b9fb",
-        "title": "Nanotechnology brings lab-grade heart failure testing to smartphones",
-        "url": "https://www.news-medical.net/news/20261216/Nanotechnology-brings-lab-grade-heart-failure-testing-to-smartphones.aspx",
-        "sourceId": "news-medical",
-        "sourceName": "News-Medical",
-        "rssCategories": [],
-        "publishedAt": "2026-12-16T17:21:33.000Z",
-        "description": "Researchers from the University of Copenhagen and Duke University have developed a nanotechnology that can detect signs of heart failure with a sensitivity comparable to advanced laboratory analyses but read with a smartphone camera.",
-        "imageUrl": "https://www.news-medical.net/image-handler/picture/2014/7/115947381-620x480.jpg"
-      },
-      "score": 6,
-      "category": "health",
-      "reason": "Smartphone heart failure test could reach many heart patients",
       "keptOn": "2026-12-17"
     },
     {
@@ -748,23 +348,6 @@
     },
     {
       "item": {
-        "id": "4d004081a7f4",
-        "title": "Most detailed mouse brain map yet traces the branches of individual neurons",
-        "url": "https://medicalxpress.com/news/2026-12-mouse-brain-individual-neurons.html",
-        "sourceId": "medicalxpress",
-        "sourceName": "Medical Xpress",
-        "rssCategories": [],
-        "publishedAt": "2026-12-16T16:00:41.000Z",
-        "description": "An international consortium of research institutions, including UCLA Health, has developed the most detailed map of the wiring of the mouse brain to date, giving researchers a long-sought baseline of healthy brain circuitry and potential insights into the causes of human brain disorders.",
-        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2020/neuron.jpg"
-      },
-      "score": 6,
-      "category": "science",
-      "reason": "Landmark detailed map of mouse brain wiring, a lasting baseline",
-      "keptOn": "2026-12-17"
-    },
-    {
-      "item": {
         "id": "159e9724eeb8",
         "title": "Surgery associated with greater weight loss than GLP-1 drugs",
         "url": "https://medicalxpress.com/news/2026-12-surgery-greater-weight-loss-glp.html",
@@ -803,25 +386,6 @@
     },
     {
       "item": {
-        "id": "da331151e662",
-        "title": "A lucky soil sample yields a potent new antibiotic against TB",
-        "url": "https://www.sciencenews.org/article/soil-potent-antibiotic-tuberculosis-tb",
-        "sourceId": "science-news",
-        "sourceName": "Science News",
-        "rssCategories": [
-          "Health & Medicine"
-        ],
-        "publishedAt": "2026-12-16T16:00:00.000Z",
-        "description": "The antibiotic could shorten treatment and potentially thwart antibiotic resistance. But first researchers need to tame its toxicity problem.",
-        "imageUrl": "https://media.sciencenews.org/wp-content/uploads/sites/2/2026/12/121526_ED_newTBantibiotic_main-rev.jpg?w=800"
-      },
-      "score": 6,
-      "category": "health",
-      "reason": "New TB antibiotic could shorten treatment; still early",
-      "keptOn": "2026-12-17"
-    },
-    {
-      "item": {
         "id": "4ea8b4f78c48",
         "title": "Astronomers find a ghostly galaxy filled with giant stars",
         "url": "https://www.scientificamerican.com/article/astronomers-find-a-ghostly-galaxy-filled-with-giant-stars/",
@@ -834,33 +398,6 @@
       "score": 6,
       "category": "science",
       "reason": "Rare pristine early-star galaxy discovery, notable astronomy finding",
-      "keptOn": "2026-12-17"
-    },
-    {
-      "item": {
-        "id": "c2d32d8fd814",
-        "title": "Scientists discover ‘chimney’ of Antarctic water rising in Atlantic",
-        "url": "https://news.exeter.ac.uk/faculty-of-environment-science-and-economy/scientists-discover-chimney-of-antarctic-water-rising-in-atlantic/",
-        "sourceId": "university-of-exeter",
-        "sourceName": "University of Exeter",
-        "rssCategories": [
-          "Environment",
-          "Exeter Marine",
-          "Faculty of Environment, Science and Economy",
-          "Geography",
-          "Global Systems Institute",
-          "Research news",
-          "Science",
-          "Nature",
-          "Research"
-        ],
-        "publishedAt": "2026-12-16T16:00:00.000Z",
-        "description": "Scientists have discovered a “chimney” of Antarctic water that rises in the Atlantic Ocean, releasing... Scientists discover ‘chimney’ of Antarctic water rising in Atlantic appeared first on University of Exeter News.",
-        "detail": "Scientists have discovered a “chimney” of Antarctic water that rises in the Atlantic Ocean, releasing cold, nutrient-rich water. The water rises east of the Mid-Atlantic Ridge, a huge underwater mountain in the middle of the Atlantic. The study, published in the journal Nature , comes from 22 years of data on ocean currents called the Atlantic Meridional Overturning Circulation (AMOC). Water from Antarctica is known to sink to the “abyssal zone” that fills the bottom of the Atlantic, then travels north across the Brazil Basin and the Equator. But the new study shows some of this water takes a “shortcut” along a crack on the ocean floor called the Rio de Janeiro Fracture Zone between the Brazil Basin and the Angola Basin. Having risen more than 2,000 metres – the largest rise of abyssal waters ever discovered – the water emerges in the Angola Basin. “Since the 1960s, scientists have been trying to discover how, why and where abyssal waters rise towards the surface in the AMOC,” said Dr Marie-Jose Messias, from the University of Exeter. “Our study provides a crucial piece of the answer: deep internal waves, currents and the geography of the ocean floor combine to cause an ‘upwelling’ where dense abyssal water mixes with lighter water above. “In the ‘shortcut’ we discovered, the water is then buoyant enough to join the return flow towards the Southern Ocean in a shorter timescale than previously thought.” The paper highlights the complexity of the AMOC, which plays a key role in many aspects of global climate and weather patterns, including the relatively mild climate of north-west Europe. The study is based on the 1996 release of a “tracer” gas called sulfur hexafluoride in the Brazil Basin. The tracer was released 4,000 metres down, and its rare properties mean it can be detected at very low concentrations – so water samples at different locations and depths over 22 years have allowed scientists to track water movements. Dr Herlé Mercier, of Ifremer Centre de..."
-      },
-      "score": 6,
-      "category": "science",
-      "reason": "Discovery of Antarctic water rising across the Atlantic changes ocean",
       "keptOn": "2026-12-17"
     },
     {
@@ -885,25 +422,6 @@
     },
     {
       "item": {
-        "id": "75406d6870bc",
-        "title": "Researchers give old cement second life in 60 seconds",
-        "url": "https://techxplore.com/news/2026-12-cement-life-seconds.html",
-        "sourceId": "techxplore",
-        "sourceName": "Tech Xplore",
-        "rssCategories": [
-          "Climate Tech"
-        ],
-        "publishedAt": "2026-12-16T14:46:36.000Z",
-        "description": "Products made from recycled materials usually bring to mind small, everyday items like bottles, cans and paper. But Rice University professors Jim Tour and Kai Gong have taken this idea to a much larger scale: the concrete used in buildings, roads and bridges.",
-        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/pouring-cement.jpg"
-      },
-      "score": 6,
-      "category": "science",
-      "reason": "Rapid concrete recycling method that could scale to buildings and",
-      "keptOn": "2026-12-17"
-    },
-    {
-      "item": {
         "id": "80c1c0ec2578",
         "title": "A buzz-worthy map: California's bee diversity revealed",
         "url": "https://phys.org/news/2026-12-worthy-california-bee-diversity-revealed.html",
@@ -923,28 +441,556 @@
     },
     {
       "item": {
-        "id": "f631e57d0e9a",
-        "title": "Australian Outback Ranch to Become Vast Wildlife Sanctuary After UK-Based Family’s Donation",
-        "url": "https://www.goodnewsnetwork.org/australian-outback-land-to-become-vast-wildlife-sanctuary-after-uk-based-familys-donation/",
-        "sourceId": "gnn",
-        "sourceName": "Good News Network",
+        "id": "eae4a6cbfd28",
+        "title": "Genetic risk, not race, explains gap in prostate cancer incidence",
+        "url": "https://today.usc.edu/genetic-risk-not-race-explains-gap-in-prostate-cancer-incidence/",
+        "sourceId": "usc",
+        "sourceName": "USC",
         "rssCategories": [
-          "Good Earth",
-          "Australia",
-          "UK",
-          "Donation",
-          "Endangered Species",
-          "Conservation",
-          "Inspiring",
-          "Philanthropy"
+          "Science/Technology"
         ],
-        "publishedAt": "2026-12-16T12:30:31.000Z",
-        "description": "A former outback ranch teeming with endangered wildlife is set to be turned into a vast wildlife sanctuary. The conversion was made possible thanks to the largest sum of money ever donated by a UK philanthropist to an Australian conservation project, highlighting not only the importance of the ranch to the surrounding ecosystem, but an..."
+        "publishedAt": "2026-12-21T10:10:00.000Z",
+        "description": "A USC-led analysis find genetic variation accounts for most of the differences in risk between Black and white men.",
+        "imageUrl": "https://today.usc.edu/wp-content/uploads/2026/12/iStock-666923458_uscn.jpg"
       },
-      "score": 6,
+      "score": 5,
+      "category": "health",
+      "reason": "Research finding on prostate cancer risk; ordinary",
+      "keptOn": "2026-12-21"
+    },
+    {
+      "item": {
+        "id": "f436bea6d0d8",
+        "title": "MIT scientists find safer way to make ammonia using electricity at room temperature",
+        "url": "https://interestingengineering.com/science/mit-ammonia-green-energy-normal-temperatures",
+        "sourceId": "interesting-engineering",
+        "sourceName": "Interesting Engineering",
+        "rssCategories": [
+          "Science"
+        ],
+        "publishedAt": "2026-12-21T10:05:48.000Z",
+        "description": "Researchers at the Massachusetts Institute of Technology (MIT) have identified new electrolytes and reaction conditions...",
+        "detail": "Researchers at the Massachusetts Institute of Technology (MIT) have identified new electrolytes and reaction conditions that could help produce ammonia using electricity at normal temperatures and pressures. This could eventually help reduce the massive energy consumption and carbon emissions associated with conventional methods. Demonstrated more than a century ago, the Haber-Bosch process is how abundantly available nitrogen in the air is fixed into ammonia at an industrial scale to make fertilizers that fuel our crop production. At temperatures of 842 degrees Fahrenheit (450 degrees Celsius) and 200-400 atmospheres of pressure, nitrogen reacts with hydrogen gas to make ammonia. Hydrogen is mostly sourced from natural gas, and ammonia production accounts for about 2 percent of global greenhouse gas emissions. To avoid this, research is ongoing to fix nitrogen using electricity with lithium metal. The process is called lithium-mediated nitrogen reduction (LiNRR). How does LiNRR work? LiNRR uses a reactor in which lithium salts are dissolved in an organic solvent to form a liquid electrolyte. When electricity passes through the circuit, lithium ions from the salt are reduced to lithium metal at the electrode. Lithium metal is highly reactive. Lithium is reactive enough to break the triple bond of a nitrogen molecule (N2) and form lithium nitride (Li3N). The system also contains a proton source, such as ethanol. When these protons react with lithium nitride, ammonia is formed, and lithium is released back into the solvent as an ion. In many lab setups, ethanol is consumed during the reaction. A practical system would need to draw its protons from hydrogen or water instead. Because the process can occur at normal temperature and pressure, it is an attractive alternative to the conventional Haber-Bosch process . Additionally, the electricity can come from renewable sources, which could make ammonia production far more sustainable. The reactions in LiNRR take place at...",
+        "imageUrl": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/Ammonia-molecule.jpg"
+      },
+      "score": 5,
+      "category": "science",
+      "reason": "Early lab research; no stated scale or result",
+      "keptOn": "2026-12-21"
+    },
+    {
+      "item": {
+        "id": "828ac70394e6",
+        "title": "Genetic Risk Factors Better Predictor Prostate Cancer than Ethnicity",
+        "url": "https://www.insideprecisionmedicine.com/topics/oncology/genetic-risk-factors-better-predictor-prostate-cancer-than-ethnicity/",
+        "sourceId": "inside-precision-medicine",
+        "sourceName": "Inside Precision Medicine",
+        "rssCategories": [
+          "Molecular Dx",
+          "News & Features",
+          "Oncology",
+          "Precision Medicine",
+          "Topics",
+          "Translational Research"
+        ],
+        "publishedAt": "2026-12-21T10:00:38.000Z",
+        "description": "Research shows genetic risk is a key determinant of which men are most likely to develop prostate cancer and not their ethnic origin.",
+        "detail": "Research led by the Keck School of Medicine, University of Southern California, shows that a risk score based on carriage of genetic variants linked to prostate cancer is more accurate than someone’s ethnic origin at predicting risk for developing this cancer. Approximately 333,830 men a year are diagnosed with prostate cancer in the U.S. Black men have a 60-70% increased risk of developing this cancer compared with White men and are twice as likely to die from the disease. “We’ve long suspected that genetics contributes to population differences in prostate cancer risk,” said lead author Christopher Haiman, PhD, a professor of population and public health sciences at the Keck School of Medicine, in a press statement. “Our research has helped identify genetic factors that influence prostate cancer risk across populations, including men of African ancestry. In this study, we’ve demonstrated that genetic risk factors fully account for the observed differences in prostate cancer incidence between Black and White people.” In this study, which was published in Nature Communications , Haiman and colleagues selected 3,772 Black and 6,223 White men from the Multiethnic Cohort, a general-population study of more than 215,000 men and women in California and Hawaii, who were followed up for a median of 12 years. The men had not previously had prostate cancer and were aged 45–75 years on enrollment. Those included in the current study gave blood samples, mostly in 2001–2005. The team gave each participant a genetic risk score (GRS) built from 451 known prostate cancer risk variants. The risk for Black and White men was then compared with risk assessment using the GRS. The results showed that, on average, Black men had a higher genetic risk score than White men at a median of 398 versus 385. However, the two groups overlapped a lot. Adding GRS score to a model including other factors like age, body mass index, education, family history of prostate cancer, smoking status, type 2..."
+      },
+      "score": 5,
+      "category": "health",
+      "reason": "Research finding; useful but ordinary, no striking number",
+      "keptOn": "2026-12-21"
+    },
+    {
+      "item": {
+        "id": "157477d6b8b9",
+        "title": "Vince Guaraldi’s A Charlie Brown Christmas Has Become the Best-Selling Jazz Album of All Time",
+        "url": "https://www.openculture.com/2026/12/vince-guaraldis-a-charlie-brown-christmas-has-become-the-best-selling-jazz-album-of-all-time.html",
+        "sourceId": "open-culture",
+        "sourceName": "Open Culture",
+        "rssCategories": [
+          "History",
+          "Music"
+        ],
+        "publishedAt": "2026-12-21T10:00:03.000Z",
+        "description": "On the list of the best-selling jazz albums, several entries call to mind specific cultural eras with their titles alone: Miles Davis’ Bitches Brew, Grover Washington Jr.‘s Winelight, George Benson’s Breezin’. Others, like the abstract transcendental journey of John Coltrane’s A Love Supreme or the rhythmic daredevilry of the Dave Brubeck Quartet’s Time Out (which contains “Take...",
+        "detail": "On the list of the best-selling jazz albums, several entries call to mind specific cultural eras with their titles alone: Miles Davis’ Bitches Brew , Grover Washington Jr.‘s Winelight , George Benson’s Breezin’ . Others, like the abstract transcendental journey of John Coltrane’s A Love Supreme or the rhythmic daredevilry of the Dave Brubeck Quartet’s Time Out (which contains “Take Five” ), have a more timeless appeal. But at this particular time of year, none gets anywhere near as much play on the turntable — or in the CD player, or on internet streaming services — as A Charlie Brown Christmas , the soundtrack to the eponymous animated special from 1965, which just this year displaced Davis’ Kind of Blue from the top spot. Like Kind of Blue , A Charlie Brown Christmas has offered generations of casual listeners a gateway to jazz through accessible, evocative performances captured in an uncomplicated manner. But Vince Guaraldi, the pianist whose music has long been regarded as inseparable from Charles Schulz’s Peanuts , wasn’t the first choice for the franchise’s composer. Putting together a documentary about Schulz and his work, television producer Lee Mendelson first rang up Dave Brubeck, one of the most famous names in jazz at the time. Brubeck passed, and so did the vibraphonist Cal Tjader, who happened to have been Mendelson’s high school classmate. Neither, in any case, sounded quite like Guaraldi, whose hit “Cast Your Fate to the Wind” (this still being the age of the instrumental hit) came on the radio one day and made Mendelson suspect that he’d found the jazzman for the job. Spirited but melancholy, “Cast Your Fate to the Wind” could itself be mistaken for a Peanuts song. Guaraldi expressed that sensibility even more memorably with the composition that became “Linus and Lucy,” though the documentary for which he recorded it never saw the air. That piece did, however, become a fruitful starting point for the score of his next project with Mendelson, a...",
+        "imageUrl": "https://i.ytimg.com/vi/4gMVT0iNvaE/maxresdefault.jpg"
+      },
+      "score": 5,
+      "category": "learning",
+      "reason": "Record-selling jazz album is pleasant culture trivia, ordinary scale",
+      "keptOn": "2026-12-21"
+    },
+    {
+      "item": {
+        "id": "bd1888c24de1",
+        "title": "Brain adapts to robotic ‘Third Thumb’ almost instantly, study finds",
+        "url": "https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds",
+        "sourceId": "cambridge-news",
+        "sourceName": "University of Cambridge",
+        "rssCategories": [],
+        "publishedAt": "2026-12-21T10:00:00.000Z",
+        "description": "Brain adapts to robotic ‘Third Thumb’ almost instantly, study finds Sarah Collins Mon, 12/21/2026 - 10:00 Researchers at the University of Cambridge had more than 100 participants wear a 3D-printed robotic thumb, and found the brain could quickly interpret touch signals coming through it – even though the robotic thumb contains no touch sensors and participants were all beginners at wearing the device. Instead, the brain relied on sensory signals naturally transmitted through the contact between the robotic thumb and the wearer's hand. Study participants took part in different tasks, such as...",
+        "detail": "Brain adapts to robotic ‘Third Thumb’ almost instantly, study finds Sarah Collins Mon, 12/21/2026 - 10:00 Researchers at the University of Cambridge had more than 100 participants wear a 3D-printed robotic thumb, and found the brain could quickly interpret touch signals coming through it – even though the robotic thumb contains no touch sensors and participants were all beginners at wearing the device. Instead, the brain relied on sensory signals naturally transmitted through the contact between the robotic thumb and the wearer's hand. Study participants took part in different tasks, such as telling different materials apart while blindfolded, or picking up and moving objects of different sizes and shapes. After a week of training, functional magnetic resource imaging (fMRI) scans showed the brain treated the robotic thumb more like a real finger, incorporating it into its map of the body. Prosthetics and other artificial limbs are usually assumed to be disconnected from the body’s sense of touch, but the Cambridge-led study suggests this isn’t the case. The results, reported in the journal Nature Communications , could have important implications for prosthetics and brain-computer interfaces. “It was surprising to see just how quickly people could make sense of the information coming through the Third Thumb. They were completely new to using it, but almost straightaway they could tell us things about what they were touching,” said first author Dr Lucy Dowdall, from Cambridge's Mind and Brain Institute. Our brains hold a map of the body in an area known as the somatosensory cortex, with different regions corresponding to different body parts. These maps are responsible for processing sensory information, such as touch, temperature and pain, as well as body position. Dowdall and her colleagues investigated whether indirect feedback – like when we bump into something with a ring or how we feel the ground through our shoes – could be incorporated into these maps while...",
+        "imageUrl": "https://www.cam.ac.uk/sites/default/files/styles/content-580x288/public/2026-12/THIRD_THUMB_2024_2%20dp.jpg.webp?h=8af6b9d0&itok=EHJKS5Kc"
+      },
+      "score": 5,
+      "category": "science",
+      "reason": "Interesting brain study; small sample and no wide impact",
+      "keptOn": "2026-12-21"
+    },
+    {
+      "item": {
+        "id": "2c633c4f7779",
+        "title": "24 fountains at Villa d’Este flow again after 50 years",
+        "url": "https://www.thehistoryblog.com/archives/77630",
+        "sourceId": "the-history-blog",
+        "sourceName": "The History Blog",
+        "rssCategories": [
+          "Modern(ish)",
+          "Renaissance"
+        ],
+        "publishedAt": "2026-12-21T09:39:09.000Z",
+        "description": "After 46 years of silent stillness, the 24 vases that adorn the perimeter of the Pescherie pools at the grand ornamental gardens of the Villa d’Este in Tivoli, have bubbled back to life. It was a major engineering challenge, surmounted thanks to a combination of modern technology, hard physical labor in confined spaces, and tapping … Read the full post →\"24 fountains at Villa d’Este flow again after 50 years\"",
+        "detail": "After 46 years of silent stillness, the 24 vases that adorn the perimeter of the Pescherie pools at the grand ornamental gardens of the Villa d’Este in Tivoli, have bubbled back to life . It was a major engineering challenge, surmounted thanks to a combination of modern technology, hard physical labor in confined spaces, and tapping the deep knowledge of the villa’s hydraulic systems of former and current technicians. The project required complex technical work, preceded by surveys and field tests. These investigations revealed that the configuration of the water network differed from that shown in the historical plans. The 24 fountains are fed by the same pipeline, which originates at the Rometta Fountain and runs down toward the Metae Sudantes. The main challenge involved two pipes, each approximately 110 meters long, that had been unused for 46 years and lacked inspection chambers along their route. The confined spaces and the inability to use bulky machinery forced the workers to proceed manually, beginning the cleaning operations exclusively from the downstream drains near the Fontana di Nettuno. After clearing and restoring the main pipes, work continued on the branch pipes until all 24 nozzles were restored to full functionality. The vast terraced gardens with a proliferation of water features, each different from the last, was commissioned in 1560 by Cardinal Ippolito II d’Este, son of Lucrezia Borgia and Alfonso I d’Este. The “garden of marvels” became a model for the formal gardens of palaces all over Europe. Last week was the 25th anniversary of the Villa d’Este’s entry onto the UNESCO World Heritage List. Its indelible influence on the development of garden architecture of Europe was one of the criteria that earned its placement. The return of moving water to the three Pescherie basins revives the visitor experience in this part of the garden. The water bubbling up from the top of the vases and spouting out the sides into the large pools reflect the...",
+        "imageUrl": "https://www.thehistoryblog.com/wp-content/uploads/2026/12/Pescherie-fountains.jpg"
+      },
+      "score": 5,
+      "category": "learning",
+      "reason": "Restored fountains are nice but a single site",
+      "keptOn": "2026-12-21"
+    },
+    {
+      "item": {
+        "id": "5b4f0e65cc49",
+        "title": "It's displayed precision for centuries. Winter solstice aligns with historic Angel Mounds in Indiana",
+        "url": "https://phys.org/news/2026-12-displayed-precision-centuries-winter-solstice.html",
+        "sourceId": "physorg",
+        "sourceName": "Phys.org",
+        "rssCategories": [
+          "Archaeology & Ancient History"
+        ],
+        "publishedAt": "2026-12-21T09:19:27.000Z",
+        "description": "Rising some four stories above the Ohio River in Indiana, this pyramid-like monument still leaves archaeologists wondering just how long it took the region's early inhabitants to build the ancient earthen structure.",
+        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/winter-solstice-native.jpg"
+      },
+      "score": 5,
+      "category": "learning",
+      "reason": "Known site with a modest solstice alignment finding; ordinary.",
+      "keptOn": "2026-12-21"
+    },
+    {
+      "item": {
+        "id": "0ef6a5dde3b3",
+        "title": "How Bogotá Took Back Its Streets With Paint and Plants",
+        "url": "https://reasonstobecheerful.world/bogota-barrios-vitales/",
+        "sourceId": "reasons-to-be-cheerful",
+        "sourceName": "Reasons to be Cheerful",
+        "rssCategories": [
+          "Cities + Towns",
+          "cars",
+          "community",
+          "pedestrians",
+          "streets",
+          "traffic"
+        ],
+        "publishedAt": "2026-12-21T08:00:20.000Z",
+        "description": "The junction between Calle 75 and Carrera 22 used to be a pedestrian’s nightmare, recalls Johanna Morales. In Bogotá’s bohemian San Felipe neighborhood, reckless driving and insufficient speed restrictions had made crossing the road a quasi-religious experience. Not anymore, though. “Today, traffic feels more considerate, and drivers seem to have..."
+      },
+      "score": 5,
+      "category": "community",
+      "reason": "Single junction redesign; modest local fix, not yet scaled",
+      "keptOn": "2026-12-21"
+    },
+    {
+      "item": {
+        "id": "c07b3ab4f088",
+        "title": "Air India operates first flight with indigenous SAF",
+        "url": "https://renewablewatch.in/news/air-india-operates-first-flight-with-indigenous-saf-12932443",
+        "sourceId": "renewable-watch",
+        "sourceName": "Renewable Watch",
+        "rssCategories": [
+          "News",
+          "Miscellaneous"
+        ],
+        "publishedAt": "2026-12-21T07:35:37.000Z",
+        "description": "Air India has operated its first international commercial flight from New Delhi to London powered by domestically produced sustainable aviation fuel (SAF), supplied by Indian Oil Corporation Limited (IOCL). The fuel was produced at IOCL’s Panipat refinery using used cooking oil as feedstock through the co-processing pathway. India has set SAF blending targets of 1 per cent by 2027, 2 per cent by 2028 and 5 per cent by 2030 for international flights, in line with efforts to support the International Civil Aviation Organization’s Carbon Offsetting and Reduction Scheme for International...",
+        "detail": "Air India has operated its first international commercial flight from New Delhi to London powered by domestically produced sustainable aviation fuel (SAF), supplied by Indian Oil Corporation Limited (IOCL). The fuel was produced at IOCL's Panipat refinery using used cooking oil as feedstock through the co-processing pathway. India has set SAF blending targets of 1 per cent by 2027, 2 per cent by 2028 and 5 per cent by 2030 for international flights, in line with efforts to support the International Civil Aviation Organization's Carbon Offsetting and Reduction Scheme for International Aviation. SAF can reduce lifecycle carbon emissions by up to 80 per cent compared to conventional aviation turbine fuel, depending on the feedstock and production pathway, while supporting waste-to-wealth initiatives, farmer incomes and energy security. Additionally, the Ministry of Civil Aviation, in coordination with the Ministry of Petroleum and Natural Gas, is developing a national framework on SAF to establish a roadmap for domestic production, supply and adoption. The framework aims to build a commercially viable SAF ecosystem by utilising feedstocks such as used cooking oil, agricultural residues, biomass and ethanol. The draft framework will be released soon for stakeholder consultation.",
+        "imageUrl": "https://img-cdn.publive.online/fit-in/1280x960/renewable-watch/media/media_files/2026/10/22/rw-website-2026-10-22-14-03-08.png"
+      },
+      "score": 5,
+      "category": "energy",
+      "reason": "Single flight on domestic sustainable fuel, limited scale",
+      "keptOn": "2026-12-21"
+    },
+    {
+      "item": {
+        "id": "05b35c0ae50c",
+        "title": "MNRE mandates ALMM List-II for open access and net-metering projects",
+        "url": "https://renewablewatch.in/news/mnre-mandates-almm-list-ii-for-open-access-and-net-metering-projects-12932405",
+        "sourceId": "renewable-watch",
+        "sourceName": "Renewable Watch",
+        "rssCategories": [
+          "Solar Power",
+          "News",
+          "Policies and Programmes"
+        ],
+        "publishedAt": "2026-12-21T07:30:30.000Z",
+        "description": "The Ministry of New and Renewable Energy (MNRE) has released an order stating that the net-metering and open access solar projects commissioned after December 31, 2026, need to comply with the Approved List of Models and Manufacturers (ALMM) List-II (for solar photovoltaic cells). The order provides for Category I and Category II under net metering and open access projects, depending on whether solar modules have been installed but not commissioned or developers have taken effective steps towards project implementation. For open-access projects, Category I requires 100 per cent of modules to...",
+        "detail": "The Ministry of New and Renewable Energy (MNRE) has released an order stating that the net-metering and open access solar projects commissioned after December 31, 2026, need to comply with the Approved List of Models and Manufacturers (ALMM) List-II (for solar photovoltaic cells). The order provides for Category I and Category II under net metering and open access projects, depending on whether solar modules have been installed but not commissioned or developers have taken effective steps towards project implementation. For open-access projects, Category I requires 100 per cent of modules to be installed on site by December 31, 2026, irrespective of the project commissioning. Under Category II, developers must demonstrate that effective steps have been taken towards project implementation, although the project has not been commissioned on or before December 31, 2026. They must meet at least two of the following three conditions: clear possession of at least 75 per cent of the required land, achievement of financial closure or grant of grid connectivity. Additionally, 100 per cent of the required solar modules must have arrived at the project site by December 31, 2026. For net-metering projects (excluding behind-the-meter systems), Category I requires full module installation by the same deadline, even if the project remains uncommissioned. This must be supported by certification from the Electrical Inspectorate or the concerned discom or state utility. Alternatively, developers can submit self-certification backed by geo-tagged and time-stamped photographs, goods and services tax (GST) invoices, daily installation reports and payment records. Under Category II, developers must have submitted a net-metering application to the concerned discom or its authorised agency by December 31, 2026. They must also have placed purchase orders for 100 per cent of the required modules, made full payment and obtained GST invoices for the same. The developers seeking exemption from...",
+        "imageUrl": "https://img-cdn.publive.online/fit-in/1280x960/renewable-watch/media/media_files/2026/10/22/rw-website-2026-10-22-14-03-08.png"
+      },
+      "score": 5,
+      "category": "energy",
+      "reason": "Solar component rule for developers, some scale but ordinary",
+      "keptOn": "2026-12-21"
+    },
+    {
+      "item": {
+        "id": "aadb48cfbf2a",
+        "title": "Even a little neighborhood tree cover may matter for happiness in later",
+        "url": "https://www.news-medical.net/news/20261220/Even-a-little-neighborhood-tree-cover-may-matter-for-happiness-in-later.aspx",
+        "sourceId": "news-medical",
+        "sourceName": "News-Medical",
+        "rssCategories": [],
+        "publishedAt": "2026-12-21T01:29:00.000Z",
+        "description": "A three-year study of 43,459 older adults in urban Japan found that those living in neighborhoods with more tree cover were slightly more likely to report high levels of happiness. The link with depression was less consistent, with only a borderline association between greater street-side tree cover and a lower likelihood of depression.",
+        "imageUrl": "https://www.news-medical.net/images/news/ImageForNews_854866_17978165191805055.jpg"
+      },
+      "score": 5,
+      "category": "wellbeing",
+      "reason": "Large study, but weak and borderline result on happiness",
+      "keptOn": "2026-12-21"
+    },
+    {
+      "item": {
+        "id": "389dd77042f7",
+        "title": "Using satellites and traditional knowledge to map nature's grocery store",
+        "url": "https://phys.org/news/2026-12-satellites-traditional-knowledge-nature-grocery.html",
+        "sourceId": "physorg",
+        "sourceName": "Phys.org",
+        "rssCategories": [
+          "Ecology & Conservation"
+        ],
+        "publishedAt": "2026-12-20T23:30:01.000Z",
+        "description": "Wetlands are nature's grocery store, and just as in a grocery store, it's important to know what's in stock and where. Weather conditions, remoteness and accessibility make northern Australia's wetlands notoriously hard to map, but a combination of satellite imagery, Indigenous knowledge and machine learning is creating a clearer picture of this crucial landscape.",
+        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/using-satellites-and-t.jpg"
+      },
+      "score": 5,
       "category": "planet",
-      "reason": "Large outback ranch becoming wildlife sanctuary, record donation",
-      "keptOn": "2026-12-17"
+      "reason": "Wetland mapping method, useful but no counted result yet.",
+      "keptOn": "2026-12-21"
+    },
+    {
+      "item": {
+        "id": "20f50787261b",
+        "title": "Calvin, a right whale orphaned by a ship strike, has had her fifth calf, one of 5 newborns counted so far in NOAA’s 2027 calving season",
+        "url": "https://www.earth.com/animals/right-whale-calvin-orphan-fifth-calf-2027-season/",
+        "sourceId": "earth-com",
+        "sourceName": "Earth.com",
+        "rssCategories": [
+          "Animals"
+        ],
+        "publishedAt": "2026-12-20T22:56:36.000Z",
+        "description": "By December 10, NOAA had counted five right whale calves in its 2027 calving season, which began in mid-November 2026. One mother, Calvin, was orphaned by a ship strike.",
+        "detail": "When Calvin was 8 months old, her mother was killed by a ship. Right whale calves depend on their mothers for a year, and researchers feared the young whale would not survive. She did. On November 20, 2026, researchers spotted Calvin near the entrance to the Chesapeake Bay with a newborn at her side, according to NOAA Fisheries. It is her fifth calf. She is one of five North Atlantic right whale mothers seen with newborns so far in what NOAA calls the 2027 calving season. It began in mid-November 2026 and runs through mid-April. NOAA’s count of calves born this season stood at five on December 10, 2026. An orphan named after a comic strip Calvin, catalog number 2223, was born in 1992. Her mother, a whale named Delilah, died from a vessel strike. The young whale’s independence earned her the name of the main character of the comic strip “Calvin and Hobbes.” Her first calf, born in 2005, is named Hobbes. Her life has not been easy. Calvin has been entangled at least eight times, leaving visible scars, NOAA says. After her most recent entanglement, she was not seen for three years, until researchers spotted her again in 2025. Calves showing up far to the north The southeastern United States is the only known area where right whales regularly give birth and nurse their young. Each fall, some whales travel more than 1,000 miles from feeding areas off New England and Canada. They head for coastal waters off the Carolinas, Georgia and Florida. This season, three mothers with calves turned up well outside that area, NOAA says. Calvin was found while a team from the firm HDR was trying to relocate another mother, Snail, seen the day before. Snail and her calf were in the Chesapeake Bay shipping channel, about 2 miles east of the Chesapeake Bay Bridge-Tunnel in Virginia. It is her first calf. Her own mother died in 2024 after a vessel strike off Virginia. That was about 50 miles from where Snail and her calf were first seen. Right whales are often detected along the...",
+        "imageUrl": "https://cff2.earth.com/media-2026/2026/12/12115201/right-whale-calvin-and-calf-chesapeake-bay.jpg"
+      },
+      "score": 5,
+      "category": "animals",
+      "reason": "One whale's calf; small individual story",
+      "keptOn": "2026-12-21"
+    },
+    {
+      "item": {
+        "id": "62d642043478",
+        "title": "Scientists tested a possible Martian hideout for life using a microbe from Earth",
+        "url": "https://www.earth.com/space/scientists-tested-a-possible-martian-hideout-for-life-using-a-microbe-from-earth/",
+        "sourceId": "earth-com",
+        "sourceName": "Earth.com",
+        "rssCategories": [
+          "Space"
+        ],
+        "publishedAt": "2026-12-20T22:21:37.000Z",
+        "description": "A salt-loving microbe grew for 160 days with no oxygen, at a fortieth of Earth's air pressure, in brine seven times saltier than the sea.",
+        "detail": "Mars today is supposed to be a dead place. It has almost no air, no liquid water at the surface, and soil laced with a chemical related to bleach. In a laboratory chamber set to the conditions a pocket of salty water just below that surface might have, a microbe from Earth did more than survive. By the end of the 160-day experiment, it had grown. The microbe is a salt-lover called Haloferax volcanii . It grew with no oxygen, in air that was almost all carbon dioxide at about a fortieth of Earth’s sea-level pressure, in water about seven times saltier than the sea. In place of oxygen it breathed nitrate or perchlorate, a salt found in Martian soil. Adam Robinson, an astrobiologist at the University of Florida , led the experiment. The chamber was kept at a mild 70°F (21°C), far warmer than most of the Martian underground. In addition, the microbes were fed. “The first thing I want to emphasize is that this work does not implicitly suggest that life exists on Mars today,” Robinson told Earth.com. A microbe that already liked salt Haloferax volcanii is not a bacterium but an archaeon, a member of a separate branch of single-celled life. It thrives in water so salty that most organisms die, the way microbes in the Dead Sea do. That made this microbe a good candidate for the Mars simulation. Minerals already found there show that salty groundwater once moved through the ground, and brine pockets may still exist. Earlier studies had tested Mars stresses one at a time. Microbes have been grown in high salt, or at low pressure, and yeast and other organisms have stayed alive for hours or days under several stresses at once. In an earlier experiment, Robinson’s own group kept this same microbe alive for 113 days at Mars pressure, but it did not grow. How the microbe grew without oxygen The team set a vacuum chamber to 24 millibars of nearly pure carbon dioxide. That is the pressure, the authors wrote, that may exist inside sealed pockets of fluid in salt minerals at least 8...",
+        "imageUrl": "https://cff2.earth.com/media-2026/2026/12/20172041/Mars-microbe.jpg"
+      },
+      "score": 5,
+      "category": "science",
+      "reason": "Lab microbe test; early, modest Mars relevance",
+      "keptOn": "2026-12-21"
+    },
+    {
+      "item": {
+        "id": "bd9d8d4c92b5",
+        "title": "Taking large cash transfers nationwide in Rwanda and what we’ll learn along the way",
+        "url": "https://www.givedirectly.org/rwanda-national-scale",
+        "sourceId": "givedirectly",
+        "sourceName": "GiveDirectly",
+        "rssCategories": [
+          "Operations",
+          "Research"
+        ],
+        "publishedAt": "2026-12-20T21:08:34.000Z",
+        "description": "Together with the Government of Rwanda, we’re working to reach every qualifying family in the country with a large, one-time cash transfer, and studying how to make the gains last."
+      },
+      "score": 5,
+      "category": "poverty",
+      "reason": "Nationwide cash transfer still in progress; largely plans",
+      "keptOn": "2026-12-21"
+    },
+    {
+      "item": {
+        "id": "f8d186b59c31",
+        "title": "Printable solar film breakthrough could unlock new markets",
+        "url": "https://www.solarpowerworldonline.com/2026/12/printable-solar-film-breakthrough-could-unlock-new-markets/",
+        "sourceId": "solar-power-world",
+        "sourceName": "Solar Power World",
+        "rssCategories": [
+          "BIPV",
+          "Featured",
+          "News",
+          "PV Modules",
+          "flexible film",
+          "lightweight solar",
+          "Power Roll",
+          "printable solar film"
+        ],
+        "publishedAt": "2026-12-20T20:28:26.000Z",
+        "description": "The solar industry has been working to expand deployment beyond traditional rooftops and ground-mounted installations. Now, a British solar technology company believes it has made a big step toward bringing solar power to surfaces that conventional panels can’t reach. Power Roll, which is focused on building the next generation of solar PV modules, has demonstrated…"
+      },
+      "score": 5,
+      "category": "energy",
+      "reason": "Company claim on printable solar; promising but no scale shown",
+      "keptOn": "2026-12-21"
+    },
+    {
+      "item": {
+        "id": "7887c2e99cc4",
+        "title": "Hubble spots a tiny blue spark beneath the glow of a spiral galaxy",
+        "url": "https://www.earth.com/space/hubble-spots-a-tiny-blue-spark-beneath-the-glow-of-a-spiral-galaxy/",
+        "sourceId": "earth-com",
+        "sourceName": "Earth.com",
+        "rssCategories": [
+          "Space"
+        ],
+        "publishedAt": "2026-12-20T17:51:25.000Z",
+        "description": "Hubble captures a tiny blue supernova just below the glowing center of a spiral galaxy, offering a way to measure distances across the universe.",
+        "detail": "Today’s Image of the Day features a spiral galaxy seen from the side, its narrow disk stretching out from a glowing golden center. Just below that glow, a tiny blue point marks the site of a stellar explosion. In this image , the glow of an entire galaxy surrounds a single event that briefly became bright enough to study from Earth. The galaxy is ESO 480-G11, and the explosion is a Type Ia supernova known as 2023ONO. The Hubble Space Telescope photographed the two together, then returned after the blue point had faded. That second look helped astronomers work out how much of the light in the first image came from the explosion itself. A spiral seen from the side Spiral galaxies are often pictured face-on, with arms that sweep out from a bright center. Hubble sees ESO 480-G11 from the side. Its disk looks like a thin band of light, with a rounded bulge of stars at the center. From this angle, stars and dust at different depths are projected onto the same patch of sky. The image flattens a three-dimensional galaxy into a view in which features can appear close together even when they lie far apart. The blue point’s position just below the center tells us where it appears in the frame. It gives us little sense of how far the explosion was from the galaxy’s core. The side-on view also makes it easy to see why a galaxy can be a difficult backdrop for a supernova. The explosion’s light reaches the telescope alongside the light of stars that were already there, and dust can change the appearance of light that passes through it. Why Hubble came back Once the supernova faded, Hubble could photograph the same patch of sky with far less light from the explosion. The later view gave astronomers a reference for estimating how much light the galaxy contributed at that spot. Imagine photographing a window while a lamp is on inside, then taking a second photograph after the lamp is switched off. The second frame shows how much of the first view came from the surroundings....",
+        "imageUrl": "https://cff2.earth.com/media-2026/2026/12/20124004/ESO-480-G11.png"
+      },
+      "score": 5,
+      "category": "science",
+      "reason": "Single supernova image; real but ordinary",
+      "keptOn": "2026-12-21"
+    },
+    {
+      "item": {
+        "id": "a334783a8b94",
+        "title": "Ships can steer around whale shark hotspots with about 1% more fuel on long voyages",
+        "url": "https://www.earth.com/animals/ships-can-steer-around-whale-shark-hotspots-with-about-1-more-fuel-on-long-voyages/",
+        "sourceId": "earth-com",
+        "sourceName": "Earth.com",
+        "rssCategories": [
+          "Animals"
+        ],
+        "publishedAt": "2026-12-20T17:35:57.000Z",
+        "description": "Steering ships around whale sharks cost under 1% extra fuel on long voyages, a simulation in real shipping software found.",
+        "detail": "A whale shark spends almost half its time in surface waters, where the ships are. When whale sharks die, they sink, making fatal ship strikes difficult to document. Ship strikes have been recorded for at least 75 marine species, and the whale shark population has more than halved in 75 years. Asking ships to go around them has always run into the same objection: fuel costs money, and a longer route burns more of it. Researchers put that objection into the software container ships and tankers already use to plan voyages. On crossings longer than six days, steering around the places whale sharks gather cost at most about 1% extra fuel. On crossings longer than 12 days it was under 0.5%. Short hops ran the other way. The same detour is a bigger share of a short trip, and the bill reached 9.65% on one two-day run. The study was led by Ryan Reisinger at the University of Southampton . “I was surprised by how small the penalties, the additional fuel costs, often were in our simulations,” Reisinger told Earth.com. Eight simulated crossings Ships already route themselves around weather and currents. The researchers added one more layer to the map: the places where whale sharks are known to gather, drawn from decades of sightings and expert input. Then they simulated eight port-to-port voyages, starting in the Persian Gulf and the Gulf of Mexico, which are among the riskiest crossings for the species. Each voyage ran three times: as the software would normally plan it, with the whale shark areas closed off, and with a 10-knot speed limit inside them. Two kinds of ship made the trips, a crude oil tanker and a container ship, because the two have different engines, different speed ranges, and different contracts. Long voyages absorbed it Across every route and both ships, the change in fuel ran from a saving of 0.13% to a penalty of 9.65%. That spread is almost entirely about voyage length. A detour of a fixed size is a small fraction of a two-week crossing and a large...",
+        "imageUrl": "https://cff2.earth.com/media-2026/2026/11/20083918/whale-sharks-ships.jpg"
+      },
+      "score": 5,
+      "category": "planet",
+      "reason": "Simulation of ship routing around whale sharks; not yet real",
+      "keptOn": "2026-12-21"
+    },
+    {
+      "item": {
+        "id": "60cd1c5f5bc1",
+        "title": "New and long-lost sea slug species discovered beneath the waters of a busy Sicilian port",
+        "url": "https://phys.org/news/2026-12-lost-sea-slug-species-beneath.html",
+        "sourceId": "physorg",
+        "sourceName": "Phys.org",
+        "rssCategories": [
+          "Marine Biology"
+        ],
+        "publishedAt": "2026-12-20T17:10:01.000Z",
+        "description": "Syracuse is a busy port on the southeastern coast of Sicily with commercial ships, pleasure yachts and fishing boats all passing through its waters. There is plenty going on beneath the waves too, as a recent survey of the port's sea slugs revealed.",
+        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/new-and-long-lost-sea.jpg"
+      },
+      "score": 5,
+      "category": "animals",
+      "reason": "Sea slug survey in a port; real but modest in",
+      "keptOn": "2026-12-21"
+    },
+    {
+      "item": {
+        "id": "4fc798e1a9c0",
+        "title": "Could an anticancer drug serve as a new Alzheimer's treatment? Researchers identify missing link",
+        "url": "https://medicalxpress.com/news/2026-12-anticancer-drug-alzheimer-treatment-link.html",
+        "sourceId": "medicalxpress",
+        "sourceName": "Medical Xpress",
+        "rssCategories": [],
+        "publishedAt": "2026-12-20T17:00:02.000Z",
+        "description": "With Alzheimer's disease affecting roughly 1 in 9 South Carolinians age 65 and older, researchers at MUSC are tackling the challenge by exploring a new approach to treatment. In a study published in EMBO Reports, the team identified a mechanism that may help to explain why aging brain cells struggle to remove damaged mitochondria, a process that appears to be disrupted in the disease.",
+        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/could-an-anticancer-dr.jpg"
+      },
+      "score": 5,
+      "category": "health",
+      "reason": "Early Alzheimer's mechanism study; no striking effect stated",
+      "keptOn": "2026-12-21"
+    },
+    {
+      "item": {
+        "id": "c0d44d5084f9",
+        "title": "Veterans report lasting drops in PTSD, depression, and anxiety after ibogaine and 5-MeO-DMT treatment",
+        "url": "https://www.psypost.org/veterans-report-lasting-drops-in-ptsd-depression-and-anxiety-after-ibogaine-and-5-meo-dmt-treatment/",
+        "sourceId": "psypost",
+        "sourceName": "PsyPost",
+        "rssCategories": [
+          "Psychedelic Drugs",
+          "PTSD"
+        ],
+        "publishedAt": "2026-12-20T15:00:02.000Z",
+        "description": "Tracking 113 U.S. veterans before and after psychedelic treatment in Mexico, researchers observed large, sustained drops in self-reported PTSD, depression, and anxiety. Deeper psychological insights and greater flexibility were tied to the biggest long-term PTSD improvements.",
+        "detail": "United States military veterans who traveled to Mexico for combined ibogaine and 5-methoxy-N,N-dimethyltryptamine (5-MeO-DMT) treatment reported large, lasting reductions in PTSD, depression, and anxiety, along with smaller drops in suicidal thoughts, according to a study published in Chronic Stress . Average PTSD scores on an 80-point scale fell from 43.6 before treatment to 12.1 nine months later. Veterans who experienced deeper psychological insights and early gains in psychological flexibility tended to report the largest long-term drops in PTSD symptoms. Post-treatment adverse events were relatively uncommon, though the observational design cannot establish that the drugs caused these improvements or confirm their medical safety. Why veterans are seeking psychedelic treatment abroad Military veterans experience higher rates of PTSD and suicide than civilians, yet standard options often fall short. Previous research indicates that up to half of veterans still meet PTSD diagnostic criteria after talk therapy, and standard antidepressant medications frequently offer limited or delayed relief for those in acute distress. Because this treatment is not available in the United States, some veterans have traveled to clinics in Mexico for consecutive sessions with ibogaine and 5-MeO-DMT. Ibogaine is a psychoactive compound from the Central African shrub Tabernanthe iboga , while 5-MeO-DMT is a fast-acting psychedelic found in certain plants and Sonoran Desert toad secretions. Early evidence has hinted at potential mental health benefits from pairing these compounds. A 2020 retrospective survey by two of the same authors found that U.S. special operations veterans who looked back on ibogaine and 5-MeO-DMT treatments in Mexico reported major drops in PTSD, depression, anxiety, and suicidal thoughts. Researchers have also focused on psychological flexibility, the ability to stay open to painful thoughts and feelings while still acting in line with personal values. A 2019...",
+        "imageUrl": "https://www.psypost.org/wp-content/uploads/2026/12/psychedelic-brain-1.jpg"
+      },
+      "score": 5,
+      "category": "health",
+      "reason": "Psychedelic treatment, only 113 veterans, not approved",
+      "keptOn": "2026-12-21"
+    },
+    {
+      "item": {
+        "id": "04cc88bd0f0d",
+        "title": "Fossil hunters uncover Japan's oldest known mammal relative",
+        "url": "https://phys.org/news/2026-12-fossil-hunters-uncover-japan-oldest.html",
+        "sourceId": "physorg",
+        "sourceName": "Phys.org",
+        "rssCategories": [
+          "Paleontology & Fossils"
+        ],
+        "publishedAt": "2026-12-20T15:00:01.000Z",
+        "description": "Late Triassic Japan has yielded plenty of fossil plants, insects and even fish, but what exactly walked on land is less clear. Now, paleontologists working in Japan may have just discovered the country's first dicynodont, a plant-eating relative of early mammals.",
+        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/new-study-finds-japans.jpg"
+      },
+      "score": 5,
+      "category": "learning",
+      "reason": "First Japan dinosaur-era relative found; a notable but niche fossil.",
+      "keptOn": "2026-12-21"
+    },
+    {
+      "item": {
+        "id": "f77c31fda006",
+        "title": "Watch world's smallest crocodile hunt bats in never-before-seen cave footage",
+        "url": "https://www.livescience.com/animals/alligators-crocodiles/watch-worlds-smallest-crocodile-hunt-bats-in-never-before-seen-cave-footage",
+        "sourceId": "live-science",
+        "sourceName": "Live Science",
+        "rssCategories": [
+          "Alligators & Crocodiles",
+          "Animals",
+          "Reptiles"
+        ],
+        "publishedAt": "2026-12-20T15:00:00.000Z",
+        "description": "Exclusive footage captures these mysterious, cave-dwelling reptiles in action, revealing a hunting behavior that has never been filmed before.",
+        "detail": "Dwarf crocodiles ( Osteolaemus tetraspis ) grow to an average length of 4 to 6 feet (1.2 to 1.8 meters), making them the smallest crocodile species in the world. This unique population of the crocodile species live in the dark caves of Gabon and swim around in bat guano — yes, bat poop — which bleaches their skin orange. Researchers aren't sure when the dwarf crocodiles adopted this subterranean lifestyle, but it's possible they've been living in the caves for thousands of years. In this exclusive video clip from National Geographic's \"Africa: Earth's Wild Home,\" you can see their hunting behavior, which has never been captured before . \"Africa: Earth's Wild Home\" is available to stream on Disney+ and Hulu. Want to see more videos from Live Science? If you liked what you watched, there are plenty more Live Science videos on YouTube , Instagram and TikTok , so head on over and subscribe to get the latest videos as soon as they drop.",
+        "imageUrl": "https://cdn.mos.cms.futurecdn.net/Xe2gAHWhy5rCvcx4QJHHB3-1920-80.png"
+      },
+      "score": 5,
+      "category": "animals",
+      "reason": "Striking footage of one species, but small in scale",
+      "keptOn": "2026-12-21"
+    },
+    {
+      "item": {
+        "id": "4eca8b868fee",
+        "title": "Fervo’s Geothermal Pilot Recovered 70% of Its Water. Cape Targets More Than 99%.",
+        "url": "https://cleantechnica.com/2026/12/20/fervos-geothermal-pilot-recovered-70-of-its-water-cape-targets-more-than-99/",
+        "sourceId": "cleantechnica",
+        "sourceName": "CleanTechnica",
+        "rssCategories": [
+          "Clean Power",
+          "Geothermal Energy",
+          "enhanced geothermal systems",
+          "Fervo Energy",
+          "geothermal",
+          "geothermal power"
+        ],
+        "publishedAt": "2026-12-20T14:31:51.000Z",
+        "description": "Fervo Energy’s Project Red pilot in Nevada has returned around 70% of the water circulated through its engineered geothermal reservoir. Monthly regulatory records put recovery mostly between 70% and 77%. For the much larger Cape Station development in Utah, Fervo expects newer wells to recover more than 99%. That difference ... [continued]"
+      },
+      "score": 5,
+      "category": "energy",
+      "reason": "Clever water recovery, but only a pilot so far",
+      "keptOn": "2026-12-21"
+    },
+    {
+      "item": {
+        "id": "38f4b881a194",
+        "title": "China starts loading fuel into 1.25 GW nuclear reactor based on US-designed AP1000",
+        "url": "https://interestingengineering.com/energy/china-loads-fuel-1-25-gw-reactor",
+        "sourceId": "interesting-engineering",
+        "sourceName": "Interesting Engineering",
+        "rssCategories": [
+          "Energy"
+        ],
+        "publishedAt": "2026-12-20T13:20:59.000Z",
+        "description": "China has begun loading nuclear fuel into Unit 3 of the Sanmen Nuclear Power Plant...",
+        "detail": "China has begun loading nuclear fuel into Unit 3 of the Sanmen Nuclear Power Plant in Zhejiang province, marking a major step toward commissioning the country’s first CAP1000 reactor. The 1,250 megawatt (1.25 GW) unit began its initial fuel-loading operation on December 18, with 157 fuel assemblies scheduled to be installed in the reactor core, according to China National Nuclear Corporation (CNNC). CAP1000 is China’s standardized version of the US-designed AP1000 Generation III+ pressurized-water reactor, incorporating domestic engineering, equipment, and design adaptations. Once fuel loading is complete, Sanmen 3 will undergo pre-criticality checks before reaching initial criticality, the point at which a self-sustaining nuclear chain reaction begins. It will then proceed through low-power testing, its first grid connection and staged power increases. How CAP1000 differs The AP1000 was developed by US company Westinghouse and became one of the foundations of China’s move toward Generation III nuclear technology. China imported the technology through a major transfer agreement and built the first AP1000 reactors at Sanmen and Haiyang, which entered operation in 2018. CAP1000 builds on that experience. It retains the AP1000’s fundamental reactor architecture, including its two-loop pressurized-water system and passive safety philosophy. These safety systems are designed to use natural forces such as gravity and convection to help remove heat during certain accident scenarios, reducing reliance on powered equipment and operator intervention. However, the CAP1000 has been adapted to Chinese technical standards, manufacturing capabilities and operating conditions. Changes include the localization of equipment and the supply chain, updated modular construction requirements, post- Fukushima safety modifications and adjustments to reactor coolant pumps. One practical difference is the use of 50-hertz reactor coolant pumps, matching China’s electrical frequency, rather...",
+        "imageUrl": "https://www.youtube.com/embed/fK7S8MjiowQ"
+      },
+      "score": 5,
+      "category": "energy",
+      "reason": "Large reactor fuel loading; not yet operating, routine milestone",
+      "keptOn": "2026-12-21"
+    },
+    {
+      "item": {
+        "id": "dfade635ceef",
+        "title": "A giant volcano spanning 280 miles and taller than Mt. Everest was discovered on Mars",
+        "url": "https://www.zmescience.com/space/mars-mountain-big-rep/",
+        "sourceId": "zme-science",
+        "sourceName": "ZME Science",
+        "rssCategories": [
+          "News",
+          "Space",
+          "Mars",
+          "Noctis Labrynthus",
+          "volcano"
+        ],
+        "publishedAt": "2026-12-20T12:19:39.000Z",
+        "description": "Noctis Mons marks a monumental volcanic discovery on Mars, reshaping our understanding of the Red Planet's geology.",
+        "imageUrl": "https://cdn.zmescience.com/wp-content/uploads/2024/03/giant-volcano-noctis.jpg"
+      },
+      "score": 5,
+      "category": "science",
+      "reason": "Mars volcano feature; interesting but not a large-scale change",
+      "keptOn": "2026-12-21"
+    },
+    {
+      "item": {
+        "id": "5ee537dd3265",
+        "title": "Stadler completes world-record fleet for Swiss railway",
+        "url": "https://www.railadvent.co.uk/2026/12/stadler-completes-world-record-fleet-for-swiss-railway.html",
+        "sourceId": "railadvent",
+        "sourceName": "RailAdvent",
+        "rssCategories": [
+          "World",
+          "Rhaetian Railway",
+          "Stadler",
+          "Switzerland"
+        ],
+        "publishedAt": "2026-12-20T12:00:00.000Z",
+        "description": "One of Switzerland's largest rail systems has completed the largest rolling stock procurement programme in its 138-year history with the delivery of the final member of a new class of multiple units."
+      },
+      "score": 5,
+      "category": "energy",
+      "reason": "Completed fleet delivery; ordinary rail procurement",
+      "keptOn": "2026-12-21"
     },
     {
       "item": {
@@ -998,312 +1044,6 @@
       "score": 5,
       "category": "health",
       "reason": "Promising TB compound, early lab stage without numbers",
-      "keptOn": "2026-12-20"
-    },
-    {
-      "item": {
-        "id": "a29ce7b73066",
-        "title": "A community project trains women to become grassroots paralegals in Brazil",
-        "url": "https://globalvoices.org/2026/12/19/a-project-that-turns-women-into-grassroots-paralegals-in-brazil/",
-        "sourceId": "global-voices",
-        "sourceName": "Global Voices",
-        "rssCategories": [
-          "Brazil",
-          "Digital Activism",
-          "Feature",
-          "Good News",
-          "Human Rights",
-          "Latin America",
-          "Law",
-          "Women & Gender"
-        ],
-        "publishedAt": "2026-12-19T20:12:25.000Z",
-        "description": "Inspired by community paralegal projects in other Latin American countries, Brazilians created a program to train women on legal empowerment and how to ensure access to justice",
-        "detail": "An estimated 50,000 women have been trained by different organizations for over three decades Originally published on Global Voices A community paralegal class of women in Porto Alegre, southern Brazil. Image by Themis . Used with permission In 1992, less than a decade into its redemocratization process after two decades of military dictatorship , Brazil was reaching important milestones. In Rio de Janeiro, ECO92, the United Nations Earth Summit , established the UN Framework Convention on Climate Change (UNFCCC). It was the year Brazil finally signed the San José Pact (American Convention on Human Rights) to protect human rights. Also, in São Paulo, a group of feminist advocates from Chile, Argentina, Peru, and other countries gathered in a meeting organized by Cladem (Latin American and Caribbean Committee in Defense of Women’s Rights) to discuss popular legal education with a feminist lens. It was the seed of a project that has been going on for over 30 years and which has trained an estimated 50,000 women , through different organizations in different regions, to work as effective community paralegals, instructing, guiding, and teaching other women about their rights, the law, and how to access and guarantee them. Entitled “ Promotoras Legais Populares ,” the idea was developed by Themis , a feminist NGO specializing in legal assistance and gender studies, based in Porto Alegre, the capital of Brazil’s southernmost state. “The project’s idea for legal empowerment, with a methodology for accessing the justice system, is to shorten the path traveled by women to guarantee their rights and also to cut barriers to this access,” explains Rafaela Caporal, coordinator of the Gender Violence Confrontation Area at Themis. “It is intended to train women who are already leaders in their communities and to give them knowledge about rights from a feminist and popular education perspective. These leaders then go on to act in an organized way in their territories to face...",
-        "imageUrl": "https://globalvoices.org/wp-content/uploads/2026/12/IMG_8066.webp"
-      },
-      "score": 5,
-      "category": "women",
-      "reason": "Good women-focused project, but scale is not stated",
-      "keptOn": "2026-12-20"
-    },
-    {
-      "item": {
-        "id": "df60360cc553",
-        "title": "Could Titan be brewing life’s ingredients? ALMA finds a key precursor on Saturn’s moon",
-        "url": "https://interestingengineering.com/space/alma-methanimine-titan-atmosphere-detection",
-        "sourceId": "interesting-engineering",
-        "sourceName": "Interesting Engineering",
-        "rssCategories": [
-          "Space"
-        ],
-        "publishedAt": "2026-12-19T19:29:22.000Z",
-        "description": "A Caltech-led team used ALMA, the Atacama Large Millimeter/submillimeter Array, to confirm methanimine in Titan’s...",
-        "detail": "A Caltech-led team used ALMA, the Atacama Large Millimeter/submillimeter Array, to confirm methanimine in Titan’s atmosphere, the first direct identification of the molecule on Saturn’s largest moon. Methanimine can act as a precursor to glycine, the simplest amino acid, and to adenine, a building block of DNA and RNA, though the study detected neither compound. The ALMA Observatory announced the result on December 15, and the paper appears in The Astrophysical Journal Letters. Why direct proof mattered NASA’s Cassini spacecraft had only hinted at the molecule. Its mass spectrometer picked up a signal consistent with protonated methanimine in Titan’s upper atmosphere. Mass alone cannot show how atoms are arranged, so the neutral molecule stayed unconfirmed. ALMA, a 66-antenna array in Chile, reads radio waves that gas molecules emit as they rotate, and each molecule radiates at its own set of frequencies. Lead author Alexander Thelen, a Caltech staff scientist, says that lets researchers “say with a high degree of confidence exactly what we’re looking at.” The team calls methanimine the first stable imine, a molecule with a carbon-nitrogen double bond, found on Titan. Detecting three spectral lines Thelen’s team first spotted one methanimine line in ALMA observations from December 2024 and January 2025. Follow-up observations in December 2025 and April 2026 revealed two more transitions, for three in total. The release says that work used a different wavelength than the first detection. According to the paper’s abstract, methanimine makes up roughly 0.1 to 1 part per billion of Titan’s mesosphere, or middle atmosphere, depending on the profile assumed. ALMA’s release says that estimate is comparable to values reported in some interstellar environments. Testing atmospheric chemistry models The detection doubles as a check on how Titan’s haze chemistry works. Models of ion and neutral reactions in the middle and upper atmosphere matched the data. Models that add...",
-        "imageUrl": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/Titan-surface.jpg"
-      },
-      "score": 5,
-      "category": "science",
-      "reason": "Titan chemistry finding, real but niche and jargon-heavy",
-      "keptOn": "2026-12-20"
-    },
-    {
-      "item": {
-        "id": "0691e552f795",
-        "title": "New optics sharpen a ground-based telescope's view by countering atmospheric blur",
-        "url": "https://phys.org/news/2026-12-optics-sharpen-ground-based-telescope.html",
-        "sourceId": "physorg",
-        "sourceName": "Phys.org",
-        "rssCategories": [
-          "Optics & Photonics"
-        ],
-        "publishedAt": "2026-12-19T19:00:06.000Z",
-        "description": "Observing the night sky from the ground is like looking at an object at the bottom of a swimming pool: its image becomes blurred due to the turbulence of the water. In the same way, images of celestial bodies lose their sharpness when their light passes through Earth's atmosphere, due to variations in temperature, humidity and pressure.",
-        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/the-gtc-achieves-its-h.jpg"
-      },
-      "score": 5,
-      "category": "science",
-      "reason": "Telescope optics tool, useful but ordinary and niche",
-      "keptOn": "2026-12-20"
-    },
-    {
-      "item": {
-        "id": "6214b35f833a",
-        "title": "JWST spots three possible exomoons orbiting a young planet in the Orion Nebula",
-        "url": "https://www.thebrighterside.news/post/jwst-spots-three-possible-exomoons-orbiting-a-young-planet-in-the-orion-nebula/",
-        "sourceId": "the-brighter-side-of-news",
-        "sourceName": "The Brighter Side of News",
-        "rssCategories": [
-          "Global Good",
-          "Good News",
-          "Space",
-          "Astronomy",
-          "circumplanetary disks",
-          "Cosmology",
-          "exomoons",
-          "Exoplanets",
-          "James Webb Space Telescope",
-          "JWST",
-          "Moons",
-          "Orion Nebula",
-          "Orion Nebula Cluster",
-          "Planetary Formation",
-          "Planetary Science",
-          "Research",
-          "Science",
-          "space discoveries",
-          "Space News",
-          "STORM 58",
-          "transit method"
-        ],
-        "publishedAt": "2026-12-19T17:07:00.000Z",
-        "description": "JWST found four dips around STORM 58 that may reveal three young exomoons, but dust and other explanations remain possible.",
-        "detail": "JWST observations of the young planetary-mass object STORM 58 show four significant dips in brightness that may be caused by three orbiting exomoons. The candidate moons appear unusually large, young and fast-moving, with likely orbital periods ranging from less than a day to about three days. The signals are astrophysical and survive several checks, but dust clumps and other explanations remain possible until more transits are observed. For more than 30 years, exoplanets have gone from suspicious wobbles in starlight to a catalog of thousands of confirmed worlds. Exomoons have not enjoyed that clean progression. Astronomers have proposed several candidates, but none has crossed the line from intriguing to unambiguous. Now the James Webb Space Telescope has delivered one of the strongest possible exomoon signals yet. In a study published in The Astrophysical Journal Letters , researchers report four short-lived dips in the infrared light of STORM 58, a planetary-mass object in the Orion Nebula Cluster. The system is young, hot and messy in exactly the way astronomers like when they are trying to catch something difficult. STORM 58 is about 8.5 times the mass of Jupiter and still shines from heat left over from its formation. That glow gives Webb something to measure directly, without a nearby star washing out the signal. The proposed explanation is a compact system of three moons. The language matters. These are candidates, not confirmed satellites, and the authors are careful to leave room for dust, rings and other forms of astrophysical mischief. An artist’s illustration of three candidate exomoons believed to orbit a Jupiter-like planet in the Orion Nebula, approximately 1,500 light-years from Earth. (CREDIT: Melissa Weiss/Center for Astrophysics | Harvard & Smithsonian) Four dips, three possible moons The observations came from 36 hours of JWST time-series imaging in two infrared bands. Researchers watched STORM 58 brighten and fade while extracting its light...",
-        "imageUrl": "https://www.thebrighterside.news/uploads/2026/12/3-exomoons-main.png?auto=webp"
-      },
-      "score": 5,
-      "category": "science",
-      "reason": "Tentative exomoon detection; dust explanations remain possible, not yet confirmed",
-      "keptOn": "2026-12-20"
-    },
-    {
-      "item": {
-        "id": "189609d59613",
-        "title": "Webb looks past a brilliant star and finds a faint orange glow",
-        "url": "https://www.earth.com/space/webb-looks-past-a-brilliant-star-and-finds-a-faint-orange-glow/",
-        "sourceId": "earth-com",
-        "sourceName": "Earth.com",
-        "rssCategories": [
-          "Space"
-        ],
-        "publishedAt": "2026-12-19T16:45:27.000Z",
-        "description": "Webb’s infrared view of NGC 602 reveals a glowing cloud where several stars may be forming in the Small Magellanic Cloud.",
-        "detail": "Today’s Image of the Day is full of bright stars, but one of its most interesting features looks like a smudge. Just right of center, above a dark band of dust, a small oval glows orange. It is easy to miss among the red clouds and jagged blue ridges that surround it. In pictures taken at other wavelengths, that same patch is dominated by a star about 46 times as massive as the Sun. Here, the star barely shows up. The orange glow comes from a dense cloud where several stars may be taking shape. The scene lies about 200,000 light-years away in the Small Magellanic Cloud, a small galaxy that orbits the Milky Way . The James Webb Space Telescope captured this view of the young star cluster NGC 602 and the cloud from which it grew. What the bright stars left behind Start with the two bright white stars near the middle of the picture. Below them is the most prominent grouping in NGC 602. It sits in a broad cavity bordered by dark blue ridges, some rising into narrow peaks that point into the opening. The cavity is roughly 100 light-years across. It took millions of years for winds from massive young stars to clear out so much of the surrounding cloud. These winds are streams of particles that flow outward from the stars, pushing against the gas around them. Over time, the winds swept away some of that material and sculpted what remained into the ridges and compact knots visible along the cavity’s edges. Diffuse red clouds still stretch across the opening. Look closely at the darker ridges and you can see thin greenish highlights along parts of their edges. Webb’s image assigns visible colors to different wavelengths of infrared light, so the colors let us trace fine structures that our eyes could never see directly. A cloud with something inside Follow the dark band to the right of the cluster and look just above it. The orange oval spans about eight light-years, a distance nearly twice as far as the gap between the Sun and its nearest neighboring star. Astronomers...",
-        "imageUrl": "https://cff2.earth.com/media-2026/2026/12/19113416/NGC-602.jpg"
-      },
-      "score": 5,
-      "category": "science",
-      "reason": "Routine Webb image of a star-forming cloud; no striking result",
-      "keptOn": "2026-12-20"
-    },
-    {
-      "item": {
-        "id": "dfad5897186d",
-        "title": "Scientists engineer ready-to-use T cells that recognize solid tumors in 3 distinct ways",
-        "url": "https://medicalxpress.com/news/2026-12-scientists-ready-cells-solid-tumors.html",
-        "sourceId": "medicalxpress",
-        "sourceName": "Medical Xpress",
-        "rssCategories": [],
-        "publishedAt": "2026-12-19T16:40:01.000Z",
-        "description": "Scientists at the UCLA Broad Stem Cell Research Center have developed an experimental, off-the-shelf T-cell therapy that can recognize cancer in three distinct ways. The approach aims to address a major challenge in treating solid tumors: Cancer cells within a single tumor can display different molecular markers, allowing some to evade targeted therapies. The study was published in the Proceedings of the National Academy of Sciences.",
-        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2025/t-cell.jpg"
-      },
-      "score": 5,
-      "category": "health",
-      "reason": "Lab-stage cancer T cell approach, no striking results yet",
-      "keptOn": "2026-12-20"
-    },
-    {
-      "item": {
-        "id": "beca2d25597c",
-        "title": "Liquid electrodes in silicone tubes offer new opportunities for soft, self-sensing artificial muscles",
-        "url": "https://techxplore.com/news/2026-12-liquid-electrodes-silicone-tubes-opportunities.html",
-        "sourceId": "techxplore",
-        "sourceName": "Tech Xplore",
-        "rssCategories": [
-          "Robotics"
-        ],
-        "publishedAt": "2026-12-19T16:10:01.000Z",
-        "description": "Transparent, fluid-filled tubes shaped like spaghetti form the structure of newly designed artificial muscles, or actuators, developed by Northwestern University researchers. Using a simplified manufacturing method, engineers rapidly design and 3D print customizable artificial muscles in a multitude of shapes and sizes, allowing robots, such as underwater robots with fish fins, to be designed to better fit their environments.",
-        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/rapid-manufacturing-me.jpg"
-      },
-      "score": 5,
-      "category": "science",
-      "reason": "Interesting soft robotics lab design, but no stated scale yet",
-      "keptOn": "2026-12-20"
-    },
-    {
-      "item": {
-        "id": "f201141b8a56",
-        "title": "No moon has been confirmed beyond our solar system, and one young planet may have three",
-        "url": "https://www.earth.com/space/no-moon-has-been-confirmed-beyond-our-solar-system-and-one-young-planet-may-have-three/",
-        "sourceId": "earth-com",
-        "sourceName": "Earth.com",
-        "rssCategories": [
-          "Space"
-        ],
-        "publishedAt": "2026-12-19T15:10:43.000Z",
-        "description": "Webb saw a young planet in Orion dim four times. Three moons outside the solar system may be the cause, though dust is not ruled out.",
-        "detail": "Moons far outnumber planets in our solar system. Astronomers have confirmed thousands of planets around other stars, but they haven’t confirmed a single moon around any of them. A young giant planet in the Orion Nebula, called STORM 58, may have three moons. NASA’s James Webb Space Telescope recorded the planet dimming four times during 36 hours of observations. The astronomers who analyzed those dips concluded that moons passing in front of the planet are the best explanation. For now, the three moons are only candidates. Clumps of dust crossing in front of the planet could cause similar dips, and the team can’t rule that out with the data it has. If the moons are confirmed, they would give astronomers a first look at a very young moon system beyond our solar system. The analysis was led by Andrew Vanderburg, an associate professor of astronomy at Harvard University and the Center for Astrophysics . Mary Anne Limbach, an assistant research scientist at the University of Michigan , led the Webb observing program. Hunting moons without a star Astronomers find most planets around other stars by watching a star’s light dip briefly as a planet crosses in front of it. They call that crossing a transit. Moons outside the solar system, called exomoons, are probably too small and dim for astronomers to see from a distance. Limbach proposed a way around the problem in 2021, as a Ph.D. student. Her idea was to look for the same dips around young free-floating planets , which drift through space with no star. A newborn planet is still hot from its formation and glows in infrared light, which Webb’s camera records. A moon crossing the planet blocks some of that glow, and the dimming could be easier to spot with no star’s glare in the way. Limbach and Vanderburg’s first request for telescope time was rejected. For Webb, they rewrote the pitch to emphasize the weather and spin of free-floating planets. “I only mentioned the transit search briefly in one sentence at the end,”...",
-        "imageUrl": "https://cff2.earth.com/media-2026/2026/12/19100932/moons-outside-solar-system.jpg"
-      },
-      "score": 5,
-      "category": "science",
-      "reason": "Tentative possible moons; not confirmed, mostly speculative",
-      "keptOn": "2026-12-20"
-    },
-    {
-      "item": {
-        "id": "14c1f4c7956a",
-        "title": "'Farting' comet does something never seen before",
-        "url": "https://www.livescience.com/space/comets/farting-comet-does-something-never-seen-before",
-        "sourceId": "live-science",
-        "sourceName": "Live Science",
-        "rssCategories": [
-          "Comets",
-          "Space",
-          "Astronomy"
-        ],
-        "publishedAt": "2026-12-19T15:00:00.000Z",
-        "description": "In 2017, the Hubble Space Telescope saw something strange happening to Comet 41P Tuttle-Giacobini-Kresák.",
-        "detail": "In 2017, the Hubble Space Telescope saw something strange happening to Comet 41P Tuttle-Giacobini-Kresák. During a flyby of Earth, the object's spin suddenly slowed and then sped back up again, hinting at an exceptionally strong bout of \"outgassing,\" essentially making it a \"farting\" comet . Watch the video to find out what this means for the comet. Want to see more videos from Live Science? If you liked what you watched, there are plenty more Live Science videos on YouTube , Instagram and TikTok , so head on over and subscribe to get the latest videos as soon as they drop.",
-        "imageUrl": "https://cdn.mos.cms.futurecdn.net/UGBTkWSkPvM89uTKapRFbK-1920-80.png"
-      },
-      "score": 5,
-      "category": "science",
-      "reason": "Comet oddity is a passing astronomical fact",
-      "keptOn": "2026-12-20"
-    },
-    {
-      "item": {
-        "id": "7f9f4eafa6f3",
-        "title": "US researchers fire up MARVEL reactor to test a new wave of nuclear technology",
-        "url": "https://interestingengineering.com/energy/marvel-microreactor-achieves-criticality",
-        "sourceId": "interesting-engineering",
-        "sourceName": "Interesting Engineering",
-        "rssCategories": [
-          "Energy"
-        ],
-        "publishedAt": "2026-12-19T14:21:05.000Z",
-        "description": "Nuclear reactors are usually associated with massive power stations, complicated cooling systems, and years of...",
-        "detail": "Nuclear reactors are usually associated with massive power stations, complicated cooling systems, and years of development before they become commercially viable. However, what if researchers could test the next generation of nuclear technology on a much smaller scale before building full-sized plants? The U.S. Department of Energy (DOE) is attempting to change that with MARVEL. Its MARVEL microreactor achieved its first self-sustaining nuclear chain reaction at Idaho National Laboratory (INL) on December 17, 2026, becoming the first new research reactor to begin operations at the facility in more than 50 years. “MARVEL will provide a dedicated testing platform for researchers and industry partners to explore a wide range of potential uses for microreactors,” the DOE said in a press release. Inside MARVEL microreactor Developed by researchers at INL, MARVEL (Microreactor Applications Research Validation and Evaluation) is a sodium-potassium-cooled reactor designed to produce 85 kilowatts (kWt) of thermal power and approximately 10 kilowatts of electrical power (kWe). Unlike conventional nuclear power plants, which generate electricity on a much larger scale, MARVEL is primarily intended for research and technology demonstrations. The reactor uses uranium zirconium hydride (UZrH) fuel, a type also used in TRIGA research reactors at universities across the US. Its uranium is enriched to 19.75 percent uranium-235, placing it in the high-assay, low-enriched uranium (HALEU) category. While UZrH describes the fuel type, HALEU refers to the uranium’s enrichment level. MARVEL’s cooling system relies on natural circulation. Temperature and density differences in the liquid sodium-potassium coolant help move heat away from the reactor core. A single control rod and four control drums regulate the nuclear reaction. The reactor was built and installed at INL’s Transient Reactor Test (TREAT) facility. Carolina Fabricators manufactured its vessel, while TRIGA International, a...",
-        "imageUrl": "https://www.youtube.com/embed/R2QxLy-xq38"
-      },
-      "score": 5,
-      "category": "science",
-      "reason": "Test reactor startup, technical and not yet widely felt",
-      "keptOn": "2026-12-20"
-    },
-    {
-      "item": {
-        "id": "1f33d540ccf1",
-        "title": "AI chatbots can weaken belief in conspiracy theories as they spread",
-        "url": "https://www.earth.com/science/ai-chatbots-can-weaken-belief-in-conspiracy-theories-as-they-spread/",
-        "sourceId": "earth-com",
-        "sourceName": "Earth.com",
-        "rssCategories": [
-          "Science"
-        ],
-        "publishedAt": "2026-12-19T14:03:00.000Z",
-        "description": "A short chatbot conversation lowered belief in conspiracy theories days after two shootings, and a list of verified facts did much less.",
-        "detail": "Conspiracy theories about a staged shooting or a cover-up often spread within days of a public attack, while little is known for certain. An AI chatbot that argues from evidence would seem to have little to work with that early. Yet a short conversation with a chatbot lowered people’s belief in such theories in two experiments. The conversations took place within days of the 2024 attempt to assassinate Donald Trump and the 2025 assassination of Charlie Kirk. Thomas Costello of Carnegie Mellon University and Nathaniel Rabb of the Massachusetts Institute of Technology were part of the research team. David Rand, a professor of information science and marketing at Cornell University , also worked on the study. “There’s clear evidence that it is possible to use AI to debunk conspiracies about events immediately afterwards by intervening in an evidence-based way,” Rand said. The participants were U.S. adults recruited online. The results cover only people classified as believing, or possibly believing, a conspiracy theory about the event. Little was known at first Three of the same researchers reported in Science in 2024 that chatbot conversations reduced belief in long-running conspiracy theories . Theories about UFO cover-ups or the Illuminati have been around for decades or longer. “For all these classic conspiracies, there’s a lot of debunking information around, and the model is good at pulling it all together and showing people the relevant facts and evidence,” Rand said. A gunman fired on Trump at a campaign rally in Butler, Pennsylvania, on July 13, 2024. In the days that followed, virtually nothing was publicly known about the shooter or his motives. Within a week, half of the people in a separate national survey had heard the claim that the shooting was staged. In that survey, 11% of people believed it. Somewhat more was known in the days after Kirk was shot and killed at Utah Valley University in September 2025. Prosecutors said the man accused of killing Kirk...",
-        "imageUrl": "https://cff2.earth.com/media-2026/2026/12/19110313/chatbot-conspiracy-theories.jpg"
-      },
-      "score": 5,
-      "category": "science",
-      "reason": "Small study on chatbots and conspiracy beliefs; limited scale",
-      "keptOn": "2026-12-20"
-    },
-    {
-      "item": {
-        "id": "000332820716",
-        "title": "Accidental discovery leads to a flu test that uses an airborne signal",
-        "url": "https://phys.org/news/2026-12-accidental-discovery-flu-airborne.html",
-        "sourceId": "physorg",
-        "sourceName": "Phys.org",
-        "rssCategories": [
-          "Biotechnology"
-        ],
-        "publishedAt": "2026-12-19T14:00:01.000Z",
-        "description": "Imagine a small device—much like a smoke detector—mounted on the ceiling, keeping watch for airborne influenza particles. The technology could be installed in classrooms, hospitals or livestock barns to help prevent unnecessary transmission—perhaps even sending a notification to your phone if particle levels cross a certain threshold.",
-        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/researchers-invent-tec-2.jpg"
-      },
-      "score": 5,
-      "category": "science",
-      "reason": "Flu detection device idea, not yet deployed at scale",
-      "keptOn": "2026-12-20"
-    },
-    {
-      "item": {
-        "id": "1f38fae9d1a0",
-        "title": "California Compels Big Tech to Label Media to Reveal Deepfakes",
-        "url": "https://spectrum.ieee.org/california-deepfake-law",
-        "sourceId": "ieee-spectrum",
-        "sourceName": "IEEE Spectrum",
-        "rssCategories": [
-          "Deepfake-detection",
-          "Generative-ai",
-          "Deepfake-videos",
-          "Social-media",
-          "Deepfakes"
-        ],
-        "publishedAt": "2026-12-19T14:00:01.000Z",
-        "description": "Generative AI has led to a global blight of deepfake media. In 2025, deepfake video impersonation scams on social media cost consumers and businesses an estimated US $1.73 billion, cybersecurity firm Surfshark says. The chairman of an Italian private bank mistakenly transferred € 95 million (US $107 million) in one recent case. The technology is so easy to use that schoolchildren bully each other with deepfake videos that officials can’t distinguish from the real thing. Legislatures around the world have been responding to public outrage about deepfakes. Starting in January 2027, the...",
-        "detail": "Generative AI has led to a global blight of deepfake media. In 2025, deepfake video impersonation scams on social media cost consumers and businesses an estimated US $1.73 billion , cybersecurity firm Surfshark says. The chairman of an Italian private bank mistakenly transferred € 95 million (US $107 million) in one recent case. The technology is so easy to use that schoolchildren bully each other with deepfake videos that officials can’t distinguish from the real thing. Legislatures around the world have been responding to public outrage about deepfakes. Starting in January 2027, the California AI Transparency Act (CAITA) is requiring large online platforms such as Meta to detect industry-standard generative-AI labels embedded in audio, images, and video, and ensure that users can read them. These machine-readable labels are relatively new: Since last August, CAITA has required the large generative AI providers, such as OpenAI, to add such labels to AI-generated images, audio, and video. California plans to keep ratcheting up the pressure: As of January 2028, it will require camera and smartphone makers to offer watermarking on their devices. Because California is central to technology markets worldwide, 2027 is the year that engineers will have to field the software and hardware needed to reveal deepfakes and ensure that it’s durable enough to survive the rough and tumble of the internet. From metadata to durable provenance CAITA requires companies to make the origin of a file and any unauthorized modifications easy for end users to see, but the law’s wording allows multiple ways of achieving that. One way is to add metadata to media files that the creator cryptographically signs. But because that metadata layer is accessible to anyone, it’s also easy to remove or modify. Another method, called watermarking, secretly modifies data inside the media file, unlike a conventional photographer’s visible watermark on a photo. A consumer is unlikely to notice this type...",
-        "imageUrl": "https://spectrum.ieee.org/media-library/abstract-portrait-of-a-bespectacled-person-fragmented-by-digital-glitch-blocks.png?id=68899479&width=980"
-      },
-      "score": 5,
-      "category": "progress",
-      "reason": "Deepfake law framed mostly around harm and scams",
-      "keptOn": "2026-12-20"
-    },
-    {
-      "item": {
-        "id": "23e5ec878712",
-        "title": "New salt battery design cuts reliance on critical materials for grid storage",
-        "url": "https://techxplore.com/news/2026-12-salt-battery-reliance-critical-materials.html",
-        "sourceId": "techxplore",
-        "sourceName": "Tech Xplore",
-        "rssCategories": [
-          "Energy"
-        ],
-        "publishedAt": "2026-12-19T13:40:01.000Z",
-        "description": "High-performance power storage systems that use as few critical raw materials as possible are a prerequisite for the energy transition. Together with the Swiss Federal Laboratories for Materials Science and Technology (Empa) and the battery manufacturer HORIEN, a research team at the Helmholtz-Zentrum Dresden-Rossendorf (HZDR) has driven the development of a storage technology that is already on the market. Instead of nickel, the new variant uses iron and zinc. Several test series demonstrated that the batteries can also function as modules and be operated under real-world conditions. Two...",
-        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/new-materials-for-trie.jpg"
-      },
-      "score": 5,
-      "category": "energy",
-      "reason": "Cheaper grid battery design; real but no stated scale",
       "keptOn": "2026-12-20"
     }
   ]
