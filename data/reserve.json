@@ -2,6 +2,103 @@
   "items": [
     {
       "item": {
+        "id": "9976603b804d",
+        "title": "Collaborative transplant program saves over 300 lives across West Texas",
+        "url": "https://www.news-medical.net/news/20261221/Collaborative-transplant-program-saves-over-300-lives-across-West-Texas.aspx",
+        "sourceId": "news-medical",
+        "sourceName": "News-Medical",
+        "rssCategories": [],
+        "publishedAt": "2026-12-21T13:17:06.000Z",
+        "description": "Living in Floydada, Texas, a town of less than 3,000 people about 50 miles northeast of Lubbock, Brandon Wickware thought his options were limited when he found out that he would need a kidney transplant.",
+        "imageUrl": "https://www.news-medical.net/image-handler/picture/2014/7/Nephrology-620x480.jpg"
+      },
+      "score": 7,
+      "category": "health",
+      "reason": "Transplant program has saved over 300 lives across a region",
+      "keptOn": "2026-12-21"
+    },
+    {
+      "item": {
+        "id": "53219799b96b",
+        "title": "Scientists discover a bizarre worm that deletes 61% of its own DNA",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261218015837.htm",
+        "sourceId": "sciencedaily-science",
+        "sourceName": "ScienceDaily",
+        "rssCategories": [],
+        "publishedAt": "2026-12-21T13:00:53.000Z",
+        "description": "Scientists have discovered a remarkable worm that systematically deletes around 61% of its DNA during early development, while preserving its full genome in just two cells. Understanding this mysterious biological process could pave the way for powerful new genome-editing technologies."
+      },
+      "score": 7,
+      "category": "science",
+      "reason": "Striking discovery of a worm deleting 61% of its DNA",
+      "keptOn": "2026-12-21"
+    },
+    {
+      "item": {
+        "id": "3d04460efb4f",
+        "title": "A nearly life-size marble woman, carved about 1,800 years ago, was found 10 feet under a Roman bath in Türkiye",
+        "url": "https://www.earth.com/science/a-nearly-life-size-marble-woman-carved-about-1800-years-ago-was-found-10-feet-under-a-roman-bath-in-turkiye/",
+        "sourceId": "earth-com",
+        "sourceName": "Earth.com",
+        "rssCategories": [
+          "Science"
+        ],
+        "publishedAt": "2026-12-21T12:00:00.000Z",
+        "description": "Archaeologists in Türkiye have uncovered a 1,800-year-old life-size marble statue of a woman buried in the ancient Roman baths of Perge.",
+        "detail": "Archaeologists working at Perge, in southern Türkiye, have uncovered a marble statue of a woman about as tall as a living person. It lay buried roughly 10 feet (3 meters) below the surface. The figure was found in the exercise yard of the city’s North Bath, a Roman bathing complex. It dates to the second century A.D., about 1,800 years ago. Türkiye’s Ministry of Culture and Tourism announced the discovery on Dec. 1, 2026. Its statement describes a carefully carved figure, from the folds of her clothing down to her sandals. A minister shares the find Mehmet Nuri Ersoy, the country’s culture and tourism minister, first revealed the find in a social media post. The ministry then published the post along with a detailed description. “A grace of about 1,800 years” is how Ersoy described the sculpture in his post, translated here from Turkish. He added that the excavations had unearthed a marble statue that carries the art and craftsmanship of the Roman period into the present day. “I wholeheartedly congratulate our excavation team who contributed to this discovery,” he wrote. The official statement did not say where the figure would be kept or displayed. Perge lies in Antalya province, which borders the Mediterranean Sea. Divers working off Adrasan, elsewhere in Antalya province, found a Greco-Roman shipwreck with its tableware still stacked. Measuring a marble woman The statue is carved from fine-grained white marble. It measures about 5 feet 8 inches (174 centimeters) long, about 23 inches (58 centimeters) wide and about 13 inches (33 centimeters) deep. According to the ministry, the standing woman was worked at natural human scale. The statement gives no name or identity for the woman she portrays. She wears a chiton, a long tunic, under a himation, a large cloak. The cloak covers part of her head and her upper body, then falls over her left arm, which lies against her torso below the chest. Officials describe her face as oval, with almond-shaped eyes and full lips....",
+        "imageUrl": "https://cff2.earth.com/media-2026/2026/12/16082722/1800-year-old-Roman-statue-%C2%A9-Turkish-Ministry-of-Culture-and-Tourism_-Anadolu-Agency.jpg"
+      },
+      "score": 7,
+      "category": "learning",
+      "reason": "Vivid 1,800-year-old statue found in Roman baths, a major archaeological",
+      "keptOn": "2026-12-21"
+    },
+    {
+      "item": {
+        "id": "23292b3935c1",
+        "title": "Scientists make recyclable plastic from carbon dioxide in double advance",
+        "url": "https://www.theguardian.com/science/2026/dec/21/japan-scientists-make-recyclable-plastic-from-carbon-dioxide",
+        "sourceId": "guardian-science",
+        "sourceName": "The Guardian",
+        "rssCategories": [
+          "Materials science",
+          "Plastics",
+          "Carbon capture and storage (CCS)",
+          "Greenhouse gas emissions",
+          "Fossil fuels",
+          "Environment",
+          "Science"
+        ],
+        "publishedAt": "2026-12-21T13:00:36.000Z",
+        "description": "‘Truly exciting discovery’ by Japanese chemists tackles two critical environmental challenges in one go Scientists have found a way to make recyclable plastic using carbon dioxide as an ingredient, tackling two critical environmental problems in one go. Making plastic from CO2 that can be reused has long been an industry goal and now chemists in Japan have found a way to produce it at room temperatures, under atmospheric pressure and without a catalyst. Continue reading...",
+        "imageUrl": "https://i.guim.co.uk/img/media/4584889c974e334ca893e00edf04941783f9d6b5/0_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=0c519c5f25c0ce42bc51b0683c93c769"
+      },
+      "score": 6,
+      "category": "science",
+      "reason": "Recyclable plastic from CO2 at room conditions; clear environmental win",
+      "keptOn": "2026-12-21"
+    },
+    {
+      "item": {
+        "id": "9b7a9e5bd408",
+        "title": "Organized crime: Next-gen technology from Italian research cuts EU authorities' investigation times by up to 50%",
+        "url": "https://phys.org/news/2026-12-crime-gen-technology-italian-eu.html",
+        "sourceId": "physorg",
+        "sourceName": "Phys.org",
+        "rssCategories": [
+          "Politics & Law"
+        ],
+        "publishedAt": "2026-12-21T12:20:04.000Z",
+        "description": "Authorities, law enforcement agencies and investigative journalists across Europe have described it as a watershed moment: the adoption of Transcrime's investigative platform. Transcrime, a research center of Università Cattolica del Sacro Cuore in Milan, and its spinoff company Crime&tech developed the tool as one of the outcomes of the DATACROS III project, coordinated by the research center.",
+        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/law-enforcement-1.jpg"
+      },
+      "score": 6,
+      "category": "science",
+      "reason": "Tool adopted across EU authorities, cutting investigation times up to",
+      "keptOn": "2026-12-21"
+    },
+    {
+      "item": {
         "id": "19bca94cbf46",
         "title": "First images from Roman telescope foretell bright future",
         "url": "https://phys.org/news/2026-12-images-roman-telescope-bright-future.html",
@@ -441,6 +538,298 @@
     },
     {
       "item": {
+        "id": "745f111ce9f6",
+        "title": "China unveils massive 43-foot tunnel boring machine with 15,000-hour main bearing",
+        "url": "https://interestingengineering.com/innovation/china-largest-tunnel-boring-machine",
+        "sourceId": "interesting-engineering",
+        "sourceName": "Interesting Engineering",
+        "rssCategories": [
+          "Innovation"
+        ],
+        "publishedAt": "2026-12-21T13:39:48.000Z",
+        "description": "China has unveiled Pobi, a 43-foot (13.23 m) wide hard rock tunnel boring machine (TBM),...",
+        "detail": "China has unveiled Pobi, a 43-foot (13.23 m) wide hard rock tunnel boring machine (TBM), its largest so far. The TBM features a nearly 25 feet (7.6 m) wide main bearing that the country has developed indigenously, marking an important milestone as the country becomes more self-reliant for its large infrastructure projects. China is the dominant player in the design and production of TBMs but wasn’t just two decades ago. The Chinese government backed research and development programs to reduce its reliance on imports for soft-ground and hybrid machines, and in the past few years, China’s dominance in building for itself and the rest of the world is clearly visible. Even as the US retains its foundational role and remains the global supplier for hard-rock TBMs and niche mining sectors, China is now entering this category as well. Pobi was unveiled after it rolled off the assembly line in Changshu, East China’s Jiangsu Province. It is scheduled for its first real-world test at the Xinrui-Xinxing Expressway in East China’s Jiangxi Province. What do we know about Pobi? Hard-rock TBMs operate a relatively high speeds, three to five revolutions per minute. This exposes their main bearings to higher impact forces than those of their softer counterparts. To protect the bearing from these forces, the researchers introduced a slew of measures in the bearing design. To begin with, the team included specialized structural and vibration-damping solutions, including a floating ring and disc-spring mechanism. The ultra-large thin-walled rings have been specially manufactured and feature a heat treatment that allows them to be deformed if the stress is not controlled properly. Since working with hard rock is stressful, the TBM is equipped with a real-time monitoring system that uses multiple sensors to track many different parameters at the same time. “We have also fitted the main bearing with a ‘doctor’ that monitors it throughout its entire service life,” Jin Dangpeng, a deputy...",
+        "imageUrl": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/Tunnel-Boring-Machine-1.jpg"
+      },
+      "score": 5,
+      "category": "science",
+      "reason": "Large tunnel machine unveiled, equipment with limited reach",
+      "keptOn": "2026-12-21"
+    },
+    {
+      "item": {
+        "id": "364e9557f9c5",
+        "title": "49-YO Bihar Woman Turns Traditional Thekua & Gujiya Into a Rs 75 Crore Business",
+        "url": "https://thebetterindia.com/startup/veena-devi-traditional-snacks-thekua-bihar-business-12933105",
+        "sourceId": "better-india",
+        "sourceName": "The Better India",
+        "rssCategories": [
+          "Startup",
+          "Explore all stories"
+        ],
+        "publishedAt": "2026-12-21T13:30:37.000Z",
+        "description": "When guests gathered for her daughter’s birthday in Bengaluru, Veena Devi wanted to serve them something familiar: thekua, gujiya and namkeen made using recipes passed down by her mother-in-law. Little did she know that the food she prepared in her kitchen would soon find its way into thousands of homes across India. Originally from Gopalganj, Bihar, Veena had not always imagined herself running a food business. Married at 20, she struggled to make ends meet, stitching cloth bags to support her family. She later became a Hindi teacher, putting every rupee she earned towards her children’s...",
+        "detail": "When guests gathered for her daughter's birthday in Bengaluru, Veena Devi wanted to serve them something familiar: thekua, gujiya and namkeen made using recipes passed down by her mother-in-law. Little did she know that the food she prepared in her kitchen would soon find its way into thousands of homes across India. Originally from Gopalganj, Bihar, Veena had not always imagined herself running a food business. Married at 20, she struggled to make ends meet, stitching cloth bags to support her family. She later became a Hindi teacher, putting every rupee she earned towards her children's education. But she never knew a birthday celebration would open an entirely new chapter in her life. A birthday treat that became a business The traditional snacks Veena prepared were an instant hit. Guests loved their taste and began placing orders by the kilo. What started as cooking for friends and family soon revealed a larger opportunity. View this post on Instagram A post shared by The Better India (@thebetterindia) Living away from Bihar, many people in Bengaluru missed the familiar flavours of home. Veena's thekua and other traditional treats offered them a taste of their childhood. With no formal business plan, she began taking orders from her home kitchen. Her son stepped in to help, using WhatsApp to spread the word and connect with customers. Then came a breakthrough. A single video generated orders worth Rs 3 lakh in just one month. For Veena, what began as a way to share family recipes was slowly turning into something much bigger. But growing a home-based food business came with challenges she had not anticipated. From kitchen struggles to a growing brand As orders increased, Veena's small kitchen struggled to keep up. There was limited space to prepare and store the snacks, and the growing activity also led to complaints from their housing society. The family eventually had to move out. Each time they relocated, Veena had to rebuild her business from scratch,...",
+        "imageUrl": "https://img-cdn.publive.online/fit-in/1280x960/english-betterindia/media/media_files/2026/12/21/momsmade-2026-12-21-15-48-24.png"
+      },
+      "score": 5,
+      "category": "women",
+      "reason": "Individual entrepreneur life story; profile rather than scale",
+      "keptOn": "2026-12-21"
+    },
+    {
+      "item": {
+        "id": "e8cab454dbd0",
+        "title": "Family dinners linked to less teen drinking—but not if parents get drunk",
+        "url": "https://medicalxpress.com/news/2026-12-family-dinners-linked-teen-parents.html",
+        "sourceId": "medicalxpress",
+        "sourceName": "Medical Xpress",
+        "rssCategories": [
+          "Children's health"
+        ],
+        "publishedAt": "2026-12-21T13:20:04.000Z",
+        "description": "Family dinners may help keep teens from drinking, but that link disappears if they see a parent get drunk, according to a new study from researchers at Tufts University School of Medicine.",
+        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2025/family-holiday-meal.jpg"
+      },
+      "score": 5,
+      "category": "wellbeing",
+      "reason": "Teen drinking study with conditional link; no numbers",
+      "keptOn": "2026-12-21"
+    },
+    {
+      "item": {
+        "id": "c9f1d6580883",
+        "title": "US: World’s largest water tunnel moves 2.65 million gallons a minute in 240-foot channel",
+        "url": "https://interestingengineering.com/military/us-navy-water-tunnel-memphis",
+        "sourceId": "interesting-engineering",
+        "sourceName": "Interesting Engineering",
+        "rssCategories": [
+          "Military"
+        ],
+        "publishedAt": "2026-12-21T13:14:05.000Z",
+        "description": "The U.S. Navy’s William B. Morgan Large Cavitation Channel can move 2.65 million gallons (around...",
+        "detail": "The U.S. Navy’s William B. Morgan Large Cavitation Channel can move 2.65 million gallons (around 10 million liters) of water per minute through its testing area, according to a release from Naval Surface Warfare Center, Carderock Division. The Navy water tunnel is located in Memphis, Tennessee. The Navy calls the facility the world’s largest water tunnel. It sits inside a large industrial warehouse on Presidents Island. It is operated by Carderock’s Memphis Detachment. Engineers carry out tests on ships and submarines, including hull shapes and propeller blades. Models are held in place and water is pumped past them at speed. A 14,000 horsepower (10 megawatt) motor powers the water through the tunnel. At maximum speed, this equates to about half the Potomac River’s average flow of 5.1 million gallons (around 19 million liters) per minute, according to the Navy. How the Navy water tunnel works Unlike open rivers, the Navy’s water tunnel is a closed loop and contains 1.4 million gallons (around 5.3 million liters) of filtered freshwater, according to the Navy’s release . This allows precision laser instruments to probe the water, the Navy said. The biggest source of noise at the center comes from the motor, which is located in a basement area, isolated from the test section. The channel is 240 feet (73 meters) long and 65 feet (20 meters) high. Its test section measures 10 by 10 feet (around three by three meters) and is 43 feet (13 meters) long, according to the Navy’s facility page, which also lists a top speed of 50 feet (around 15 meters) per second. Over the last 15 years there have been advances in sensor density, data storage and computing power, which have transformed how much physics engineers can extract from a single run, the Navy said. Testing flow noise and cavitation erosion Early on, the center helped isolate and solve a costly problem of cavitation erosion occurring on the propellers and rudders of Arleigh Burke-class destroyers, the Navy said....",
+        "imageUrl": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/navy-water-channel.jpg"
+      },
+      "score": 5,
+      "category": "science",
+      "reason": "Record test facility, trivia with limited everyday reach",
+      "keptOn": "2026-12-21"
+    },
+    {
+      "item": {
+        "id": "4ef6deb561f7",
+        "title": "When life gives you... limes? Israeli researchers identify 750-year-old citrus in Judean Desert",
+        "url": "https://www.jpost.com/archaeology/article-918859",
+        "sourceId": "the-jerusalem-post",
+        "sourceName": "The Jerusalem Post",
+        "rssCategories": [],
+        "publishedAt": "2026-12-21T13:12:01.000Z",
+        "description": "Remarkably, despite its age, 11 segments and two dried seeds survived. While one of the seeds looks full, the other is “flattened like an empty, unfertilized or unripe seed,” according to the study.",
+        "imageUrl": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/751675"
+      },
+      "score": 5,
+      "category": "learning",
+      "reason": "Interesting ancient citrus find, but a single specimen",
+      "keptOn": "2026-12-21"
+    },
+    {
+      "item": {
+        "id": "0277f83ee79e",
+        "title": "Scientists discover a hidden cause of diabetes in a long-ignored part of our DNA",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261215225744.htm",
+        "sourceId": "sciencedaily-health",
+        "sourceName": "ScienceDaily",
+        "rssCategories": [],
+        "publishedAt": "2026-12-21T12:46:52.000Z",
+        "description": "Scientists have discovered a previously unknown genetic cause of diabetes in babies lurking within an overlooked region of human DNA. Mutations in two genes that do not produce proteins were found to disrupt around 800 other genes, many connected to the immune system. The breakthrough could reveal previously unknown mechanisms behind type 1 diabetes and open the door to new treatment strategies."
+      },
+      "score": 5,
+      "category": "health",
+      "reason": "Genetic cause of diabetes found; treatments only proposed",
+      "keptOn": "2026-12-21"
+    },
+    {
+      "item": {
+        "id": "2cec114c1401",
+        "title": "Astronomers discover pulsar system with unusually elongated orbit",
+        "url": "https://phys.org/news/2026-12-astronomers-pulsar-unusually-elongated-orbit.html",
+        "sourceId": "physorg",
+        "sourceName": "Phys.org",
+        "rssCategories": [
+          "Stellar Astronomy"
+        ],
+        "publishedAt": "2026-12-21T12:40:02.000Z",
+        "description": "Neutron stars are very dense remnants left behind after the explosion and collapse of massive stars. Some of these stars, called pulsars, emit beams of radiation that produce detectable pulses as they rotate and as their beams sweep across the Earth.",
+        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/astronomers-discover-p.jpg"
+      },
+      "score": 5,
+      "category": "science",
+      "reason": "Niche pulsar discovery; limited reach to general readers",
+      "keptOn": "2026-12-21"
+    },
+    {
+      "item": {
+        "id": "81d688621e7f",
+        "title": "Smart stick-on patch detects spoilage just by touching food and drinks, no lab work needed",
+        "url": "https://interestingengineering.com/ai-robotics/smart-patch-checks-food-quality-on-contact",
+        "sourceId": "interesting-engineering",
+        "sourceName": "Interesting Engineering",
+        "rssCategories": [
+          "AI and Robotics"
+        ],
+        "publishedAt": "2026-12-21T12:23:28.000Z",
+        "description": "A South Korean and American research team has built a patch-style sensor that judges food...",
+        "detail": "A South Korean and American research team has built a patch-style sensor that judges food quality by touching the food’s surface, with no lab work needed. Professor Dong-Hwan Kim of South Korea’s Sungkyunkwan University and Professor Wei Gao of the California Institute of Technology (Caltech) led the project. The results appeared online on December 8 in Nature Food, and Kim and Gao are the corresponding authors. How the patch works The device is called FOOD, short for food omni-sensing for on-site diagnostics. A microfluidic channel inspired by cactus spines guides water droplets, drawing tiny amounts of liquid from the food into the sensors without an external pump. Micropillars let fresh sample keep flowing, so a single patch can test several samples in turn. Chemical sensors measure compounds linked to taste and spoilage, and the Korea Times lists sugars, salt, acidity and spoilage markers among them. A miniature mechanical sensor measures viscosity, which relates to texture. The same report also says it tracks temperature. Machine learning then treats each food’s readings as a “fingerprint” and looks for patterns that separate one food, or one stage of spoilage, from another. The patch needs no sample preparation. It is designed to work on beverages, thick sauces, and uneven solids such as fish, which are hard to test with conventional instruments. What the tests showed The team reports that the system told apart beverages that look nearly identical, as well as different types of fish. It also picked out stages of spoilage that are hard to see with the naked eye. The paper’s abstract says the multimodal signatures supported food identification, category classification, seafood authentication and dynamic spoilage assessment. The university’s summary gives no accuracy rates, sample counts, or detection limits, and the full paper was not available for this report. It also does not claim the patch can detect dangerous foodborne pathogens, and the device remains an...",
+        "imageUrl": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/smart-chip-food-quality-check.jpg"
+      },
+      "score": 5,
+      "category": "science",
+      "reason": "Clever food spoilage sensor, but no scale yet; a research",
+      "keptOn": "2026-12-21"
+    },
+    {
+      "item": {
+        "id": "2b62bc2fec38",
+        "title": "Losing muscle as you age could signal a 42% higher risk of dementia",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261215075926.htm",
+        "sourceId": "sciencedaily-health",
+        "sourceName": "ScienceDaily",
+        "rssCategories": [],
+        "publishedAt": "2026-12-21T12:23:15.000Z",
+        "description": "Researchers have linked age-related muscle loss to a 42% higher risk of dementia, uncovering a potentially important warning sign of declining brain health. The findings also reveal a surprising shift in how body weight relates to dementia risk as we age."
+      },
+      "score": 5,
+      "category": "wellbeing",
+      "reason": "Risk association framed as a warning sign",
+      "keptOn": "2026-12-21"
+    },
+    {
+      "item": {
+        "id": "153cfa919e4e",
+        "title": "PSMA PET/CT associated with improved long-term outcomes in prostate cancer patients",
+        "url": "https://medicalxpress.com/news/2026-12-psma-petct-term-outcomes-prostate.html",
+        "sourceId": "medicalxpress",
+        "sourceName": "Medical Xpress",
+        "rssCategories": [
+          "Men's health"
+        ],
+        "publishedAt": "2026-12-21T12:20:06.000Z",
+        "description": "The use of prostate-specific membrane antigen (PSMA) PET/CT in the primary staging of prostate cancer is associated with a longer time to biochemical recurrence, longer cancer-specific survival and longer overall survival, according to new research published in The Journal of Nuclear Medicine.",
+        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/male-patient-3.jpg"
+      },
+      "score": 5,
+      "category": "health",
+      "reason": "Prostate imaging outcomes; narrow medical detail, no striking number",
+      "keptOn": "2026-12-21"
+    },
+    {
+      "item": {
+        "id": "c2ccf230048e",
+        "title": "Sub-$20K solar-powered microcar arrives from an unexpected source",
+        "url": "https://newatlas.com/automotive/solar-transport-systems-inti/",
+        "sourceId": "new-atlas",
+        "sourceName": "New Atlas",
+        "rssCategories": [],
+        "publishedAt": "2026-12-21T12:04:41.000Z",
+        "description": "A father-and-son high school engineering project may have solved the solar car paradox that has bankrupted multi-million-dollar automotive startups. Continue Reading Category: Automotive, Transport Tags: Solar Powered, Electric Vehicles, Low-speed vehicle (LSV)",
+        "imageUrl": "https://assets.newatlas.com/dims4/default/07e82ff/2147483647/strip/true/crop/4240x2832+0+0/resize/1437x960!/format/webp/quality/85/?url=https%3A%2F%2Fnewatlas-brightspot.s3.ap-southeast-2.amazonaws.com%2F89%2F1a%2F24e63541477693cc864d0e8dd965%2F27intife-static-39.jpg"
+      },
+      "score": 5,
+      "category": "energy",
+      "reason": "Student-built solar microcar, interesting but small scale",
+      "keptOn": "2026-12-21"
+    },
+    {
+      "item": {
+        "id": "9fa3e55d2894",
+        "title": "From 110 Villages to 26 Problem-Free Communities: An IAS Officer’s Push to Resolve Land Disputes",
+        "url": "https://thebetterindia.com/governance/ias-officer-nellore-land-dispute-resolution-four-visits-village-initiative-12933535",
+        "sourceId": "better-india",
+        "sourceName": "The Better India",
+        "rssCategories": [
+          "Governance",
+          "Civil Service",
+          "UPSC Simplified",
+          "Explore all stories"
+        ],
+        "publishedAt": "2026-12-21T12:03:55.000Z",
+        "description": "For years, Peram Vijayakumari paid Rs 9,000 every month towards a debt she believed her family owed. Yet the payments did not bring her any closer to settling it. Instead, she alleged, the amount kept growing until they asked her to pay another Rs 50,000. Then came the loss that hurt far more than the money: the house she had lived in was taken over, leaving her and her children with nowhere to go. “The original loan was Rs 70,000, borrowed by my parents for my brother’s wedding. After their deaths, I was left to deal with the debt. The moneylender pressured me into signing documents that...",
+        "detail": "For years, Peram Vijayakumari paid Rs 9,000 every month towards a debt she believed her family owed. Yet the payments did not bring her any closer to settling it. Instead, she alleged, the amount kept growing until they asked her to pay another Rs 50,000. Then came the loss that hurt far more than the money: the house she had lived in was taken over, leaving her and her children with nowhere to go. \"The original loan was Rs 70,000, borrowed by my parents for my brother's wedding. After their deaths, I was left to deal with the debt. The moneylender pressured me into signing documents that inflated the outstanding amount to Rs 3 lakh. Despite paying interest for nearly three years, I could not reclaim the house documents or the property. Eventually, my children and I were forced to leave and stay with relatives,\" she recalls. Her petition eventually reached Nellore District Collector Himanshu Shukla . An inquiry found merit in her complaint; officials visited her village for redressal, and the house was restored to her. \"Justice was finally delivered. I now live in my own home again with my children. I will remain thankful to the collector all my life. If the village-level initiative hadn't happened, the processes would have been very challenging for me to navigate alone,\" she says. For Vijayakumari, the outcome meant more than the return of a property. It meant being able to walk back into a home without wondering where her family would sleep next. Her experience points to a larger challenge in rural India: knowing that something is wrong and being able to get it corrected are two very different things. Under the four-visit model, every registered grievance receives a unique identification number, allowing officials to track complaints instead of relying on repeated petitions. A disputed land record, an unclear ownership entry or a contested boundary can leave families caught between offices, documents and procedures they may not know how to navigate. In Andhra...",
+        "imageUrl": "https://img-cdn.publive.online/fit-in/1280x960/english-betterindia/media/media_files/2026/12/21/1-2026-12-21-17-23-13.png"
+      },
+      "score": 5,
+      "category": "community",
+      "reason": "Personal debt story with a modest, unclear village count",
+      "keptOn": "2026-12-21"
+    },
+    {
+      "item": {
+        "id": "9e532a91c6f1",
+        "title": "Could bacteria found on a mango tree help clean up air pollution?",
+        "url": "https://www.theguardian.com/global-development/2026/dec/21/bacteria-mango-tree-air-pollution-medellin-colombia-microorganisms-pollutants",
+        "sourceId": "guardian-development",
+        "sourceName": "The Guardian",
+        "rssCategories": [
+          "Global development",
+          "Air pollution",
+          "Microbiology",
+          "Pollution",
+          "Plants",
+          "Colombia",
+          "Americas",
+          "Environment",
+          "Science",
+          "World news"
+        ],
+        "publishedAt": "2026-12-21T12:00:34.000Z",
+        "description": "Researchers in Medellín, Colombia, have identified micro-organisms they hope will feed on the pollutants choking the city At first glance, the mango leaf seems rather ordinary: a green surface exposed to the sun, the wind and the city’s dirty air. But it is home to an invisible community of micro-organisms, including bacteria with unexpected potential: they carry genes that help break down compounds found in air pollution. Experts are now asking whether Mangifera indica trees could be allies in cleaning up the air in Medellín, Colombia, a city where geography and weather conditions make it...",
+        "imageUrl": "https://i.guim.co.uk/img/media/e577511d80275c2e5fa0311fdf926230fab6f510/552_0_3589_2872/master/3589.jpg?width=700&quality=85&auto=format&fit=max&s=abfa3d423977e234d63db9a9a2fc815c"
+      },
+      "score": 5,
+      "category": "science",
+      "reason": "Early research on mango tree bacteria, untested idea",
+      "keptOn": "2026-12-21"
+    },
+    {
+      "item": {
+        "id": "13d7a8f5b9a8",
+        "title": "CATL ships its first sodium-ion storage systems in China",
+        "url": "https://www.ess-news.com/2026/12/21/catl-ships-its-first-sodium-ion-storage-systems-in-china/",
+        "sourceId": "ess-news",
+        "sourceName": "ESS News",
+        "rssCategories": [
+          "Grid-scale",
+          "Projects & Applications",
+          "Sodium-ion batteries"
+        ],
+        "publishedAt": "2026-12-21T11:45:00.000Z",
+        "description": "CATL’s winning bid of $152/kWh was nearly twice Envision Energy’s price for four-hour LFP storage at the same site.",
+        "detail": "Chinese battery maker CATL has shipped its first sodium-ion energy storage systems for the domestic market to a 100 MW/400 MWh hybrid plant under construction in Renqiu, Hebei province. CATL said on Dec. 10 that the systems had entered mass production. Its contract for the Renqiu Zhihong project covers 10 MW/40 MWh of sodium-ion storage. The company did not disclose the size of the first shipment. Project owner Cangzhou Zhihong New Energy Development selected Envision Energy to supply the remaining 90 MW/360 MWh of lithium iron phosphate (LFP) storage. The order includes 120 MWh of high-capacity batteries and 240 MWh of batteries designed for longer cycle life. CATL’s winning bid of CNY 41.42 million ($6.09 million) works out to CNY 1,035/kWh. Envision bid CNY 186.48 million ($27.42 million), or CNY 518/kWh ($76/kWh). The sodium-ion system accounts for 10% of the plant’s energy capacity and just over 18% of the combined value of the two bids, according to ESS News calculations. Both bids covered four-hour systems, including battery enclosures, power converters, step-up transformers and energy management systems. Envision’s order is nine times the size of CATL’s, making it difficult to isolate the effect of battery chemistry on pricing. Renqiu’s 90% LFP share matches the ceiling set by Hebei’s pilot program for standalone storage. Under rules issued in April 2025, developers pairing LFP with another technology must allocate at least 10% of capacity to the second technology. CATL said it had resolved problems with moisture in hard carbon anodes and gas buildup in sodium-ion cells. It rates the cells at up to 15,000 cycles and estimates a system service life of 20 years at one cycle per day. CATL’s sodium-ion systems have the same dimensions as its lithium-ion units, the company said. Li Ang, the project manager, said combining the two chemistries made it more challenging to integrate the systems and ensure they work together. When CATL unveiled its TENER Sodium..."
+      },
+      "score": 5,
+      "category": "energy",
+      "reason": "Sodium-ion shipment with price bid details; limited scale",
+      "keptOn": "2026-12-21"
+    },
+    {
+      "item": {
+        "id": "1d80030fa08c",
+        "title": "James Webb’s mysterious Little Red Dots may not be what we thought",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261219225145.htm",
+        "sourceId": "sciencedaily-science",
+        "sourceName": "ScienceDaily",
+        "rssCategories": [],
+        "publishedAt": "2026-12-21T11:10:21.000Z",
+        "description": "Astronomers propose that the mysterious Little Red Dots detected by James Webb may be ancient globular clusters in the making, powered by extraordinarily massive stars. This surprising connection could explain both the apparent disappearance of these enigmatic cosmic objects and the strange chemical composition of some of the universe’s oldest stars."
+      },
+      "score": 5,
+      "category": "science",
+      "reason": "Speculative astronomy hypothesis; no concrete result yet",
+      "keptOn": "2026-12-21"
+    },
+    {
+      "item": {
         "id": "eae4a6cbfd28",
         "title": "Genetic risk, not race, explains gap in prostate cancer incidence",
         "url": "https://today.usc.edu/genetic-risk-not-race-explains-gap-in-prostate-cancer-incidence/",
@@ -649,6 +1038,22 @@
     },
     {
       "item": {
+        "id": "77f6f16cf7b2",
+        "title": "Scientists discover a better way to make materials glow in the dark",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261218015834.htm",
+        "sourceId": "sciencedaily-science",
+        "sourceName": "ScienceDaily",
+        "rssCategories": [],
+        "publishedAt": "2026-12-21T04:01:18.000Z",
+        "description": "Researchers have uncovered the molecular secrets to creating more efficient, long-lasting organic glow-in-the-dark materials without relying on rare earth elements. The breakthrough could unlock a new generation of customizable glowing materials for safety, security, and sensing technologies."
+      },
+      "score": 5,
+      "category": "science",
+      "reason": "Lab materials advance; no scale or striking number",
+      "keptOn": "2026-12-21"
+    },
+    {
+      "item": {
         "id": "aadb48cfbf2a",
         "title": "Even a little neighborhood tree cover may matter for happiness in later",
         "url": "https://www.news-medical.net/news/20261220/Even-a-little-neighborhood-tree-cover-may-matter-for-happiness-in-later.aspx",
@@ -722,329 +1127,6 @@
       "category": "science",
       "reason": "Lab microbe test; early, modest Mars relevance",
       "keptOn": "2026-12-21"
-    },
-    {
-      "item": {
-        "id": "bd9d8d4c92b5",
-        "title": "Taking large cash transfers nationwide in Rwanda and what we’ll learn along the way",
-        "url": "https://www.givedirectly.org/rwanda-national-scale",
-        "sourceId": "givedirectly",
-        "sourceName": "GiveDirectly",
-        "rssCategories": [
-          "Operations",
-          "Research"
-        ],
-        "publishedAt": "2026-12-20T21:08:34.000Z",
-        "description": "Together with the Government of Rwanda, we’re working to reach every qualifying family in the country with a large, one-time cash transfer, and studying how to make the gains last."
-      },
-      "score": 5,
-      "category": "poverty",
-      "reason": "Nationwide cash transfer still in progress; largely plans",
-      "keptOn": "2026-12-21"
-    },
-    {
-      "item": {
-        "id": "f8d186b59c31",
-        "title": "Printable solar film breakthrough could unlock new markets",
-        "url": "https://www.solarpowerworldonline.com/2026/12/printable-solar-film-breakthrough-could-unlock-new-markets/",
-        "sourceId": "solar-power-world",
-        "sourceName": "Solar Power World",
-        "rssCategories": [
-          "BIPV",
-          "Featured",
-          "News",
-          "PV Modules",
-          "flexible film",
-          "lightweight solar",
-          "Power Roll",
-          "printable solar film"
-        ],
-        "publishedAt": "2026-12-20T20:28:26.000Z",
-        "description": "The solar industry has been working to expand deployment beyond traditional rooftops and ground-mounted installations. Now, a British solar technology company believes it has made a big step toward bringing solar power to surfaces that conventional panels can’t reach. Power Roll, which is focused on building the next generation of solar PV modules, has demonstrated…"
-      },
-      "score": 5,
-      "category": "energy",
-      "reason": "Company claim on printable solar; promising but no scale shown",
-      "keptOn": "2026-12-21"
-    },
-    {
-      "item": {
-        "id": "7887c2e99cc4",
-        "title": "Hubble spots a tiny blue spark beneath the glow of a spiral galaxy",
-        "url": "https://www.earth.com/space/hubble-spots-a-tiny-blue-spark-beneath-the-glow-of-a-spiral-galaxy/",
-        "sourceId": "earth-com",
-        "sourceName": "Earth.com",
-        "rssCategories": [
-          "Space"
-        ],
-        "publishedAt": "2026-12-20T17:51:25.000Z",
-        "description": "Hubble captures a tiny blue supernova just below the glowing center of a spiral galaxy, offering a way to measure distances across the universe.",
-        "detail": "Today’s Image of the Day features a spiral galaxy seen from the side, its narrow disk stretching out from a glowing golden center. Just below that glow, a tiny blue point marks the site of a stellar explosion. In this image , the glow of an entire galaxy surrounds a single event that briefly became bright enough to study from Earth. The galaxy is ESO 480-G11, and the explosion is a Type Ia supernova known as 2023ONO. The Hubble Space Telescope photographed the two together, then returned after the blue point had faded. That second look helped astronomers work out how much of the light in the first image came from the explosion itself. A spiral seen from the side Spiral galaxies are often pictured face-on, with arms that sweep out from a bright center. Hubble sees ESO 480-G11 from the side. Its disk looks like a thin band of light, with a rounded bulge of stars at the center. From this angle, stars and dust at different depths are projected onto the same patch of sky. The image flattens a three-dimensional galaxy into a view in which features can appear close together even when they lie far apart. The blue point’s position just below the center tells us where it appears in the frame. It gives us little sense of how far the explosion was from the galaxy’s core. The side-on view also makes it easy to see why a galaxy can be a difficult backdrop for a supernova. The explosion’s light reaches the telescope alongside the light of stars that were already there, and dust can change the appearance of light that passes through it. Why Hubble came back Once the supernova faded, Hubble could photograph the same patch of sky with far less light from the explosion. The later view gave astronomers a reference for estimating how much light the galaxy contributed at that spot. Imagine photographing a window while a lamp is on inside, then taking a second photograph after the lamp is switched off. The second frame shows how much of the first view came from the surroundings....",
-        "imageUrl": "https://cff2.earth.com/media-2026/2026/12/20124004/ESO-480-G11.png"
-      },
-      "score": 5,
-      "category": "science",
-      "reason": "Single supernova image; real but ordinary",
-      "keptOn": "2026-12-21"
-    },
-    {
-      "item": {
-        "id": "a334783a8b94",
-        "title": "Ships can steer around whale shark hotspots with about 1% more fuel on long voyages",
-        "url": "https://www.earth.com/animals/ships-can-steer-around-whale-shark-hotspots-with-about-1-more-fuel-on-long-voyages/",
-        "sourceId": "earth-com",
-        "sourceName": "Earth.com",
-        "rssCategories": [
-          "Animals"
-        ],
-        "publishedAt": "2026-12-20T17:35:57.000Z",
-        "description": "Steering ships around whale sharks cost under 1% extra fuel on long voyages, a simulation in real shipping software found.",
-        "detail": "A whale shark spends almost half its time in surface waters, where the ships are. When whale sharks die, they sink, making fatal ship strikes difficult to document. Ship strikes have been recorded for at least 75 marine species, and the whale shark population has more than halved in 75 years. Asking ships to go around them has always run into the same objection: fuel costs money, and a longer route burns more of it. Researchers put that objection into the software container ships and tankers already use to plan voyages. On crossings longer than six days, steering around the places whale sharks gather cost at most about 1% extra fuel. On crossings longer than 12 days it was under 0.5%. Short hops ran the other way. The same detour is a bigger share of a short trip, and the bill reached 9.65% on one two-day run. The study was led by Ryan Reisinger at the University of Southampton . “I was surprised by how small the penalties, the additional fuel costs, often were in our simulations,” Reisinger told Earth.com. Eight simulated crossings Ships already route themselves around weather and currents. The researchers added one more layer to the map: the places where whale sharks are known to gather, drawn from decades of sightings and expert input. Then they simulated eight port-to-port voyages, starting in the Persian Gulf and the Gulf of Mexico, which are among the riskiest crossings for the species. Each voyage ran three times: as the software would normally plan it, with the whale shark areas closed off, and with a 10-knot speed limit inside them. Two kinds of ship made the trips, a crude oil tanker and a container ship, because the two have different engines, different speed ranges, and different contracts. Long voyages absorbed it Across every route and both ships, the change in fuel ran from a saving of 0.13% to a penalty of 9.65%. That spread is almost entirely about voyage length. A detour of a fixed size is a small fraction of a two-week crossing and a large...",
-        "imageUrl": "https://cff2.earth.com/media-2026/2026/11/20083918/whale-sharks-ships.jpg"
-      },
-      "score": 5,
-      "category": "planet",
-      "reason": "Simulation of ship routing around whale sharks; not yet real",
-      "keptOn": "2026-12-21"
-    },
-    {
-      "item": {
-        "id": "60cd1c5f5bc1",
-        "title": "New and long-lost sea slug species discovered beneath the waters of a busy Sicilian port",
-        "url": "https://phys.org/news/2026-12-lost-sea-slug-species-beneath.html",
-        "sourceId": "physorg",
-        "sourceName": "Phys.org",
-        "rssCategories": [
-          "Marine Biology"
-        ],
-        "publishedAt": "2026-12-20T17:10:01.000Z",
-        "description": "Syracuse is a busy port on the southeastern coast of Sicily with commercial ships, pleasure yachts and fishing boats all passing through its waters. There is plenty going on beneath the waves too, as a recent survey of the port's sea slugs revealed.",
-        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/new-and-long-lost-sea.jpg"
-      },
-      "score": 5,
-      "category": "animals",
-      "reason": "Sea slug survey in a port; real but modest in",
-      "keptOn": "2026-12-21"
-    },
-    {
-      "item": {
-        "id": "4fc798e1a9c0",
-        "title": "Could an anticancer drug serve as a new Alzheimer's treatment? Researchers identify missing link",
-        "url": "https://medicalxpress.com/news/2026-12-anticancer-drug-alzheimer-treatment-link.html",
-        "sourceId": "medicalxpress",
-        "sourceName": "Medical Xpress",
-        "rssCategories": [],
-        "publishedAt": "2026-12-20T17:00:02.000Z",
-        "description": "With Alzheimer's disease affecting roughly 1 in 9 South Carolinians age 65 and older, researchers at MUSC are tackling the challenge by exploring a new approach to treatment. In a study published in EMBO Reports, the team identified a mechanism that may help to explain why aging brain cells struggle to remove damaged mitochondria, a process that appears to be disrupted in the disease.",
-        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/could-an-anticancer-dr.jpg"
-      },
-      "score": 5,
-      "category": "health",
-      "reason": "Early Alzheimer's mechanism study; no striking effect stated",
-      "keptOn": "2026-12-21"
-    },
-    {
-      "item": {
-        "id": "c0d44d5084f9",
-        "title": "Veterans report lasting drops in PTSD, depression, and anxiety after ibogaine and 5-MeO-DMT treatment",
-        "url": "https://www.psypost.org/veterans-report-lasting-drops-in-ptsd-depression-and-anxiety-after-ibogaine-and-5-meo-dmt-treatment/",
-        "sourceId": "psypost",
-        "sourceName": "PsyPost",
-        "rssCategories": [
-          "Psychedelic Drugs",
-          "PTSD"
-        ],
-        "publishedAt": "2026-12-20T15:00:02.000Z",
-        "description": "Tracking 113 U.S. veterans before and after psychedelic treatment in Mexico, researchers observed large, sustained drops in self-reported PTSD, depression, and anxiety. Deeper psychological insights and greater flexibility were tied to the biggest long-term PTSD improvements.",
-        "detail": "United States military veterans who traveled to Mexico for combined ibogaine and 5-methoxy-N,N-dimethyltryptamine (5-MeO-DMT) treatment reported large, lasting reductions in PTSD, depression, and anxiety, along with smaller drops in suicidal thoughts, according to a study published in Chronic Stress . Average PTSD scores on an 80-point scale fell from 43.6 before treatment to 12.1 nine months later. Veterans who experienced deeper psychological insights and early gains in psychological flexibility tended to report the largest long-term drops in PTSD symptoms. Post-treatment adverse events were relatively uncommon, though the observational design cannot establish that the drugs caused these improvements or confirm their medical safety. Why veterans are seeking psychedelic treatment abroad Military veterans experience higher rates of PTSD and suicide than civilians, yet standard options often fall short. Previous research indicates that up to half of veterans still meet PTSD diagnostic criteria after talk therapy, and standard antidepressant medications frequently offer limited or delayed relief for those in acute distress. Because this treatment is not available in the United States, some veterans have traveled to clinics in Mexico for consecutive sessions with ibogaine and 5-MeO-DMT. Ibogaine is a psychoactive compound from the Central African shrub Tabernanthe iboga , while 5-MeO-DMT is a fast-acting psychedelic found in certain plants and Sonoran Desert toad secretions. Early evidence has hinted at potential mental health benefits from pairing these compounds. A 2020 retrospective survey by two of the same authors found that U.S. special operations veterans who looked back on ibogaine and 5-MeO-DMT treatments in Mexico reported major drops in PTSD, depression, anxiety, and suicidal thoughts. Researchers have also focused on psychological flexibility, the ability to stay open to painful thoughts and feelings while still acting in line with personal values. A 2019...",
-        "imageUrl": "https://www.psypost.org/wp-content/uploads/2026/12/psychedelic-brain-1.jpg"
-      },
-      "score": 5,
-      "category": "health",
-      "reason": "Psychedelic treatment, only 113 veterans, not approved",
-      "keptOn": "2026-12-21"
-    },
-    {
-      "item": {
-        "id": "04cc88bd0f0d",
-        "title": "Fossil hunters uncover Japan's oldest known mammal relative",
-        "url": "https://phys.org/news/2026-12-fossil-hunters-uncover-japan-oldest.html",
-        "sourceId": "physorg",
-        "sourceName": "Phys.org",
-        "rssCategories": [
-          "Paleontology & Fossils"
-        ],
-        "publishedAt": "2026-12-20T15:00:01.000Z",
-        "description": "Late Triassic Japan has yielded plenty of fossil plants, insects and even fish, but what exactly walked on land is less clear. Now, paleontologists working in Japan may have just discovered the country's first dicynodont, a plant-eating relative of early mammals.",
-        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/new-study-finds-japans.jpg"
-      },
-      "score": 5,
-      "category": "learning",
-      "reason": "First Japan dinosaur-era relative found; a notable but niche fossil.",
-      "keptOn": "2026-12-21"
-    },
-    {
-      "item": {
-        "id": "f77c31fda006",
-        "title": "Watch world's smallest crocodile hunt bats in never-before-seen cave footage",
-        "url": "https://www.livescience.com/animals/alligators-crocodiles/watch-worlds-smallest-crocodile-hunt-bats-in-never-before-seen-cave-footage",
-        "sourceId": "live-science",
-        "sourceName": "Live Science",
-        "rssCategories": [
-          "Alligators & Crocodiles",
-          "Animals",
-          "Reptiles"
-        ],
-        "publishedAt": "2026-12-20T15:00:00.000Z",
-        "description": "Exclusive footage captures these mysterious, cave-dwelling reptiles in action, revealing a hunting behavior that has never been filmed before.",
-        "detail": "Dwarf crocodiles ( Osteolaemus tetraspis ) grow to an average length of 4 to 6 feet (1.2 to 1.8 meters), making them the smallest crocodile species in the world. This unique population of the crocodile species live in the dark caves of Gabon and swim around in bat guano — yes, bat poop — which bleaches their skin orange. Researchers aren't sure when the dwarf crocodiles adopted this subterranean lifestyle, but it's possible they've been living in the caves for thousands of years. In this exclusive video clip from National Geographic's \"Africa: Earth's Wild Home,\" you can see their hunting behavior, which has never been captured before . \"Africa: Earth's Wild Home\" is available to stream on Disney+ and Hulu. Want to see more videos from Live Science? If you liked what you watched, there are plenty more Live Science videos on YouTube , Instagram and TikTok , so head on over and subscribe to get the latest videos as soon as they drop.",
-        "imageUrl": "https://cdn.mos.cms.futurecdn.net/Xe2gAHWhy5rCvcx4QJHHB3-1920-80.png"
-      },
-      "score": 5,
-      "category": "animals",
-      "reason": "Striking footage of one species, but small in scale",
-      "keptOn": "2026-12-21"
-    },
-    {
-      "item": {
-        "id": "4eca8b868fee",
-        "title": "Fervo’s Geothermal Pilot Recovered 70% of Its Water. Cape Targets More Than 99%.",
-        "url": "https://cleantechnica.com/2026/12/20/fervos-geothermal-pilot-recovered-70-of-its-water-cape-targets-more-than-99/",
-        "sourceId": "cleantechnica",
-        "sourceName": "CleanTechnica",
-        "rssCategories": [
-          "Clean Power",
-          "Geothermal Energy",
-          "enhanced geothermal systems",
-          "Fervo Energy",
-          "geothermal",
-          "geothermal power"
-        ],
-        "publishedAt": "2026-12-20T14:31:51.000Z",
-        "description": "Fervo Energy’s Project Red pilot in Nevada has returned around 70% of the water circulated through its engineered geothermal reservoir. Monthly regulatory records put recovery mostly between 70% and 77%. For the much larger Cape Station development in Utah, Fervo expects newer wells to recover more than 99%. That difference ... [continued]"
-      },
-      "score": 5,
-      "category": "energy",
-      "reason": "Clever water recovery, but only a pilot so far",
-      "keptOn": "2026-12-21"
-    },
-    {
-      "item": {
-        "id": "38f4b881a194",
-        "title": "China starts loading fuel into 1.25 GW nuclear reactor based on US-designed AP1000",
-        "url": "https://interestingengineering.com/energy/china-loads-fuel-1-25-gw-reactor",
-        "sourceId": "interesting-engineering",
-        "sourceName": "Interesting Engineering",
-        "rssCategories": [
-          "Energy"
-        ],
-        "publishedAt": "2026-12-20T13:20:59.000Z",
-        "description": "China has begun loading nuclear fuel into Unit 3 of the Sanmen Nuclear Power Plant...",
-        "detail": "China has begun loading nuclear fuel into Unit 3 of the Sanmen Nuclear Power Plant in Zhejiang province, marking a major step toward commissioning the country’s first CAP1000 reactor. The 1,250 megawatt (1.25 GW) unit began its initial fuel-loading operation on December 18, with 157 fuel assemblies scheduled to be installed in the reactor core, according to China National Nuclear Corporation (CNNC). CAP1000 is China’s standardized version of the US-designed AP1000 Generation III+ pressurized-water reactor, incorporating domestic engineering, equipment, and design adaptations. Once fuel loading is complete, Sanmen 3 will undergo pre-criticality checks before reaching initial criticality, the point at which a self-sustaining nuclear chain reaction begins. It will then proceed through low-power testing, its first grid connection and staged power increases. How CAP1000 differs The AP1000 was developed by US company Westinghouse and became one of the foundations of China’s move toward Generation III nuclear technology. China imported the technology through a major transfer agreement and built the first AP1000 reactors at Sanmen and Haiyang, which entered operation in 2018. CAP1000 builds on that experience. It retains the AP1000’s fundamental reactor architecture, including its two-loop pressurized-water system and passive safety philosophy. These safety systems are designed to use natural forces such as gravity and convection to help remove heat during certain accident scenarios, reducing reliance on powered equipment and operator intervention. However, the CAP1000 has been adapted to Chinese technical standards, manufacturing capabilities and operating conditions. Changes include the localization of equipment and the supply chain, updated modular construction requirements, post- Fukushima safety modifications and adjustments to reactor coolant pumps. One practical difference is the use of 50-hertz reactor coolant pumps, matching China’s electrical frequency, rather...",
-        "imageUrl": "https://www.youtube.com/embed/fK7S8MjiowQ"
-      },
-      "score": 5,
-      "category": "energy",
-      "reason": "Large reactor fuel loading; not yet operating, routine milestone",
-      "keptOn": "2026-12-21"
-    },
-    {
-      "item": {
-        "id": "dfade635ceef",
-        "title": "A giant volcano spanning 280 miles and taller than Mt. Everest was discovered on Mars",
-        "url": "https://www.zmescience.com/space/mars-mountain-big-rep/",
-        "sourceId": "zme-science",
-        "sourceName": "ZME Science",
-        "rssCategories": [
-          "News",
-          "Space",
-          "Mars",
-          "Noctis Labrynthus",
-          "volcano"
-        ],
-        "publishedAt": "2026-12-20T12:19:39.000Z",
-        "description": "Noctis Mons marks a monumental volcanic discovery on Mars, reshaping our understanding of the Red Planet's geology.",
-        "imageUrl": "https://cdn.zmescience.com/wp-content/uploads/2024/03/giant-volcano-noctis.jpg"
-      },
-      "score": 5,
-      "category": "science",
-      "reason": "Mars volcano feature; interesting but not a large-scale change",
-      "keptOn": "2026-12-21"
-    },
-    {
-      "item": {
-        "id": "5ee537dd3265",
-        "title": "Stadler completes world-record fleet for Swiss railway",
-        "url": "https://www.railadvent.co.uk/2026/12/stadler-completes-world-record-fleet-for-swiss-railway.html",
-        "sourceId": "railadvent",
-        "sourceName": "RailAdvent",
-        "rssCategories": [
-          "World",
-          "Rhaetian Railway",
-          "Stadler",
-          "Switzerland"
-        ],
-        "publishedAt": "2026-12-20T12:00:00.000Z",
-        "description": "One of Switzerland's largest rail systems has completed the largest rolling stock procurement programme in its 138-year history with the delivery of the final member of a new class of multiple units."
-      },
-      "score": 5,
-      "category": "energy",
-      "reason": "Completed fleet delivery; ordinary rail procurement",
-      "keptOn": "2026-12-21"
-    },
-    {
-      "item": {
-        "id": "3584787bea6a",
-        "title": "Cryogenic chip handles 3,000× more light, paving way for quantum internet",
-        "url": "https://interestingengineering.com/science/chip-handles-light-effectively-quantum-network",
-        "sourceId": "interesting-engineering",
-        "sourceName": "Interesting Engineering",
-        "rssCategories": [
-          "Science"
-        ],
-        "publishedAt": "2026-12-20T09:17:30.000Z",
-        "description": "Building a powerful quantum computer is very difficult, and connecting several of them so they...",
-        "detail": "Building a powerful quantum computer is very difficult, and connecting several of them so they can exchange information without losing their delicate quantum states is even harder—but not impossible. Researchers at Chalmers University of Technology in Sweden have now demonstrated a tiny component that could help overcome one major obstacle in establishing quantum computer networks. They have figured out a way to reduce the heat generated by light carrying quantum information. In their latest study, the Chalmers team demonstrated that an optomechanical crystal can handle substantially stronger light signals while keeping unwanted thermal noise low, even at temperatures close to absolute zero. The achievement could help scientists build larger quantum networks by connecting multiple smaller quantum computers instead of continually adding qubits to a single machine. We have come one step closer to building “a kind of quantum internet that could provide access to greater computational capacity and create entirely new possibilities for secure communication,” Johan Kolvik, lead researcher and a former doctoral student at Chalmers, said . Bridging quantum computers Quantum computers use qubits to process information, but increasing their number makes it harder to protect their fragile quantum states from interference and errors. Connecting separate quantum computers could offer another way to increase their combined computing power. Such networks would need to transfer quantum information between machines, potentially over long distances. Optical fibers are promising for this because they carry information using light, as demonstrated by research into sending quantum signals over standard internet fiber . However, many quantum computers, particularly those based on superconducting circuits, process information using microwave signals. Converting these signals into light without destroying the information is therefore essential, a challenge researchers are addressing with...",
-        "imageUrl": "https://www.youtube.com/embed/g8Qav3vIv9s"
-      },
-      "score": 5,
-      "category": "science",
-      "reason": "Lab chip result, technical and early",
-      "keptOn": "2026-12-20"
-    },
-    {
-      "item": {
-        "id": "0ff0b91f49c9",
-        "title": "Ancient woodland purchase expands nature reserve",
-        "url": "https://www.bbc.co.uk/news/articles/ckvg22q6wl24o",
-        "sourceId": "bbc-science-environment",
-        "sourceName": "BBC News",
-        "rssCategories": [],
-        "publishedAt": "2026-12-20T07:05:49.000Z",
-        "description": "Kent Wildlife Trust says the move is about \"giving nature more space to recover and thrive\".",
-        "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ccb8/live/a9e5f310-fbc3-11f1-9370-d5018922a27d.jpg"
-      },
-      "score": 5,
-      "category": "planet",
-      "reason": "Woodland purchase is real but modest and unquantified",
-      "keptOn": "2026-12-20"
-    },
-    {
-      "item": {
-        "id": "73a78e7c8f52",
-        "title": "Natural antibiotic tackles tuberculosis bacteria by hitting a newfound target",
-        "url": "https://medicalxpress.com/news/2026-12-natural-antibiotic-tackles-tuberculosis-bacteria.html",
-        "sourceId": "medicalxpress",
-        "sourceName": "Medical Xpress",
-        "rssCategories": [],
-        "publishedAt": "2026-12-19T22:00:05.000Z",
-        "description": "Tuberculosis is the deadliest bacterial infectious disease worldwide, and it is caused by mycobacteria. An international research team has discovered a promising natural antibiotic against this disease and deciphered its mechanism of action. The compound could provide a basis for the development of new drugs.",
-        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/new-compound-found-to.jpg"
-      },
-      "score": 5,
-      "category": "health",
-      "reason": "Promising TB compound, early lab stage without numbers",
-      "keptOn": "2026-12-20"
     }
   ]
 }

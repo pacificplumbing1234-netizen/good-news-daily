@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "generatedAt": "2026-12-21T11:18:47.818Z",
+  "generatedAt": "2026-12-21T13:48:13.184Z",
   "stories": [
     {
       "id": "acb751cc0961",
@@ -1165,9 +1165,53 @@
         "height": 800
       },
       "score": 5
+    },
+    {
+      "id": "92a15eaca05a",
+      "slug": "yeast-made-feed-boosts-honeybee-brood-up-to-15-fold-in-trial",
+      "category": "animals",
+      "headline": "Yeast-made feed boosts honeybee brood up to 15-fold in trials",
+      "summary": "Engineered yeast supplement with six key sterols helped honeybee colonies raise up to 15 times as many young to the pupal stage. Field trials of a similar feed later cut winter colony deaths by close to half.",
+      "more": "Colonies on the enriched feed kept producing brood through the 90-day trial, while those on deficient diets stopped. Bees cannot make these sterols themselves, so they must get them from food, and standard feeds lack the right mix. The Oxford-led team, working with Royal Botanic Gardens Kew, built the feed from six sterols found in honeybee tissue.",
+      "whyItMatters": "Beekeepers get a nutritionally complete substitute for scarce natural pollen",
+      "keywords": [
+        "honeybees",
+        "bee nutrition",
+        "pollen sterols",
+        "yeast",
+        "bee colonies",
+        "university of oxford",
+        "beekeeping",
+        "insects"
+      ],
+      "stage": "early-research",
+      "keyNumber": {
+        "value": "15 times",
+        "label": "as many young bees raised to the pupal stage"
+      },
+      "location": {
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "ScienceDaily",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261220203223.htm"
+      },
+      "publishedAt": "2026-12-21T08:45:11.000Z",
+      "image": {
+        "url": "https://www.sciencedaily.com/images/1920/worker-bees-feeding.webp",
+        "kind": "publisher",
+        "credit": "Photo: ScienceDaily",
+        "creditUrl": "https://www.sciencedaily.com/releases/2026/12/261220203223.htm",
+        "alt": "Photo from the ScienceDaily story",
+        "width": 1920,
+        "height": 1080
+      },
+      "score": 7
     }
   ],
   "affirmation": "Children with severe anemia have a better chance, and pregnant women in Bauchi have a ride.",
+  "firstCount": 29,
   "counts": {
     "health": 8,
     "science": 9,
@@ -1177,7 +1221,7 @@
     "community": 0,
     "wellbeing": 1,
     "kindness": 0,
-    "animals": 0,
+    "animals": 1,
     "learning": 6,
     "women": 2,
     "poverty": 0
