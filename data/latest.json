@@ -1,539 +1,471 @@
 {
-  "date": "2026-12-21",
-  "generatedAt": "2026-12-21T13:48:13.184Z",
+  "date": "2026-12-22",
+  "generatedAt": "2026-12-22T11:11:28.699Z",
   "stories": [
     {
-      "id": "acb751cc0961",
-      "slug": "us-regulator-approves-first-dual-action-weight-loss-injectio",
-      "category": "health",
-      "headline": "US regulator approves first dual-action weight-loss injection",
-      "summary": "The US Food and Drug Administration has approved a once-weekly injection combining two appetite-reducing ingredients, the first drug of its kind. In a key trial, people lost on average 22.7% of their body weight, and it should reach pharmacies within weeks.",
-      "more": "Glemway pairs semaglutide, already in Ozempic and Wegovy, with cagrilintide, a peptide made in the pancreas that curbs appetite by a separate route. In a 68-week trial, participants also showed double the improvement in physical functioning compared with placebo. Side effects resembled those of semaglutide alone, and introductory out-of-pocket pricing starts at US$149 before rising to $299 a month.",
-      "whyItMatters": "Adults with obesity, or overweight plus a related condition, can get it from early January.",
+      "id": "58d51cd7412d",
+      "slug": "spacex-catches-starship-booster-back-at-texas-launch-site",
+      "category": "science",
+      "headline": "SpaceX catches Starship booster back at Texas launch site",
+      "summary": "SpaceX's Starship Flight 16 launched from Starbase in Texas on December 21, and its Super Heavy booster was caught by the launch tower's mechanical arms on return. It is the first V3 booster recovered, after a propellant shortfall ended Flight 15 in a splashdown.",
+      "more": "The 408-foot vehicle lifted off carrying about 12 million pounds of liquid oxygen and liquid methane. Its upper stage, Ship 43, reached low Earth orbit after a roughly 20-second engine burn. SpaceX plans to catch that upper stage with the same tower on December 22.",
       "keywords": [
-        "weight-loss drug",
-        "obesity treatment",
-        "glemway",
-        "cagrilintide",
-        "novo nordisk",
-        "fda approval",
-        "semaglutide",
-        "weight-loss drugs"
+        "spacex",
+        "starship rocket",
+        "super heavy booster",
+        "starbase texas",
+        "rocket landing",
+        "space launch",
+        "space and astronomy"
       ],
-      "stage": "approved",
-      "keyNumber": {
-        "value": "22.7%",
-        "label": "average body weight lost in key trial"
-      },
+      "stage": "milestone",
       "location": {
-        "label": "United States",
+        "label": "Starbase, Texas",
         "countryCode": "US",
         "isGlobal": false
       },
       "source": {
-        "name": "New Atlas",
-        "url": "https://newatlas.com/diet-nutrition/first-next-gen-weight-loss-drug/"
+        "name": "Interesting Engineering",
+        "url": "https://interestingengineering.com/space/spacex-starship-flight-16-super-heavy-booster-catch"
       },
-      "publishedAt": "2026-12-21T02:40:46.000Z",
+      "publishedAt": "2026-12-21T21:55:42.000Z",
       "image": {
-        "url": "https://assets.newatlas.com/dims4/default/a7c29ac/2147483647/strip/true/crop/5472x3648+0+0/resize/1440x960!/format/webp/quality/85/?url=https%3A%2F%2Fnewatlas-brightspot.s3.ap-southeast-2.amazonaws.com%2Fb3%2Fbb%2Fa568409c407bb456bf907c60afc9%2Fozempic-injector-drug-measuring-tape-depositphotos-731541868-xl.jpg",
+        "url": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/Spacex-starshipflight-16.jpg",
         "kind": "publisher",
-        "credit": "Photo: New Atlas",
-        "creditUrl": "https://newatlas.com/diet-nutrition/first-next-gen-weight-loss-drug/",
-        "alt": "Photo from the New Atlas story",
-        "width": 1440,
-        "height": 960
+        "credit": "Photo: Interesting Engineering",
+        "creditUrl": "https://interestingengineering.com/space/spacex-starship-flight-16-super-heavy-booster-catch",
+        "alt": "Photo from the Interesting Engineering story",
+        "width": 1920,
+        "height": 1080
       },
       "score": 8
     },
     {
-      "id": "15f7027ef01a",
-      "slug": "gaia-telescope-data-reveals-thousands-of-possible-new-planet",
-      "category": "science",
-      "headline": "Gaia telescope data reveals thousands of possible new planets",
-      "summary": "The Gaia space telescope has released a large batch of data pointing to thousands of potential new planets beyond our solar system. Astronomers usually find only hundreds of exoplanets in a year, so this release is a huge jump.",
+      "id": "48a2cee57a15",
+      "slug": "denmark-meets-ev-target-and-nearly-ends-new-petrol-car-sales",
+      "category": "energy",
+      "headline": "Denmark meets EV target and nearly ends new petrol car sales",
+      "summary": "Denmark has reached its 2020 goal for electric vehicle sales, with 777,000 battery electric cars now on its roads. It is the second country with virtually no new sales of gasoline-powered private cars, though it carries a caveat.",
+      "more": "The goal was first set for 2030 and has since been made stricter.",
       "keywords": [
-        "exoplanets",
-        "gaia telescope",
-        "astronomy",
-        "space telescope",
-        "planet discovery",
-        "data release",
-        "space and astronomy"
-      ],
-      "stage": "early-research",
-      "location": {
-        "label": null,
-        "isGlobal": false
-      },
-      "source": {
-        "name": "Phys.org",
-        "url": "https://phys.org/news/2026-12-thousands-potential-planets-solar-huge.html"
-      },
-      "publishedAt": "2026-12-20T20:30:01.000Z",
-      "image": {
-        "url": "https://scx1.b-cdn.net/csz/news/800a/2026/thousands-of-new-poten.jpg",
-        "kind": "publisher",
-        "credit": "Photo: Phys.org",
-        "creditUrl": "https://phys.org/news/2026-12-thousands-potential-planets-solar-huge.html",
-        "alt": "Photo from the Phys.org story",
-        "width": 800,
-        "height": 530
-      },
-      "score": 7
-    },
-    {
-      "id": "11b4800c1a4b",
-      "slug": "donor-marrow-transplants-beat-standard-treatment-for-childre",
-      "category": "health",
-      "headline": "Donor marrow transplants beat standard treatment for children with severe anemia",
-      "summary": "In a large trial, young patients with newly diagnosed severe aplastic anemia fared better with a transplant from a closely matched unrelated donor than with standard drug therapy. Failure-free survival was markedly higher, and the transplant carried a low risk of graft-versus-host disease.",
-      "more": "The trial is the largest prospective, randomized phase 3 study of this kind yet. Immunosuppressive therapy had been the standard for this patient group for four decades.",
-      "keywords": [
-        "bone marrow transplant",
-        "aplastic anemia",
-        "unrelated donor",
-        "phase 3 trial",
-        "blood disorder",
-        "medical trial"
-      ],
-      "stage": "clinical-trial",
-      "location": {
-        "label": null,
-        "isGlobal": false
-      },
-      "source": {
-        "name": "Medical Xpress",
-        "url": "https://medicalxpress.com/news/2026-12-phase-trial-unrelated-donor-transplants.html"
-      },
-      "publishedAt": "2026-12-20T22:00:04.000Z",
-      "image": {
-        "url": "https://scx1.b-cdn.net/csz/news/800a/2026/surgery-13.jpg",
-        "kind": "publisher",
-        "credit": "Photo: Medical Xpress",
-        "creditUrl": "https://medicalxpress.com/news/2026-12-phase-trial-unrelated-donor-transplants.html",
-        "alt": "Photo from the Medical Xpress story",
-        "width": 800,
-        "height": 530
-      },
-      "score": 6
-    },
-    {
-      "id": "44bea2cc6df5",
-      "slug": "openai-solves-a-famous-million-dollar-math-problem",
-      "category": "science",
-      "headline": "OpenAI solves a famous million-dollar math problem",
-      "summary": "OpenAI has solved the Birch and Swinnerton-Dyer conjecture, one of the famous million-dollar Clay math problems. Just one of the seven famous Clay problems was solved by a human alone.",
-      "keywords": [
-        "openai",
-        "math problem",
-        "clay problems",
-        "swinnerton dyer",
-        "artificial intelligence",
-        "mathematics",
-        "million dollar prize"
-      ],
-      "stage": "milestone",
-      "location": {
-        "label": null,
-        "isGlobal": false
-      },
-      "source": {
-        "name": "Scientific American",
-        "url": "https://www.scientificamerican.com/article/openai-solves-million-dollar-math-problem-the-birch-and-swinnerton-dyer-conjecture/"
-      },
-      "publishedAt": "2026-12-20T14:30:00.000Z",
-      "image": {
-        "url": "https://static.scientificamerican.com/dam/asset/5cef9a66-f682-43cb-83f0-26c71a92b0c3/shutterstock_2056801592.jpg?m=1797776888.98&w=1200",
-        "kind": "publisher",
-        "credit": "Photo: Scientific American",
-        "creditUrl": "https://www.scientificamerican.com/article/openai-solves-million-dollar-math-problem-the-birch-and-swinnerton-dyer-conjecture/",
-        "alt": "Photo from the Scientific American story",
-        "width": 1200,
-        "height": 758
-      },
-      "score": 6
-    },
-    {
-      "id": "3b9d08cca9d3",
-      "slug": "giant-pebble-mosaic-uncovered-at-ancient-royal-gymnasium-in",
-      "category": "learning",
-      "headline": "Giant pebble mosaic uncovered at ancient royal gymnasium in Mieza",
-      "summary": "Excavators have uncovered a large pebble mosaic of flowers at the Royal Gymnasium of ancient Mieza, a school linked to Aristotle. Dating to the mid-4th century BC, the artwork is by far the largest known from the Classical period, covering 150 sq metres.",
-      "more": "A circle of flowers with figures in the corners repeats a theme found at the Palace of Aigai, but this mosaic is three times as large. Excavators think the room was a formal banqueting hall that Philip II built for school ceremonies, with 24 couches. Work to free the mosaic from hard ash covers about half its surface so far, with the rest due next season.",
-      "keywords": [
-        "mieza mosaic",
-        "pebble mosaic",
-        "royal gymnasium",
-        "aristotle",
-        "macedonia",
-        "ancient art",
-        "archaeology"
-      ],
-      "stage": "milestone",
-      "keyNumber": {
-        "value": "150 sq metres",
-        "label": "covered by a Classical-era mosaic found in Mieza"
-      },
-      "location": {
-        "label": "Mieza, Greece",
-        "countryCode": "GR",
-        "isGlobal": false
-      },
-      "source": {
-        "name": "Archaeology Wiki",
-        "url": "https://www.archaeology.wiki/blog/2026/12/21/mieza-a-150-square-metre-mosaic-has-come-to-light/"
-      },
-      "publishedAt": "2026-12-21T09:46:59.000Z",
-      "image": {
-        "url": "https://www.archaeology.wiki/wp-content/uploads/2026/12/Mieza_6.jpg",
-        "kind": "publisher",
-        "credit": "Photo: Archaeology Wiki",
-        "creditUrl": "https://www.archaeology.wiki/blog/2026/12/21/mieza-a-150-square-metre-mosaic-has-come-to-light/",
-        "alt": "Photo from the Archaeology Wiki story",
-        "width": 1222,
-        "height": 1830
-      },
-      "score": 6
-    },
-    {
-      "id": "48610114eba6",
-      "slug": "caltech-team-simulates-particle-collisions-on-a-quantum-comp",
-      "category": "science",
-      "headline": "Caltech team simulates particle collisions on a quantum computer",
-      "summary": "Physicists at Caltech used a quantum computer to simulate collisions in which motion energy turns into new matter. The method, developed by Roland Farrell and Nikita Zemlevskiy, was published in Nature Physics.",
-      "more": "The team first prepares the collision's starting state by creating a special entanglement across many qubits, a link classical physics cannot explain. It does this by measuring some qubits partway through and using the results to guide the rest of the computation.",
-      "keywords": [
-        "quantum computing",
-        "particle collisions",
-        "quantum simulation",
-        "entanglement",
-        "quantum teleportation",
-        "nature physics",
-        "caltech",
-        "quantum physics"
-      ],
-      "stage": "early-research",
-      "location": {
-        "label": null,
-        "isGlobal": false
-      },
-      "source": {
-        "name": "Caltech",
-        "url": "https://www.caltech.edu/about/news/breakthrough-simulation-of-high-energy-particle-collisions-on-a-quantum-computer"
-      },
-      "publishedAt": "2026-12-18T18:18:00.000Z",
-      "image": {
-        "url": "https://images.unsplash.com/photo-1676724155952-ed4da43987ee?ixid=M3wxMTYzMzIxfDB8MXxzZWFyY2h8MXx8cGFydGljbGUlMjBjb2xsaWRlciUyMGRldGVjdG9yfGVufDF8MXx8fDE3OTc4NTE5MjF8MA&ixlib=rb-4.1.0",
-        "kind": "unsplash",
-        "credit": "Photo by Antonio Vivace on Unsplash",
-        "creditUrl": "https://unsplash.com/photos/a-large-metal-object-with-a-clock-on-its-side-sorv8yNYE6g?utm_source=good_news_daily&utm_medium=referral",
-        "photographerUrl": "https://unsplash.com/@avivace?utm_source=good_news_daily&utm_medium=referral",
-        "alt": "a large metal object with a clock on it's side",
-        "width": 3754,
-        "height": 5631
-      },
-      "score": 6
-    },
-    {
-      "id": "eb61c89f4252",
-      "slug": "weekly-weight-loss-shot-eases-knee-arthritis-pain-in-trials",
-      "category": "health",
-      "headline": "Weekly weight-loss shot eases knee arthritis pain in trials",
-      "summary": "Among adults with knee arthritis and overweight or obesity, about two in three given the experimental weekly shot in two trials had pain fall by half or more. About 38% of those given placebo saw a similar drop.",
-      "more": "Some 1,019 adults took part, recruited from 115 clinics in Australia, Europe and North America. The drug, retatrutide, is made by Eli Lilly, which funded both trials and employs five of the ten authors. Retatrutide acts on three hormone receptors, unlike related drugs that target one or two, and it is not approved yet.",
-      "keywords": [
-        "knee arthritis",
-        "weight-loss shot",
-        "retatrutide",
-        "eli lilly",
-        "knee osteoarthritis",
-        "obesity drug",
-        "clinical trials",
-        "weight-loss drugs"
-      ],
-      "stage": "clinical-trial",
-      "keyNumber": {
-        "value": "38%",
-        "label": "of placebo patients saw a similar pain drop"
-      },
-      "location": {
-        "label": null,
-        "isGlobal": false
-      },
-      "source": {
-        "name": "Earth.com",
-        "url": "https://www.earth.com/lifestyle/experimental-weight-loss-shot-eased-knee-arthritis-pain-in-two-trials/"
-      },
-      "publishedAt": "2026-12-20T15:49:00.000Z",
-      "image": {
-        "url": "https://cff2.earth.com/media-2026/2026/11/20184921/retatrutide-knee-pain.jpg",
-        "kind": "publisher",
-        "credit": "Photo: Earth.com",
-        "creditUrl": "https://www.earth.com/lifestyle/experimental-weight-loss-shot-eased-knee-arthritis-pain-in-two-trials/",
-        "alt": "Photo from the Earth.com story",
-        "width": 2500,
-        "height": 1804
-      },
-      "score": 6
-    },
-    {
-      "id": "beea8f516150",
-      "slug": "missouri-researchers-make-dna-data-storage-rewritable",
-      "category": "science",
-      "headline": "Missouri researchers make DNA data storage rewritable",
-      "summary": "Researchers at the University of Missouri have shown a way to make DNA storage rewritable, so stored data can be erased and replaced. The method uses universal DNA built through gene synthesis, which can be cut into segments and rewritten.",
-      "more": "Until now, DNA storage has been write-once, so information stored in it cannot be altered. Instead of one fixed strand, the team builds a long chain of segments called staples, and a new staple replaces an old one to rewrite. The team gave up some information density in exchange, according to first author Kai Tian.",
-      "whyItMatters": "Data storage demand is rising fast because of large language models and AI.",
-      "keywords": [
-        "dna storage",
-        "dna data storage",
-        "rewritable dna",
-        "university of missouri",
-        "gene synthesis",
-        "data storage",
-        "dna hard drive"
-      ],
-      "stage": "early-research",
-      "location": {
-        "label": "Missouri, United States",
-        "countryCode": "US",
-        "isGlobal": false
-      },
-      "source": {
-        "name": "University of Missouri",
-        "url": "https://showme.missouri.edu/2026/the-dna-hard-drive/"
-      },
-      "publishedAt": "2026-12-18T18:00:42.000Z",
-      "image": {
-        "url": "https://showme.missouri.edu/wp-content/uploads/2026/12/121826_DNAdata_tn-940x529.jpg",
-        "kind": "publisher",
-        "credit": "Photo: University of Missouri",
-        "creditUrl": "https://showme.missouri.edu/2026/the-dna-hard-drive/",
-        "alt": "Photo from the University of Missouri story",
-        "width": 940,
-        "height": 529
-      },
-      "score": 6
-    },
-    {
-      "id": "b61b33dc6723",
-      "slug": "ice-age-burial-in-france-holds-siberian-dna",
-      "category": "learning",
-      "headline": "Ice age burial in France holds Siberian DNA",
-      "summary": "Remains of a woman buried in France 23,000 years ago were found to carry DNA from Siberia. The find points to long-distance contact across the ice age, when ice sheets covered much of northern Europe.",
-      "keywords": [
-        "ancient dna",
-        "france",
-        "siberia",
-        "ice age",
-        "ancient humans",
-        "archaeology"
-      ],
-      "stage": "early-research",
-      "keyNumber": {
-        "value": "23,000",
-        "label": "years ago when she was buried in France"
-      },
-      "location": {
-        "label": "France",
-        "countryCode": "FR",
-        "isGlobal": false
-      },
-      "source": {
-        "name": "Phys.org",
-        "url": "https://phys.org/news/2026-12-woman-france-years-siberian-dna.html"
-      },
-      "publishedAt": "2026-12-19T13:00:04.000Z",
-      "image": {
-        "url": "https://scx1.b-cdn.net/csz/news/800a/2026/the-cap-blanc-rock-she.jpg",
-        "kind": "publisher",
-        "credit": "Photo: Phys.org",
-        "creditUrl": "https://phys.org/news/2026-12-woman-france-years-siberian-dna.html",
-        "alt": "Photo from the Phys.org story",
-        "width": 800,
-        "height": 530
-      },
-      "score": 6
-    },
-    {
-      "id": "d86c9ce16040",
-      "slug": "openai-preprints-claim-solutions-to-long-standing-math-probl",
-      "category": "science",
-      "headline": "OpenAI preprints claim solutions to long-standing math problems",
-      "summary": "OpenAI has posted a set of preprints on GitHub that appear to settle several long-standing problems in number theory. Among them is a confirmation of the abc conjecture, a puzzle about addition and multiplication that has been debated for more than a decade.",
-      "more": "Researchers say the results are all connected, and the batch includes OpenAI's own proof of an extended Riemann hypothesis, building on its earlier work. That field studies how efficiently algorithms run and how fast a problem can be solved in principle, which matters for cybersecurity. Taylor Dupuy, a mathematician at the University of Vermont, said a year ago he would have put this result 200 years away.",
-      "keywords": [
-        "openai",
-        "abc conjecture",
-        "riemann hypothesis",
-        "number theory",
-        "ai mathematics",
-        "math proofs",
-        "preprints",
-        "artificial intelligence"
-      ],
-      "stage": "early-research",
-      "keyNumber": {
-        "value": "200 years",
-        "label": "how far away one mathematician thought this result was"
-      },
-      "location": {
-        "label": null,
-        "isGlobal": false
-      },
-      "source": {
-        "name": "Human Progress",
-        "url": "https://humanprogress.org/ai-may-have-solved-several-longstanding-math-problems/"
-      },
-      "publishedAt": "2026-12-17T18:46:06.000Z",
-      "image": {
-        "url": "https://humanprogress.org/wp-content/uploads/2026/12/image-90.png",
-        "kind": "publisher",
-        "credit": "Photo: Human Progress",
-        "creditUrl": "https://humanprogress.org/ai-may-have-solved-several-longstanding-math-problems/",
-        "alt": "Photo from the Human Progress story",
-        "width": 1024,
-        "height": 1024
-      },
-      "score": 6
-    },
-    {
-      "id": "a36dc4fe0667",
-      "slug": "antibiotic-wash-in-surgery-lowers-risk-of-losing-breast-impl",
-      "category": "health",
-      "headline": "Antibiotic wash in surgery lowers risk of losing breast implants",
-      "summary": "Researchers at the University of Copenhagen and six Danish hospitals found washing the implant with antibiotics during surgery cuts the chance of losing it by about a third. Losing one can bring extra operations, a longer recovery and, at times, an end to reconstruction.",
-      "keywords": [
-        "breast implants",
-        "breast cancer surgery",
-        "antibiotics",
-        "breast reconstruction",
-        "university of copenhagen",
         "denmark",
-        "cancer"
+        "electric vehicles",
+        "ev sales",
+        "gasoline cars",
+        "ev target",
+        "clean transport"
       ],
-      "stage": "clinical-trial",
+      "stage": "milestone",
+      "keyNumber": {
+        "value": "777,000",
+        "label": "battery electric vehicles now on its roads"
+      },
       "location": {
         "label": "Denmark",
         "countryCode": "DK",
         "isGlobal": false
       },
       "source": {
-        "name": "Medical Xpress",
-        "url": "https://medicalxpress.com/news/2026-12-simple-treatment-women-breast-implants.html"
+        "name": "Electrek",
+        "url": "https://electrek.co/2026/12/21/denmark-is-the-second-country-where-nobody-is-buying-gas-cars-anymore/"
       },
-      "publishedAt": "2026-12-17T18:00:13.000Z",
+      "publishedAt": "2026-12-21T19:29:40.000Z",
       "image": {
-        "url": "https://scx1.b-cdn.net/csz/news/800a/2026/simple-treatment-could.jpg",
+        "url": "https://electrek.co/wp-content/uploads/sites/3/2026/12/ezgi-deliklitas-6izOzSrFhVA-unsplash-e1797881221364.jpg?quality=82&strip=all&w=1600",
+        "kind": "publisher",
+        "credit": "Photo: Electrek",
+        "creditUrl": "https://electrek.co/2026/12/21/denmark-is-the-second-country-where-nobody-is-buying-gas-cars-anymore/",
+        "alt": "Photo from the Electrek story",
+        "width": 1600,
+        "height": 800
+      },
+      "score": 8
+    },
+    {
+      "id": "ccacdc3e1dfb",
+      "slug": "experimental-car-t-therapy-shows-high-complete-response-in-m",
+      "category": "health",
+      "headline": "Experimental CAR-T therapy shows high complete response in myeloma trial",
+      "summary": "A phase 2 trial of an investigational CAR-T therapy for relapsed or refractory multiple myeloma found a complete response in 76% of 117 patients. Overall response reached 96%, and serious immune and nerve side effects turned out to be uncommon.",
+      "more": "The findings appeared in the New England Journal of Medicine, and a presentation was given at the 68th American Society of Hematology meeting.",
+      "keywords": [
+        "multiple myeloma",
+        "car-t therapy",
+        "cancer treatment",
+        "blood cancer",
+        "clinical trial",
+        "immune cell therapy",
+        "mass general brigham"
+      ],
+      "stage": "clinical-trial",
+      "keyNumber": {
+        "value": "76%",
+        "label": "complete response among 117 patients"
+      },
+      "location": {
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Medical Xpress",
+        "url": "https://medicalxpress.com/news/2026-12-phase-trial-multiple-myeloma-car.html"
+      },
+      "publishedAt": "2026-12-21T15:00:10.000Z",
+      "image": {
+        "url": "https://scx1.b-cdn.net/csz/news/800a/2026/multiple-myeloma-1.jpg",
         "kind": "publisher",
         "credit": "Photo: Medical Xpress",
-        "creditUrl": "https://medicalxpress.com/news/2026-12-simple-treatment-women-breast-implants.html",
+        "creditUrl": "https://medicalxpress.com/news/2026-12-phase-trial-multiple-myeloma-car.html",
         "alt": "Photo from the Medical Xpress story",
         "width": 800,
         "height": 530
       },
-      "score": 6
+      "score": 7
     },
     {
-      "id": "b520a24ca34e",
-      "slug": "engineered-bacteria-grow-biodegradable-material-as-strong-as",
+      "id": "09cd3350544d",
+      "slug": "shanghai-fusion-startup-holds-record-for-longest-plasma-run",
       "category": "science",
-      "headline": "Engineered bacteria grow biodegradable material as strong as metal",
-      "summary": "Researchers at Rice University and the University of Houston guided bacteria to grow cellulose sheets that approach the strength of some metals while staying flexible and transparent. The material is biodegradable, offering a possible replacement for plastics in packaging and electronics.",
-      "more": "The team steered the bacteria's movement in a rotating bioreactor, so the cellulose fibers line up rather than growing at random. Adding thin boron nitride sheets during growth lifted tensile strength to about 553 megapascals, roughly 27% above the best plain sheets. The hybrid also shed heat three times as fast as control samples, a useful trait where excess heat must be managed to keep devices reliable.",
-      "whyItMatters": "Made from a renewable base rather than petroleum-based plastics.",
+      "headline": "Shanghai fusion startup holds record for longest plasma run",
+      "summary": "Shanghai-based Energy Singularity says its HH70 tokamak kept a plasma steady for about five and a half hours on December 11. That tops a 2003 Japanese device's record and is the first held by a commercial firm.",
+      "more": "Its magnets are built entirely from high-temperature superconductors, which allow stronger fields in a smaller, faster-to-build device. After first producing plasma in June 2024, the reactor's runs this year climbed from 120 seconds. The company says the run shows its superconducting design can operate stably.",
       "keywords": [
-        "bacterial cellulose",
-        "biodegradable material",
-        "plastic alternative",
-        "bacteria",
-        "supermaterial",
-        "rice university",
-        "cellulose sheets"
+        "fusion power",
+        "fusion reactor",
+        "plasma record",
+        "tokamak",
+        "energy singularity",
+        "shanghai",
+        "energy",
+        "fusion and nuclear"
       ],
-      "stage": "early-research",
+      "stage": "milestone",
       "keyNumber": {
-        "value": "27% higher",
-        "label": "tensile strength than the best plain cellulose sheets"
+        "value": "19,835 seconds",
+        "label": "of steady plasma, beating the old 18,974-second record"
       },
       "location": {
-        "label": "Houston, Texas, United States",
+        "label": "Shanghai, China",
+        "countryCode": "CN",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Singularity Hub",
+        "url": "https://singularityhub.com/2026/12/21/chinese-fusion-startup-breaks-23-year-old-record-for-longest-plasma-run/"
+      },
+      "publishedAt": "2026-12-21T15:00:00.000Z",
+      "image": {
+        "url": "https://singularityhub.com/uploads/2026/12/plasma-in-fusion-power-energy-singularity-hh70-tokamak-1.jpeg?auto=webp",
+        "kind": "publisher",
+        "credit": "Photo: Singularity Hub",
+        "creditUrl": "https://singularityhub.com/2026/12/21/chinese-fusion-startup-breaks-23-year-old-record-for-longest-plasma-run/",
+        "alt": "Photo from the Singularity Hub story",
+        "width": 1268,
+        "height": 713
+      },
+      "score": 8
+    },
+    {
+      "id": "2cb752187148",
+      "slug": "scotland-sets-record-for-renewable-electricity-in-third-quar",
+      "category": "energy",
+      "headline": "Scotland sets record for renewable electricity in third quarter",
+      "summary": "Scotland generated a record 8.8 TWh of renewable electricity in the third quarter of 2026, the most for that quarter in any year. That beat the previous high of 8.3 TWh, set in the third quarter of 2025, by 5.5%.",
+      "more": "Energy Minister Stephen Gethins said the figures show the shift to renewables is already moving ahead. Gethins tied the results to energy security across the UK and Europe, as well as jobs and investment. Net electricity exports reached 20.8 TWh in 2025, so Scotland sends its surplus power to other places.",
+      "keywords": [
+        "renewable energy",
+        "scotland",
+        "renewable electricity",
+        "energy exports",
+        "energy security",
+        "clean power"
+      ],
+      "stage": "milestone",
+      "keyNumber": {
+        "value": "8.8 TWh",
+        "label": "of renewable electricity in the third quarter of 2026"
+      },
+      "location": {
+        "label": "Scotland, United Kingdom",
+        "countryCode": "GB",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Energy Live News",
+        "url": "https://www.energylivenews.com/2026/12/21/record-renewable-energy-generation-in-scotland/"
+      },
+      "publishedAt": "2026-12-21T16:00:00.000Z",
+      "image": {
+        "url": "https://www.energylivenews.com/wp-content/uploads/2026/09/shutterstock_1007740318-resized-to-1035x592-1.jpeg",
+        "kind": "publisher",
+        "credit": "Photo: Energy Live News",
+        "creditUrl": "https://www.energylivenews.com/2026/12/21/record-renewable-energy-generation-in-scotland/",
+        "alt": "Photo from the Energy Live News story",
+        "width": 1035,
+        "height": 592
+      },
+      "score": 7
+    },
+    {
+      "id": "9976603b804d",
+      "slug": "transplant-program-in-west-texas-saves-over-300-lives",
+      "category": "health",
+      "headline": "Transplant program in West Texas saves over 300 lives",
+      "summary": "A collaborative transplant program across West Texas has saved more than 300 lives. Floydada resident Brandon Wickware believed he had few choices after learning he needed a kidney transplant.",
+      "keywords": [
+        "kidney transplant",
+        "west texas",
+        "floydada texas",
+        "transplant program",
+        "organ transplant"
+      ],
+      "stage": "milestone",
+      "keyNumber": {
+        "value": "Over 300",
+        "label": "lives saved by a collaborative transplant program"
+      },
+      "location": {
+        "label": "Texas, United States",
         "countryCode": "US",
         "isGlobal": false
       },
       "source": {
-        "name": "ScienceDaily",
-        "url": "https://www.sciencedaily.com/releases/2026/12/261216061907.htm"
+        "name": "News-Medical",
+        "url": "https://www.news-medical.net/news/20261221/Collaborative-transplant-program-saves-over-300-lives-across-West-Texas.aspx"
       },
-      "publishedAt": "2026-12-17T05:50:58.000Z",
+      "publishedAt": "2026-12-21T13:17:06.000Z",
       "image": {
-        "url": "https://www.sciencedaily.com/images/1920/superstrong-material-from-bacteria.webp",
+        "url": "https://www.news-medical.net/image-handler/picture/2014/7/Nephrology-620x480.jpg",
+        "kind": "publisher",
+        "credit": "Photo: News-Medical",
+        "creditUrl": "https://www.news-medical.net/news/20261221/Collaborative-transplant-program-saves-over-300-lives-across-West-Texas.aspx",
+        "alt": "Photo from the News-Medical story",
+        "width": 620,
+        "height": 480
+      },
+      "score": 7
+    },
+    {
+      "id": "2c0066d8c6a7",
+      "slug": "astronomers-discover-a-black-hole-paired-with-a-star-in-omeg",
+      "category": "science",
+      "headline": "Astronomers discover a black hole paired with a star in Omega Centauri",
+      "summary": "Matthew Whitaker and team found a black hole orbiting a star in Omega Centauri, the Milky Way's most massive globular cluster. It is the first stellar-mass black hole found in a globular cluster using astrometry, and the longest-period black hole binary known.",
+      "more": "Hubble observed the cluster hundreds of times over more than two decades, letting the team track the star's subtle motion. Earlier work had guessed the unseen companion was a neutron star, but new JWST data put its mass at 4.46 solar masses. Astronomers had long debated whether such clusters hold many stellar-mass black holes, and only two had been confirmed before.",
+      "keywords": [
+        "black hole",
+        "omega centauri",
+        "globular cluster",
+        "milky way",
+        "hubble telescope",
+        "jwst",
+        "astronomy",
+        "space and astronomy"
+      ],
+      "stage": "milestone",
+      "keyNumber": {
+        "value": "4.46",
+        "label": "solar masses for the hidden companion"
+      },
+      "location": {
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "AAS Nova",
+        "url": "https://aasnova.org/2026/12/21/selections-from-2026-stellar-mass-black-hole-discovered-in-omega-centauri/"
+      },
+      "publishedAt": "2026-12-21T17:00:32.000Z",
+      "image": {
+        "url": "https://aasnova.org/wp-content/uploads/2026/12/heic2409a.jpg",
+        "kind": "publisher",
+        "credit": "Photo: AAS Nova",
+        "creditUrl": "https://aasnova.org/2026/12/21/selections-from-2026-stellar-mass-black-hole-discovered-in-omega-centauri/",
+        "alt": "Photo from the AAS Nova story",
+        "width": 1280,
+        "height": 1280
+      },
+      "score": 7
+    },
+    {
+      "id": "f48d311be747",
+      "slug": "pakistan-s-grid-demand-falls-to-four-year-low-as-rooftop-sol",
+      "category": "energy",
+      "headline": "Pakistan's grid demand falls to four-year low as rooftop solar grows",
+      "summary": "Households and businesses installing rooftop panels pulled Pakistan's grid electricity demand in 2025 below its 2021 level. Solar capacity grew more than twelvefold between 2020 and 2025, and now supplies nearly a third of the country's power.",
+      "more": "Outages and load-shedding pushed many buyers, especially commercial ones, to install their own systems for a dependable supply. Grid plants still earn capacity payments while running often, which keeps tariffs high and deepens the sector's circular debt. Supply remains at risk, with a 2026 Gulf conflict cutting LNG deliveries from Qatar and prompting renewed load-shedding.",
+      "whyItMatters": "Fixed capacity payments now fall on a shrinking group of grid customers",
+      "keywords": [
+        "pakistan",
+        "rooftop solar",
+        "solar power",
+        "grid electricity",
+        "power outages",
+        "energy demand"
+      ],
+      "stage": "happening-now",
+      "location": {
+        "label": "Pakistan",
+        "countryCode": "PK",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Energy Live News",
+        "url": "https://www.energylivenews.com/2026/12/22/rooftop-solar-surge-pushes-pakistans-grid-power-demand-to-four-year-low/"
+      },
+      "publishedAt": "2026-12-22T11:00:00.000Z",
+      "image": {
+        "url": "https://www.energylivenews.com/wp-content/uploads/2026/11/shutterstock_2699077381-resized-to-1035x772-1.jpeg",
+        "kind": "publisher",
+        "credit": "Photo: Energy Live News",
+        "creditUrl": "https://www.energylivenews.com/2026/12/22/rooftop-solar-surge-pushes-pakistans-grid-power-demand-to-four-year-low/",
+        "alt": "Photo from the Energy Live News story",
+        "width": 1035,
+        "height": 772
+      },
+      "score": 6
+    },
+    {
+      "id": "5f64f72cc6ff",
+      "slug": "alzheimer-s-jab-cuts-tau-in-healthy-volunteers-heads-to-pati",
+      "category": "health",
+      "headline": "Alzheimer's jab cuts tau in healthy volunteers, heads to patient trial",
+      "summary": "In a first human trial of 42 healthy people, an injected drug called ARO-MAPT-SC lowered tau in spinal fluid by 73% on average. It has now been given the go-ahead for testing in people with early-stage Alzheimer's disease.",
+      "more": "It works by switching off the gene that drives tau production, and it is delivered through a shallow injection under the skin. The coming study, run by University College London Hospitals, will enrol people aged 50 to 80 with early-stage disease and is already recruiting. Experts stress that the result came from healthy volunteers, so the drug's effect on abnormal tau in nerve cells is still untested.",
+      "whyItMatters": "Tests so far check safety and dose, not whether the drug slows memory loss.",
+      "keywords": [
+        "alzheimer's",
+        "tau protein",
+        "dementia drug",
+        "sirna therapy",
+        "clinical trial",
+        "university college london",
+        "brain health"
+      ],
+      "stage": "clinical-trial",
+      "keyNumber": {
+        "value": "73%",
+        "label": "average drop in spinal fluid tau"
+      },
+      "location": {
+        "label": "United Kingdom",
+        "countryCode": "GB",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "New Atlas",
+        "url": "https://newatlas.com/brain/alzheimers-dementia/alzheimers-disease-aro-mapt-sc-human-trial/"
+      },
+      "publishedAt": "2026-12-22T09:33:07.000Z",
+      "image": {
+        "url": "https://assets.newatlas.com/dims4/default/f7b601e/2147483647/strip/true/crop/5779x3914+0+0/resize/1417x960!/format/webp/quality/85/?url=https%3A%2F%2Fnewatlas-brightspot.s3.ap-southeast-2.amazonaws.com%2F0b%2F2c%2F4e318317475cb3a751aeabfeaec1%2Ftoxic-tau-oligomers-neurofibrillary-tangles-depositphotos-903588944-xl.jpg",
+        "kind": "publisher",
+        "credit": "Photo: New Atlas",
+        "creditUrl": "https://newatlas.com/brain/alzheimers-dementia/alzheimers-disease-aro-mapt-sc-human-trial/",
+        "alt": "Photo from the New Atlas story",
+        "width": 1417,
+        "height": 960
+      },
+      "score": 6
+    },
+    {
+      "id": "53219799b96b",
+      "slug": "study-finds-roundworm-sheds-61-of-its-dna-as-an-embryo",
+      "category": "science",
+      "headline": "Study finds roundworm sheds 61% of its DNA as an embryo",
+      "summary": "Researchers studying a small roundworm, Auanema rhodense, found it removes about 61% of its DNA during early development. Only two cells keep the complete genome, and these are believed to become eggs and sperm.",
+      "more": "Using modern long-read sequencing, the team found the removed DNA is mostly repetitive, with only 3% of the worm's genes. Its chromosomes are cut in 28 places, roughly doubling the number of chromosomes. The researchers suggest the deletion mechanism evolved first, letting repetitive sequences build up in areas set to be discarded.",
+      "whyItMatters": "Points toward future tools for editing large stretches of genetic code",
+      "keywords": [
+        "roundworm",
+        "dna elimination",
+        "genome editing",
+        "auanema rhodense",
+        "embryo development",
+        "genetics",
+        "university of warwick"
+      ],
+      "stage": "early-research",
+      "keyNumber": {
+        "value": "61%",
+        "label": "of its DNA deleted during early development"
+      },
+      "location": {
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "ScienceDaily",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261218015837.htm"
+      },
+      "publishedAt": "2026-12-21T13:00:53.000Z",
+      "image": {
+        "url": "https://www.sciencedaily.com/images/1920/disintegrating-dna.webp",
         "kind": "publisher",
         "credit": "Photo: ScienceDaily",
-        "creditUrl": "https://www.sciencedaily.com/releases/2026/12/261216061907.htm",
+        "creditUrl": "https://www.sciencedaily.com/releases/2026/12/261218015837.htm",
         "alt": "Photo from the ScienceDaily story",
         "width": 1920,
         "height": 1080
       },
-      "score": 6
+      "score": 7
     },
     {
-      "id": "98d7a02d9d58",
-      "slug": "old-fireplaces-show-indonesian-sea-cucumber-trade-reached-au",
-      "category": "learning",
-      "headline": "Old fireplaces show Indonesian sea cucumber trade reached Australia's north",
-      "summary": "Fireplaces dug up in the Gulf of Carpentaria point to Indonesian seafarers working there about 275 years ago. In the 19th century, 40 or 50 ships a year sailed from Indonesia on two-week voyages, carrying around 1,000 men.",
+      "id": "0105fa9838cc",
+      "slug": "grs-finishes-final-solar-module-at-blind-creek-farm-nine-mon",
+      "category": "energy",
+      "headline": "GRS finishes final solar module at Blind Creek farm, nine months early",
+      "summary": "GRS has finished installing the last panel at Octopus Australia's 300 MWdc Blind Creek solar farm in New South Wales, nine months ahead of schedule. Paired with a 486 MWh battery, the plant can supply up to 120,000 customers.",
+      "more": "The site near Bungendore, about 30 km northeast of Canberra, uses 505,992 solar panels and 6,203 trackers. Octopus Australia estimates the project will avoid 600,000 tonnes of CO₂, like taking 300,000 petrol cars off the road. Blind Creek is the second project between GRS and Octopus Australia, following the Fulham Solar Farm and Battery in Victoria.",
       "keywords": [
-        "trepang",
-        "sea cucumber",
-        "gulf of carpentaria",
-        "indonesia",
-        "australia",
-        "archaeology",
-        "arnhem land",
-        "ancient humans"
+        "solar farm",
+        "battery storage",
+        "new south wales",
+        "blind creek",
+        "octopus australia",
+        "grs",
+        "renewable energy",
+        "solar power"
       ],
       "stage": "milestone",
       "keyNumber": {
-        "value": "40 or 50 ships",
-        "label": "from Indonesia each year on two-week voyages"
+        "value": "120,000",
+        "label": "homes and businesses the plant can power"
       },
       "location": {
-        "label": "Gulf of Carpentaria, Australia",
+        "label": "New South Wales, Australia",
         "countryCode": "AU",
         "isGlobal": false
       },
       "source": {
-        "name": "Phys.org",
-        "url": "https://phys.org/news/2026-12-excavated-fireplaces-deep-gulf-carpentaria.html"
+        "name": "SolarQuarter",
+        "url": "https://solarquarter.com/2026/12/22/grs-installs-final-solar-module-at-300-mwdc-blind-creek-solar-farm-with-486-mwh-bess-for-octopus-australia-ahead-of-schedule/"
       },
-      "publishedAt": "2026-12-18T22:00:01.000Z",
+      "publishedAt": "2026-12-22T04:49:52.000Z",
       "image": {
-        "url": "https://scx1.b-cdn.net/csz/news/800a/2026/we-excavated-fireplace.jpg",
+        "url": "https://i0.wp.com/solarquarter.com/wp-content/uploads/2026/12/Blind-Creek-Finished.jpg?fit=6144%2C3456&quality=89&ssl=1",
         "kind": "publisher",
-        "credit": "Photo: Phys.org",
-        "creditUrl": "https://phys.org/news/2026-12-excavated-fireplaces-deep-gulf-carpentaria.html",
-        "alt": "Photo from the Phys.org story",
-        "width": 800,
-        "height": 530
+        "credit": "Photo: SolarQuarter",
+        "creditUrl": "https://solarquarter.com/2026/12/22/grs-installs-final-solar-module-at-300-mwdc-blind-creek-solar-farm-with-486-mwh-bess-for-octopus-australia-ahead-of-schedule/",
+        "alt": "Photo from the SolarQuarter story",
+        "width": 6144,
+        "height": 3456
       },
       "score": 6
     },
     {
-      "id": "7a807dea5da3",
-      "slug": "covid-measures-appear-to-have-wiped-out-a-flu-strain",
+      "id": "3bacc20f9dd6",
+      "slug": "rsv-vaccine-still-protects-older-adults-across-two-seasons",
       "category": "health",
-      "headline": "Covid measures appear to have wiped out a flu strain",
-      "summary": "Covid restrictions seem to have wiped out a flu strain that once infected millions of people each year. It appears to have vanished during the covid-19 pandemic.",
+      "headline": "RSV vaccine still protects older adults across two seasons",
+      "summary": "Vaccinated people aged 60 and up stayed shielded from emergency visits, hospital stays and severe illness over two RSV seasons. Protection declined over time, though it still held across both seasons.",
       "keywords": [
-        "influenza strain",
-        "covid restrictions",
-        "flu extinction",
-        "pandemic",
-        "virus",
-        "flu",
-        "influenza"
+        "rsv vaccine",
+        "older adults",
+        "respiratory virus",
+        "vaccine effectiveness",
+        "hospitalization",
+        "test-negative study"
       ],
       "stage": "happening-now",
       "location": {
@@ -541,129 +473,15 @@
         "isGlobal": false
       },
       "source": {
-        "name": "New Scientist",
-        "url": "https://www.newscientist.com/article/2605114-covid-restrictions-caused-a-major-flu-strain-to-go-extinct/"
-      },
-      "publishedAt": "2026-12-17T13:00:00.000Z",
-      "image": {
-        "url": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI324504144.jpg",
-        "kind": "publisher",
-        "credit": "Photo: New Scientist",
-        "creditUrl": "https://www.newscientist.com/article/2605114-covid-restrictions-caused-a-major-flu-strain-to-go-extinct/",
-        "alt": "Photo from the New Scientist story",
-        "width": 2520,
-        "height": 1681
-      },
-      "score": 6
-    },
-    {
-      "id": "b14bf13ccd04",
-      "slug": "researchers-make-cement-in-20-seconds-using-microwaves",
-      "category": "science",
-      "headline": "Researchers make cement in 20 seconds using microwaves",
-      "summary": "A team from UC Berkeley, Stanford and Lawrence Berkeley National Laboratory made clinker, cement's main ingredient, in 20 seconds using microwaves. The method melts minerals with microwave-driven sparks reaching 2,400°C, far hotter than standard kilns.",
-      "more": "Fuel burned to make heat causes about 40% of the industry's emissions, while limestone breakdown makes up the other 60%. Over 28 days, the new cement performed much like conventional Portland cement during testing. Hardened cement can be melted and recrystallized, which the researchers say restores the binding properties that made it useful.",
-      "keywords": [
-        "cement",
-        "microwaves",
-        "clinker",
-        "carbon emissions",
-        "concrete recycling",
-        "uc berkeley",
-        "plasma heating"
-      ],
-      "stage": "early-research",
-      "keyNumber": {
-        "value": "7.5%",
-        "label": "of humanity's carbon dioxide emissions come from cement production"
-      },
-      "location": {
-        "label": "Berkeley, California",
-        "countryCode": "US",
-        "isGlobal": false
-      },
-      "source": {
-        "name": "ZME Science",
-        "url": "https://www.zmescience.com/research/inventions/researchers-found-a-completely-different-way-to-make-cement-it-takes-20-seconds-and-uses-microwaves/"
-      },
-      "publishedAt": "2026-12-16T23:16:31.000Z",
-      "image": {
-        "url": "https://cdn.zmescience.com/wp-content/uploads/2026/12/ricardo-gomez-angel-9AjwOAIdsII-unsplash.jpg",
-        "kind": "publisher",
-        "credit": "Photo: ZME Science",
-        "creditUrl": "https://www.zmescience.com/research/inventions/researchers-found-a-completely-different-way-to-make-cement-it-takes-20-seconds-and-uses-microwaves/",
-        "alt": "Photo from the ZME Science story",
-        "width": 7087,
-        "height": 5737
-      },
-      "score": 6
-    },
-    {
-      "id": "0017b149f647",
-      "slug": "new-study-finds-an-ancient-migration-out-of-africa-failed",
-      "category": "learning",
-      "headline": "New study finds an ancient migration out of Africa failed",
-      "summary": "A study with an Adelaide University researcher has found new evidence of an early human migration that ended in failure. The earliest moves out of Africa leave no trace in the genetic ancestry of people alive today, which has puzzled archaeologists for years.",
-      "keywords": [
-        "ancient humans",
-        "human evolution",
-        "out of africa",
-        "human migration",
-        "genetic ancestry",
-        "adelaide university",
-        "archaeology"
-      ],
-      "stage": "early-research",
-      "location": {
-        "label": "Africa",
-        "isGlobal": false
-      },
-      "source": {
-        "name": "Phys.org",
-        "url": "https://phys.org/news/2026-12-ancient-humans-africa-reveals-clues.html"
-      },
-      "publishedAt": "2026-12-17T19:00:01.000Z",
-      "image": {
-        "url": "https://scx1.b-cdn.net/csz/news/800a/2026/ancient-humans-failed.jpg",
-        "kind": "publisher",
-        "credit": "Photo: Phys.org",
-        "creditUrl": "https://phys.org/news/2026-12-ancient-humans-africa-reveals-clues.html",
-        "alt": "Photo from the Phys.org story",
-        "width": 800,
-        "height": 530
-      },
-      "score": 6
-    },
-    {
-      "id": "755ee11d2464",
-      "slug": "oral-drug-sevabertinib-shows-lasting-benefit-in-advanced-lun",
-      "category": "health",
-      "headline": "Oral drug sevabertinib shows lasting benefit in advanced lung cancer",
-      "summary": "Researchers at The University of Texas MD Anderson Cancer Center report that sevabertinib, a drug taken by mouth, produced long-lasting responses in patients with advanced HER2-mutant non-small cell lung cancer. Disease also stayed under control for longer in these patients.",
-      "keywords": [
-        "sevabertinib",
-        "lung cancer",
-        "her2 mutation",
-        "targeted therapy",
-        "oral cancer drug",
-        "md anderson",
-        "cancer"
-      ],
-      "stage": "clinical-trial",
-      "location": {
-        "label": null,
-        "isGlobal": false
-      },
-      "source": {
         "name": "News-Medical",
-        "url": "https://www.news-medical.net/news/20261217/Sevabertinib-shows-durable-responses-in-advanced-HER2-mutant-lung-cancer.aspx"
+        "url": "https://www.news-medical.net/news/20261222/RSV-vaccine-effectiveness-persists-across-two-seasons-in-older-adults.aspx"
       },
-      "publishedAt": "2026-12-17T05:24:16.000Z",
+      "publishedAt": "2026-12-22T05:11:53.000Z",
       "image": {
-        "url": "https://www.news-medical.net/image-handler/picture/2014/7/174318220-620x480.jpg",
+        "url": "https://www.news-medical.net/image-handler/picture/2014/7/Electronic_Health_Record-620x480.jpg",
         "kind": "publisher",
         "credit": "Photo: News-Medical",
-        "creditUrl": "https://www.news-medical.net/news/20261217/Sevabertinib-shows-durable-responses-in-advanced-HER2-mutant-lung-cancer.aspx",
+        "creditUrl": "https://www.news-medical.net/news/20261222/RSV-vaccine-effectiveness-persists-across-two-seasons-in-older-adults.aspx",
         "alt": "Photo from the News-Medical story",
         "width": 620,
         "height": 480
@@ -671,69 +489,526 @@
       "score": 6
     },
     {
-      "id": "65f95c9a2154",
-      "slug": "plug-in-vehicles-reach-record-73-of-china-s-car-sales-in-nov",
+      "id": "0d3c1f90d1d0",
+      "slug": "big-batteries-set-new-discharge-record-during-australian-eve",
       "category": "energy",
-      "headline": "Plug-in vehicles reach record 73% of China's car sales in November",
-      "summary": "In November, 73% of cars sold in China had a plug, a record, including battery-electric cars and plug-in hybrids. Total sales fell 23% from a year earlier, but battery-electric sales still rose 8% to 899,000 units.",
-      "more": "Domestic brands took 74% of November sales, up from 67% a year earlier. Cars without a plug fell 48% year on year, while plug-in hybrids dropped 41%. Geely's Xingyuan led the rankings with 58,527 registrations, a 39% rise on last year.",
+      "headline": "Big batteries set new discharge record during Australian evening peak",
+      "summary": "Large batteries on Australia's main grid hit a record 5,536 megawatts on a hot Monday evening as Adelaide and Melbourne swelter. That beat a reading of 5,273 MW taken just ten minutes earlier.",
+      "more": "In AEMO's September quarter report, grid batteries supplied 8.0% of evening peak power, beating gas for the first time. Average daily battery discharge in that quarter reached 10.9 GWh, more than triple the 3.2 GWh a year earlier. Home batteries were excluded from the record, even though residents have installed more than 18 gigawatt-hours under the Cheaper Home Battery scheme.",
       "keywords": [
-        "china ev sales",
-        "electric cars",
-        "plug-in hybrids",
-        "battery-electric",
-        "geely",
-        "byd",
-        "xiaomi",
-        "electric vehicles"
+        "battery storage",
+        "australia",
+        "national electricity market",
+        "heatwave",
+        "big batteries",
+        "electricity grid",
+        "solar power"
       ],
       "stage": "milestone",
       "keyNumber": {
-        "value": "73%",
-        "label": "of cars sold in China had a plug in November"
+        "value": "5,536 MW",
+        "label": "of battery power fed into the grid, a record"
       },
       "location": {
-        "label": "China",
-        "countryCode": "CN",
+        "label": "Australia",
+        "countryCode": "AU",
         "isGlobal": false
       },
       "source": {
-        "name": "CleanTechnica",
-        "url": "https://cleantechnica.com/2026/12/20/ev-share-jumps-to-73-and-chinese-startups-shine-china-ev-sales-report-for-november/"
+        "name": "RenewEconomy",
+        "url": "https://reneweconomy.com.au/more-battery-discharge-records-set-in-evening-peak-as-yet-another-heatwave-sweeps-across-main-grid/"
       },
-      "publishedAt": "2026-12-21T04:55:23.000Z",
+      "publishedAt": "2026-12-22T02:39:03.000Z",
       "image": {
-        "url": "https://cleantechnica.com/wp-content/uploads/2026/12/2026-11-OG-Image-China-November.png",
+        "url": "https://reneweconomy.com.au/wp-content/uploads/2026/12/sun-view1.jpg",
         "kind": "publisher",
-        "credit": "Photo: CleanTechnica",
-        "creditUrl": "https://cleantechnica.com/2026/12/20/ev-share-jumps-to-73-and-chinese-startups-shine-china-ev-sales-report-for-november/",
-        "alt": "Photo from the CleanTechnica story",
-        "width": 1600,
-        "height": 890
+        "credit": "Photo: RenewEconomy",
+        "creditUrl": "https://reneweconomy.com.au/more-battery-discharge-records-set-in-evening-peak-as-yet-another-heatwave-sweeps-across-main-grid/",
+        "alt": "Photo from the RenewEconomy story",
+        "width": 1200,
+        "height": 900
+      },
+      "score": 6
+    },
+    {
+      "id": "0ae814fde84f",
+      "slug": "oldest-charcoal-holds-traces-of-mysterious-early-life-forms",
+      "category": "science",
+      "headline": "Oldest charcoal holds traces of mysterious early life forms",
+      "summary": "Tiny pieces of very old charcoal contain evidence of mysterious life forms. Those organisms appear to have been among the earliest to colonise land.",
+      "keywords": [
+        "oldest charcoal",
+        "early life",
+        "first land colonists",
+        "mysterious organisms",
+        "life on land"
+      ],
+      "stage": "early-research",
+      "location": {
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "New Scientist",
+        "url": "https://www.newscientist.com/article/2605436-organisms-found-in-ancient-charcoal-appear-to-be-like-no-other-kind-of-life/"
+      },
+      "publishedAt": "2026-12-22T11:00:00.000Z",
+      "image": {
+        "url": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_324588323.jpg",
+        "kind": "publisher",
+        "credit": "Photo: New Scientist",
+        "creditUrl": "https://www.newscientist.com/article/2605436-organisms-found-in-ancient-charcoal-appear-to-be-like-no-other-kind-of-life/",
+        "alt": "Photo from the New Scientist story",
+        "width": 1800,
+        "height": 1200
+      },
+      "score": 6
+    },
+    {
+      "id": "88870f7cff02",
+      "slug": "crispr-sickle-cell-treatment-keeps-patients-free-of-severe-p",
+      "category": "health",
+      "headline": "CRISPR sickle cell treatment keeps patients free of severe pain crises",
+      "summary": "A one-time CRISPR gene-editing therapy spared all 45 evaluable sickle cell patients from severe pain episodes for at least 12 months. Most of them stayed that way for several years, and the longest follow-up reached seven years in the final phase 3 results.",
+      "more": "The treatment edits a patient's own blood stem cells in the lab to switch off a gene, BCL11A, that normally stops fetal haemoglobin after infancy. Before reinfusion, patients undergo high-dose chemotherapy that clears out their bone marrow. Vertex Pharmaceuticals and CRISPR Therapeutics developed the treatment, which is marketed as Casgevy.",
+      "whyItMatters": "Average follow-up across the trial was 4.6 years, including an extension study.",
+      "keywords": [
+        "sickle cell disease",
+        "crispr",
+        "gene editing",
+        "casgevy",
+        "exa-cel",
+        "gene therapy",
+        "vertex pharmaceuticals",
+        "blood disorder",
+        "genetics"
+      ],
+      "stage": "clinical-trial",
+      "keyNumber": {
+        "value": "45",
+        "label": "evaluable patients stayed free of severe pain episodes"
+      },
+      "location": {
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "ScienceBlog",
+        "url": "https://scienceblog.com/crispr-therapy-exagamglogene-autotemcel-kept-all-45-evaluable-patients-with-severe-sickle-cell-disease-free-of-severe-vaso-occlusive-crises-for-at-least-12-months-with-up-to-7-years-of-follow-up-fin/"
+      },
+      "publishedAt": "2026-12-22T01:00:00.000Z",
+      "image": {
+        "url": "https://images.unsplash.com/photo-1631556096543-23fdcb5896da?ixid=M3wxMTYzMzIxfDB8MXxzZWFyY2h8MXx8cmVkJTIwYmxvb2QlMjBjZWxscyUyMG1pY3Jvc2NvcGV8ZW58MXwxfHx8MTc5NzkzNzg4M3ww&ixlib=rb-4.1.0",
+        "kind": "unsplash",
+        "credit": "Photo by National Cancer Institute on Unsplash",
+        "creditUrl": "https://unsplash.com/photos/a-close-up-of-a-bunch-of-plants-and-rocks-8jfIIrkHeII?utm_source=good_news_daily&utm_medium=referral",
+        "photographerUrl": "https://unsplash.com/@nci?utm_source=good_news_daily&utm_medium=referral",
+        "alt": "a close up of a bunch of plants and rocks",
+        "width": 3600,
+        "height": 4478
+      },
+      "score": 6
+    },
+    {
+      "id": "957e91608eb3",
+      "slug": "denmark-ends-mink-fur-farming-and-will-not-seek-an-eu-exempt",
+      "category": "animals",
+      "headline": "Denmark ends mink fur farming and will not seek an EU exemption",
+      "summary": "Denmark's agriculture ministry said in October it would not seek an exemption from the upcoming EU ban on mink fur farming. The ban takes effect in August 2029, and the country was once the world's largest mink fur producer.",
+      "more": "The previous government had pursued the exemption, but the current one dropped the application. A 2025 opinion from the European Food Safety Authority found current practices cannot guarantee acceptable welfare for the animals. More than 20 EU countries have banned or strictly regulated fur farming, and Latvia's ban starts in 2028.",
+      "keywords": [
+        "denmark",
+        "mink fur farming",
+        "fur farming ban",
+        "animal welfare",
+        "eu ban",
+        "mink"
+      ],
+      "stage": "approved",
+      "keyNumber": {
+        "value": "More than 20",
+        "label": "EU states have banned or strictly regulated fur farming"
+      },
+      "location": {
+        "label": "Denmark",
+        "countryCode": "DK",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Happy Eco News",
+        "url": "https://happyeconews.com/denmark-ending-mink-fur-farming/"
+      },
+      "publishedAt": "2026-12-22T07:00:00.000Z",
+      "image": {
+        "url": "https://happyeconews.com/wp-content/uploads/2026/11/pexels-teterin-oleg-76508254-8790665.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Happy Eco News",
+        "creditUrl": "https://happyeconews.com/denmark-ending-mink-fur-farming/",
+        "alt": "Photo from the Happy Eco News story",
+        "width": 3543,
+        "height": 2480
       },
       "score": 7
     },
     {
-      "id": "1b4c0f48a8f4",
-      "slug": "researchers-map-more-than-25-000-nerve-cells-in-a-mouse-brai",
-      "category": "science",
-      "headline": "Researchers map more than 25,000 nerve cells in a mouse brain",
-      "summary": "Scientists traced the branching wiring of more than 25,000 individual neurons throughout a fully grown mouse brain, a far finer map than earlier regional views. Free public data lets other teams rebuild about 100,000 neurons from the shared data, skipping new experiments.",
-      "more": "Dozens of labs combined tracer experiments, advanced microscopy and machine learning to trace both short local links and long-range axons. The blueprint offers a reference point for studying autism and Alzheimer's, where long-range connections can be disrupted. Professor Partha Mitra of Cold Spring Harbor Laboratory calls it a significant milestone toward understanding how complex intelligence evolved.",
+      "id": "236bb5d38752",
+      "slug": "researchers-test-cheaper-salt-battery-built-with-iron-and-zi",
+      "category": "energy",
+      "headline": "Researchers test cheaper salt battery built with iron and zinc",
+      "summary": "Researchers in Germany and Switzerland tested a molten salt battery that swaps expensive nickel for iron and zinc. In tests on bundles of 10 cells that mimicked household use, the iron-zinc design delivered 9% less energy per kilogram than nickel-iron.",
+      "more": "Charging splits the salt, pushing sodium ions across a separator where they gather in liquid metal at the negative end. A single cell reached 92% of its theoretical capacity over 60 cycles, but adding four more cells lost capacity as salt built up. Its peak power was roughly a quarter of the nickel-based module's, and heating the cells to about 300 °C costs energy the efficiency figures omit.",
+      "whyItMatters": "Nickel alone makes up over 60% of the cost of conventional sodium-nickel chloride cells.",
       "keywords": [
-        "brain map",
-        "neurons",
-        "mouse brain",
-        "neuroscience",
-        "open data",
-        "cold spring harbor",
-        "artificial intelligence",
-        "the brain"
+        "salt battery",
+        "iron zinc battery",
+        "grid storage",
+        "solar power",
+        "nickel",
+        "renewable energy",
+        "empa"
       ],
       "stage": "early-research",
       "keyNumber": {
-        "value": "25,000",
-        "label": "individual neurons mapped in the adult mouse brain"
+        "value": "9%",
+        "label": "less energy per kilogram than nickel-iron"
+      },
+      "location": {
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "New Atlas",
+        "url": "https://newatlas.com/technology/table-salt-greener-grid/"
+      },
+      "publishedAt": "2026-12-22T02:03:00.000Z",
+      "image": {
+        "url": "https://assets.newatlas.com/dims4/default/535d785/2147483647/strip/true/crop/2000x1500+0+0/resize/1280x960!/format/webp/quality/85/?url=https%3A%2F%2Fnewatlas-brightspot.s3.ap-southeast-2.amazonaws.com%2F7b%2Fda%2F58b9d7284400a9e9c6c7b9cc1a8d%2Fsalt-green-energy.jpg",
+        "kind": "publisher",
+        "credit": "Photo: New Atlas",
+        "creditUrl": "https://newatlas.com/technology/table-salt-greener-grid/",
+        "alt": "Photo from the New Atlas story",
+        "width": 1280,
+        "height": 960
+      },
+      "score": 6
+    },
+    {
+      "id": "89c772f7903b",
+      "slug": "workshop-identifies-57-new-marine-species-in-argentina-in-tw",
+      "category": "science",
+      "headline": "Workshop identifies 57 new marine species in Argentina in two weeks",
+      "summary": "An international workshop in Buenos Aires identified 57 new marine species from Argentina's deep sea over two weeks, along with five new genera. Among them is Loki, a sea cucumber with horn-like appendages filmed at 2,577 meters depth.",
+      "more": "A group of 20 taxonomists and early-career researchers from Latin America and Europe examined the samples. The samples came mainly from a deep-sea expedition in August 2025 that used a remotely operated vehicle called SuBastian. Every discovery was logged in Ocean Census NOVA, described as the world's first open-access data platform for new marine species.",
+      "whyItMatters": "Up to 10 new sea cucumber species came out of the workshop.",
+      "keywords": [
+        "new marine species",
+        "argentina",
+        "deep-sea",
+        "sea cucumber",
+        "ocean census",
+        "schmidt ocean institute",
+        "marine biology",
+        "new species"
+      ],
+      "stage": "milestone",
+      "keyNumber": {
+        "value": "57",
+        "label": "new marine species found in two weeks"
+      },
+      "location": {
+        "label": "Mar del Plata Canyon, Argentina",
+        "countryCode": "AR",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Happy Eco News",
+        "url": "https://happyeconews.com/new-marine-species-discovered-in-argentina/"
+      },
+      "publishedAt": "2026-12-22T09:00:00.000Z",
+      "image": {
+        "url": "https://happyeconews.com/wp-content/uploads/2026/11/7-The-Argentina-Species-Discovery-Workshop-Team-1536x864-1.png",
+        "kind": "publisher",
+        "credit": "Photo: Happy Eco News",
+        "creditUrl": "https://happyeconews.com/new-marine-species-discovered-in-argentina/",
+        "alt": "Photo from the Happy Eco News story",
+        "width": 1536,
+        "height": 864
+      },
+      "score": 6
+    },
+    {
+      "id": "aa48c7a41df7",
+      "slug": "nanoparticles-restore-muscle-function-in-mice-with-muscular",
+      "category": "health",
+      "headline": "Nanoparticles restore muscle function in mice with muscular dystrophy",
+      "summary": "Researchers at MIT used lipid nanoparticles to deliver CRISPR gene editing through the body of mice with Duchenne muscular dystrophy. A single injection restored dystrophin in up to 85.4% of muscle fibers and brought running speed to 93% of healthy levels.",
+      "more": "Blood vessel cells in diseased muscle showed a ninefold rise in the vesicles used to engulf circulating material. Blocking that uptake route brought nanoparticle buildup down to the levels seen in healthy muscle. Duchenne affects about one in 5,000 male births, a disease caused by mutations in the dystrophin gene.",
+      "whyItMatters": "Reaching muscles across the body has been a major hurdle for these gene therapies.",
+      "keywords": [
+        "gene editing",
+        "muscular dystrophy",
+        "nanoparticles",
+        "mice",
+        "mit",
+        "crispr",
+        "duchenne"
+      ],
+      "stage": "early-research",
+      "keyNumber": {
+        "value": "85.4%",
+        "label": "of muscle fibers regained dystrophin in mice"
+      },
+      "location": {
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Inside Precision Medicine",
+        "url": "https://www.insideprecisionmedicine.com/topics/precision-medicine/nanoparticle-gene-editing-restores-muscle-function-in-mice-with-duchenne-muscular-dystrophy/"
+      },
+      "publishedAt": "2026-12-21T20:00:25.000Z",
+      "image": {
+        "url": "https://www.insideprecisionmedicine.com/wp-content/uploads/2026/08/GettyImages-1086669342.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Inside Precision Medicine",
+        "creditUrl": "https://www.insideprecisionmedicine.com/topics/precision-medicine/nanoparticle-gene-editing-restores-muscle-function-in-mice-with-duchenne-muscular-dystrophy/",
+        "alt": "Photo from the Inside Precision Medicine story",
+        "width": 661,
+        "height": 529
+      },
+      "score": 6
+    },
+    {
+      "id": "8a094b60ac52",
+      "slug": "charity-raises-13m-to-save-historic-nannau-estate-in-wales",
+      "category": "planet",
+      "headline": "Charity raises £13m to save historic Nannau estate in Wales",
+      "summary": "The Woodland Trust has raised £13 million to save the historic Nannau estate in Eryri, north Wales. It has vowed to safeguard and renew the site.",
+      "keywords": [
+        "woodland trust",
+        "nannau estate",
+        "eryri",
+        "north wales",
+        "historic estate",
+        "charity fundraising"
+      ],
+      "stage": "milestone",
+      "keyNumber": {
+        "value": "£13m",
+        "label": "raised to save the historic estate"
+      },
+      "location": {
+        "label": "Eryri, Wales",
+        "countryCode": "GB",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "BBC News",
+        "url": "https://www.bbc.co.uk/news/articles/c85yy395w999o"
+      },
+      "publishedAt": "2026-12-22T11:04:36.000Z",
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/5eaa/live/58fc99a0-fc62-11f1-b07f-e7a1b46efe40.jpg",
+        "kind": "publisher",
+        "credit": "Photo: BBC News",
+        "creditUrl": "https://www.bbc.co.uk/news/articles/c85yy395w999o",
+        "alt": "Photo from the BBC News story",
+        "width": 1200,
+        "height": 675
+      },
+      "score": 7
+    },
+    {
+      "id": "3d04460efb4f",
+      "slug": "nearly-life-size-marble-woman-statue-found-under-roman-bath",
+      "category": "learning",
+      "headline": "Nearly life-size marble woman statue found under Roman bath in Türkiye",
+      "summary": "Archaeologists at Perge found a marble statue of a standing woman about as tall as a living person. It dates to the second century A.D., roughly 1,800 years old, and was uncovered in the exercise yard of a Roman bath.",
+      "more": "It lay about 10 feet (3 meters) underground and is carved from fine white marble. Every detail is finely cut, the drapery and her sandals included. The culture ministry announced the find on Dec. 1, 2026, with a post from Minister Mehmet Nuri Ersoy.",
+      "keywords": [
+        "roman statue",
+        "perge",
+        "türkiye",
+        "marble sculpture",
+        "roman bath",
+        "archaeology",
+        "antalya"
+      ],
+      "stage": "milestone",
+      "keyNumber": {
+        "value": "10 feet",
+        "label": "below the surface where the statue lay"
+      },
+      "location": {
+        "label": "Perge, Türkiye",
+        "countryCode": "TR",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Earth.com",
+        "url": "https://www.earth.com/science/a-nearly-life-size-marble-woman-carved-about-1800-years-ago-was-found-10-feet-under-a-roman-bath-in-turkiye/"
+      },
+      "publishedAt": "2026-12-21T12:00:00.000Z",
+      "image": {
+        "url": "https://cff2.earth.com/media-2026/2026/12/16082722/1800-year-old-Roman-statue-%C2%A9-Turkish-Ministry-of-Culture-and-Tourism_-Anadolu-Agency.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Earth.com",
+        "creditUrl": "https://www.earth.com/science/a-nearly-life-size-marble-woman-carved-about-1800-years-ago-was-found-10-feet-under-a-roman-bath-in-turkiye/",
+        "alt": "Photo from the Earth.com story",
+        "width": 2000,
+        "height": 1200
+      },
+      "score": 7
+    },
+    {
+      "id": "b953c15b9d34",
+      "slug": "byd-s-overseas-sales-rise-84-7-over-first-11-months-of-2026",
+      "category": "energy",
+      "headline": "BYD's overseas sales rise 84.7% over first 11 months of 2026",
+      "summary": "BYD's sales outside China reached 1,685,988 over the first 11 months of 2026, up from 912,914 a year earlier. That is an increase of 84.7%, though the pace of growth has slowed in recent months.",
+      "more": "In November alone, overseas sales rose 31% year over year, reaching 172,834. Sales had grown much faster in earlier months, while the wider Chinese auto industry is shrinking. Chinese EV makers that want growth have had to look beyond their home market.",
+      "keywords": [
+        "byd",
+        "electric vehicles",
+        "ev sales",
+        "overseas sales",
+        "chinese car makers",
+        "electric cars"
+      ],
+      "stage": "happening-now",
+      "keyNumber": {
+        "value": "84.7%",
+        "label": "rise in overseas sales over first 11 months"
+      },
+      "location": {
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "CleanTechnica",
+        "url": "https://cleantechnica.com/2026/12/21/byd-sales-outside-of-china-up-84-7-in-2026/"
+      },
+      "publishedAt": "2026-12-22T01:54:44.000Z",
+      "image": {
+        "url": "https://images.unsplash.com/photo-1615829386703-e2bb66a7cb7d?ixid=M3wxMTYzMzIxfDB8MXxzZWFyY2h8MXx8ZWxlY3RyaWMlMjBjYXJzJTIwcGFya2VkfGVufDF8MXx8fDE3OTc5Mzc4ODN8MA&ixlib=rb-4.1.0",
+        "kind": "unsplash",
+        "credit": "Photo by Precious Madubuike on Unsplash",
+        "creditUrl": "https://unsplash.com/photos/electric-car-charging-on-city-street-N2Td7KpIvYc?utm_source=good_news_daily&utm_medium=referral",
+        "photographerUrl": "https://unsplash.com/@preciousm?utm_source=good_news_daily&utm_medium=referral",
+        "alt": "A black electric car charging on a city street with a blue cable",
+        "width": 4000,
+        "height": 6000
+      },
+      "score": 6
+    },
+    {
+      "id": "e79b467cad45",
+      "slug": "us-research-microreactor-reaches-first-criticality-at-idaho",
+      "category": "science",
+      "headline": "US research microreactor reaches first criticality at Idaho National Laboratory",
+      "summary": "A new US test reactor called MARVEL has started up at Idaho National Laboratory, the first new research reactor there in five decades. It reached zero-power criticality on 17 December, a sustained controlled chain reaction, and full-power operation is planned for late 2027.",
+      "more": "Its fuel is uranium zirconium hydride, a variant of TRIGA fuel that many US university reactors already run on. The team will finish startup testing, and the data will help check computer models that predict how microreactors behave. Carolina Fabricators built the reactor vessel, and the lab is sharing its design information with US industry and universities.",
+      "whyItMatters": "The fifth criticality at the lab this year, and the first federally run one.",
+      "keywords": [
+        "marvel reactor",
+        "microreactor",
+        "idaho national laboratory",
+        "nuclear energy",
+        "research reactor",
+        "triga fuel",
+        "criticality",
+        "fusion and nuclear"
+      ],
+      "stage": "milestone",
+      "keyNumber": {
+        "value": "85 kW",
+        "label": "of thermal energy, with around 10 kW of electricity"
+      },
+      "location": {
+        "label": "Idaho, United States",
+        "countryCode": "US",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "World Nuclear News",
+        "url": "https://www.world-nuclear-news.org/articles/first-criticality-for-marvel-research-reactor"
+      },
+      "publishedAt": "2026-12-21T15:46:13.000Z",
+      "image": {
+        "url": "https://world-nuclear-news.org/images/articles/MARVEL(INL)_63516.jpg",
+        "kind": "publisher",
+        "credit": "Photo: World Nuclear News",
+        "creditUrl": "https://www.world-nuclear-news.org/articles/first-criticality-for-marvel-research-reactor",
+        "alt": "Photo from the World Nuclear News story",
+        "width": 730,
+        "height": 410
+      },
+      "score": 6
+    },
+    {
+      "id": "c1410e444f90",
+      "slug": "dna-confirms-a-nautilus-formed-a-natural-pearl-for-the-first",
+      "category": "animals",
+      "headline": "DNA confirms a nautilus formed a natural pearl for the first time",
+      "summary": "Researchers at the University of Zurich used tiny traces of DNA to link a natural pearl to a nautilus, a type of cephalopod. No cephalopod pearl had ever been confirmed, though people have speculated for over 300 years.",
+      "more": "Just 1.7 milligrams of powder drilled from the pearl was enough for the DNA analysis. The genetic sequence matched two Nautilus pompilius specimens, from Indonesia and the Philippines.",
+      "whyItMatters": "Nautilus pearls look very rare, and labs now suggest DNA tests for unusual pearls.",
+      "keywords": [
+        "nautilus pearl",
+        "cephalopods",
+        "pearls",
+        "dna testing",
+        "university of zurich",
+        "marine biology",
+        "gemology"
+      ],
+      "stage": "milestone",
+      "keyNumber": {
+        "value": "1.7 milligrams",
+        "label": "of pearl powder was enough for the test"
+      },
+      "location": {
+        "label": "Zurich, Switzerland",
+        "countryCode": "CH",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "University of Zurich",
+        "url": "http://www.news.uzh.ch/en/articles/media/2026/proof-of-cephalopod-pearl.html"
+      },
+      "publishedAt": "2026-12-21T23:00:00.000Z",
+      "image": {
+        "url": "https://www.news.uzh.ch/dam/jcr:0ef5ad70-2c4c-4a1e-9eee-068f373b79bb/Perle_abstract.jpg",
+        "kind": "publisher",
+        "credit": "Photo: University of Zurich",
+        "creditUrl": "http://www.news.uzh.ch/en/articles/media/2026/proof-of-cephalopod-pearl.html",
+        "alt": "Photo from the University of Zurich story",
+        "width": 640,
+        "height": 360
+      },
+      "score": 6
+    },
+    {
+      "id": "07236f85bc74",
+      "slug": "study-in-lab-grown-neurons-explains-how-apoe2-guards-against",
+      "category": "health",
+      "headline": "Study in lab-grown neurons explains how APOE2 guards against Alzheimer's",
+      "summary": "People with two copies of the APOE2 variant have a far lower Alzheimer's risk, and a new study explains part of the reason. APOE2 raises a protein-building factor, EIF4A1, which trims excess synapses in lab-grown neurons.",
+      "more": "Researchers engineered human stem cells into neurons, each carrying APOE2, APOE3 or APOE4, to compare them directly. APOE4 networks fired more often in shorter bursts and carried more synapses than APOE2 networks. Raising EIF4A1 in APOE4 neurons pushed their synapse numbers and firing patterns back toward normal.",
+      "whyItMatters": "APOE4 is the most common genetic risk factor for late-onset Alzheimer's.",
+      "keywords": [
+        "alzheimer's",
+        "apoe2 gene",
+        "longevity gene",
+        "brain cells",
+        "genetic risk",
+        "neurons",
+        "buck institute"
+      ],
+      "stage": "early-research",
+      "keyNumber": {
+        "value": "87%",
+        "label": "lower risk of Alzheimer's than the common APOE3 genotype"
       },
       "location": {
         "label": null,
@@ -741,14 +1016,14 @@
       },
       "source": {
         "name": "Neuroscience News",
-        "url": "https://neurosciencenews.com/25000-neuron-brain-map-32491/"
+        "url": "https://neurosciencenews.com/apoe2-neuroprotection-alzheimers-32512/"
       },
-      "publishedAt": "2026-12-16T18:41:10.000Z",
+      "publishedAt": "2026-12-21T19:34:22.000Z",
       "image": {
-        "url": "https://neurosciencenews.com/files/2026/12/brain-mapping-neurons-neuroscience-1155x770.jpg",
+        "url": "https://neurosciencenews.com/files/2026/12/apoe2-alzheimers-neuroscience-1155x770.jpg",
         "kind": "publisher",
         "credit": "Photo: Neuroscience News",
-        "creditUrl": "https://neurosciencenews.com/25000-neuron-brain-map-32491/",
+        "creditUrl": "https://neurosciencenews.com/apoe2-neuroprotection-alzheimers-32512/",
         "alt": "Photo from the Neuroscience News story",
         "width": 1155,
         "height": 770
@@ -756,474 +1031,348 @@
       "score": 6
     },
     {
-      "id": "c4e2ffb45461",
-      "slug": "two-1-000-year-old-magic-bowls-found-in-ramla-israel",
-      "category": "learning",
-      "headline": "Two 1,000-year-old magic bowls found in Ramla, Israel",
-      "summary": "Archaeologists in Ramla have dug up two ceramic bowls about 1,000 years old, the first such finds in a scientific excavation in Israel. The Arabic writing and symbols on them were thought to shield homes from evil, illness and misfortune.",
-      "more": "Dating to the Abbasid period, the bowls span the eighth to 10th centuries CE.",
+      "id": "c82ea974da78",
+      "slug": "congress-renews-great-lakes-restoration-initiative-at-475-mi",
+      "category": "planet",
+      "headline": "Congress renews Great Lakes Restoration Initiative at $475 million a year",
+      "summary": "Congress has renewed the Great Lakes Restoration Initiative at $475 million a year through fiscal 2030, with strong bipartisan support. The program has backed more than 8,000 projects since 2010, aimed at habitat, cleaner water and species recovery.",
+      "more": "The renewal was included in the Water Resources Development Act, a wider bill that also covers flood reduction and water infrastructure. The endangered Piping Plover reached a record 99 nesting pairs this season, with project support. Audubon is working with partners to restore more than 10,000 acres of wetland, where over half of the original coastal wetlands have disappeared.",
+      "whyItMatters": "About 40 million people rely on the Great Lakes for clean drinking water.",
       "keywords": [
-        "magic bowls",
-        "ramla",
-        "israel",
-        "archaeology",
-        "abbasid period",
-        "ceramic bowls",
-        "excavation"
+        "great lakes",
+        "congress",
+        "wetlands",
+        "birds",
+        "clean water",
+        "piping plover",
+        "audubon"
       ],
-      "stage": "milestone",
+      "stage": "approved",
       "keyNumber": {
-        "value": "1,000 years",
-        "label": "old ceramic bowls found in Ramla"
+        "value": "$475 million",
+        "label": "a year through fiscal 2030"
       },
       "location": {
-        "label": "Ramla, Israel",
-        "countryCode": "IL",
+        "label": "Great Lakes region, United States",
+        "countryCode": "US",
         "isGlobal": false
       },
       "source": {
-        "name": "Phys.org",
-        "url": "https://phys.org/news/2026-12-rare-year-magic-bowls-unearthed.html"
+        "name": "Audubon",
+        "url": "https://www.audubon.org/great-lakes/news/congress-reauthorizes-great-lakes-restoration-initiative-critical-birds-and"
       },
-      "publishedAt": "2026-12-17T15:20:04.000Z",
+      "publishedAt": "2026-12-21T20:00:00.000Z",
       "image": {
-        "url": "https://scx1.b-cdn.net/csz/news/800a/2026/rare-1000-year-old-mag.jpg",
+        "url": "https://media.audubon.org/2026-12/778275427_1063737239609573_5824396001504757178_n.jpg?width=1200&height=630&auto=webp&quality=90&fit=crop&enable=upscale",
         "kind": "publisher",
-        "credit": "Photo: Phys.org",
-        "creditUrl": "https://phys.org/news/2026-12-rare-year-magic-bowls-unearthed.html",
-        "alt": "Photo from the Phys.org story",
-        "width": 800,
-        "height": 530
-      },
-      "score": 6
-    },
-    {
-      "id": "395a87079ed4",
-      "slug": "village-women-bring-mental-healthcare-to-doorsteps-in-india",
-      "category": "women",
-      "headline": "Village women bring mental healthcare to doorsteps in India",
-      "summary": "In Maharashtra, Parivartan Trust's Janman Swasthya programme has reached 4,130 patients with care delivered at their homes. Its 58 trained lay counsellors support rural communities where distress is often read as a curse.",
-      "more": "The Trust began in 1991 as a counselling centre for addiction in Satara, set up by Dr Narendra Dabholkar and Dr Shaila Dabholkar. Dr Hamid Dabholkar, a psychiatrist, continues this work and links mental healthcare with the wider movement against superstition.",
-      "keywords": [
-        "mental healthcare",
-        "rural india",
-        "maharashtra",
-        "parivartan trust",
-        "village women",
-        "lay counsellors",
-        "superstition",
-        "doorstep healthcare"
-      ],
-      "stage": "happening-now",
-      "keyNumber": {
-        "value": "4,130",
-        "label": "patients reached through doorstep mental healthcare"
-      },
-      "location": {
-        "label": "Maharashtra, India",
-        "countryCode": "IN",
-        "isGlobal": false
-      },
-      "source": {
-        "name": "The Better India",
-        "url": "https://thebetterindia.com/health-care/parivartan-trust-rural-mental-health-volunteers-12922451"
-      },
-      "publishedAt": "2026-12-21T02:30:37.000Z",
-      "image": {
-        "url": "https://img-cdn.publive.online/fit-in/1280x960/english-betterindia/media/media_files/2026/12/18/1-2026-12-18-18-12-57.png",
-        "kind": "publisher",
-        "credit": "Photo: The Better India",
-        "creditUrl": "https://thebetterindia.com/health-care/parivartan-trust-rural-mental-health-volunteers-12922451",
-        "alt": "Photo from the The Better India story"
-      },
-      "score": 6
-    },
-    {
-      "id": "caa922ea108a",
-      "slug": "peptide-in-mice-cuts-weight-and-appetite-with-no-sign-of-nau",
-      "category": "health",
-      "headline": "Peptide in mice cuts weight and appetite with no sign of nausea",
-      "summary": "Obese mice given a natural molecule ate less and lost body fat. The mice showed no signs of nausea, a side effect linked to GLP-1 drugs.",
-      "keywords": [
-        "peptide",
-        "weight loss",
-        "appetite",
-        "glp-1 drugs",
-        "obesity",
-        "lab mice",
-        "nausea",
-        "weight-loss drugs"
-      ],
-      "stage": "early-research",
-      "location": {
-        "label": null,
-        "isGlobal": false
-      },
-      "source": {
-        "name": "Nature",
-        "url": "https://www.nature.com/articles/d41586-026-04072-1"
-      },
-      "publishedAt": "2026-12-17T00:00:00.000Z",
-      "image": {
-        "url": "https://images.unsplash.com/photo-1626456246585-13acf937be12?ixid=M3wxMTYzMzIxfDB8MXxzZWFyY2h8MXx8bGFib3JhdG9yeSUyMG1pY2V8ZW58MXwxfHx8MTc5Nzg1MTkyMnww&ixlib=rb-4.1.0",
-        "kind": "unsplash",
-        "credit": "Photo by Marcus Ganahl on Unsplash",
-        "creditUrl": "https://unsplash.com/photos/brown-and-white-rodent-on-orange-textile-ngbQ2aRMYYQ?utm_source=good_news_daily&utm_medium=referral",
-        "photographerUrl": "https://unsplash.com/@marcus_ganahl?utm_source=good_news_daily&utm_medium=referral",
-        "alt": "brown and white rodent on orange textile",
-        "width": 2333,
-        "height": 3500
-      },
-      "score": 6
-    },
-    {
-      "id": "b4abef9402b1",
-      "slug": "canada-s-electric-car-sales-rise-nearly-50-through-third-qua",
-      "category": "energy",
-      "headline": "Canada's electric car sales rise nearly 50% through third quarter",
-      "summary": "Electric vehicle registrations in Canada rose nearly 50% through Q3 compared with a year earlier, according to Statistics Canada. EVs now account for close to one of every seven new cars registered, and some provinces broke records for zero-emission sales.",
-      "keywords": [
-        "electric vehicles",
-        "ev sales",
-        "canada",
-        "statistics canada",
-        "zero emission",
-        "car registrations"
-      ],
-      "stage": "happening-now",
-      "keyNumber": {
-        "value": "50%",
-        "label": "rise in EV registrations through Q3"
-      },
-      "location": {
-        "label": "Canada",
-        "countryCode": "CA",
-        "isGlobal": false
-      },
-      "source": {
-        "name": "Electrek",
-        "url": "https://electrek.co/2026/12/20/ev-sales-are-surging-in-canada-up-nearly-50-through-q3/"
-      },
-      "publishedAt": "2026-12-21T01:42:29.000Z",
-      "image": {
-        "url": "https://electrek.co/wp-content/uploads/sites/3/2026/12/canada_MAIN.jpg?quality=82&strip=all&w=1500",
-        "kind": "publisher",
-        "credit": "Photo: Electrek",
-        "creditUrl": "https://electrek.co/2026/12/20/ev-sales-are-surging-in-canada-up-nearly-50-through-q3/",
-        "alt": "Photo from the Electrek story",
-        "width": 1500,
-        "height": 750
+        "credit": "Photo: Audubon",
+        "creditUrl": "https://www.audubon.org/great-lakes/news/congress-reauthorizes-great-lakes-restoration-initiative-critical-birds-and",
+        "alt": "Photo from the Audubon story",
+        "width": 1200,
+        "height": 630
       },
       "score": 7
     },
     {
-      "id": "c2d32d8fd814",
-      "slug": "scientists-find-antarctic-water-rising-up-in-the-atlantic",
-      "category": "science",
-      "headline": "Scientists find Antarctic water rising up in the Atlantic",
-      "summary": "Scientists have found a 'chimney' in the Atlantic through which Antarctic water rises toward the surface, bringing nutrients up with it. Climbing more than 2,000 metres, it is the largest rise of deep water ever recorded.",
-      "more": "Normally this water drops to the seafloor and flows north, but some takes a shortcut along a crack called the Rio de Janeiro Fracture Zone. Tracking came from a tracer gas, sulfur hexafluoride, released in the Brazil Basin in 1996 and sampled over 22 years. This overturning current helps shape weather worldwide, including the mild climate of north-west Europe.",
+      "id": "5743bd1142f9",
+      "slug": "washington-state-adopts-code-pushing-heat-pumps-in-commercia",
+      "category": "energy",
+      "headline": "Washington state adopts code pushing heat pumps in commercial buildings",
+      "summary": "Washington State's building code council has approved a commercial energy code that encourages owners to replace central air conditioning with heat pumps. It is the second state to offer this kind of code-based incentive, and the rules take effect in May 2027.",
+      "more": "Commercial buildings with central air already tend to have the wiring and capacity a heat pump needs, making swaps straightforward. The state's residential code, adopted in November, created the first policy of this kind for homes in the nation. California made the first such move for commercial buildings in 2024, and dozens of cities now require similar conversions.",
       "keywords": [
-        "antarctic water",
-        "atlantic ocean",
-        "ocean currents",
-        "amoc",
-        "mid-atlantic ridge",
+        "heat pumps",
+        "washington state",
+        "building codes",
+        "air conditioning",
+        "energy efficiency",
+        "commercial buildings",
         "climate",
-        "ocean circulation"
+        "hvac",
+        "home heating"
       ],
-      "stage": "early-research",
-      "keyNumber": {
-        "value": "2,000 metres",
-        "label": "climb of abyssal water, the largest ever discovered"
-      },
+      "stage": "approved",
       "location": {
-        "label": "Atlantic Ocean",
+        "label": "Washington, United States",
+        "countryCode": "US",
         "isGlobal": false
       },
       "source": {
-        "name": "University of Exeter",
-        "url": "https://news.exeter.ac.uk/faculty-of-environment-science-and-economy/scientists-discover-chimney-of-antarctic-water-rising-in-atlantic/"
+        "name": "Utility Dive",
+        "url": "https://www.utilitydive.com/news/washington-state-passes-heat-pump-forward-commercial-energy-code/886298/"
       },
-      "publishedAt": "2026-12-16T16:00:00.000Z",
+      "publishedAt": "2026-12-21T17:23:47.000Z",
       "image": {
-        "url": "https://images.unsplash.com/photo-1552405864-740bc8281f69?ixid=M3wxMTYzMzIxfDB8MXxzZWFyY2h8MXx8QXRsYW50aWMlMjBvY2VhbiUyMHdhdmVzfGVufDF8MXx8fDE3OTc4NTE5MjN8MA&ixlib=rb-4.1.0",
-        "kind": "unsplash",
-        "credit": "Photo by Cristian Palmer on Unsplash",
-        "creditUrl": "https://unsplash.com/photos/waves-of-sea-water-during-daytime-hF00owlYoxs?utm_source=good_news_daily&utm_medium=referral",
-        "photographerUrl": "https://unsplash.com/@cristianpalmer?utm_source=good_news_daily&utm_medium=referral",
-        "alt": "waves of sea water during daytime",
-        "width": 3264,
-        "height": 4928
-      },
-      "score": 6
-    },
-    {
-      "id": "cdfc5a6ef6fc",
-      "slug": "nanotech-test-reads-heart-failure-signs-with-a-smartphone-ca",
-      "category": "health",
-      "headline": "Nanotech test reads heart failure signs with a smartphone camera",
-      "summary": "A nanotechnology test from the University of Copenhagen and Duke University spots heart failure signs in a finger-prick sample. Its accuracy rivals advanced laboratory analyses, and a smartphone camera reads the result.",
-      "more": "The technology is aimed at an inexpensive home test for heart patients.",
-      "keywords": [
-        "heart failure",
-        "nanotechnology",
-        "smartphone test",
-        "home testing",
-        "finger prick",
-        "heart patients",
-        "university of copenhagen",
-        "duke university",
-        "heart failure testing"
-      ],
-      "stage": "early-research",
-      "location": {
-        "label": null,
-        "isGlobal": false
-      },
-      "source": {
-        "name": "Medical Xpress",
-        "url": "https://medicalxpress.com/news/2026-12-finger-smartphone-track-heart-failure.html"
-      },
-      "publishedAt": "2026-12-16T19:20:04.000Z",
-      "image": {
-        "url": "https://scx1.b-cdn.net/csz/news/800a/2026/new-nanotechnology-cou.jpg",
+        "url": "https://imgproxy.divecdn.com/7BmcFplseY9FY9J_DwJBMoWRR0Mdv4GfI94Kd1cI24U/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xMzMyMjMzNDA0LmpwZw==.webp",
         "kind": "publisher",
-        "credit": "Photo: Medical Xpress",
-        "creditUrl": "https://medicalxpress.com/news/2026-12-finger-smartphone-track-heart-failure.html",
-        "alt": "Photo from the Medical Xpress story",
-        "width": 800,
-        "height": 530
-      },
-      "score": 6
-    },
-    {
-      "id": "c4318bd1a57f",
-      "slug": "leafy-greens-linked-to-lower-dementia-risk-in-older-adults",
-      "category": "wellbeing",
-      "headline": "Leafy greens linked to lower dementia risk in older adults",
-      "summary": "Older adults who eat more vegetables and fruit appear less likely to develop dementia, with leafy greens showing the strongest link. A pooled analysis of more than a dozen earlier studies tied higher produce intake to about 20% lower dementia risk.",
-      "more": "The team examined diet and health records from three large long-term studies, along with more than a dozen earlier ones. Few medical treatments can halt or reverse dementia, so everyday factors like diet are drawing close attention. Because the work tracks patterns rather than testing a cause, it cannot confirm that produce itself protects the brain.",
-      "keywords": [
-        "dementia",
-        "leafy greens",
-        "vegetables",
-        "fruit intake",
-        "brain health",
-        "healthy aging",
-        "diet",
-        "dementia and alzheimer's"
-      ],
-      "stage": "early-research",
-      "keyNumber": {
-        "value": "20%",
-        "label": "lower dementia risk tied to higher produce intake"
-      },
-      "location": {
-        "label": null,
-        "isGlobal": false
-      },
-      "source": {
-        "name": "PsyPost",
-        "url": "https://www.psypost.org/diets-rich-in-vegetables-especially-leafy-greens-are-linked-to-lower-dementia-ri/"
-      },
-      "publishedAt": "2026-12-20T21:00:36.000Z",
-      "image": {
-        "url": "https://www.psypost.org/wp-content/uploads/2026/12/vegetables.jpg",
-        "kind": "publisher",
-        "credit": "Photo: PsyPost",
-        "creditUrl": "https://www.psypost.org/diets-rich-in-vegetables-especially-leafy-greens-are-linked-to-lower-dementia-ri/",
-        "alt": "Photo from the PsyPost story",
+        "credit": "Photo: Utility Dive",
+        "creditUrl": "https://www.utilitydive.com/news/washington-state-passes-heat-pump-forward-commercial-energy-code/886298/",
+        "alt": "Photo from the Utility Dive story",
         "width": 1600,
         "height": 900
       },
       "score": 6
     },
     {
-      "id": "f631e57d0e9a",
-      "slug": "former-western-australian-station-set-to-become-a-wildlife-r",
-      "category": "planet",
-      "headline": "Former Western Australian station set to become a wildlife refuge",
-      "summary": "An old cattle station in Western Australia is being converted into a large refuge for wildlife, funded by a UK family. It is the biggest gift a UK donor has made to an Australian conservation project, and the land supports 228 bird species.",
-      "more": "Of 51 mammal species once recorded in the region, 21 are now locally or globally extinct, and AWC will assess bringing back bilbies and numbats. The 498-square-mile property sits in Western Australia's Murchison region and is the latest addition to a network that aims to protect 5% of the country by 2035. Former owners David and Frances Pollock paired cattle ranching with regenerative land care and tourism, helping the degraded ranch recover.",
+      "id": "d4fd7106a06e",
+      "slug": "scientists-build-a-single-molecule-christmas-tree-that-twink",
+      "category": "science",
+      "headline": "Scientists build a single-molecule Christmas tree that twinkles",
+      "summary": "A team across four European institutions made Christmascene, a molecule of 39 carbon and 17 hydrogen atoms shaped like a tree. Shifting the voltage on a microscope probe revealed its quantum states, and coloring each one made the tree seem to twinkle.",
+      "more": "It measures 1.3 nanometers tall, so 50,000 of them would span the width of a human hair. Chemists in Germany designed a starting molecule, and Swiss labs later heated it on metal to form the tree. Two microscopes let the team map the surface and see the molecule's quantum states.",
       "keywords": [
-        "australia outback",
-        "wildlife sanctuary",
-        "wooleen station",
-        "australian wildlife conservancy",
-        "western australia",
-        "bilby",
-        "bird species",
-        "nature reserves"
-      ],
-      "stage": "happening-now",
-      "keyNumber": {
-        "value": "228",
-        "label": "bird species supported on the property"
-      },
-      "location": {
-        "label": "Western Australia, Australia",
-        "countryCode": "AU",
-        "isGlobal": false
-      },
-      "source": {
-        "name": "Good News Network",
-        "url": "https://www.goodnewsnetwork.org/australian-outback-land-to-become-vast-wildlife-sanctuary-after-uk-based-familys-donation/"
-      },
-      "publishedAt": "2026-12-16T12:30:31.000Z",
-      "image": {
-        "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Wooleen-stations-wetlands-are-a-haven-for-birds-credit-Brad-Leue-AWC-released-e1797425465965.jpg",
-        "kind": "publisher",
-        "credit": "Photo: Good News Network",
-        "creditUrl": "https://www.goodnewsnetwork.org/australian-outback-land-to-become-vast-wildlife-sanctuary-after-uk-based-familys-donation/",
-        "alt": "Photo from the Good News Network story",
-        "width": 1125,
-        "height": 634
-      },
-      "score": 6
-    },
-    {
-      "id": "9fd7c5cf9699",
-      "slug": "a-1-300-year-old-gold-wedding-ring-shows-scenes-from-jesus-s",
-      "category": "learning",
-      "headline": "A 1,300-year-old gold wedding ring shows scenes from Jesus's life",
-      "summary": "A gold wedding ring from Egypt, made some 1,300 years ago, is carved with eight scenes from the life of Jesus Christ. Its flat top shows the Ascension, and a Greek inscription circles it, now held by the Walters Art Museum in Baltimore.",
-      "more": "Byzantine couples often exchanged rings, with the woman given a betrothal ring and both wearing a marriage ring. Its Greek inscription comes from Isaiah 6:3, where angels praise God's holiness. Such rings often showed the couple's profiles or clasped hands, and the top was likely used as a seal.",
-      "keywords": [
-        "wedding ring",
-        "byzantine",
-        "egypt",
-        "walters art museum",
-        "gold ring",
-        "ancient jewelry",
-        "archaeology"
-      ],
-      "stage": "milestone",
-      "keyNumber": {
-        "value": "1,300",
-        "label": "years old, from Egypt's sixth to seventh century"
-      },
-      "location": {
-        "label": "Egypt",
-        "countryCode": "EG",
-        "isGlobal": false
-      },
-      "source": {
-        "name": "Live Science",
-        "url": "https://www.livescience.com/archaeology/marriage-ring-with-scenes-from-the-life-of-christ-a-1-300-year-old-wedding-ring-featuring-a-prayer-in-pictures"
-      },
-      "publishedAt": "2026-12-21T11:00:00.000Z",
-      "image": {
-        "url": "https://cdn.mos.cms.futurecdn.net/UZAHoGbb3cCQ8gKwGiwNb9-1920-80.png",
-        "kind": "publisher",
-        "credit": "Photo: Live Science",
-        "creditUrl": "https://www.livescience.com/archaeology/marriage-ring-with-scenes-from-the-life-of-christ-a-1-300-year-old-wedding-ring-featuring-a-prayer-in-pictures",
-        "alt": "Photo from the Live Science story",
-        "width": 1920,
-        "height": 1080
-      },
-      "score": 5
-    },
-    {
-      "id": "b02483a7eeb0",
-      "slug": "free-emergency-ambulances-carry-pregnant-women-to-clinics-in",
-      "category": "women",
-      "headline": "Free emergency ambulances carry pregnant women to clinics in Bauchi",
-      "summary": "A free emergency transport service in Bauchi State, Nigeria, now collects pregnant women and takes them to a rural health centre. A mother who called the line in labour was collected from home within 15 to 20 minutes, at no charge.",
-      "more": "Nigeria records 993 deaths per 100,000 live births, one of the countries with the highest number of maternal deaths. Three kinds of delay drive these deaths: deciding to seek care, reaching a facility, and getting proper treatment there. Her phone battery was low, so she had written the emergency number on paper before going into labour.",
-      "keywords": [
-        "maternal health",
-        "bauchi",
-        "nigeria",
-        "ambulance service",
-        "rural mothers",
-        "childbirth",
-        "emergency transport"
-      ],
-      "stage": "happening-now",
-      "keyNumber": {
-        "value": "15 to 20 minutes",
-        "label": "for an ambulance to reach a mother in labour"
-      },
-      "location": {
-        "label": "Bauchi State, Nigeria",
-        "countryCode": "NG",
-        "isGlobal": false
-      },
-      "source": {
-        "name": "Nigeria Health Watch",
-        "url": "https://nigeriahealthwatch.com/articles/torchlight/a-rural-emergency-transport-system-is-saving-mothers-and-babies-in-bauchi/"
-      },
-      "publishedAt": "2026-12-21T10:06:07.000Z",
-      "image": {
-        "url": "https://nigeriahealthwatch.com/wp-content/uploads/2026/12/0KBo0nglJ0f-JhIB9.jpg",
-        "kind": "publisher",
-        "credit": "Photo: Nigeria Health Watch",
-        "creditUrl": "https://nigeriahealthwatch.com/articles/torchlight/a-rural-emergency-transport-system-is-saving-mothers-and-babies-in-bauchi/",
-        "alt": "Photo from the Nigeria Health Watch story",
-        "width": 1200,
-        "height": 800
-      },
-      "score": 5
-    },
-    {
-      "id": "92a15eaca05a",
-      "slug": "yeast-made-feed-boosts-honeybee-brood-up-to-15-fold-in-trial",
-      "category": "animals",
-      "headline": "Yeast-made feed boosts honeybee brood up to 15-fold in trials",
-      "summary": "Engineered yeast supplement with six key sterols helped honeybee colonies raise up to 15 times as many young to the pupal stage. Field trials of a similar feed later cut winter colony deaths by close to half.",
-      "more": "Colonies on the enriched feed kept producing brood through the 90-day trial, while those on deficient diets stopped. Bees cannot make these sterols themselves, so they must get them from food, and standard feeds lack the right mix. The Oxford-led team, working with Royal Botanic Gardens Kew, built the feed from six sterols found in honeybee tissue.",
-      "whyItMatters": "Beekeepers get a nutritionally complete substitute for scarce natural pollen",
-      "keywords": [
-        "honeybees",
-        "bee nutrition",
-        "pollen sterols",
-        "yeast",
-        "bee colonies",
-        "university of oxford",
-        "beekeeping",
-        "insects"
+        "christmascene",
+        "single molecule",
+        "quantum physics",
+        "nanotechnology",
+        "scanning microscope",
+        "holiday science",
+        "carbon molecule",
+        "iberian nanotechnology lab"
       ],
       "stage": "early-research",
       "keyNumber": {
-        "value": "15 times",
-        "label": "as many young bees raised to the pupal stage"
+        "value": "50,000",
+        "label": "of them lined up would span a human hair"
       },
       "location": {
         "label": null,
         "isGlobal": false
       },
       "source": {
-        "name": "ScienceDaily",
-        "url": "https://www.sciencedaily.com/releases/2026/12/261220203223.htm"
+        "name": "Smithsonian Magazine",
+        "url": "https://www.smithsonianmag.com/smart-news/see-the-worlds-smallest-christmas-tree-a-single-molecule-made-of-56-atoms-that-twinkles-thanks-to-quantum-physics-180990086/"
       },
-      "publishedAt": "2026-12-21T08:45:11.000Z",
+      "publishedAt": "2026-12-21T15:00:00.000Z",
       "image": {
-        "url": "https://www.sciencedaily.com/images/1920/worker-bees-feeding.webp",
+        "url": "https://th-thumbnailer.cdn-si-edu.com/YYYi5Q3g1V3dOsx5b0IRwb-S8sk=/fit-in/1600x0/filters:focal(1113x562:1114x563)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/99/94/99942fdc-ccb7-4aa3-9b47-7312a8589df1/screenshot_2026-12-18_at_14258pm.png",
         "kind": "publisher",
-        "credit": "Photo: ScienceDaily",
-        "creditUrl": "https://www.sciencedaily.com/releases/2026/12/261220203223.htm",
-        "alt": "Photo from the ScienceDaily story",
-        "width": 1920,
-        "height": 1080
+        "credit": "Photo: Smithsonian Magazine",
+        "creditUrl": "https://www.smithsonianmag.com/smart-news/see-the-worlds-smallest-christmas-tree-a-single-molecule-made-of-56-atoms-that-twinkles-thanks-to-quantum-physics-180990086/",
+        "alt": "Photo from the Smithsonian Magazine story",
+        "width": 1600,
+        "height": 801
       },
-      "score": 7
+      "score": 6
+    },
+    {
+      "id": "a94d419e0bbd",
+      "slug": "new-tiny-shrew-found-in-colorado-mountains",
+      "category": "animals",
+      "headline": "New tiny shrew found in Colorado mountains",
+      "summary": "Researchers have named a new US land mammal, the first such find in 80 years. The Miipʉvʉchi shrew lives only between 2,300 and 2,600 meters up in Colorado's San Juan Mountains.",
+      "more": "Just 7.5 centimeters long, it ranks among the smallest known mammals and weighs less than a nickel. Only nine have been found so far, so broader surveys of the area are the next step. Its tiny range means a local disturbance poses a serious risk, according to professor Christy McCain.",
+      "whyItMatters": "One of 400 shrew species worldwide, found only in a narrow Colorado range.",
+      "keywords": [
+        "shrew",
+        "new species",
+        "colorado",
+        "san juan mountains",
+        "small mammals",
+        "miipʉvʉchi shrew",
+        "us wildlife",
+        "wildlife discovery"
+      ],
+      "stage": "milestone",
+      "keyNumber": {
+        "value": "7.5 cm",
+        "label": "long, among the smallest known mammals"
+      },
+      "location": {
+        "label": "San Juan Mountains, Colorado",
+        "countryCode": "US",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Geographical",
+        "url": "https://geographical.co.uk/wildlife/a-tiny-shrew-is-the-first-new-us-land-mammal-discovered-in-80-years"
+      },
+      "publishedAt": "2026-12-21T09:00:00.000Z",
+      "image": {
+        "url": "https://geographical.co.uk/wp-content/uploads/low-res-shrew-1-6b295623b1b4c.webp",
+        "kind": "publisher",
+        "credit": "Photo: Geographical",
+        "creditUrl": "https://geographical.co.uk/wildlife/a-tiny-shrew-is-the-first-new-us-land-mammal-discovered-in-80-years",
+        "alt": "Photo from the Geographical story",
+        "width": 750,
+        "height": 500
+      },
+      "score": 6
+    },
+    {
+      "id": "14f1a8135589",
+      "slug": "doctors-prescribe-fewer-opioids-after-a-simple-record-prompt",
+      "category": "health",
+      "headline": "Doctors prescribe fewer opioids after a simple record prompt",
+      "summary": "A reminder in patient digital health records nudged doctors to prescribe fewer opioids and in smaller doses. A new study led by the USC Schaeffer Center for Health Policy & Economics, published in JAMA Internal Medicine, found the effect.",
+      "keywords": [
+        "opioid prescribing",
+        "electronic health records",
+        "doctor prompts",
+        "opioids",
+        "usc schaeffer center",
+        "jama internal medicine",
+        "prescription drugs"
+      ],
+      "stage": "happening-now",
+      "location": {
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Medical Xpress",
+        "url": "https://medicalxpress.com/news/2026-12-opioid-falls-doctors-treatment.html"
+      },
+      "publishedAt": "2026-12-21T16:00:10.000Z",
+      "image": {
+        "url": "https://scx1.b-cdn.net/csz/news/800a/2026/opioid-1.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Medical Xpress",
+        "creditUrl": "https://medicalxpress.com/news/2026-12-opioid-falls-doctors-treatment.html",
+        "alt": "Photo from the Medical Xpress story",
+        "width": 800,
+        "height": 450
+      },
+      "score": 6
+    },
+    {
+      "id": "80c427689512",
+      "slug": "ice-age-hunters-in-china-cooked-in-clay-pots-20-000-years-ag",
+      "category": "learning",
+      "headline": "Ice Age hunters in China cooked in clay pots 20,000 years ago",
+      "summary": "Hunter-gatherers in a cave in southern China made clay pots about 20,000 years ago, long before farming began. Scorch marks on the fragments show the vessels were exposed to fire, and the makers probably cooked with water.",
+      "more": "Simmering crushed deer bones in water could release trapped fat, a valuable source of calories in a lean winter. Fragments suggest the earliest pots were about 20 centimeters tall and closer to a stockpot than a wok. Two trenches eight meters apart gave matching dates from 45 radiocarbon measurements.",
+      "keywords": [
+        "ancient pottery",
+        "china cave",
+        "xianrendong cave",
+        "ice age",
+        "hunter-gatherers",
+        "archaeology",
+        "clay pots",
+        "early cooking"
+      ],
+      "stage": "milestone",
+      "keyNumber": {
+        "value": "20,000",
+        "label": "years ago, long before farming began"
+      },
+      "location": {
+        "label": "Jiangxi Province, China",
+        "countryCode": "CN",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "ZME Science",
+        "url": "https://www.zmescience.com/science/news-science/the-worlds-oldest-pottery-is-20000-years-old-why-did-ice-age-hunter-gatherers-need-cooking-pots/"
+      },
+      "publishedAt": "2026-12-21T20:23:17.000Z",
+      "image": {
+        "url": "https://cdn.zmescience.com/wp-content/uploads/2026/12/oldest-pottery.jpg",
+        "kind": "publisher",
+        "credit": "Photo: ZME Science",
+        "creditUrl": "https://www.zmescience.com/science/news-science/the-worlds-oldest-pottery-is-20000-years-old-why-did-ice-age-hunter-gatherers-need-cooking-pots/",
+        "alt": "Photo from the ZME Science story",
+        "width": 1920,
+        "height": 1280
+      },
+      "score": 6
+    },
+    {
+      "id": "a173b3fa81b6",
+      "slug": "longest-table-potlucks-now-reach-over-80-000-neighbors-in-30",
+      "category": "community",
+      "headline": "Longest Table potlucks now reach over 80,000 neighbors in 30 cities",
+      "summary": "A shared meal that began with 500 people on a New York street in 2022 has spread to more than 30 cities. Its hosts have set up 210 tables, drawing more than 80,000 neighbors together.",
+      "more": "Researchers at Barnard College surveyed Chelsea attendees, finding 89% had met someone new and 83% felt less lonely. This year's goal was to double from 50 tables to 100, and neighbors set 151. More than 95% of tables started when someone asked whether they could host one where they lived.",
+      "keywords": [
+        "potluck",
+        "community dinners",
+        "neighbors",
+        "new york",
+        "longest table",
+        "civic engagement",
+        "loneliness"
+      ],
+      "stage": "happening-now",
+      "keyNumber": {
+        "value": "80,000",
+        "label": "neighbors brought together across more than 30 cities"
+      },
+      "location": {
+        "label": "New York, United States",
+        "countryCode": "US",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Good Good Good",
+        "url": "https://www.goodgoodgood.co/articles/the-longest-table-community-potluck-nonprofit"
+      },
+      "publishedAt": "2026-12-21T20:32:00.000Z",
+      "image": {
+        "url": "https://cdn.prod.website-files.com/6ac7f2e22eaacd2873850a17/6b298c440f28f3a1834f3524_6b298c439fa07731b62b65c1_the-longest-table-community-potluck-nonprofit-featured.webp",
+        "kind": "publisher",
+        "credit": "Photo: Good Good Good",
+        "creditUrl": "https://www.goodgoodgood.co/articles/the-longest-table-community-potluck-nonprofit",
+        "alt": "Photo from the Good Good Good story",
+        "width": 1200,
+        "height": 675
+      },
+      "score": 6
+    },
+    {
+      "id": "0f6e4ab757c6",
+      "slug": "us-lawmakers-pass-bill-to-modernize-weather-forecasting",
+      "category": "progress",
+      "headline": "US lawmakers pass bill to modernize weather forecasting",
+      "summary": "US lawmakers have passed a bill to fund and modernize weather forecasts and warning systems, and it now heads to President Trump. The Senate approved it on 10 November, and backers say better forecasts give communities more time to prepare.",
+      "more": "The bill backs forecasting and early warning work at NOAA, the National Weather Service and the USGS. Its sponsors say it will bring next-generation weather radar and better forecasts for atmospheric rivers and wildfires. Both NOAA and the USGS lost staff in cuts made early in President Trump's second term.",
+      "keywords": [
+        "weather forecasting",
+        "severe weather warnings",
+        "noaa",
+        "national weather service",
+        "us congress",
+        "atmospheric rivers",
+        "el niño",
+        "wildfire forecasts"
+      ],
+      "stage": "approved",
+      "location": {
+        "label": "United States",
+        "countryCode": "US",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Eos",
+        "url": "https://eos.org/research-and-developments/congress-passes-weather-forecasting-modernization-act"
+      },
+      "publishedAt": "2026-12-21T16:28:04.000Z",
+      "image": {
+        "url": "https://eos.org/wp-content/uploads/2026/12/Evolution_of_a_Tornado.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Eos",
+        "creditUrl": "https://eos.org/research-and-developments/congress-passes-weather-forecasting-modernization-act",
+        "alt": "Photo from the Eos story",
+        "width": 1199,
+        "height": 675
+      },
+      "score": 6
     }
   ],
-  "affirmation": "Children with severe anemia have a better chance, and pregnant women in Bauchi have a ride.",
-  "firstCount": 29,
+  "affirmation": "Over 300 lives saved in West Texas, and 80,000 neighbors pulled up chairs to the same table.",
   "counts": {
     "health": 8,
-    "science": 9,
-    "planet": 1,
-    "energy": 2,
-    "progress": 0,
-    "community": 0,
-    "wellbeing": 1,
+    "science": 8,
+    "planet": 2,
+    "energy": 8,
+    "progress": 1,
+    "community": 1,
+    "wellbeing": 0,
     "kindness": 0,
-    "animals": 1,
-    "learning": 6,
-    "women": 2,
+    "animals": 3,
+    "learning": 2,
+    "women": 0,
     "poverty": 0
   }
 }
