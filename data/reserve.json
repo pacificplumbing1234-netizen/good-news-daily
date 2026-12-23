@@ -2,6 +2,106 @@
   "items": [
     {
       "item": {
+        "id": "390db696f30b",
+        "title": "‘Feisty little things’: chiffchaffs adapt to warmer winters – by moving to Scotland",
+        "url": "https://www.theguardian.com/environment/2026/dec/23/chiffchaffs-scotland-warmer-winters-climate-crisis",
+        "sourceId": "guardian-wildlife",
+        "sourceName": "The Guardian",
+        "rssCategories": [
+          "Birds",
+          "Scotland",
+          "Wildlife",
+          "Environment",
+          "Climate crisis",
+          "UK news"
+        ],
+        "publishedAt": "2026-12-23T08:00:28.000Z",
+        "description": "Songbird’s numbers have risen 1,400% in past 30 years, in what RSPB says is nonetheless a concerning trend Chiffchaff populations have increased by more than 1,400% in Scotland over the past 30 years, in a boom that experts say is changing the sound of the country’s spring. The chiffchaff is a small, migratory, olive-brown bird, named for its distinctive onomatopoetic “chiff chaff, chiff chaff” song. Continue reading...",
+        "imageUrl": "https://i.guim.co.uk/img/media/6e44f8998787da0f2600cc4299b258c7085cb035/1068_305_2905_2325/master/2905.jpg?width=700&quality=85&auto=format&fit=max&s=d44a123d4f448f26b94c93a5181be37f"
+      },
+      "score": 7,
+      "category": "animals",
+      "reason": "Chiffchaff numbers up 1,400% across Scotland, a clear species boom",
+      "keptOn": "2026-12-23"
+    },
+    {
+      "item": {
+        "id": "afebbe6df869",
+        "title": "SpaceX scores its first double catch of Starship in Elon Musk's drive for full rocket reusability",
+        "url": "https://phys.org/news/2026-12-spacex-scores-starship-elon-musk.html",
+        "sourceId": "physorg",
+        "sourceName": "Phys.org",
+        "rssCategories": [
+          "Space Exploration"
+        ],
+        "publishedAt": "2026-12-23T06:07:50.000Z",
+        "description": "SpaceX's Starship returned from orbit into the embrace of its immense launch pad arms Tuesday, adding another first for Elon Musk's rocket repertoire: full reusability.",
+        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/spacex-starship-launch-23.jpg"
+      },
+      "score": 7,
+      "category": "science",
+      "reason": "Starship double catch marks a rocket reusability milestone",
+      "keptOn": "2026-12-23"
+    },
+    {
+      "item": {
+        "id": "b3b3ce03a2ec",
+        "title": "SpaceX completes first full recovery of Starship rocket",
+        "url": "https://www.bbc.co.uk/news/videos/cqe88v2gn5nmo",
+        "sourceId": "bbc-science-environment",
+        "sourceName": "BBC News",
+        "rssCategories": [],
+        "publishedAt": "2026-12-23T01:19:18.000Z",
+        "description": "The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered.",
+        "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8246/live/1e373bf0-fe6e-11f1-b462-6bbda1ac84cb.jpg"
+      },
+      "score": 7,
+      "category": "science",
+      "reason": "First recovery of both stages of an orbital rocket",
+      "keptOn": "2026-12-23"
+    },
+    {
+      "item": {
+        "id": "2eaa3d535a96",
+        "title": "SpaceX makes historic double catch of Starship rocket",
+        "url": "https://www.bbc.co.uk/news/videos/cq988yn96773o",
+        "sourceId": "bbc-science-environment",
+        "sourceName": "BBC News",
+        "rssCategories": [],
+        "publishedAt": "2026-12-22T20:13:34.000Z",
+        "description": "The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered.",
+        "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e7e1/live/01a34880-fe46-11f1-857b-116d6e26972c.jpg"
+      },
+      "score": 7,
+      "category": "science",
+      "reason": "First double recovery of an orbital rocket, Starship",
+      "keptOn": "2026-12-23"
+    },
+    {
+      "item": {
+        "id": "11fdf1135d3b",
+        "title": "Huge mosaic found at ‘world’s first university’ where Aristotle taught Alexander the Great",
+        "url": "https://www.theguardian.com/world/2026/dec/22/huge-mosaic-world-first-university-aristotle-taught-alexander-the-great-greece",
+        "sourceId": "guardian-science",
+        "sourceName": "The Guardian",
+        "rssCategories": [
+          "Greece",
+          "Archaeology",
+          "Europe",
+          "World news",
+          "Science"
+        ],
+        "publishedAt": "2026-12-22T11:19:18.000Z",
+        "description": "Officials in Greece say the 150 sq metre floor at Mieza is one of the finest surviving artworks of the classical era Archaeologists working at the royal gymnasium in northern Greece where Aristotle once taught Alexander the Great have unearthed a remarkable mosaic that officials have described as one of the finest surviving artworks of the classical era. Uncovered at Mieza near modern-day Naousa, the 150 sq metre floor is made of thousands of tiny natural pebbles and once adorned a fourth century BC banquet hall where Aristotle and the Macedonian elite dined with Alexander. Continue reading...",
+        "imageUrl": "https://i.guim.co.uk/img/media/be1e6ba8d13b0b40faf4cf271f049846ff15de4e/430_0_2387_1909/master/2387.jpg?width=700&quality=85&auto=format&fit=max&s=ac14bfac3d40dfa6c44bbf7ac48c4f3d"
+      },
+      "score": 7,
+      "category": "learning",
+      "reason": "Vivid archaeological find: huge classical mosaic at Aristotle's school",
+      "keptOn": "2026-12-23"
+    },
+    {
+      "item": {
         "id": "ff2fcc5580ac",
         "title": "SpaceX successfully catches booster after Starship rocket launch",
         "url": "https://www.bbc.co.uk/news/videos/cq988y3x8d04o",
@@ -35,6 +135,411 @@
       "category": "science",
       "reason": "Radio survey of 4,000 images, 20 times sharper",
       "keptOn": "2026-12-22"
+    },
+    {
+      "item": {
+        "id": "344ab73d2485",
+        "title": "Scientists discover precursor to building blocks of life on Saturn's giant moon Titan",
+        "url": "https://www.livescience.com/space/saturn/scientists-discover-precursor-to-building-blocks-of-life-on-saturns-giant-moon-titan",
+        "sourceId": "live-science",
+        "sourceName": "Live Science",
+        "rssCategories": [
+          "Saturn",
+          "Space",
+          "Astronomy",
+          "Planets"
+        ],
+        "publishedAt": "2026-12-23T10:00:00.000Z",
+        "description": "Scientists studying Saturn's largest moon, Titan, discovered evidence of a molecule that could lead to the building blocks of life.",
+        "detail": "Scientists have detected a chemical in the atmosphere of Saturn's largest moon that is a forerunner to complex organic molecules — showing a potential way that abiotic chemicals could synthesize to create the building blocks of life. The findings could hint at how life could have begun on Earth and guide the hunt for complex molecules on other planets. Titan, the largest of Saturn's nearly 300 known moons , is fascinating to astrophysicists and astrobiologists. It is the only world in the solar system, aside from Earth, to have a thick atmosphere . The distant moon also has a hydrological cycle like Earth does, except it is based on hydrocarbons, such as methane and ethane, instead of water. \"Titan is a very interesting place with lots of cool chemical environments that we can look at for both analogue to primordial Earth and also for methane-rich environments across the galaxy outside of our solar system,\" Alexander Thelen , first author of the new study and an astrochemist at Caltech, told Live Science. In the study, published Dec. 14 in The Astrophysical Journal Letters , Thelen and colleagues used the Atacama Large Millimeter/submillimeter Array (ALMA) in Chile to detect a molecule called methanimine (CH 2 NH) in Titan's atmosphere. ALMA is a radio telescope that detects light with a wavelength of about a millimeter. Chemicals emit light at particular frequencies and have unique spectral \"fingerprints.\" Through observation campaigns in 2024, 2025 and 2026, the team found the three distinctive spectral spikes that characterize methanimine — the first time this chemical has been detected on Titan. Stepping stone to the building blocks of life A 3D rendering of the organic molecules detected in Titan's atmosphere. (Image credit: NRAO/AUI/NSF) There are many questions about how life flickers into existence. Many scientists think life on Earth started through a sequence of chemical interactions that resulted in increasingly complex molecules . \"The chemistry of...",
+        "imageUrl": "https://cdn.mos.cms.futurecdn.net/aEzoCUmHJbHbHqxfQyXu86-1920-80.png"
+      },
+      "score": 6,
+      "category": "science",
+      "reason": "Discovery of a molecule linked to life's building blocks on",
+      "keptOn": "2026-12-23"
+    },
+    {
+      "item": {
+        "id": "dd2e9f322c5f",
+        "title": "A 3.7bn-year-old continental core in Botswana is rewriting plate tectonics",
+        "url": "https://www.theguardian.com/science/2026/dec/23/a-37bn-year-old-continental-core-in-botswana-is-rewriting-plate-tectonics",
+        "sourceId": "guardian-science",
+        "sourceName": "The Guardian",
+        "rssCategories": [
+          "Geology",
+          "Science",
+          "Botswana",
+          "Africa",
+          "Earthquakes",
+          "World news",
+          "Environment"
+        ],
+        "publishedAt": "2026-12-23T06:00:25.000Z",
+        "description": "Reactivated fault challenges long-held assumptions and offers geologists rare look at how continental rifts form Ancient continental plates are the most stable places on the planet, but now one of them appears to be cracking open. The discovery has been a surprise to geologists and is challenging assumptions about how plate tectonics works. In April 2017, a magnitude 6.5 earthquake shook the 3.7bn-year-old Kalahari craton in eastern Botswana. Geologists have long considered these ancient continental cores too cold, too thick and too rigid to tear apart, so what is happening? Continue...",
+        "imageUrl": "https://i.guim.co.uk/img/media/220c48b3dcfd9459c733961fa7417afff9575411/334_0_3331_2665/master/3331.jpg?width=700&quality=85&auto=format&fit=max&s=be984182de192ec7367fa0b66fe27d87"
+      },
+      "score": 6,
+      "category": "science",
+      "reason": "Geology discovery challenging how continents break apart",
+      "keptOn": "2026-12-23"
+    },
+    {
+      "item": {
+        "id": "5fec111f1c33",
+        "title": "Scientists pack nearly four million ultracold neutrons into a record-setting source",
+        "url": "https://interestingengineering.com/science/record-ultracold-neutron-storage-density",
+        "sourceId": "interesting-engineering",
+        "sourceName": "Interesting Engineering",
+        "rssCategories": [
+          "Science"
+        ],
+        "publishedAt": "2026-12-23T05:14:59.000Z",
+        "description": "A consortium of international researchers has successfully stored ultracold neutrons at the highest density ever...",
+        "detail": "A consortium of international researchers has successfully stored ultracold neutrons at the highest density ever recorded The team achieved a storage density of 273 neutrons per cubic centimeter, accumulating nearly four million neutrons using the SuperSUN, the new ultracold neutron source at the Institut Laue-Langevin (ILL) in Grenoble, France. The study led by Prof. Dr. Skyler Degenkolb opens new possibilities for precision experiments probing the fundamental properties of neutrons and the matter-antimatter imbalance in the universe. Neutrons and protons form the building blocks of atomic nuclei. Unlike neutrons that form the dense central nucleus of an atom, free neutrons are unstable and eventually decay. However, they can be trapped and stored using specially coated surfaces when their kinetic energy is reduced sufficiently. These particles are known as ultracold neutrons. Due to their extremely low energy, ultracold neutrons bounce off certain material surfaces rather than pass through them, making it possible to store them for extended periods. This makes them valuable for high-precision experiments. SuperSUN breaks storage record Developed at the ILL, the SuperSUN source has been designed to address the challenge of producing and storing larger quantities of ultracold neutrons. Researchers direct a beam of cold neutrons through liquid helium cooled to below 0.6 kelvin, or approximately −459.7°F, to generate these particles. At such extremely low temperatures, neutrons transfer almost all their kinetic energy to the helium, slowing down enough to become ultracold and be collected inside a storage vessel. The researchers used this method to achieve the record storage density. The researchers also investigated how to control the energy distribution of the stored neutrons by adjusting the time spent accumulating and holding them. “With SuperSUN, we can store ultracold neutrons at a previously unachievable density. These high-statistics measurements have forced...",
+        "imageUrl": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/nuclear-fusion.jpg"
+      },
+      "score": 6,
+      "category": "science",
+      "reason": "Record neutron density, a physics first",
+      "keptOn": "2026-12-23"
+    },
+    {
+      "item": {
+        "id": "5859270597ef",
+        "title": "Room-temperature process converts surplus sulfur into polymers without a catalyst",
+        "url": "https://phys.org/news/2026-12-room-temperature-surplus-sulfur-polymers.html",
+        "sourceId": "physorg",
+        "sourceName": "Phys.org",
+        "rssCategories": [
+          "Synthesis & Catalysis"
+        ],
+        "publishedAt": "2026-12-23T05:00:01.000Z",
+        "description": "Sulfur, a byproduct of petroleum refining, is in surplus by approximately 7 million metric tons each year. Polymerization is a feasible way of consuming this excess, but conventional reaction techniques are not environmentally benign, leaving researchers searching for an environmentally friendly way to use up excess sulfur.",
+        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/surplus-sulfur-transfo.jpg"
+      },
+      "score": 6,
+      "category": "science",
+      "reason": "Clever catalyst-free use of millions of tons of surplus sulfur",
+      "keptOn": "2026-12-23"
+    },
+    {
+      "item": {
+        "id": "40e89ca48d9d",
+        "title": "China syncs 10,621 laser elements in world first, concentrates light intensity 365x",
+        "url": "https://interestingengineering.com/science/china-10621-laser-elements-world-first",
+        "sourceId": "interesting-engineering",
+        "sourceName": "Interesting Engineering",
+        "rssCategories": [
+          "Science"
+        ],
+        "publishedAt": "2026-12-23T01:13:17.000Z",
+        "description": "A single laser beam can only deliver a limited amount of power before heat and...",
+        "detail": "A single laser beam can only deliver a limited amount of power before heat and distortions become a problem. Chinese researchers have found a way around that limit by synchronizing 10,621 optical elements into a single concentrated spot. The team comes from China’s National University of Defence Technology (NUDT) in Changsha, Hunan province. Their work could eventually contribute to high-power laser applications like fusion research. Controlling thousands of light waves The challenge optical researchers face is keeping thousands of light waves aligned. Minor temperature or mechanical changes disrupt their synchronization, weakening combined output. NUDT’s team developed a control system to tackle this problem. They built one device with an array of 10,621 elements. The researchers then simulated the disturbances that could affect the performance of the laser. A high-speed camera followed the differences between the light waves. A second device used these measurements to correct their phases and keep them synchronized. Light intensity increased dramatically. The control system increased the average laser light intensity through a tiny pinhole by 365 times. The researchers also found that continuous operation provided more stable measurements. However, a 365-fold improvement does not directly translate to an increase in the system’s total laser power. It measures the greater concentration of light at the central spot. The researchers described large-scale phase control as a major obstacle in the field. “Achieving efficient phase control of large-scale arrays involving thousands or even tens of thousands of channels is one of the key challenges that urgently needs to be addressed,” they wrote . Military or fusion? The experiment’s potential applications remain unclear. High-power laser arrays could support a number of fields, with a growing demand in military applications. A postdoctoral researcher specializing in laser nuclear physics at Peking University suggested...",
+        "imageUrl": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/laser-beam.jpg"
+      },
+      "score": 6,
+      "category": "science",
+      "reason": "World-first laser array with a stated 365x gain",
+      "keptOn": "2026-12-23"
+    },
+    {
+      "item": {
+        "id": "dabfe1804c3d",
+        "title": "AI claims another Millennium Prize Problem – the third this year",
+        "url": "https://www.newscientist.com/article/2606029-ai-claims-another-millennium-prize-problem-the-third-this-year/",
+        "sourceId": "new-scientist",
+        "sourceName": "New Scientist",
+        "rssCategories": [
+          "Mathematics",
+          "AI",
+          "Maths"
+        ],
+        "publishedAt": "2026-12-22T21:40:31.000Z",
+        "description": "With a proof almost 900 pages long, OpenAI’s team has confirmed the Birch and Swinnerton-Dyer conjecture, a revered maths problem related to elliptic curves",
+        "imageUrl": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_324940277.jpg"
+      },
+      "score": 6,
+      "category": "science",
+      "reason": "Major maths conjecture proven, a real discovery changing knowledge",
+      "keptOn": "2026-12-23"
+    },
+    {
+      "item": {
+        "id": "7c95c823c63f",
+        "title": "SpaceX catches Starship booster, setting stage for a rocket milestone",
+        "url": "https://phys.org/news/2026-12-spacex-starship-booster-stage-rocket.html",
+        "sourceId": "physorg",
+        "sourceName": "Phys.org",
+        "rssCategories": [
+          "Space Exploration"
+        ],
+        "publishedAt": "2026-12-22T21:20:01.000Z",
+        "description": "With a dramatic launch-pad grab, SpaceX took the first step toward what it hopes will be the first double recovery of its Super Heavy booster and Starship upper stage.",
+        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/spacex-catches-starshi.jpg"
+      },
+      "score": 6,
+      "category": "science",
+      "reason": "Rocket booster caught mid-air; striking space milestone",
+      "keptOn": "2026-12-23"
+    },
+    {
+      "item": {
+        "id": "8df5b18b2ee4",
+        "title": "Scientists Release First 3D Images of Solar Wind Taken By The PUNCH Mission",
+        "url": "https://www.universetoday.com/articles/scientists-release-first-3d-images-of-solar-wind",
+        "sourceId": "universe-today",
+        "sourceName": "Universe Today",
+        "rssCategories": [],
+        "publishedAt": "2026-12-22T20:58:00.000Z",
+        "description": "New visuals from NASA’s Polarimeter to Unify the Corona and Heliosphere (PUNCH) mission are making the solar wind visible through novel, three-dimensional imaging produced by the Southwest Research Institute (SwRI).",
+        "imageUrl": "https://www.universetoday.com/article_images/2026-12-15_punch_news_polarized-images-of-solar-wind_1200w_20261222_204305.jpg"
+      },
+      "score": 6,
+      "category": "science",
+      "reason": "First 3D images of solar wind, a new view",
+      "keptOn": "2026-12-23"
+    },
+    {
+      "item": {
+        "id": "368489c3354f",
+        "title": "New process turns 100% waste plastic into construction blocks at industrial scale",
+        "url": "https://techxplore.com/news/2026-12-plastic-blocks-industrial-scale.html",
+        "sourceId": "techxplore",
+        "sourceName": "Tech Xplore",
+        "rssCategories": [
+          "Materials & Manufacturing"
+        ],
+        "publishedAt": "2026-12-22T20:20:10.000Z",
+        "description": "Mass-production technology for construction materials made entirely from waste plastic has been developed and has entered the commercialization stage. A research team led by Professor Thomas Kang of the Department of Architecture and Architectural Engineering at Seoul National University College of Engineering, in collaboration with Korea Science Co. Ltd., has developed construction materials produced through extrusion using waste plastic as the sole raw material and has begun full-scale mass production.",
+        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/snu-professor-thomas-k.jpg"
+      },
+      "score": 6,
+      "category": "science",
+      "reason": "Waste plastic blocks entering mass production; copyable clever fix",
+      "keptOn": "2026-12-23"
+    },
+    {
+      "item": {
+        "id": "a3db64d6ec6f",
+        "title": "Liquid biopsy predicts cancer progression months before imaging tests",
+        "url": "https://medicalxpress.com/news/2026-12-liquid-biopsy-cancer-months-imaging.html",
+        "sourceId": "medicalxpress",
+        "sourceName": "Medical Xpress",
+        "rssCategories": [
+          "Women's health"
+        ],
+        "publishedAt": "2026-12-22T20:00:03.000Z",
+        "description": "A blood test known as a liquid biopsy can identify signs of resistance to treatment for metastatic lung and breast cancer months before disease progression appears on imaging tests. In patients with lung cancer, this early warning came about five months in advance. In breast cancer cases, detection occurred up to nine months in advance. The results come from a study conducted at Hospital Sírio-Libanês in São Paulo, Brazil, and published in Cancer Medicine.",
+        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/liquid-biopsy-predicts.jpg"
+      },
+      "score": 6,
+      "category": "health",
+      "reason": "Blood test warns cancer progression months before imaging",
+      "keptOn": "2026-12-23"
+    },
+    {
+      "item": {
+        "id": "1398cec1c209",
+        "title": "Hundreds of radio-loud supermassive black hole candidates discovered in the early universe",
+        "url": "https://phys.org/news/2026-12-hundreds-radio-loud-supermassive-black.html",
+        "sourceId": "physorg",
+        "sourceName": "Phys.org",
+        "rssCategories": [
+          "Black Holes"
+        ],
+        "publishedAt": "2026-12-22T18:20:06.000Z",
+        "description": "A total of 352 supermassive black hole candidates emitting strong radio waves have been identified in the early universe, just 800 million to 1.6 billion years after the Big Bang. By combining deep, wide-field optical images from the Subaru Telescope with observations from the U.S. radio telescope known as the Very Large Array (VLA), the research team identified distant objects that have been difficult to find using previous methods. This discovery provides new clues to understanding how supermassive black hole activity evolved in the early universe. The findings are published in The...",
+        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/large-number-of-radio.jpg"
+      },
+      "score": 6,
+      "category": "science",
+      "reason": "352 early-universe black hole candidates identified; a clear discovery count",
+      "keptOn": "2026-12-23"
+    },
+    {
+      "item": {
+        "id": "0fde95d46f18",
+        "title": "How NASA flies moon spacecraft for decades on 1 tank of fuel",
+        "url": "https://phys.org/news/2026-12-nasa-flies-moon-spacecraft-decades.html",
+        "sourceId": "physorg",
+        "sourceName": "Phys.org",
+        "rssCategories": [
+          "Space Exploration"
+        ],
+        "publishedAt": "2026-12-22T15:40:03.000Z",
+        "description": "Nearly two decades into a mission planned to last only three years, NASA's LRO (Lunar Reconnaissance Orbiter) has enough fuel left in the tank to continue exploring the moon until about 2040.",
+        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/how-nasa-flies-moon-sp.jpg"
+      },
+      "score": 6,
+      "category": "science",
+      "reason": "Spacecraft running nearly two decades on one tank",
+      "keptOn": "2026-12-23"
+    },
+    {
+      "item": {
+        "id": "fb322e5cf4b6",
+        "title": "Scientists Made Wood Glow in the Dark by Infecting It With a Fungus",
+        "url": "https://www.zmescience.com/science/news-science/scientists-made-wood-glow-in-the-dark-by-infecting-it-with-a-fungus/",
+        "sourceId": "zme-science",
+        "sourceName": "ZME Science",
+        "rssCategories": [
+          "Design",
+          "Inventions",
+          "News",
+          "fungus",
+          "glow in the dark",
+          "wood"
+        ],
+        "publishedAt": "2026-12-22T14:39:52.000Z",
+        "description": "Scientists have mastered a phenomenon once thought to be witchcraft.",
+        "imageUrl": "https://cdn.zmescience.com/wp-content/uploads/2026/12/wood-that-glows-in-the.jpg"
+      },
+      "score": 6,
+      "category": "science",
+      "reason": "Striking first: wood made to glow using a fungus",
+      "keptOn": "2026-12-23"
+    },
+    {
+      "item": {
+        "id": "e75d84633a84",
+        "title": "Newly discovered burial shaft in Egypt may hold ‘world’s first Egyptologist’",
+        "url": "https://www.scientificamerican.com/article/newly-discovered-burial-shaft-in-egypt-may-hold-worlds-first-egyptologist/",
+        "sourceId": "scientific-american",
+        "sourceName": "Scientific American",
+        "rssCategories": [],
+        "publishedAt": "2026-12-22T14:27:00.000Z",
+        "description": "Archaeologists have searched for the tomb of Prince Khaemwaset for more than 100 years"
+      },
+      "score": 6,
+      "category": "learning",
+      "reason": "Archaeological find of a long-sought tomb; vivid, moderate scale",
+      "keptOn": "2026-12-23"
+    },
+    {
+      "item": {
+        "id": "e46a75da5c63",
+        "title": "Ancient Mountain Growth Spurts May Have Sparked Complex Life",
+        "url": "https://eos.org/articles/ancient-mountain-growth-spurts-may-have-sparked-complex-life",
+        "sourceId": "eos",
+        "sourceName": "Eos",
+        "rssCategories": [
+          "News",
+          "bacteria & microbes",
+          "Earth science",
+          "Earth's crust",
+          "everything atmospheric",
+          "Great Oxidation Event",
+          "mountains",
+          "oxygen",
+          "phosphorus",
+          "plate tectonics",
+          "sediments",
+          "zircons"
+        ],
+        "publishedAt": "2026-12-22T14:12:30.000Z",
+        "description": "Two distinct jumps in the thickness of Earth’s crust over the past 3 billion years coincide with spikes in atmospheric oxygen.",
+        "detail": "Growth spurts by early Earth’s mountain ranges may have helped dump oxygen into the atmosphere and sparked the rise of complex life. A new Science Advances study reports the analysis of rocks pushed deep underground by collisions between tectonic plates when our planet’s crust thickened around 2.2 billion years ago and again roughly 700 million years ago—times that coincide with major changes in atmospheric oxygen. “There were two periods in time when…mountains were able to grow much thicker than before.” “The metamorphic record clearly indicates that there were two periods in time when the features changed irreversibly and mountains were able to grow much thicker than before,” said first author Matthijs Smit , a geologist at the University of British Columbia. The study argues that the mountain growth released phosphorus into the oceans that was used as a nutrient by cyanobacteria, leading to a sharp rise in the oxygen they produced as a by-product of photosynthesis. “With increasingly taller mountains, more material, including important biolimiting nutrients such as phosphorus, were transported to the oceans where early life had started to develop,” Smit said. Earth’s interior was much hotter 3 billion years ago; as a result, the crust was too soft and thin for towering peaks. Most landmasses were low or submerged, and key nutrients were locked away in the rocks, Smit said. But studies of rocks transformed by intense heat and pressure at the bases of many primordial mountains show the crust rapidly thickened between 2.7 billion and 2.2 billion years ago—enough to support mountains that were up to 5 kilometers (3 miles) high. That first great period of mountain growth coincides with the Great Oxidation Event , a tipping point when oxygen from cyanobacteria accumulated permanently in Earth’s atmosphere. The researchers also identified a second jump between 800 million and 700 million years ago, when Earth’s mantle had cooled enough for continental plates to stack...",
+        "imageUrl": "https://eos.org/wp-content/uploads/2026/12/norway-mountains.jpg"
+      },
+      "score": 6,
+      "category": "science",
+      "reason": "Study links Earth's crust growth spurts to oxygen and early",
+      "keptOn": "2026-12-23"
+    },
+    {
+      "item": {
+        "id": "518b52d197ee",
+        "title": "Moon rocks sealed since 1972 reveal a chemical signature unlike anything on Earth",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261222065140.htm",
+        "sourceId": "sciencedaily-science",
+        "sourceName": "ScienceDaily",
+        "rssCategories": [],
+        "publishedAt": "2026-12-22T13:59:40.000Z",
+        "description": "Scientists analyzing Apollo 17 samples discovered a mysterious sulfur signature unlike anything found on Earth. It could reveal evidence of the Moon’s ancient atmosphere or preserve chemical traces of the planetary collision that created it."
+      },
+      "score": 6,
+      "category": "science",
+      "reason": "Moon rock sulfur finding could change what we know",
+      "keptOn": "2026-12-23"
+    },
+    {
+      "item": {
+        "id": "a08d93bfa2e5",
+        "title": "Moment Space X launches and catches rocket booster from mid-air - video",
+        "url": "https://www.theguardian.com/us-news/video/2026/dec/22/moment-space-x-launches-and-catches-rocket-booster-from-mid-air-video",
+        "sourceId": "guardian-science",
+        "sourceName": "The Guardian",
+        "rssCategories": [
+          "US news",
+          "SpaceX",
+          "Elon Musk",
+          "Space"
+        ],
+        "publishedAt": "2026-12-22T13:43:20.000Z",
+        "description": "Space X successfully caught the first-stage Starship rocket booster, as the company hopes to pull off a historic 'double catch' mission. Last month, Elon Musk’s aerospace company successfully caught Starship, but the booster ended up in pieces in the Gulf of Mexico. Recovering and recycling both sections would set it apart from previous space vehicles and allow for cheaper, rapid-fire launches. The second catch is due to take place on Tuesday evening. Continue reading...",
+        "imageUrl": "https://i.guim.co.uk/img/media/57856554a79f453581d2d3d8242e18d73c1edc3c/344_0_1350_1080/master/1350.jpg?width=700&quality=85&auto=format&fit=max&s=70e17f61dc448636714651dd7a69da64"
+      },
+      "score": 6,
+      "category": "science",
+      "reason": "Striking rocket booster catch, a real space record",
+      "keptOn": "2026-12-23"
+    },
+    {
+      "item": {
+        "id": "e013c004bd0a",
+        "title": "Zebra stripes inspired a new way to make fresh water with sunlight",
+        "url": "https://www.earth.com/science/zebra-stripes-inspired-a-new-way-to-make-fresh-water-with-sunlight/",
+        "sourceId": "earth-com",
+        "sourceName": "Earth.com",
+        "rssCategories": [
+          "Science"
+        ],
+        "publishedAt": "2026-12-22T13:30:18.000Z",
+        "description": "A zebra-striped fabric makes fresh water through solar desalination and steers the salt onto cotton stripes, where it can be collected.",
+        "detail": "When seawater dries in the sun, the salt stays behind. In solar desalination devices, which use sunlight to turn salty water into fresh water, that leftover salt is a major problem. The salt crusts over the dark surface that soaks up the light, and it blocks the paths the water travels through. A new fabric with stripes modeled on a zebra’s coat handles the salt differently. Its raised stripes of black carbon fiber keep evaporating water, while the salt builds up on the lower cotton stripes beside them, where it can be collected. Instead of fighting the salt, the design turns it into a resource to recover. The fabric comes from a team led by researchers at Donghua University in Shanghai, China. Lead authors Yankuan Tian and Yifei Gong worked with scientists at the Suzhou Institute of Nano-Tech and Nano-Bionics , part of the Chinese Academy of Sciences . Researchers from the Southern University of Science and Technology in Shenzhen and Wuhan University also took part. Their main desalination test used brine, or very salty water, mixed in a lab to copy the Dead Sea, rather than water from the lake itself. Salt clogs solar desalination Freshwater shortages already threaten more than 500 million people, the authors wrote, and many regions are drying out . Seawater is plentiful, but the usual ways of removing its salt, such as distilling it with heat, cost a lot and can waste fossil energy. Solar evaporators run on sunlight instead. A dark material soaked with salty water sits in the sun. Sunlight heats it, and water evaporates from its surface, leaving the salt behind. The vapor can then be condensed and collected as fresh water. The trouble is what happens to the brine left in the material, which gets saltier until crystals form on top. Salt crystals cut the amount of sunlight the material absorbs. They also plug the tiny channels that feed water upward. Engineers have tried several fixes. Some evaporators are washed down regularly, and others are built to stir salt...",
+        "imageUrl": "https://cff2.earth.com/media-2026/2026/12/22083001/solar-desalination.jpg"
+      },
+      "score": 6,
+      "category": "science",
+      "reason": "Nature-inspired solar water idea others could copy",
+      "keptOn": "2026-12-23"
+    },
+    {
+      "item": {
+        "id": "4dddd7592a1c",
+        "title": "Euclid spots 10 possible new stellar streams in the Milky Way halo",
+        "url": "https://phys.org/news/2026-12-euclid-stellar-streams-milky-halo.html",
+        "sourceId": "physorg",
+        "sourceName": "Phys.org",
+        "rssCategories": [
+          "Galaxies & Cosmology"
+        ],
+        "publishedAt": "2026-12-22T13:00:06.000Z",
+        "description": "When a small galaxy or a globular cluster of stars orbits a large galaxy, the larger galaxy's gravity slowly pulls the smaller object apart, and its stars get strung out into a long, thin trail called a stellar stream. Astronomers have identified 10 new candidate stellar streams in the Milky Way's halo using data from the Euclid space telescope. These are thought to be remnants of globular clusters and dwarf galaxies torn apart by the Milky Way's gravity. The paper was posted to the arXiv preprint server on Dec. 8.",
+        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/euclid-spots-10-possib.jpg"
+      },
+      "score": 6,
+      "category": "science",
+      "reason": "Euclid finds ten candidate stellar streams in Milky Way",
+      "keptOn": "2026-12-23"
+    },
+    {
+      "item": {
+        "id": "fad7c03602a8",
+        "title": "Add bacteria to mosquito eggs to stop viruses. Release the bugs. Then what happens?",
+        "url": "https://www.npr.org/2026/12/22/nx-s1-6053167/dengue-mosquitoes-eggs-bacteria-wolbachia",
+        "sourceId": "npr-health",
+        "sourceName": "NPR",
+        "rssCategories": [],
+        "publishedAt": "2026-12-22T12:20:54.000Z",
+        "description": "A seven-year effort to prevent transmission of the mosquito-borne dengue virus is showing positive preliminary results.",
+        "imageUrl": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7952x5304+0+0/resize/7952x5304!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2F4f%2F19%2F47523dd544ff9ffbd5f9616436ee%2Fbrazil-mosquitoes-09277.jpg"
+      },
+      "score": 6,
+      "category": "health",
+      "reason": "Dengue bacteria method shows positive results across a region",
+      "keptOn": "2026-12-23"
     },
     {
       "item": {
@@ -125,31 +630,6 @@
     },
     {
       "item": {
-        "id": "02b545f26d8d",
-        "title": "Solar Panels Power Ohio Water Treatment Plant While Floating on its Reservoir",
-        "url": "https://www.goodnewsnetwork.org/solar-panels-power-ohio-water-treatment-plant-while-floating-on-its-reservoir/",
-        "sourceId": "gnn",
-        "sourceName": "Good News Network",
-        "rssCategories": [
-          "USA",
-          "Good Ideas",
-          "Water",
-          "Power",
-          "Ohio",
-          "Electricity",
-          "Solar",
-          "Land"
-        ],
-        "publishedAt": "2026-12-21T19:30:28.000Z",
-        "description": "Clearing two hurdles in one jump, an Ohio city has reined in a water utility’s power consumption with a floating solar panel array on its reservoir. Generating the same amount of power with half the land as a conventional solar farm, the 2 megawatt array also saved the city 3.5 acres for other real estate..."
-      },
-      "score": 6,
-      "category": "energy",
-      "reason": "Floating solar powering a whole city's water plant; a copyable",
-      "keptOn": "2026-12-22"
-    },
-    {
-      "item": {
         "id": "56586c6b89a3",
         "title": "Rare Milky Way nova erupts twice in less than a decade",
         "url": "https://phys.org/news/2026-12-rare-milky-nova-erupts-decade.html",
@@ -232,65 +712,6 @@
       "score": 6,
       "category": "science",
       "reason": "Bennu asteroid yields a missing piece of life's energy molecule",
-      "keptOn": "2026-12-22"
-    },
-    {
-      "item": {
-        "id": "5068d766a3f4",
-        "title": "Members of the public found a Roman coin hoard of 1,368 pieces buried 2,000 years ago in England, and it took two years to keep it",
-        "url": "https://www.earth.com/earth-science/worcestershire-conquest-hoard-1368-coins-saved/",
-        "sourceId": "earth-com",
-        "sourceName": "Earth.com",
-        "rssCategories": [
-          "Earth Science"
-        ],
-        "publishedAt": "2026-12-21T16:04:51.000Z",
-        "description": "A Roman coin hoard of 1,368 gold and silver coins, found by members of the public in Worcestershire in 2023, has been saved for the county after a two-year campaign.",
-        "detail": "Late in 2023, members of the public found a pot packed with coins near Leigh and Bransford, in Worcestershire, England. They reported it as treasure through the Portable Antiquities Scheme. The pot held 1,368 Iron Age and Roman gold and silver coins. According to Museums Worcestershire, they were buried around AD 55, right at the beginning of Roman Britain. On December 2, 2026, the county’s museums announced that a two-year fundraising campaign had paid off. The Worcestershire Conquest Hoard will stay in the county where it was buried. The largest hoard from Nero’s reign Museums Worcestershire calls it one of the largest coin hoards of the Roman Conquest period, roughly AD 43 to 84. It is also the largest hoard from the reign of the emperor Nero ever found in Britain. Most of the coins are silver denarii minted in Rome. The oldest date from the Roman Republic in 157 BC. The newest come from Nero’s reign, which ran from AD 54 to 68. Only one coin is gold. It is an Iron Age stater minted for the Dobunni, the local British tribe, between AD 20 and 45. The Dobunni lived in what is now Worcestershire and in neighboring counties to the south and west. Even the pot is probably local. The museum service says it was likely made at one of the pottery kilns at the foot of the Malvern Hills. A farmer’s savings at the edge of the empire? Nobody knows for certain who buried the money. The museum service says the coins almost certainly reached the region through the Roman army. Their number alone made them a very considerable sum at the time. One theory is that the hoard was the savings of a wealthy local farmer. That farmer may have earned the money by selling grain and livestock to the Roman army. Murray Andrews, a lecturer in British archaeology at the UCL Institute of Archaeology who advises on the hoard, has a similar idea. “Our initial research suggests that the hoard relates to military expenditure,” he said in remarks published by Museums Worcestershire. He mentioned...",
-        "imageUrl": "https://cff2.earth.com/media-2026/2026/12/12115330/worcestershire-conquest-hoard-roman-coins-pot.jpg"
-      },
-      "score": 6,
-      "category": "learning",
-      "reason": "Vivid Roman coin hoard saved for a county after campaign",
-      "keptOn": "2026-12-22"
-    },
-    {
-      "item": {
-        "id": "98ffb3e89139",
-        "title": "Ancient stone tools reveal a failed early human migration out of Africa",
-        "url": "https://www.thebrighterside.news/post/ancient-stone-tools-reveal-a-failed-early-human-migration-out-of-africa/",
-        "sourceId": "the-brighter-side-of-news",
-        "sourceName": "The Brighter Side of News",
-        "rssCategories": [
-          "Discoveries",
-          "Global Good",
-          "Good News",
-          "ancient drought",
-          "ancient human migration",
-          "Arabia archaeology",
-          "Climate Change",
-          "Czech Academy of Sciences",
-          "early Homo sapiens",
-          "Human Evolution",
-          "New Discoveries",
-          "Nubian Levallois",
-          "optically stimulated luminescence",
-          "out of Africa",
-          "Research",
-          "Science",
-          "southern Oman",
-          "stone tools",
-          "University of Adelaide",
-          "University of Algarve"
-        ],
-        "publishedAt": "2026-12-21T15:07:00.000Z",
-        "description": "Stone tools in southern Oman reveal an early human migration out of Africa that lasted thousands of years before worsening drought drove it to disappear.",
-        "detail": "Key Takeaways Archaeological evidence from southern Oman traces an early human expansion out of Africa between about 109,000 and 95,000 years ago. Nubian Levallois tools link the occupation to a technology that began in Africa, while sediment dating shows that southern Oman was then a wetter grassland rather than the desert seen today. The population appears to have disappeared as drought intensified, suggesting that early migrations could fail when water, habitat and adaptive technology no longer aligned. The movement of Homo sapiens out of Africa was not a single event. Archaeological and genetic evidence indicates that early humans left Africa during several periods, but only some of those expansions contributed substantially to populations living outside Africa today. Other groups may have reached new regions, survived for generations and then disappeared without leaving a detectable ancestry, part of a complex population history. A new study in Science , led by researchers at the University of Algarve and the Czech Academy of Sciences , documents one possible example. The researchers analyzed buried stone tools in southern Oman and used sediment dating to establish when the sites were occupied. The occupation dates fall between about 109,000 and 95,000 years ago. This period predates the major expansion associated with most present-day populations outside Africa, but it falls within a broader interval when early Homo sapiens were moving through the Levant and Arabia, alongside other complex human migrations. The Oman evidence does not include human DNA or skeletal remains. Instead, the researchers infer a likely connection to Africa from the technology used to manufacture the tools, the geographic distribution of that technology and the age of the sediments in which the artifacts were found. The archaeological excavation team at a field site in southern Oman. (CREDIT: University of Algarve) Nubian Levallois tools provide the connection The relevant technology...",
-        "imageUrl": "https://www.thebrighterside.news/uploads/2026/12/migration.png?auto=webp"
-      },
-      "score": 6,
-      "category": "learning",
-      "reason": "Archaeology discovery reshapes what we know about early human migration",
       "keptOn": "2026-12-22"
     },
     {
@@ -427,831 +848,640 @@
     },
     {
       "item": {
-        "id": "94f959bba2d2",
-        "title": "'Exomoons' thought to orbit planets beyond the solar system could be places to look for alien life",
-        "url": "https://phys.org/news/2026-12-exomoons-thought-orbit-planets-solar.html",
-        "sourceId": "physorg",
-        "sourceName": "Phys.org",
+        "id": "34fa4821ab66",
+        "title": "Scientists have built a Christmas tree from 39 atoms – and it lights up",
+        "url": "https://www.energylivenews.com/2026/12/23/scientists-have-built-a-christmas-tree-from-39-atoms-and-it-lights-up/",
+        "sourceId": "energy-live-news",
+        "sourceName": "Energy Live News",
         "rssCategories": [
-          "Exoplanets & Astrobiology"
+          "Low Carbon",
+          "Science & Digital",
+          "carbon",
+          "Europe",
+          "Physics",
+          "quantum physics",
+          "research",
+          "science",
+          "scientific"
         ],
-        "publishedAt": "2026-12-18T00:40:06.000Z",
-        "description": "In December 2026, astronomers claimed the detection of three exomoons—moons orbiting a distant exoplanet. The findings are published in The Astrophysical Journal Letters. If confirmed, this finding would show that moons orbiting planets are not limited to our solar system.",
-        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/an-illustration-of-a-l-1.jpg"
+        "publishedAt": "2026-12-23T11:00:00.000Z",
+        "description": "European researchers have built a one-nanometre Christmas tree from 39 carbon atoms that glows in different colours",
+        "detail": "A very unique Christmas tree has been created in Portugal – entirely using quantum physics and smaller than a human hair. Researchers from the International Iberian Nanotechnology Laboratory (INL, Portugal), Empa (Switzerland), TU Dresden and the Max Planck Institute of Microstructure Physics (Germany) have created a tiny Christmas tree consisting of just 39 carbon atoms and measuring approximately one nanometer in height. Viewed using two microscopes and controlled with voltage, the ‘tree’ of molecules can even light up in different colours depending on the voltage applied. Wenze Gao, one of the researchers at Empa, said: “What fascinates me is that we can draw an entirely new molecular structure on a piece of paper, develop a chemical strategy to produce it, and ultimately verify its structure and quantum properties with atomic precision. The Christmas tree is a playful illustration of how far we have come in controlling matter at the atomic scale,” The researchers say that ‘Christmascene’ also serves as a reminder that science is driven not only by technological ambitions, but also by curiosity, creativity and the simple pleasure of discovering something new. To view the Christmas tree in action, click here."
       },
-      "score": 6,
+      "score": 5,
       "category": "science",
-      "reason": "Claimed exomoon detections, a space discovery; unconfirmed, date odd",
-      "keptOn": "2026-12-18"
+      "reason": "Lovely nanoscale feat, but a curiosity with no wide reach",
+      "keptOn": "2026-12-23"
     },
     {
       "item": {
-        "id": "063ff4740ae7",
-        "title": "Fossil burrow in Germany yields nearly complete tetrapod skeleton from 294 million years ago",
-        "url": "https://phys.org/news/2026-12-fossil-burrow-germany-yields-tetrapod.html",
-        "sourceId": "physorg",
-        "sourceName": "Phys.org",
+        "id": "f172164d6f8a",
+        "title": "Italy awards 12 GW of battery storage in record 2028 Capacity Market auction",
+        "url": "https://www.ess-news.com/2026/12/23/italy-awards-12-gw-of-battery-storage-in-record-2028-capacity-market-auction/",
+        "sourceId": "ess-news",
+        "sourceName": "ESS News",
         "rssCategories": [
-          "Paleontology & Fossils"
+          "Grid-scale",
+          "Revenue streams"
         ],
-        "publishedAt": "2026-12-17T20:50:02.000Z",
-        "description": "An extraordinary fossil discovery at the Bromacker fossil site in Thuringia offers new insights into the behavior of early tetrapods: the skeleton of an approximately one-meter-long Diadectes absitus was discovered in the fossilized fill of a burrow. The find shows that large terrestrial vertebrates were using burrows and underground chambers as early as 294 million years ago—around 40 million years earlier than previously documented by comparable fossils.",
-        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/bromacker-early-tetrap-1.jpg"
-      },
-      "score": 6,
-      "category": "science",
-      "reason": "Fossil find pushes early burrowing back 40 million years",
-      "keptOn": "2026-12-18"
-    },
-    {
-      "item": {
-        "id": "c7d1a1f13fee",
-        "title": "Part of the pituitary gland originated as a paired organ in the mouth, fish fossils suggest",
-        "url": "https://phys.org/news/2026-12-pituitary-gland-paired-mouth-fish.html",
-        "sourceId": "physorg",
-        "sourceName": "Phys.org",
-        "rssCategories": [
-          "Paleontology & Fossils"
-        ],
-        "publishedAt": "2026-12-17T16:20:13.000Z",
-        "description": "Uncovering fundamental new insights into the anatomy and evolutionary history of a key organ in vertebrates, including humans, is a rare feat in 21st-century biology. A Czech-led international research team has just achieved that. In a study published in Nature, researchers demonstrate that the glandular part of the pituitary originated as a paired structure on the roof of the mouth.",
-        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/evolutionary-discovery.jpg"
-      },
-      "score": 6,
-      "category": "science",
-      "reason": "Fossils show a key vertebrate gland's origin, changing textbook anatomy",
-      "keptOn": "2026-12-18"
-    },
-    {
-      "item": {
-        "id": "ad08f1453c71",
-        "title": "Ancient galaxy holds gas made almost entirely of material from the Big Bang",
-        "url": "https://www.earth.com/space/ancient-galaxy-holds-gas-made-almost-entirely-of-material-from-the-big-bang/",
-        "sourceId": "earth-com",
-        "sourceName": "Earth.com",
-        "rssCategories": [
-          "Space"
-        ],
-        "publishedAt": "2026-12-17T14:07:22.000Z",
-        "description": "Astronomers found a pristine galaxy with 11,000 times less carbon than the Sun, seen just 1.1 billion years after the Big Bang.",
-        "detail": "The carbon in your body and the oxygen you breathe were all made in stars . Prior to the formation of the first stars, the universe was essentially just hydrogen and helium. Astronomers have now found a small, nearly pristine galaxy whose gas is still pretty much like that. It’s seen as it was about 1.1 billion years after the Big Bang. The gas has a carbon-to-hydrogen ratio about 11,000 times lower than the Sun’s, the lowest yet measured in a cloud of this type. The galaxy’s chemistry may well be our most direct record of what some of the very first stars left behind. The galaxy, UMP-DLA-1, was discovered by an international team. The study was co-led by Sarah Bosman of Heidelberg University and Frederick Davies of the Max Planck Institute for Astronomy . Sarah Bosman is also based at the Max Planck Institute. UMP-DLA-1 is far too faint to be seen at all in its own starlight. So the team looked at the gas instead. Reading a quasar’s light To do that they used a much brighter object behind the galaxy. That’s a quasar, the intensely bright center of a galaxy powered by gas falling toward a supermassive black hole. The quasar, J1941-4500, is a bit farther away than the galaxy and in pretty much the same direction. The quasar’s light passes through the gas in the galaxy. Each element in that gas will absorb its own very narrow slice of color. Spread that light out into a full rainbow. The missing bits show you which elements are in the gas and how much of each. To do this, the team used GHOST , a new instrument on the Gemini South telescope in Chile, operated by NSF NOIRLab . The researchers describe GHOST as the most sensitive high-resolution spectrograph ever built. Plainly speaking, GHOST can split even faint light into very fine slices of color. The quasar was observed over four nights in 2025, and in total GHOST collected about 5.8 hours of light. Finding the pristine galaxy by luck The team wasn’t looking for this galaxy at all. They were just doing a survey of...",
-        "imageUrl": "https://cff2.earth.com/media-2026/2026/12/17090319/UMP-DLA-1.jpg"
-      },
-      "score": 6,
-      "category": "science",
-      "reason": "Pristine Big Bang gas galaxy; a discovery changing knowledge",
-      "keptOn": "2026-12-18"
-    },
-    {
-      "item": {
-        "id": "b112699390d4",
-        "title": "NASA’s IMAP finds a previously unseen structure hiding at the edge of the solar system",
-        "url": "https://www.thebrighterside.news/post/nasas-imap-finds-a-previously-unseen-structure-hiding-at-the-edge-of-the-solar-system/",
-        "sourceId": "the-brighter-side-of-news",
-        "sourceName": "The Brighter Side of News",
-        "rssCategories": [
-          "Discoveries",
-          "Global Good",
-          "Good News",
-          "Space",
-          "Astrophysics",
-          "Cosmic Rays",
-          "ENA",
-          "Energetic neutral atoms",
-          "heliopause",
-          "heliosphere",
-          "Heliotail",
-          "IBEX",
-          "interstellar medium",
-          "interstellar space",
-          "NASA IMAP",
-          "Parker Solar Probe",
-          "Research",
-          "Science",
-          "Solar System",
-          "solar wind",
-          "Space News",
-          "Space Weather"
-        ],
-        "publishedAt": "2026-12-17T12:51:00.000Z",
-        "description": "NASA’s IMAP mission has mapped new structures at the heliosphere, revealing a scalloped boundary, a mysterious tail feature, and a narrower ENA ribbon.",
-        "detail": "NASA’s IMAP mission has revealed previously unseen structures at the edge of the heliosphere, the bubble carved by the solar wind. A wispy filament, a new tail feature, and a narrower energetic-neutral-atom ribbon suggest that the boundary is scalloped, shifting, and shaped by turbulence. The maps improve estimates of how the heliosphere shields the planets from cosmic radiation, while leaving the exact cause of some structures unresolved. We live inside a bubble we cannot see. The solar wind pushes outward from the Sun, filling space with charged particles and magnetic fields until it meets the thin, hostile soup between stars. That frontier, the heliosphere, is our first line of defense against galactic cosmic rays. It is also one of the least familiar places in our own cosmic neighborhood. Astronomers can study galaxies billions of light-years away with relative confidence, yet the edge of our solar system has long looked like a smudged watercolor. Earlier maps from NASA’s Interstellar Boundary Explorer , or IBEX, showed broad ribbons and lobes but not the fine-grained geography. The older IBEX maps tracked change in the heliotail, but they could not settle whether the whole structure looked more like a sphere, a teardrop, or a windsock caught in a crosswind. That uncertainty matters because the heliosphere filters radiation, and its size changes with solar activity. A clearer map improves estimates of the radiation faced by spacecraft and planets. Earlier solar-edge mapping shows that the Sun’s boundary can move. IMAP brings a sharper camera to an invisible frontier NASA’s Interstellar Mapping and Acceleration Probe reached its operating location near the Sun-Earth L1 point in early 2026, about a million miles sunward of Earth. From there, its instruments watch particles arriving from the solar wind and the interstellar medium. Primary science began Feb. 1, after launch in September 2025. IMAP’s crucial trick is to detect energetic neutral atoms, or ENAs. These...",
-        "imageUrl": "https://www.thebrighterside.news/uploads/2026/12/filament-1.jpg?auto=webp"
-      },
-      "score": 6,
-      "category": "science",
-      "reason": "NASA maps previously unseen structures at the solar system's edge",
-      "keptOn": "2026-12-18"
-    },
-    {
-      "item": {
-        "id": "221cac6928c7",
-        "title": "Heaviest known 'sleeping' black hole may be a relic of the young Milky Way",
-        "url": "https://phys.org/news/2026-12-heaviest-black-hole-relic-young.html",
-        "sourceId": "physorg",
-        "sourceName": "Phys.org",
-        "rssCategories": [
-          "Black Holes"
-        ],
-        "publishedAt": "2026-12-17T12:40:04.000Z",
-        "description": "Most stellar-mass black holes detected in the Milky Way so far are pulling material from their companion stars in binary systems. They are primarily spotted because of their X-ray emission. But there are also inactive, nonaccreting or \"dormant\" black holes. These black holes are expected to outnumber the X-ray binary black holes, but far fewer have been found because they emit little to no light. Their presence can be inferred only from the gravitational tug they exert on their companions.",
-        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/heaviest-known-sleepin.jpg"
-      },
-      "score": 6,
-      "category": "science",
-      "reason": "Heaviest dormant black hole found, a notable record",
-      "keptOn": "2026-12-18"
-    },
-    {
-      "item": {
-        "id": "319e8c341469",
-        "title": "Webb finds unexpected flares among young worlds in Orion",
-        "url": "https://www.earth.com/space/webb-finds-unexpected-flares-among-young-worlds-in-orion/",
-        "sourceId": "earth-com",
-        "sourceName": "Earth.com",
-        "rssCategories": [
-          "Space"
-        ],
-        "publishedAt": "2026-12-17T07:36:02.000Z",
-        "description": "In 36 hours of watching Orion, Webb recorded what is likely the first flare from a planet-mass world, plus dusty dips and possible moons.",
-        "detail": "Astronomers routinely see stars flare, sending out intense bursts of light. In the Orion Nebula, the James Webb Space Telescope spotted a brief burst of infrared light that may be a flare from a young world about nine times Jupiter’s mass. If that interpretation holds, it would likely be the first reported flare from a planetary-mass world. Webb caught the burst while monitoring about 40 objects with estimated masses in the planetary range, more than doubling the number of such objects with published brightness records. Mary Anne Limbach, an assistant research scientist at the University of Michigan , led the survey. In an interview with Earth.com, Limbach said her team had predicted most of what it found fairly accurately. “Flares on free-floating planets were the one thing we did not expect – nor had they previously been predicted on planetary-mass worlds by any other studies,” she said. Free-floating planets are worlds that drift through space without orbiting a star. The team estimated each object’s mass by comparing its brightness with models of how young objects cool over time. Hundreds of worlds at once Limbach said this was the first time Webb had monitored how the brightness of objects in a young star-forming region changed over time. Her team aimed the telescope’s near-infrared camera at the Orion Nebula Cluster, a dense group of newborn stars more than 1,000 light-years from Earth. The part of the cluster that Webb observed is about 1 million years old. At that age, planets and brown dwarfs, which are sometimes called failed stars , are still hot from their formation. They give off enough infrared light for Webb to measure. Webb observed one small patch of the cluster from September 24 to 28, 2025. It watched for two periods of about 18 hours each and took a new image about once a minute. The patch is less than one light-year across, yet it is crowded with young objects. The team detected about 500 of them and built a record of changing brightness for...",
-        "imageUrl": "https://cff2.earth.com/media-2026/2026/12/17083448/Orion-flares.jpg"
-      },
-      "score": 6,
-      "category": "science",
-      "reason": "Webb spots likely first flare from a planet-mass world",
-      "keptOn": "2026-12-18"
-    },
-    {
-      "item": {
-        "id": "4e27ec7ac733",
-        "title": "Pace Digitek commissions 1.37 GWh of BESS capacity under MSEDCL project",
-        "url": "https://www.pv-magazine-india.com/2026/12/22/pace-digitek-1-37-gwh-bess-msedcl-project/",
-        "sourceId": "pv-magazine-india",
-        "sourceName": "pv magazine India",
-        "rssCategories": [
-          "Applications & Installations",
-          "Energy Storage",
-          "Highlights",
-          "Utility-scale"
-        ],
-        "publishedAt": "2026-12-22T11:02:09.000Z",
-        "description": "Pace Digitek Ltd has commissioned 1.37 GWh of battery energy storage system (BESS) capacity under its project with Maharashtra State Electricity Distribution Co. Ltd (MSEDCL), marking a key achievement in its energy storage business.",
-        "detail": "Pace Digitek Ltd has successfully commissioned 1.37 GWh of battery energy storage system (BESS) capacity under its project with Maharashtra State Electricity Distribution Co. Ltd (MSEDCL), marking a key achievement in its energy storage business. The commissioning adds to Maharashtra’s decentralised energy storage capacity, supporting the state’s power distribution network and the integration of renewable energy. CRISIL’s Report on Indian Power Distribution Sector, dated December 1, 2026, identifies MSEDCL as the first power distribution utility in India to achieve 1 GWh of decentralised battery energy storage capacity. “Executing decentralised storage projects at this scale requires strong project management, system integration and on-ground execution capabilities. The experience gained through this project strengthens our ability to deliver complex energy storage solutions and pursue opportunities across India’s evolving BESS market,” said Venugopalrao Maddisetty, Chairman & Managing Director, Pace Digitek Ltd. Pace Digitek has an integrated presence across the BESS value chain, spanning manufacturing, system supply, EPC and long-term operations and maintenance. Its in-house BESS manufacturing capacity of 5 GWh is being expanded to 10 GWh, strengthening its ability to serve the growing demand for energy storage solutions. The company has an executable BESS project portfolio of 7.37 GWh."
+        "publishedAt": "2026-12-23T09:45:00.000Z",
+        "description": "Battery energy storage systems captured roughly 70% of all newly contracted capacity in Terna's 2028 Capacity Market auction, though fierce competition from projects excluded from the MACSE tender crushed southern clearing prices.",
+        "detail": "Italy awarded 35.8 GW of existing capacity, measured as de-rated or “capacity available in probability” (CDP), equal to roughly 57.5 GW of nameplate capacity, in its 2028 capacity market auction held December 21–22 (known as CM28). Battery storage was a major winner, with the auction contracting 12 GW of nominal capacity (4.5 GW of CDP). Terna credited this to “a strong acceleration in permitting procedures.” The auction also contracted 6.4 GW of newly permitted CDP (around 14.4 GW nominal) and 1.9 GW of foreign CDP. In a statement, grid operator Terna noted that the volume of new capacity is the highest recorded in any Italian capacity market auction to date. Explainer: In its simplest form, Italy’s Capacity Market run by Terna is a reliability tender that pays not for electricity generated, but a fixed annual fee paid to generation to be built and available when the grid needs them (for up to 15 years for new projects), while letting owners keep their revenues from trading on the open power market. It is separate from MACSE, Italy’s other major storage tender . In terms of paying for actual MW, because batteries cannot discharge indefinitely, Terna discounts their nameplate power rating to reflect how much firm capacity they can reliably deliver during a grid crunch. Under this “de-rating” system (known in Italy as capacità disponibile in probabilità, aka CDP), the 12 GW figure becomes 4.5 GW of firm capacity, representing roughly 70% of all new capacity contracted in the auction. Regions Northern Italy dominated the results, securing 21.19 GW of existing capacity at a clearing price of €48,000/MW/year. For newly permitted capacity, the North cleared 3.86 GW at €86,000/MW/year. Total demand of 67 GW of CDP was fully met, factoring in capacity already locked in under multi-year contracts from earlier auctions, the 2028 MACSE storage auction, renewables, and distributed generation. The contracted facilities are scheduled to enter service in 2028, adding to the..."
       },
       "score": 5,
       "category": "energy",
-      "reason": "Commissioned storage project; ordinary, one company",
-      "keptOn": "2026-12-22"
+      "reason": "Record battery auction award; contracts, not yet built.",
+      "keptOn": "2026-12-23"
     },
     {
       "item": {
-        "id": "d440f817e678",
-        "title": "1,800-year-old Roman dagger found in Portugal was the same type used to kill Julius Caesar",
-        "url": "https://www.livescience.com/archaeology/romans/1-800-year-old-roman-dagger-found-in-portugal-was-the-same-type-used-to-kill-julius-caesar",
-        "sourceId": "live-science",
-        "sourceName": "Live Science",
+        "id": "e22df1220912",
+        "title": "Inside a 17,000-year-old hunter-gatherer dwelling",
+        "url": "https://www.archaeology.wiki/blog/2026/12/23/inside-a-17000-year-old-hunter-gatherer-dwelling/",
+        "sourceId": "archaeology-wiki",
+        "sourceName": "Archaeology Wiki",
         "rssCategories": [
-          "Romans",
-          "Archaeology"
+          "News",
+          "subsistence strategies",
+          "La Garma Cave",
+          "prehistoric dwellings",
+          "spain",
+          "hunter-gatherers",
+          "Zooarchaeology",
+          "Upper Palaeolithic",
+          "Cantabria",
+          "spatial analysis",
+          "Magdalenian"
         ],
-        "publishedAt": "2026-12-22T11:00:00.000Z",
-        "description": "A rare 1,800 year-old dagger has been discovered at a site in Portugal that was likely a rural Roman farmstead.",
-        "detail": "Archaeologists in Portugal have discovered a 1,800-year-old Roman dagger in what was likely a rural Roman settlement — possibly the residence of a legionary or auxiliary veteran. The Romans called this type of iron dagger a \"pugio,\" Pedro Vaz, an independent archaeologist who excavated the site, told Live Science in an email. It was found next to the Chapel of São Geraldo, a 12th-century cathedral in the village of Valpereiro in northeastern Portugal. Vaz found the dagger while conducting archaeological work prior to a renovation project at a nearby school, representatives of the Municipality of Alfândega da Fé said in a statement . He also found the remains of Roman-era pottery, coins and glass, according to the statement. Archaeologists also found Roman-era ceramics and glass at the site in Portugal. (Image credit: Município de Alfândega da Fe ) The dagger dates to sometime between the mid-second and early third century, when the site was likely a rural Roman settlement, Vaz said. He noted that the weapon \"was likely used as a sidearm by a Roman soldier or a local inhabitant of the settlement.\" The settlement and dagger date to a time when the Roman Empire controlled the entire Iberian Peninsula, including all of Portugal. The empire was immense at that time, with Roman rule extending from the Middle East to northern England, encompassing much of Europe. The newfound weapon is a type of iron dagger that the Romans called a \"pugio.\" (Image credit: Município de Alfândega da Fe ) Related stories Metal detectorist finds 2,000-year-old dagger wielded by Roman soldier in battle with Rhaetians 'Rusty lump' turns out to be 2,000-year-old silver dagger used by Roman soldier Lasers reveal Roman-era circus in Spain where 5,000 spectators watched horse-drawn chariot races The pugio was commonly used by Roman soldiers between the second century B.C. and the third century A.D., researchers Marco Saliola and Fabrizio Casprini wrote in their book \" Pugio - Gladius Brevis Est:...",
-        "imageUrl": "https://cdn.mos.cms.futurecdn.net/TmrbaEMFmeskvDmbuAizCK-1920-80.png"
+        "publishedAt": "2026-12-23T09:40:21.000Z",
+        "description": "A new study of La Garma Cave in northern Spain provides insights into the subsistence strategies and everyday activities of hunter-gatherers.",
+        "imageUrl": "https://www.archaeology.wiki/wp-content/uploads/2026/12/La_Garma.jpg"
       },
       "score": 5,
       "category": "learning",
-      "reason": "Vivid find, but a single dagger; limited scale",
-      "keptOn": "2026-12-22"
+      "reason": "Cave dwelling study, interesting but modest scale",
+      "keptOn": "2026-12-23"
     },
     {
       "item": {
-        "id": "2f219fe51284",
-        "title": "MIT engineers use AI to reduce wear and tear in green hydrogen production",
-        "url": "https://news.mit.edu/2026/mit-engineers-use-ai-reduce-wear-and-tear-green-hydrogen-production-1222",
-        "sourceId": "mit-news",
-        "sourceName": "MIT News",
+        "id": "f308f9e1e72b",
+        "title": "How North Bali’s Boat Captains and a Coastal Village are Regrowing Broken Coral Off Lovina",
+        "url": "https://happyeconews.com/how-north-balis-boat-captains-and-a-coastal-village-are-regrowing-broken-coral-off-lovina/",
+        "sourceId": "happy-eco-news",
+        "sourceName": "Happy Eco News",
         "rssCategories": [
-          "Research",
-          "Artificial intelligence",
-          "Energy",
-          "Renewable energy",
-          "Sustainability",
-          "Emissions",
-          "Computer modeling",
-          "Computer science and technology",
-          "Cleaner industry",
-          "Manufacturing",
-          "Transportation",
-          "Industry",
-          "Materials science and engineering",
-          "Nuclear science and engineering",
-          "DMSE",
-          "School of Engineering",
-          "National Science Foundation (NSF)"
+          "Contributed Articles",
+          "Southeast Asia"
         ],
-        "publishedAt": "2026-12-22T10:00:00.000Z",
-        "description": "A new system navigates fluctuating conditions to determine how hydrogen electrolyzers should ramp up or down, minimizing materials degradation.",
-        "detail": "Hydrogen made from clean electricity could help decarbonize high-emissions sectors like transportation, steelmaking, and fertilizer production. But when hydrogen-producing electrolyzers are paired with intermittent renewable energy, they have to be ramped up or down depending on factors like electricity prices, energy demand, and the availability and charge state of battery systems. Rapid ramping causes the devices to wear down more quickly, which has led to shorter lifetimes and worse performance in the field, limiting their impact. Now MIT researchers have developed an artificial intelligence-powered approach that optimizes the operation of electrochemical systems like water electrolyzers while minimizing degradation. The AI models learn how frequent ramp-ups and restarts degrade materials in the device over time and how to balance that degradation with factors like electricity prices and production demand. In a new paper in Nature Chemical Engineering , the researchers showed their approach could be used to control the operation of a hydrogen electrolyzer, reducing material degradation by about 60 percent compared with a model that factored in electricity cost alone. The researchers say the reinforcement learning inspired approach potentially holds value for controlling other types of electrochemical systems beyond electrolyzers, like batteries. “What we created is basically a custom software brain for physical electrochemical systems,” explains Ju Li, MIT’s Carl Richard Soderberg Professor in Power Engineering and a professor of nuclear science and engineering and materials science and engineering. “It balances competing demands, so it shuts off the electrolyzer when electricity is too expensive and starts it up when electricity is cheap. But it doesn’t start or stop the electrolyzer too quickly, because that causes degradation. It’s similar to the models that learn to play video games, except in this case the AI engine is controlling a real device.” Joining Li...",
-        "imageUrl": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT-Hydrogen-Scheduling-01-press.jpg?itok=xQaqdHJe"
+        "publishedAt": "2026-12-23T09:00:00.000Z",
+        "description": "Happy Eco News How North Bali’s Boat Captains and a Coastal Village are Regrowing Broken Coral Off Lovina Environmental education moves beyond the classroom in Coastlove’s Young Changemakers Program, where Miami teens explored Crandon Park through hands-on, community-rooted learning.",
+        "detail": "Happy Eco News How North Bali’s Boat Captains and a Coastal Village are Regrowing Broken Coral Off Lovina Reading Time: 3 minutes Every storm and shift in ocean swell along Bali’s north coast snaps branching coral off the reef, and most of the broken pieces left on shifting sand and rubble get buried or smothered by algae before they can reattach. In Desa Kalibukbuk, Lovina, a local conservation team decided six years ago to stop letting those broken fragments die. Yayasan Banyumilir Manik Segara was born from the awareness of the alarming condition of Indonesia’s coral reefs. Reef degradation threatens not only marine biodiversity but also the livelihoods of coastal communities that depend on marine resources, and the foundation set out to be an agent of change in coral reef conservation. The foundation’s tagline is Ngaliraken Huluning Segara. Since 2020, Yayasan Banyumilir Manik Segara and local divers have been gathering naturally broken coral from the seafloor in front of their village and nursing it back to health. They call the project Bank Coral Banyumilir. Rather than cutting fragments from healthy living colonies, the team only rescues pieces that waves, currents, or natural shifting have already detached. The team ties those rescued pieces to underwater ropes and places them on custom-built structures: upright coral trees, arched domes, long nursery tables, and recycled glass-bottle-and-cement frames sitting in 3-8 meters of water. Shallow enough for sunlight to drive coral growth, the nursery currently holds around 500 active fragments across two publicly mapped restoration zones, a core coral bank of about 8,217 square meters and the neighboring Jalapati zone of about 3,108 square meters, tracked online through Reef Watch . Rescued coral fragments are tied to ropes and placed on coral trees, domes, nursery tables, and recycled glass-bottle-and-cement frames in 3-8 meters of water, with around 500 active fragments tracked online across two mapped...",
+        "imageUrl": "https://happyeconews.com/wp-content/uploads/2026/12/bdc-coral-nursery-tree-frame-divers.jpg"
+      },
+      "score": 5,
+      "category": "planet",
+      "reason": "Reef regrowth with no stated scale; garbled text",
+      "keptOn": "2026-12-23"
+    },
+    {
+      "item": {
+        "id": "52627c717cea",
+        "title": "Italy awards 5 GW of solar and wind capacity in FerX auction",
+        "url": "https://www.pv-magazine.com/2026/12/23/italy-awards-5-gw-of-solar-and-wind-capacity-in-ferx-auction/",
+        "sourceId": "pv-magazine",
+        "sourceName": "pv magazine",
+        "rssCategories": [
+          "Markets & Policy",
+          "Policy",
+          "Utility-scale"
+        ],
+        "publishedAt": "2026-12-23T08:48:02.000Z",
+        "description": "Italy has awarded 3.65 GW of solar capacity and 1.42 GW of wind power in the first competitive procedures under its final FerX scheme, with weighted average award prices of €61.39 ($65.54)/MWh for standard solar PV and €71.418/MWh for projects qualifying under the Net Zero Industry Act (NZIA).",
+        "detail": "The first competitive procedures under Italy’s final FerX scheme awarded more than 5 GW across 320 standard solar plants totaling 3.4 GW, 19 NZIA-qualified solar plants totaling 254 MW, and 47 wind farms totaling 1.42 GW. The weighted average award prices were €61.386/MWh for standard solar, €71.418/MWh for NZIA solar and €84.799/MWh for wind, representing average discounts of 38.658%, 28.633% and 15.261%, respectively. The minimum and maximum award prices were €51.90/MWh and €68.78/MWh for PV, €66/MWh and €77.17/MWh for NZIA solar, and €71.999/MWh and €89.40/MWh for wind power. Almost all successful solar PV projects are new installations, with only one involving an upgrade. For wind farms, almost one-third of the awarded capacity relates to complete repowering projects. The summary table provides the available capacity quota, the number and capacity of projects registered and admitted to the rankings, the supply and demand curves for each project category, information on the provincial distribution of capacity and successful applications, and summary tables showing the effects of applying location coefficients in the formation of the rankings. For projects admitted to the rankings, publication of the results constitutes notification of a successful outcome. The 30-day deadline for providing the final guarantee and the deadlines for commissioning the plants begin from this notification. Applications for access to the support mechanism for successful projects must be submitted through the FerX final scheme portal within 90 days of commissioning. Failure to meet this deadline results in loss of entitlement to the award price, removal from the rankings and enforcement of the guarantee. The Energy Services Operator (GSE) will announce in the coming days when the application function will become available and when the 90-day deadline will begin for projects that entered operation before that date."
+      },
+      "score": 5,
+      "category": "energy",
+      "reason": "Auction awards only, nothing built yet",
+      "keptOn": "2026-12-23"
+    },
+    {
+      "item": {
+        "id": "384152b58135",
+        "title": "A 750-year-old lime from the Judean Desert",
+        "url": "https://www.archaeology.wiki/blog/2026/12/23/a-750-year-old-lime-from-the-judean-desert/",
+        "sourceId": "archaeology-wiki",
+        "sourceName": "Archaeology Wiki",
+        "rssCategories": [
+          "News",
+          "Israel Antiquities Authority",
+          "Middle Ages",
+          "Archaeobotany",
+          "Judean Desert",
+          "trade routes",
+          "Bar-Ilan University",
+          "Nahal Hever",
+          "citrus fruits",
+          "key lime",
+          "medieval agriculture"
+        ],
+        "publishedAt": "2026-12-23T08:44:55.000Z",
+        "description": "Researchers have identified a dried citrus fruit recovered from a cave in the Judean Desert dating to the second half of the 13th century.",
+        "imageUrl": "https://www.archaeology.wiki/wp-content/uploads/2026/12/Key-Lime.jpg"
+      },
+      "score": 5,
+      "category": "learning",
+      "reason": "Preserved fruit find, vivid but a single small artifact",
+      "keptOn": "2026-12-23"
+    },
+    {
+      "item": {
+        "id": "e8b0fac86f7a",
+        "title": "Mistletoe genome claims Guinness World Records title",
+        "url": "https://news.exeter.ac.uk/uncategorized/mistletoe-genome-claims-guinness-world-records-title/",
+        "sourceId": "university-of-exeter",
+        "sourceName": "University of Exeter",
+        "rssCategories": [
+          "Biosciences",
+          "Environment",
+          "Faculty of Health and Life Sciences",
+          "Research news",
+          "Science",
+          "Tech",
+          "Top stories",
+          "Uncategorized"
+        ],
+        "publishedAt": "2026-12-23T08:00:00.000Z",
+        "description": "European mistletoe (Viscum album) has been awarded a Guinness World Records title for possessing the... Mistletoe genome claims Guinness World Records title appeared first on University of Exeter News.",
+        "detail": "European mistletoe ( Viscum album ) has been awarded a Guinness World Records title for possessing the largest genome ever sequenced and assembled at chromosome scale. The record recognises a landmark achievement made possible by the exceptional DNA sequencing and genome assembly scientists at the Wellcome Sanger Institute and the University of Edinburgh as part of the Darwin Tree of Life Programme funded by the Wellcome Trust. Together with scientists from the Royal Botanic Gardens, Kew, The University of Exeter, Queen Mary University of London, and the University of Sussex, the team is now focused on decoding the secrets of the extraordinary genome of this familiar festive plant. Understanding genome size can help scientists investigate how species grow, adapt and respond to environmental change. Containing more than 30 times as much DNA as the human genome, a single mistletoe cell holds around 60 metres of DNA. Stretched out, that would extend far beyond the height of the Leaning Tower of Pisa. The previous record-holder was the South American lungfish at 91 billion letters. Dr Hans-Wilhelm Nuetzmann , of the University of Exeter, said: “It’s really fascinating that this massive genome fits into something as small as a nucleus. DNA has to be compacted in ways unknown to us to squeeze into the nucleus, and that’s what we’re studying now. Many plants that are important to us, such as wheat or some trees, have genomes much larger than the human genome. So, understanding the mechanisms of genome organisation at the extreme size range – both very large and very small – will help us to predict how plants including our crops will adapt to changing environmental conditions.” While the Guinness World Records title celebrates the scale of the genome itself, scientists say the real significance lies in understanding the implications of such large genomes for evolution and resilience. For decades, scientists have known that some plants possess enormous genomes but have had..."
       },
       "score": 5,
       "category": "science",
-      "reason": "Clever AI fix for electrolyzers, but no striking scale",
-      "keptOn": "2026-12-22"
+      "reason": "Record for a mistletoe genome; real but narrow in reach",
+      "keptOn": "2026-12-23"
     },
     {
       "item": {
-        "id": "90c7ec278948",
-        "title": "Kyrgyzstan’s glaciers are melting. This village is making new ones.",
-        "url": "https://grist.org/solutions/kyrgyzstan-glaciers-melting-water-climate-asia/",
-        "sourceId": "grist",
-        "sourceName": "Grist",
+        "id": "8e5d75586ec6",
+        "title": "MIGA guarantees $321.5 million IIFCL loan to refinance solar projects",
+        "url": "https://renewablewatch.in/news/miga-guarantees-3215-million-iifcl-loan-to-refinance-solar-projects-12939218",
+        "sourceId": "renewable-watch",
+        "sourceName": "Renewable Watch",
         "rssCategories": [
-          "International",
-          "Solutions",
-          "Technology"
+          "Solar Power",
+          "News",
+          "Financings"
         ],
-        "publishedAt": "2026-12-22T09:30:00.000Z",
-        "description": "Turning winter runoff into giant ice towers could help the arid, landlocked country get more water when it’s most needed.",
-        "detail": "After a bone-shattering ride along a dirt path miles from the nearest village in southwestern Kyrgyzstan this November, a curious-looking device appeared on a grassy slope dotted with conifer trees and backed by the snowcapped Alay Mountains. Powerful jets of water sprayed out of four vertical pipes into the air at multiple angles, shimmering in the late morning sun and then splattering on the ground. “The first year, we were unsure if it would work,” said Kydyraly Toichubaev, a stout farmer with a pencil moustache and an aquamarine Adidas jacket, hopping across a stream toward the device. “We just opened it and left.” This is not a decorative water feature, however; the 30-foot-high structure produces artificial glaciers. And it’s just been turned on for the season. Kyrgyzstan, a mountainous country in Central Asia roughly the size of Nebraska, has about 10,000 natural glaciers. For centuries, these great masses of compacted ice have acted as so-called “ water towers ” – supplying communities across the mostly arid, landlocked territory with vital water for drinking and irrigation. But with temperatures in Kyrgyzstan rising at twice the global average , the glaciers have been shrinking , causing drought and even conflict in some areas. In response, authorities have been making glaciers that provide water when it’s most needed. Experts say that these engineered ice cones — on the verge of a nationwide rollout — can play a partial yet significant role in fighting drought and establishing long-term food security. Toichubaev, who has been coordinating the artificial glacier efforts in his hometown of Sumbula and two other villages in the district, helped construct the first one in 2024 . The U.N. Food and Agriculture Organization, or FAO, proposed to launch a pilot test in the community, offering to provide materials and guidance if the locals built it. Kydyraly Toichubaev, left, stands with a village representative near the artificial glacier. Peter Yeung​​ “A big...",
-        "imageUrl": "https://grist.org/wp-content/uploads/2026/12/Kydyraly-Toichubaev-with-a-village-representative-credit-Peter-Yeung.jpg"
+        "publishedAt": "2026-12-23T07:23:54.000Z",
+        "description": "The Multilateral Investment Guarantee Agency (MIGA), part of the World Bank Group, will extend guarantees to Citi, HSBC and J.P. Morgan for a loan of up to $321.5 million to India Infrastructure Finance Company Limited (IIFCL). The financing will be used to refinance a portfolio of solar power projects, replacing short-term bridge loans with long-term funding. Furthermore, the guarantees will cover the risk of non-payment of IIFCL's financial obligations, facilitating its access to international capital. The projects are expected to generate around 4,900 GWh of clean electricity and avoid...",
+        "detail": "The Multilateral Investment Guarantee Agency (MIGA), part of the World Bank Group, will extend guarantees to Citi, HSBC and J.P. Morgan for a loan of up to $321.5 million to India Infrastructure Finance Company Limited (IIFCL). The financing will be used to refinance a portfolio of solar power projects, replacing short-term bridge loans with long-term funding. Furthermore, the guarantees will cover the risk of non-payment of IIFCL's financial obligations, facilitating its access to international capital. The projects are expected to generate around 4,900 GWh of clean electricity and avoid approximately 3.6 million tonnes of carbon dioxide equivalent emissions annually. Earlier this month, the National Bank for Financing Infrastructure and Development partnered with the MIGA, part of the World Bank Group, and a consortium of international banks to mobilise up to $1 billion for India's clean energy infrastructure.",
+        "imageUrl": "https://img-cdn.publive.online/fit-in/1280x960/renewable-watch/media/media_files/2026/10/22/rw-website-2026-10-22-14-03-08.png"
       },
       "score": 5,
-      "category": "community",
-      "reason": "Real water idea but a single village, not yet at",
-      "keptOn": "2026-12-22"
+      "category": "energy",
+      "reason": "Loan guarantee for solar refinancing; projected output, not yet real",
+      "keptOn": "2026-12-23"
     },
     {
       "item": {
-        "id": "fdbbef50294a",
-        "title": "US aircraft could navigate without GPS using MIT sensor that reads Earth’s magnetic field",
-        "url": "https://interestingengineering.com/innovation/mit-sensor-magnetic-field-gps-backup",
+        "id": "b5e0ff026df6",
+        "title": "Mistletoe claims world record for its super-sized genome",
+        "url": "https://www.bbc.co.uk/news/articles/c8r4gyq79eygo",
+        "sourceId": "bbc-science-environment",
+        "sourceName": "BBC News",
+        "rssCategories": [],
+        "publishedAt": "2026-12-23T06:00:05.000Z",
+        "description": "European mistletoe has the largest genome of any organism to be sequenced and assembled into order.",
+        "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7131/live/021d8bf0-f940-11f1-8195-9b194497d3ab.jpg"
+      },
+      "score": 5,
+      "category": "science",
+      "reason": "Genome record is real but a passing fact",
+      "keptOn": "2026-12-23"
+    },
+    {
+      "item": {
+        "id": "26f3fd1f0088",
+        "title": "From 5 Cities to 15: How Waymo Scaled in 2026",
+        "url": "https://cleantechnica.com/2026/12/22/from-5-cities-to-15-how-waymo-scaled-in-2026/",
+        "sourceId": "cleantechnica",
+        "sourceName": "CleanTechnica",
+        "rssCategories": [
+          "Autonomous Vehicles",
+          "Clean Transport",
+          "Electric Vehicles",
+          "Dallas",
+          "denver",
+          "Houston",
+          "Las Vegas",
+          "Miami",
+          "Nashville",
+          "Orlando",
+          "robotaxis",
+          "san antonio",
+          "San Diego",
+          "Tampa",
+          "Waymo",
+          "Waymo Driver",
+          "Waymo Robotaxis"
+        ],
+        "publishedAt": "2026-12-23T04:57:42.000Z",
+        "description": "In 2026, we brought fully autonomous transportation to millions more people in more places. We’re closing out the year celebrating that progress, what it means for our riders, and how it sets Waymo up to become an even better transportation option. We’ll dive deeper into all of this when our ... [continued]"
+      },
+      "score": 5,
+      "category": "science",
+      "reason": "Company self-report of wider robotaxi service, modest",
+      "keptOn": "2026-12-23"
+    },
+    {
+      "item": {
+        "id": "4006bcec8796",
+        "title": "Heat treatment makes aluminum bonds four times stronger by transforming oxide layers",
+        "url": "https://interestingengineering.com/innovation/cornell-aluminum-bonding-oxide-layer-strength",
         "sourceId": "interesting-engineering",
         "sourceName": "Interesting Engineering",
         "rssCategories": [
           "Innovation"
         ],
-        "publishedAt": "2026-12-22T09:18:46.000Z",
-        "description": "A diamond-based quantum sensor developed by MIT Lincoln Laboratory delivered twice the accuracy of conventional...",
-        "detail": "A diamond-based quantum sensor developed by MIT Lincoln Laboratory delivered twice the accuracy of conventional magnetic navigation sensors during flight tests in typical conditions, the lab announced. Further work is still underway as partners are testing and integrating the sensor for use on aircraft. The quantum sensor supports magnetic navigation (MagNav), a technique which finds a location by comparing local magnetic readings with a map of the magnetic field in Earth’s crust. The researchers built the sensor around engineered diamond containing nitrogen-vacancy centers, which are tiny structural defects, and then turned a controlled laboratory setup into a rugged, portable system. Existing MagNav units use scalar sensors, which measure only the strength of a magnetic field. The new MIT sensor measures the field’s direction too. During flight tests in 2022, it worked in areas where the field’s strength varies little and scalar measurements fail. It also doubled accuracy over scalar platforms in more typical conditions. How the MIT sensor reads Earth’s field GPS relies on radio signals from satellites, which can suffer outages or deliberate interference, whereas MagNav uses a natural signal. Weather and structures don’t affect it, according to the laboratory , and it can’t be blocked or mimicked. Scalar sensors can struggle when field strength barely changes across an area. They may be unable to fix a position until a difference is detected. Measuring direction gives the navigation system more information to compare with its map. “More information means more accuracy,” said Linh Pham, who leads the lab’s MagNav sensor project. “And the additional information from a vector sensor can be the difference between saying ‘Yes, I can navigate’ or ‘I’m completely lost.'” The sensor also must remain stable, or its readings become harder to match with the map. The MIT laboratory says its sensor is the first to measure both strength and direction without prohibitive...",
-        "imageUrl": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/mit-sensor.jpg"
+        "publishedAt": "2026-12-23T04:35:22.000Z",
+        "description": "Researchers at Cornell University have devised a technique to make impact-bonded aluminum stronger by transforming...",
+        "detail": "Researchers at Cornell University have devised a technique to make impact-bonded aluminum stronger by transforming a naturally occurring oxide layer on its surface. The researchers focused on a thin oxide film that naturally develops when metals are exposed to air. During impact bonding, tiny metal particles collide with a solid metal surface at extremely high speeds, forcing their atoms to join together. However, the collision can break the oxide film into fragments, trapping them between bonded particles. These trapped oxide fragments typically weaken the connections between particles and make the resulting material more brittle. Instead of attempting to eliminate the oxide layer, the researchers found a way to turn it into an advantage. By applying heat treatments, the team transformed the oxide from an amorphous state into a crystalline structure, significantly improving the strength of the resulting bonds. The approach could help overcome a long-standing challenge in cold-spray manufacturing and other solid-state metal processing techniques, potentially enabling the production of more durable metallic components. Mostafa Hassani , the senior author of the study who works in Cornell’s Sibley School of Mechanical and Aerospace Engineering and the Department of Materials Science and Engineering, said the native oxide had historically limited the bond strength achievable through impact bonding. The new approach effectively turns this obstacle into a material-strengthening feature. Heat treatment strengthens metal bonds Impact bonding involves launching tiny metallic particles at supersonic speeds towards a metal substrate. The force generated during the collision causes the particles to deform and join with the underlying material. Although the technique has been used for decades, understanding the strength of individual impact-induced bonds at the nanoscale has remained difficult. Hassani’s team previously developed a method to measure bond strength using a...",
+        "imageUrl": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/Robot-based-cold-gas-spraying.jpg"
       },
       "score": 5,
       "category": "science",
-      "reason": "Promising sensor, but military and not yet deployed",
-      "keptOn": "2026-12-22"
+      "reason": "Materials research; modest scale, no clear number",
+      "keptOn": "2026-12-23"
     },
     {
       "item": {
-        "id": "fa72e31abc50",
-        "title": "In Utah, developers are fracking for heat. How much clean power could it unlock?",
-        "url": "https://grist.org/energy/in-utah-developers-are-fracking-for-heat-how-much-clean-power-could-it-unlock/",
-        "sourceId": "grist",
-        "sourceName": "Grist",
+        "id": "3d2702f8b5b3",
+        "title": "Pace Digitek Commissions 1.37 GWh of BESS Capacity Under MSEDCL Project in Maharashtra",
+        "url": "https://www.saurenergy.com/solar-energy-news/pace-digitek-commissions-137-gwh-of-bess-capacity-under-msedcl-project-in-maharashtra-12936947",
+        "sourceId": "saur-energy-international",
+        "sourceName": "Saur Energy International",
         "rssCategories": [
-          "Energy",
-          "Science"
+          "News"
         ],
-        "publishedAt": "2026-12-22T09:00:00.000Z",
-        "description": "Geothermal is having a moment, thanks to innovation happening in the Beehive State.",
-        "detail": "Deep in the heart of rural Utah, a clean and largely untapped energy source is quickly gaining steam. In Utah and across the country, much of the discussion about new energy sources has focused on nuclear, specifically on small modular reactors, a promising technology that’s both expensive and controversial. Modern geothermal power, however, is cheaper, produces little solid waste compared to coal or nuclear, and requires no mining. Some ways of harnessing the Earth’s heat produce no emissions . Utah sits in the Great Basin, a geologic feature where the Earth’s crust is pulling apart between Reno, Nevada, and Salt Lake City, making it closer to geothermic rock. Geothermal is a source that will never be depleted so long as the Earth’s molten core keeps radiating heat. Companies like Fervo Energy are showing it can be deployed across the Western U.S. faster than nuclear — and without the climate concerns associated with fossil fuels. “Geothermal is a much lesser-known energy resource,” said Sarah Jewett, Fervo’s chief operating officer, during a tour in November. “Sometimes we feel like the quiet underdogs over here who are building quickly and with a lot less federal government investment.” Fervo started putting electricity onto the grid this fall at its Cape Station in rural Beaver County, and it also inked a deal with Google in September to provide power to the tech giant’s proposed data center down the road near Milford. Still, geothermal accounts for a miniscule amount of the country’s utility-scale electricity supply – about 0.4 percent last year , according to the U.S. Energy Information Administration. Fervo’s Cape Station geothermal energy site in Milford, Utah. Rick Egan / The Salt Lake Tribune From 1976 to 2024, the government had issued roughly $5.9 billion to geothermal projects, according to the Congressional Budget Office. Contrast that with the Trump administration’s $17.5 billion in conditional loans for nuclear reactor projects announced this year...",
-        "imageUrl": "https://grist.org/wp-content/uploads/2026/12/grist-inline-woman.jpg"
+        "publishedAt": "2026-12-23T03:19:54.000Z",
+        "description": "Bengaluru-based Pace Digitek Limited, an integrated energy and infrastructure solutions provider, has commissioned 1.37 GWh of Battery Energy Storage System (BESS) capacity under its project with Maharashtra State Electricity Distribution Company Limited (MSEDCL). The company said the commissioning marks a step forward in Maharashtra’s decentralised energy storage expansion and infrastructure development. The project is expected to strengthen power distribution networks while supporting greater integration of renewable energy into the grid. Pace Digitek has drawn ₹606 crore against an Indian...",
+        "detail": "Bengaluru-based Pace Digitek Limited, an integrated energy and infrastructure solutions provider, has commissioned 1.37 GWh of Battery Energy Storage System (BESS) capacity under its project with Maharashtra State Electricity Distribution Company Limited (MSEDCL). The company said the commissioning marks a step forward in Maharashtra's decentralised energy storage expansion and infrastructure development. The project is expected to strengthen power distribution networks while supporting greater integration of renewable energy into the grid. Pace Digitek has drawn ₹606 crore against an Indian Renewable Energy Development Agency ( IREDA ) sanction of ₹1,221.50 crore for the MSEDCL project. The company has secured several BESS project orders and has also commissioned its first BESS site in Maharashtra, a 20 MWh project for MSEDCL . In 2025, it also invested ₹6,300 million (₹630 crore) in its subsidiary, Pace Renewable Energies Pvt. Ltd. (PREPL), to support the MSEDCL BESS project. Reflecting this progress, CRISIL's Report on the Indian Power Distribution Sector has identified MSEDCL as the first power distribution utility in India to achieve 1 GWh of decentralised battery energy storage capacity. Leadership View Commenting on the development, Venugopalrao Maddisetty, Chairman & Managing Director, Pace Digitek Limited, said: \"The successful commissioning of 1.37 GWh of BESS capacity under the MSEDCL project marks an important milestone for Pace Digitek. Executing decentralised storage projects at this scale requires strong project management, system integration and on-ground execution capabilities. The experience gained through this project strengthens our ability to deliver complex energy storage solutions and pursue opportunities across India's evolving BESS market.\"",
+        "imageUrl": "https://img-cdn.publive.online/fit-in/1280x960/saur-energy/media/media_files/2026/12/22/pace-digitek-2026-12-22-20-34-39.jpg"
       },
       "score": 5,
       "category": "energy",
-      "reason": "Promising geothermal innovation, but only potential so far",
-      "keptOn": "2026-12-22"
+      "reason": "Routine utility battery commissioning, somewhat ordinary",
+      "keptOn": "2026-12-23"
     },
     {
       "item": {
-        "id": "7d920fcadfe1",
-        "title": "The orbits of Haumea’s moons reveal a dense, rocky core inside the icy dwarf planet, an Astrophysical Journal Letters study reports",
-        "url": "https://scienceblog.com/the-orbits-of-haumeas-moons-reveal-a-dense-rocky-core-inside-the-icy-dwarf-planet-an-astrophysical-journal-letters-study-reports/",
-        "sourceId": "scienceblog",
-        "sourceName": "ScienceBlog",
-        "rssCategories": [
-          "Space"
-        ],
-        "publishedAt": "2026-12-22T08:59:00.000Z",
-        "description": "Hubble tracking of Haumea's two moons over 20 years shows the egg-shaped dwarf planet has a dense rocky core under an ice-rich mantle, though the exact layering is still open.",
-        "detail": "Haumea, the egg-shaped dwarf planet beyond Neptune, has a dense rocky core under a mantle rich in ice, according to a study in The Astrophysical Journal Letters . The team reached that conclusion by following the orbits of Haumea’s two moons across 20 years of Hubble Space Telescope images. Benjamin Proudfoot of the Florida Space Institute at the University of Central Florida led the work, with co-authors at Brigham Young University, Northern Arizona University and the Space Telescope Science Institute. The paper is open access and appeared in the journal on 21 December 2026. A preprint went online on arXiv on 28 September. “Measuring the moons’ orbits allows us to infer how flattened Haumea’s gravitational field is, which carries information about what the distribution of mass is like inside Haumea,” Proudfoot said in a NASA release . Reading the gravity Haumea spins once every 3.915 hours, which stretches it into an elongated, flattened shape. Its moons, Namaka and Hi’iaka, circle it every 18.3 and 49.5 days. The planet’s flattened shape tugs on both moons, and the size of that tug depends on how mass is arranged inside it. The authors fitted a new orbital model to Hubble positions of the two moons recorded since 2006, including new 2026 observations. The model measures the moons’ masses and a figure called J2, which describes how squashed Haumea’s gravity field is. They report J2 = 0.143, with an uncertainty of about 0.025 either way. That number is the key result. A body of uniform density with Haumea’s shape and spin would have a higher J2. Using the shape from the 2017 stellar occultation, when Haumea passed in front of a star, the paper gives 0.260 for a uniform Haumea. A newer reanalysis of the same occultation data gives 0.218. The measured value is lower than both, which means mass is packed toward the centre. The authors say a uniform Haumea is ruled out at between 2.1 and 4.2 standard deviations, depending on which shape model is used. In a separate..."
-      },
-      "score": 5,
-      "category": "science",
-      "reason": "Interesting dwarf planet finding; niche and layering uncertain",
-      "keptOn": "2026-12-22"
-    },
-    {
-      "item": {
-        "id": "1d390c35edd0",
-        "title": "New hydrogen storage alloy absorbs fuel 100 times faster even with harmful impurities",
-        "url": "https://interestingengineering.com/energy/hydrogen-storage-alloy-retains-97-capacity",
-        "sourceId": "interesting-engineering",
-        "sourceName": "Interesting Engineering",
-        "rssCategories": [
-          "Energy"
-        ],
-        "publishedAt": "2026-12-22T08:49:40.000Z",
-        "description": "Scientists at the Korea Advanced Institute of Science and Technology (KAIST) have developed a hydrogen...",
-        "detail": "Scientists at the Korea Advanced Institute of Science and Technology (KAIST) have developed a hydrogen storage alloy that retains more than 97 percent of its initial storage capacity despite exposure to impurities, potentially reducing the cost of using the clean fuel. Announced on December 21, the technology uses a thin protective coating that enables the alloy to absorb hydrogen up to 100 times faster than an uncoated material in laboratory tests involving carbon dioxide. The development could address one of the major challenges facing hydrogen storage technologies . Led by Professor Eun Seon Cho from KAIST, the research involved scientists from Japan’s National Institute of Advanced Industrial Science and Technology (AIST) and the US-based Lawrence Livermore National Laboratory (LLNL). Tackling hydrogen storage challenges Hydrogen production often results in gas mixtures containing impurities such as carbon dioxide and carbon monoxide. For fuel cell applications, hydrogen must meet stringent purity requirements of at least 99.97 percent. However, installing and operating separate purification equipment increases costs and requires additional infrastructure, particularly for small-scale hydrogen production facilities. Researchers have previously explored metal-based storage methods as alternatives to conventional hydrogen storage systems. Hydrogen storage alloys can selectively absorb hydrogen from gas mixtures, potentially allowing purification and storage to occur simultaneously. However, impurities can accumulate on the alloy’s surface, blocking the sites responsible for hydrogen absorption. Known as poisoning, this phenomenon gradually reduces the material’s performance. Previous attempts to address this problem involved protective coatings made from precious metals such as palladium, which have cost and durability limitations. Developing a protective coating The researchers turned to titanium nitride to protect a hydrogen storage alloy composed of titanium,...",
-        "imageUrl": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/Representational-image-for-hydrogen-tanks.jpg"
-      },
-      "score": 5,
-      "category": "science",
-      "reason": "Lab materials result; real but narrow and technical",
-      "keptOn": "2026-12-22"
-    },
-    {
-      "item": {
-        "id": "bb5009bc35d0",
-        "title": "How one California district increased students’ reading proficiency by third grade",
-        "url": "https://edsource.org/2026/how-one-california-district-increased-students-reading-proficiency-by-third-grade/772715",
-        "sourceId": "edsource",
-        "sourceName": "EdSource",
-        "rssCategories": [
-          "Unsorted",
-          "Compton Unified School District",
-          "Early Learning",
-          "Literacy",
-          "Testing and Assessments"
-        ],
-        "publishedAt": "2026-12-22T08:20:00.000Z",
-        "description": "Reading proficiency early in kindergarten could be predictive of third grade proficiency, research shows. Here is a look at how Compton Unified approaches early literacy.",
-        "detail": "Top Takeaways Low reading proficiency early in kindergarten can be predictive of low proficiency by third grade, research shows. Compton Unified’s approach to early literacy promotes intervention often and early. Compton USD focuses on progress monitoring through regular assessments, small group intervention and extracurricular projects. On a recent Wednesday morning, two Compton Unified kindergartners practiced pronouncing two-syllable words in Spanish: pa-sa, pa-pá, sa-la (pass, father, living room). Their reading tutor asked them to sound out each letter and syllable by saying the word out loud, then writing it down. On the other side of the room, two students sounded out words in English with a reading specialist. For the Robert F. Kennedy Elementary students, the exercise is part of their literacy intervention: targeted instruction in small groups in a dedicated classroom. The half-hour sessions are available to Compton Unified students who struggle to meet the district’s regular literacy benchmarks. Students are assessed at every grade level, including kindergarten and dual immersion students, so the district can identify those who need additional support. Related Reading California OKs long list of options for training teachers in early literacy September 11, 2026 Reading proficiency by third grade has long been considered an indicator of students’ future academic success, and recent research shows that whether they might reach the milestone can be apparent as early as kindergarten. Students who demonstrated stronger reading skills early in kindergarten were more likely to be proficient readers by third grade, according to research published this year by NWEA Research, the research arm of the company that produces the Measures of Academic Progress, or MAP, assessments and other progress tools. The reverse was also true: Students who struggled with reading in the fall term of kindergarten tended to fall further behind with each passing term through third...",
-        "imageUrl": "https://edsource.org/wp-content/uploads/2026/09/iStock-2160438957.jpg"
-      },
-      "score": 5,
-      "category": "learning",
-      "reason": "Reading gains in one district; real but ordinary and local",
-      "keptOn": "2026-12-22"
-    },
-    {
-      "item": {
-        "id": "307acb7401a7",
-        "title": "SpaceX Starship blasts off on a test flight redo, booster returns to pad this time",
-        "url": "https://phys.org/news/2026-12-spacex-starship-blasts-flight-redo.html",
-        "sourceId": "physorg",
-        "sourceName": "Phys.org",
-        "rssCategories": [
-          "Space Exploration"
-        ],
-        "publishedAt": "2026-12-22T07:23:27.000Z",
-        "description": "SpaceX's enormous Starship blasted into orbit Monday with Elon Musk closer than ever to achieving a double catch back at the launch pad for the first time.",
-        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/spacex-starship-launch-19.jpg"
-      },
-      "score": 5,
-      "category": "science",
-      "reason": "Test flight attempt; not yet a clear achievement",
-      "keptOn": "2026-12-22"
-    },
-    {
-      "item": {
-        "id": "0cc0b756ee5c",
-        "title": "Instead of Burning Dry Leaves, This Scientist Turns Them Into Fuel for Cooking",
-        "url": "https://thebetterindia.com/innovation/pune-scientist-dr-priyadarshini-karve-farm-waste-cooking-fuel-indian-innovation-12935635",
-        "sourceId": "better-india",
-        "sourceName": "The Better India",
-        "rssCategories": [
-          "Innovation",
-          "Explore all stories"
-        ],
-        "publishedAt": "2026-12-22T06:26:33.000Z",
-        "description": "Growing up in Phaltan, a small town about 100 km from Pune, Dr Priyadarshini Karve had a familiar sight on her way to school: fields of sugarcane stretching across the landscape. But there was another sight she couldn't ignore. After every harvest, farmers would burn the dry sugarcane leaves and other leftover crop residue. Thick clouds of smoke would spread through the neighbourhood, making the air difficult to breathe. For the young Priyadarshini, this raised a question: What if agricultural waste could be put to better use instead of being burnt? Years later, the physicist and...",
-        "detail": "Growing up in Phaltan, a small town about 100 km from Pune, Dr Priyadarshini Karve had a familiar sight on her way to school: fields of sugarcane stretching across the landscape. But there was another sight she couldn't ignore. After every harvest, farmers would burn the dry sugarcane leaves and other leftover crop residue. Thick clouds of smoke would spread through the neighbourhood, making the air difficult to breathe. For the young Priyadarshini, this raised a question: What if agricultural waste could be put to better use instead of being burnt? Years later, the physicist and environmentalist would turn this childhood observation into a research pursuit spanning more than two decades. Through her work, she developed a technology that converts agricultural and garden waste into biochar, a charcoal-like material that can be used as a cleaner cooking fuel. Her innovations, developed through Samuchit Enviro Tech, offer an interesting answer to two everyday problems: the growing pile of organic waste and the dependence on polluting cooking fuels. From sugarcane waste to a cleaner alternative Dr Karve began researching ways to convert agricultural waste into charcoal in 1997, while working with the Appropriate Rural Technology Institute. With support from the Central Government's Young Scientist Scheme, she explored how leftover sugarcane biomass could be transformed into biochar briquettes. Biochar is a carbon-rich material produced by heating organic matter in a controlled supply of air. Unlike conventional burning, which releases much of the material into the atmosphere as smoke and gases, this process retains a substantial portion of the carbon in solid form. The Samuchit Transflasher Kiln turns dry leaves, twigs and other organic waste into biochar that can be used as fuel or added to soil. Photograph: ( TBI team ) The resulting material can be compressed into briquettes and used as fuel. However, her initial solution came with a practical challenge. Producing...",
-        "imageUrl": "https://img-cdn.publive.online/fit-in/1280x960/english-betterindia/media/media_files/2026/12/22/dr-priyadarshini-karve-2026-12-22-11-34-36.png"
-      },
-      "score": 5,
-      "category": "science",
-      "reason": "Promising crop-waste fuel idea, but one scientist, no scale shown",
-      "keptOn": "2026-12-22"
-    },
-    {
-      "item": {
-        "id": "189c23afd8fa",
-        "title": "India’s power sector steps into self-reliance and systemic maturity",
-        "url": "https://www.pv-magazine-india.com/2026/12/22/indias-power-sector-steps-into-self-reliance-and-systemic-maturity/",
-        "sourceId": "pv-magazine-india",
-        "sourceName": "pv magazine India",
-        "rssCategories": [
-          "Applications & Installations",
-          "Markets & Policy",
-          "Energy Storage",
-          "Highlights",
-          "Opinion",
-          "Utility-scale"
-        ],
-        "publishedAt": "2026-12-22T06:22:08.000Z",
-        "description": "In 2026, India’s energy transition matured from a race for capacity into a test of reliability. Clean energy is now carrying a core share of India’s daily power load, buoyed by policy clarity and strong industrial demand, and proving it can beat conventional generation on both cost and dependability. Having shown in 2026 that renewables can rival coal in complexity and price, our mandate for 2027 now is to execute at speed without straining the grid—making storage standard, getting transmission live on time, and sharpening market tools.",
-        "detail": "India’s power sector demonstrated remarkable resilience in 2026 despite deepening geopolitical fragmentation and global economic volatility. More importantly, it is moving beyond simply building generation to integrating and dispatching it effectively. After years of measuring progress by installed capacity, our focus has rightly shifted to when, where, and how reliably clean power reaches the grid. This transition is essential as India marches toward its Viksit Bharat goal, rising power demand and economic expansion must be anchored in reliable green energy. Backed by the government’s plan to integrate over 900 GW of installed non-fossil capacity by 2035, the path ahead is clear for India to build a clean-powered developed economy from the ground up. Major wins of 2026 In 2026, resolute policy intent met record execution. Having crossed 50% non-fossil installed electricity capacity five years early in 2025, the government revised its Nationally Determined Contribution in March 2026 to further raise the share of non-fossil fuel-based energy resources to 60% of the installed electric power capacity by 2035. On the ground, India surpassed 180 GW solar capacity, having achieved the world’s second-largest solar growth market status a year ago. Further, the first eight months of FY27 saw 30.3 GW of solar and 3.7 GW of wind capacity additions, lifting cumulative renewable installations to 309.7 GW as of November 30, 2026. Clean generation scaled to meet historic consumption this year. Driven by heatwaves and economic expansion, peak demand hit a record 270 GW in May 2026—a 12% jump over 242.5 GW the prior year. Even under that surge, fossil fuels slipped below 70% of India’s electricity mix for the first time, with non-fossil sources supplying a third of total power and anchoring daytime loads. To sustain this momentum, the sector pivoted toward reliable, grid-integrated delivery. Standalone tenders gave way to hybrid, pumped storage, and battery-backed projects; wind..."
-      },
-      "score": 5,
-      "category": "energy",
-      "reason": "Sector overview with some scale; mostly opinion",
-      "keptOn": "2026-12-22"
-    },
-    {
-      "item": {
-        "id": "2624d283f397",
-        "title": "3rd c. ring with clasped hands discovered in Bulgaria",
-        "url": "https://www.thehistoryblog.com/archives/77636",
-        "sourceId": "the-history-blog",
-        "sourceName": "The History Blog",
-        "rssCategories": [
-          "Ancient"
-        ],
-        "publishedAt": "2026-12-22T05:23:00.000Z",
-        "description": "A Roman silver and gold finger ring decorated with two clasped right hands has been discovered at the ancient city of Heraclea Sintica in southwestern Bulgaria. It was found in an excavation of the Temple of Heracles. Stratigraphic analysis dates the ring to the 3rd century A.D. The hoop of the ring is silver and … Read the full post →\"3rd c. ring with clasped hands discovered in Bulgaria\"",
-        "detail": "A Roman silver and gold finger ring decorated with two clasped right hands has been discovered at the ancient city of Heraclea Sintica in southwestern Bulgaria. It was found in an excavation of the Temple of Heracles. Stratigraphic analysis dates the ring to the 3rd century A.D. The hoop of the ring is silver and is topped by a thin gold plate engraved with the two right hands gripping each other. One of the hands is in good condition, with the fingers clearly discernible; the other hand is more worn. The plate is ovoid and edged with gold granulations. The handshake motif is known as a dexiosis (Greek) or dextrarum iunctio (Latin), meaning the joining together of the right hands. It was popular in ancient jewelry, art, coins and funerary reliefs. In any context, dexiosis portrayals signified a bond between two parties, from a marital relationship to the welcome greeting of host to guest. It could be a ruler shaking hands with a deity on a marble relief, two cities symbolizing their alliance on a coin, or a mother saying farewell to her deceased daughter. A ring with the dexiosis was typically a symbol betrothal or marriage, and in Roman funerary art, the handshake usually depicts the deceased with their spouse. A gold ring with a comparable design is in the collection of the Metropolitan Museum of Art. It too dates to the 3rd century A.D., and based on the size of the hoop, was likely worn by bride. It is very heavy, weighing half an ounce of gold. The Heraclea Sintica ring was not found in a funerary context or in another location where it may have been ended up by accident like someone lost their wedding ring or had it stolen. It was probably left at the temple deliberately. The head of the excavation, Professor Lioudmil Vagalinski, suggests the hypothesis of a personal gift, a votive offering deposited at the temple. “It is probably a personal gift (a vow) for the temple, expressing the wish for a strong family relationship or marking a separation from a loved...",
-        "imageUrl": "https://www.thehistoryblog.com/wp-content/uploads/2026/12/dexiosis-ring.jpg"
-      },
-      "score": 5,
-      "category": "learning",
-      "reason": "Vivid ancient ring find, but a single object",
-      "keptOn": "2026-12-22"
-    },
-    {
-      "item": {
-        "id": "6d30f027704e",
-        "title": "Dolphins’ social circles hold clues to a longer, healthier life",
-        "url": "https://www.australiangeographic.com.au/science-environment/2026/12/dolphins-social-circles-hold-clues-to-a-longer-healthier-life/",
-        "sourceId": "australian-geographic",
-        "sourceName": "Australian Geographic",
-        "rssCategories": [
-          "Flora & Fauna",
-          "Nature & Wildlife",
-          "Science & Environment",
-          "Water"
-        ],
-        "publishedAt": "2026-12-22T05:16:58.000Z",
-        "description": "Fourty years of data gathered by researchers on one Western Australian dolphin community reveals new lessons about social circles in old age."
-      },
-      "score": 5,
-      "category": "animals",
-      "reason": "Forty-year dolphin study; one community, modest reach.",
-      "keptOn": "2026-12-22"
-    },
-    {
-      "item": {
-        "id": "0f8871a051c9",
-        "title": "A smaller, stronger solar pipeline",
-        "url": "https://www.pv-magazine.com/2026/12/22/a-smaller-stronger-solar-pipeline/",
-        "sourceId": "pv-magazine",
-        "sourceName": "pv magazine",
-        "rssCategories": [
-          "Markets & Policy",
-          "Energy Storage",
-          "Modules",
-          "United Kingdom",
-          "Utility-scale"
-        ],
-        "publishedAt": "2026-12-22T05:00:00.000Z",
-        "description": "Great Britain has overhauled its grid connection process, replacing a congested first-come, first-served queue with one based on project readiness and system needs. For solar developers, investors and suppliers, the reforms provide greater certainty for projects that make the cut, creating a sharper divide between capacity in early development and capacity likely to commission.",
-        "detail": "Britain has 10 GW of utility-scale solar operating today, while 210 GW was registered in the grid connection pipeline before the recent reform. The grid connection queue had grown far beyond either expected deployment or Britain’s likely solar capacity requirements, with the pre-reform queue 20 times S&P Global Energy’s expected additions between 2026 and 2035. The problem was partly structural. Under the previous first-come, first-served connection regime, projects could enter the queue long before they were ready to build. As applications accumulated, connection dates moved further into the future, encouraging developers to apply earlier still. The recent grid reform aims to break that cycle. Queue reform In April 2025, energy regulator Ofgem officially approved the TMO4+ grid connections reform package. As part of the package, the previous “first-come, first-served” queuing system was revised to prioritize projects that meet sufficient readiness criteria and align with the United Kingdom’s national energy strategy, including targets outlined in the Clean Power 2030 Action Plan. The previous process regularly led to new projects being granted grid connection dates more than 10 years away. To receive a firm connection date under the new process, projects must obtain a Gate 2 grid connection agreement. Solar projects awarded a Gate 2 connection agreement must continue to meet milestones to keep the agreement valid; failure to meet these could result in termination from the queue. These milestones include securing land rights and planning consent, where not already demonstrated, alongside project commitment, construction and completion. The deadlines vary depending on the project size and are back-calculated from the targeted completion date. The implication for solar developers is important: simply occupying a place in the connection queue is no longer enough. Grid access must increasingly be earned and retained. Pipeline reset The reform dramatically reduced..."
-      },
-      "score": 5,
-      "category": "energy",
-      "reason": "Grid process reform is useful but ordinary and mostly technical",
-      "keptOn": "2026-12-22"
-    },
-    {
-      "item": {
-        "id": "9223284864aa",
-        "title": "Robots could plan complex movements in milliseconds with new CPU-powered method",
-        "url": "https://interestingengineering.com/ai-robotics/rice-researchers-ultrafast-robot-motion-planning",
+        "id": "6606eeebaff6",
+        "title": "Figure AI brings 400 humanoid robots together to learn real-world household tasks",
+        "url": "https://interestingengineering.com/ai-robotics/figure-ai-the-loop-400-humanoid-robots",
         "sourceId": "interesting-engineering",
         "sourceName": "Interesting Engineering",
         "rssCategories": [
           "AI and Robotics"
         ],
-        "publishedAt": "2026-12-22T03:53:24.000Z",
-        "description": "Robots could plan complex movements in milliseconds rather than seconds using a computational approach outlined...",
-        "detail": "Robots could plan complex movements in milliseconds rather than seconds using a computational approach outlined by researchers at Rice University. The method addresses a longstanding challenge in robotics by helping machines calculate movements that account for their physical capabilities and constraints. Described in a Viewpoint article in Science Robotics , the approach uses a mathematical property called differential flatness, combined with parallel processing on central processing units (CPUs), to accelerate kinodynamic motion planning. Unlike conventional geometric planning, which focuses on finding a collision-free path, kinodynamic planning also considers a robot’s physical limits, including speed and acceleration. A route may appear clear, but a fast-moving robot could struggle to follow it accurately, potentially colliding with obstacles or exceeding its motors’ limits. Mathematical approach speeds up planning Traditional kinodynamic planners often rely on a technique called dynamics propagation. They test different control inputs and simulate the robot’s movement step by step. However, these searches can take several seconds and produce winding trajectories before reaching a target. Rice researchers Lydia E. Kavraki and Thai Duong propose a different approach for robots known as differentially flat systems. These include robot arms, ground robots, quadrotor drones, mobile and aerial manipulators, and soft robotic arms. For these systems, the planning problem can be transformed into a lower-dimensional space where the dynamics become linear. A smaller set of variables, called flat outputs, can be used to calculate the robot’s full state and control inputs. For a quadrotor drone, its position and heading can serve as flat outputs. These variables can help determine its full state and required motor speeds. The researchers use this mathematical property to calculate polynomial curves connecting different points while maintaining dynamic feasibility. The...",
-        "imageUrl": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/humanoid-robot-in-factory.jpg"
+        "publishedAt": "2026-12-23T03:16:27.000Z",
+        "description": "Robot maker Figure AI has unveiled a facility where humanoid robots can continuously perform household...",
+        "detail": "Robot maker Figure AI has unveiled a facility where humanoid robots can continuously perform household tasks to improve their learning and adaptation abilities. Called The Loop, which the company claims to be the largest research center of its kind, the facility is designed to explore how robots can learn from real-world experiences, share knowledge, and improve their performance collectively instead of relying on individual training. The setup features 400 robots operating at home-style kitchen stations, where they practice real-world tasks, including washing dishes and loading dishwashers. Although the tasks appear relatively simple, they provide a controlled environment for humanoids to develop practical skills through repeated attempts and feedback. “People learn through trial and error. Watch a child, or an adult picking up a new skill, and you see the same pattern: try, notice what worked and what didn’t, adjust, repeat. We believe a big part of intelligence comes from exactly this kind of learning, grounded in real-world experience. But humanoids have an advantage people don’t. Robots can pool their experience and learn directly from each other. The bigger the fleet, the more there is to share,” the company said in a release. All robots upload their experiences, including successful attempts and failures, to a central location every five minutes. The company uses this data to fine-tune its largest models before distributing updated instructions back to the robots over the air. This system allows the robot to benefit from the collective experience of the fleet, potentially accelerating the development of skills and reducing the time needed to overcome individual limitations. Real-world experiments at scale Training large fleets of humanoid robots has been one of the biggest challenges in robotics. Figure AI says The Loop provides an opportunity to address this problem through large-scale reinforcement learning experiments conducted in real-world conditions....",
+        "imageUrl": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/Figure-AI-The-Loop.jpg"
       },
       "score": 5,
       "category": "science",
-      "reason": "Robotics method in research; no striking everyday impact yet",
-      "keptOn": "2026-12-22"
+      "reason": "Robot training facility; no results stated yet",
+      "keptOn": "2026-12-23"
     },
     {
       "item": {
-        "id": "99e0012fd5b9",
-        "title": "Study uncovers how APOE2 protects against Alzheimer's disease",
-        "url": "https://www.news-medical.net/news/20261221/Study-uncovers-how-APOE2-protects-against-Alzheimers-disease.aspx",
-        "sourceId": "news-medical",
-        "sourceName": "News-Medical",
+        "id": "91118e6c7ebf",
+        "title": "Fish cells turned into lasers – and it could be a medical breakthrough",
+        "url": "https://newatlas.com/technology/fish-cell-lasers-medical-breakthrough/",
+        "sourceId": "new-atlas",
+        "sourceName": "New Atlas",
         "rssCategories": [],
-        "publishedAt": "2026-12-22T03:52:08.000Z",
-        "description": "Scientists at the Buck Institute for Research on Aging have identified a molecular mechanism that may explain why people who carry two copies of the APOE2 gene variant are so strikingly resistant to Alzheimer's disease.",
-        "imageUrl": "https://www.news-medical.net/image-handler/picture/2016/2/Alzheimers_amyloid_plaque_-_Juan_Gaertner_9638f1223d534b518a192c8478871d65-620x480.jpg"
+        "publishedAt": "2026-12-23T02:29:37.000Z",
+        "description": "If Dr Evil ever hopes to successfully equip sharks with “frickin’ laser beams” attached to their heads, he might want to start with a humble aquarium fish. Continue Reading Category: Technology Tags: Laser, Fish, Medical Imaging",
+        "imageUrl": "https://assets.newatlas.com/dims4/default/51803dc/2147483647/strip/true/crop/2000x1500+0+0/resize/1280x960!/format/webp/quality/85/?url=https%3A%2F%2Fnewatlas-brightspot.s3.ap-southeast-2.amazonaws.com%2F08%2Fe0%2Fbe4b3a5947ad88c1d10f91167aeb%2Ftetra-fish-laser.jpg"
+      },
+      "score": 5,
+      "category": "science",
+      "reason": "Early lab idea; scale and effect not stated",
+      "keptOn": "2026-12-23"
+    },
+    {
+      "item": {
+        "id": "6a57e0af23a5",
+        "title": "New method patterns water-loving and water-repelling zones on 3D objects",
+        "url": "https://phys.org/news/2026-12-method-patterns-repelling-zones-3d.html",
+        "sourceId": "physorg",
+        "sourceName": "Phys.org",
+        "rssCategories": [
+          "Materials Science"
+        ],
+        "publishedAt": "2026-12-23T01:20:01.000Z",
+        "description": "Fog harvesting uses specially engineered surfaces to obtain fresh water from tiny droplets suspended in air. However, designing efficient water-collecting surfaces with complex three-dimensional structures remains challenging. To address this issue, researchers have developed a method for creating precisely patterned water-attracting and water-repelling regions on 3D-printed objects. Their approach produced durable surfaces that greatly improved water collection, pointing to new possibilities for fog harvesting and other technologies that rely on precisely controlling liquid movement.",
+        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/jeonbuk-national-unive-14.jpg"
+      },
+      "score": 5,
+      "category": "science",
+      "reason": "Fog water tech; promising but no counted scale",
+      "keptOn": "2026-12-23"
+    },
+    {
+      "item": {
+        "id": "833b2ff83934",
+        "title": "Nanoparticles assemble inside tumor cells in new cancer immunotherapy approach",
+        "url": "https://phys.org/news/2026-12-nanoparticles-tumor-cells-cancer-immunotherapy.html",
+        "sourceId": "physorg",
+        "sourceName": "Phys.org",
+        "rssCategories": [
+          "Nanotechnology"
+        ],
+        "publishedAt": "2026-12-23T00:40:01.000Z",
+        "description": "Scientists have recently developed a strategy to build functional nanoparticles directly inside tumor cell mitochondria, triggering pyroptosis and activating long-lasting antitumor immunity. The research, carried out by Professor Han Wei's team from the Hefei Institutes of Physical Science of the Chinese Academy of Sciences, in collaboration with Professor Yuan Yue from the University of Science and Technology of China, was published in Nature Nanotechnology on Dec. 2.",
+        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/nanoparticles-trigger.jpg"
       },
       "score": 5,
       "category": "health",
-      "reason": "Mechanism study for Alzheimer's resistance; early and narrow",
-      "keptOn": "2026-12-22"
+      "reason": "Early cancer immunotherapy in lab; no stated effect size",
+      "keptOn": "2026-12-23"
     },
     {
       "item": {
-        "id": "4898d4efb260",
-        "title": "US Navy’s MQ-25A Stingray unmanned tanker flies 875 miles at 19,000 feet on first flight",
-        "url": "https://interestingengineering.com/military/mq-25a-stingray-unmanned-aircraft-first-flight",
-        "sourceId": "interesting-engineering",
-        "sourceName": "Interesting Engineering",
+        "id": "0b63f1494594",
+        "title": "US clean energy investment plans blew past 2025’s total in just 9 months",
+        "url": "https://electrek.co/2026/12/22/us-clean-energy-investment-plans-blew-past-2025s-total-in-just-9-months/",
+        "sourceId": "electrek",
+        "sourceName": "Electrek",
         "rssCategories": [
-          "Military"
+          "News"
         ],
-        "publishedAt": "2026-12-22T03:42:09.000Z",
-        "description": "The U.S. Navy’s MQ-25A Stingray has completed its first ferry flight, traveling 875 miles nonstop...",
-        "detail": "The U.S. Navy’s MQ-25A Stingray has completed its first ferry flight, traveling 875 miles nonstop from Illinois to Maryland in 3 hours and 10 minutes. The December 20 flight demonstrated the uncrewed aircraft’s extended-range capabilities and beyond-line-of-sight (BLOS) command and control ahead of carrier-based testing. The aircraft reached 19,000 feet and a ground speed of 358 mph during its journey from Boeing’s production facility at MidAmerica Airport to Naval Air Station Patuxent River. Carrier landing tests next Before takeoff, Boeing and Air Test and Evaluation Squadron VX-23 pilots transferred command and control from the MD-5 Ground Control System in Illinois to the Integrated Test Team’s MD-5 Ground Control Station at Patuxent River. Pilots at the Maryland facility then took command using BLOS links while teams at both locations monitored the aircraft’s preprogrammed flight. “This mission required the air vehicle, ground control stations, communications architecture, and test team to operate as one integrated system across multiple locations,” said David Roberts, MQ-25 chief test engineer. The next phase includes Joint Precision Approach and Landing System (JPALS) testing to validate the Stingray’s precision approaches and autonomous landing capabilities. The team will also expand its flight envelope before an at-sea risk reduction event aboard an aircraft carrier in spring 2027. Navy’s first uncrewed aerial refueler The MQ-25 is being developed to provide the Navy with dedicated aerial refueling and intelligence, surveillance, and reconnaissance (ISR) capabilities. If fielded as planned, it will become the Department of Defense’s first uncrewed tanker and the Navy’s first operational carrier-based uncrewed aerial vehicle. Its primary mission is to refuel aircraft such as the F/A-18E/F Super Hornet. These fighters currently perform much of the Navy’s carrier-based aerial refueling, taking time away from strike missions. A dedicated tanker would extend...",
-        "imageUrl": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/Boeing-MQ-25A-Stingray.jpg"
-      },
-      "score": 5,
-      "category": "progress",
-      "reason": "Military test flight milestone, not a broad gain",
-      "keptOn": "2026-12-22"
-    },
-    {
-      "item": {
-        "id": "bcfaa1b6edb0",
-        "title": "Govt rolls out National Electricity Data Sharing Framework to boost AI-led power sector innovation",
-        "url": "https://energy.economictimes.indiatimes.com/news/power/govt-rolls-out-national-electricity-data-sharing-framework-to-boost-ai-led-power-sector-innovation/136938003",
-        "sourceId": "etenergyworld",
-        "sourceName": "ETEnergyWorld",
-        "rssCategories": [],
-        "publishedAt": "2026-12-22T03:37:40.000Z",
-        "description": "The voluntary framework aims to standardise secure data sharing across the power sector, enabling applications such as demand forecasting and grid management while offering preferential data access to eligible Indian developers and startups.",
-        "imageUrl": "https://etimg.etb2bimg.com/thumb/img-size-160418/136938003.cms"
-      },
-      "score": 5,
-      "category": "science",
-      "reason": "Data sharing framework rolled out, no measurable result yet",
-      "keptOn": "2026-12-22"
-    },
-    {
-      "item": {
-        "id": "b09fa30376ba",
-        "title": "Meridian gets green light for South Island solar farm",
-        "url": "https://www.pv-magazine-australia.com/2026/12/22/meridian-gets-green-light-for-south-island-solar-farm/",
-        "sourceId": "pv-magazine-australia",
-        "sourceName": "pv magazine Australia",
-        "rssCategories": [
-          "Applications & Installations",
-          "Energy Storage",
-          "Utility-scale"
-        ],
-        "publishedAt": "2026-12-22T00:31:00.000Z",
-        "description": "New Zealand’s largest renewable electricity generator, Meridian Energy, has secured consent to build a 200 MW solar farm on the country’s South Island, adding to its growing pipeline of renewable energy developments.",
-        "detail": "Meridian Energy is a step closer to commencing construction on what would be the gen-tailer’s first solar farm on New Zealand’s South Island, confirming it has been granted development consent to construct the 200 MW Swannanoa Solar Farm in North Canterbury. The proposed solar farm, planned for an approximately 252-hectare site about 12 kilometres northwest of Christchurch, would feature about 415,000 solar panels and once operational would generate an estimated 355 GWh of renewable electricity each year. The facility would connect to the national grid via existing high-voltage transmission lines that stretch across the property. Meridian, which holds about 19% of New Zealand’s retail connections, said the proposal also allows for the potential addition of a battery energy storage system (BESS), which would provide further flexibility to support the country’s electricity system. Meridian Chief Executive Mike Roan said securing consent for the Swannanoa project is an exciting milestone, and another example of the progress the company is making in building out a strong pipeline of renewable energy projects to help meet New Zealand’s growing electricity needs. “It’s fantastic to reach this milestone,” he said. “New Zealand needs much more renewable electricity to meet growing demand, and projects like Swannanoa could play an important role in delivering it.” Roan said Meridian’s growing pipeline of development projects offers “huge potential” to strengthen New Zealand’s electricity supply. The company is currently working on several projects, including the 130 MW Ruakākā Solar Farm which is being built adjacent to the operational 100 MW Ruakākā BESS near Whangārei on the west of the North Island. Other projects in its portfolio include the Bunnythorpe Energy Park, a 120 MW solar and battery project planned for Palmerston North, a 110 MW solar farm near Morrinsville , and the proposed Waiinu Energy Park which would include 230 MW of solar alongside a 392 MW wind farm,..."
+        "publishedAt": "2026-12-23T00:33:46.000Z",
+        "description": "US clean energy companies announced 80% more investment in the first nine months of 2026 than they did in all of 2025. And they’re canceling a lot fewer projects, too. more…",
+        "imageUrl": "https://electrek.co/wp-content/uploads/sites/3/2026/12/Swan-Energy-Center-MO.jpg?quality=82&strip=all&w=1600"
       },
       "score": 5,
       "category": "energy",
-      "reason": "Single 200 MW solar farm consent; routine approval",
-      "keptOn": "2026-12-22"
+      "reason": "Investment plans announced, though numbers are strong",
+      "keptOn": "2026-12-23"
     },
     {
       "item": {
-        "id": "02522d6b4e51",
-        "title": "This food packaging breaks down like an orange peel, and it’s made from seaweed",
-        "url": "https://www.optimistdaily.com/2026/12/this-food-packaging-breaks-down-like-an-orange-peel-and-its-made-from-seaweed/",
-        "sourceId": "optimist-daily",
-        "sourceName": "The Optimist Daily",
+        "id": "09022c1bb40b",
+        "title": "Giant galaxies may grow in popcorn-like bursts, radio images suggest",
+        "url": "https://phys.org/news/2026-12-giant-galaxies-popcorn-radio-images.html",
+        "sourceId": "physorg",
+        "sourceName": "Phys.org",
         "rssCategories": [
-          "Circularity",
-          "Climate Action",
-          "Environment",
-          "Evergreen",
-          "Oceans",
-          "Science",
-          "Technology",
-          "Trending",
-          "Alaagi",
-          "biodegradable food packaging",
-          "Canada",
-          "entrepreneurship",
-          "environment",
-          "Forbes 30 Under 30",
-          "home compostable packaging",
-          "Innovation",
-          "oceans",
-          "Plastic alternatives",
-          "Plastic pollution",
-          "plastic pollution solutions",
-          "seaweed bioplastic",
-          "Sheheryar Khan"
+          "Galaxies & Cosmology"
         ],
-        "publishedAt": "2026-12-22T00:00:31.000Z",
-        "description": "BY THE OPTIMIST DAILY EDITORIAL TEAM A food wrapper made from seaweed, which breaks down in a backyard compost bin, could be on Canadian grocery shelves by March. Alaagi, the Halifax company behind it, has 13 letters of intent from Canadian retailers and food companies worth 26 million Canadian dollars (about $18 million) if the […] This food packaging breaks down like an orange peel, and it’s made from seaweed first appeared on The Optimist Daily: Making Solutions the News.",
-        "detail": "BY THE OPTIMIST DAILY EDITORIAL TEAM A food wrapper made from seaweed , which breaks down in a backyard compost bin, could be on Canadian grocery shelves by March. Alaagi , the Halifax company behind it, has 13 letters of intent from Canadian retailers and food companies worth 26 million Canadian dollars (about $18 million) if the deals go through, and its 27-year-old founder, Sheheryar Khan , just landed on Forbes’ 30 Under 30 list. The pitch is simple. “You can throw it away in your home compost, and it would biodegrade or break down into sugar molecules, leaving no harmful microplastics or substances behind,” Khan told CBC’s As It Happens . “There’s a whole underwater rainforest that we can use to make these products from.” How seaweed plastic went from kitchen to lab A gaming desk turned workbench Khan was studying chemical engineering at Saint Mary’s University when he started digging into the bioplastics industry. Most plant-based plastics come from food crops such as potatoes, sugar cane and cornstarch, and many of those options, he says, are “expensive and not very scalable.” He knew the sugar molecules in seaweed were similar, so he set out to prove it could work. “To prove this theory, I ordered a bunch of stuff from online on Amazon and started prototyping in my studio apartment’s kitchen,” he said. “I changed my gaming desk into a whole lab.” He also took over his younger brother’s desk, leaving his brother to study on the bed. Failure first, then a film The early batches flopped. “We had many of them that didn’t work. They crumbled, they broke apart, or they turned into a powder and disintegrated very quickly,” Khan said. “But then, eventually, after many failed iterations, we got something that felt and looked like plastic.” The finished product is a multilayer film made from seaweed harvested in British Columbia and Nova Scotia. Forbes describes it as designed to deliver the strength, transparency and heat-sealing that food producers need, while...",
-        "imageUrl": "https://www.optimistdaily.com/wp-content/uploads/underwater-california-kelp-forest-Depositphotos_60152311_S.jpg"
+        "publishedAt": "2026-12-22T23:40:04.000Z",
+        "description": "An international team of astronomers, led by emeritus professor George Miley of Leiden Observatory, has discovered that large galaxies grow in bursts. In a paper published in Astronomy & Astrophysics, they compare these growth spurts to popcorn popping.",
+        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/leiden-astronomers-we.jpg"
       },
       "score": 5,
       "category": "science",
-      "reason": "Clever compostable packaging, but only planned and not yet on",
-      "keptOn": "2026-12-22"
+      "reason": "Galaxy growth bursts; interesting but modest significance",
+      "keptOn": "2026-12-23"
     },
     {
       "item": {
-        "id": "9f89d92c18a7",
-        "title": "Microneedles in wound patches beat bacteria lurking in deep wounds",
-        "url": "https://news.flinders.edu.au/blog/2026/12/22/microneedles-in-wound-patches-beat-bacteria-lurking-in-deep-wounds/",
-        "sourceId": "flinders-university",
-        "sourceName": "Flinders University",
+        "id": "462f2c28b34a",
+        "title": "Scientists find the molecular switch behind a natural defense against Alzheimer's disease",
+        "url": "https://medicalxpress.com/news/2026-12-scientists-molecular-natural-defense-alzheimer.html",
+        "sourceId": "medicalxpress",
+        "sourceName": "Medical Xpress",
         "rssCategories": [
-          "College of Medicine and Public Health",
-          "Dr Hanif Haidari",
-          "Microneedles",
-          "SDG3",
-          "SDG4",
-          "wound healing"
+          "Healthy aging"
         ],
-        "publishedAt": "2026-12-21T23:13:48.000Z",
-        "description": "A new wound patch containing hundreds of tiny, dissolvable needles, developed by Flinders University researchers, could help detect infections sooner and treat them more effectively. This..."
+        "publishedAt": "2026-12-22T22:20:04.000Z",
+        "description": "Scientists at the Buck Institute for Research on Aging have identified a molecular mechanism that may explain why people who carry two copies of the APOE2 gene variant are so strikingly resistant to Alzheimer's disease. Publishing in Nature Communications, the team reports that APOE2, which is associated with exceptional longevity, raises levels of a protein-building translation factor called EIF4A1, which rebalances the way neurons manufacture proteins, reining in excess synapses and dialing down pathways tied to Alzheimer's pathology.",
+        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/scientists-find-the-mo.jpg"
       },
       "score": 5,
       "category": "health",
-      "reason": "Promising wound patch; early and lacks stated results",
-      "keptOn": "2026-12-22"
+      "reason": "Alzheimer's mechanism finding; early, no stated scale",
+      "keptOn": "2026-12-23"
     },
     {
       "item": {
-        "id": "4365f97f55d1",
-        "title": "Trump DOE reinstates $189M award for clean cement startup",
-        "url": "https://www.canarymedia.com/articles/clean-industry/trump-doe-reinstates-brimstone-climate-award",
-        "sourceId": "canary-media",
-        "sourceName": "Canary Media",
-        "rssCategories": [],
-        "publishedAt": "2026-12-21T23:00:00.000Z",
-        "description": "The Trump administration has reinstated a $189 million grant to the clean cement startup Brimstone — about 1.5 years after the Department of Energy began gutting billions of dollars in federal awards for industrial decarbonization projects. On Monday, Brimstone said it had won back the award from the DOE, which…"
+        "id": "476c2fa49e83",
+        "title": "SEG Solar expands U.S. manufacturing with AI-enabled 4GW module factory",
+        "url": "https://www.solarpowerworldonline.com/2026/12/seg-solar-expands-u-s-manufacturing-with-ai-enabled-4gw-module-factory/",
+        "sourceId": "solar-power-world",
+        "sourceName": "Solar Power World",
+        "rssCategories": [
+          "Benchmarking U.S. Solar Manufacturing",
+          "News",
+          "PV Modules",
+          "AI",
+          "PV module",
+          "SEG Solar",
+          "smart factory",
+          "U.S. Manufacturing"
+        ],
+        "publishedAt": "2026-12-22T21:55:26.000Z",
+        "description": "SEG Solar, a Houston-based vertically integrated solar manufacturer, this week announced its fourth U.S. module factory — Tomball #3 — which is its first fully automated, AI-enabled smart plant. The 4 GW facility will produce heterojunction (HJT) modules at SEG’s Tomball Industrial Campus in the Greater Houston area of Texas. The $350 million investment for…"
       },
       "score": 5,
       "category": "energy",
-      "reason": "Restored grant for one startup, modest scale",
-      "keptOn": "2026-12-22"
+      "reason": "Large US solar factory; manufacturing news, somewhat ordinary",
+      "keptOn": "2026-12-23"
     },
     {
       "item": {
-        "id": "b5d747078cc6",
-        "title": "3D-printed six-legged robot runs faster than a human without onboard electronics",
-        "url": "https://www.thebrighterside.news/post/3d-printed-six-legged-robot-runs-faster-than-a-human-without-onboard-electronics/",
-        "sourceId": "the-brighter-side-of-news",
-        "sourceName": "The Brighter Side of News",
+        "id": "9d4100a7ef4e",
+        "title": "Samples suggest that meteorite IM1 was part of an interstellar object",
+        "url": "https://phys.org/news/2026-12-samples-meteorite-im1-interstellar.html",
+        "sourceId": "physorg",
+        "sourceName": "Phys.org",
         "rssCategories": [
-          "Global Good",
-          "Good News",
-          "Innovations",
-          "3D Printing",
-          "additive manufacturing",
-          "bioinspired engineering",
-          "compressed air",
-          "double-expansion oscillator",
-          "electronics-free robots",
-          "Innovation News",
-          "legged locomotion",
-          "Michael Tolley",
-          "pneumatic robots",
-          "portable power",
-          "Research",
-          "robot durability",
-          "Science",
-          "soft robotics",
-          "Technology",
-          "thermoplastic elastomer",
-          "UC San Diego",
-          "Yichen Zhai"
+          "Solar System"
         ],
-        "publishedAt": "2026-12-21T22:35:41.000Z",
-        "description": "A printed soft robot reaches 4.72 m/s using pneumatic controls. High-speed runs need an external air supply; portable tests remain brief.",
-        "detail": "Key Takeaways A single-material, 3D-printed soft robot reached 4.72 meters per second (10.56 mph) using pneumatic control rather than onboard electronics. A two-stage air-expansion system and spring-tipped legs enabled fast running across several surfaces, with slower movement demonstrated in water. The high-speed results required an external compressed-air supply; limited portable-gas operation, wear and the lack of demonstrated steering remain important constraints. A six-legged robot made from a single soft material reached 4.72 meters per second (10.56 mph) without electronic controls onboard. Its internal chambers and valves turn a steady supply of compressed air into rapid, coordinated steps. The result extends work on air-powered robots, while exposing how much energy high-speed movement still demands. Yichen Zhai and Michael T. Tolley developed the machine at the University of California San Diego and describe it in Science Robotics . The 23.6-centimeter robot weighs 237 grams and covers about 20 body lengths per second at top speed. Its one-piece construction advances integrated fabrication , but the fastest runs used a hose connected to an external air source. A steam-engine principle redirects wasted energy The team’s earlier walker, developed in 2022 and described in a 2025 paper, moved at approximately 0.04 meters per second. Its pressure and airflow limits restricted performance. Increasing those limits required stronger internal structures, a recurring challenge when designing soft actuators that must deform without failing. The 3D-printed six-legged robot can navigate a wide range of terrain, including sand. (CREDIT: University of California – San Diego) Higher pressure alone did not solve everything. A pneumatic control circuit can exhaust air while it still holds useful energy. Rapid valve switching may therefore consume substantial power without transferring enough of it into the legs. Zhai and Tolley borrowed the principle of a compound steam...",
-        "imageUrl": "https://www.thebrighterside.news/uploads/2026/12/Screenshot-2026-12-20-at-8.00.12-PM.png?auto=webp"
+        "publishedAt": "2026-12-22T21:40:06.000Z",
+        "description": "The Galileo Project, an international scientific initiative co-founded by Professor Avi Loeb and Frank H. Laukien in 2021, has announced new results from the study of meteorite CNEOS 2014-01-08 (IM1). In June 2023, an expedition (led by Loeb and coordinated by Rob McCallum of EYOS Expeditions) traveled to the South Pacific to retrieve samples of a meteorite that exploded off the coast of Papua New Guinea on Jan. 8, 2014. Their goal was simple: analyze the surviving materials to confirm whether the meteorite came from an interstellar object (ISO).",
+        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/samples-suggest-that-m.jpg"
       },
       "score": 5,
       "category": "science",
-      "reason": "Impressive soft robot, but tests are brief and need external",
-      "keptOn": "2026-12-22"
+      "reason": "Contested meteorite analysis; interesting but unconfirmed and narrow",
+      "keptOn": "2026-12-23"
     },
     {
       "item": {
-        "id": "5500dd21a896",
-        "title": "Biochar is a surprise standout in lab tests to cut wetland methane emissions",
-        "url": "https://phys.org/news/2026-12-biochar-standout-lab-wetland-methane.html",
+        "id": "bcc029b841a7",
+        "title": "Record-breaking heat events can be predicted up to a year in advance, new study shows",
+        "url": "https://phys.org/news/2026-12-events-year-advance.html",
         "sourceId": "physorg-environment",
         "sourceName": "Phys.org",
         "rssCategories": [
-          "Sustainability"
+          "Weather & Climate"
         ],
-        "publishedAt": "2026-12-21T21:10:02.000Z",
-        "description": "In summer 2025, Cornell researchers set out to test whether adding amendments to wetland soils could reduce methane emissions. They tested individual compounds that made sense for the microbial makeup of the soil—nitrate, iron, sulfate—and then threw in one wild card: biochar.",
-        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/associate-professor-me.jpg"
-      },
-      "score": 5,
-      "category": "planet",
-      "reason": "Lab test of wetland methane cuts; early, no scale yet",
-      "keptOn": "2026-12-22"
-    },
-    {
-      "item": {
-        "id": "b7afa17a3694",
-        "title": "New method nearly halves the time it takes to calculate fuel-saving routes between orbits",
-        "url": "https://phys.org/news/2026-12-method-halves-fuel-routes-orbits.html",
-        "sourceId": "physorg",
-        "sourceName": "Phys.org",
-        "rssCategories": [
-          "Space Exploration"
-        ],
-        "publishedAt": "2026-12-21T20:50:02.000Z",
-        "description": "In the wake of the Artemis II mission, researchers are trying to hone the mechanics that go into jumping between orbits. A lot of calculations go into these trips before a spacecraft even makes it to the launch pad, and those calculations are where Ph.D. student Koya Yamamoto started his research.",
-        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/new-method-nearly-halv.jpg"
+        "publishedAt": "2026-12-22T21:40:02.000Z",
+        "description": "Extreme heat can severely affect health, ecosystems, crops and infrastructure. When temperatures exceed historical records, the impacts can be particularly severe because they subject human and natural systems to conditions they did not previously experience, testing their capacity to adapt. Global warming is increasing the probability of these events, which reinforces the need to anticipate them with sufficient reliability in order to prepare an adequate response.",
+        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2021/extreme-heat.jpg"
       },
       "score": 5,
       "category": "science",
-      "reason": "Faster orbital routing method; technical, ordinary, few readers",
-      "keptOn": "2026-12-22"
+      "reason": "Forecasting study on heat, useful but not clearly positive",
+      "keptOn": "2026-12-23"
     },
     {
       "item": {
-        "id": "85fb18af1fa7",
-        "title": "Brain Signature Detects Profound Autism Risk in Toddlers as Young as 1",
-        "url": "https://neurosciencenews.com/brain-signature-autism-sleep-32514/",
-        "sourceId": "neuroscience-news",
-        "sourceName": "Neuroscience News",
-        "rssCategories": [
-          "Autism",
-          "Featured",
-          "Neuroscience",
-          "ASD",
-          "brain development",
-          "brain research",
-          "developmental neuroscience",
-          "neurobiology",
-          "neurodevelopment",
-          "UCSD"
-        ],
-        "publishedAt": "2026-12-21T20:28:56.000Z",
-        "description": "Profound autism is typically identified at age 8 or older, yet new research shows a distinct brain signature can emerge in toddlers ages 1 to 3. The study paired sleep fMRI responses to social speech with clinical and eye-tracking data to identify three distinct autism risk clusters.",
-        "imageUrl": "https://neurosciencenews.com/files/2026/12/Sleep-fMRI-Spots-Early-Autism-Risk-1155x770.jpg"
-      },
-      "score": 5,
-      "category": "health",
-      "reason": "Early autism detection research; promising but not yet practical",
-      "keptOn": "2026-12-22"
-    },
-    {
-      "item": {
-        "id": "2af8247b2e06",
-        "title": "Superconductivity reaches 20.93°F in lanthanum-scandium hydride under pressure",
-        "url": "https://interestingengineering.com/science/lanthanum-scandium-hydrides-superconductivity-temperatures",
-        "sourceId": "interesting-engineering",
-        "sourceName": "Interesting Engineering",
-        "rssCategories": [
-          "Science"
-        ],
-        "publishedAt": "2026-12-21T20:24:07.000Z",
-        "description": "Scientists have found that lanthanum-scandium hydrides become superconducting at temperatures up to 20.93°F. In a...",
-        "detail": "Scientists have found that lanthanum-scandium hydrides become superconducting at temperatures up to 20.93°F. In a paper published in Nature , they also reported no electrical resistance at temperatures as high as −22.27°F at pressures of 240 to 260 gigapascals. Earlier, two teams announced they had realized superconductivity around 26.33°F. However, a third team was unable to do so. The scientists explain that sample preparation and electrical testing can influence superconducting behavior at pressures greater than 200 gigapascals, where experiments require specialized facilities and procedures. The team used focused ion beam technology to create microstructured precursors of LaSc₂. Before synthesizing the samples, they machined the precursors using xenon, providing an alternative to hand loading. Scientists record superconducting transitions between 5.73°F and 20.93°F Four lanthanum-scandium hydride samples (S1-S4) were synthesized at pressures of 240 to 260 gigapascals. A fifth sample (S5) was hand-loaded as a control. Four binary lanthanum hydride samples (S6-S9) were also created. A precursor and hydrogen supply (ammonium borohydride, NH₃BH₃) were placed in a vessel, pressed and irradiated with a laser. For S1, a cross-shaped precursor with a central hole (around two micrometers) was created. As stated, superconducting transition temperatures ranged from 5.73°F to 20.93°F. Maximum zero resistance was realized at −22.27°F. For S1 (at 246 gigapascals), superconductivity began around 15.53°F and zero resistance around −33°F. For S2 (at 253 gigapascals), the figures were around 8.33°F and −71.47°F None of the four binary LaH₁₀ samples exhibited superconductivity above −9.67°F. The scientists identified scandium as responsible for the elevated transition temperatures in the ternary system. Over nine months after making S1, the team retested it between −456.07°F and 80.33°F. Again, resistance in the superconducting state was below their apparatus’s sensitivity limit....",
-        "imageUrl": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/IE-ABxKK-51.jpg"
-      },
-      "score": 5,
-      "category": "science",
-      "reason": "Lab superconductivity record under high pressure; limited scale",
-      "keptOn": "2026-12-22"
-    },
-    {
-      "item": {
-        "id": "403ed99ad1d3",
-        "title": "Extinct human relative Homo naledi offers a new clue to the evolution of upright walking",
-        "url": "https://phys.org/news/2026-12-extinct-human-homo-naledi-clue.html",
-        "sourceId": "physorg",
-        "sourceName": "Phys.org",
-        "rssCategories": [
-          "Anthropology"
-        ],
-        "publishedAt": "2026-12-21T20:20:06.000Z",
-        "description": "Standing upright and walking on two legs is an evolutionary marvel that requires tightly coordinated collaboration between muscles and bones. Billions of people today share this ability, and so did one of our extinct human relatives, Homo naledi. Discovered in 2013 in South Africa's Rising Star Cave system, in Gauteng province's Cradle of Humankind, this archaic human species lived between 335,000 and 236,000 years ago, during the Middle Pleistocene.",
-        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/extinct-human-relative.jpg"
-      },
-      "score": 5,
-      "category": "learning",
-      "reason": "Interesting fossil finding; passing scientific detail, modest scale",
-      "keptOn": "2026-12-22"
-    },
-    {
-      "item": {
-        "id": "3b798a1f84e1",
-        "title": "New online tool traces tiny cell particles to source",
-        "url": "https://medicalxpress.com/news/2026-12-online-tool-tiny-cell-particles.html",
+        "id": "f4288893b3d2",
+        "title": "Blood markers point to a new way to assess pulmonary hypertension risk",
+        "url": "https://medicalxpress.com/news/2026-12-blood-markers-pulmonary-hypertension.html",
         "sourceId": "medicalxpress",
         "sourceName": "Medical Xpress",
         "rssCategories": [],
-        "publishedAt": "2026-12-21T20:20:04.000Z",
-        "description": "Australian researchers have collated information from analyzing more than 5 million individual cells to create an open-source tool identifying the likely origins of microscopic particles known as extracellular vesicles (EVs).",
-        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/new-online-tool-traces-1.jpg"
+        "publishedAt": "2026-12-22T21:00:08.000Z",
+        "description": "A set of 10 proteins present in the blood could help identify people at greater risk of developing pulmonary hypertension even before the disease manifests itself. The discovery, led by Brazilian researchers, paves the way for the development of a less invasive test focused on early detection, in addition to revealing biological mechanisms that could lead to new treatments.",
+        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/blood-markers-point-to.jpg"
+      },
+      "score": 5,
+      "category": "health",
+      "reason": "Blood test research for pulmonary hypertension; early stage",
+      "keptOn": "2026-12-23"
+    },
+    {
+      "item": {
+        "id": "217ed96f32d3",
+        "title": "First measurement of charm baryon flow offers clues to how quarks bind together as plasma cools",
+        "url": "https://phys.org/news/2026-12-charm-baryon-clues-quarks-plasma.html",
+        "sourceId": "physorg",
+        "sourceName": "Phys.org",
+        "rssCategories": [
+          "Particle & Nuclear Physics"
+        ],
+        "publishedAt": "2026-12-22T20:50:01.000Z",
+        "description": "When lead nuclei collide at the extremely high energies reached at CERN's Large Hadron Collider (LHC), they produce a hot, dense state of matter known as a quark–gluon plasma (QGP). Within the QGP, which also existed during the very earliest moments of the universe, quarks and gluons are not confined within hadrons, as they are normally. How these quarks become confined to form hadrons is not yet fully understood, which is why careful study of the QGP recreated in these collisions is essential. In a paper published in Physical Review Letters, the ALICE Collaboration reports how the first...",
+        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/charming-baryons-go-wi.jpg"
       },
       "score": 5,
       "category": "science",
-      "reason": "Useful research tool, but niche with no striking scale",
-      "keptOn": "2026-12-22"
+      "reason": "Particle physics measurement; real but highly specialized",
+      "keptOn": "2026-12-23"
+    },
+    {
+      "item": {
+        "id": "12a50a155aa9",
+        "title": "Map of more than 1,000 cancer cell lines reveals weak spots shared across organs",
+        "url": "https://medicalxpress.com/news/2026-12-cancer-cell-lines-reveals-weak.html",
+        "sourceId": "medicalxpress",
+        "sourceName": "Medical Xpress",
+        "rssCategories": [],
+        "publishedAt": "2026-12-22T20:40:06.000Z",
+        "description": "Cancer cells share a dangerous core trait: They multiply unchecked by the body's controls. But not all of them use the same machinery to bypass these controls and resist signals that would normally trigger cell death. Understanding which components each tumor relies on can help to identify new ways to stop the multiplication of cancer cells.",
+        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/mapping-cancers-weak-s-1.jpg"
+      },
+      "score": 5,
+      "category": "science",
+      "reason": "Cancer cell map is useful research; no clear result yet",
+      "keptOn": "2026-12-23"
+    },
+    {
+      "item": {
+        "id": "39d446403df8",
+        "title": "Akuo Energy signs deal for 98 MW wind farm in Kosovo*",
+        "url": "https://balkangreenenergynews.com/akuo-energy-signs-deal-for-98-mw-wind-farm-in-kosovo/",
+        "sourceId": "balkan-green-energy-news",
+        "sourceName": "Balkan Green Energy News",
+        "rssCategories": [
+          "Electricity",
+          "Renewables",
+          "Wind",
+          "Akuo",
+          "Akuo Energy",
+          "Artane Rizvanolli",
+          "Bruno Bensasson",
+          "CfD",
+          "Contracts-for-Difference",
+          "electricity",
+          "Power Purchase Agreement",
+          "PPA",
+          "renewable energy auctions",
+          "renewable energy sources",
+          "subsidies",
+          "wind power"
+        ],
+        "publishedAt": "2026-12-22T20:16:46.000Z",
+        "description": "Under a 15-year power purchase agreement won at Kosovo's* first wind power auction, France-based Akuo Energy will get EUR 75.94 per MWh"
+      },
+      "score": 5,
+      "category": "energy",
+      "reason": "Single 98 MW wind farm contract; ordinary, though a first",
+      "keptOn": "2026-12-23"
+    },
+    {
+      "item": {
+        "id": "3938209ee8d0",
+        "title": "Tiny magnetic whirlwinds reveal nanoscale flaws inside next-gen quantum devices",
+        "url": "https://phys.org/news/2026-12-tiny-magnetic-whirlwinds-reveal-nanoscale.html",
+        "sourceId": "physorg",
+        "sourceName": "Phys.org",
+        "rssCategories": [
+          "Nanotechnology"
+        ],
+        "publishedAt": "2026-12-22T20:10:01.000Z",
+        "description": "Brown University physicists have discovered a new method for probing the key physical properties of magnetic tunnel junctions (MTJs), quantum devices used in cutting-edge computer memory systems and ultrapowerful sensors. The technology could improve advanced computer memory and sensor devices.",
+        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/tiny-magnetic-whirlwin.jpg"
+      },
+      "score": 5,
+      "category": "science",
+      "reason": "Technical memory-device probing method; niche and no striking scale",
+      "keptOn": "2026-12-23"
+    },
+    {
+      "item": {
+        "id": "a35af6132d5d",
+        "title": "Honeybee-inspired soft throat swab collects more cells with less discomfort",
+        "url": "https://www.news-medical.net/news/20261222/Honeybee-inspired-soft-throat-swab-collects-more-cells-with-less-discomfort.aspx",
+        "sourceId": "news-medical",
+        "sourceName": "News-Medical",
+        "rssCategories": [],
+        "publishedAt": "2026-12-22T20:06:25.000Z",
+        "description": "When a honeybee feeds, it can reach into a narrow flower and gather nectar that coats the surface in a thin film. Its mouthparts bend to reach the nectar, its tongue follows the contours of the flower, and fine projections help collect the liquid.",
+        "imageUrl": "https://www.news-medical.net/image-handler/picture/2017/5/young_woman_feeling_nauseated-chombosan_faaf19ebf37a41cd8e952d521bc03f1d-620x480.jpg"
+      },
+      "score": 5,
+      "category": "science",
+      "reason": "Clever bee-inspired swab; useful but modest scale",
+      "keptOn": "2026-12-23"
+    },
+    {
+      "item": {
+        "id": "80da02b3a38b",
+        "title": "Scientists Invent a Technique That Pulls Planet-Warming Carbon Dioxide Out of the Air and Repurposes It Into Recyclable Plastic",
+        "url": "https://www.smithsonianmag.com/smart-news/scientists-invent-a-technique-that-pull-planet-warming-carbon-dioxide-out-of-the-air-and-repurposes-it-into-make-recyclable-plastic-180990099/",
+        "sourceId": "smithsonian-smart-news",
+        "sourceName": "Smithsonian Magazine",
+        "rssCategories": [],
+        "publishedAt": "2026-12-22T19:53:27.000Z",
+        "description": "Researchers created a special substance that, within seconds of being exposed to room-temperature carbon dioxide, can turn into plastic. The resulting material is held together with strong but reversible molecular bonds, so it can be broken down and remade relatively easily",
+        "imageUrl": "https://th-thumbnailer.cdn-si-edu.com/9VFa8YGHVmzPnmL61mFPiSsfev4=/420x240/filters:focal(3061x2026:3062x2027)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/1c/1e/1c1e8d4b-0f11-442c-861e-54e37f417967/plastic.jpg"
+      },
+      "score": 5,
+      "category": "science",
+      "reason": "Early lab technique with no deployed scale yet",
+      "keptOn": "2026-12-23"
+    },
+    {
+      "item": {
+        "id": "98f6c9f91154",
+        "title": "NCCN collaborates with Guatemalan group to standardize national cancer care",
+        "url": "https://www.news-medical.net/news/20261222/NCCN-collaborates-with-Guatemalan-group-to-standardize-national-cancer-care.aspx",
+        "sourceId": "news-medical",
+        "sourceName": "News-Medical",
+        "rssCategories": [],
+        "publishedAt": "2026-12-22T19:48:46.000Z",
+        "description": "The National Comprehensive Cancer Network ® (NCCN ®)—an alliance of leading cancer centers in the United States—announces a new international collaboration with Instancia por la Salud y el Desarrollo de las Mujeres (ISDM)—a non-governmental organization based in Guatemala focused on improving health through public policy, particularly for women—to adapt the NCCN Clinical Practice Guidelines in Oncology (NCCN Guidelines ®) for use in Guatemala to standardize and improve cancer care across the country.",
+        "imageUrl": "https://www.news-medical.net/image-handler/picture/2014/7/174318220-620x480.jpg"
+      },
+      "score": 5,
+      "category": "health",
+      "reason": "Guideline adaptation partnership; a plan, not a result",
+      "keptOn": "2026-12-23"
     }
   ]
 }
