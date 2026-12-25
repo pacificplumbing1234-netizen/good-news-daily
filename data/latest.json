@@ -1,27 +1,277 @@
 {
-  "date": "2026-12-24",
-  "generatedAt": "2026-12-24T11:12:58.123Z",
+  "date": "2026-12-25",
+  "generatedAt": "2026-12-25T11:17:19.059Z",
   "stories": [
     {
-      "id": "ab6a6828f323",
-      "slug": "india-s-solar-panel-factories-reach-231-gw-of-capacity-gover",
+      "id": "b3915372dd37",
+      "slug": "masdar-and-socar-green-open-azerbaijan-s-largest-solar-plant",
       "category": "energy",
-      "headline": "India's solar panel factories reach 231 GW of capacity, government says",
-      "summary": "India's government says its solar module factories now have capacity of about 231 GW, and solar cell capacity stands at 49 GW as of November 2026. Wind manufacturing has reached 70 to 80 per cent localisation, with annual turbine capacity of 24 GW.",
-      "more": "Electrolysers can be made at 3,375 MW a year, while battery storage assembly is put at 50 GWh. Under new rules, wind parts such as blades and towers must come from approved makers, and 15 manufacturers are on the list. Award letters under the Production Linked Incentive scheme cover 48,337 MW of solar module capacity.",
+      "headline": "Masdar and SOCAR Green open Azerbaijan's largest solar plant",
+      "summary": "Masdar and SOCAR Green opened the 445 MW Bilasuvar solar plant, the largest in Azerbaijan and among the biggest in the CIS region. Once running, it should supply power to more than 320,000 homes and cut about 425,000 tonnes of carbon dioxide each year.",
+      "more": "Building the plant created 2,256 local jobs, and its clean power is expected to reduce the need for natural gas in power generation. Construction started in June 2024, and financing was agreed at COP29 in Baku in November 2024 with backing from three development banks. Bilasuvar is one part of a 1 GW renewable portfolio that also includes a Neftchala solar plant and an Absheron wind plant.",
       "keywords": [
-        "india solar",
-        "solar modules",
-        "wind turbines",
-        "solar cells",
-        "renewable energy manufacturing",
-        "india wind power",
-        "battery storage"
+        "solar power",
+        "azerbaijan",
+        "masdar",
+        "socar green",
+        "renewable energy",
+        "solar plant",
+        "clean electricity"
+      ],
+      "stage": "happening-now",
+      "keyNumber": {
+        "value": "445 MW",
+        "label": "solar plant, the country's largest"
+      },
+      "location": {
+        "label": "Azerbaijan",
+        "countryCode": "AZ",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "SolarQuarter",
+        "url": "https://solarquarter.com/2026/12/25/masdar-and-socar-green-inaugurate-445-mw-bilasuvar-solar-plant-in-azerbaijan/"
+      },
+      "publishedAt": "2026-12-25T10:52:55.000Z",
+      "image": {
+        "url": "https://i0.wp.com/solarquarter.com/wp-content/uploads/2022/10/15-2.png?fit=1200%2C675&quality=80&ssl=1",
+        "kind": "publisher",
+        "credit": "Photo: SolarQuarter",
+        "creditUrl": "https://solarquarter.com/2026/12/25/masdar-and-socar-green-inaugurate-445-mw-bilasuvar-solar-plant-in-azerbaijan/",
+        "alt": "Photo from the SolarQuarter story",
+        "width": 1200,
+        "height": 675
+      },
+      "score": 8
+    },
+    {
+      "id": "4cea8806a4e5",
+      "slug": "nasa-s-punch-mission-shows-the-solar-wind-in-3d-for-first-ti",
+      "category": "science",
+      "headline": "NASA's PUNCH mission shows the solar wind in 3D for first time",
+      "summary": "Four small satellites on NASA's PUNCH mission have produced new 3D views of the solar wind, a normally invisible stream of charged particles from the Sun. Faint sunlight scattered by the particles, read through its polarization, shows where that scattering happened in three dimensions.",
+      "more": "The constellation images a region 90 degrees wide around the Sun every four minutes. Ground processing removes backgrounds that are far brighter than the solar wind itself. Its goal is to study how the Sun's outer atmosphere becomes the solar wind and how disturbances cross the space around Earth.",
+      "keywords": [
+        "solar wind",
+        "nasa punch mission",
+        "the sun",
+        "space weather",
+        "coronal mass ejections",
+        "southwest research institute",
+        "space and astronomy"
+      ],
+      "stage": "milestone",
+      "location": {
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "The Brighter Side of News",
+        "url": "https://www.thebrighterside.news/post/first-3d-pictures-of-the-solar-wind-released-by-nasas-punch-mission/"
+      },
+      "publishedAt": "2026-12-24T12:51:00.000Z",
+      "image": {
+        "url": "https://www.thebrighterside.news/uploads/2026/12/PUNCH-Main-1-e1798066635472.png?auto=webp",
+        "kind": "publisher",
+        "credit": "Photo: The Brighter Side of News",
+        "creditUrl": "https://www.thebrighterside.news/post/first-3d-pictures-of-the-solar-wind-released-by-nasas-punch-mission/",
+        "alt": "Photo from the The Brighter Side of News story",
+        "width": 2000,
+        "height": 1440
+      },
+      "score": 7
+    },
+    {
+      "id": "236cec22eb08",
+      "slug": "eu-renewables-reach-26-6-of-energy-use-in-2025",
+      "category": "energy",
+      "headline": "EU renewables reach 26.6% of energy use in 2025",
+      "summary": "Renewables supplied 26.6% of the EU's total energy use in 2025, up 1.4 percentage points on 2024. That pace falls short, as the bloc needs roughly 3.2 points a year to reach its 42.5% target for 2030.",
+      "more": "Eurostat figures, released in late December, count electricity, heating, cooling, transport and industry together. Renewables supplied slightly more than half of EU electricity in the third quarter of 2026, but power alone will not close the gap. Faster grid expansion, storage, and heat pumps, plus more electric vehicles, are needed to cut fossil fuel use in transport and heating.",
+      "keywords": [
+        "eu renewable energy",
+        "renewable share",
+        "european union",
+        "eurostat",
+        "2030 target",
+        "clean energy",
+        "energy transition"
+      ],
+      "stage": "happening-now",
+      "keyNumber": {
+        "value": "3.2 points",
+        "label": "yearly rise needed to hit the 2030 goal"
+      },
+      "location": {
+        "label": "European Union",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "SolarQuarter",
+        "url": "https://solarquarter.com/2026/12/25/eu-renewable-energy-share-reaches-26-6-in-2025-requiring-faster-growth-to-meet-2030-target/"
+      },
+      "publishedAt": "2026-12-25T06:37:07.000Z",
+      "image": {
+        "url": "https://i0.wp.com/solarquarter.com/wp-content/uploads/2022/10/14-2.png?fit=1200%2C675&quality=80&ssl=1",
+        "kind": "publisher",
+        "credit": "Photo: SolarQuarter",
+        "creditUrl": "https://solarquarter.com/2026/12/25/eu-renewable-energy-share-reaches-26-6-in-2025-requiring-faster-growth-to-meet-2030-target/",
+        "alt": "Photo from the SolarQuarter story",
+        "width": 1200,
+        "height": 675
+      },
+      "score": 7
+    },
+    {
+      "id": "fd558de5d91d",
+      "slug": "radio-survey-delivers-20-times-sharper-images-of-distant-uni",
+      "category": "science",
+      "headline": "Radio survey delivers 20 times sharper images of distant universe",
+      "summary": "Astronomers have shown distant parts of the universe in far greater detail than before. A team led by Durham University released more than 4,000 high-resolution radio images of galaxies and black holes.",
+      "more": "The findings were published in Monthly Notices of the Royal Astronomical Society.",
+      "keywords": [
+        "radio survey",
+        "distant galaxies",
+        "black holes",
+        "durham university",
+        "radio images",
+        "astronomy",
+        "space and astronomy"
       ],
       "stage": "milestone",
       "keyNumber": {
-        "value": "231 GW",
-        "label": "of solar module manufacturing capacity"
+        "value": "20 times",
+        "label": "sharper than earlier radio images"
+      },
+      "location": {
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Phys.org",
+        "url": "https://phys.org/news/2026-12-radio-survey-reveals-distant-universe.html"
+      },
+      "publishedAt": "2026-12-21T19:20:01.000Z",
+      "image": {
+        "url": "https://images.unsplash.com/photo-1572224104782-91a08d296390?ixid=M3wxMTYzMzIxfDB8MXxzZWFyY2h8MXx8cmFkaW8lMjB0ZWxlc2NvcGUlMjBkaXNofGVufDF8MXx8fDE3OTgxOTc0Mjl8MA&ixlib=rb-4.1.0",
+        "kind": "unsplash",
+        "credit": "Photo by Alec Favale on Unsplash",
+        "creditUrl": "https://unsplash.com/photos/satellite-dish-3cIPFNW3wog?utm_source=good_news_daily&utm_medium=referral",
+        "photographerUrl": "https://unsplash.com/@alecfavale?utm_source=good_news_daily&utm_medium=referral",
+        "alt": "satellite dish",
+        "width": 4000,
+        "height": 6000
+      },
+      "score": 7
+    },
+    {
+      "id": "e970f73067ac",
+      "slug": "sudan-starts-second-polio-vaccine-round-in-12-states-amid-wa",
+      "category": "health",
+      "headline": "Sudan starts second polio vaccine round in 12 states amid war",
+      "summary": "Sudan's health ministry has launched a second polio vaccination round across 12 states, aiming to reach about 6.6 million children under age five. Health workers ran the campaign from Monday to Thursday with support from WHO and UNICEF, despite the conflict.",
+      "more": "So far this year, polio has left six children paralysed, among families already displaced by fighting. The campaign also delivers other vital vaccines, and measles and rubella shots reach over 120,000 children in five hard-to-reach localities in South Kordofan. Teams are also checking wastewater and children for the virus in all 12 states.",
+      "whyItMatters": "Blue Nile state will join later, once logistical supplies arrive.",
+      "keywords": [
+        "polio vaccine",
+        "sudan",
+        "vaccination campaign",
+        "measles vaccine",
+        "sudan war",
+        "unicef",
+        "south kordofan",
+        "vaccines"
+      ],
+      "stage": "happening-now",
+      "keyNumber": {
+        "value": "6.6 million",
+        "label": "children under five targeted by the drive"
+      },
+      "location": {
+        "label": "Sudan",
+        "countryCode": "SD",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "UN News",
+        "url": "https://news.un.org/feed/view/en/story/2026/12/1169070"
+      },
+      "publishedAt": "2026-12-24T12:00:00.000Z",
+      "image": {
+        "url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/24-12-2026-UNICEF-Sudan.jpg/image1170x530cropped.jpg",
+        "kind": "publisher",
+        "credit": "Photo: UN News",
+        "creditUrl": "https://news.un.org/feed/view/en/story/2026/12/1169070",
+        "alt": "Photo from the UN News story"
+      },
+      "score": 6
+    },
+    {
+      "id": "771a317626cc",
+      "slug": "lab-hydrogel-from-crab-shells-and-silk-holds-50-000-times-it",
+      "category": "science",
+      "headline": "Lab hydrogel from crab shells and silk holds 50,000 times its weight",
+      "summary": "Researchers in China built a soft hydrogel from chitin in crab shells and silk protein from silkworm cocoons. In lab tests a 0.1-gram sample held 11 pounds, and its mechanical properties can be tuned to mimic several human tissues.",
+      "more": "Chitin nanofibers and silk protein were assembled at low temperatures into a highly ordered structure, without synthetic reinforcing chemicals. Standard hydrogels are often too weak for uses like wound dressings and drug delivery that need both flexibility and durability. The study says the method keeps the biomaterials biocompatible while making them mechanically robust.",
+      "keywords": [
+        "hydrogel",
+        "crab shells",
+        "silk protein",
+        "tissue engineering",
+        "wound dressings",
+        "biomaterials",
+        "tsinghua shenzhen",
+        "china",
+        "advanced materials"
+      ],
+      "stage": "early-research",
+      "keyNumber": {
+        "value": "50,000 times",
+        "label": "its own weight in lab tests"
+      },
+      "location": {
+        "label": "China",
+        "countryCode": "CN",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Interesting Engineering",
+        "url": "https://interestingengineering.com/innovation/chinese-team-develops-ultrastrong-hydrogel"
+      },
+      "publishedAt": "2026-12-24T19:27:07.000Z",
+      "image": {
+        "url": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/Hydrogel-held-in-hand.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Interesting Engineering",
+        "creditUrl": "https://interestingengineering.com/innovation/chinese-team-develops-ultrastrong-hydrogel",
+        "alt": "Photo from the Interesting Engineering story",
+        "width": 1920,
+        "height": 1080
+      },
+      "score": 6
+    },
+    {
+      "id": "9d7c3e0cb4c6",
+      "slug": "india-meets-record-271-gw-peak-demand-as-shortages-fall-to-0",
+      "category": "energy",
+      "headline": "India meets record 271 GW peak demand as shortages fall to 0.2%",
+      "summary": "India met record peak demand of about 271 GW in 2026 while cutting its national energy shortage to 0.2%. Installed capacity passed 563 GW by October 2026, with solar and wind making up a large share of the growth.",
+      "more": "Non-fossil sources made up 55.45% of installed capacity by October 2026, ahead of the 50% goal set under its climate pledge. Rural areas now average 22.6 hours of power a day, up from 12.5 hours in FY 2014.",
+      "whyItMatters": "Urban areas now receive up to 23.4 hours of electricity daily",
+      "keywords": [
+        "india electricity",
+        "power shortage",
+        "renewable energy",
+        "solar power",
+        "wind power",
+        "smart meters",
+        "grid storage",
+        "power capacity"
+      ],
+      "stage": "milestone",
+      "keyNumber": {
+        "value": "0.2%",
+        "label": "national energy shortage, down from 4.2% in 2013-14"
       },
       "location": {
         "label": "India",
@@ -29,277 +279,371 @@
         "isGlobal": false
       },
       "source": {
-        "name": "Renewable Watch",
-        "url": "https://renewablewatch.in/news/indias-solar-module-manufacturing-capacity-reaches-231-gw-mnre-12943576"
+        "name": "SolarQuarter",
+        "url": "https://solarquarter.com/2026/12/25/india-meets-record-271-gw-peak-power-demand-as-energy-shortage-falls-to-0-2-in-2026/"
       },
-      "publishedAt": "2026-12-24T07:37:55.000Z",
+      "publishedAt": "2026-12-25T05:21:45.000Z",
       "image": {
-        "url": "https://img-cdn.publive.online/fit-in/1280x960/renewable-watch/media/media_files/2026/10/22/rw-website-2026-10-22-14-03-08.png",
+        "url": "https://i0.wp.com/solarquarter.com/wp-content/uploads/2026/12/Capture-1-1.png?fit=1344%2C756&quality=80&ssl=1",
         "kind": "publisher",
-        "credit": "Photo: Renewable Watch",
-        "creditUrl": "https://renewablewatch.in/news/indias-solar-module-manufacturing-capacity-reaches-231-gw-mnre-12943576",
-        "alt": "Photo from the Renewable Watch story"
+        "credit": "Photo: SolarQuarter",
+        "creditUrl": "https://solarquarter.com/2026/12/25/india-meets-record-271-gw-peak-power-demand-as-energy-shortage-falls-to-0-2-in-2026/",
+        "alt": "Photo from the SolarQuarter story",
+        "width": 1344,
+        "height": 756
       },
       "score": 7
     },
     {
-      "id": "6b8c7b187033",
-      "slug": "diet-and-activity-plan-lowers-type-2-diabetes-risk-by-31",
-      "category": "health",
-      "headline": "Diet and activity plan lowers type 2 diabetes risk by 31%",
-      "summary": "Adding calorie reduction, daily activity and weight support to a Mediterranean diet cut the risk of type 2 diabetes by 31% in a six-year trial. The trial, run in Spain, tracked 4,746 adults aged 55 to 75 with excess weight.",
-      "more": "Participants on the enhanced plan cut about 600 calories a day and did brisk walks plus strength and balance training. The estimated risk fell to 9.5% in the intensive group, compared with 12% in the comparison group. Weight loss also differed, with an average of 3.3 kg lost against 0.6 kg in the comparison group.",
-      "whyItMatters": "About three fewer diabetes cases for every 100 people who took part",
+      "id": "ab15fe2f4dcb",
+      "slug": "japanese-team-turns-sulfur-waste-into-recyclable-polymers-us",
+      "category": "science",
+      "headline": "Japanese team turns sulfur waste into recyclable polymers using water",
+      "summary": "Researchers at the University of Osaka have a water-based method that turns refinery sulfur waste into recyclable polymers. It yields about 20 percent more polymer than the team's earlier approach and needs no catalyst.",
+      "more": "Sulfur is left over from refining crude oil into fuels, lubricant and asphalt, and the world produces 7.7 million US tons a year. Older sulfur polymer methods used high heat and organic solvents, raising concerns about hydrogen sulfide release during synthesis. According to the researchers, sulfur can form polymers with properties that carbon-based ones lack.",
+      "whyItMatters": "Gives a use to a refining byproduct produced in large amounts each year.",
       "keywords": [
-        "mediterranean diet",
-        "type 2 diabetes",
-        "diabetes prevention",
-        "lifestyle changes",
-        "spain",
-        "clinical trial",
-        "weight loss"
+        "sulfur waste",
+        "sulfur polymer",
+        "petroleum refining",
+        "water-based method",
+        "university of osaka",
+        "japan",
+        "plastics",
+        "sulfur polymers"
       ],
-      "stage": "clinical-trial",
+      "stage": "early-research",
       "keyNumber": {
-        "value": "31%",
-        "label": "lower type 2 diabetes risk over six years"
+        "value": "7.7 million",
+        "label": "US tons of sulfur produced worldwide each year"
       },
       "location": {
-        "label": "Spain",
-        "countryCode": "ES",
+        "label": "Osaka, Japan",
+        "countryCode": "JP",
         "isGlobal": false
       },
       "source": {
-        "name": "ScienceDaily",
-        "url": "https://www.sciencedaily.com/releases/2026/12/261222034052.htm"
+        "name": "Interesting Engineering",
+        "url": "https://interestingengineering.com/science/sulfur-waste-into-recyclable-polymers"
       },
-      "publishedAt": "2026-12-23T11:51:31.000Z",
+      "publishedAt": "2026-12-24T14:15:05.000Z",
       "image": {
-        "url": "https://www.sciencedaily.com/images/1920/greek-salad-and-olive-oil-mediterranean-diet-sea.webp",
+        "url": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/Sulfur_1.jpg",
         "kind": "publisher",
-        "credit": "Photo: ScienceDaily",
-        "creditUrl": "https://www.sciencedaily.com/releases/2026/12/261222034052.htm",
-        "alt": "Photo from the ScienceDaily story",
+        "credit": "Photo: Interesting Engineering",
+        "creditUrl": "https://interestingengineering.com/science/sulfur-waste-into-recyclable-polymers",
+        "alt": "Photo from the Interesting Engineering story",
         "width": 1920,
         "height": 1080
       },
-      "score": 7
+      "score": 6
     },
     {
-      "id": "9a6b3c37ca1a",
-      "slug": "nasa-s-roman-telescope-captures-millions-of-stars-in-a-neigh",
-      "category": "science",
-      "headline": "NASA's Roman telescope captures millions of stars in a neighboring galaxy",
-      "summary": "NASA's Nancy Grace Roman Space Telescope has photographed part of the Large Magellanic Cloud, a neighboring galaxy that looks like a faint misty patch from the Southern Hemisphere. Astronomers count between 10 million and 15 million stars in that single frame.",
-      "more": "Despite its name, the galaxy is not a cloud but a full galaxy with its own stars and nebulae. Gravity from the Milky Way and the nearby Small Magellanic Cloud has shaped how it looks. Its central bar sits well away from the center, and Roman's view covers a region about 4,600 light-years across.",
+      "id": "55a20349d002",
+      "slug": "chinese-firm-ships-photon-counting-ct-scanner-that-cuts-radi",
+      "category": "health",
+      "headline": "Chinese firm ships photon-counting CT scanner that cuts radiation up to 90%",
+      "summary": "Neusoft Medical Systems has started shipping its NeuViz P10 photon-counting CT scanner to hospitals, which can cut patients' X-ray exposure by as much as 90%. Approved in August 2025, it converts X-ray photons directly using a locally developed semiconductor detector.",
+      "more": "Standard CT machines convert X-rays to light before electrical signals, a route that can add noise and blur detail. Three scanners left a factory in northeast China for hospitals in Liaoning, Zhejiang and Ningxia Hui, and orders now number more than 10. United Imaging won Chinese approval in August 2025, and GE HealthCare received US clearance in March 2026.",
+      "whyItMatters": "Puts China third among countries developing photon-counting CT, per China News Service.",
       "keywords": [
-        "large magellanic cloud",
-        "roman space telescope",
-        "nasa",
-        "galaxy",
-        "stars",
-        "astronomy",
-        "southern hemisphere"
+        "ct scanner",
+        "photon counting ct",
+        "radiation dose",
+        "neusoft medical",
+        "china medical imaging",
+        "medical imaging",
+        "hospitals"
       ],
       "stage": "happening-now",
       "keyNumber": {
-        "value": "10-15 million",
-        "label": "stars estimated in a single view"
+        "value": "90%",
+        "label": "less X-ray exposure than regular CT machines"
       },
       "location": {
-        "label": null,
+        "label": "China",
+        "countryCode": "CN",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Interesting Engineering",
+        "url": "https://interestingengineering.com/innovation/chinas-ct-scanner-cuts-radiation-by-90"
+      },
+      "publishedAt": "2026-12-24T11:31:02.000Z",
+      "image": {
+        "url": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/CT-scanner.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Interesting Engineering",
+        "creditUrl": "https://interestingengineering.com/innovation/chinas-ct-scanner-cuts-radiation-by-90",
+        "alt": "Photo from the Interesting Engineering story",
+        "width": 1920,
+        "height": 1080
+      },
+      "score": 6
+    },
+    {
+      "id": "00914024f116",
+      "slug": "beijing-team-turns-old-wind-turbine-blades-into-valuable-mat",
+      "category": "science",
+      "headline": "Beijing team turns old wind turbine blades into valuable materials",
+      "summary": "A Beijing team crushed a retired turbine blade and sent an electric pulse through the powder, making silicon carbide and graphene in seconds. Adding a little of that product to fresh resin made the resin stiffer and stronger.",
+      "more": "Their toughness, built to survive about 20 years of harsh weather, is also why many retired blades end up in landfills. The blade used in the work came from a wind farm in Guizhou, and about 53 percent of its weight was resin. So far the largest batch processed was 10 grams, though a single blade can run longer than 160 feet.",
+      "whyItMatters": "Gives retired blades a route out of landfills, where many now end up.",
+      "keywords": [
+        "wind turbine blades",
+        "recycling",
+        "graphene",
+        "silicon carbide",
+        "beijing",
+        "china",
+        "tsinghua university"
+      ],
+      "stage": "early-research",
+      "keyNumber": {
+        "value": "3,600°F",
+        "label": "reached within half a second of the electric pulse"
+      },
+      "location": {
+        "label": "Beijing, China",
+        "countryCode": "CN",
         "isGlobal": false
       },
       "source": {
         "name": "Earth.com",
-        "url": "https://www.earth.com/space/millions-of-golden-stars-illuminate-a-galaxy-beyond-the-milky-way/"
+        "url": "https://www.earth.com/environment/old-wind-turbine-blades-could-become-more-valuable-than-the-materials-they-were-made-from/"
       },
-      "publishedAt": "2026-12-23T18:16:23.000Z",
+      "publishedAt": "2026-12-24T13:23:00.000Z",
       "image": {
-        "url": "https://cff2.earth.com/media-2026/2026/12/23130726/Large-Magellanic-Cloud.jpg",
+        "url": "https://cff2.earth.com/media-2026/2026/12/24112554/wind-turbine-blade.jpg",
         "kind": "publisher",
         "credit": "Photo: Earth.com",
-        "creditUrl": "https://www.earth.com/space/millions-of-golden-stars-illuminate-a-galaxy-beyond-the-milky-way/",
+        "creditUrl": "https://www.earth.com/environment/old-wind-turbine-blades-could-become-more-valuable-than-the-materials-they-were-made-from/",
         "alt": "Photo from the Earth.com story",
         "width": 2500,
-        "height": 1550
+        "height": 1872
       },
-      "score": 7
+      "score": 6
     },
     {
-      "id": "e9a71c8bc2d6",
-      "slug": "solar-overtakes-wind-and-hydro-as-croatia-s-top-power-source",
+      "id": "2c057a55c32a",
+      "slug": "india-s-grid-battery-capacity-jumps-to-21-gwh-in-one-year",
       "category": "energy",
-      "headline": "Solar overtakes wind and hydro as Croatia's top power source",
-      "summary": "Solar is now Croatia's biggest power technology by installed capacity, with more than a quarter of the total, ahead of wind and reservoir hydropower. Croatia added 420 MW of solar in January to November 2026, lifting the national total to 1,676 MW.",
-      "more": "No new wind farms went up in that period, yet wind hit record output in November, at times covering nearly 68% of demand. Per person, Croatia still ranks among the lowest in the EU for installed solar, about 60% below the EU average.",
-      "whyItMatters": "Solar now meets 8.63% of Croatia's electricity consumption, up from 6.04%.",
+      "headline": "India's grid battery capacity jumps to 21 GWh in one year",
+      "summary": "India's commissioned grid-scale battery storage reached 21 GWh by December 2026, up from 0.8 GWh a year earlier, according to an industry report. Most of the 20.2 GWh added during 2026 came from merchant projects, including a 10.14 GWh plant in Gujarat.",
+      "more": "Tenders for storage reached 197 GWh in 2026, about 1.9 times the 2025 figure. Average tender size roughly doubled to 2 GWh, and storage duration rose to four hours. Awards now come faster, with the median gap from tender to award down to 3.5 months.",
       "keywords": [
-        "solar power",
-        "croatia",
-        "wind power",
-        "renewable energy",
-        "installed capacity",
-        "hydropower",
-        "electricity",
-        "solar capacity"
-      ],
-      "stage": "milestone",
-      "keyNumber": {
-        "value": "1,676 MW",
-        "label": "total solar capacity installed in Croatia"
-      },
-      "location": {
-        "label": "Croatia",
-        "countryCode": "HR",
-        "isGlobal": false
-      },
-      "source": {
-        "name": "Balkan Green Energy News",
-        "url": "https://balkangreenenergynews.com/solar-becomes-croatias-top-electricity-source-by-installed-capacity/"
-      },
-      "publishedAt": "2026-12-23T17:17:40.000Z",
-      "image": {
-        "url": "https://balkangreenenergynews.com/wp-content/uploads/2026/12/solar-croatia-oieh.jpg",
-        "kind": "publisher",
-        "credit": "Photo: Balkan Green Energy News",
-        "creditUrl": "https://balkangreenenergynews.com/solar-becomes-croatias-top-electricity-source-by-installed-capacity/",
-        "alt": "Photo from the Balkan Green Energy News story",
-        "width": 840,
-        "height": 430
-      },
-      "score": 7
-    },
-    {
-      "id": "9cb8f6bb74b3",
-      "slug": "ai-spots-high-blood-pressure-using-smartwatch-sensors",
-      "category": "health",
-      "headline": "AI spots high blood pressure using smartwatch sensors",
-      "summary": "A new AI system detects high blood pressure using light and motion sensors in an everyday smartwatch. Its accuracy matched that of cuff-based readings taken at a doctor's office.",
-      "keywords": [
-        "smartwatch",
-        "high blood pressure",
-        "hypertension",
-        "artificial intelligence",
-        "wearable health",
-        "blood pressure monitor"
-      ],
-      "stage": "early-research",
-      "location": {
-        "label": null,
-        "isGlobal": false
-      },
-      "source": {
-        "name": "Nature",
-        "url": "https://www.nature.com/articles/d41586-026-03871-w"
-      },
-      "publishedAt": "2026-12-23T00:00:00.000Z",
-      "image": {
-        "url": "https://images.unsplash.com/photo-1546868871-7041f2a55e12?ixid=M3wxMTYzMzIxfDB8MXxzZWFyY2h8MXx8c21hcnR3YXRjaCUyMHdyaXN0fGVufDF8MXx8fDE3OTgxMTA3NjR8MA&ixlib=rb-4.1.0",
-        "kind": "unsplash",
-        "credit": "Photo by Daniel Korpai on Unsplash",
-        "creditUrl": "https://unsplash.com/photos/space-gray-apple-watch-with-black-sports-band-hbTKIbuMmBI?utm_source=good_news_daily&utm_medium=referral",
-        "photographerUrl": "https://unsplash.com/@danielkorpai?utm_source=good_news_daily&utm_medium=referral",
-        "alt": "space gray Apple Watch with black Sports Band",
-        "width": 2559,
-        "height": 3199
-      },
-      "score": 7
-    },
-    {
-      "id": "5efcd438ff8a",
-      "slug": "webb-telescope-finds-giant-early-black-holes-that-challenge",
-      "category": "science",
-      "headline": "Webb telescope finds giant early black holes that challenge old theories",
-      "summary": "The James Webb Space Telescope has spotted supermassive black holes in the early universe that are too large and too early for the usual models. Researchers are piecing together how they formed, which likely involved exotic processes.",
-      "more": "Research points to some of them existing since the universe's earliest days, even before stars and galaxies. Hints of the size gap first appeared in the early 2000s, when surveys recorded tens of thousands of bright quasars. Roberto Maiolino of the University of Cambridge called it one of the most exciting phases of his career.",
-      "keywords": [
-        "james webb telescope",
-        "black holes",
-        "supermassive black holes",
-        "quasars",
-        "cosmology",
-        "early universe",
-        "astronomy"
-      ],
-      "stage": "early-research",
-      "location": {
-        "label": null,
-        "isGlobal": false
-      },
-      "source": {
-        "name": "Live Science",
-        "url": "https://www.livescience.com/space/black-holes/the-universe-is-littered-how-the-james-webb-telescopes-view-of-the-most-gigantic-ancient-black-holes-is-rewriting-cosmology"
-      },
-      "publishedAt": "2026-12-23T17:02:26.000Z",
-      "image": {
-        "url": "https://cdn.mos.cms.futurecdn.net/4rBe6E5YQtZTa538mRufSK-1920-80.jpg",
-        "kind": "publisher",
-        "credit": "Photo: Live Science",
-        "creditUrl": "https://www.livescience.com/space/black-holes/the-universe-is-littered-how-the-james-webb-telescopes-view-of-the-most-gigantic-ancient-black-holes-is-rewriting-cosmology",
-        "alt": "Photo from the Live Science story",
-        "width": 1920,
-        "height": 1080
-      },
-      "score": 7
-    },
-    {
-      "id": "0851e831ff06",
-      "slug": "home-batteries-in-california-deliver-745-mw-of-peak-power",
-      "category": "energy",
-      "headline": "Home batteries in California deliver 745 MW of peak power",
-      "summary": "Home batteries spread across California pooled to supply 745 MW at peak on October 6, up from 669 MW the evening before. A hot spell pushed grid operators to call on batteries run by Sunrun and Tesla when day-ahead prices passed $200 per MWh.",
-      "more": "An independent review of Massachusetts's ConnectedSolutions program found 6,760 batteries enrolled in summer 2023. Across 29 called events, batteries cut average demand by 24.5 MW, a relief the reviewer measured independently.",
-      "whyItMatters": "Nearly three in four Massachusetts buyers bought batteries mainly for outage backup.",
-      "keywords": [
-        "virtual power plant",
-        "home batteries",
-        "california",
-        "grid storage",
-        "sunrun",
-        "tesla",
-        "massachusetts",
-        "peak demand"
+        "battery storage",
+        "india",
+        "grid batteries",
+        "bess",
+        "energy storage",
+        "iesa",
+        "power grid",
+        "batteries"
       ],
       "stage": "happening-now",
       "keyNumber": {
-        "value": "745 MW",
-        "label": "of peak power from home batteries on October 6"
+        "value": "21 GWh",
+        "label": "of grid battery capacity commissioned by December 2026"
       },
       "location": {
-        "label": "California, United States",
+        "label": "India",
+        "countryCode": "IN",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "pv magazine India",
+        "url": "https://www.pv-magazine-india.com/2026/12/24/india-commissioned-bess-capacity-2026/"
+      },
+      "publishedAt": "2026-12-24T14:56:59.000Z",
+      "image": {
+        "url": "https://www.pv-magazine-india.com/wp-content/uploads/2026/12/Screenshot-2026-12-24-203241.png",
+        "kind": "publisher",
+        "credit": "Photo: pv magazine India",
+        "creditUrl": "https://www.pv-magazine-india.com/2026/12/24/india-commissioned-bess-capacity-2026/",
+        "alt": "Photo from the pv magazine India story",
+        "width": 1396,
+        "height": 628
+      },
+      "score": 7
+    },
+    {
+      "id": "cbddfe2d584a",
+      "slug": "china-s-weather-satellite-starts-tracking-greenhouse-gases-f",
+      "category": "science",
+      "headline": "China's weather satellite starts tracking greenhouse gases from orbit",
+      "summary": "China's Fengyun-3H weather satellite has begun service with a sensor that measures carbon dioxide, methane and carbon monoxide in the air. It observes a strip 62 miles wide at 1.9-mile resolution, a pairing the agency says is a first.",
+      "more": "Each gas is identified by the wavelengths of light it absorbs, and scientists then estimate how much lies along the air column. Gases from specific sources such as factories fall outside what it can detect. The satellite was launched on Sept. 27, 2025, and is the eighth in the Fengyun-3 series.",
+      "whyItMatters": "Scientists can use it to analyze greenhouse gas distribution and climate links.",
+      "keywords": [
+        "fengyun satellite",
+        "weather satellite",
+        "greenhouse gases",
+        "methane",
+        "carbon dioxide",
+        "china",
+        "atmosphere monitoring"
+      ],
+      "stage": "happening-now",
+      "keyNumber": {
+        "value": "62 miles",
+        "label": "wide area observed at 1.9-mile resolution"
+      },
+      "location": {
+        "label": "China",
+        "countryCode": "CN",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Interesting Engineering",
+        "url": "https://interestingengineering.com/space/sensor-fengyun-3h-satellite-gases-earth"
+      },
+      "publishedAt": "2026-12-23T17:42:07.000Z",
+      "image": {
+        "url": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/satellite-orbit.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Interesting Engineering",
+        "creditUrl": "https://interestingengineering.com/space/sensor-fengyun-3h-satellite-gases-earth",
+        "alt": "Photo from the Interesting Engineering story",
+        "width": 1920,
+        "height": 1080
+      },
+      "score": 6
+    },
+    {
+      "id": "552ab63d30cc",
+      "slug": "restoring-gut-brain-signals-reverses-memory-loss-in-aging-mi",
+      "category": "health",
+      "headline": "Restoring gut-brain signals reverses memory loss in aging mice",
+      "summary": "Aging gut bacteria disrupt the nerve signals that link the gut to the brain's memory center, researchers found in mice. When the gut-to-brain signal was activated in older mice, their memory and navigation returned to the level of younger animals.",
+      "more": "Older mice regained interest in unfamiliar objects and matched younger animals on maze navigation. Young mice given gut bacteria from older mice performed worse on memory and navigation tests. Activating the vagus nerve, a main gut-to-brain route, was the step that reversed their decline.",
+      "whyItMatters": "Researchers say the timeline of memory decline is not fixed and can be altered.",
+      "keywords": [
+        "gut bacteria",
+        "memory loss",
+        "vagus nerve",
+        "aging brain",
+        "gut microbiome",
+        "stanford medicine",
+        "palo alto"
+      ],
+      "stage": "early-research",
+      "location": {
+        "label": "Palo Alto, California",
         "countryCode": "US",
         "isGlobal": false
       },
       "source": {
-        "name": "CleanTechnica",
-        "url": "https://cleantechnica.com/2026/12/23/california-745-mw-home-battery-vpp-dispatch/"
+        "name": "ScienceDaily",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261218221310.htm"
       },
-      "publishedAt": "2026-12-23T15:39:46.000Z",
+      "publishedAt": "2026-12-24T05:33:48.000Z",
       "image": {
-        "url": "https://cleantechnica.com/wp-content/uploads/2026/12/01_hero_ORIGINAL-23-800x450.png",
+        "url": "https://www.sciencedaily.com/images/1920/anatomy-vagus-nerve-digestive-system.webp",
         "kind": "publisher",
-        "credit": "Photo: CleanTechnica",
-        "creditUrl": "https://cleantechnica.com/2026/12/23/california-745-mw-home-battery-vpp-dispatch/",
-        "alt": "Photo from the CleanTechnica story",
-        "width": 800,
-        "height": 450
+        "credit": "Photo: ScienceDaily",
+        "creditUrl": "https://www.sciencedaily.com/releases/2026/12/261218221310.htm",
+        "alt": "Photo from the ScienceDaily story",
+        "width": 1920,
+        "height": 1080
       },
-      "score": 7
+      "score": 6
     },
     {
-      "id": "ce61f7ca1ab1",
-      "slug": "ai-helps-spot-more-colon-growths-during-colonoscopy",
-      "category": "health",
-      "headline": "AI helps spot more colon growths during colonoscopy",
-      "summary": "Computer-aided AI detection during colonoscopy has been linked to finding more adenomas, a meta-analysis reports. The analysis also points to better polyp detection when the AI tool is used during the scan.",
+      "id": "79cd8439d504",
+      "slug": "china-flies-first-piloted-test-of-all-electric-passenger-pla",
+      "category": "energy",
+      "headline": "China flies first piloted test of all-electric passenger plane",
+      "summary": "Chinese engineers have flown the CE-25A with a pilot aboard for the first time, an all-electric plane for 19 passengers. It stayed in the air for 16 minutes and 38 seconds, after earlier test flights were run by remote control.",
+      "more": "The aircraft weighs 11 tons and is driven by 10 electric ducted fans mounted over its wings instead of two large engines. Its range of about 250 miles suits short flights such as island hopping, according to COMAC. Chinese rules require enough battery energy to reach an alternate airport and hold for 30 to 45 minutes.",
       "keywords": [
-        "colonoscopy",
-        "ai detection",
-        "colon cancer screening",
-        "adenoma",
-        "polyp detection",
-        "medical ai"
+        "electric passenger plane",
+        "comac",
+        "ce-25a",
+        "catl",
+        "electric aircraft",
+        "china aviation",
+        "zero-emission flight"
+      ],
+      "stage": "milestone",
+      "keyNumber": {
+        "value": "250 miles",
+        "label": "range on a single charge, according to COMAC"
+      },
+      "location": {
+        "label": "China",
+        "countryCode": "CN",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Live Science",
+        "url": "https://www.livescience.com/technology/engineering/china-completes-first-piloted-test-of-all-electric-passenger-plane"
+      },
+      "publishedAt": "2026-12-25T11:00:00.000Z",
+      "image": {
+        "url": "https://cdn.mos.cms.futurecdn.net/LyG97nbfkUHB8HpUPneEHc-1920-80.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Live Science",
+        "creditUrl": "https://www.livescience.com/technology/engineering/china-completes-first-piloted-test-of-all-electric-passenger-plane",
+        "alt": "Photo from the Live Science story",
+        "width": 1024,
+        "height": 576
+      },
+      "score": 6
+    },
+    {
+      "id": "56a29d05764b",
+      "slug": "swedish-team-turns-balsa-wood-into-transparent-strong-lab-ma",
+      "category": "science",
+      "headline": "Swedish team turns balsa wood into transparent, strong lab material",
+      "summary": "Researchers at Linköping University in Sweden have used chemical treatment to densify wood into a transparent, flexible material. Relative to its density, its tensile strength is close to aluminum and several times that of nylon and polypropylene.",
+      "more": "The team starts by stripping out lignin and hemicellulose, then chemically modifies the remaining cellulose before it dries in air. A simpler, greener production method must come before it can be made at industrial scale. Olsén says Sweden's extensive forests offer raw material, which would strengthen domestic supply chains.",
+      "keywords": [
+        "wood material",
+        "transparent wood",
+        "cellulose film",
+        "sustainable materials",
+        "balsa wood",
+        "linköping university",
+        "sweden",
+        "wood"
+      ],
+      "stage": "early-research",
+      "location": {
+        "label": "Norrköping, Sweden",
+        "countryCode": "SE",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "ScienceDaily",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261219011211.htm"
+      },
+      "publishedAt": "2026-12-23T17:27:40.000Z",
+      "image": {
+        "url": "https://www.sciencedaily.com/images/1920/strong-flexible-transparent-wood.webp",
+        "kind": "publisher",
+        "credit": "Photo: ScienceDaily",
+        "creditUrl": "https://www.sciencedaily.com/releases/2026/12/261219011211.htm",
+        "alt": "Photo from the ScienceDaily story",
+        "width": 1920,
+        "height": 1080
+      },
+      "score": 6
+    },
+    {
+      "id": "20a51d7ce98e",
+      "slug": "glp-1-drugs-linked-to-fewer-heart-attacks-in-fatty-liver-pat",
+      "category": "health",
+      "headline": "GLP-1 drugs linked to fewer heart attacks in fatty liver patients",
+      "summary": "Penn State College of Medicine researchers linked GLP-1 drugs to a lower chance of heart attacks in adults with fatty liver disease. The same link appeared for other cardiovascular events, not only heart attacks.",
+      "keywords": [
+        "glp-1 drugs",
+        "fatty liver disease",
+        "heart attack risk",
+        "penn state",
+        "liver health",
+        "heart health",
+        "weight-loss drugs"
       ],
       "stage": "clinical-trial",
       "location": {
@@ -308,14 +652,14 @@
       },
       "source": {
         "name": "News-Medical",
-        "url": "https://www.news-medical.net/news/20261223/AI-assisted-colonoscopy-improves-adenoma-and-polyp-detection-meta-analysis-finds.aspx"
+        "url": "https://www.news-medical.net/news/20261223/Study-links-GLP-1-drugs-to-lower-heart-attack-risks-in-adults-with-steatotic-liver-disease.aspx"
       },
-      "publishedAt": "2026-12-24T04:04:00.000Z",
+      "publishedAt": "2026-12-23T19:54:42.000Z",
       "image": {
-        "url": "https://www.news-medical.net/image-handler/picture/2019/5/futuristic_techno_design_on_background_of_supercomputer_data_center_-_Image_-_Timofeev_Vladimir_M1_402c068791b640469e416c4f55d84afe-620x480.jpg",
+        "url": "https://www.news-medical.net/image-handler/picture/2017/1/Digital_illustration_of_liver_in_colour_background-Liya_Graphics_0fff2ea2f60c4e71b4991068b748916f-620x480.jpg",
         "kind": "publisher",
         "credit": "Photo: News-Medical",
-        "creditUrl": "https://www.news-medical.net/news/20261223/AI-assisted-colonoscopy-improves-adenoma-and-polyp-detection-meta-analysis-finds.aspx",
+        "creditUrl": "https://www.news-medical.net/news/20261223/Study-links-GLP-1-drugs-to-lower-heart-attack-risks-in-adults-with-steatotic-liver-disease.aspx",
         "alt": "Photo from the News-Medical story",
         "width": 620,
         "height": 480
@@ -323,607 +667,163 @@
       "score": 6
     },
     {
-      "id": "8599d398195c",
-      "slug": "nasa-s-curiosity-rover-becomes-longest-running-surface-missi",
-      "category": "science",
-      "headline": "NASA's Curiosity rover becomes longest-running surface mission on Mars",
-      "summary": "NASA's Curiosity rover has now operated on Mars for 5,112 Martian days, one more than the Opportunity rover managed. That makes Curiosity the longest-operating spacecraft on a world other than Earth.",
-      "more": "Curiosity landed in Gale Crater in 2012 and later began climbing the foothills of Mount Sharp, which rises about 3 miles. A new selfie, stitched together from 57 images taken by a camera on the robotic arm, shows the rover in a valley called Valle Grande. Curiosity recently drilled a rock in that valley, where scientists spotted rice-grain-size flakes of crystallized sediment.",
-      "keywords": [
-        "curiosity rover",
-        "mars",
-        "nasa",
-        "gale crater",
-        "space exploration",
-        "mars rover",
-        "mount sharp"
-      ],
-      "stage": "milestone",
-      "keyNumber": {
-        "value": "5,112 sols",
-        "label": "martian days on the surface, a new record"
-      },
-      "location": {
-        "label": "Gale Crater, Mars",
-        "isGlobal": false
-      },
-      "source": {
-        "name": "NASA",
-        "url": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/"
-      },
-      "publishedAt": "2026-12-23T16:02:41.000Z",
-      "image": {
-        "url": "https://www.nasa.gov/wp-content/uploads/2026/12/1-pia26844-curiosity-selfie-.jpg?w=1638",
-        "kind": "publisher",
-        "credit": "Photo: NASA",
-        "creditUrl": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
-        "alt": "Photo from the NASA story",
-        "width": 1638,
-        "height": 2047
-      },
-      "score": 7
-    },
-    {
-      "id": "d215696b1039",
-      "slug": "huge-uk-offshore-wind-farm-begins-sending-power-to-the-grid",
+      "id": "df97f8db437c",
+      "slug": "maharashtra-regulator-notifies-seven-rules-to-boost-clean-en",
       "category": "energy",
-      "headline": "Huge UK offshore wind farm begins sending power to the grid",
-      "summary": "The East Anglia Three offshore wind farm is starting to generate electricity from 85 turbines. Once all 95 planned turbines are running, it will overtake Hornsea One as the largest wind power project on the planet.",
-      "more": "The project cost a group of energy companies about $5 billion. Abu Dhabi firm Masdar partnered with ScottishEnergy on it, and it is only 200 megawatts short of completion. UK electricity costs are among Europe's highest, while UK gas prices sit 34% below the continental average.",
+      "headline": "Maharashtra regulator notifies seven rules to boost clean energy and storage",
+      "summary": "Maharashtra's electricity regulator has issued seven new renewable energy rules to speed up clean power and strengthen the grid. Larger wind and solar plants will need to include battery storage, with the state aiming for 65% renewable power by 2036.",
+      "more": "Projects that are already connected can add capacity without fresh connectivity approval, as long as their maximum power injection stays within approved limits. Rooftop solar users below 3 kW keep concessional banking, while larger users now settle their energy credits in as little as one hour. Existing agreements continue under their current terms until they expire, and a one-time, cost-free option lets holders move to the new framework.",
       "keywords": [
-        "offshore wind",
-        "wind farm",
-        "east anglia three",
+        "maharashtra",
         "renewable energy",
-        "uk electricity",
-        "masdar",
-        "clean power"
-      ],
-      "stage": "happening-now",
-      "keyNumber": {
-        "value": "1.2 gigawatts",
-        "label": "of power from 85 turbines off the coast"
-      },
-      "location": {
-        "label": "East Anglia, United Kingdom",
-        "countryCode": "GB",
-        "isGlobal": false
-      },
-      "source": {
-        "name": "Good News Network",
-        "url": "https://www.goodnewsnetwork.org/largest-wind-farm-in-the-world-starts-powering-1-million-uk-homes/"
-      },
-      "publishedAt": "2026-12-23T12:30:38.000Z",
-      "image": {
-        "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/East-Anglia-Three-under-construction-credit-Masdar.jpg",
-        "kind": "publisher",
-        "credit": "Photo: Good News Network",
-        "creditUrl": "https://www.goodnewsnetwork.org/largest-wind-farm-in-the-world-starts-powering-1-million-uk-homes/",
-        "alt": "Photo from the Good News Network story",
-        "width": 1336,
-        "height": 750
-      },
-      "score": 7
-    },
-    {
-      "id": "60e8cd2647c8",
-      "slug": "experimental-vaccine-prevents-stomach-cancer-in-mice",
-      "category": "health",
-      "headline": "Experimental vaccine prevents stomach cancer in mice",
-      "summary": "Researchers at Umeå University in Sweden found how the immune system naturally shields the stomach from harmful bacteria. Building on that finding, they built a vaccine that stopped stomach cancer from developing in mice.",
-      "keywords": [
-        "stomach cancer",
-        "vaccine",
-        "umeå university",
-        "sweden",
-        "immune system",
-        "stomach bacteria"
-      ],
-      "stage": "early-research",
-      "location": {
-        "label": "Umeå, Sweden",
-        "countryCode": "SE",
-        "isGlobal": false
-      },
-      "source": {
-        "name": "Medical Xpress",
-        "url": "https://medicalxpress.com/news/2026-12-experimental-vaccine-stomach-cancer.html"
-      },
-      "publishedAt": "2026-12-23T22:20:04.000Z",
-      "image": {
-        "url": "https://scx1.b-cdn.net/csz/news/800a/2026/new-vaccine-shows-prom.jpg",
-        "kind": "publisher",
-        "credit": "Photo: Medical Xpress",
-        "creditUrl": "https://medicalxpress.com/news/2026-12-experimental-vaccine-stomach-cancer.html",
-        "alt": "Photo from the Medical Xpress story",
-        "width": 800,
-        "height": 450
-      },
-      "score": 6
-    },
-    {
-      "id": "6e33a2685207",
-      "slug": "salmon-return-to-washington-river-after-two-dams-removed",
-      "category": "planet",
-      "headline": "Salmon return to Washington river after two dams removed",
-      "summary": "After two dams on Washington's Elwha River came down, salmon began recovering across its historic habitat. Summer steelhead trout, which had never been seen above the dam site, also turned up in the upper river.",
-      "keywords": [
-        "elwha river",
-        "salmon",
-        "dam removal",
-        "steelhead trout",
-        "chinook salmon",
-        "washington state",
-        "river restoration"
-      ],
-      "stage": "milestone",
-      "keyNumber": {
-        "value": "318",
-        "label": "adult steelhead counted in the upper river by 2019"
-      },
-      "location": {
-        "label": "Washington, United States",
-        "countryCode": "US",
-        "isGlobal": false
-      },
-      "source": {
-        "name": "Upworthy",
-        "url": "https://www.upworthy.com/two-dams-came-down-after-a-century-then-scientists-found-a-lazarus-fish-upriver/"
-      },
-      "publishedAt": "2026-12-24T00:45:07.000Z",
-      "image": {
-        "url": "https://www.upworthy.com/wp-content/uploads/sites/2/2026/12/elwha-dam.jpg?w=1024",
-        "kind": "publisher",
-        "credit": "Photo: Upworthy",
-        "creditUrl": "https://www.upworthy.com/two-dams-came-down-after-a-century-then-scientists-found-a-lazarus-fish-upriver/",
-        "alt": "Photo from the Upworthy story",
-        "width": 1024,
-        "height": 546
-      },
-      "score": 7
-    },
-    {
-      "id": "e0edde0e81fa",
-      "slug": "nasa-s-roman-coronagraph-clears-key-goal-in-starlight-blocki",
-      "category": "science",
-      "headline": "NASA's Roman Coronagraph clears key goal in starlight blocking test",
-      "summary": "The coronagraph on NASA's Nancy Grace Roman Space Telescope has reached a major milestone. It blocked light from a star by more than 10 million times, beating the minimum NASA required for success.",
-      "more": "Its job is to reveal faint planets around distant stars by blocking out their light.",
-      "keywords": [
-        "nasa",
-        "roman space telescope",
-        "coronagraph",
-        "exoplanets",
-        "space telescope",
-        "starlight suppression",
-        "faint planets"
-      ],
-      "stage": "milestone",
-      "keyNumber": {
-        "value": "10 million",
-        "label": "times the starlight was suppressed"
-      },
-      "location": {
-        "label": null,
-        "isGlobal": false
-      },
-      "source": {
-        "name": "Phys.org",
-        "url": "https://phys.org/news/2026-12-nasa-roman-coronagraph-key-goal.html"
-      },
-      "publishedAt": "2026-12-23T15:20:05.000Z",
-      "image": {
-        "url": "https://scx1.b-cdn.net/csz/news/800a/2026/nasas-roman-coronagrap.jpg",
-        "kind": "publisher",
-        "credit": "Photo: Phys.org",
-        "creditUrl": "https://phys.org/news/2026-12-nasa-roman-coronagraph-key-goal.html",
-        "alt": "Photo from the Phys.org story",
-        "width": 800,
-        "height": 448
-      },
-      "score": 7
-    },
-    {
-      "id": "1668df91c875",
-      "slug": "new-us-farm-law-reopens-solar-and-storage-funding-for-rural",
-      "category": "energy",
-      "headline": "New US farm law reopens solar and storage funding for rural areas",
-      "summary": "President Donald Trump signed a farm law on December 23, 2026, restoring federal money for solar and battery storage on US farms. The Solar Energy Industries Association said it would help farmers and rural businesses cut energy costs.",
-      "more": "Farms can once again use the USDA's Rural Energy for America Program, which funds renewable energy and efficiency projects. The law also supports agrivoltaics, where solar panels share farmland with livestock grazing and crop growing. Batteries paired with the panels let farms smooth out their power use and keep supply steadier.",
-      "whyItMatters": "Rural small businesses and communities also gain access to that financing.",
-      "keywords": [
-        "solar power",
-        "farm bill",
         "battery storage",
-        "rural energy",
-        "usda",
-        "agrivoltaics",
-        "united states"
+        "rooftop solar",
+        "clean energy rules",
+        "india",
+        "grid stability"
       ],
       "stage": "approved",
-      "location": {
-        "label": "United States",
-        "countryCode": "US",
-        "isGlobal": false
-      },
-      "source": {
-        "name": "Saur Energy International",
-        "url": "https://www.saurenergy.com/solar-energy-news/new-us-farm-bill-places-solar-and-storage-in-the-spotlight-12943197"
-      },
-      "publishedAt": "2026-12-24T07:02:03.000Z",
-      "image": {
-        "url": "https://img-cdn.publive.online/fit-in/1280x960/saur-energy/media/media_files/2026/12/24/us-agriculture-sector-2026-12-24-12-09-56.png",
-        "kind": "publisher",
-        "credit": "Photo: Saur Energy International",
-        "creditUrl": "https://www.saurenergy.com/solar-energy-news/new-us-farm-bill-places-solar-and-storage-in-the-spotlight-12943197",
-        "alt": "Photo from the Saur Energy International story"
-      },
-      "score": 6
-    },
-    {
-      "id": "75231b8e244b",
-      "slug": "statin-use-in-young-adults-linked-to-fewer-heart-events",
-      "category": "health",
-      "headline": "Statin use in young adults linked to fewer heart events",
-      "summary": "A Hong Kong study of nearly 20,000 high-risk adults under 40 found regular statin users had fewer major heart events over five years. The team saw a modest rise in muscle problems, but the design cannot prove statins caused the drop.",
-      "more": "The team drew on health records for 19,900 adults aged 18 to 39, using a method that mimics a randomized trial. A trend toward fewer deaths from any cause appeared, but the finding was less conclusive. Doctors will need longer studies to learn how the benefits and risks of starting young play out over time.",
-      "keywords": [
-        "statins",
-        "cholesterol drugs",
-        "heart disease",
-        "young adults",
-        "hong kong",
-        "preventive medicine",
-        "health records"
-      ],
-      "stage": "early-research",
       "keyNumber": {
-        "value": "19,900",
-        "label": "adults aged 18 to 39 at high risk"
+        "value": "65%",
+        "label": "renewable energy share targeted by 2036"
       },
       "location": {
-        "label": "Hong Kong",
-        "countryCode": "HK",
-        "isGlobal": false
-      },
-      "source": {
-        "name": "ScienceDaily",
-        "url": "https://www.sciencedaily.com/releases/2026/12/261223070714.htm"
-      },
-      "publishedAt": "2026-12-23T17:09:57.000Z",
-      "image": {
-        "url": "https://www.sciencedaily.com/images/1920/statin-capsule-close.webp",
-        "kind": "publisher",
-        "credit": "Photo: ScienceDaily",
-        "creditUrl": "https://www.sciencedaily.com/releases/2026/12/261223070714.htm",
-        "alt": "Photo from the ScienceDaily story",
-        "width": 1920,
-        "height": 1080
-      },
-      "score": 6
-    },
-    {
-      "id": "e2b5704fe7b4",
-      "slug": "china-switches-on-world-s-brightest-hard-x-ray-source",
-      "category": "science",
-      "headline": "China switches on world's brightest hard X-ray source",
-      "summary": "China has opened the High Energy Photon Source, billed as the brightest hard X-ray source in the world, after more than seven years of construction. Its X-rays are one trillion times brighter than sunlight, letting scientists watch how material structures change in real time.",
-      "more": "Its beams reach deep into large samples, letting researchers examine microscopic structures in fine detail. Electrons are sped up to nearly light speed and steered by magnetic fields, then optical components shape the X-rays before they hit samples. The facility sits in Huairou Science City in northeast Beijing, a major research hub.",
-      "keywords": [
-        "x-ray source",
-        "synchrotron",
-        "china",
-        "beijing",
-        "particle accelerator",
-        "materials science",
-        "heps",
-        "microscope"
-      ],
-      "stage": "milestone",
-      "location": {
-        "label": "Beijing, China",
-        "countryCode": "CN",
-        "isGlobal": false
-      },
-      "source": {
-        "name": "Interesting Engineering",
-        "url": "https://interestingengineering.com/science/chinas-super-microscope-goes-live"
-      },
-      "publishedAt": "2026-12-23T14:31:29.000Z",
-      "image": {
-        "url": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/china_2.jpg",
-        "kind": "publisher",
-        "credit": "Photo: Interesting Engineering",
-        "creditUrl": "https://interestingengineering.com/science/chinas-super-microscope-goes-live",
-        "alt": "Photo from the Interesting Engineering story",
-        "width": 1920,
-        "height": 1080
-      },
-      "score": 7
-    },
-    {
-      "id": "b34d1f6e98f7",
-      "slug": "post-acquires-final-480-acres-of-sargent-ranch",
-      "category": "planet",
-      "headline": "POST acquires final 480 acres of Sargent Ranch",
-      "summary": "POST has bought the last 480 acres of Sargent Ranch, which closes a century of oil drilling on the land. The ranch is part of Juristac, an area sacred to the Amah Mutsun.",
-      "keywords": [
-        "juristac",
-        "sargent ranch",
-        "amah mutsun",
-        "oil drilling",
-        "land protection",
-        "post"
-      ],
-      "stage": "milestone",
-      "keyNumber": {
-        "value": "480",
-        "label": "acres of Sargent Ranch acquired"
-      },
-      "location": {
-        "label": null,
-        "isGlobal": false
-      },
-      "source": {
-        "name": "Bay Nature",
-        "url": "https://baynature.org/2026/12/23/latest-stories/a-century-of-oil-drilling-ceases-as-juristac-gains-protection/"
-      },
-      "publishedAt": "2026-12-23T22:46:07.000Z",
-      "image": {
-        "url": "https://i0.wp.com/baynature.org/wp-content/uploads/2026/12/landscape-hills_DGA_Juristac-2400px-edit.jpg?fit=1024%2C683&ssl=1",
-        "kind": "publisher",
-        "credit": "Photo: Bay Nature",
-        "creditUrl": "https://baynature.org/2026/12/23/latest-stories/a-century-of-oil-drilling-ceases-as-juristac-gains-protection/",
-        "alt": "Photo from the Bay Nature story",
-        "width": 1024,
-        "height": 683
-      },
-      "score": 6
-    },
-    {
-      "id": "cf841b20c5f8",
-      "slug": "uttar-pradesh-generated-9-671-6-million-units-of-renewable-p",
-      "category": "energy",
-      "headline": "Uttar Pradesh generated 9,671.6 million units of renewable power in FY26",
-      "summary": "Uttar Pradesh produced 9,671.6 million units of electricity from renewables in FY 2025-26, the national energy ministry told India's parliament. The state is targeting 22,000 MW of solar by 2026-27, and over a million beneficiaries have joined the PM Suryaghar rooftop scheme.",
-      "more": "Under a separate green hydrogen policy, the state aims for one million metric tonnes a year of green hydrogen and ammonia by 2029. Nationally, the PM Surya Ghar programme aims to put rooftop solar on 10 million homes by 2026-27. Bioenergy targets for compressed biogas and bioethanol are also set for 2026-27.",
-      "keywords": [
-        "uttar pradesh",
-        "solar power",
-        "renewable energy",
-        "green hydrogen",
-        "rooftop solar",
-        "pm surya ghar",
-        "india",
-        "bioenergy"
-      ],
-      "stage": "happening-now",
-      "keyNumber": {
-        "value": "9,671.6 MU",
-        "label": "of renewable electricity generated in FY 2025-26"
-      },
-      "location": {
-        "label": "Uttar Pradesh, India",
+        "label": "Maharashtra, India",
         "countryCode": "IN",
         "isGlobal": false
       },
       "source": {
-        "name": "Saur Energy International",
-        "url": "https://www.saurenergy.com/solar-energy-news/up-records-9671-mu-renewable-power-generation-in-fy26-sets-22-gw-solar-target-for-fy27-12942983"
+        "name": "SolarQuarter",
+        "url": "https://solarquarter.com/2026/12/25/merc-notifies-seven-renewable-energy-regulations-2026-to-strengthen-maharashtras-clean-energy-and-storage-framework/"
       },
-      "publishedAt": "2026-12-24T06:20:57.000Z",
+      "publishedAt": "2026-12-25T06:58:45.000Z",
       "image": {
-        "url": "https://img-cdn.publive.online/fit-in/1280x960/saur-energy/media/media_files/2026/12/24/up-targets-22-gw-solar-capacity-2026-12-24-11-33-47.png",
+        "url": "https://i0.wp.com/solarquarter.com/wp-content/uploads/2022/10/22-2.png?fit=1200%2C675&quality=80&ssl=1",
         "kind": "publisher",
-        "credit": "Photo: Saur Energy International",
-        "creditUrl": "https://www.saurenergy.com/solar-energy-news/up-records-9671-mu-renewable-power-generation-in-fy26-sets-22-gw-solar-target-for-fy27-12942983",
-        "alt": "Photo from the Saur Energy International story",
-        "width": 1280,
-        "height": 895
+        "credit": "Photo: SolarQuarter",
+        "creditUrl": "https://solarquarter.com/2026/12/25/merc-notifies-seven-renewable-energy-regulations-2026-to-strengthen-maharashtras-clean-energy-and-storage-framework/",
+        "alt": "Photo from the SolarQuarter story",
+        "width": 1200,
+        "height": 675
       },
       "score": 6
     },
     {
-      "id": "66d537620e8b",
-      "slug": "antibiotic-shelved-for-70-years-gets-a-fresh-look",
-      "category": "health",
-      "headline": "Antibiotic shelved for 70 years gets a fresh look",
-      "summary": "Bottromycin, an antibiotic set aside almost 70 years ago, disrupts the system bacteria use to deliver proteins. Unlike any other antibiotic, it works on this system in its own distinctive way.",
+      "id": "fb322e5cf4b6",
+      "slug": "fungus-turns-wood-into-a-green-glowing-material-in-lab-tests",
+      "category": "science",
+      "headline": "Fungus turns wood into a green glowing material in lab tests",
+      "summary": "Swiss researchers at Empa grew a fungus inside wood blocks until they glowed green. The glow was brightest in Scots pine, and wetter wood shone more strongly.",
+      "more": "The team tested 160 small blocks of ash, beech, Norway maple and Scots pine, and all four species glowed. Boards sawn along the rays that run from a tree's center to its bark glowed most. One idea is to limit growth to a thin decorative layer over an untreated core.",
+      "whyItMatters": "The wood itself provides the light, replacing LEDs, wiring and a power supply.",
       "keywords": [
-        "antibiotic",
-        "bottromycin",
-        "bacteria",
-        "protein synthesis",
-        "drug discovery",
-        "old medicines"
+        "bioluminescent wood",
+        "fungus",
+        "empa",
+        "switzerland",
+        "living materials",
+        "woodworking",
+        "wood"
       ],
       "stage": "early-research",
       "keyNumber": {
-        "value": "70 years",
-        "label": "since the antibiotic was shelved"
+        "value": "160 blocks",
+        "label": "of ash, beech, maple and pine tested for glow"
       },
+      "location": {
+        "label": "Switzerland",
+        "countryCode": "CH",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "ZME Science",
+        "url": "https://www.zmescience.com/science/news-science/scientists-made-wood-glow-in-the-dark-by-infecting-it-with-a-fungus/"
+      },
+      "publishedAt": "2026-12-22T14:39:52.000Z",
+      "image": {
+        "url": "https://cdn.zmescience.com/wp-content/uploads/2026/12/wood-that-glows-in-the.jpg",
+        "kind": "publisher",
+        "credit": "Photo: ZME Science",
+        "creditUrl": "https://www.zmescience.com/science/news-science/scientists-made-wood-glow-in-the-dark-by-infecting-it-with-a-fungus/",
+        "alt": "Photo from the ZME Science story",
+        "width": 1280,
+        "height": 853
+      },
+      "score": 6
+    },
+    {
+      "id": "0fa89fe42ac1",
+      "slug": "two-new-tuberculosis-vaccine-candidates-show-promise",
+      "category": "health",
+      "headline": "Two new tuberculosis vaccine candidates show promise",
+      "summary": "Two candidate tuberculosis vaccines are showing promise as better protection against the disease. They arrive more than a century after the first TB vaccine was introduced.",
+      "keywords": [
+        "tuberculosis",
+        "tb vaccine",
+        "vaccines",
+        "infectious disease",
+        "vaccine candidates",
+        "disease protection"
+      ],
+      "stage": "early-research",
       "location": {
         "label": null,
         "isGlobal": false
       },
       "source": {
         "name": "Scientific American",
-        "url": "https://www.scientificamerican.com/article/nearly-70-years-ago-we-shelved-a-powerful-antibiotic-its-time-may-have-finally-come/"
+        "url": "https://www.scientificamerican.com/article/scientists-have-chased-a-better-tuberculosis-vaccine-for-decades-two-new-shots-offer-promise/"
       },
-      "publishedAt": "2026-12-23T16:00:00.000Z",
+      "publishedAt": "2026-12-23T12:00:00.000Z",
       "image": {
-        "url": "https://static.scientificamerican.com/dam/asset/6a39398e-3b31-4c4f-87cc-9e57f2385830/cdiff_CDC.jpg?m=1798038456.873&w=1200",
+        "url": "https://static.scientificamerican.com/dam/asset/efe28450-76fe-46f1-8263-a82bb27d4e6c/TB-bacteria.jpg?m=1797877606.272&w=1200",
         "kind": "publisher",
         "credit": "Photo: Scientific American",
-        "creditUrl": "https://www.scientificamerican.com/article/nearly-70-years-ago-we-shelved-a-powerful-antibiotic-its-time-may-have-finally-come/",
+        "creditUrl": "https://www.scientificamerican.com/article/scientists-have-chased-a-better-tuberculosis-vaccine-for-decades-two-new-shots-offer-promise/",
         "alt": "Photo from the Scientific American story",
         "width": 1200,
-        "height": 706
+        "height": 800
       },
       "score": 6
     },
     {
-      "id": "ab61ac16063b",
-      "slug": "mistletoe-holds-record-for-largest-sequenced-genome",
-      "category": "science",
-      "headline": "Mistletoe holds record for largest sequenced genome",
-      "summary": "Guinness World Records has named mistletoe as holding the largest genome ever sequenced. The parasitic shrub's genome holds 94bn DNA base pairs, edging past the South American lungfish's 91bn.",
-      "more": "The human genome, by comparison, has about 3bn letters, so the mistletoe's is roughly 30 times bigger.",
+      "id": "0d9adba4add5",
+      "slug": "byd-unveils-electric-truck-it-says-charges-to-97-in-15-minut",
+      "category": "energy",
+      "headline": "BYD unveils electric truck it says charges to 97% in 15 minutes",
+      "summary": "BYD has unveiled the T5 electric light truck in Shenzhen, China, and delivered a batch to logistics firm SF Express. BYD claims a charge from 10% to 97% in 15 minutes under normal conditions, but has not released independent test results.",
+      "more": "The truck uses a 1,000-volt architecture, with a maximum output of 343 horsepower and a battery built into the chassis. In the cold, the claimed time rises to 18 minutes, three minutes more than at room temperature. Its connector follows China's national standard, which lets it share FLASH Charging stations with BYD's passenger cars.",
+      "whyItMatters": "Charging pauses can cut the hours a freight truck is available to work.",
       "keywords": [
-        "mistletoe",
-        "plant genome",
-        "dna sequencing",
-        "guinness world records",
-        "lungfish",
-        "parasitic plant",
-        "genetics"
-      ],
-      "stage": "milestone",
-      "keyNumber": {
-        "value": "94bn",
-        "label": "DNA base pairs in the mistletoe genome"
-      },
-      "location": {
-        "label": null,
-        "isGlobal": false
-      },
-      "source": {
-        "name": "The Guardian",
-        "url": "https://www.theguardian.com/science/2026/dec/23/mistletoe-claims-the-world-record-for-largest-genome-ever-assembled"
-      },
-      "publishedAt": "2026-12-23T13:20:10.000Z",
-      "image": {
-        "url": "https://i.guim.co.uk/img/media/0f57fa9ee1778f8bfa87066f7074e7f674abc92c/743_647_2108_1687/master/2108.jpg?width=700&quality=85&auto=format&fit=max&s=b378c91f6765214c96bbb2edd56cf49f",
-        "kind": "publisher",
-        "credit": "Photo: The Guardian",
-        "creditUrl": "https://www.theguardian.com/science/2026/dec/23/mistletoe-claims-the-world-record-for-largest-genome-ever-assembled",
-        "alt": "Photo from the The Guardian story",
-        "width": 700,
-        "height": 560
-      },
-      "score": 7
-    },
-    {
-      "id": "390db696f30b",
-      "slug": "chiffchaff-numbers-soar-in-scotland-reshaping-spring-sounds",
-      "category": "animals",
-      "headline": "Chiffchaff numbers soar in Scotland, reshaping spring sounds",
-      "summary": "Chiffchaff numbers in Scotland have risen by more than 1,400% over the past 30 years. Experts say the boom is changing the sound of Scottish springs, though the RSPB calls the trend concerning.",
-      "more": "The small olive-brown songbird gets its name from its repeated song, which sounds like its own name.",
-      "keywords": [
-        "chiffchaff",
-        "scotland",
-        "songbird",
-        "migratory birds",
-        "rspb",
-        "bird populations",
-        "spring birdsong"
+        "electric trucks",
+        "byd",
+        "flash charging",
+        "fast charging",
+        "freight trucks",
+        "china",
+        "blade battery",
+        "electric vehicles"
       ],
       "stage": "happening-now",
       "keyNumber": {
-        "value": "1,400%",
-        "label": "rise in Scottish chiffchaff numbers over 30 years"
+        "value": "15 minutes",
+        "label": "claimed charge time from 10% to 97%"
       },
       "location": {
-        "label": "Scotland, United Kingdom",
-        "countryCode": "GB",
-        "isGlobal": false
-      },
-      "source": {
-        "name": "The Guardian",
-        "url": "https://www.theguardian.com/environment/2026/dec/23/chiffchaffs-scotland-warmer-winters-climate-crisis"
-      },
-      "publishedAt": "2026-12-23T08:00:28.000Z",
-      "image": {
-        "url": "https://i.guim.co.uk/img/media/6e44f8998787da0f2600cc4299b258c7085cb035/1068_305_2905_2325/master/2905.jpg?width=700&quality=85&auto=format&fit=max&s=d44a123d4f448f26b94c93a5181be37f",
-        "kind": "publisher",
-        "credit": "Photo: The Guardian",
-        "creditUrl": "https://www.theguardian.com/environment/2026/dec/23/chiffchaffs-scotland-warmer-winters-climate-crisis",
-        "alt": "Photo from the The Guardian story",
-        "width": 700,
-        "height": 560
-      },
-      "score": 7
-    },
-    {
-      "id": "14791c6d6929",
-      "slug": "congress-passes-bipartisan-laws-to-protect-birds-and-habitat",
-      "category": "planet",
-      "headline": "Congress passes bipartisan laws to protect birds and habitat",
-      "summary": "US lawmakers passed several bipartisan conservation bills before the 119th Congress closed. One of them, the America the Beautiful Act, renews a fund of up to $1.8 billion a year for overdue upkeep on public lands.",
-      "more": "The farm law widens conservation grazing and creates a voluntary easement program that helps private landowners keep forests intact. Mississippi Sound joins the National Estuary Program through a water bill that also renews restoration work across several major watersheds. Separately, a wilderness law protects an extra 2,200 acres of forest habitat in Arkansas’ Ouachita National Forest.",
-      "keywords": [
-        "bird habitat",
-        "conservation laws",
-        "congress",
-        "public lands",
-        "watersheds",
-        "national audubon society",
-        "arkansas forest"
-      ],
-      "stage": "approved",
-      "keyNumber": {
-        "value": "2,200 acres",
-        "label": "of forest habitat added in Arkansas"
-      },
-      "location": {
-        "label": "United States",
-        "countryCode": "US",
-        "isGlobal": false
-      },
-      "source": {
-        "name": "Audubon",
-        "url": "https://www.audubon.org/news/119th-congress-closes-bipartisan-wins-birds-and-habitat"
-      },
-      "publishedAt": "2026-12-23T17:28:09.000Z",
-      "image": {
-        "url": "https://media.audubon.org/2026-12/Aud_Audubon-Everglades-Research-Station_Great-Blue-Heron-Great-Egret_261208-0521_Photo-Sydney-Walsh.jpg?width=1200&height=630&auto=webp&quality=90&fit=crop&enable=upscale",
-        "kind": "publisher",
-        "credit": "Photo: Audubon",
-        "creditUrl": "https://www.audubon.org/news/119th-congress-closes-bipartisan-wins-birds-and-habitat",
-        "alt": "Photo from the Audubon story",
-        "width": 1200,
-        "height": 630
-      },
-      "score": 6
-    },
-    {
-      "id": "13cc197a8a02",
-      "slug": "ai-software-cuts-wear-on-green-hydrogen-equipment-by-nearly",
-      "category": "energy",
-      "headline": "AI software cuts wear on green hydrogen equipment by nearly 60%",
-      "summary": "MIT engineers built an AI tool that runs green hydrogen equipment in a gentler way, cutting material damage by nearly 60 percent. The software controls electrolyzers, which split water into hydrogen and oxygen, so frequent on-off cycling wears them down less.",
-      "more": "It works without changing the hardware, since the AI learns how each electrolyzer should respond to competing demands. Rather than looking only at costs, the model weighs the damage caused by frequent ramping up and down. Gentle starts and stops protect key parts, particularly the membranes, from damage.",
-      "whyItMatters": "Less wear helps equipment last longer, addressing a costly problem in green hydrogen production.",
-      "keywords": [
-        "green hydrogen",
-        "electrolyzer",
-        "mit",
-        "ai software",
-        "equipment wear",
-        "electricity prices",
-        "hydrogen production"
-      ],
-      "stage": "early-research",
-      "keyNumber": {
-        "value": "Nearly 60%",
-        "label": "less material damage than a cost-only model"
-      },
-      "location": {
-        "label": "Massachusetts, United States",
-        "countryCode": "US",
+        "label": "Shenzhen, China",
+        "countryCode": "CN",
         "isGlobal": false
       },
       "source": {
         "name": "Interesting Engineering",
-        "url": "https://interestingengineering.com/energy/us-researchers-boost-green-hydrogen"
+        "url": "https://interestingengineering.com/transportation/byd-eight-minute-flash-charging-t5-electric-truck"
       },
-      "publishedAt": "2026-12-23T19:18:17.000Z",
+      "publishedAt": "2026-12-24T20:31:25.000Z",
       "image": {
-        "url": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/Green-hydrogen-plant-China.jpg",
+        "url": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/t5-truck.jpg",
         "kind": "publisher",
         "credit": "Photo: Interesting Engineering",
-        "creditUrl": "https://interestingengineering.com/energy/us-researchers-boost-green-hydrogen",
+        "creditUrl": "https://interestingengineering.com/transportation/byd-eight-minute-flash-charging-t5-electric-truck",
         "alt": "Photo from the Interesting Engineering story",
         "width": 1920,
         "height": 1080
@@ -931,415 +831,318 @@
       "score": 6
     },
     {
-      "id": "cb201eb7d685",
-      "slug": "kenya-clears-ebola-after-42-days-without-a-new-case-who-says",
-      "category": "health",
-      "headline": "Kenya clears Ebola after 42 days without a new case, WHO says",
-      "summary": "The World Health Organization praised Kenya for clearing its Ebola outbreak, marking 42 days with no confirmed case. Kenya recorded nine cases and two deaths, yet WHO stressed that Ebola is still active in the region.",
-      "more": "The first patient, a Kenyan who had lived in the Democratic Republic of the Congo, reached Nairobi via Uganda on 3 October. Officials traced 135 contacts, placing them in quarantine and monitoring them daily. The UN says the response in the DRC, where over 13,500 cases have been recorded, is hampered by attacks on civilians and frontline workers.",
-      "whyItMatters": "As a travel hub, Kenya's milestone matters for regional health security.",
-      "keywords": [
-        "ebola",
-        "kenya",
-        "world health organization",
-        "outbreak containment",
-        "bundibugyo virus",
-        "contact tracing"
-      ],
-      "stage": "milestone",
-      "keyNumber": {
-        "value": "42 days",
-        "label": "without a confirmed case"
-      },
-      "location": {
-        "label": "Kenya",
-        "countryCode": "KE",
-        "isGlobal": false
-      },
-      "source": {
-        "name": "UN News",
-        "url": "https://news.un.org/feed/view/en/story/2026/12/1169060"
-      },
-      "publishedAt": "2026-12-23T12:00:00.000Z",
-      "image": {
-        "url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/10/06-10-2026-WHO-Kenya-Bundibugyo-05.jpg/image1170x530cropped.jpg",
-        "kind": "publisher",
-        "credit": "Photo: UN News",
-        "creditUrl": "https://news.un.org/feed/view/en/story/2026/12/1169060",
-        "alt": "Photo from the UN News story"
-      },
-      "score": 6
-    },
-    {
-      "id": "978de1371f1c",
-      "slug": "webb-telescope-confirms-most-distant-little-red-dot-yet",
+      "id": "e46a75da5c63",
+      "slug": "rock-records-link-ancient-mountain-growth-to-oxygen-rise",
       "category": "science",
-      "headline": "Webb telescope confirms most distant Little Red Dot yet",
-      "summary": "The James Webb Space Telescope has confirmed the most distant Little Red Dot yet, dating to 400 to 500 million years after the Big Bang. These faint objects are thought to be an early stage in how supermassive black holes formed.",
-      "more": "The team combined Webb's near-infrared and mid-infrared cameras to find the object, CW-LRD-z10, in COSMOS-Web images. Spectroscopy confirmed its distance and showed a light pattern closely matching earlier Little Red Dots. Next, the team plans to study how its light is spread out and its hydrogen emission lines, which can offer evidence of black hole activity.",
+      "headline": "Rock records link ancient mountain growth to oxygen rise",
+      "summary": "A Science Advances study of rocks pushed deep underground by colliding plates finds two periods of fast mountain growth. Both spurts coincide with major changes in the oxygen in Earth's air, about 2.2 billion and 700 million years ago.",
+      "more": "According to the study, mountain growth released phosphorus into the oceans, where cyanobacteria used it to make more oxygen. Three billion years ago, a hotter Earth had crust too soft and thin for towering peaks, so most land stayed low or underwater. Rocks from the bases of ancient mountains show the crust thickened enough to support peaks up to 5 kilometers high.",
+      "whyItMatters": "It ties mountain building on early Earth to the rise of complex life.",
       "keywords": [
-        "james webb telescope",
-        "little red dots",
-        "supermassive black holes",
-        "early universe",
-        "astronomy",
-        "big bang"
+        "ancient mountains",
+        "oxygen",
+        "early earth",
+        "cyanobacteria",
+        "great oxidation event",
+        "complex life",
+        "geology"
       ],
-      "stage": "milestone",
-      "location": {
-        "label": null,
-        "isGlobal": false
-      },
-      "source": {
-        "name": "ScienceDaily",
-        "url": "https://www.sciencedaily.com/releases/2026/12/261214013820.htm"
-      },
-      "publishedAt": "2026-12-23T12:41:56.000Z",
-      "image": {
-        "url": "https://www.sciencedaily.com/images/1920/farthest-little-red-dot.webp",
-        "kind": "publisher",
-        "credit": "Photo: ScienceDaily",
-        "creditUrl": "https://www.sciencedaily.com/releases/2026/12/261214013820.htm",
-        "alt": "Photo from the ScienceDaily story",
-        "width": 1920,
-        "height": 1080
-      },
-      "score": 7
-    },
-    {
-      "id": "18740cb64d07",
-      "slug": "arkansas-food-banks-get-millions-from-mackenzie-scott-s-1-bi",
-      "category": "poverty",
-      "headline": "Arkansas food banks get millions from MacKenzie Scott's $1 billion gift",
-      "summary": "Scott's $1 billion gift to Feeding America, a national hunger network, is bringing millions to food banks across Arkansas. Arkansas Foodbank alone expects $6 million, to fund school markets, a produce initiative and the Delta Community Resource Center.",
-      "more": "The Food Bank of Northeast Arkansas will receive $5.75 million, and the Northwest Arkansas Food Bank $4.75 million. Demand has risen 18% in the past year in northwest Arkansas, the Northwest Arkansas Food Bank said. Arkansas Foodbank's share supports partner agencies in 33 central and southern Arkansas counties.",
-      "keywords": [
-        "hunger relief",
-        "food banks",
-        "mackenzie scott",
-        "arkansas",
-        "feeding america",
-        "philanthropy"
-      ],
-      "stage": "happening-now",
+      "stage": "early-research",
       "keyNumber": {
-        "value": "$1 billion",
-        "label": "gift from MacKenzie Scott to a national hunger network"
+        "value": "2.2 billion",
+        "label": "years ago, the first of two mountain growth spurts"
       },
       "location": {
-        "label": "Arkansas, United States",
-        "countryCode": "US",
-        "isGlobal": false
+        "label": "Global",
+        "isGlobal": true
       },
       "source": {
-        "name": "The 74",
-        "url": "https://www.the74million.org/article/arkansas-hunger-organizations-receive-millions-through-mackenzie-scotts-1b-gift/"
+        "name": "Eos",
+        "url": "https://eos.org/articles/ancient-mountain-growth-spurts-may-have-sparked-complex-life"
       },
-      "publishedAt": "2026-12-23T15:30:00.000Z",
+      "publishedAt": "2026-12-22T14:12:30.000Z",
       "image": {
-        "url": "https://www.the74million.org/wp-content/uploads/2026/12/Arkansas-hunger-MacKenzie-Scott-825x495.jpg?cb=1044227",
+        "url": "https://eos.org/wp-content/uploads/2026/12/norway-mountains.jpg",
         "kind": "publisher",
-        "credit": "Photo: The 74",
-        "creditUrl": "https://www.the74million.org/article/arkansas-hunger-organizations-receive-millions-through-mackenzie-scotts-1b-gift/",
-        "alt": "Photo from the The 74 story",
-        "width": 825,
-        "height": 495
-      },
-      "score": 7
-    },
-    {
-      "id": "d8a5431dc0f9",
-      "slug": "protected-montenegrin-grassland-stays-free-of-a-data-centre",
-      "category": "planet",
-      "headline": "Protected Montenegrin grassland stays free of a data centre",
-      "summary": "Ćemovsko polje in southern Montenegro is a protected area with no data centre. It is the only Important Bird and Biodiversity Area in Montenegro that represents a pseudo-steppe ecosystem, home to Greater Short-toed Larks, Stone Curlews and Calandra Larks.",
-      "keywords": [
-        "montenegro",
-        "data centre",
-        "ćemovsko polje",
-        "bird habitat",
-        "larks",
-        "grassland"
-      ],
-      "stage": "happening-now",
-      "location": {
-        "label": "Ćemovsko polje, Montenegro",
-        "countryCode": "ME",
-        "isGlobal": false
-      },
-      "source": {
-        "name": "BirdLife International",
-        "url": "https://www.birdlife.org/news/2026/12/23/no-data-centre-in-montenegrin-nature-protected-area/"
-      },
-      "publishedAt": "2026-12-23T13:52:37.000Z",
-      "image": {
-        "url": "https://www.birdlife.org/wp-content/uploads/2026/12/cropped-Meet-Pelin-Wormwood-a-Stone-curlew-Burhinus-oedicnemus-fitted-with-a-GPS-transmitter-at-Cemovsko-polje-%C2%A9-Marija-Soskic-Popovic-scaled-1.jpg",
-        "kind": "publisher",
-        "credit": "Photo: BirdLife International",
-        "creditUrl": "https://www.birdlife.org/news/2026/12/23/no-data-centre-in-montenegrin-nature-protected-area/",
-        "alt": "Photo from the BirdLife International story",
-        "width": 2047,
-        "height": 1074
+        "credit": "Photo: Eos",
+        "creditUrl": "https://eos.org/articles/ancient-mountain-growth-spurts-may-have-sparked-complex-life",
+        "alt": "Photo from the Eos story",
+        "width": 1200,
+        "height": 675
       },
       "score": 6
     },
     {
-      "id": "9c05369543ce",
-      "slug": "vietnam-sells-more-electric-cars-than-petrol-ones-for-first",
-      "category": "energy",
-      "headline": "Vietnam sells more electric cars than petrol ones for first time",
-      "summary": "Electric cars outsold petrol cars in Vietnam in March, a first for the country. A battery swap in Ho Chi Minh City costs VND 9,000 (USD 0.35), and a driver says petrol would cost more than three times as much.",
-      "more": "Falling EV prices have prompted the government to back off a petrol ban. An energy crisis tied to the conflict in Southwest Asia is speeding up the switch, on top of a boom that predates it. Battery swapping replaced plug-in charging, which once took 10 hours, and eased fears about battery wear.",
-      "keywords": [
-        "electric vehicles",
-        "vietnam",
-        "battery swapping",
-        "vinfast",
-        "petrol",
-        "electric scooters"
-      ],
-      "stage": "milestone",
-      "keyNumber": {
-        "value": "VND 9,000",
-        "label": "per battery swap, about USD 0.35"
-      },
-      "location": {
-        "label": "Vietnam",
-        "countryCode": "VN",
-        "isGlobal": false
-      },
-      "source": {
-        "name": "Dialogue Earth",
-        "url": "https://dialogue.earth/en/energy/falling-ev-prices-in-vietnam-prompt-government-to-back-off-petrol-ban/"
-      },
-      "publishedAt": "2026-12-23T18:31:41.000Z",
-      "image": {
-        "url": "https://dialogue.earth/content/uploads/2026/12/20261104_e-cars-and-e-scooters-at-a-VinFast-charging-station_Minh-Tran.jpg",
-        "kind": "publisher",
-        "credit": "Photo: Dialogue Earth",
-        "creditUrl": "https://dialogue.earth/en/energy/falling-ev-prices-in-vietnam-prompt-government-to-back-off-petrol-ban/",
-        "alt": "Photo from the Dialogue Earth story",
-        "width": 2560,
-        "height": 1707
-      },
-      "score": 6
-    },
-    {
-      "id": "fad7c03602a8",
-      "slug": "dengue-fight-shows-early-wins-after-seven-years-of-work",
+      "id": "4435d5e7e5a3",
+      "slug": "ten-prostate-surgeries-in-angola-done-by-remote-controlled-r",
       "category": "health",
-      "headline": "Dengue fight shows early wins after seven years of work",
-      "summary": "Seven years of work aimed at stopping the dengue virus from spreading through mosquitoes is producing encouraging early findings. The method adds bacteria to mosquito eggs.",
+      "headline": "Ten prostate surgeries in Angola done by remote-controlled robots",
+      "summary": "Ten prostate operations were carried out in Angola by robots controlled from the United States. The trial, overseen by the US Food and Drug Administration, reported no complications during or after the surgeries.",
+      "more": "The trial showed that surgery across continents is practical.",
       "keywords": [
-        "dengue",
-        "mosquitoes",
-        "dengue virus",
-        "mosquito bacteria",
-        "disease prevention",
-        "public health"
+        "robotic surgery",
+        "telesurgery",
+        "prostate surgery",
+        "angola",
+        "remote surgery",
+        "surgical robots",
+        "robots"
       ],
-      "stage": "early-research",
+      "stage": "clinical-trial",
       "location": {
-        "label": null,
+        "label": "Angola",
+        "countryCode": "AO",
         "isGlobal": false
       },
       "source": {
-        "name": "NPR",
-        "url": "https://www.npr.org/2026/12/22/nx-s1-6053167/dengue-mosquitoes-eggs-bacteria-wolbachia"
+        "name": "Nature",
+        "url": "https://www.nature.com/articles/d41586-026-03946-8"
       },
-      "publishedAt": "2026-12-22T12:20:54.000Z",
+      "publishedAt": "2026-12-23T00:00:00.000Z",
       "image": {
-        "url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7952x5304+0+0/resize/7952x5304!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2F4f%2F19%2F47523dd544ff9ffbd5f9616436ee%2Fbrazil-mosquitoes-09277.jpg",
-        "kind": "publisher",
-        "credit": "Photo: NPR",
-        "creditUrl": "https://www.npr.org/2026/12/22/nx-s1-6053167/dengue-mosquitoes-eggs-bacteria-wolbachia",
-        "alt": "Photo from the NPR story",
-        "width": 7952,
-        "height": 5304
+        "url": "https://images.unsplash.com/photo-1734094546615-045bf5f7ea0e?ixid=M3wxMTYzMzIxfDB8MXxzZWFyY2h8MXx8c3VyZ2ljYWwlMjByb2JvdCUyMG9wZXJhdGluZyUyMHJvb218ZW58MXwxfHx8MTc5ODE5NzQzMHww&ixlib=rb-4.1.0",
+        "kind": "unsplash",
+        "credit": "Photo by Stefanie Belinda on Unsplash",
+        "creditUrl": "https://unsplash.com/photos/a-group-of-doctors-standing-around-a-hospital-bed-tHSLU1CMc7g?utm_source=good_news_daily&utm_medium=referral",
+        "photographerUrl": "https://unsplash.com/@stefaniebelinda?utm_source=good_news_daily&utm_medium=referral",
+        "alt": "A group of doctors standing around a hospital bed",
+        "width": 3000,
+        "height": 4000
       },
       "score": 6
     },
     {
-      "id": "1aa8b8b471bf",
-      "slug": "fish-in-a-lake-are-passing-cancer-to-one-another",
+      "id": "a3bdd0adefb2",
+      "slug": "eurasian-otters-return-to-seoul-s-han-river-after-30-years",
       "category": "animals",
-      "headline": "Fish in a lake are passing cancer to one another",
-      "summary": "Anglers on Lake Memphremagog spotted black skin patches on brown bullhead catfish starting in 2012. Genetic analysis showed the tumors were more related to each other than to their hosts, pointing to cancer cells passing between fish.",
-      "more": "Dragon, a scientist at the UVM Cancer Center, said the lesions turned out to be melanoma, a cancer linked to sunlight exposure. The cancer appears to come from one original catfish tumor, and it has possibly outlived that fish by a very long time.",
-      "whyItMatters": "It is only the fourth known type of transmissible cancer in animals.",
+      "headline": "Eurasian otters return to Seoul's Han River after 30 years",
+      "summary": "Eurasian river otters have returned to Seoul's Han River, where scientists recorded one solitary animal in 2016 and at least 27 by 2026. The comeback follows decades of work to restore the riverfront, which had been left as concrete banks and industrial land.",
+      "more": "The animal had vanished from the city by 1986, after decades of habitat destruction and pollution. More than 90% of the removable concrete embankments have already been taken out, with the rest due by 2028. Seoul has also grown its waterfront trees from about 850,000 in 2005 to 3.7 million today.",
+      "whyItMatters": "A wider wildlife return, with water deer and endangered cranes now seen along the river.",
       "keywords": [
-        "fish cancer",
-        "transmissible cancer",
-        "melanoma",
-        "catfish",
-        "lake memphremagog",
-        "university of vermont",
-        "cancer cells",
-        "animal cancer"
-      ],
-      "stage": "early-research",
-      "location": {
-        "label": "Lake Memphremagog",
-        "isGlobal": false
-      },
-      "source": {
-        "name": "Earth.com",
-        "url": "https://www.earth.com/animals/fish-are-passing-cancer-to-one-another-and-scientists-want-to-know-how/"
-      },
-      "publishedAt": "2026-12-23T21:13:00.000Z",
-      "image": {
-        "url": "https://cff2.earth.com/media-2026/2026/12/23171826/catfish-cancer.jpg",
-        "kind": "publisher",
-        "credit": "Photo: Earth.com",
-        "creditUrl": "https://www.earth.com/animals/fish-are-passing-cancer-to-one-another-and-scientists-want-to-know-how/",
-        "alt": "Photo from the Earth.com story",
-        "width": 2500,
-        "height": 1667
-      },
-      "score": 6
-    },
-    {
-      "id": "8e5ae230c5b1",
-      "slug": "all-19-chinese-models-earn-five-stars-in-euro-ncap-crash-tes",
-      "category": "progress",
-      "headline": "All 19 Chinese models earn five stars in Euro NCAP crash tests",
-      "summary": "Every one of the 19 Chinese car models tested by Euro NCAP earned a five-star safety rating. The result pushes back on claims that Chinese electric cars are inherently unsafe.",
-      "keywords": [
-        "chinese cars",
-        "euro ncap",
-        "car safety",
-        "electric cars",
-        "crash tests",
-        "five star rating"
+        "eurasian otters",
+        "han river",
+        "seoul",
+        "south korea",
+        "wildlife recovery",
+        "river restoration",
+        "otter census"
       ],
       "stage": "milestone",
       "keyNumber": {
-        "value": "19 of 19",
-        "label": "Chinese models earned five stars"
+        "value": "27",
+        "label": "otters counted in Seoul by 2026"
       },
       "location": {
-        "label": null,
+        "label": "Seoul, South Korea",
+        "countryCode": "KR",
         "isGlobal": false
       },
       "source": {
-        "name": "Electrek",
-        "url": "https://electrek.co/2026/12/23/another-myth-busted-19-of-19-chinese-cars-scored-5-stars-on-euro-ncap/"
+        "name": "Good News Network",
+        "url": "https://www.goodnewsnetwork.org/seoul-sees-return-of-eurasian-otters-after-30-years-of-absence-in-the-han-river/"
       },
-      "publishedAt": "2026-12-24T00:48:52.000Z",
+      "publishedAt": "2026-12-24T16:30:59.000Z",
       "image": {
-        "url": "https://electrek.co/wp-content/uploads/sites/3/2026/12/china_NCAP.jpg?quality=82&strip=all&w=1408",
+        "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/A-pair-of-otters-in-the-Han-River-in-Seoul-Image-by-%C2%A9-hangnamori-via-iNaturalist-CC-BY-NC-4.0.jpg",
         "kind": "publisher",
-        "credit": "Photo: Electrek",
-        "creditUrl": "https://electrek.co/2026/12/23/another-myth-busted-19-of-19-chinese-cars-scored-5-stars-on-euro-ncap/",
-        "alt": "Photo from the Electrek story",
-        "width": 1408,
-        "height": 704
+        "credit": "Photo: Good News Network",
+        "creditUrl": "https://www.goodnewsnetwork.org/seoul-sees-return-of-eurasian-otters-after-30-years-of-absence-in-the-han-river/",
+        "alt": "Photo from the Good News Network story",
+        "width": 1322,
+        "height": 750
+      },
+      "score": 7
+    },
+    {
+      "id": "5e6d34a6d392",
+      "slug": "flexible-british-solar-film-hits-record-efficiency-in-new-st",
+      "category": "energy",
+      "headline": "Flexible British solar film hits record efficiency in new study",
+      "summary": "Power Roll, a British firm, has made a thin flexible solar film that converts 12.5% of sunlight into electricity. Because it is thin and flexible, it suits walls and weak roofs that cannot bear glass panels.",
+      "more": "The first full stability test found the modules stayed above 80% of their starting performance for up to five months outdoors. Light reaching either face counts, and shading cuts output only by the area covered. The light-capturing layer sits inside microscopic grooves, and no indium or precious metals are used.",
+      "keywords": [
+        "solar film",
+        "perovskite solar",
+        "flexible solar",
+        "power roll",
+        "roll-to-roll printing",
+        "uk solar",
+        "national physical laboratory",
+        "solar power"
+      ],
+      "stage": "milestone",
+      "keyNumber": {
+        "value": "12.5%",
+        "label": "of sunlight converted into electricity"
+      },
+      "location": {
+        "label": "County Durham, England",
+        "countryCode": "GB",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "CleanTechnica",
+        "url": "https://cleantechnica.com/2026/12/23/power-rolls-lightweight-flexible-film-made-in-a-fully-roll-to-roll-process-similar-to-printing-sets-a-global-efficiency-record/"
+      },
+      "publishedAt": "2026-12-23T18:46:58.000Z",
+      "image": {
+        "url": "https://images.unsplash.com/photo-1676337167337-a7140e84df68?ixid=M3wxMTYzMzIxfDB8MXxzZWFyY2h8MXx8ZmxleGlibGUlMjBzb2xhciUyMHBhbmVsJTIwcm9vZnxlbnwxfDF8fHwxNzk4MTk3NDMwfDA&ixlib=rb-4.1.0",
+        "kind": "unsplash",
+        "credit": "Photo by Newpowa on Unsplash",
+        "creditUrl": "https://unsplash.com/photos/a-woman-holding-a-solar-panel-in-her-hands-VLFii5LPKKw?utm_source=good_news_daily&utm_medium=referral",
+        "photographerUrl": "https://unsplash.com/@newpowa?utm_source=good_news_daily&utm_medium=referral",
+        "alt": "a woman holding a solar panel in her hands",
+        "width": 3949,
+        "height": 5923
       },
       "score": 6
     },
     {
-      "id": "f3ac1f1af75e",
-      "slug": "ancient-bones-from-a-german-lakeshore-yield-cattle-dna",
-      "category": "learning",
-      "headline": "Ancient bones from a German lakeshore yield cattle DNA",
-      "summary": "Researchers pulled DNA from six bones found on a former lakeshore at Schöningen in Germany, a site about 300,000 years old. Maternal DNA from aurochs and modern cattle traces a shared ancestor back about 440,000 years.",
-      "more": "Two choices made it work: the team drew on the dense ear bone, which shields what little DNA survives. They focused on mitochondrial DNA, which exists in many more copies per cell and survives better than nuclear DNA. Only a small piece of nuclear DNA was recovered, but it was enough to identify the species and sex of the animals.",
-      "whyItMatters": "Almost all very old genomes come from permafrost or deep caves, not open air.",
+      "id": "e013c004bd0a",
+      "slug": "zebra-striped-fabric-makes-fresh-water-from-sunlight-in-lab",
+      "category": "science",
+      "headline": "Zebra-striped fabric makes fresh water from sunlight in lab tests",
+      "summary": "A fabric with stripes copied from a zebra's coat turns salty water into fresh water using sunlight. Salt settles on the cotton stripes beside the black carbon ones, so it can be collected rather than clogging the device.",
+      "more": "Donghua University in Shanghai, China, leads the team behind the design. Salt crystals in standard solar evaporators block sunlight and choke the channels that carry water upward. The main test used brine made in a lab to mimic the Dead Sea, not water from the lake itself.",
+      "whyItMatters": "Freshwater shortages already threaten more than 500 million people, per the authors.",
       "keywords": [
-        "ancient dna",
-        "cattle",
-        "aurochs",
-        "schöningen",
-        "germany",
-        "university of tübingen",
-        "mitochondrial dna"
+        "solar desalination",
+        "zebra stripes",
+        "fresh water",
+        "solar evaporator",
+        "donghua university",
+        "seawater",
+        "carbon fiber fabric",
+        "shanghai"
       ],
       "stage": "early-research",
       "keyNumber": {
-        "value": "300,000",
-        "label": "year-old bones from a German lakeshore"
+        "value": "500 million",
+        "label": "people already threatened by freshwater shortages"
       },
       "location": {
-        "label": "Lower Saxony, Germany",
-        "countryCode": "DE",
+        "label": "Shanghai, China",
+        "countryCode": "CN",
         "isGlobal": false
       },
       "source": {
         "name": "Earth.com",
-        "url": "https://www.earth.com/animals/ancient-dna-takes-the-story-of-cattle-back-long-before-the-first-farms/"
+        "url": "https://www.earth.com/science/zebra-stripes-inspired-a-new-way-to-make-fresh-water-with-sunlight/"
       },
-      "publishedAt": "2026-12-23T21:37:28.000Z",
+      "publishedAt": "2026-12-22T13:30:18.000Z",
       "image": {
-        "url": "https://cff2.earth.com/media-2026/2026/12/23162726/ancient-cattle-DNA.jpg",
+        "url": "https://cff2.earth.com/media-2026/2026/12/22083001/solar-desalination.jpg",
         "kind": "publisher",
         "credit": "Photo: Earth.com",
-        "creditUrl": "https://www.earth.com/animals/ancient-dna-takes-the-story-of-cattle-back-long-before-the-first-farms/",
+        "creditUrl": "https://www.earth.com/science/zebra-stripes-inspired-a-new-way-to-make-fresh-water-with-sunlight/",
         "alt": "Photo from the Earth.com story",
         "width": 2500,
-        "height": 1648
+        "height": 1676
       },
       "score": 6
     },
     {
-      "id": "0909df0ce4ca",
-      "slug": "jaen-s-tramway-opens-to-passengers-after-a-long-delay",
+      "id": "6103f76d188d",
+      "slug": "bengaluru-adds-140-feeder-buses-on-39-new-routes",
       "category": "community",
-      "headline": "Jaén's tramway opens to passengers after a long delay",
-      "summary": "The tramway in Jaén, a city in southern Spain, has opened to passengers, with free travel on the first day. The 4.7 km line serves ten stops and was built in two years, though service started only after a 15-year wait.",
-      "more": "Trams link Vaciacostales in the north with the edge of the old town, passing a hospital, rail and bus stations. Five low-floor Alstom trams came from a batch of 70 ordered for Madrid's Metro Ligero. A court halted the free trial rides after 17 days in 2011, after a private bus operator sued over unfair competition.",
+      "headline": "Bengaluru adds 140 feeder buses on 39 new routes",
+      "summary": "Bengaluru will run 140 Metro feeder buses on 39 new routes, with 43 rolled out straight away and the rest introduced in phases. The buses are meant to improve last-mile links to Metro stations.",
+      "more": "Officials were told to step up security and run extra Metro services at busy New Year spots such as MG Road and Brigade Road. Passenger information boards are planned for 23 Metro stations, and premium buses without conductors start running from January.",
       "keywords": [
-        "jaén tramway",
-        "spain",
-        "trams",
+        "bengaluru",
+        "metro feeder buses",
+        "namma metro",
+        "bmrcl",
         "public transport",
-        "andalusia",
-        "light rail",
-        "alstom trams"
+        "last-mile connectivity",
+        "new year"
       ],
-      "stage": "milestone",
+      "stage": "happening-now",
       "keyNumber": {
-        "value": "4.7 km",
-        "label": "line with ten stops across the city"
+        "value": "140 buses",
+        "label": "feeder buses on 39 new routes, introduced in phases"
       },
       "location": {
-        "label": "Jaén, Spain",
-        "countryCode": "ES",
+        "label": "Bengaluru, India",
+        "countryCode": "IN",
         "isGlobal": false
       },
       "source": {
-        "name": "Urban Transport Magazine",
-        "url": "https://www.urban-transport-magazine.com/en/the-time-has-finally-come-jaens-tramway-enters-passenger-service/"
+        "name": "Metro Rail News",
+        "url": "https://metrorailnews.in/bengaluru-metro-feeder-buses-new-year/"
       },
-      "publishedAt": "2026-12-23T20:13:59.000Z",
+      "publishedAt": "2026-12-25T03:37:59.000Z",
       "image": {
-        "url": "https://www.urban-transport-magazine.com/wp-content/uploads/2026/12/Junta-de-Andalucia-005-1024-II.jpeg",
+        "url": "https://metrorailnews.in/wp-content/uploads/2026/12/metro-rail-news-bengaluru-metro-mg-road-aerial-view.jpg",
         "kind": "publisher",
-        "credit": "Photo: Urban Transport Magazine",
-        "creditUrl": "https://www.urban-transport-magazine.com/en/the-time-has-finally-come-jaens-tramway-enters-passenger-service/",
-        "alt": "Photo from the Urban Transport Magazine story",
-        "width": 1024,
-        "height": 687
+        "credit": "Photo: Metro Rail News",
+        "creditUrl": "https://metrorailnews.in/bengaluru-metro-feeder-buses-new-year/",
+        "alt": "Photo from the Metro Rail News story",
+        "width": 1600,
+        "height": 900
       },
       "score": 6
     },
     {
-      "id": "d1094932f2db",
-      "slug": "living-alone-and-loneliness-found-to-be-separate-large-study",
-      "category": "wellbeing",
-      "headline": "Living alone and loneliness found to be separate, large study shows",
-      "summary": "A University of Michigan study involving over 352,000 people in 58 countries separated two things often assumed to match. Living alone and feeling lonely, it turns out, are distinct, and sharing a home does not guarantee connection.",
+      "id": "8fa4fd34f029",
+      "slug": "foundation-helps-150-000-sanitation-workers-find-stable-pay",
+      "category": "poverty",
+      "headline": "Foundation helps 150,000 sanitation workers find stable pay",
+      "summary": "A 28-year-old in Pune's Purandar area once earned between Rs 2,000 and Rs 4,500 a month from unsteady sanitation jobs. A foundation is now changing the lives of 150,000 sanitation workers across Indian cities.",
+      "more": "Before, Ratnaveer might get work only once or twice in a fortnight, with no clear idea how he would pay household costs. His job meant clearing drains and septic tanks with little formal instruction and limited protective gear. Dr Smita Singh, who joined equipment maker Kam Avida Enviro Engineers in February 2015, saw that new machines had not changed the workers' lives.",
+      "whyItMatters": "Affects 150,000 workers whose safety and pay lagged behind newer sanitation machinery.",
       "keywords": [
-        "loneliness",
-        "living alone",
-        "social connection",
-        "university of michigan",
-        "holidays",
-        "wellbeing"
+        "sanitation workers",
+        "daily wage labour",
+        "pune",
+        "india",
+        "septic tanks",
+        "kam avida",
+        "worker safety"
       ],
-      "stage": "early-research",
+      "stage": "happening-now",
       "keyNumber": {
-        "value": "352,000",
-        "label": "people across 58 countries in the study"
+        "value": "Rs 4,500",
+        "label": "a month at most as a daily-wage worker"
+      },
+      "location": {
+        "label": "Pune, India",
+        "countryCode": "IN",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "The Better India",
+        "url": "https://thebetterindia.com/changemakers/kam-foundation-sanitation-workers-livelihoods-12939824"
+      },
+      "publishedAt": "2026-12-24T13:30:37.000Z",
+      "image": {
+        "url": "https://img-cdn.publive.online/fit-in/1280x960/english-betterindia/media/media_files/2026/12/24/kam-foundation-2026-12-24-16-34-42.jpg",
+        "kind": "publisher",
+        "credit": "Photo: The Better India",
+        "creditUrl": "https://thebetterindia.com/changemakers/kam-foundation-sanitation-workers-livelihoods-12939824",
+        "alt": "Photo from the The Better India story"
+      },
+      "score": 6
+    },
+    {
+      "id": "38bcd887fd5b",
+      "slug": "month-off-alcohol-tied-to-better-sleep-and-mood",
+      "category": "wellbeing",
+      "headline": "Month off alcohol tied to better sleep and mood",
+      "summary": "A study in Alcohol and Alcoholism links a month without drinking to better sleep, mood and health. Brown University researchers pooled 16 studies covering over 150,000 people, and most kept cutting back after the month ended.",
+      "keywords": [
+        "dry january",
+        "alcohol",
+        "sleep and mood",
+        "brown university",
+        "drinking habits",
+        "alcohol health"
+      ],
+      "stage": "clinical-trial",
+      "keyNumber": {
+        "value": "150,000",
+        "label": "people across 16 studies of a dry month"
       },
       "location": {
         "label": null,
@@ -1347,14 +1150,14 @@
       },
       "source": {
         "name": "Medical Xpress",
-        "url": "https://medicalxpress.com/news/2026-12-doesnt-lonely.html"
+        "url": "https://medicalxpress.com/news/2026-12-qa-dry-january.html"
       },
-      "publishedAt": "2026-12-23T14:20:03.000Z",
+      "publishedAt": "2026-12-24T12:00:01.000Z",
       "image": {
-        "url": "https://scx1.b-cdn.net/csz/news/800a/2026/living-alone.jpg",
+        "url": "https://scx1.b-cdn.net/csz/news/800a/2026/qa-what-happens-when-y.jpg",
         "kind": "publisher",
         "credit": "Photo: Medical Xpress",
-        "creditUrl": "https://medicalxpress.com/news/2026-12-doesnt-lonely.html",
+        "creditUrl": "https://medicalxpress.com/news/2026-12-qa-dry-january.html",
         "alt": "Photo from the Medical Xpress story",
         "width": 800,
         "height": 530
@@ -1362,100 +1165,98 @@
       "score": 6
     },
     {
-      "id": "8896d5482f4e",
-      "slug": "catherine-pollard-named-un-s-first-woman-leader-as-caretaker",
-      "category": "women",
-      "headline": "Catherine Pollard named UN's first woman leader as caretaker chief",
-      "summary": "The UN General Assembly has picked Catherine Pollard of Guyana to serve as caretaker Secretary-General for two months from January 2027. Pollard becomes the first woman at the helm of the UN, staying until 28 February while a successor to António Guterres is chosen.",
-      "more": "The Security Council text rules her out of consideration for the next Secretary-General, and Guterres's second term ends 31 December. Guterres praised her as a leader of exceptional integrity, and the Assembly president called the appointment a milestone for every woman and girl. It is the first interim pick since 1961, a choice the Assembly president linked to the hard times facing the world.",
+      "id": "a3db64d6ec6f",
+      "slug": "blood-test-flags-cancer-resistance-months-before-scans-show",
+      "category": "health",
+      "headline": "Blood test flags cancer resistance months before scans show it",
+      "summary": "A blood test called a liquid biopsy picks up signs of treatment resistance in metastatic lung and breast cancer before scans show progression. The warning came about five months early for lung cancer and up to nine months early for breast cancer.",
+      "more": "Researchers ran the work at Hospital Sírio-Libanês in São Paulo, Brazil. The findings appeared in the journal Cancer Medicine.",
       "keywords": [
-        "united nations",
-        "secretary-general",
-        "catherine pollard",
-        "un leadership",
-        "women leaders",
-        "guterres successor",
-        "global diplomacy"
+        "liquid biopsy",
+        "blood test",
+        "lung cancer",
+        "breast cancer",
+        "cancer treatment resistance",
+        "brazil",
+        "cancer"
       ],
-      "stage": "milestone",
-      "keyNumber": {
-        "value": "193 members",
-        "label": "in the Assembly that made the appointment"
-      },
+      "stage": "clinical-trial",
       "location": {
-        "label": "Global",
-        "isGlobal": true
+        "label": "São Paulo, Brazil",
+        "countryCode": "BR",
+        "isGlobal": false
       },
       "source": {
-        "name": "UN News",
-        "url": "https://news.un.org/feed/view/en/story/2026/12/1169065"
+        "name": "Medical Xpress",
+        "url": "https://medicalxpress.com/news/2026-12-liquid-biopsy-cancer-months-imaging.html"
       },
-      "publishedAt": "2026-12-23T12:00:00.000Z",
+      "publishedAt": "2026-12-22T20:00:03.000Z",
       "image": {
-        "url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/23-12-2026-UN-GA-SG-appointment-01.jpg/image1170x530cropped.jpg",
+        "url": "https://scx1.b-cdn.net/csz/news/800a/2026/liquid-biopsy-predicts.jpg",
         "kind": "publisher",
-        "credit": "Photo: UN News",
-        "creditUrl": "https://news.un.org/feed/view/en/story/2026/12/1169065",
-        "alt": "Photo from the UN News story"
+        "credit": "Photo: Medical Xpress",
+        "creditUrl": "https://medicalxpress.com/news/2026-12-liquid-biopsy-cancer-months-imaging.html",
+        "alt": "Photo from the Medical Xpress story",
+        "width": 800,
+        "height": 530
       },
       "score": 6
     },
     {
-      "id": "3abaaeeb4095",
-      "slug": "three-sisters-feed-thousands-daily-from-a-little-india-kitch",
-      "category": "kindness",
-      "headline": "Three sisters feed thousands daily from a Little India kitchen",
-      "summary": "Three sisters launched Krsna's Free Meals in 2018 with 50 breakfasts in a rented shophouse in Singapore. Today the kitchen turns out over 5,000 meals each day, cooked in part by migrant workers who were once fed there.",
-      "more": "Co-founder Latha Govindasamy says early on some workers doubted the free food, assuming there was a catch. Volunteers include migrant workers who were once fed there and now come back on days off to help cook. Persistence won over doubters, as the sisters kept showing up and suspicion slowly faded.",
+      "id": "f940e1b03e94",
+      "slug": "ancient-teeth-from-southern-china-hint-at-unknown-human-line",
+      "category": "learning",
+      "headline": "Ancient teeth from southern China hint at unknown human lineage",
+      "summary": "Two teeth from subtropical southern China are being linked to an unresolved archaic human lineage. The teeth are more than 100,800 years old, and the findings suggest that different hominin groups lived in East Asia across the Middle and Late Pleistocene.",
       "keywords": [
-        "free meals",
-        "singapore",
-        "little india",
-        "food charity",
-        "migrant workers",
-        "volunteers",
-        "krsna's free meals"
+        "denisovans",
+        "hominin fossils",
+        "southern china",
+        "human ancestors",
+        "fossil teeth",
+        "east asia"
       ],
-      "stage": "happening-now",
+      "stage": "milestone",
       "keyNumber": {
-        "value": "5,000 meals",
-        "label": "leave the kitchen every day"
+        "value": "100,800 years",
+        "label": "old teeth from an unresolved lineage in China"
       },
       "location": {
-        "label": "Little India, Singapore",
-        "countryCode": "SG",
+        "label": "Southern China, China",
+        "countryCode": "CN",
         "isGlobal": false
       },
       "source": {
-        "name": "DailyGood",
-        "url": "https://www.dailygood.org/view.php?qid=10928"
+        "name": "Nature",
+        "url": "https://www.nature.com/articles/d41586-026-03609-8"
       },
-      "publishedAt": "2026-12-23T08:00:00.000Z",
+      "publishedAt": "2026-12-23T00:00:00.000Z",
       "image": {
-        "url": "https://www.dailygood.org/qp_images/social/10928-6b2b581a41a3e.jpg",
-        "kind": "publisher",
-        "credit": "Photo: DailyGood",
-        "creditUrl": "https://www.dailygood.org/view.php?qid=10928",
-        "alt": "Photo from the DailyGood story",
-        "width": 843,
-        "height": 675
+        "url": "https://images.unsplash.com/photo-1661518282703-9ae6ffaf82eb?ixid=M3wxMTYzMzIxfDB8MXxzZWFyY2h8MXx8Zm9zc2lsJTIwdGVldGglMjBtdXNldW18ZW58MXwxfHx8MTc5ODE5NzQzMXww&ixlib=rb-4.1.0",
+        "kind": "unsplash",
+        "credit": "Photo by Dan Dennis on Unsplash",
+        "creditUrl": "https://unsplash.com/photos/a-skull-of-an-animal-7LEA9fHilgU?utm_source=good_news_daily&utm_medium=referral",
+        "photographerUrl": "https://unsplash.com/@cameramandan83?utm_source=good_news_daily&utm_medium=referral",
+        "alt": "a skull of an animal",
+        "width": 2848,
+        "height": 4288
       },
       "score": 6
     }
   ],
-  "affirmation": "Once two dams came out, salmon returned to Washington's river, and Scotland's chiffchaffs reshaped the spring air.",
+  "affirmation": "Thirty years after they vanished, otters are swimming back through Seoul's Han River.",
   "counts": {
-    "health": 8,
-    "science": 7,
-    "planet": 4,
+    "health": 7,
+    "science": 10,
+    "planet": 0,
     "energy": 8,
-    "progress": 1,
+    "progress": 0,
     "community": 1,
     "wellbeing": 1,
-    "kindness": 1,
-    "animals": 2,
+    "kindness": 0,
+    "animals": 1,
     "learning": 1,
-    "women": 1,
+    "women": 0,
     "poverty": 1
   }
 }
