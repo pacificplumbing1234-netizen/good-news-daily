@@ -2,6 +2,22 @@
   "items": [
     {
       "item": {
+        "id": "63fd8ac6d280",
+        "title": "NASA’s Hubble spots a bizarre galaxy whose center spins sideways",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261213035439.htm",
+        "sourceId": "sciencedaily-science",
+        "sourceName": "ScienceDaily",
+        "rssCategories": [],
+        "publishedAt": "2026-12-25T13:46:57.000Z",
+        "description": "A seemingly ordinary spiral galaxy photographed by Hubble hides a remarkable secret: its inner stars and gas rotate perpendicular to the rest of the galaxy. Scientists suspect that an ancient galactic merger may be responsible for this bizarre cosmic arrangement."
+      },
+      "score": 6,
+      "category": "science",
+      "reason": "Hubble finds galaxy core spinning sideways; striking space discovery",
+      "keptOn": "2026-12-26"
+    },
+    {
+      "item": {
         "id": "88a618e1bbb0",
         "title": "Nerve implant restores bladder and bowel control in animals with spinal injury",
         "url": "https://www.cam.ac.uk/research/news/nerve-implant-restores-bladder-and-bowel-control-in-animals-with-spinal-injury",
@@ -39,140 +55,6 @@
     },
     {
       "item": {
-        "id": "2685dc2fbf16",
-        "title": "X-rays capture first atomic snapshot of key methane-making enzyme in its active state",
-        "url": "https://phys.org/news/2026-12-rays-capture-atomic-snapshot-key.html",
-        "sourceId": "physorg",
-        "sourceName": "Phys.org",
-        "rssCategories": [
-          "Biochemistry"
-        ],
-        "publishedAt": "2026-12-24T14:20:05.000Z",
-        "description": "After a search covering nearly four decades, researchers have captured the first snapshot of the active form of the microbial enzyme that makes most of the world's methane, which is a major component of natural gas, the second-most-used energy source in the U.S.",
-        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/x-rays-capture-first-a.jpg"
-      },
-      "score": 6,
-      "category": "science",
-      "reason": "First snapshot of enzyme making most of the world's methane",
-      "keptOn": "2026-12-25"
-    },
-    {
-      "item": {
-        "id": "7e67fe984159",
-        "title": "Meteorite found in Africa holds secrets from the earliest days of Mars",
-        "url": "https://www.earth.com/space/meteorite-found-in-africa-holds-secrets-from-the-earliest-days-of-mars/",
-        "sourceId": "earth-com",
-        "sourceName": "Earth.com",
-        "rssCategories": [
-          "Space"
-        ],
-        "publishedAt": "2026-12-24T13:12:00.000Z",
-        "description": "A Mars meteorite found in the Sahara formed at least 4.1 billion years ago, underground, from a part of the planet no other rock has sampled.",
-        "detail": "Most of Mars’ surface is ancient, cratered ground at least 3 billion years old. But most Mars meteorites found on Earth are much younger. They formed 2.4 billion years ago or less. A stone found in the Sahara Desert in Mali in 2022 is an exception. Called Teghaza 001, it formed at least 4.1 billion years ago and cooled slowly underground. Its magma came from a part of Mars’ interior that no other Martian meteorite has sampled. The research was led by Yang Liu of NASA’s Jet Propulsion Laboratory , in collaboration with colleagues at Caltech , UCLA , the University of Maine and the University of New Mexico. The team analyzed a polished chip and a 0.12-ounce (3.5-gram) piece of the largest stone. In an interview with Earth.com, Liu said most Martian meteorites found on Earth are essentially “geological teenagers.” Teghaza 001, Liu added, gives scientists “a direct look at the planet’s infancy that we simply haven’t had before.” Three old rocks from Mars Meteorites from Mars are pieces of the planet that impacts blasted into space. Before this discovery, only two distinct types of ancient Martian meteorites were known, and the team wrote that both give an incomplete picture of early Mars. Allan Hills 84001 is made almost entirely of a single mineral. Northwest Africa 7034, nicknamed Black Beauty , is a mix of broken fragments from different rocks. Meteorite hunters picked up eight stones about 45 miles (73 kilometers) south-southeast of Teghaza, in Mali, in September 2022. The largest, at just under a pound (442 grams), is about 4 inches (10 centimeters) across. A sample went to the Institute of Meteoritics at the University of New Mexico for classification, and the oxygen in chips from it confirmed that the rock came from Mars. Cooled slowly underground About two-thirds of the rock is a mineral called feldspar, and a quarter is another mineral called pyroxene. The pyroxene grains contain thin layers that formed as the rock cooled very slowly, by about 0.02°F (0.01°C)...",
-        "imageUrl": "https://cff2.earth.com/media-2026/2026/12/24111201/Mars-meteorite.png"
-      },
-      "score": 6,
-      "category": "science",
-      "reason": "Mars meteorite sampling a new part of the planet",
-      "keptOn": "2026-12-25"
-    },
-    {
-      "item": {
-        "id": "ed33211dfecd",
-        "title": "We finally know which neurons trigger the release of breast milk",
-        "url": "https://www.newscientist.com/article/2606104-we-finally-know-which-neurons-trigger-the-release-of-breast-milk/",
-        "sourceId": "new-scientist",
-        "sourceName": "New Scientist",
-        "rssCategories": [
-          "Health",
-          "Neuroscience",
-          "Reproduction"
-        ],
-        "publishedAt": "2026-12-24T13:00:00.000Z",
-        "description": "The discovery of nipple neurons that sense suckling and induce lactation could lead to a better understanding of why some people are unable to breastfeed",
-        "imageUrl": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_325007392.jpg"
-      },
-      "score": 6,
-      "category": "science",
-      "reason": "Discovery of neurons that trigger milk release; helps many women",
-      "keptOn": "2026-12-25"
-    },
-    {
-      "item": {
-        "id": "74a25a17f3a3",
-        "title": "In 2026 scientists came the closest yet to creating artificial lifes",
-        "url": "https://www.scientificamerican.com/article/in-2026-scientists-came-the-closest-yet-to-creating-artificial-life/",
-        "sourceId": "scientific-american",
-        "sourceName": "Scientific American",
-        "rssCategories": [],
-        "publishedAt": "2026-12-24T11:00:00.000Z",
-        "description": "A new synthetic cell marked a breakthrough in the quest to build life from scratch"
-      },
-      "score": 6,
-      "category": "science",
-      "reason": "Synthetic cell milestone toward building life from scratch",
-      "keptOn": "2026-12-25"
-    },
-    {
-      "item": {
-        "id": "3a4e83b0015b",
-        "title": "Physicists use light to 'see' an atom, without actually illuminating it",
-        "url": "https://phys.org/news/2026-12-physicists-atom-illuminating.html",
-        "sourceId": "physorg",
-        "sourceName": "Phys.org",
-        "rssCategories": [
-          "Quantum Physics"
-        ],
-        "publishedAt": "2026-12-23T21:40:03.000Z",
-        "description": "Imagine that shining a flashlight into a pitch-black room allowed you to \"see\" an object that was still in the dark, entirely outside of the light's beam. That's essentially what MIT physicists have managed to do at the quantum scale.",
-        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/physicists-use-light-t.jpg"
-      },
-      "score": 6,
-      "category": "science",
-      "reason": "Physicists detect an atom without illuminating it; a real first",
-      "keptOn": "2026-12-25"
-    },
-    {
-      "item": {
-        "id": "59032299580c",
-        "title": "Smart plant combinations could make farming more resilient to climate change",
-        "url": "https://phys.org/news/2026-12-smart-combinations-farming-resilient-climate.html",
-        "sourceId": "physorg-environment",
-        "sourceName": "Phys.org",
-        "rssCategories": [
-          "Agriculture & Food"
-        ],
-        "publishedAt": "2026-12-23T14:40:01.000Z",
-        "description": "An analysis of 12 years of farm data from western Kenya shows that push-pull farming can help make agriculture more resilient to climate change. The method, which uses different plants to repel insect pests and protect maize, produced higher maize yields than were recorded in comparison fields, even under challenging conditions of heat and rainfall.",
-        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/smart-plant-combinatio.jpg"
-      },
-      "score": 6,
-      "category": "science",
-      "reason": "Proven farming method raises maize yields across many Kenyan farms",
-      "keptOn": "2026-12-24"
-    },
-    {
-      "item": {
-        "id": "d233d9e546c7",
-        "title": "US scientists make neon tetra fish cells emit green laser light at 550 nanometers",
-        "url": "https://interestingengineering.com/science/fish-cell-laser-neon-tetra-us",
-        "sourceId": "interesting-engineering",
-        "sourceName": "Interesting Engineering",
-        "rssCategories": [
-          "Science"
-        ],
-        "publishedAt": "2026-12-23T13:55:26.000Z",
-        "description": "Scientists have turned cells taken from neon tetra fish into tiny lasers by adding fluorescent...",
-        "detail": "Scientists have turned cells taken from neon tetra fish into tiny lasers by adding fluorescent dye, according to a paper published in APL Photonics . However, the cells came from euthanized, preserved fish and needed an external laser to power them. The authors, from Florida Polytechnic University and Youngstown State University, studied special cells called iridophores (color cells), which hold stacks of guanine platelets (thin crystals). The cells are also responsible for the bright blue color of the fish’s tail stripe. When loaded with fluorescent dye and pumped above threshold, the cells emit directional laser light. The laser arrays give off coherent, highly directional light, the team says, because their platelet stacks share the same orientation. The light is also polarized, which means its waves vibrate in a preferred direction. How the fish cell laser works Each stack holds around 20 platelets that act together like a set of mirrors. They send light back and forth through the dye, which strengthens it, according to the paper . “We used tiny structures that nature had already made for us,” Hengzhou Liu, the study’s first author, told Science News . The scientists chemically preserved the fish and soaked the tissue in fluorescein in order to prepare the samples. The final dye soak lasted between two hours and up to a day and a half. They then fired brief three-billionth second bursts of blue laser light on the cells. Samples were maintained on a water cooled platform at roughly 39 degrees Fahrenheit (4 degrees Celsius). Physicists at Florida Polytechnic University previously extracted laser light from dyed peacock feathers. For the new study, they selected neon tetra fish since their striped cells can be adjusted to reflect light of different colors in the visible spectrum. “These are cells taken from a vertebrate animal, and the only thing needed to make them emit directed laser light was some dye with enough light to exceed the threshold,” said Nathan...",
-        "imageUrl": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/fish.jpg"
-      },
-      "score": 6,
-      "category": "science",
-      "reason": "Striking first: living fish cells emitting laser light, clearly explained",
-      "keptOn": "2026-12-24"
-    },
-    {
-      "item": {
         "id": "558f95fb59ef",
         "title": "Two massive galaxies had already stopped forming stars less than a billion years after the Big Bang",
         "url": "https://phys.org/news/2026-12-massive-galaxies-stars-billion-years.html",
@@ -188,65 +70,6 @@
       "score": 6,
       "category": "science",
       "reason": "Early galaxies stopped star formation; changes what we know",
-      "keptOn": "2026-12-24"
-    },
-    {
-      "item": {
-        "id": "117ae8afa7ab",
-        "title": "Italy awards 12 GW of battery storage in record capacity auction",
-        "url": "https://www.pv-magazine.com/2026/12/23/italys-capacity-auction-awards-record-new-supply-led-by-batteries/",
-        "sourceId": "pv-magazine",
-        "sourceName": "pv magazine",
-        "rssCategories": [
-          "Markets & Policy",
-          "Batteries",
-          "Energy Storage",
-          "Policy",
-          "Utility-scale"
-        ],
-        "publishedAt": "2026-12-23T13:00:00.000Z",
-        "description": "Battery energy storage systems have captured roughly 70% of all newly contracted capacity in Italy's 2028 capacity market auction, though under the new rating rules and award prices, a four-hour battery in the north can earn almost five times as much per megawatt as one in the south.",
-        "detail": "Italian transmission system operator Terna awarded 35.8 GW of existing capacity in its 2028 capacity market auction held Dec. 21 and 22. That figure is derated capacity, or “capacità disponibile in probabilità” (CDP), equal to roughly 57.5 GW of nameplate capacity. Battery storage was a major winner, with the auction contracting 12 GW of nominal capacity (4.5 GW of CDP). Terna credited this to “a strong acceleration in permitting procedures.” The auction also contracted 6.4 GW of newly permitted CDP (around 14.4 GW nominal) and 1.9 GW of foreign CDP. In a statement, Terna said the volume of new capacity is the highest recorded in any Italian capacity market auction to date. In its simplest form, Italy’s capacity market run by Terna is a reliability tender that pays not for electricity generated, but a fixed annual fee paid to generation to be built and available when the grid needs them (for up to 15 years for new projects), while letting owners keep their revenues from trading on the open power market. It is separate from MACSE , Italy’s other major storage tender. In terms of paying for actual megawatts, because batteries cannot discharge indefinitely, Terna discounts their nameplate power rating to reflect how much firm capacity they can reliably deliver during a grid crunch. Under Italy’s CDP derating system , the 12 GW figure becomes 4.5 GW of firm capacity, representing roughly 70% of all new capacity contracted in the auction. Regional results Northern Italy dominated the results, securing 21.19 GW of existing capacity at a clearing price of €48,000 ($51,260)/MW/year. For newly permitted capacity, the north cleared 3.86 GW at €86,000/MW/year. Total demand of 67 GW of CDP was fully met, factoring in capacity already locked in under multi-year contracts from earlier auctions, the 2028 MACSE storage auction, renewables, and distributed generation. The contracted facilities are scheduled to enter service in 2028, adding to the battery storage already procured..."
-      },
-      "score": 6,
-      "category": "energy",
-      "reason": "Record battery capacity awarded in national auction",
-      "keptOn": "2026-12-24"
-    },
-    {
-      "item": {
-        "id": "68d32aabc2d1",
-        "title": "China retrofits coal plant with 480 MWh of molten salt storage",
-        "url": "https://www.ess-news.com/2026/12/23/china-retrofits-coal-plant-with-480-mwh-of-molten-salt-storage/",
-        "sourceId": "ess-news",
-        "sourceName": "ESS News",
-        "rssCategories": [
-          "Grid-scale",
-          "Projects & Applications"
-        ],
-        "publishedAt": "2026-12-23T11:33:00.000Z",
-        "description": "The system enables a coal-fired unit to stop exporting electricity while maintaining heat supplies and remaining connected to the grid.",
-        "detail": "Chinese state-owned utility China Datang Corp. has commissioned a 120 MW/480 MWh molten salt thermal energy storage system at its Wangtan coal-fired power station in Tangshan, Hebei province. The project entered operation on Dec. 5. Datang describes it as China’s first demonstration of a coal-fired generating unit using molten salt storage to reduce its net power export to the grid to zero while remaining in operation. Developed with the North China regional branch of State Grid Corp. of China, the project seeks to address a constraint on renewable energy integration in northern China. During the winter heating season, combined heat and power (CHP) plants often have to maintain a minimum electrical output to meet local heat demand, leaving less room for wind and solar generation. The system uses 120 MW of electric heating capacity and stores up to 480 MWh of thermal energy. According to project contractor PowerChina, the installation contains 7,300 metric tons of a three-component molten salt mixture, stored in two tanks at temperatures of 390 ℃ and 210 ℃. When electricity is abundant, the heaters convert electrical energy into heat. The hot salt then transfers heat to water through a series of heat exchangers to produce steam, before returning to the lower-temperature tank. This allows the plant to regulate its electricity output more independently of heat demand. Datang said the unit achieved more than six consecutive hours of zero net power export while the storage system was charging and discharging simultaneously. During this period, it could continue supplying industrial steam at 170 metric tons per hour and 290 ℃. The company said the unit also retained its ability to support grid voltage and provide rotational inertia. The Wangtan plant, which has two 600 MW generating units, supplies district heating to approximately 9 million square meters of residential floor space as well as industrial customers. Datang estimates the retrofit could accommodate an..."
-      },
-      "score": 6,
-      "category": "energy",
-      "reason": "Clever coal retrofit others could copy",
-      "keptOn": "2026-12-24"
-    },
-    {
-      "item": {
-        "id": "da12911eed15",
-        "title": "AI solves the Beal conjecture, a difficult generalization of Fermat’s last theorem",
-        "url": "https://www.scientificamerican.com/article/ai-solves-the-beal-conjecture-a-difficult-generalization-of-fermats-last-theorem/",
-        "sourceId": "scientific-american",
-        "sourceName": "Scientific American",
-        "rssCategories": [],
-        "publishedAt": "2026-12-23T11:30:00.000Z",
-        "description": "The latest AI math achievement topples a problem that stood unsolved for more than 30 years"
-      },
-      "score": 6,
-      "category": "science",
-      "reason": "AI resolves a 30-year-old famous math problem; a real discovery.",
       "keptOn": "2026-12-24"
     },
     {
@@ -291,31 +114,6 @@
     },
     {
       "item": {
-        "id": "dd2e9f322c5f",
-        "title": "A 3.7bn-year-old continental core in Botswana is rewriting plate tectonics",
-        "url": "https://www.theguardian.com/science/2026/dec/23/a-37bn-year-old-continental-core-in-botswana-is-rewriting-plate-tectonics",
-        "sourceId": "guardian-science",
-        "sourceName": "The Guardian",
-        "rssCategories": [
-          "Geology",
-          "Science",
-          "Botswana",
-          "Africa",
-          "Earthquakes",
-          "World news",
-          "Environment"
-        ],
-        "publishedAt": "2026-12-23T06:00:25.000Z",
-        "description": "Reactivated fault challenges long-held assumptions and offers geologists rare look at how continental rifts form Ancient continental plates are the most stable places on the planet, but now one of them appears to be cracking open. The discovery has been a surprise to geologists and is challenging assumptions about how plate tectonics works. In April 2017, a magnitude 6.5 earthquake shook the 3.7bn-year-old Kalahari craton in eastern Botswana. Geologists have long considered these ancient continental cores too cold, too thick and too rigid to tear apart, so what is happening? Continue...",
-        "imageUrl": "https://i.guim.co.uk/img/media/220c48b3dcfd9459c733961fa7417afff9575411/334_0_3331_2665/master/3331.jpg?width=700&quality=85&auto=format&fit=max&s=be984182de192ec7367fa0b66fe27d87"
-      },
-      "score": 6,
-      "category": "science",
-      "reason": "Geology discovery challenging how continents break apart",
-      "keptOn": "2026-12-23"
-    },
-    {
-      "item": {
         "id": "5fec111f1c33",
         "title": "Scientists pack nearly four million ultracold neutrons into a record-setting source",
         "url": "https://interestingengineering.com/science/record-ultracold-neutron-storage-density",
@@ -336,25 +134,6 @@
     },
     {
       "item": {
-        "id": "5859270597ef",
-        "title": "Room-temperature process converts surplus sulfur into polymers without a catalyst",
-        "url": "https://phys.org/news/2026-12-room-temperature-surplus-sulfur-polymers.html",
-        "sourceId": "physorg",
-        "sourceName": "Phys.org",
-        "rssCategories": [
-          "Synthesis & Catalysis"
-        ],
-        "publishedAt": "2026-12-23T05:00:01.000Z",
-        "description": "Sulfur, a byproduct of petroleum refining, is in surplus by approximately 7 million metric tons each year. Polymerization is a feasible way of consuming this excess, but conventional reaction techniques are not environmentally benign, leaving researchers searching for an environmentally friendly way to use up excess sulfur.",
-        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/surplus-sulfur-transfo.jpg"
-      },
-      "score": 6,
-      "category": "science",
-      "reason": "Clever catalyst-free use of millions of tons of surplus sulfur",
-      "keptOn": "2026-12-23"
-    },
-    {
-      "item": {
         "id": "40e89ca48d9d",
         "title": "China syncs 10,621 laser elements in world first, concentrates light intensity 365x",
         "url": "https://interestingengineering.com/science/china-10621-laser-elements-world-first",
@@ -371,27 +150,6 @@
       "score": 6,
       "category": "science",
       "reason": "World-first laser array with a stated 365x gain",
-      "keptOn": "2026-12-23"
-    },
-    {
-      "item": {
-        "id": "dabfe1804c3d",
-        "title": "AI claims another Millennium Prize Problem – the third this year",
-        "url": "https://www.newscientist.com/article/2606029-ai-claims-another-millennium-prize-problem-the-third-this-year/",
-        "sourceId": "new-scientist",
-        "sourceName": "New Scientist",
-        "rssCategories": [
-          "Mathematics",
-          "AI",
-          "Maths"
-        ],
-        "publishedAt": "2026-12-22T21:40:31.000Z",
-        "description": "With a proof almost 900 pages long, OpenAI’s team has confirmed the Birch and Swinnerton-Dyer conjecture, a revered maths problem related to elliptic curves",
-        "imageUrl": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_324940277.jpg"
-      },
-      "score": 6,
-      "category": "science",
-      "reason": "Major maths conjecture proven, a real discovery changing knowledge",
       "keptOn": "2026-12-23"
     },
     {
@@ -428,25 +186,6 @@
       "score": 6,
       "category": "science",
       "reason": "First 3D images of solar wind, a new view",
-      "keptOn": "2026-12-23"
-    },
-    {
-      "item": {
-        "id": "368489c3354f",
-        "title": "New process turns 100% waste plastic into construction blocks at industrial scale",
-        "url": "https://techxplore.com/news/2026-12-plastic-blocks-industrial-scale.html",
-        "sourceId": "techxplore",
-        "sourceName": "Tech Xplore",
-        "rssCategories": [
-          "Materials & Manufacturing"
-        ],
-        "publishedAt": "2026-12-22T20:20:10.000Z",
-        "description": "Mass-production technology for construction materials made entirely from waste plastic has been developed and has entered the commercialization stage. A research team led by Professor Thomas Kang of the Department of Architecture and Architectural Engineering at Seoul National University College of Engineering, in collaboration with Korea Science Co. Ltd., has developed construction materials produced through extrusion using waste plastic as the sole raw material and has begun full-scale mass production.",
-        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/snu-professor-thomas-k.jpg"
-      },
-      "score": 6,
-      "category": "science",
-      "reason": "Waste plastic blocks entering mass production; copyable clever fix",
       "keptOn": "2026-12-23"
     },
     {
@@ -559,36 +298,6 @@
       "category": "science",
       "reason": "Euclid finds ten candidate stellar streams in Milky Way",
       "keptOn": "2026-12-23"
-    },
-    {
-      "item": {
-        "id": "2023410d7814",
-        "title": "US battery storage boom smashes quarterly record",
-        "url": "https://www.energylivenews.com/2026/12/22/us-battery-storage-boom-smashes-quarterly-record/",
-        "sourceId": "energy-live-news",
-        "sourceName": "Energy Live News",
-        "rssCategories": [
-          "Energy Markets",
-          "Industry News",
-          "Infrastructure",
-          "Net Zero",
-          "Policy",
-          "Science & Digital",
-          "Storage",
-          "battery storage",
-          "BESS",
-          "energy market",
-          "storage",
-          "US"
-        ],
-        "publishedAt": "2026-12-22T10:00:00.000Z",
-        "description": "Installations hit a record high in the third quarter, prompting an 18% upgrade to the 2026 forecast",
-        "detail": "The US has recorded itsbest-ever quarter for battery storage installations , alongside a prediction of 10% annual growth until 2031, according to Wood Mackenzie and the American Clean Power Association (ACP). Wood Mackenzie said that the strong third quarter has led to an 18% upward revision to the 2026 annual installation forecast compared to the previous quarter. The growth is being driven largely by rising electricity demand from AI data centres, alongside the need to improve grid reliability and accommodate more renewable energy. Wood Mackenzie forecasts that data centres will account for around 25% of US battery storage installations from 2027 until 2031 , with total deployments expected to exceed 231GW/787GWh (the equivalent to powering around 26 million US homes for a day). However, the growth is not uniform – residential storage faces pressure from the removal of tax credits and consumer uncertainty, while supply chain restrictions could slow utility-scale projects in 2026 and 2027. The industry is expected to recover from 2028, with domestic battery manufacturing helping to support expansion."
-      },
-      "score": 6,
-      "category": "energy",
-      "reason": "US battery storage hits record quarterly installations",
-      "keptOn": "2026-12-22"
     },
     {
       "item": {
@@ -735,22 +444,419 @@
     },
     {
       "item": {
-        "id": "9b7a9e5bd408",
-        "title": "Organized crime: Next-gen technology from Italian research cuts EU authorities' investigation times by up to 50%",
-        "url": "https://phys.org/news/2026-12-crime-gen-technology-italian-eu.html",
+        "id": "6f9bd6c8e316",
+        "title": "‘Darkest accessible skies in Europe’: astronomers back reserve in Scottish Highlands",
+        "url": "https://www.theguardian.com/uk-news/2026/dec/26/astronomers-stargazers-dark-sky-reserve-scottish-highlands",
+        "sourceId": "guardian-science",
+        "sourceName": "The Guardian",
+        "rssCategories": [
+          "Scotland",
+          "Astronomy",
+          "Space",
+          "UK news",
+          "Edinburgh",
+          "Science"
+        ],
+        "publishedAt": "2026-12-26T10:00:19.000Z",
+        "description": "Designated area over glens and munros would protect ‘darkest skies in Europe that are accessible’ from light pollution It is so dark at Whiteadder reservoir on the edge of Edinburgh that is hard to see your own hands. But look into the freezing night sky, and billions of galaxies beckon. The lip of the reservoir blocks out most of the nearby city lights, revealing the Milky Way and scores of twinkling stars above. “This is the closest we’ll get to dark sky conditions near the city,” says Catherine Heymans, Scotland’s astronomer royal and a professor at the University of Edinburgh. Continue...",
+        "imageUrl": "https://i.guim.co.uk/img/media/9b718466b35c840a1ea8831fc51d370db335ec37/0_170_5184_4146/master/5184.jpg?width=700&quality=85&auto=format&fit=max&s=f6803362428215f536e2ff5ad60dc60f"
+      },
+      "score": 5,
+      "category": "planet",
+      "reason": "Proposed dark-sky reserve, not yet designated",
+      "keptOn": "2026-12-26"
+    },
+    {
+      "item": {
+        "id": "adec843f7e7e",
+        "title": "India Adds 125.47 km of Metro Network in 2026 Across Eight Cities",
+        "url": "https://metrorailnews.in/metro-network-added-in-2026-mohua-year-end-review/",
+        "sourceId": "metro-rail-news",
+        "sourceName": "Metro Rail News",
+        "rssCategories": [
+          "Metro Rail Projects",
+          "Latest News",
+          "RRTS",
+          "Delhi Metro",
+          "Delhi-Meerut RRTS",
+          "metro expansion",
+          "Metro Network",
+          "Ministry of Housing and Urban Affairs",
+          "MoHUA",
+          "Mumbai Metro",
+          "Namo Bharat",
+          "year end review"
+        ],
+        "publishedAt": "2026-12-26T09:12:41.000Z",
+        "description": "Metro network added in 2026 reached 125.47 km by 11 December, per MoHUA’s year-end review. Largest additions were on the Delhi-Meerut RRTS: 21 km Meerut South-Modipuram and 6.15 km Ashok Nagar-Nizamuddin. The 82-km Delhi-Meerut Namo Bharat corridor was dedicated on 22 February 2026 and crossed five crore passenger journeys on 10 November.",
+        "imageUrl": "https://metrorailnews.in/wp-content/uploads/2026/12/metro-rail-news-sarai-kale-khan-namo-bharat-station-building.jpg"
+      },
+      "score": 5,
+      "category": "community",
+      "reason": "Metro additions are real but routine, no striking number",
+      "keptOn": "2026-12-26"
+    },
+    {
+      "item": {
+        "id": "a54f5f3bddd8",
+        "title": "Scientists turn waste plastic into construction blocks ready for mass production",
+        "url": "https://www.thebrighterside.news/post/scientists-turn-waste-plastic-into-construction-blocks-ready-for-mass-production/",
+        "sourceId": "the-brighter-side-of-news",
+        "sourceName": "The Brighter Side of News",
+        "rssCategories": [
+          "Global Good",
+          "Good News",
+          "Green Impact",
+          "Innovations",
+          "Carbon accounting",
+          "Circular Economy",
+          "coastal erosion",
+          "Construction materials",
+          "Continuous extrusion",
+          "Global Good News",
+          "Green Good News",
+          "Innovation News",
+          "Korea Science",
+          "Life cycle assessment",
+          "Material testing",
+          "Modular blocks",
+          "plastic waste",
+          "Recycled plastic",
+          "Research",
+          "Resource recovery",
+          "Science",
+          "Seoul National University",
+          "Sustainable construction",
+          "Technology",
+          "Thomas Kang"
+        ],
+        "publishedAt": "2026-12-25T21:07:00.000Z",
+        "description": "SNU reports mass production of extruded waste-plastic blocks, with material tests completed and carbon savings still to be quantified.",
+        "detail": "Key Takeaways Seoul National University and Korea Science report mass production of modular construction blocks extruded using waste plastic as the sole raw material. Reported tests found tensile strength about five times that of ordinary concrete and comparable compressive strength, with application-specific assessments still required. An emissions-accounting methodology underwent validation, but quantified carbon savings and wider construction uses remain to be established. Waste plastic is moving from small construction prototypes toward a continuous production line in South Korea. Researchers and a manufacturing partner report that they can extrude modular blocks using discarded plastic as the sole raw material. The approach targets a familiar obstacle for recycled construction : supplying enough consistent material for actual projects. Professor Thomas Kang’s team at Seoul National University , working with Korea Science Co., Ltd., developed the process and full-scale mass production had begun. The researchers did not give an output rate or list completed installations. The blocks combine a patented modular design with reported material tests and a validated carbon-accounting methodology. Those are separate achievements, with different implications. Production offers a route toward a larger plastics recycling market, while structural suitability and actual emissions savings still depend on the application. Rear view of a mock-up assembled into a retaining wall or coastal erosion protection structure using modular construction materials made from 100% waste plastic. (CREDIT: Seoul National University College of Engineering) Continuous production addresses a supply problem Extrusion pushes heated material through a shaped opening called a die. The resulting product maintains a consistent cross-section as production continues. That differs from compression molding, which presses material inside a mold to make individual components. According to the researchers,...",
+        "imageUrl": "https://www.thebrighterside.news/uploads/2026/12/extrusion-1.png?auto=webp"
+      },
+      "score": 5,
+      "category": "science",
+      "reason": "Plastic-waste blocks near production; scale and carbon benefit unstated",
+      "keptOn": "2026-12-26"
+    },
+    {
+      "item": {
+        "id": "1decda356117",
+        "title": "Robots are hard to teach, so researchers put AI agents in charge of the code",
+        "url": "https://www.earth.com/science/robots-are-hard-to-teach-so-researchers-put-ai-agents-in-charge-of-the-code/",
+        "sourceId": "earth-com",
+        "sourceName": "Earth.com",
+        "rssCategories": [
+          "Science"
+        ],
+        "publishedAt": "2026-12-25T19:41:28.000Z",
+        "description": "AI agents wrote robot programs from a library of skills, tested them in simulation, and the code then ran on a real robot arm.",
+        "detail": "Two common ways to teach a robot a job are to program it by hand or train it on demonstrations. The first takes a lot of skilled labor, and the second takes data that mostly doesn’t exist. Researchers from UC Berkeley, NVIDIA, and Bosch tried a third way. They handed the job to a group of AI coding agents. The agents built each robot program out of ready-made skills. When a program failed in a physics simulator, they rewrote the code and tested it again. On a real robot arm , the agents’ programs fetched the right grocery item in 25 trials out of 25. Another program finished a popcorn-making task on a real stove in 18 trials out of 20. Ken Goldberg, a professor of engineering at UC Berkeley , and Spencer Huang, director of robotics engineering at NVIDIA , call the approach agentic robotics. The paper was presented at a robotics conference in November and has not been published in a journal. Two costly ways to teach Goldberg’s team is aiming at a middle class of jobs that the paper calls variational automation. A welding robot repeats one motion on identical parts, and a home robot would have to do many different chores. In between are warehouses and commercial kitchens, where a robot repeats the same task on objects that differ in shape and position. Engineers set up factory robots today with classical methods, which are reliable. The in-between jobs, the authors wrote, take even more human effort to set up and tune. The alternative, training a robot on demonstrations, needs enormous amounts of data. Last year Goldberg said a “100,000-year data gap” would keep robots from gaining real-world skills as quickly as chatbots gained fluency with language. “I was discouraged by the daunting amount of data that we would need to collect,” he said. Agentic robotics could offer a way around both costs, the team said. “It’s a way forward that doesn’t require any additional data,” Goldberg said. Building programs from skills The team built a library of 51 robot skills: finding...",
+        "imageUrl": "https://cff2.earth.com/media-2026/2026/12/25144108/AI-agent.jpg"
+      },
+      "score": 5,
+      "category": "science",
+      "reason": "Research tool for robots; early and ordinary",
+      "keptOn": "2026-12-26"
+    },
+    {
+      "item": {
+        "id": "5625af99ba99",
+        "title": "Rare earths hiding in aluminum waste could meet over 30% of US oxide import needs",
+        "url": "https://interestingengineering.com/science/rare-earths-extracted-from-aluminum-waste-red-mud",
+        "sourceId": "interesting-engineering",
+        "sourceName": "Interesting Engineering",
+        "rssCategories": [
+          "Science"
+        ],
+        "publishedAt": "2026-12-25T19:08:02.000Z",
+        "description": "Researchers at the Pacific Northwest National Laboratory (PNNL) have figured out how to recover over...",
+        "detail": "Researchers at the Pacific Northwest National Laboratory (PNNL) have figured out how to recover over 70 percent of the rare earth elements trapped in an industrial waste material called red mud. Red mud is the leftover residue after alumina (aluminum oxide) is extracted from bauxite ore through the Bayer process. While its distinctive red color comes from its high iron oxide content, it also contains rare earth elements, such as scandium and gallium, which are in high demand for clean energy and electronics. In a bid to extract these elements from the material, the US team led by Xiaoxu Li, PhD, a researcher at PNNL, introduced a multilevel analytical approach, based on their distribution. Through the process, the team was reportedly able to recover over 70 percent of the rare earth elements in the residue. It yielded three separate streams of rare earth oxides, each exceeding 96 percent purity. Minerals from waste For their effort, the team examined red mud from Jamaican bauxite at the Atalco refinery in Louisiana. Located in Gramercy, the 3,300-acre facility is the country’s only active alumina producer as of 2026. To better examine the material, the researchers combined synchrotron high-resolution x-ray diffraction (XRD) and millimeter-scale SEM-energy-dispersive x-ray spectroscopy (EDS) elemental mapping, along with nanoscale scanning transmission electron microscopy (STEM) . They eventually realized that the Bayer process redistributes the critical elements among different minerals and alters the positions within crystalline structures . In addition, the changes influenced how easily these elements could be extracted from the residue. These findings prompted the team to develop the multistep extraction process that targets three main mineral groups, including carbonate-bearing materials, iron oxides and titanium-rich perovskite. US mineral supplies The process recovered over two-thirds of the rare earth elements in the red mud. It also enabled the extraction...",
+        "imageUrl": "https://www.youtube.com/embed/nuSm8_uQvZo"
+      },
+      "score": 5,
+      "category": "science",
+      "reason": "Could-meet projection from research, not yet happened",
+      "keptOn": "2026-12-26"
+    },
+    {
+      "item": {
+        "id": "d1fded28fd45",
+        "title": "A dying star left a glowing Christmas ornament in space",
+        "url": "https://www.earth.com/space/a-dying-star-left-a-glowing-christmas-ornament-in-space/",
+        "sourceId": "earth-com",
+        "sourceName": "Earth.com",
+        "rssCategories": [
+          "Space"
+        ],
+        "publishedAt": "2026-12-25T17:08:55.000Z",
+        "description": "Hubble captured a delicate red shell in the Large Magellanic Cloud, where a supernova’s blast wave is still sweeping through space.",
+        "detail": "Today’s Image of the Day shows what looks like a red glass ornament suspended in a field of stars. Its rim is thin enough to follow with your eye, and the stars scattered across its center make the whole thing look almost transparent. Along the upper left edge, the thin red rim wrinkles into delicate folds. That edge is where the action is. The Hubble Space Telescope captured gas glowing as a shock wave from an exploded star sweeps through it. The shell spans about 23 light-years, more than five times the distance from the Sun to its nearest stellar neighbor. The object has a decidedly unseasonal name, SNR 0509-67.5. It lies in the Large Magellanic Cloud , a neighboring galaxy about 160,000 light-years away. Earlier this week, we saw that galaxy in a wide view from the Nancy Grace Roman Space Telescope. Today, we’re looking at what one star did to a small corner of it. Why the rim glows Imagine looking through a thin, hollow sphere. A line of sight through the middle passes through the front and back walls, crossing each fairly directly. A line of sight near the edge runs almost along the wall, passing through a longer stretch of it. When the wall is made of glowing gas, that extra material can make the edge stand out. That geometry helps explain why the shell looks like a ring in Hubble’s image. The bright outline is the edge of a three-dimensional structure seen from far away. The stars that appear within the circle share that patch of sky in the image, even though they can lie at different distances along our line of sight. Hubble used several filters to build this view. One of them picks up a wavelength emitted by hydrogen, helping bring the thin shell into view. The red rim makes the outline easy to trace, including places where the blast wave has left a more complicated pattern. Where the circle wrinkles The upper left is worth a second look. The outline there bunches into several fine ridges. Elsewhere, the rim follows a smoother curve. Those differences are...",
+        "imageUrl": "https://cff2.earth.com/media-2026/2026/12/25120456/SNR-0509-67.5.jpg"
+      },
+      "score": 5,
+      "category": "science",
+      "reason": "Pretty Hubble image of a supernova remnant; nothing new",
+      "keptOn": "2026-12-26"
+    },
+    {
+      "item": {
+        "id": "82f87b30c5d6",
+        "title": "Ancient graves hold clues to how Peru’s coastal communities weathered El Niño",
+        "url": "https://www.earth.com/science/ancient-graves-hold-clues-to-how-perus-coastal-communities-weathered-el-nino/",
+        "sourceId": "earth-com",
+        "sourceName": "Earth.com",
+        "rssCategories": [
+          "Science"
+        ],
+        "publishedAt": "2026-12-25T16:01:00.000Z",
+        "description": "Skeletons from 30 sites in Peru's Lambayeque Valley show everyday violence stayed rare through 3,000 years of El Niño floods and droughts.",
+        "detail": "On the desert coast of northern Peru, ancient rulers sometimes carried out mass human sacrifices. Some of those killings have been linked to catastrophic El Niño floods. Archaeologists wondered whether ordinary people also turned violent in hard times, fighting each other when floods or drought made food scarce. A new study of skeletons from the Lambayeque Valley, on the same coast, found very few signs of everyday violence. Out of 1,519 skeletons spanning more than 3,000 years, only 25 had head injuries of the kind that usually come from violence. The researchers found no clear link between those head injuries and periods of lower highland rainfall or more frequent El Niño floods. Thomas Snyder of New York University and Haagen Klaus of George Mason University compared the injuries on those skeletons with reconstructions of the region’s past climate. Skeletons only show injuries that damaged bone, so some violence would have left no trace. “Violence and social unraveling are not destined outcomes, ever,” Klaus said. Sacrifices were linked to floods During some El Niño events, unusually warm waters off northern Peru bring heavy rain to the normally dry coast. The floods can knock out the canals that carry mountain water to the fields. Two mass sacrifices were found alongside signs of flooding. The Moche, one of the societies that ruled this coast, killed up to 107 men in six events around 550 to 600 CE at the temple of Huaca de la Luna. Near Chan Chan, the capital of the Chimú kingdom , more than 140 children were sacrificed around 1450 CE. The site had a layer of mud that may have come from El Niño flooding. Leaders of the Moche and of the Sicán, a later state in the Lambayeque region, appear to have held power partly by claiming to be go-betweens with the natural world, Klaus explained. Large sacrifices just before the Moche and Sicán political systems collapsed, he said, look like attempts to bring nature back into balance. Reading the bones The skeletons come...",
+        "imageUrl": "https://cff2.earth.com/media-2026/2026/12/25180104/floods-violence.jpg"
+      },
+      "score": 5,
+      "category": "learning",
+      "reason": "Archaeology of El Niño resilience; modest scale, no vivid find",
+      "keptOn": "2026-12-26"
+    },
+    {
+      "item": {
+        "id": "d3a32364a566",
+        "title": "New mouse brain map offers a clearer picture of how mammalian brains are wired",
+        "url": "https://phys.org/news/2026-12-mouse-brain-clearer-picture-mammalian.html",
         "sourceId": "physorg",
         "sourceName": "Phys.org",
         "rssCategories": [
-          "Politics & Law"
+          "Cell & Molecular Biology"
         ],
-        "publishedAt": "2026-12-21T12:20:04.000Z",
-        "description": "Authorities, law enforcement agencies and investigative journalists across Europe have described it as a watershed moment: the adoption of Transcrime's investigative platform. Transcrime, a research center of Università Cattolica del Sacro Cuore in Milan, and its spinoff company Crime&tech developed the tool as one of the outcomes of the DATACROS III project, coordinated by the research center.",
-        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/law-enforcement-1.jpg"
+        "publishedAt": "2026-12-25T16:00:02.000Z",
+        "description": "Scientists have spent decades working to understand how billions of interconnected brain cells produce everything from movement and memory to thought and behavior. Now, an international team that includes George Mason University researchers in a leading role has taken a major step toward that goal.",
+        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/george-mason-researche-1.jpg"
       },
-      "score": 6,
+      "score": 5,
       "category": "science",
-      "reason": "Tool adopted across EU authorities, cutting investigation times up to",
-      "keptOn": "2026-12-21"
+      "reason": "Mouse brain wiring map; real progress but no striking number",
+      "keptOn": "2026-12-26"
+    },
+    {
+      "item": {
+        "id": "8bd18a8d71a5",
+        "title": "16,000 whales have found an unexpected feeding paradise in the Arctic",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261215225731.htm",
+        "sourceId": "sciencedaily-science",
+        "sourceName": "ScienceDaily",
+        "rssCategories": [],
+        "publishedAt": "2026-12-25T15:33:18.000Z",
+        "description": "Rising ocean temperatures and disappearing sea ice have turned East Greenland into an unexpected feeding paradise for thousands of baleen whales. While these enormous newcomers are benefiting from a shifting abundance of fish, their arrival could dramatically reshape the Arctic food web."
+      },
+      "score": 5,
+      "category": "animals",
+      "reason": "Whale numbers large, but tied to warming; not a recovery",
+      "keptOn": "2026-12-26"
+    },
+    {
+      "item": {
+        "id": "65baa215b212",
+        "title": "JWST finds moons and magnetic flares around young planets in the Orion Nebula Cluster",
+        "url": "https://www.thebrighterside.news/post/jwst-finds-moons-and-magnetic-flares-around-young-planets-in-the-orion-nebula-cluster/",
+        "sourceId": "the-brighter-side-of-news",
+        "sourceName": "The Brighter Side of News",
+        "rssCategories": [
+          "Canada",
+          "Global Good",
+          "Good News",
+          "Space",
+          "Astronomy",
+          "brown dwarfs",
+          "Cosmology",
+          "exomoons",
+          "exoplanet research",
+          "infrared astronomy",
+          "James Webb Space Telescope",
+          "JWST",
+          "magnetic flares",
+          "NASA",
+          "Orion Nebula Cluster",
+          "planet formation",
+          "planetary mass objects",
+          "Planetary Science",
+          "protoplanetary disks",
+          "Research",
+          "Science",
+          "Space News",
+          "transit method",
+          "University of Michigan",
+          "young planets"
+        ],
+        "publishedAt": "2026-12-25T15:07:00.000Z",
+        "description": "A JWST survey of the Orion Nebula Cluster monitored hundreds of young objects at once, finding planetary-mass worlds, flares and possible exomoons that still need confirmation.",
+        "detail": "Key Takeaways A University of Michigan-led JWST program monitored hundreds of young objects in the Orion Nebula Cluster, including nearly 40 with planetary-scale masses. The light curves revealed flares, rotating variability, dusty “dippers” and three possible exomoon systems, but the moon signals still require confirmation. The survey more than doubled the number of planetary-mass objects studied this way and gives astronomers a population-level view of worlds about one million years old. Astronomers usually study young planets one system at a time. That makes it difficult to tell which features belong to one unusual world and which are common among planets still cooling, spinning and gathering material after formation. That problem also limits what astronomers can say about planet formation, because a single remarkable object may not represent the wider population. A program led by the University of Michigan used the James Webb Space Telescope to change that scale. During 36 hours of infrared monitoring, the team measured brightness changes from hundreds of objects in the Orion Nebula Cluster, including nearly 40 with masses below 13 times that of Jupiter. The overview appears in the Astrophysical Journal Letters . The survey extends the kind of population-level view that Webb has begun to provide for young planetary systems , while focusing on objects too faint to study easily with older instruments. The survey found a young planetary population full of activity. Some objects flared, others showed repeating changes consistent with rotation, and about 25 displayed dips that may come from dusty material around them. Three fast-moving objects also produced transit-like signals that could be caused by large moons, although the observations do not yet establish that they are exomoons. The Orion Nebula Cluster as observed by the James Webb Space Telescope’s Near-Infrared Camera (NIRCam), showing the field of view for the GO 8155 observing program. (CREDIT:...",
+        "imageUrl": "https://www.thebrighterside.news/uploads/2026/12/planetary-systems-main-1.png?auto=webp"
+      },
+      "score": 5,
+      "category": "science",
+      "reason": "Telescope survey of young worlds; possible moons still unconfirmed",
+      "keptOn": "2026-12-26"
+    },
+    {
+      "item": {
+        "id": "a0464fcf93c8",
+        "title": "Solar-powered sponge removes up to 98% of microplastics and over 90% of pollutants",
+        "url": "https://interestingengineering.com/science/solar-powered-sponge-microplastics-lake-water",
+        "sourceId": "interesting-engineering",
+        "sourceName": "Interesting Engineering",
+        "rssCategories": [
+          "Science"
+        ],
+        "publishedAt": "2026-12-25T14:05:00.000Z",
+        "description": "Researchers at Wuhan University in China have developed a sponge that removes microplastics, as well...",
+        "detail": "Researchers at Wuhan University in China have developed a sponge that removes microplastics, as well as various chemicals that may be bound to them, from lake water. It also enables plastics to be released for further reuse following treatment using solar energy. Testing carried out with water from Yuehu Lake, Wuhan, showed that the sponge removed between 89% and 98% of polystyrene plastics added to the water by scientists. For different chemicals, pollutant levels were reduced by between 83% and 98% per gram of plastic. Microplastics can absorb a variety of substances such as dyes and medicines. As a result, plastics may require treatment to remove such substances before reprocessing. To overcome this problem, scientists from Wuhan created a sponge that removes microplastics and treats some of the associated pollutants using solar energy. Chitin, a natural substance, is used in the sponge to capture plastics. However, pollutants can adhere to the chitin and block areas where plastics might attach. Light-sensitive components were incorporated to assist in removing such pollutants. Solar energy helps remove chemicals trapped on captured microplastics Fangtian Liu and others positioned thin layers of carbon nitride between chitin layers and included tiny particles of titanium dioxide. The combination was then freeze-dried to create a pale yellow sponge. When exposed to light, both components generate short-lived “active oxygen” species that destroy pollutants adsorbed onto the sponge. This cleans both the plastics and the sponge. Scientists analyzed polystyrene plastics one-thousandth of a millimeter in size and 13 different pollutants. By analyzing each pollutant separately they were able to assess how well the sponge worked for different pollutants. Although least effective at removing nonylphenol, the sponge still removed around 70% of plastics and associated pollutants. Following laboratory analysis that confirmed that pollutants could be removed by more than...",
+        "imageUrl": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/IE-ABxKK-15-1.jpg"
+      },
+      "score": 5,
+      "category": "planet",
+      "reason": "Striking lab sponge figure, but early research with no scale",
+      "keptOn": "2026-12-26"
+    },
+    {
+      "item": {
+        "id": "70167f52b015",
+        "title": "Former coal waste dump becomes 85 MW solar farm, spans 127 American football fields",
+        "url": "https://interestingengineering.com/energy/coal-dump-becomes-solar-farm",
+        "sourceId": "interesting-engineering",
+        "sourceName": "Interesting Engineering",
+        "rssCategories": [
+          "Energy"
+        ],
+        "publishedAt": "2026-12-25T14:04:22.000Z",
+        "description": "An abandoned coal ash and slag dump has recently gotten a makeover after an energy...",
+        "detail": "An abandoned coal ash and slag dump has recently gotten a makeover after an energy company in Romania turned it into a massive 85.4-megawatt (MW) solar power plant the size of 127 American football fields. The solar farm, known as Helios, was developed by Enevo Group for Unigea Solar Projects Romania, based in the country’s capital. It is reportedly Eastern Europe’s largest east-west-oriented photovoltaic power plant. It has approximately 140,000 photovoltaic modules and occupies about 168 acres (68 hectares) of former industrial land near the city of Arad. According to the company, it was previously used for the disposal of ash and slag, generated by CET Arad, a coal-fired heat and power plant which has been inactive for over 10 years. “The 85.35 MWp Helios solar farm, which we delivered for Unigea Solar Projects Romania on the former ash and slag disposal site of the CET Arad combined heat and power plant, is now fully operational,” the company said in a LinkedIn post. From coal to solar Expected to produce about 100 gigawatt-hours (GWh) of renewable electricity a year, the solar farm has 258 inverters and nine transformer stations . Because it is east-west oriented, it requires 10 percent less land than south-facing solar plants. This means it can fit more solar panels on the same piece of land and produce electricity more evenly throughout the day. The engineering, procurement, and construction (EPC) work was carried out entirely by Enevo Group. “Our scope of work encompassed full EPC execution, including the 110/33 kilovolt [kV] substation,” the company pointed out. The solar farm’s construction began in August 2025 and was completed by May the following year. The plant received its operational license in October. “Following commissioning, our involvement extends to dispatch, operations and maintenance, reflecting our integrated capabilities across the full lifecycle of energy infrastructure projects,” Enevo Group added. Restoring industrial sites Abandoned...",
+        "imageUrl": "https://www.youtube.com/embed/ulp-qoGZMdw"
+      },
+      "score": 5,
+      "category": "energy",
+      "reason": "Repurposed coal dump becomes solar farm; ordinary project switched on",
+      "keptOn": "2026-12-26"
+    },
+    {
+      "item": {
+        "id": "9585bd629f42",
+        "title": "Redesigned mixer clears 98% of tiny air bubbles from thick liquids in just 10 minutes",
+        "url": "https://interestingengineering.com/science/japan-mixer-trapped-bubbles-material",
+        "sourceId": "interesting-engineering",
+        "sourceName": "Interesting Engineering",
+        "rssCategories": [
+          "Science"
+        ],
+        "publishedAt": "2026-12-25T13:30:00.000Z",
+        "description": "Scientists at Japan’s Nagoya Institute of Technology have developed a novel way of removing bubbles...",
+        "detail": "Scientists at Japan’s Nagoya Institute of Technology have developed a novel way of removing bubbles from viscous liquids, a problem that can occur with a range of materials such as those used to make polymers, and in chemical and slurry processes. Tiny air bubbles can get trapped inside these materials during mixing, and are unable to reach the top of the liquid due to high viscosity and yield stress. Air bubbles can affect the properties of products made using such liquids. Current techniques for removing bubbles include vacuum degassing, centrifugal separation, and ultrasonic or mechanical vibration. However, these may not work well for viscous liquids. The new technique uses naturally formed gas pockets that form behind mixer blades. Scientists altered mixers so that bubbles were attracted to and collected in these pockets and then removed from the liquid, without using any dedicated bubble removal system. The work was led by Assistant Professor Haruki Furukawa and included Professor Yoshihito Kato, Deng Xueer, Rikuto Denaga and Kaho Ikeda from the Department of Life Science and Applied Chemistry at Nagoya Institute of Technology (NITech), Japan. Additional contributors were Shinsuke Asayama and Norihiro Morikawa of Nippon Sosey Kogyo Co. Ltd., Japan, and Dr. Hyun-Gi Koh from Hongik University, South Korea. Gas pockets help capture tiny air bubbles As a mixer rotates within a viscous liquid, a low-pressure area develops behind the mixer blades and a gas pocket is created. Small bubbles are attracted to these pockets and come together to form bigger bubbles . When the mixer is turned off, the gas pockets separate from the mixer blades and float to the top of the liquid, taking the bubbles with them. “We wanted to explore whether naturally forming gas cavities could be used to collect and remove bubbles trapped in highly viscous liquids,” says Dr. Furukawa. Scientists analyzed Rushton turbines, concave turbines, and dual impellers. They then redesigned an existing...",
+        "imageUrl": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/air-bubbles-gel.jpg"
+      },
+      "score": 5,
+      "category": "science",
+      "reason": "Clever industrial fix, but scale and everyday impact are unclear",
+      "keptOn": "2026-12-26"
+    },
+    {
+      "item": {
+        "id": "0a173907e90e",
+        "title": "Dust caught high above Earth holds a clue to ancient water beyond Neptune",
+        "url": "https://www.earth.com/space/dust-caught-high-above-earth-holds-a-clue-to-ancient-water-beyond-neptune/",
+        "sourceId": "earth-com",
+        "sourceName": "Earth.com",
+        "rssCategories": [
+          "Space"
+        ],
+        "publishedAt": "2026-12-25T12:57:51.000Z",
+        "description": "Clay in 12 Kuiper Belt dust grains points to ancient water rich in heavy oxygen, a distant reservoir that Saturn may have kept apart.",
+        "detail": "Every molecule of water has one oxygen atom, but oxygen atoms don’t all weigh the same. Oxygen comes in three stable forms, and two of them are heavier than the common one. Dust caught high in Earth’s stratosphere suggests that water beyond Neptune once held more heavy oxygen than Earth’s oceans do. The dust came from the Kuiper Belt , a ring of icy bodies past Neptune’s orbit. Researchers studied 12 dust particles that contained clay minerals formed when water reacted with rock. The mix of oxygen isotopes in the dust suggests that the water was rich in heavier forms of oxygen. Lindsay Keller, a planetary scientist in the Astromaterials Research and Exploration Science division at NASA’s Johnson Space Center , led the analysis with colleagues at Johnson and at UCLA . In an interview with Earth.com, Keller was asked what was most surprising about the particles. “These particles are real survivors!” Keller said. “They survived in space for millions of years as they slowly spiraled in towards the Sun. They didn’t get ejected from the solar system by Jupiter or destroyed by collisions with other grains.” Dust caught in the stratosphere Dust shed by comets and asteroids slowly spirals in toward the Sun. Many of the particles are small and light enough to pass through Earth’s atmosphere without melting, and NASA aircraft collect them at high altitude. The 12 particles in this study are tiny, each no more than about a thousandth of an inch (10 to 30 micrometers) across. Inside the particles, rare crystals that water never altered carry tracks left by energetic particles from solar flares. The tracks are about 100 times denser than expected for dust from the asteroid belt or from Jupiter-family comets. Dust with that many tracks must have come from the outer solar system, and Keller’s earlier work tied it to the Kuiper Belt. By some estimates, that belt supplies up to a quarter of the dust reaching the inner solar system. Clay that needed liquid water Under the electron...",
+        "imageUrl": "https://cff2.earth.com/media-2026/2026/12/25075447/Kuiper-Belt-water.jpg"
+      },
+      "score": 5,
+      "category": "science",
+      "reason": "Real finding about ancient water, but niche and not striking",
+      "keptOn": "2026-12-26"
+    },
+    {
+      "item": {
+        "id": "39d7a09764f1",
+        "title": "Scientists capture first-ever recording of the brain at the time of death",
+        "url": "https://www.thebrighterside.news/post/scientists-capture-first-ever-recording-of-the-brain-at-the-time-of-death/",
+        "sourceId": "the-brighter-side-of-news",
+        "sourceName": "The Brighter Side of News",
+        "rssCategories": [
+          "Discoveries",
+          "Global Good",
+          "Good News",
+          "Health",
+          "brain death",
+          "Brain Waves",
+          "Cardiac Arrest",
+          "Consciousness",
+          "dreaming",
+          "dying brain",
+          "EEG",
+          "gamma oscillations",
+          "Health News",
+          "life review",
+          "Medical Good News",
+          "medical research",
+          "memory recall",
+          "near-death experience",
+          "Neuroscience",
+          "neurosurgery",
+          "Research",
+          "Science",
+          "traumatic brain injury"
+        ],
+        "publishedAt": "2026-12-25T12:51:00.000Z",
+        "description": "A rare EEG recording captured coordinated brain-wave changes around cardiac arrest, including gamma activity linked with memory and dreaming. The single case cannot show what the patient experienced.",
+        "detail": "Key Takeaways Continuous EEG captured coordinated brain-wave activity around cardiac arrest in an 87-year-old patient with traumatic brain injury. Gamma activity and cross-frequency coupling changed near death in patterns associated with memory, dreaming and conscious processing. The findings offer a possible mechanism for reported life reviews, but they come from one medically complex case and cannot prove what a person experiences while dying. The electrical activity of a brain does not necessarily disappear at the instant the heart stops. In a rare clinical recording, researchers observed organized changes in several brain-wave bands before and after cardiac arrest, including patterns linked in living people with memory retrieval, dreaming and attention. The recording came from an 87-year-old patient being monitored for seizures after a traumatic subdural hematoma. During continuous electroencephalography, or EEG, the patient suffered a heart attack and died. Because the equipment was already running, the team captured a short window that is almost impossible to study under controlled conditions. Researchers led by Ajmal Zemmar, a neurosurgeon at the University of Louisville , analyzed 900 seconds of brain activity around the event. Their findings, published in Frontiers in Aging Neuroscience , suggest that some coordinated neural activity can persist during the transition to death. They do not establish that the patient experienced a panoramic memory replay, or that the same pattern occurs in healthy brains. Axial and coronal non-contrast CT scans reveal acute subdural hematomas on both sides of the brain, with greater compression on the left, where the hematoma reaches a maximum thickness of 1.5 cm. (CREDIT: Frontiers in Aging Neuroscience) A rare recording at the edge of life EEG measures voltage changes produced by large groups of neurons. Researchers divide the signal into frequency bands because different rhythms tend to become more prominent during...",
+        "imageUrl": "https://www.thebrighterside.news/uploads/2026/12/brain-main.png?auto=webp"
+      },
+      "score": 5,
+      "category": "science",
+      "reason": "Striking brain recording, but a single case with no scale",
+      "keptOn": "2026-12-26"
+    },
+    {
+      "item": {
+        "id": "68a48020a6a7",
+        "title": "Chinese scientists achieve 21.51% efficiency in solar modules using 15-second process",
+        "url": "https://interestingengineering.com/energy/15-second-annealing-technique-for-solar-modules",
+        "sourceId": "interesting-engineering",
+        "sourceName": "Interesting Engineering",
+        "rssCategories": [
+          "Energy"
+        ],
+        "publishedAt": "2026-12-25T12:17:23.000Z",
+        "description": "Chinese researchers have developed a rapid heating technique that could help perovskite solar technology move...",
+        "detail": "Chinese researchers have developed a rapid heating technique that could help perovskite solar technology move closer to large-scale manufacturing. The study showed the technique on a small solar module that achieved 21.51 percent efficiency, with significantly lower efficiency losses during scale-up. The technique, called pulse-group annealing, controls how light energy is delivered to perovskite films during processing. It reduces the time needed for annealing to just 15 seconds while improving film quality and device stability, according to researchers. The research was led by Prof. Ge Ziyi and Prof. Yang Mengjin at the Ningbo Institute of Materials Technology and Engineering (NIMTE) of the Chinese Academy of Sciences (CAS), in collaboration with researchers from the University of Science and Technology of China. Scaling up perovskite solar cells remains a challenge Perovskite solar cells have been of interest as a potential alternative to conventional solar technology given their high power conversion efficiency (PCE) and the potential for lower manufacturing costs. Small-area perovskites have already hit a certified efficiency of 28 percent. However, translating that performance into larger modules is very difficult. Manufacturing larger devices often introduces defects and reduces efficiency. Conventional thermal annealing, which helps perovskite form the right crystal structure, takes 10 to 30 minutes, slowing industrial-scale production. Intense pulsed light annealing is a faster alternative. The problem with using a single high power pulse is that it leads to very uncontrolled temperature changes which in turn leads to poor film quality and essentially limits the practicality of the technology. Five light pulses control the heating process To address these problems, the researchers developed a pulse-group strategy that controls the timing of energy delivery. Instead of applying one continuous 2,500-microsecond pulse, the technique divides it into five...",
+        "imageUrl": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/Solar-module.jpg"
+      },
+      "score": 5,
+      "category": "science",
+      "reason": "Solar efficiency lab result, promising but not yet deployed",
+      "keptOn": "2026-12-26"
+    },
+    {
+      "item": {
+        "id": "a851afec1b9c",
+        "title": "No batteries required: Wood created that emits its own light",
+        "url": "https://newatlas.com/biology/scientists-create-wood-emits-own-light/",
+        "sourceId": "new-atlas",
+        "sourceName": "New Atlas",
+        "rssCategories": [],
+        "publishedAt": "2026-12-25T12:03:00.000Z",
+        "description": "Few interior decorating trends involve encouraging your furniture to rot. Yet giving a wood-munching fungus free rein over your timber could one day lend your home an otherworldly ambiance, with scientists from the Swiss Federal Laboratories for Materials Science and Technology (Empa) finding a way to make wood glow in the dark without turning it into expensive compost. Continue Reading Category: Biology, Science Tags: Bioluminescence, Wood, Fungus, Light, nature, Lighting, Fiber",
+        "imageUrl": "https://assets.newatlas.com/dims4/default/3d89ffe/2147483647/strip/true/crop/2000x1500+0+0/resize/1280x960!/format/webp/quality/85/?url=https%3A%2F%2Fnewatlas-brightspot.s3.ap-southeast-2.amazonaws.com%2Fad%2F97%2Fd33f4574495689d82c7637b5feda%2Fglowing-wood-hero.jpg"
+      },
+      "score": 5,
+      "category": "science",
+      "reason": "Glowing wood invention; clever but no scale",
+      "keptOn": "2026-12-26"
     },
     {
       "item": {
@@ -905,6 +1011,23 @@
     },
     {
       "item": {
+        "id": "713db5bfb097",
+        "title": "Human brain atlas reveals targets for safer obesity drugs",
+        "url": "https://www.news-medical.net/news/20261224/Human-brain-atlas-reveals-targets-for-safer-obesity-drugs.aspx",
+        "sourceId": "news-medical",
+        "sourceName": "News-Medical",
+        "rssCategories": [],
+        "publishedAt": "2026-12-24T19:34:00.000Z",
+        "description": "A new atlas of cell populations in the human hindbrain, a region critical for regulating appetite and food intake, identifies the neurons that carry the receptors targeted by modern obesity drugs.",
+        "imageUrl": "https://www.news-medical.net/image-handler/picture/2017/3/Obesity-Jakub_Cejpek_ead0fb8492f0437f96e9fd842630990c-620x480.jpg"
+      },
+      "score": 5,
+      "category": "health",
+      "reason": "Brain atlas for obesity drugs; early, no striking number",
+      "keptOn": "2026-12-26"
+    },
+    {
+      "item": {
         "id": "7ec272ce668e",
         "title": "Giant galaxies may have grown in bursts, like popcorn popping one kernel at a time",
         "url": "https://www.earth.com/space/giant-galaxies-may-have-grown-in-bursts-like-popcorn-popping-one-kernel-at-a-time/",
@@ -942,6 +1065,23 @@
     },
     {
       "item": {
+        "id": "0ef5bca0af16",
+        "title": "Swedish scientists design vaccine to block stomach cancer-causing bacteria",
+        "url": "https://www.news-medical.net/news/20261224/Swedish-scientists-design-vaccine-to-block-stomach-cancer-causing-bacteria.aspx",
+        "sourceId": "news-medical",
+        "sourceName": "News-Medical",
+        "rssCategories": [],
+        "publishedAt": "2026-12-24T18:14:16.000Z",
+        "description": "Researchers at Umeå university, Sweden, have discovered how the immune system can naturally protect the stomach against harmful bacteria.",
+        "imageUrl": "https://www.news-medical.net/image-handler/picture/2017/11/3d_rendered_illustration_of_the_male_stomach_-_cancer-Sebastian_Kaulitzki_1b7521bd675a4d9cad151cdbe71ef64b-620x480.jpg"
+      },
+      "score": 5,
+      "category": "health",
+      "reason": "Early vaccine design against stomach cancer bacteria, not yet tested",
+      "keptOn": "2026-12-26"
+    },
+    {
+      "item": {
         "id": "146c804796fc",
         "title": "Scientists have invented batteries you can eat, and they're shaped like noodles",
         "url": "https://www.livescience.com/health/scientists-have-invented-batteries-you-can-eat-and-theyre-shaped-like-noodles",
@@ -958,400 +1098,6 @@
       "score": 5,
       "category": "science",
       "reason": "Edible battery idea, early animal tests only",
-      "keptOn": "2026-12-25"
-    },
-    {
-      "item": {
-        "id": "ef8fb749c42f",
-        "title": "Wave energy converter withstands record 67-foot wave during brutal Storm Diane",
-        "url": "https://interestingengineering.com/energy/wave-energy-converter-withstands-record-wave",
-        "sourceId": "interesting-engineering",
-        "sourceName": "Interesting Engineering",
-        "rssCategories": [
-          "Energy"
-        ],
-        "publishedAt": "2026-12-24T17:09:33.000Z",
-        "description": "A Swedish wave energy converter just survived a record 67-foot wave off the Portuguese coast,...",
-        "detail": "A Swedish wave energy converter just survived a record 67-foot wave off the Portuguese coast, where Storm Diane unleashed some of the strongest Atlantic swells in recent years. Storm Diane brought powerful winds and exceptionally high waves to Spain and Portugal on December 19 and 20. Reports said wind gusts had reached up to 97 miles per hour (mph) in northern Spain. At the same time, waves off the coast of Galicia rose to heights of up to 69.5 feet. Yet, despite the turbulent sea conditions, Stockholm-based CorPower Ocean’s C4 wave energy converter weathered the storm, while remaining fully operational. The company noted that the converter recorded vertical movements of less than eight inches. According to the company, the device’s mooring loads stayed well within design limits, while the UMACK anchor securing the device to the seabed showcased no signs of measurable creep. C4’s previous record was a 60.7-foot wave recorded during Storm Domingos in November 2023. Enduring Atlantic storms Located 2.5 miles offshore at Aguçadoura in northern Portugal, C4 braved Storm Diane , which peaked between 2 and 4 a.m. local time on Sunday, December 20, when the country’s meteorological institute (IPMA) placed its mainland coast under a red warning. The storm also generated colossal waves at Nazaré, which is considered the home of the world’s biggest surfed waves, on Saturday and Sunday. The strong winds kept most surfers out of the water, CorPower Ocean revealed. At Aguçadoura two Waverider buoys recorded a peak significant wave height (Hs) of 34.8 feet over a 30-minute period. Individual waves reached up to 67.1 feet, the company added. Patrik Möller, CorPower Ocean’s CEO stressed the technology’s resilience. “Our technology is designed and certified to endure a one-in-50 years storm,” he said. Möller explained that the device can automatically adjust its response to altering ocean conditions . It enters fail-safe survival mode once exposed to extreme waves through a...",
-        "imageUrl": "https://www.youtube.com/embed/Eg-j_A3Kk1E"
-      },
-      "score": 5,
-      "category": "science",
-      "reason": "Wave device survives a storm; real but modest scale",
-      "keptOn": "2026-12-25"
-    },
-    {
-      "item": {
-        "id": "a89f886b92ca",
-        "title": "Wild Amazon cacao could help protect chocolate from climate change",
-        "url": "https://www.thebrighterside.news/post/wild-amazon-cacao-could-help-protect-chocolate-from-climate-change/",
-        "sourceId": "the-brighter-side-of-news",
-        "sourceName": "The Brighter Side of News",
-        "rssCategories": [
-          "Discoveries",
-          "Global Good",
-          "Good News",
-          "Green Impact",
-          "agricultural science",
-          "Amazon rainforest",
-          "cacao",
-          "Chocolate",
-          "Climate Change",
-          "Cocoa",
-          "crop breeding",
-          "drought resilience",
-          "food security",
-          "gene-environment association",
-          "genetic diversity",
-          "Green Good News",
-          "plant genetics",
-          "Research",
-          "Science",
-          "tropical crops",
-          "University of Göttingen",
-          "wild cacao"
-        ],
-        "publishedAt": "2026-12-24T17:07:00.000Z",
-        "description": "Wild cacao trees across Amazonia carry genetic variants linked to survival in heat, seasonal drought and poor soils, offering breeders new material for climate-resilient chocolate production.",
-        "detail": "Key Takeaways Wild cacao trees across the Amazon contain genetic variants linked to survival in heat, seasonal drought and nutrient-poor soils. Researchers used gene-environment association analysis to connect single-nucleotide polymorphisms with climate and soil conditions across 157 wild cacao accessions. The findings could guide breeding for more climate-resilient cacao, but the identified variants still need to be tested in breeding programs and farm conditions. Chocolate begins with a tree that evolved under pressure. In the Amazon, cacao grows across landscapes that differ in rainfall, soil fertility and seasonal heat. Those conditions have not been uniform, and the wild trees that survived them carry genetic differences that cultivated cacao may need again. That genetic reservoir is becoming more important as farms face higher temperatures, drought and persistent diseases. An international team led by the University of Göttingen examined wild cacao from across Amazonia to find variants associated with the environments where the trees naturally grow. The study was published in the European Journal of Forest Research . The researchers were not searching for a single “climate gene.” Adaptation in a long-lived tree is usually more complicated. Many genetic variants can contribute small effects, and a trait that helps a tree survive drought may also influence growth, disease resistance or yield. The study instead looked for statistical relationships between DNA differences and environmental conditions. That approach can identify promising material for breeders, but it cannot by itself prove that a particular variant causes drought tolerance in a farm. Field trials remain essential. Dr Helmuth Nieves at Göttingen University’s Forest Genetics and Forest Tree Breeding research group. (CREDIT: Andrii Tarieiev) Reading the genetic signal in Amazonia The team analyzed 157 wild cacao accessions collected across the Amazon basin and preserved in international germplasm...",
-        "imageUrl": "https://www.thebrighterside.news/uploads/2026/12/cacao-main.png?auto=webp"
-      },
-      "score": 5,
-      "category": "science",
-      "reason": "Promising climate-resilient cacao finding, early and modest",
-      "keptOn": "2026-12-25"
-    },
-    {
-      "item": {
-        "id": "44d1903f0b3a",
-        "title": "Brain cell map points to obesity drugs with fewer nausea-related side effects",
-        "url": "https://medicalxpress.com/news/2026-12-brain-cell-obesity-drugs-nausea.html",
-        "sourceId": "medicalxpress",
-        "sourceName": "Medical Xpress",
-        "rssCategories": [
-          "Weight management"
-        ],
-        "publishedAt": "2026-12-24T17:00:06.000Z",
-        "description": "A new atlas of cell populations in the human hindbrain, a region critical for regulating appetite and food intake, identifies the neurons that carry the receptors targeted by modern obesity drugs. The findings, published recently in Molecular Metabolism, suggest opportunities for developing obesity and diabetes drugs that have fewer side effects than the current generation of GLP-1-type drugs, according to new research from a team at the Perelman School of Medicine at the University of Pennsylvania. The atlas is also a broadly useful new resource for neurobiology.",
-        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/glp-1-medications.jpg"
-      },
-      "score": 5,
-      "category": "health",
-      "reason": "Brain atlas suggesting future drugs, not yet available",
-      "keptOn": "2026-12-25"
-    },
-    {
-      "item": {
-        "id": "f57def3dcb08",
-        "title": "Scientists confirm 90-year-old quantum EPR concept with simple, low-cost detectors",
-        "url": "https://interestingengineering.com/science/scientists-confirm-quantum-epr-steering",
-        "sourceId": "interesting-engineering",
-        "sourceName": "Interesting Engineering",
-        "rssCategories": [
-          "Science"
-        ],
-        "publishedAt": "2026-12-24T16:51:31.000Z",
-        "description": "Scientists at Griffith University in Australia have found a low-cost yet highly reliable way to...",
-        "detail": "Scientists at Griffith University in Australia have found a low-cost yet highly reliable way to confirm secure quantum links. It addresses a major hurdle in quantum communications while strengthening a concept first proposed in the famous Einstein-Podolsky-Rosen debate. Scientists have just begun to scrape the surface of what quantum physics really entails. Properties of quantum materials aren’t just drastically different from regular ones, but their correlations too have a spookiness of their own. For instance, a particle in superposition, where it can occupy multiple values or states at once, loses this property the moment it is detected. This does not happen in the classical world, where an individual weighing 200 pounds loses their weight just because a machine measures it. The unique quantum properties also lead to unique correlations, such as Einstein-Podolsky-Rosen (EPR) steering, which originated in 1935 when some of the greatest minds in physics debated it. What is EPR steering? EPR steering arises from a hypothetical scenario in which two people, Alice and Bob, share a pair of entangled photons. When Alice measures her photons, it ‘steers’ the state of Bob’s photon. Showing that EPR steering occurs in a quantum experiment can be expensive, as it relies on highly efficient detectors that can detect photons or tiny particles of light. One alternative is to assume Alice’s measurements are trustworthy, but in quantum communication this can be a weakness. If photons are not counted or are missed, it is an opportunity for Alice to cheat or fake the numbers to suit her measurements. In quantum communications, this becomes the basis for ensuring that the link is genuine and secure. Securing quantum communication To avoid expensive detectors, researchers at Griffith University suggested using the simplest possible steering test. In this setup, Alice chooses between two measurements, each with two possible results, while Bob makes a single measurement with three...",
-        "imageUrl": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/Entangled-photons.jpg"
-      },
-      "score": 5,
-      "category": "science",
-      "reason": "Quantum confirmation with cheap detectors; no striking number",
-      "keptOn": "2026-12-25"
-    },
-    {
-      "item": {
-        "id": "0f2b6d82351c",
-        "title": "High-intensity workouts do not raise atrial fibrillation risk in men",
-        "url": "https://www.news-medical.net/news/20261224/High-intensity-workouts-do-not-raise-atrial-fibrillation-risk-in-men.aspx",
-        "sourceId": "news-medical",
-        "sourceName": "News-Medical",
-        "rssCategories": [],
-        "publishedAt": "2026-12-24T16:35:58.000Z",
-        "description": "Doing more exercise does not cause the irregular heartbeat condition Atrial Fibrillation (AF), new University of Leeds research suggests.",
-        "imageUrl": "https://www.news-medical.net/images/tags/TagImage-570-4584007112839127124-620x480.jpg"
-      },
-      "score": 5,
-      "category": "health",
-      "reason": "Reassuring exercise finding, but narrow to men",
-      "keptOn": "2026-12-25"
-    },
-    {
-      "item": {
-        "id": "7772fa3f0df1",
-        "title": "New antibodies and vaccine block stomach cancer-causing bacteria",
-        "url": "https://www.news-medical.net/news/20261224/New-antibodies-and-vaccine-block-stomach-cancer-causing-bacteria.aspx",
-        "sourceId": "news-medical",
-        "sourceName": "News-Medical",
-        "rssCategories": [],
-        "publishedAt": "2026-12-24T16:18:52.000Z",
-        "description": "In a pair of new papers, scientists have devised antibody therapies and vaccines that block the inflammatory and damaging effects of Helicobacter pylori, a bacterial denizen of the stomach that is the leading cause of stomach cancer worldwide.",
-        "imageUrl": "https://www.news-medical.net/image-handler/picture/2017/11/3d_rendered_illustration_of_the_male_stomach_-_cancer-Sebastian_Kaulitzki_1b7521bd675a4d9cad151cdbe71ef64b-620x480.jpg"
-      },
-      "score": 5,
-      "category": "health",
-      "reason": "Early lab antibodies and vaccine against stomach cancer bacteria",
-      "keptOn": "2026-12-25"
-    },
-    {
-      "item": {
-        "id": "a2b70f93296b",
-        "title": "Single-gene knockout reduces immune rejection in stem cell heart therapy",
-        "url": "https://www.news-medical.net/news/20261224/Single-gene-knockout-reduces-immune-rejection-in-stem-cell-heart-therapy.aspx",
-        "sourceId": "news-medical",
-        "sourceName": "News-Medical",
-        "rssCategories": [],
-        "publishedAt": "2026-12-24T16:14:08.000Z",
-        "description": "Heart failure is a chronic disease that affects millions worldwide. While allogeneic transplantation of human induced pluripotent stem cell (hiPSC)-derived cardiomyocytes (CMs) offers a promising therapy for heart failure, immunological rejection remains a major clinical challenge.",
-        "imageUrl": "https://www.news-medical.net/image-handler/picture/2017/6/Anatomical_structure_of_biological_animal_cell_with_organelles-eranicle_1d73b50575dc4546875a4a2fc7d429a6-620x480.jpg"
-      },
-      "score": 5,
-      "category": "health",
-      "reason": "Early heart therapy result in lab work; not yet a",
-      "keptOn": "2026-12-25"
-    },
-    {
-      "item": {
-        "id": "7c437509558c",
-        "title": "Pancreatic cancer research leapt forward in 2026",
-        "url": "https://www.sciencenews.org/article/pancreatic-cancer-research-vaccine-daraxonrasib",
-        "sourceId": "science-news",
-        "sourceName": "Science News",
-        "rssCategories": [
-          "Health & Medicine"
-        ],
-        "publishedAt": "2026-12-24T16:00:00.000Z",
-        "description": "With the approval of the new drug daraxonrasib and progress in vaccine development, pancreatic cancer research saw major advances in 2026.",
-        "imageUrl": "https://media.sciencenews.org/wp-content/uploads/sites/2/2026/12/120926_MR_pancreatic-cancer-med_main.jpg?w=800"
-      },
-      "score": 5,
-      "category": "health",
-      "reason": "Year-end roundup, though a new drug approval is notable",
-      "keptOn": "2026-12-25"
-    },
-    {
-      "item": {
-        "id": "851a7a62018a",
-        "title": "400 MWh battery storage plant to deliver 100 MW of continuous power for four hours",
-        "url": "https://interestingengineering.com/energy/400-mwh-battery-storage-plant",
-        "sourceId": "interesting-engineering",
-        "sourceName": "Interesting Engineering",
-        "rssCategories": [
-          "Energy"
-        ],
-        "publishedAt": "2026-12-24T15:28:46.000Z",
-        "description": "Wind and solar farms in southern Italy often produce more electricity than the local grid...",
-        "detail": "Wind and solar farms in southern Italy often produce more electricity than the local grid can carry. A new 15-year commercial contract between Italian utility Edison and developer Zelestra aims to ease that bottleneck. Under the deal, a 100 MW / 400 MWh battery plant will be built in Campania. It can feed stored power back into the grid for four hours at a time, and it is scheduled to come online in 2028. Rather than relying purely on government-run auctions, the companies are using a tolling agreement. Zelestra will finance, build, and maintain the facility. In return, Edison gets full rights to charge, discharge, and trade the battery’s capacity across Italy’s wholesale and grid-balancing markets. The deal pushes Zelestra’s European storage portfolio to 6.2 GWh. It also lets Edison expand its flexible capacity without owning every plant outright. Tolling matters now According to grid operator Terna’s 2030 scenario (PNIEC 2030), Italy needs roughly 50 GWh of new industrial-scale storage by the end of the decade. Most of the pressure sits in the Center-South, where renewable output has outstripped grid flexibility. State mechanisms such as Italy’s Capacity Market and the MACSE storage auction are already in place to fund new projects. However, Zelestra Italy CEO Eliano Russo argues that private tolling deals are essential to fill the gap. They offer a “concrete path” to get large-scale batteries built in regions where grid strain is highest, he said. For Edison, the motivation is balancing its own solar portfolio. Fabio Dubini leads the utility’s gas and power portfolio management as executive vice president. He said the company is speeding up its storage rollout through both internal builds and third-party deals. Weather-dependent renewables now supply a larger share of electricity. Dubini noted that utilities need fast-responding assets to keep wholesale trading stable. Beyond standard batteries The Campania project reflects a broader shift in how Europe stores...",
-        "imageUrl": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/Battery-2.jpg"
-      },
-      "score": 5,
-      "category": "energy",
-      "reason": "Large Italian battery; status unclear and not clearly operating",
-      "keptOn": "2026-12-25"
-    },
-    {
-      "item": {
-        "id": "f278851f40e0",
-        "title": "A spacecraft looked back at Earth to see how to spot oceans on exoplanets",
-        "url": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/",
-        "sourceId": "ars-science",
-        "sourceName": "Ars Technica",
-        "rssCategories": [
-          "Science",
-          "astronomy",
-          "exoplanets",
-          "planetary science"
-        ],
-        "publishedAt": "2026-12-24T15:00:23.000Z",
-        "description": "Watching Earth from spacecraft to understand what living planets look like.",
-        "detail": "On February 14, 1990, Voyager 1 turned its camera around and photographed Earth from about six billion kilometers away. In the image, our planet takes up less than a pixel—what Carl Sagan would later call the Pale Blue Dot. Today, NASA is planning the Habitable Worlds Observatory, projected to launch in 2040s. It is meant to image Earth-like planets around nearby stars, so astronomers need to start to understand what a living, watery world looks like when all they can see is a single point of light. In a recent Nature study, a team led by Amy Simon, a planetary scientist at NASA's Goddard Space Flight Center, used the OSIRIS-APEX spacecraft to watch Earth when it appeared as a distant, partly lit crescent. Their spectra show sunlight glinting off Earth's oceans, a signature that could one day reveal liquid water on a planet light years away. Read full article Comments",
-        "imageUrl": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/splash-2-jpg.webp.jpeg"
-      },
-      "score": 5,
-      "category": "science",
-      "reason": "Interesting method study, modest scale, ordinary",
-      "keptOn": "2026-12-25"
-    },
-    {
-      "item": {
-        "id": "3e0aab3f6d1b",
-        "title": "Genetically Engineered T Cells Inch Closer to Defeating Solid Cancers",
-        "url": "https://singularityhub.com/2026/12/24/genetically-engineered-t-cells-inch-closer-to-defeating-solid-cancers/",
-        "sourceId": "singularity-hub",
-        "sourceName": "Singularity Hub",
-        "rssCategories": [
-          "Biotechnology",
-          "Health"
-        ],
-        "publishedAt": "2026-12-24T15:00:00.000Z",
-        "description": "CAR T therapies now target tumors. Next, they'll rally the wider immune system to snuff these cancers out.",
-        "detail": "CAR T therapies now target tumors. Next, they’ll rally the wider immune system to snuff these cancers out. Notoriously, solid tumors have eluded CAR T cell therapy. But this year, these “living drugs” finally made inroads. In August, a small Phase 1 trial for glioblastoma, an aggressive brain cancer, reported that 8 of 14 patients who received infusions of the engineered cells directly into the brain had their tumors under control for months. Side effects were mostly mild, even with repeated treatment. A multicenter trial is now underway. Researchers also boosted CAR T’s tumor-killing power. Genetic upgrades produced armored versions better equipped to survive the toxic environments surrounding cancers. Early trial results showed encouraging activity against advanced liver cancer. Another design turned the cells into miniature factories, pumping out an immune molecule toxic to tumors. And injected into the abdomen, the cells controlled colorectal cancer that had already spread. Scientists also made headway on targeting. Solid tumors are particularly tricky because they rarely share a universal target, or antigen, for CAR T cells to latch onto. Even single tumors are a hodgepodge, with some cells carrying little or none of the antigen, allowing them to slip past engineered cells, multiply, and trigger relapse. This year, two teams converged on an antigen that dots the surfaces of glioblastoma cells and a lethal soft tissue cancer. The protein also crops up on the immune cells that help tumors thrive. CAR T cells targeting the antigen effectively killed two birds with one stone, attacking both the cancer and its supportive environment. In tests, the approach shrank cancers in mice. Malcom Brenner at Houston Methodist Academic Institute believes that combination strategy may be key to finally subduing solid cancers. “Overall, extending the reach of CAR T cell therapy to solid tumors requires a conceptual transition from cell engineering to ecosystem engineering,” he...",
-        "imageUrl": "https://singularityhub.com/uploads/2026/12/immune-cells-interact-with-antigen-presenting-cells.jpeg?auto=webp"
-      },
-      "score": 5,
-      "category": "health",
-      "reason": "Early cancer research, no stated striking result",
-      "keptOn": "2026-12-25"
-    },
-    {
-      "item": {
-        "id": "5c4e5b1fecc9",
-        "title": "Eating more fiber helps lower blood pressure, and we may finally know why",
-        "url": "https://www.sciencedaily.com/releases/2026/12/261220024136.htm",
-        "sourceId": "sciencedaily-health",
-        "sourceName": "ScienceDaily",
-        "rssCategories": [],
-        "publishedAt": "2026-12-24T14:22:59.000Z",
-        "description": "Scientists have discovered that fiber feeds gut bacteria that increase intestinal acidity, sending a powerful signal to immune cells to suppress inflammation that raises blood pressure. This unexpected biological mechanism could unlock new ways to prevent and treat hypertension."
-      },
-      "score": 5,
-      "category": "health",
-      "reason": "Fiber mechanism for blood pressure; no numbers or large study",
-      "keptOn": "2026-12-25"
-    },
-    {
-      "item": {
-        "id": "46c4473433f9",
-        "title": "Nasa shares image of 'Christmas Tree' star cluster on holiday eve",
-        "url": "https://www.bbc.co.uk/news/articles/cr200g58l81yo",
-        "sourceId": "bbc-science-environment",
-        "sourceName": "BBC News",
-        "rssCategories": [],
-        "publishedAt": "2026-12-24T14:22:48.000Z",
-        "description": "The stars, resembling coloured, twinkling ornaments, were detected shining through a gas and dust cloud by the Chandra Observatory.",
-        "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8da9/live/e0bcb2c0-ff9c-11f1-ac92-95e673322aa2.jpg"
-      },
-      "score": 5,
-      "category": "science",
-      "reason": "Attractive image, but no new finding or scale",
-      "keptOn": "2026-12-25"
-    },
-    {
-      "item": {
-        "id": "76bff684f7de",
-        "title": "Columbia River headwaters offer connected lands for wildlife, even as climate warms",
-        "url": "https://news.mongabay.com/2026/12/columbia-river-headwaters-offer-connected-lands-for-wildlife-even-as-climate-warms/",
-        "sourceId": "mongabay-solutions",
-        "sourceName": "Mongabay",
-        "rssCategories": [
-          "Uncategorized"
-        ],
-        "publishedAt": "2026-12-24T14:13:48.000Z",
-        "description": "On a crisp May morning, the tranquil waters of the Columbia Wetlands near Brisco, British Columbia, pulse with the fervor of spring fever. Bank and barn swallows skim the water’s surface while sora, Virginia rails and yellow-headed blackbirds busy themselves in the dense cattails. Columbia spotted frogs call from the marshes and an American beaver...",
-        "detail": "On a crisp May morning, the tranquil waters of the Columbia Wetlands near Brisco, British Columbia, pulse with the fervor of spring fever. Bank and barn swallows skim the water’s surface while sora, Virginia rails and yellow-headed blackbirds busy themselves in the dense cattails. Columbia spotted frogs call from the marshes and an American beaver cruises the calm waters until it stops at a bank, ready to tinker with the valley’s waterways. It’s home to some 216 species. “These wetlands are absolutely teeming with life,” says Catriona Leven, an ecologist with the Columbia Wetlands Stewardship Partners (CWSP), a 20-year-old partnership supporting conservation in the region. She noted seeing a bear passing through just days earlier. “It really brings home how important this ecosystem is.” The Columbia River feeds these wetlands that stretch 180 kilometers (112 miles) along B.C.’s massive Rocky Mountain Trench, the long valley separating the Rocky Mountains on the east from the Purcell and Columbia mountains on the west. In 2005, it was named a Wetland of International Importance, a Ramsar site, under the Convention on Wetlands, a United Nations treaty. These lands are one of the longest contiguous, undammed floodplain wetland systems in North America. Beyond storing water — holding back spring snowmelt and recharging groundwater — and filtering out sediments and pollutants, these waterways mitigate floods and support the Trench’s vast and diverse assemblage of species, from fish and turtles to bears and elk. Both black bears and grizzlies live in this vast landscape. Image by...This article was originally published on Mongabay",
-        "imageUrl": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/22230528/BANNER-PanoHoodoos_Pat-Morrow.jpg"
-      },
-      "score": 5,
-      "category": "planet",
-      "reason": "Habitat feature with no stated protection or result",
-      "keptOn": "2026-12-25"
-    },
-    {
-      "item": {
-        "id": "abf16d2ed3d4",
-        "title": "Arctic rivers are changing the timing of spring in the world’s coldest ocean",
-        "url": "https://www.earth.com/climate/arctic-rivers-are-changing-the-timing-of-spring-in-the-worlds-coldest-ocean/",
-        "sourceId": "earth-com",
-        "sourceName": "Earth.com",
-        "rssCategories": [
-          "Climate"
-        ],
-        "publishedAt": "2026-12-24T14:02:00.000Z",
-        "description": "Two decades of satellite observations reveal significant changes in the timing of sediment plumes and sea ice breakup near major Arctic rivers.",
-        "detail": "Every spring, the great Arctic rivers flood, and a cloud of brown, nutrient-rich water spreads out across the coast. At the Lena River in Siberia, that plume now appears about two weeks earlier than it did two decades ago. At the Kolyma and Mackenzie rivers, it appears about a week earlier. The sea ice at those river mouths is breaking up earlier and finishing sooner. The study was led by researchers at Pennsylvania State University . The part of the Arctic nobody watches Arctic forecasting runs on sea ice extent . It is the number that gets measured, published, and argued about. And for good reasons: it is visible from space and it drives ocean warming. The land around the ice gets far less attention. “This landscape is incredibly vulnerable right now. The more information and datasets we can provide about how it’s changing, the more we can refine models to forecast what’s coming,” said lead author Elizabeth Tofte, a PhD student at the University of St Andrews . Until recently there “wasn’t a ton of attention being paid to Arctic landscape change,” added Anastasia Piliouras, Tofte’s adviser. One statistic explains why this gap matters more than it sounds. The Arctic Ocean holds just 1 percent of the world’s seawater, and receives 11 percent of the world’s river water. That is an extraordinary ratio. Rivers do not nibble at the edges of this ocean. They substantially determine its freshwater balance, its sediment supply, and where its ice goes soft first. Watching from orbit River mouths are where fresh water and sediment meet the sea. That makes them hubs for marine life and some of the most remote and dangerous places to work in the world. Historically, that has meant very little data. Tofte and Piliouras used daily imagery from NASA’s Moderate Resolution Imaging Spectroradiometer , from 2003 to 2023. The dataset was focused on six major systems: the Yukon and Colville in the US, the Mackenzie in Canada, and the Lena, Kolyma, and Ob-Yenisei in Russia. The...",
-        "imageUrl": "https://cff2.earth.com/media-2026/2026/12/24094042/Arctic-rivers.jpg"
-      },
-      "score": 5,
-      "category": "planet",
-      "reason": "Arctic river timing study; real but ordinary, no numbers",
-      "keptOn": "2026-12-25"
-    },
-    {
-      "item": {
-        "id": "c1c904841977",
-        "title": "Looking to the stars, researchers use AI to decipher ancient Babylonian Astronomical Diaries",
-        "url": "https://phys.org/news/2026-12-stars-ai-decipher-ancient-babylonian.html",
-        "sourceId": "physorg",
-        "sourceName": "Phys.org",
-        "rssCategories": [
-          "Archaeology & Ancient History"
-        ],
-        "publishedAt": "2026-12-24T14:00:03.000Z",
-        "description": "Thousands of years ago, Babylonian astronomers carefully recorded what they saw in the night sky. They tracked the relative positions of the moon, planets and stars, noting them alongside observations of the weather, commodity prices, river levels and other major events.",
-        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/looking-to-the-stars-r.jpg"
-      },
-      "score": 5,
-      "category": "learning",
-      "reason": "Interesting AI decoding of ancient records, limited scale",
-      "keptOn": "2026-12-25"
-    },
-    {
-      "item": {
-        "id": "b3b9aac2c297",
-        "title": "Teens who played a sport had better heart health two decades later, even after a hard childhood",
-        "url": "https://www.earth.com/lifestyle/teens-who-played-a-sport-had-better-heart-health-two-decades-later-even-after-a-hard-childhood/",
-        "sourceId": "earth-com",
-        "sourceName": "Earth.com",
-        "rssCategories": [
-          "Lifestyle"
-        ],
-        "publishedAt": "2026-12-24T13:55:00.000Z",
-        "description": "Adults who played teen sports scored higher on a heart health checklist 20 years later, whether or not they had a hard childhood.",
-        "detail": "Teens who played a sport such as basketball or soccer in the 1990s grew up to have better heart health than teens who didn’t play. More than 20 years later, the former players scored higher on a checklist of heart health habits and physical measures. The researchers expected the link to be stronger among people who had experienced more childhood hardship. The study found no clear evidence that the link varied with how much hardship people reported. Trudy Mickel, a doctoral candidate in clinical psychology at the University of Denver , led the study. She works in the university’s Doom Lab and PROTECT Lab . Her co-authors were Jenalee Doom, also at Denver, and LillyBelle Deer of the University of Utah . The study was observational, which means it can link teen sports to adult heart health but can’t prove that the sports caused the difference. In an interview with Earth.com, Mickel was asked what parents should take from the finding. “Youth sports can be a worthwhile way to help kids build heart health that lasts well into adulthood,” she said. The survey began in 1994 The data came from the National Longitudinal Study of Adolescent to Adult Health, known as Add Health . The project recruited more than 20,000 students from 132 U.S. middle and high schools and surveyed them in five rounds between 1994 and 2018. Mickel’s team worked with 2,470 of those participants, the ones with complete answers on every measure the analysis needed. Their average age was nearly 16 at the first survey. The first survey listed extracurricular activities and asked students which ones they took part in. The sports included basketball, soccer, swimming, track, wrestling, and cheerleading or dance team. Nearly 60% of the students in the analysis reported at least one sport. More than 20 years later, when the same people were 33 to 43 years old, each one received a heart health score. The researchers calculated the score using an adapted version of the American Heart Association’s Life’s...",
-        "imageUrl": "https://cff2.earth.com/media-2026/2026/12/24135539/teen-sports-heart-health.jpg"
-      },
-      "score": 5,
-      "category": "wellbeing",
-      "reason": "Teen sports and heart health; decent study, no stated scale",
-      "keptOn": "2026-12-25"
-    },
-    {
-      "item": {
-        "id": "fc4c53d26f7c",
-        "title": "Coal plant dump in Romania repurposed as 85 MW solar park",
-        "url": "https://balkangreenenergynews.com/coal-plant-dump-in-romania-repurposed-as-85-mw-solar-park/",
-        "sourceId": "balkan-green-energy-news",
-        "sourceName": "Balkan Green Energy News",
-        "rssCategories": [
-          "Electricity",
-          "Renewables",
-          "Solar",
-          "decarbonization",
-          "electricity",
-          "energy transition",
-          "Enevo Group",
-          "Hidroelectrica",
-          "regioni uglja",
-          "renewable energy sources",
-          "solar power"
-        ],
-        "publishedAt": "2026-12-24T13:40:36.000Z",
-        "description": "Enevo Group built the Helios solar park of 85.4 MW on the former coal ash and slag dump in western Romania for its client Unigea Solar Projects"
-      },
-      "score": 5,
-      "category": "energy",
-      "reason": "Nice coal-dump reuse, but one ordinary 85 MW solar park",
-      "keptOn": "2026-12-25"
-    },
-    {
-      "item": {
-        "id": "d3f6bd9a0389",
-        "title": "China develops 5mm-thick aerogel sheet that withstands temperatures above 1,832°F",
-        "url": "https://interestingengineering.com/innovation/chinas-5-mm-aerogel-withstands-1832f",
-        "sourceId": "interesting-engineering",
-        "sourceName": "Interesting Engineering",
-        "rssCategories": [
-          "Innovation"
-        ],
-        "publishedAt": "2026-12-24T13:37:35.000Z",
-        "description": "A Chinese company, Hebei Zhongzeng, has developed a 5mm-thick aerogel insulation sheet that can tolerate...",
-        "detail": "A Chinese company, Hebei Zhongzeng, has developed a 5mm-thick aerogel insulation sheet that can tolerate temperatures exceeding 1832°F (1,000°C), demonstrating the country’s advances in material science. The nanoporous architecture of aerogels renders these materials exceptionally heat-resistant, despite their having a thickness of a cardboard sheet, and they can survive heat as high as that of molten lava. This ability of the aerogel technology created by the company was demonstrated in a video shared in a social media post by the Chinese ambassador to the U.S., Xie Feng, earlier this month. The footage captures Liu Yongli, deputy general manager of Hebei Zhongzeng Intelligent Technology, holding a thin white sheet juxtaposed to his face with a pair of tongs as two people aim gas torches from the other side. As the surface exposed to the blowtorch turns a glowing bright orange-red, reportedly peaking at over 1900°F (1046°C), Liu behind the sheet appears unperturbed by the heat. Praising the technology, Xie wrote , “Science keeps pushing boundaries and redefining what’s possible.” Just 5 millimeters thick, this China-made aerogel-based heat shield can withstand temperatures exceeding 1,000°C (1,832°F)! Science keeps pushing boundaries and redefining what's possible. pic.twitter.com/lk2iuJezv0 , Xie Feng 谢锋 (@AmbXieFeng) December 9, 2026 However, the temperatures reached during the demo could not be independently verified. Empty spaces block heat transfer The heat shields were built by combining fiber-based substrates with functional additives, the company noted without divulging information about the exact composition. According to the company, more than 90 percent of the product is empty space, which gives the material low thermal conductivity and blocks heat transfer even in extremely thin layers. Advanced aerogels are gaining popularity in China and are being actively used for thermal protection and insulation in spacecraft, military equipment, and electronics....",
-        "imageUrl": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/insulation-sheet-1-1.jpg"
-      },
-      "score": 5,
-      "category": "science",
-      "reason": "Heat-tolerant aerogel sheet; product news with limited scale",
       "keptOn": "2026-12-25"
     }
   ]

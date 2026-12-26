@@ -1,0 +1,1242 @@
+{
+  "date": "2026-12-26",
+  "generatedAt": "2026-12-26T11:08:16.168Z",
+  "stories": [
+    {
+      "id": "28c8e5c706d1",
+      "slug": "india-adds-record-51-69-gw-of-renewable-power-in-2026",
+      "category": "energy",
+      "headline": "India adds record 51.69 GW of renewable power in 2026",
+      "summary": "India added 51.69 GW of renewable power between January and November 2026, its highest-ever yearly addition. Solar supplied 44.73 GW of that, and the country now ranks third worldwide in renewable capacity.",
+      "more": "Non-fossil sources now make up 55.9% of India's total installed electricity capacity, which passed 300 GW in July. Solar grew to 180.54 GW of installed capacity by November, up about 36% from a year earlier. The country is targeting 500 GW of non-fossil capacity by 2030, and the PM-KUSUM scheme added 6,702 MW of solar this year.",
+      "keywords": [
+        "india renewable energy",
+        "solar power",
+        "wind energy",
+        "solar capacity india",
+        "pm-kusum",
+        "clean energy india",
+        "renewable record",
+        "power capacity"
+      ],
+      "stage": "milestone",
+      "keyNumber": {
+        "value": "51.69 GW",
+        "label": "of renewable capacity added in 2026, a record"
+      },
+      "location": {
+        "label": "India",
+        "countryCode": "IN",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Saur Energy International",
+        "url": "https://www.saurenergy.com/solar-energy-news/indias-renewable-energy-capacity-rises-by-5169-gw-in-2026-solar-accounts-for-4473-gw-12950378"
+      },
+      "publishedAt": "2026-12-26T08:38:16.000Z",
+      "image": {
+        "url": "https://img-cdn.publive.online/fit-in/1280x960/saur-energy/media/media_files/2026/10/01/renewable-energy-2026-10-01-12-01-28.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Saur Energy International",
+        "creditUrl": "https://www.saurenergy.com/solar-energy-news/indias-renewable-energy-capacity-rises-by-5169-gw-in-2026-solar-accounts-for-4473-gw-12950378",
+        "alt": "Photo from the Saur Energy International story"
+      },
+      "score": 8
+    },
+    {
+      "id": "b14fa927385f",
+      "slug": "hubble-spots-a-young-star-pulling-gas-off-a-nearby-planet",
+      "category": "science",
+      "headline": "Hubble spots a young star pulling gas off a nearby planet",
+      "summary": "Astronomers using NASA's Hubble Space Telescope saw a young star draw hydrogen off a nearby planet's atmosphere. The gas moved toward the star at up to 250 miles per second, the first direct sign of this magnetic process.",
+      "more": "Hubble's ultraviolet instruments also picked up hydrogen in front of and behind the planet, a pattern standard models failed to account for. The planet, DS Tucanae A b, circles its young host star in eight days from less than 8 million miles away. Computer simulations helped the group settle on an explanation: the planet's escaping gas runs into the star's magnetic field.",
+      "keywords": [
+        "hubble telescope",
+        "exoplanet atmosphere",
+        "magnetic siphoning",
+        "young star",
+        "ds tucanae",
+        "hydrogen gas",
+        "astronomy",
+        "space and astronomy"
+      ],
+      "stage": "milestone",
+      "keyNumber": {
+        "value": "250 miles",
+        "label": "per second at most, for hydrogen moving toward the star"
+      },
+      "location": {
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Interesting Engineering",
+        "url": "https://interestingengineering.com/space/hubble-discovers-star-pulling-gas"
+      },
+      "publishedAt": "2026-12-25T19:18:20.000Z",
+      "image": {
+        "url": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/Artists-concept-image-of-star-siphoning-off-a-planets-atmosphere_68cca1.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Interesting Engineering",
+        "creditUrl": "https://interestingengineering.com/space/hubble-discovers-star-pulling-gas",
+        "alt": "Photo from the Interesting Engineering story",
+        "width": 1920,
+        "height": 1080
+      },
+      "score": 7
+    },
+    {
+      "id": "ad797ece659c",
+      "slug": "dubai-passes-its-2030-clean-energy-goal-four-years-early",
+      "category": "energy",
+      "headline": "Dubai passes its 2030 clean energy goal four years early",
+      "summary": "Dubai has reached its clean power goal for 2030 four years sooner than planned. Clean sources now make up 25.8% of the overall energy mix at Dubai Electricity and Water Authority (DEWA).",
+      "more": "The Mohammed bin Rashid Al Maktoum Solar Park is the world's largest single-site solar park and has 4,660 MW installed. Another 3,200 MW of solar is under development, alongside 1,600 MW of battery storage that runs for six hours. By 2030 the park is expected to top 9,460 MW, well above its original 5,000 MW goal.",
+      "keywords": [
+        "dubai clean energy",
+        "solar park",
+        "dewa",
+        "uae renewable energy",
+        "battery storage",
+        "net zero dubai"
+      ],
+      "stage": "milestone",
+      "keyNumber": {
+        "value": "25.8%",
+        "label": "of the emirate's energy mix now comes from clean sources"
+      },
+      "location": {
+        "label": "Dubai, United Arab Emirates",
+        "countryCode": "AE",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "SolarQuarter",
+        "url": "https://solarquarter.com/2026/12/25/dubai-achieves-25-8-clean-energy-share-surpassing-2030-target-four-years-early/"
+      },
+      "publishedAt": "2026-12-25T12:38:05.000Z",
+      "image": {
+        "url": "https://i0.wp.com/solarquarter.com/wp-content/uploads/2026/12/CSP-Dewa.png?fit=1344%2C756&quality=80&ssl=1",
+        "kind": "publisher",
+        "credit": "Photo: SolarQuarter",
+        "creditUrl": "https://solarquarter.com/2026/12/25/dubai-achieves-25-8-clean-energy-share-surpassing-2030-target-four-years-early/",
+        "alt": "Photo from the SolarQuarter story",
+        "width": 1344,
+        "height": 756
+      },
+      "score": 7
+    },
+    {
+      "id": "2685dc2fbf16",
+      "slug": "researchers-capture-first-atomic-view-of-a-methane-making-en",
+      "category": "science",
+      "headline": "Researchers capture first atomic view of a methane-making enzyme",
+      "summary": "After nearly four decades of searching, researchers have an atomic-level view of a microbial enzyme in its active state. That enzyme makes most of the world's methane, a major part of natural gas.",
+      "keywords": [
+        "methane",
+        "methane enzyme",
+        "natural gas",
+        "microbial enzyme",
+        "enzyme structure",
+        "x-ray imaging",
+        "energy"
+      ],
+      "stage": "milestone",
+      "location": {
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Phys.org",
+        "url": "https://phys.org/news/2026-12-rays-capture-atomic-snapshot-key.html"
+      },
+      "publishedAt": "2026-12-24T14:20:05.000Z",
+      "image": {
+        "url": "https://scx1.b-cdn.net/csz/news/800a/2026/x-rays-capture-first-a.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Phys.org",
+        "creditUrl": "https://phys.org/news/2026-12-rays-capture-atomic-snapshot-key.html",
+        "alt": "Photo from the Phys.org story",
+        "width": 800,
+        "height": 530
+      },
+      "score": 6
+    },
+    {
+      "id": "5f2dce68908e",
+      "slug": "byd-opens-3-000th-highway-charging-station-in-cold-jilin-pro",
+      "category": "energy",
+      "headline": "BYD opens 3,000th highway charging station in cold Jilin province",
+      "summary": "BYD, the world's largest EV maker, opened its 3,000th highway flash-charging station in Jilin Province. The site sits in one of China's coldest provinces, meant to show the chargers work in severe cold, and it beats the 2026 target by 1,000 stations.",
+      "more": "Four vehicles charged to 97 percent in about 12 minutes in tests at Mohe, China's northernmost city. The chargers used were 1,500-kW units paired with BYD's second-generation Blade Battery.",
+      "whyItMatters": "The 3,000 mark is a step toward a planned 20,000-station network.",
+      "keywords": [
+        "byd",
+        "flash charging",
+        "electric vehicles",
+        "jilin province",
+        "china",
+        "ultra-fast charging",
+        "cold weather"
+      ],
+      "stage": "milestone",
+      "keyNumber": {
+        "value": "3,000",
+        "label": "highway flash-charging stations opened by BYD"
+      },
+      "location": {
+        "label": "Jilin Province, China",
+        "countryCode": "CN",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Interesting Engineering",
+        "url": "https://interestingengineering.com/transportation/byd-launch-3000th-flash-charging-station"
+      },
+      "publishedAt": "2026-12-26T10:59:06.000Z",
+      "image": {
+        "url": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/A-concept-image-of-BYDs-charging-station-in-snowy-mountains-ahead-of-Jilin-station-opening.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Interesting Engineering",
+        "creditUrl": "https://interestingengineering.com/transportation/byd-launch-3000th-flash-charging-station",
+        "alt": "Photo from the Interesting Engineering story",
+        "width": 1920,
+        "height": 1080
+      },
+      "score": 6
+    },
+    {
+      "id": "7e67fe984159",
+      "slug": "meteorite-from-mali-holds-clues-to-mars-s-earliest-days",
+      "category": "science",
+      "headline": "Meteorite from Mali holds clues to Mars's earliest days",
+      "summary": "A stone found in Mali in 2022 formed at least 4.1 billion years ago, making it far older than most Mars meteorites. Its magma came from a region of Mars's interior that other Martian meteorites have not sampled.",
+      "more": "Most Martian rocks reaching Earth are much younger, with ages no older than 2.4 billion years. Meteorite hunters collected eight stones near Teghaza in September 2022, the largest weighing 442 grams. Yang Liu of NASA's Jet Propulsion Laboratory led the team that studied a polished chip and a small 3.5-gram sliver.",
+      "whyItMatters": "Only two other ancient Martian types were known, and both paint an incomplete picture.",
+      "keywords": [
+        "mars meteorite",
+        "teghaza 001",
+        "mali",
+        "sahara desert",
+        "early mars",
+        "martian rocks",
+        "nasa",
+        "planetary science",
+        "space and astronomy"
+      ],
+      "stage": "milestone",
+      "keyNumber": {
+        "value": "4.1 billion",
+        "label": "years old, from a part of Mars never sampled"
+      },
+      "location": {
+        "label": "Teghaza, Mali",
+        "countryCode": "ML",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Earth.com",
+        "url": "https://www.earth.com/space/meteorite-found-in-africa-holds-secrets-from-the-earliest-days-of-mars/"
+      },
+      "publishedAt": "2026-12-24T13:12:00.000Z",
+      "image": {
+        "url": "https://cff2.earth.com/media-2026/2026/12/24111201/Mars-meteorite.png",
+        "kind": "publisher",
+        "credit": "Photo: Earth.com",
+        "creditUrl": "https://www.earth.com/space/meteorite-found-in-africa-holds-secrets-from-the-earliest-days-of-mars/",
+        "alt": "Photo from the Earth.com story",
+        "width": 2500,
+        "height": 1497
+      },
+      "score": 6
+    },
+    {
+      "id": "0e710338b9e2",
+      "slug": "bhutan-becomes-48th-nation-certified-free-of-malaria",
+      "category": "health",
+      "headline": "Bhutan becomes 48th nation certified free of malaria",
+      "summary": "The World Health Organization has declared Bhutan free of malaria, making it the 48th nation to wipe out the disease. The Himalayan kingdom, with the highest average elevation on Earth, spent six decades on the effort.",
+      "keywords": [
+        "malaria elimination",
+        "bhutan",
+        "malaria free",
+        "world health organization",
+        "himalayan kingdom",
+        "public health",
+        "mosquito disease"
+      ],
+      "stage": "milestone",
+      "keyNumber": {
+        "value": "48th",
+        "label": "nation to beat malaria"
+      },
+      "location": {
+        "label": "Bhutan",
+        "countryCode": "BT",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Good News Network",
+        "url": "https://www.goodnewsnetwork.org/buddhist-kingdom-becomes-48th-nation-to-eradicate-malaria/"
+      },
+      "publishedAt": "2026-12-25T16:30:16.000Z",
+      "image": {
+        "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Unsplash-collage-.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Good News Network",
+        "creditUrl": "https://www.goodnewsnetwork.org/buddhist-kingdom-becomes-48th-nation-to-eradicate-malaria/",
+        "alt": "Photo from the Good News Network story",
+        "width": 1400,
+        "height": 880
+      },
+      "score": 8
+    },
+    {
+      "id": "ed33211dfecd",
+      "slug": "nerve-cells-in-the-nipple-found-to-trigger-milk-production",
+      "category": "science",
+      "headline": "Nerve cells in the nipple found to trigger milk production",
+      "summary": "Researchers have pinpointed nerve cells in the nipple that detect suckling and set off milk production. The finding offers a path toward understanding why some people cannot breastfeed.",
+      "keywords": [
+        "breast milk",
+        "lactation",
+        "breastfeeding",
+        "nerve cells",
+        "suckling",
+        "neuroscience"
+      ],
+      "stage": "early-research",
+      "location": {
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "New Scientist",
+        "url": "https://www.newscientist.com/article/2606104-we-finally-know-which-neurons-trigger-the-release-of-breast-milk/"
+      },
+      "publishedAt": "2026-12-24T13:00:00.000Z",
+      "image": {
+        "url": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_325007392.jpg",
+        "kind": "publisher",
+        "credit": "Photo: New Scientist",
+        "creditUrl": "https://www.newscientist.com/article/2606104-we-finally-know-which-neurons-trigger-the-release-of-breast-milk/",
+        "alt": "Photo from the New Scientist story",
+        "width": 2520,
+        "height": 1680
+      },
+      "score": 6
+    },
+    {
+      "id": "f948545e9c63",
+      "slug": "gac-electric-sedan-earns-guinness-record-for-efficiency-acro",
+      "category": "energy",
+      "headline": "GAC electric sedan earns Guinness record for efficiency across nine cities",
+      "summary": "A GAC Aion Ray 7 used 12.3 kilowatt-hours per 100 miles while covering 343.4 miles across nine Chinese cities. Guinness World Records has certified the run, crediting the Huawei-equipped sedan as the most efficient car of its type on sale.",
+      "more": "The trip covered nine cities, from Shenzhen to Dongguan, and used about 42.1 kilowatt-hours in total. The result sits about 21 percent under the car's official 15.6 kilowatt-hour rating, though the test conditions differed. Huawei credited part of the result to a twin-chip system built for new energy cars.",
+      "keywords": [
+        "electric car",
+        "huawei",
+        "guinness record",
+        "battery efficiency",
+        "pearl river delta",
+        "china",
+        "electric vehicles"
+      ],
+      "stage": "milestone",
+      "keyNumber": {
+        "value": "343.4 miles",
+        "label": "on a single charge across nine cities"
+      },
+      "location": {
+        "label": "Pearl River Delta, China",
+        "countryCode": "CN",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Interesting Engineering",
+        "url": "https://interestingengineering.com/transportation/aion-ray-7-guinness-record-china"
+      },
+      "publishedAt": "2026-12-25T13:16:00.000Z",
+      "image": {
+        "url": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/IE-ABxKK-14-1.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Interesting Engineering",
+        "creditUrl": "https://interestingengineering.com/transportation/aion-ray-7-guinness-record-china",
+        "alt": "Photo from the Interesting Engineering story",
+        "width": 1920,
+        "height": 1080
+      },
+      "score": 6
+    },
+    {
+      "id": "74a25a17f3a3",
+      "slug": "scientists-unveil-a-new-synthetic-cell-in-the-push-toward-ar",
+      "category": "science",
+      "headline": "Scientists unveil a new synthetic cell in the push toward artificial life",
+      "summary": "Scientists have described a new synthetic cell, a major advance in efforts to create artificial life. Among this year's efforts, it stands out as the nearest approach so far.",
+      "keywords": [
+        "synthetic biology",
+        "artificial life",
+        "synthetic cell",
+        "origin of life",
+        "lab biology"
+      ],
+      "stage": "early-research",
+      "location": {
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Scientific American",
+        "url": "https://www.scientificamerican.com/article/in-2026-scientists-came-the-closest-yet-to-creating-artificial-life/"
+      },
+      "publishedAt": "2026-12-24T11:00:00.000Z",
+      "image": {
+        "url": "https://static.scientificamerican.com/dam/asset/371c7a89-b419-4539-bd40-2312ca2ef56f/Spudcell-figure.jpg?m=1784040027.181&w=1200",
+        "kind": "publisher",
+        "credit": "Photo: Scientific American",
+        "creditUrl": "https://www.scientificamerican.com/article/in-2026-scientists-came-the-closest-yet-to-creating-artificial-life/",
+        "alt": "Photo from the Scientific American story",
+        "width": 1200,
+        "height": 800
+      },
+      "score": 6
+    },
+    {
+      "id": "1c532e105ab8",
+      "slug": "yearlong-exercise-program-eases-irregular-heartbeat-in-trial",
+      "category": "health",
+      "headline": "Yearlong exercise program eases irregular heartbeat in trial",
+      "summary": "A year-long exercise program cut the time patients spent in atrial fibrillation by 45%, according to a clinical trial. Compared with standard care alone, the exercisers also gained fitness, had fewer hospital admissions and needed fewer heart rhythm procedures.",
+      "more": "The findings were published in The BMJ.",
+      "keywords": [
+        "atrial fibrillation",
+        "irregular heartbeat",
+        "exercise",
+        "heart health",
+        "clinical trial",
+        "bmj"
+      ],
+      "stage": "clinical-trial",
+      "keyNumber": {
+        "value": "45%",
+        "label": "less time in the abnormal heart rhythm than standard care"
+      },
+      "location": {
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "ScienceDaily",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261219011215.htm"
+      },
+      "publishedAt": "2026-12-25T12:33:38.000Z",
+      "image": {
+        "url": "https://www.sciencedaily.com/images/1920/health-heart-rate-cardiology.webp",
+        "kind": "publisher",
+        "credit": "Photo: ScienceDaily",
+        "creditUrl": "https://www.sciencedaily.com/releases/2026/12/261219011215.htm",
+        "alt": "Photo from the ScienceDaily story",
+        "width": 1920,
+        "height": 1080
+      },
+      "score": 7
+    },
+    {
+      "id": "3a4e83b0015b",
+      "slug": "mit-physicists-detect-an-atom-without-shining-light-directly",
+      "category": "science",
+      "headline": "MIT physicists detect an atom without shining light directly on it",
+      "summary": "MIT physicists have found a way to see an atom that lies entirely outside a light beam. The method works at the quantum scale, where the atom sits in the dark.",
+      "keywords": [
+        "quantum physics",
+        "atom detection",
+        "mit",
+        "light beam",
+        "quantum imaging",
+        "physics"
+      ],
+      "stage": "early-research",
+      "location": {
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Phys.org",
+        "url": "https://phys.org/news/2026-12-physicists-atom-illuminating.html"
+      },
+      "publishedAt": "2026-12-23T21:40:03.000Z",
+      "image": {
+        "url": "https://scx1.b-cdn.net/csz/news/800a/2026/physicists-use-light-t.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Phys.org",
+        "creditUrl": "https://phys.org/news/2026-12-physicists-atom-illuminating.html",
+        "alt": "Photo from the Phys.org story",
+        "width": 800,
+        "height": 471
+      },
+      "score": 6
+    },
+    {
+      "id": "f0905086b072",
+      "slug": "puerto-rico-mountain-town-runs-on-solar-through-community-mi",
+      "category": "energy",
+      "headline": "Puerto Rico mountain town runs on solar through community microgrids",
+      "summary": "In Adjuntas, a mountain town of some 18,000 people in Puerto Rico, the barber shop, clinic and school all run on solar. The local group Casa Pueblo set up the microgrids, which pass electricity from neighbors' solar arrays to homes without panels.",
+      "more": "Today the town has five microgrids and 228 kilowatts of solar, and residents now thank the group instead. The group put up its first panel on its headquarters roof in 1999, when many considered solar odd and costly. Its executive director, Arturo Massol-Deyá, says neighbors once thought the group was misguided.",
+      "keywords": [
+        "solar power",
+        "microgrids",
+        "adjuntas",
+        "puerto rico",
+        "casa pueblo",
+        "community energy",
+        "power grid"
+      ],
+      "stage": "happening-now",
+      "keyNumber": {
+        "value": "228 kilowatts",
+        "label": "of solar capacity across five microgrids"
+      },
+      "location": {
+        "label": "Adjuntas, Puerto Rico",
+        "countryCode": "PR",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Vox Future Perfect",
+        "url": "https://www.vox.com/future-perfect/511719/community-solar-cheaper-electricity-neighbors"
+      },
+      "publishedAt": "2026-12-25T11:13:00.000Z",
+      "image": {
+        "url": "https://platform.vox.com/wp-content/uploads/sites/2/2026/12/ZoeMaghamesPeters_Vox_NationofNodes_a6ae49.jpg?quality=90&strip=all&crop=0,0,100,100",
+        "kind": "publisher",
+        "credit": "Photo: Vox Future Perfect",
+        "creditUrl": "https://www.vox.com/future-perfect/511719/community-solar-cheaper-electricity-neighbors",
+        "alt": "Photo from the Vox Future Perfect story",
+        "width": 1920,
+        "height": 1280
+      },
+      "score": 6
+    },
+    {
+      "id": "59032299580c",
+      "slug": "push-pull-plant-mixes-lift-maize-yields-in-western-kenya",
+      "category": "science",
+      "headline": "Push-pull plant mixes lift maize yields in western Kenya",
+      "summary": "Twelve years of farm records from western Kenya show push-pull planting helps crops cope with climate stress. Plants that repel insect pests protect the maize, and yields beat comparison fields even amid harsh heat and rainfall.",
+      "keywords": [
+        "push-pull farming",
+        "maize",
+        "climate change",
+        "kenya",
+        "pest control",
+        "crop yields",
+        "agriculture",
+        "sustainable farming"
+      ],
+      "stage": "happening-now",
+      "keyNumber": {
+        "value": "12 years",
+        "label": "of farm data analysed in western Kenya"
+      },
+      "location": {
+        "label": "Western Kenya, Kenya",
+        "countryCode": "KE",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Phys.org",
+        "url": "https://phys.org/news/2026-12-smart-combinations-farming-resilient-climate.html"
+      },
+      "publishedAt": "2026-12-23T14:40:01.000Z",
+      "image": {
+        "url": "https://scx1.b-cdn.net/csz/news/800a/2026/smart-plant-combinatio.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Phys.org",
+        "creditUrl": "https://phys.org/news/2026-12-smart-combinations-farming-resilient-climate.html",
+        "alt": "Photo from the Phys.org story",
+        "width": 800,
+        "height": 450
+      },
+      "score": 6
+    },
+    {
+      "id": "a24b6918bbd2",
+      "slug": "tiny-solar-implant-in-the-eye-wins-approval-in-europe",
+      "category": "health",
+      "headline": "Tiny solar implant in the eye wins approval in Europe",
+      "summary": "The PRIMA implant, a tiny solar panel placed in the eye, is approved for use in Europe. Its availability in the US is expected soon.",
+      "keywords": [
+        "prima implant",
+        "eye implant",
+        "vision implant",
+        "solar panel",
+        "europe"
+      ],
+      "stage": "approved",
+      "location": {
+        "label": "Europe",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Scientific American",
+        "url": "https://www.scientificamerican.com/article/a-tiny-solar-panel-in-the-eye-can-restore-sight-after-vision-loss/"
+      },
+      "publishedAt": "2026-12-25T11:00:00.000Z",
+      "image": {
+        "url": "https://static.scientificamerican.com/dam/asset/ce8d5d28-7c75-4cb5-a643-64ebd1dc2e61/PRIMA-implant.png?m=1797875114.45&w=1200",
+        "kind": "publisher",
+        "credit": "Photo: Scientific American",
+        "creditUrl": "https://www.scientificamerican.com/article/a-tiny-solar-panel-in-the-eye-can-restore-sight-after-vision-loss/",
+        "alt": "Photo from the Scientific American story",
+        "width": 1200,
+        "height": 675
+      },
+      "score": 7
+    },
+    {
+      "id": "d233d9e546c7",
+      "slug": "neon-tetra-fish-cells-act-as-tiny-lasers-in-lab",
+      "category": "science",
+      "headline": "Neon tetra fish cells act as tiny lasers in lab",
+      "summary": "Researchers turned preserved neon tetra fish cells into tiny lasers by adding fluorescent dye, a paper in APL Photonics reports. The cells' stacks of crystal platelets bounce light through the dye to emit green light at 550 nanometers.",
+      "more": "The cells came from preserved fish and still needed an external laser to power them. Light from the cells is coherent and polarized, since the platelet stacks all point the same way. Florida Polytechnic physicists had earlier pulled laser light from dyed peacock feathers, and this team chose neon tetras for their adjustable striped cells.",
+      "keywords": [
+        "neon tetra",
+        "fish cells",
+        "laser",
+        "iridophores",
+        "fluorescent dye",
+        "united states",
+        "optics",
+        "photonics",
+        "lasers"
+      ],
+      "stage": "early-research",
+      "keyNumber": {
+        "value": "550 nanometers",
+        "label": "green laser light emitted by the cells"
+      },
+      "location": {
+        "label": "United States",
+        "countryCode": "US",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Interesting Engineering",
+        "url": "https://interestingengineering.com/science/fish-cell-laser-neon-tetra-us"
+      },
+      "publishedAt": "2026-12-23T13:55:26.000Z",
+      "image": {
+        "url": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/fish.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Interesting Engineering",
+        "creditUrl": "https://interestingengineering.com/science/fish-cell-laser-neon-tetra-us",
+        "alt": "Photo from the Interesting Engineering story",
+        "width": 1920,
+        "height": 1080
+      },
+      "score": 6
+    },
+    {
+      "id": "117ae8afa7ab",
+      "slug": "italy-s-record-capacity-auction-secures-12-gw-of-battery-sto",
+      "category": "energy",
+      "headline": "Italy's record capacity auction secures 12 GW of battery storage",
+      "summary": "Terna, Italy's grid operator, contracted 12 GW of battery storage in its 2028 capacity auction held in December. Batteries took a big share, and the new capacity secured was the highest recorded in any Italian auction.",
+      "more": "Because batteries cannot discharge indefinitely, Terna counts only about 4.5 GW of their power as firm capacity. The contracts cover new projects for up to 15 years, paying a fixed annual fee for capacity ready when the grid needs it. Northern Italy secured most of the existing capacity, and newly permitted northern capacity cleared at €86,000 per megawatt a year.",
+      "keywords": [
+        "italy battery storage",
+        "terna",
+        "capacity market",
+        "grid storage",
+        "electricity auction",
+        "renewable energy",
+        "macse",
+        "batteries"
+      ],
+      "stage": "milestone",
+      "keyNumber": {
+        "value": "12 GW",
+        "label": "of nominal battery capacity contracted in the auction"
+      },
+      "location": {
+        "label": "Italy",
+        "countryCode": "IT",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "pv magazine",
+        "url": "https://www.pv-magazine.com/2026/12/23/italys-capacity-auction-awards-record-new-supply-led-by-batteries/"
+      },
+      "publishedAt": "2026-12-23T13:00:00.000Z",
+      "image": {
+        "url": "https://www.pv-magazine.com/wp-content/uploads/2026/11/ZCS-Italy-article-image-e1795786289813.jpg",
+        "kind": "publisher",
+        "credit": "Photo: pv magazine",
+        "creditUrl": "https://www.pv-magazine.com/2026/12/23/italys-capacity-auction-awards-record-new-supply-led-by-batteries/",
+        "alt": "Photo from the pv magazine story",
+        "width": 1200,
+        "height": 800
+      },
+      "score": 6
+    },
+    {
+      "id": "da12911eed15",
+      "slug": "ai-cracks-a-math-puzzle-that-stayed-unsolved-for-over-30-yea",
+      "category": "science",
+      "headline": "AI cracks a math puzzle that stayed unsolved for over 30 years",
+      "summary": "An AI system has cracked the Beal conjecture, a broader version of Fermat's last theorem. The result ends a problem that had resisted solution for more than 30 years.",
+      "keywords": [
+        "beal conjecture",
+        "fermat's last theorem",
+        "ai mathematics",
+        "unsolved math problem",
+        "number theory",
+        "artificial intelligence"
+      ],
+      "stage": "milestone",
+      "keyNumber": {
+        "value": "30 years",
+        "label": "without a solution before this AI result"
+      },
+      "location": {
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Scientific American",
+        "url": "https://www.scientificamerican.com/article/ai-solves-the-beal-conjecture-a-difficult-generalization-of-fermats-last-theorem/"
+      },
+      "publishedAt": "2026-12-23T11:30:00.000Z",
+      "image": {
+        "url": "https://static.scientificamerican.com/dam/asset/3fc464e7-bb18-4fa7-8721-b0b6cd27dca4/Mosaic-for-Beal-Conjecture-Breakthrough.jpg?m=1797982354.756&w=1200",
+        "kind": "publisher",
+        "credit": "Photo: Scientific American",
+        "creditUrl": "https://www.scientificamerican.com/article/ai-solves-the-beal-conjecture-a-difficult-generalization-of-fermats-last-theorem/",
+        "alt": "Photo from the Scientific American story",
+        "width": 1200,
+        "height": 720
+      },
+      "score": 6
+    },
+    {
+      "id": "ad354eba0d5b",
+      "slug": "italy-s-endangered-mesola-deer-shows-signs-of-success-in-cal",
+      "category": "animals",
+      "headline": "Italy's endangered Mesola deer shows signs of success in Calabria",
+      "summary": "Italy's Mesola deer was once down to just 300 animals and Operation Red Deer is establishing a wild herd in Calabria. Early results are encouraging for the project.",
+      "more": "By the end of the 16th century, clearing had broken up the lowland forests, leaving deer in scattered coastal groups. The largest of those woods, now the fenced Mesola forest, became the last refuge for a population vanishing elsewhere. Today that 1,058 hectare forest is all that remains of the woodland that once stretched along the Adriatic coast.",
+      "keywords": [
+        "mesola deer",
+        "calabria",
+        "operation red deer",
+        "italy",
+        "wildlife conservation",
+        "red deer",
+        "endangered species"
+      ],
+      "stage": "happening-now",
+      "keyNumber": {
+        "value": "300",
+        "label": "individuals at the species low point"
+      },
+      "location": {
+        "label": "Calabria, Italy",
+        "countryCode": "IT",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "The Guardian",
+        "url": "https://www.theguardian.com/environment/2026/dec/26/italy-how-operation-red-deer-bringing-back-endemic-species-rewilding-aoe"
+      },
+      "publishedAt": "2026-12-26T06:00:14.000Z",
+      "image": {
+        "url": "https://i.guim.co.uk/img/media/8c85fa79ad2ffe763d0e2e23516c6e02c71da676/287_187_1367_1093/master/1367.jpg?width=700&quality=85&auto=format&fit=max&s=8a6001269fc8d4aa6bfe06f6dffdff4f",
+        "kind": "publisher",
+        "credit": "Photo: The Guardian",
+        "creditUrl": "https://www.theguardian.com/environment/2026/dec/26/italy-how-operation-red-deer-bringing-back-endemic-species-rewilding-aoe",
+        "alt": "Photo from the The Guardian story",
+        "width": 700,
+        "height": 560
+      },
+      "score": 6
+    },
+    {
+      "id": "dd2e9f322c5f",
+      "slug": "ancient-botswana-rock-core-found-to-be-splitting-apart",
+      "category": "science",
+      "headline": "Ancient Botswana rock core found to be splitting apart",
+      "summary": "Geologists have found that a 3.7bn-year-old continental core in eastern Botswana is cracking open. An April 2017 magnitude 6.5 earthquake shook the Kalahari craton, and the event challenges long-held ideas about plate tectonics.",
+      "more": "Experts had long viewed these ancient cores as too chilly, thick and firm to break apart. An old fault has come back to life, giving scientists a rare chance to watch continental rifts form.",
+      "keywords": [
+        "plate tectonics",
+        "botswana",
+        "kalahari craton",
+        "continental rift",
+        "earthquake",
+        "geology"
+      ],
+      "stage": "happening-now",
+      "keyNumber": {
+        "value": "3.7bn years",
+        "label": "old continental core now cracking open"
+      },
+      "location": {
+        "label": "Eastern Botswana, Botswana",
+        "countryCode": "BW",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "The Guardian",
+        "url": "https://www.theguardian.com/science/2026/dec/23/a-37bn-year-old-continental-core-in-botswana-is-rewriting-plate-tectonics"
+      },
+      "publishedAt": "2026-12-23T06:00:25.000Z",
+      "image": {
+        "url": "https://i.guim.co.uk/img/media/220c48b3dcfd9459c733961fa7417afff9575411/334_0_3331_2665/master/3331.jpg?width=700&quality=85&auto=format&fit=max&s=be984182de192ec7367fa0b66fe27d87",
+        "kind": "publisher",
+        "credit": "Photo: The Guardian",
+        "creditUrl": "https://www.theguardian.com/science/2026/dec/23/a-37bn-year-old-continental-core-in-botswana-is-rewriting-plate-tectonics",
+        "alt": "Photo from the The Guardian story",
+        "width": 700,
+        "height": 560
+      },
+      "score": 6
+    },
+    {
+      "id": "f17e0dac17d3",
+      "slug": "medieval-parchment-carries-traces-of-a-sheeppox-virus",
+      "category": "learning",
+      "headline": "Medieval parchment carries traces of a sheeppox virus",
+      "summary": "Researchers found sheeppox virus DNA in medieval parchment made from animal skins, some dating from roughly AD700 to AD1400. The finding includes three pages of the York Gospels, a famous book from around AD990.",
+      "more": "The researchers screened parchment from central and western Europe, mostly used in religious documents, and found the virus in 32 leaves. Sheeppox is now considered eliminated in Europe but remains endemic in large parts of Africa and Asia. Viral DNA from 3,700-year-old sheep teeth shows the virus is far older than the parchments.",
+      "whyItMatters": "Reveals how livestock disease affected farming in the middle ages.",
+      "keywords": [
+        "sheeppox virus",
+        "medieval parchment",
+        "ancient dna",
+        "york gospels",
+        "domesticated animals",
+        "medieval europe"
+      ],
+      "stage": "early-research",
+      "keyNumber": {
+        "value": "32",
+        "label": "parchment leaves with traces of sheeppox DNA"
+      },
+      "location": {
+        "label": "Europe",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "ZME Science",
+        "url": "https://www.zmescience.com/feature-post/history-and-humanities/archaeology-articles/scientists-found-the-dna-of-an-ancient-virus-hidden-in-medieval-bibles/"
+      },
+      "publishedAt": "2026-12-26T09:06:00.000Z",
+      "image": {
+        "url": "https://cdn.zmescience.com/wp-content/uploads/2026/12/12463.jpg.webp",
+        "kind": "publisher",
+        "credit": "Photo: ZME Science",
+        "creditUrl": "https://www.zmescience.com/feature-post/history-and-humanities/archaeology-articles/scientists-found-the-dna-of-an-ancient-virus-hidden-in-medieval-bibles/",
+        "alt": "Photo from the ZME Science story",
+        "width": 1500,
+        "height": 1000
+      },
+      "score": 5
+    },
+    {
+      "id": "5859270597ef",
+      "slug": "researchers-turn-spare-refinery-sulfur-into-polymers-at-room",
+      "category": "science",
+      "headline": "Researchers turn spare refinery sulfur into polymers at room temperature",
+      "summary": "Oil refining leaves about 7 million metric tons of surplus sulfur each year. A new process turns that surplus into polymers at room temperature, with no catalyst needed.",
+      "keywords": [
+        "sulfur",
+        "polymers",
+        "oil refining",
+        "surplus sulfur",
+        "room temperature reaction",
+        "chemistry",
+        "byproduct"
+      ],
+      "stage": "early-research",
+      "keyNumber": {
+        "value": "7 million tons",
+        "label": "of sulfur in surplus each year"
+      },
+      "location": {
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Phys.org",
+        "url": "https://phys.org/news/2026-12-room-temperature-surplus-sulfur-polymers.html"
+      },
+      "publishedAt": "2026-12-23T05:00:01.000Z",
+      "image": {
+        "url": "https://scx1.b-cdn.net/csz/news/800a/2026/surplus-sulfur-transfo.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Phys.org",
+        "creditUrl": "https://phys.org/news/2026-12-room-temperature-surplus-sulfur-polymers.html",
+        "alt": "Photo from the Phys.org story",
+        "width": 800,
+        "height": 530
+      },
+      "score": 6
+    },
+    {
+      "id": "2023410d7814",
+      "slug": "us-battery-storage-hits-its-best-ever-quarter",
+      "category": "energy",
+      "headline": "US battery storage hits its best-ever quarter",
+      "summary": "The US recorded its best quarter ever for installing battery storage, and forecasters expect growth of 10% a year to 2031. Wood Mackenzie and the American Clean Power Association provided the figures, with AI data centres driving much of the demand.",
+      "more": "Wood Mackenzie raised its 2026 installation forecast by 18% from the previous quarter. Data centres are expected to take around 25% of US battery storage installations from 2027 to 2031. Residential storage faces pressure from the end of tax credits, while the industry is expected to recover from 2028.",
+      "whyItMatters": "Industry expected to recover from 2028 after near-term pressures",
+      "keywords": [
+        "battery storage",
+        "energy storage",
+        "data centres",
+        "grid reliability",
+        "renewable energy",
+        "united states",
+        "batteries"
+      ],
+      "stage": "happening-now",
+      "keyNumber": {
+        "value": "10%",
+        "label": "annual growth predicted until 2031"
+      },
+      "location": {
+        "label": "United States",
+        "countryCode": "US",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Energy Live News",
+        "url": "https://www.energylivenews.com/2026/12/22/us-battery-storage-boom-smashes-quarterly-record/"
+      },
+      "publishedAt": "2026-12-22T10:00:00.000Z",
+      "image": {
+        "url": "https://www.energylivenews.com/wp-content/uploads/2026/05/shutterstock_2671237261.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Energy Live News",
+        "creditUrl": "https://www.energylivenews.com/2026/12/22/us-battery-storage-boom-smashes-quarterly-record/",
+        "alt": "Photo from the Energy Live News story",
+        "width": 1000,
+        "height": 558
+      },
+      "score": 6
+    },
+    {
+      "id": "368489c3354f",
+      "slug": "seoul-team-turns-waste-plastic-into-building-materials-at-sc",
+      "category": "science",
+      "headline": "Seoul team turns waste plastic into building materials at scale",
+      "summary": "A team at Seoul National University has begun mass-producing construction materials made only from waste plastic. The materials are formed by extrusion, with waste plastic as the sole raw material, and the work has moved into commercial production with Korea Science Co.",
+      "more": "Professor Thomas Kang of the university's architecture department led the research team.",
+      "keywords": [
+        "waste plastic",
+        "plastic recycling",
+        "construction materials",
+        "seoul national university",
+        "south korea",
+        "building materials",
+        "plastic waste"
+      ],
+      "stage": "happening-now",
+      "keyNumber": {
+        "value": "100%",
+        "label": "waste plastic as the only raw material"
+      },
+      "location": {
+        "label": "Seoul, South Korea",
+        "countryCode": "KR",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Tech Xplore",
+        "url": "https://techxplore.com/news/2026-12-plastic-blocks-industrial-scale.html"
+      },
+      "publishedAt": "2026-12-22T20:20:10.000Z",
+      "image": {
+        "url": "https://scx1.b-cdn.net/csz/news/800a/2026/snu-professor-thomas-k.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Tech Xplore",
+        "creditUrl": "https://techxplore.com/news/2026-12-plastic-blocks-industrial-scale.html",
+        "alt": "Photo from the Tech Xplore story",
+        "width": 800,
+        "height": 530
+      },
+      "score": 6
+    },
+    {
+      "id": "9e371091d59d",
+      "slug": "teen-known-as-sock-kid-donates-20-000-winter-items-in-10-yea",
+      "category": "kindness",
+      "headline": "Teen known as Sock Kid donates 20,000 winter items in 10 years",
+      "summary": "The 17-year-old known as the Sock Kid from Fort Thomas, Kentucky, is staging his final winter clothing drive. Over ten years he has gathered more than 20,000 hats, gloves, coats and socks for people in need.",
+      "more": "It began at age 7 when he noticed an unhoused man's worn-through sock after a play with his family. His first drive gathered 396 pairs of socks, and by his second it had reached 1,879 pairs. This year alone, more than 6,000 items arrived, with donations coming from New York, Kansas, Florida and England.",
+      "keywords": [
+        "sock kid",
+        "winter clothing drive",
+        "socks donation",
+        "kentucky",
+        "teen volunteer",
+        "henry hosea house",
+        "homeless charity"
+      ],
+      "stage": "milestone",
+      "keyNumber": {
+        "value": "20,000",
+        "label": "winter items collected over the past decade"
+      },
+      "location": {
+        "label": "Fort Thomas, Kentucky",
+        "countryCode": "US",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Good News Network",
+        "url": "https://www.goodnewsnetwork.org/sock-kid-aiden-silverton-20836-winter-items/"
+      },
+      "publishedAt": "2026-12-25T14:00:48.000Z",
+      "image": {
+        "url": "https://images.unsplash.com/photo-1632944968588-3ec2870641ce?ixid=M3wxMTYzMzIxfDB8MXxzZWFyY2h8MXx8d29vbCUyMHNvY2tzJTIwZG9uYXRpb258ZW58MXwxfHx8MTc5ODI4MzI5MHww&ixlib=rb-4.1.0",
+        "kind": "unsplash",
+        "credit": "Photo by Kate Laine on Unsplash",
+        "creditUrl": "https://unsplash.com/photos/a-pair-of-socks-and-a-hat-on-a-wooden-table-xERcZRbf42E?utm_source=good_news_daily&utm_medium=referral",
+        "photographerUrl": "https://unsplash.com/@kikimora33?utm_source=good_news_daily&utm_medium=referral",
+        "alt": "a pair of socks and a hat on a wooden table",
+        "width": 3462,
+        "height": 5193
+      },
+      "score": 6
+    },
+    {
+      "id": "9b7a9e5bd408",
+      "slug": "italian-platform-helps-european-authorities-investigate-orga",
+      "category": "science",
+      "headline": "Italian platform helps European authorities investigate organized crime faster",
+      "summary": "Researchers at Transcrime, part of Università Cattolica del Sacro Cuore in Milan, built an investigative platform for European authorities. The tool, a result of the DATACROS III project, cuts investigation times by up to 50%.",
+      "more": "Law enforcement agencies and investigative journalists across Europe have called the adoption a turning point.",
+      "keywords": [
+        "transcrime",
+        "organized crime",
+        "italy",
+        "europe police",
+        "investigation platform",
+        "datacros iii",
+        "crime analysis",
+        "law enforcement"
+      ],
+      "stage": "happening-now",
+      "keyNumber": {
+        "value": "Up to 50%",
+        "label": "maximum cut in investigation times"
+      },
+      "location": {
+        "label": "Milan, Italy",
+        "countryCode": "IT",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Phys.org",
+        "url": "https://phys.org/news/2026-12-crime-gen-technology-italian-eu.html"
+      },
+      "publishedAt": "2026-12-21T12:20:04.000Z",
+      "image": {
+        "url": "https://scx1.b-cdn.net/csz/news/800a/2026/law-enforcement-1.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Phys.org",
+        "creditUrl": "https://phys.org/news/2026-12-crime-gen-technology-italian-eu.html",
+        "alt": "Photo from the Phys.org story",
+        "width": 800,
+        "height": 530
+      },
+      "score": 6
+    },
+    {
+      "id": "f26524b1baaf",
+      "slug": "court-convicts-serbia-zijin-copper-bor-over-pollution",
+      "category": "progress",
+      "headline": "Court convicts Serbia Zijin Copper Bor over pollution",
+      "summary": "A Serbian higher court upheld a ruling that found Serbia Zijin Copper Bor guilty of pollution, the first final conviction of a company for that crime in Serbia. The firm was fined RSD 1 million (EUR 8,500) over pollution recorded in 2019 and 2020.",
+      "more": "B. T., the responsible individual, received a suspended ten-month prison sentence with a one-year probation period. The Renewables and Environmental Regulatory Institute, which filed the complaint, welcomed the verdict but said the penalties were far too light. Persistence with a criminal complaint, RERI notes, can lead to a final conviction even after years and a retrial.",
+      "whyItMatters": "Court confirmed the pollution involved arsenic, nickel, cadmium, mercury and lead.",
+      "keywords": [
+        "serbia",
+        "zijin copper bor",
+        "environmental pollution",
+        "criminal conviction",
+        "copper smelter",
+        "reri",
+        "bor"
+      ],
+      "stage": "milestone",
+      "keyNumber": {
+        "value": "EUR 8,500",
+        "label": "fine for a company convicted of pollution"
+      },
+      "location": {
+        "label": "Bor, Serbia",
+        "countryCode": "RS",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Balkan Green Energy News",
+        "url": "https://balkangreenenergynews.com/serbia-marks-first-final-conviction-against-company-for-pollution/"
+      },
+      "publishedAt": "2026-12-25T12:55:28.000Z",
+      "image": {
+        "url": "https://balkangreenenergynews.com/wp-content/uploads/2026/12/serbia-first-verdict-environment-pollution-zijin-bor-reri.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Balkan Green Energy News",
+        "creditUrl": "https://balkangreenenergynews.com/serbia-marks-first-final-conviction-against-company-for-pollution/",
+        "alt": "Photo from the Balkan Green Energy News story",
+        "width": 840,
+        "height": 430
+      },
+      "score": 6
+    },
+    {
+      "id": "f94e69b8fe0a",
+      "slug": "experimental-pill-for-radioactive-poisoning-passes-first-hum",
+      "category": "health",
+      "headline": "Experimental pill for radioactive poisoning passes first human trial",
+      "summary": "An experimental pill called HOPO 14-1 has passed its first human trial, in which 42 healthy volunteers each took a single dose. It is designed to remove toxic radioactive metals such as plutonium from the body and is easier to take than current treatments.",
+      "more": "Taken by mouth, the drug is easier to deliver than the two approved options, which must be injected or inhaled under medical supervision. Blood levels typically peaked within two hours, and nearly a third of volunteers had diarrhea, with no serious side effects over two weeks. Further trials are planned to test the effects of repeated doses.",
+      "keywords": [
+        "radioactive poisoning",
+        "plutonium",
+        "hopo 14-1",
+        "human trial",
+        "radiation treatment",
+        "university of michigan",
+        "nuclear contamination"
+      ],
+      "stage": "clinical-trial",
+      "keyNumber": {
+        "value": "42",
+        "label": "healthy volunteers given a single dose"
+      },
+      "location": {
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "New Atlas",
+        "url": "https://newatlas.com/cancer/pill-flush-radioactive-metals-first-trial/"
+      },
+      "publishedAt": "2026-12-26T00:03:00.000Z",
+      "image": {
+        "url": "https://assets.newatlas.com/dims4/default/10d90c3/2147483647/strip/true/crop/2000x1500+0+0/resize/1280x960!/format/webp/quality/85/?url=https%3A%2F%2Fnewatlas-brightspot.s3.ap-southeast-2.amazonaws.com%2F53%2F25%2F706a53d449a492de6ebcc2613996%2Fhopo-14-chelation.jpg",
+        "kind": "publisher",
+        "credit": "Photo: New Atlas",
+        "creditUrl": "https://newatlas.com/cancer/pill-flush-radioactive-metals-first-trial/",
+        "alt": "Photo from the New Atlas story",
+        "width": 1280,
+        "height": 960
+      },
+      "score": 5
+    },
+    {
+      "id": "db5fc94c8e03",
+      "slug": "researcher-works-with-15-villages-to-protect-himalayan-king",
+      "category": "animals",
+      "headline": "Researcher works with 15 villages to protect Himalayan king cobras",
+      "summary": "Jignasu Dolia, an independent researcher, has studied king cobras in Uttarakhand's Himalayan foothills for about 20 years. He works with 15 villages to protect the snakes from harmful encounters with people.",
+      "more": "He argues the Himalayan population is not a new arrival, and that people had simply not noticed it. Many people picture the species in the rainforests of the Western Ghats or the Northeast. In December, a man bitten in Assam's Kamrup Rural district became the state's first confirmed king cobra bite survivor.",
+      "keywords": [
+        "king cobra",
+        "snake conservation",
+        "himalayan foothills",
+        "uttarakhand",
+        "wildlife biologist",
+        "snakebite survival",
+        "kumaon"
+      ],
+      "stage": "happening-now",
+      "keyNumber": {
+        "value": "20 years",
+        "label": "studying king cobras in Himalayan foothills"
+      },
+      "location": {
+        "label": "Uttarakhand, India",
+        "countryCode": "IN",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "The Better India",
+        "url": "https://thebetterindia.com/wildlife/king-cobra-conservation-kumaon-jignasu-dolia-wwf-india-12940942"
+      },
+      "publishedAt": "2026-12-26T06:30:38.000Z",
+      "image": {
+        "url": "https://img-cdn.publive.online/fit-in/1280x960/english-betterindia/media/media_files/2026/12/23/feature-59-2026-12-23-20-58-02.png",
+        "kind": "publisher",
+        "credit": "Photo: The Better India",
+        "creditUrl": "https://thebetterindia.com/wildlife/king-cobra-conservation-kumaon-jignasu-dolia-wwf-india-12940942",
+        "alt": "Photo from the The Better India story"
+      },
+      "score": 5
+    },
+    {
+      "id": "adc00f334435",
+      "slug": "archaeologists-uncover-four-6th-century-burial-mounds-in-jap",
+      "category": "learning",
+      "headline": "Archaeologists uncover four 6th century burial mounds in Japan",
+      "summary": "Four stone burial mounds from the 6th century have been uncovered at an archaeological site in Shibukawa, central Japan. A volcanic eruption buried them under pumice, which kept the graves and pottery in excellent condition.",
+      "more": "Unlike the round mounds already known at the site, these four are square. Swords, small knives, Korean-style pottery and a buried horse point to ties with migrants from Korea. The site already held about 50 stone or earth mounds, so local archaeologists are checking the route of a planned sidewalk.",
+      "keywords": [
+        "burial mounds",
+        "kofun",
+        "japan",
+        "shibukawa",
+        "mount haruna",
+        "archaeology",
+        "korean migrants",
+        "utsuno-arise"
+      ],
+      "stage": "milestone",
+      "keyNumber": {
+        "value": "1,500 years",
+        "label": "since offering vessels were placed on two mounds"
+      },
+      "location": {
+        "label": "Shibukawa, Japan",
+        "countryCode": "JP",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "The History Blog",
+        "url": "https://www.thehistoryblog.com/archives/77663"
+      },
+      "publishedAt": "2026-12-26T06:57:17.000Z",
+      "image": {
+        "url": "https://www.thehistoryblog.com/wp-content/uploads/2026/12/Overhead-view-of-excavation-with-tombs-marked.jpg",
+        "kind": "publisher",
+        "credit": "Photo: The History Blog",
+        "creditUrl": "https://www.thehistoryblog.com/archives/77663",
+        "alt": "Photo from the The History Blog story",
+        "width": 3898,
+        "height": 2599
+      },
+      "score": 5
+    }
+  ],
+  "affirmation": "Ten years of donations reached 20,000 winter items, each one a cold night softened for someone unknown.",
+  "counts": {
+    "health": 4,
+    "science": 13,
+    "planet": 0,
+    "energy": 7,
+    "progress": 1,
+    "community": 0,
+    "wellbeing": 0,
+    "kindness": 1,
+    "animals": 2,
+    "learning": 2,
+    "women": 0,
+    "poverty": 0
+  }
+}
