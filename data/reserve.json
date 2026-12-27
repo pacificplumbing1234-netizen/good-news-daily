@@ -2,6 +2,86 @@
   "items": [
     {
       "item": {
+        "id": "c3e21cd1bd32",
+        "title": "Hubble catches a spiral galaxy leaving part of itself behind",
+        "url": "https://www.earth.com/space/hubble-catches-a-spiral-galaxy-leaving-part-of-itself-behind/",
+        "sourceId": "earth-com",
+        "sourceName": "Earth.com",
+        "rssCategories": [
+          "Space"
+        ],
+        "publishedAt": "2026-12-26T20:29:04.000Z",
+        "description": "Hubble captured a faint blue plume extending from NGC 4388, a spiral galaxy that may be shedding gas as it moves through the Virgo Cluster.",
+        "detail": "Today’s Image of the Day shows a spiral galaxy with a faint blue plume stretching from its bright center toward the lower right. It’s easy to miss amid the pink knots and dark dust lanes that cross the galaxy’s disk. But that faint glow may hold a clue to what happened as the galaxy moved through the Virgo Cluster. The galaxy is NGC 4388, a spiral about 60 million light-years away in the constellation Virgo. We see it nearly edge-on, so much of its disk is compressed into a narrow strip. The plume extends well beyond that strip, into a part of the image where there are few bright features to compete with it. Hubble had photographed this galaxy before. In the earlier image, released in 2016, the plume wasn’t visible. The view released in December 2025 includes observations at additional wavelengths that bring the glowing gas into view. The space between galaxies If you could follow NGC 4388 through the Virgo Cluster, the galaxies themselves would be the easiest things to spot. The material that may be responsible for the plume would be much harder to see. Hot, thin gas fills much of the space between the cluster’s galaxies. Over the distances involved, a galaxy can encounter a great deal of that gas. As NGC 4388 moves through the cluster, the gas outside the galaxy pushes against the gas inside it. Astronomers call this ram pressure. Where that push is strong enough to overcome the galaxy’s gravitational hold on its gas, some of the gas can be swept out of the disk and trail behind. Stars respond differently. They’re held in the galaxy by gravity, too, but they aren’t swept along by the cluster gas the way a cloud of galactic gas can be. That helps explain how a spiral can keep its bright, recognizable disk even as it loses some of the gas it needs to make new stars. Why the plume is visible Moving gas out of the disk helps explain how it got there. Getting it to glow takes energy, and Hubble’s image leaves room for more than one source. One possibility lies near...",
+        "imageUrl": "https://cff2.earth.com/media-2026/2026/12/26152847/NGC-4388.jpg"
+      },
+      "score": 6,
+      "category": "science",
+      "reason": "Hubble image of a galaxy shedding gas; striking space discovery",
+      "keptOn": "2026-12-27"
+    },
+    {
+      "item": {
+        "id": "024ab78d6aac",
+        "title": "Hair from a 2,800-year-old tomb offers the earliest direct evidence that people used cannabis to get high",
+        "url": "https://www.earth.com/science/hair-from-a-2800-year-old-tomb-offers-the-earliest-direct-evidence-that-people-used-cannabis-to-get-high/",
+        "sourceId": "earth-com",
+        "sourceName": "Earth.com",
+        "rssCategories": [
+          "Science"
+        ],
+        "publishedAt": "2026-12-26T20:27:12.000Z",
+        "description": "Seeds and hair from a 2,800-year-old Siberian tomb give the earliest direct evidence of ancient cannabis use for its mind-altering effects.",
+        "detail": "Researchers found cannabis seeds and human hair in the same 2,800-year-old tomb in southern Siberia. When they tested the hair, it carried the chemical that THC turns into as it breaks down. THC is the compound in cannabis that gets people high . The researchers said this is the earliest securely dated direct evidence that people used cannabis for its mind-altering effects. Seeds alone could not show that, because people also used cannabis to make oil and fiber. Gino Caspari of the University of Bern and the Max Planck Institute of Geoanthropology in Jena, Germany, led the research team. The tomb belonged to high-ranking members of a horse-riding steppe society. The hair tests can’t show how much cannabis anyone took, or whether people breathed it in or ate it. In an interview with Earth.com, Caspari said the team was lucky to find preserved hair and preserved cannabis seeds in the same burial. Evidence like this usually does not survive, he explained. The researchers suspected the hair would carry chemical traces of the drug, and when the cannabis signals appeared in the measurements, “there was a real outbreak of joy among the team,” he said. Ancient cannabis seeds piled beside the dead The tomb is Tunnug 1, a huge burial mound in the Uyuk Valley of Tuva, a Russian republic in southern Siberia. At its center, the team uncovered four wooden burial structures, and several of the dead lay in coffins made from logs. One person had been placed on top of a heap of cannabis seeds. The team recovered 722 whole seeds and 516 fragments from sediment samples, and the excavators picked out 243 more by hand. Nearly all of the seeds in the samples were cannabis. The seeds are small, about a tenth of an inch (2.6 millimeters) long, with a pointed tip and a faint scar where each seed was attached to the plant. Those features fall within the range of wild cannabis, the team wrote. Radiocarbon dating put five of six tested seeds between about 808 and 762 BCE. The sixth gave a...",
+        "imageUrl": "https://cff2.earth.com/media-2026/2026/12/26152013/cannabis-seeds-ancient-siberian-tomb_Gino-Caspari_2m.jpg"
+      },
+      "score": 6,
+      "category": "learning",
+      "reason": "Earliest direct evidence of ancient cannabis use; a real first",
+      "keptOn": "2026-12-27"
+    },
+    {
+      "item": {
+        "id": "a18420fdf3a2",
+        "title": "Japan’s SLIM lander finds a lunar rock from deep inside the Moon’s mantle",
+        "url": "https://www.thebrighterside.news/post/japans-slim-lander-finds-a-lunar-rock-from-deep-inside-the-moons-mantle/",
+        "sourceId": "the-brighter-side-of-news",
+        "sourceName": "The Brighter Side of News",
+        "rssCategories": [
+          "Global Good",
+          "Good News",
+          "Space",
+          "Japan Aerospace Exploration Agency",
+          "JAXA",
+          "lunar geology",
+          "lunar mantle",
+          "lunar rocks",
+          "magma ocean",
+          "mantle overturn",
+          "Moon",
+          "Moon formation",
+          "olivine",
+          "Planetary Science",
+          "Research",
+          "Science",
+          "SELENE Kaguya",
+          "Shioli crater",
+          "SLIM lander",
+          "space exploration",
+          "Space News"
+        ],
+        "publishedAt": "2026-12-26T15:07:00.000Z",
+        "description": "Two SLIM studies identify a likely mantle-derived rock and reconstruct how the Moon’s magma ocean crystallized, overturned and partially melted.",
+        "detail": "Key Takeaways Japan’s SLIM lunar lander identified an olivine-rich rock whose composition is consistent with material from the Moon’s mantle. A second study analyzed ten rocks at the landing site and found evidence for magma-ocean crystallization, mantle overturn and later partial melting. The results offer the clearest surface evidence yet for lunar mantle material, but remote measurements cannot replace laboratory analysis of returned samples. The Moon’s mantle is the largest part of its interior, yet scientists have never had a confirmed hand-sized sample from it. Most lunar rocks collected by astronauts came from the crust or were mixed by impacts, leaving the Moon’s earliest internal history dependent on remote measurements and models. Two studies using Japan’s Smart Lander for Investigating Moon, or SLIM, now provide a closer look. One identifies an olivine-rich rock nicknamed Dalmatian that likely formed deep inside the Moon. The other examines a ten-rock assemblage at the landing site to reconstruct how the lunar magma ocean cooled and rearranged the young interior. The papers appear in Science and Science Advances . The findings build on earlier lunar sample studies that have shown how impacts reshape the surface. SLIM adds something different: instruments operating directly on the Moon can connect individual rocks with their local geological setting before the material is disturbed or returned to Earth. That distinction matters for lunar exploration because the most informative rocks may be scattered far from the sites where earlier missions landed. A false-color mosaic of the lunar surface south of Japan’s Smart Lander for Investigating Moon (SLIM), assembled from 333 images captured by its Multi-Band Camera (MBC). (CREDIT: Makiko Ohtake et al, Science Advances 2026) A rock from below the crust The Moon probably began with a global ocean of molten rock. As that ocean cooled, minerals crystallized at different temperatures and separated by density....",
+        "imageUrl": "https://www.thebrighterside.news/uploads/2026/12/lander.png?auto=webp"
+      },
+      "score": 6,
+      "category": "science",
+      "reason": "Lander finds a rock from deep inside the Moon",
+      "keptOn": "2026-12-27"
+    },
+    {
+      "item": {
         "id": "63fd8ac6d280",
         "title": "NASA’s Hubble spots a bizarre galaxy whose center spins sideways",
         "url": "https://www.sciencedaily.com/releases/2026/12/261213035439.htm",
@@ -15,24 +95,6 @@
       "category": "science",
       "reason": "Hubble finds galaxy core spinning sideways; striking space discovery",
       "keptOn": "2026-12-26"
-    },
-    {
-      "item": {
-        "id": "88a618e1bbb0",
-        "title": "Nerve implant restores bladder and bowel control in animals with spinal injury",
-        "url": "https://www.cam.ac.uk/research/news/nerve-implant-restores-bladder-and-bowel-control-in-animals-with-spinal-injury",
-        "sourceId": "cambridge-news",
-        "sourceName": "University of Cambridge",
-        "rssCategories": [],
-        "publishedAt": "2026-12-24T19:00:00.000Z",
-        "description": "Nerve implant restores bladder and bowel control in animals with spinal injury Sarah Collins Thu, 12/24/2026 - 19:00 The international team of researchers, led by the University of Cambridge and Houston Methodist, developed a flexible electronic implant that wraps around a single nerve to both read and control bladder and bowel function. In tests carried out in rats, the device could detect and differentiate bladder, rectal and skin signals. Further tests showed the device can also trigger urination when the bladder is full, keeping the bladder in a healthy range. When the bladder stays too...",
-        "detail": "Nerve implant restores bladder and bowel control in animals with spinal injury Sarah Collins Thu, 12/24/2026 - 19:00 The international team of researchers, led by the University of Cambridge and Houston Methodist, developed a flexible electronic implant that wraps around a single nerve to both read and control bladder and bowel function. In tests carried out in rats, the device could detect and differentiate bladder, rectal and skin signals. Further tests showed the device can also trigger urination when the bladder is full, keeping the bladder in a healthy range. When the bladder stays too full for too long, it can trigger life-threatening complications in people with spinal injuries. Surveys of people with spinal cord injuries suggest that regaining bladder and bowel control is an even higher recovery priority than regaining the ability to walk. Current options, such as catheters, offer only partial control. The results, reported in the journal Science , suggest that an implantable device could one day offer paralysed people far greater independence and control over their basic bodily functions, although safety tests and extensive clinical trials will be needed before such a device can be used in human patients. The device developed by the researchers is a cuff made of 32 tiny electrodes wrapped around the pudendal nerve, which carries signals between the pelvic organs and the brain. The signals from different organs travel through different parts of the nerve: the device is able to detect which organ the signal corresponds to, and whether it’s travelling to or from the brain. This is the first time it has been possible to achieve this degree of precision in a device of this kind. “We’re bringing the world of microelectronics to the world of implantable devices,” said Professor George Malliaras from Cambridge’s Department of Engineering, who co-led the research. “The ability to have high-density electrodes in such a small device allows us to differentiate between...",
-        "imageUrl": "https://www.cam.ac.uk/sites/default/files/styles/content-580x288/public/2026-12/GettyImages-1134258986%20copy.jpg.webp?h=8af6b9d0&itok=Kjq7ZfPT"
-      },
-      "score": 6,
-      "category": "health",
-      "reason": "Implant restores bladder and bowel control; early animal tests",
-      "keptOn": "2026-12-25"
     },
     {
       "item": {
@@ -111,46 +173,6 @@
       "category": "science",
       "reason": "BepiColombo reaches Mercury after eight-year journey, historic space event",
       "keptOn": "2026-12-24"
-    },
-    {
-      "item": {
-        "id": "5fec111f1c33",
-        "title": "Scientists pack nearly four million ultracold neutrons into a record-setting source",
-        "url": "https://interestingengineering.com/science/record-ultracold-neutron-storage-density",
-        "sourceId": "interesting-engineering",
-        "sourceName": "Interesting Engineering",
-        "rssCategories": [
-          "Science"
-        ],
-        "publishedAt": "2026-12-23T05:14:59.000Z",
-        "description": "A consortium of international researchers has successfully stored ultracold neutrons at the highest density ever...",
-        "detail": "A consortium of international researchers has successfully stored ultracold neutrons at the highest density ever recorded The team achieved a storage density of 273 neutrons per cubic centimeter, accumulating nearly four million neutrons using the SuperSUN, the new ultracold neutron source at the Institut Laue-Langevin (ILL) in Grenoble, France. The study led by Prof. Dr. Skyler Degenkolb opens new possibilities for precision experiments probing the fundamental properties of neutrons and the matter-antimatter imbalance in the universe. Neutrons and protons form the building blocks of atomic nuclei. Unlike neutrons that form the dense central nucleus of an atom, free neutrons are unstable and eventually decay. However, they can be trapped and stored using specially coated surfaces when their kinetic energy is reduced sufficiently. These particles are known as ultracold neutrons. Due to their extremely low energy, ultracold neutrons bounce off certain material surfaces rather than pass through them, making it possible to store them for extended periods. This makes them valuable for high-precision experiments. SuperSUN breaks storage record Developed at the ILL, the SuperSUN source has been designed to address the challenge of producing and storing larger quantities of ultracold neutrons. Researchers direct a beam of cold neutrons through liquid helium cooled to below 0.6 kelvin, or approximately −459.7°F, to generate these particles. At such extremely low temperatures, neutrons transfer almost all their kinetic energy to the helium, slowing down enough to become ultracold and be collected inside a storage vessel. The researchers used this method to achieve the record storage density. The researchers also investigated how to control the energy distribution of the stored neutrons by adjusting the time spent accumulating and holding them. “With SuperSUN, we can store ultracold neutrons at a previously unachievable density. These high-statistics measurements have forced...",
-        "imageUrl": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/nuclear-fusion.jpg"
-      },
-      "score": 6,
-      "category": "science",
-      "reason": "Record neutron density, a physics first",
-      "keptOn": "2026-12-23"
-    },
-    {
-      "item": {
-        "id": "40e89ca48d9d",
-        "title": "China syncs 10,621 laser elements in world first, concentrates light intensity 365x",
-        "url": "https://interestingengineering.com/science/china-10621-laser-elements-world-first",
-        "sourceId": "interesting-engineering",
-        "sourceName": "Interesting Engineering",
-        "rssCategories": [
-          "Science"
-        ],
-        "publishedAt": "2026-12-23T01:13:17.000Z",
-        "description": "A single laser beam can only deliver a limited amount of power before heat and...",
-        "detail": "A single laser beam can only deliver a limited amount of power before heat and distortions become a problem. Chinese researchers have found a way around that limit by synchronizing 10,621 optical elements into a single concentrated spot. The team comes from China’s National University of Defence Technology (NUDT) in Changsha, Hunan province. Their work could eventually contribute to high-power laser applications like fusion research. Controlling thousands of light waves The challenge optical researchers face is keeping thousands of light waves aligned. Minor temperature or mechanical changes disrupt their synchronization, weakening combined output. NUDT’s team developed a control system to tackle this problem. They built one device with an array of 10,621 elements. The researchers then simulated the disturbances that could affect the performance of the laser. A high-speed camera followed the differences between the light waves. A second device used these measurements to correct their phases and keep them synchronized. Light intensity increased dramatically. The control system increased the average laser light intensity through a tiny pinhole by 365 times. The researchers also found that continuous operation provided more stable measurements. However, a 365-fold improvement does not directly translate to an increase in the system’s total laser power. It measures the greater concentration of light at the central spot. The researchers described large-scale phase control as a major obstacle in the field. “Achieving efficient phase control of large-scale arrays involving thousands or even tens of thousands of channels is one of the key challenges that urgently needs to be addressed,” they wrote . Military or fusion? The experiment’s potential applications remain unclear. High-power laser arrays could support a number of fields, with a growing demand in military applications. A postdoctoral researcher specializing in laser nuclear physics at Peking University suggested...",
-        "imageUrl": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/laser-beam.jpg"
-      },
-      "score": 6,
-      "category": "science",
-      "reason": "World-first laser array with a stated 365x gain",
-      "keptOn": "2026-12-23"
     },
     {
       "item": {
@@ -301,146 +323,212 @@
     },
     {
       "item": {
-        "id": "66775f607c0e",
-        "title": "NASA's new sun-watching quartet just nailed a solar storm arrival time to within 30 minutes",
-        "url": "https://phys.org/news/2026-12-nasa-sun-quartet-solar-storm.html",
-        "sourceId": "physorg",
-        "sourceName": "Phys.org",
+        "id": "856500f57858",
+        "title": "Superconductivity appears in hexalayer rhombohedral graphene when an in-plane magnetic field is applied, rather than being suppressed, a Physical Review Letters study reports",
+        "url": "https://scienceblog.com/superconductivity-appears-in-hexalayer-rhombohedral-graphene-when-an-in-plane-magnetic-field-is-applied-rather-than-being-suppressed-a-physical-review-letters-study-reports/",
+        "sourceId": "scienceblog",
+        "sourceName": "ScienceBlog",
         "rssCategories": [
-          "Solar System"
+          "Physics & Mathematics"
         ],
-        "publishedAt": "2026-12-21T23:00:06.000Z",
-        "description": "Solar storms are potentially among the most hazardous things to come at us from space, but we've long had trouble tracking them. For decades, space forecasters have been unable to predict exactly when a severe solar storm will hit Earth, largely because they only had the equivalent of a relatively blurry, small window to look through. Now, a new paper from Craig DeForest of the Southwest Research Institute (SwRI) and his co-authors, available on the arXiv preprint server and submitted to the journal Space Weather, shows how NASA's Polarimeter to Unify the Corona and Heliosphere (PUNCH)...",
-        "detail": "Solar storms are potentially among the most hazardous things to come at us from space, but we've long had trouble tracking them. For decades, space forecasters have been unable to predict exactly when a severe solar storm will hit Earth, largely because they only had the equivalent of a relatively blurry, small window to look through. Now, a new paper from Craig DeForest of the Southwest Research Institute (SwRI) and his co-authors, available on the arXiv preprint server and submitted to the journal Space Weather, shows how NASA's Polarimeter to Unify the Corona and Heliosphere (PUNCH) mission can narrow down a storm's arrival time to within roughly 30 minutes—giving electrical grid and satellite operators a little more precious time to prepare for the largest storms.",
-        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/nasas-new-sun-watching.jpg"
+        "publishedAt": "2026-12-27T08:59:00.000Z",
+        "description": "An in-plane magnetic field made superconductivity appear in hexalayer rhombohedral graphene, and the state survived fields of up to 14 tesla, a Cornell-led study reports.",
+        "detail": "A magnetic field applied parallel to a sheet of hexalayer rhombohedral graphene made superconductivity appear where none existed before, a study by physicists at Cornell University has found. The state survived in-plane fields of up to 14 tesla, far above the limit expected for a conventional superconductor. The study, “ Magnetic-field-induced superconductivity in hexalayer rhombohedral graphene “, was published in Physical Review Letters on 23 December 2026. Jinghao Deng wrote the study with Jiabin Xie, Hongyuan Li, Jie Shan, Kin Fai Mak and Xiaomeng Liu of Cornell, and Takashi Taniguchi and Kenji Watanabe of Japan’s National Institute for Materials Science. In conventional superconductors, electrons pair up with opposite spins. A magnetic field tends to line the spins up in the same direction, which breaks those pairs apart. The field strength at which this happens is called the Pauli limit. Some superconductors resist magnetic fields far beyond that limit, and physicists take this as a sign that the electrons may pair with their spins aligned, a form known as spin-triplet pairing. Rhombohedral graphene is a stack of graphene layers arranged in a repeating pattern. Earlier work found signs of spin-polarised superconductivity in trilayer graphene. The team measured the electrical resistance of a hexalayer device in a dilution refrigerator, which reached a base temperature of 10 millikelvin in these measurements. They mapped the resistance while changing the number of charge carriers, the electric field applied perpendicular to the layers and the in-plane magnetic field. At zero magnetic field, the maps showed a boundary where the resistance changed suddenly. The authors say this boundary likely marks a Lifshitz transition, a change in the shape of the Fermi surface, which describes the energies of the electrons that carry current. When a small in-plane field of 0.5 tesla was applied, a dip in resistance appeared along the low-electric-field part of that boundary...."
       },
-      "score": 6,
+      "score": 5,
       "category": "science",
-      "reason": "New NASA method predicts solar storm arrival within 30 minutes",
-      "keptOn": "2026-12-22"
+      "reason": "Real physics result, but highly technical and narrow",
+      "keptOn": "2026-12-27"
     },
     {
       "item": {
-        "id": "78f8f814ebb2",
-        "title": "Hera asteroid mission versus boulders: What next?",
-        "url": "https://phys.org/news/2026-12-hera-asteroid-mission-boulders.html",
-        "sourceId": "physorg",
-        "sourceName": "Phys.org",
+        "id": "2056b9761425",
+        "title": "Deer and foxes can put on their own GPS collars, now scientists don’t have to catch them",
+        "url": "https://www.earth.com/animals/deer-and-foxes-can-put-on-their-own-gps-collars-now-scientists-dont-have-to-catch-them/",
+        "sourceId": "earth-com",
+        "sourceName": "Earth.com",
         "rssCategories": [
-          "Space Exploration"
+          "Animals"
         ],
-        "publishedAt": "2026-12-21T20:40:01.000Z",
-        "description": "As the European Space Agency's Hera mission for planetary defense drew near to its target binary asteroid system this fall, its instruments were detecting more than just a pair of asteroids. Numerous bright points became visible: small boulders swarming like bees around these two main bodies.",
-        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/hera-approaches-dimorp-2.jpg"
+        "publishedAt": "2026-12-27T08:11:00.000Z",
+        "description": "Red deer and red foxes in Norway fitted their own GPS collars by going for bait at special devices, with no capture, drugs or handling.",
+        "detail": "To put a GPS tracking collar on a wild deer or fox, researchers normally have to catch the animal first. Capture is often the riskiest and hardest part of the job, for the animal and sometimes for the people doing it. In trials in Norway, red deer and red foxes have now put GPS collars on themselves. Each animal went for the bait at a device and left wearing a collar. No one had to catch or handle it. The work is a proof of concept, carried out under controlled conditions. The success rates have not been published yet. Richard Bischof, a professor at the Norwegian University of Life Sciences , developed the system and is the paper’s only author. A patent application has been filed on the technology, and a Research Council of Norway project is funding work toward selling it. “I was surprised by how quickly animals returned to the deployment site after being collared,” Bischof said in an interview with Earth.com. Catching is the risky part Collars, tags and tracking devices have advanced rapidly. However, the way they get onto a land animal has changed very little in six decades. Someone still has to trap it, drug it or hold it down. Capture can cause stress and injury, and it sometimes kills the animal. The animal’s behavior can also change afterward, which is a problem for scientists trying to record natural behavior. Because catching is so hard and so expensive, most tracking studies follow a small number of animals for a long time, sometimes years. To save battery, the collars often record a position only once every few hours or days. Bischof wrote that studies designed this way can miss the moment-to-moment decisions that animals make. How the animals collar themselves The core of the device is a snare, an old tool that tightens a loop around an animal’s neck. Bischof built a GPS collar into the loop. A locking ring slides over flexible barbs so the collar adjusts to the size of the neck. A breakaway link lets the collar separate from the line that anchors the...",
+        "imageUrl": "https://cff2.earth.com/media-2026/2026/12/26225606/red-deer-collaring-before-during-after_NMBU-Bischof_3m.jpg"
       },
-      "score": 6,
+      "score": 5,
       "category": "science",
-      "reason": "Hera reveals swarms of boulders around asteroid pair",
-      "keptOn": "2026-12-22"
+      "reason": "Clever animal-tracking method, but limited scale and reach",
+      "keptOn": "2026-12-27"
     },
     {
       "item": {
-        "id": "3139b81164b9",
-        "title": "NASA Learned How to Fly Spacecraft for Decades on Single Tank of Fuel",
-        "url": "https://science.nasa.gov/missions/lro/how-to-fly-moon-spacecraft-for-decades-on-single-tank-of-fuel/",
-        "sourceId": "nasa",
-        "sourceName": "NASA",
-        "rssCategories": [],
-        "publishedAt": "2026-12-21T20:28:21.000Z",
-        "description": "LRO has virtually eliminated the need to fire its thrusters to perform a critical maneuver that previously accounted for most of the spacecraft’s fuel use.",
-        "detail": "Nearly two decades into a mission planned to last only three years, NASA’s LRO (Lunar Reconnaissance Orbiter) has enough fuel left in the tank to continue exploring the Moon until about 2040. Thanks to innovative engineering that turned a challenge into an opportunity, LRO has virtually eliminated the need to fire its thrusters to perform a critical maneuver known as a “momentum unload.” The maneuver previously accounted for most of the spacecraft’s fuel use. Dec. 17 marked one year since LRO last used fuel for this task. The orbiter still used fuel twice in the last year — a mere tablespoon’s worth each time — to move the spacecraft to a less shaded part of its orbit to preserve power during lunar eclipses. “The team has fundamentally changed the way we fly the spacecraft over the last few years, using LRO in innovative ways to keep this long-running mission making discoveries and doing important reconnaissance work for NASA and its partners as they prepare to return astronauts to the Moon,” said Brent Garry , LRO project scientist at NASA’s Goddard Space Flight Center in Greenbelt, Maryland. This graph shows LRO’s remaining fuel since 2012 and two projections for the future. The solid blue line shows the spacecraft’s fuel supply declining over time, much of it historically consumed by thruster-fired “momentum unloads” performed about every 18 days to manage LRO’s reaction wheels. In the past year, LRO has used zero fuel to manage reaction wheel momentum, as engineers instead regularly reoriented LRO so that forces from sunlight and the Moon’s gravity helped manage the wheels instead of thruster burns. The dotted green line projects the fuel supply lasting to about 2040 if LRO continues without propulsive momentum unloads; the red line shows a projection that assumes the original momentum-unload strategy that required thruster burns. The orbiter still fires thrusters occasionally to move the spacecraft to a less-shaded part of its orbit to preserve power during...",
-        "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/lro/Fuel%20Graph%202040.png?w=1228&h=861&fit=clip"
-      },
-      "score": 6,
-      "category": "science",
-      "reason": "Clever navigation fix nearly ends thruster fuel use for LRO",
-      "keptOn": "2026-12-22"
-    },
-    {
-      "item": {
-        "id": "56586c6b89a3",
-        "title": "Rare Milky Way nova erupts twice in less than a decade",
-        "url": "https://phys.org/news/2026-12-rare-milky-nova-erupts-decade.html",
-        "sourceId": "physorg",
-        "sourceName": "Phys.org",
+        "id": "8c9a947b6e0a",
+        "title": "The human intestine inspires a new approach to bacteria-powered batteries",
+        "url": "https://www.thebrighterside.news/post/the-human-intestine-inspires-a-new-approach-to-bacteria-powered-batteries/",
+        "sourceId": "the-brighter-side-of-news",
+        "sourceName": "The Brighter Side of News",
         "rssCategories": [
-          "Stellar Astronomy"
-        ],
-        "publishedAt": "2026-12-21T17:40:04.000Z",
-        "description": "Astronomers have discovered a rare repeating explosion called AT 2026lck in a star system in the Milky Way. The system erupted in 2017 and again in 2026. The paper was posted to the arXiv preprint server on Dec. 8.",
-        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/astronomers-discover-a-9.jpg"
-      },
-      "score": 6,
-      "category": "science",
-      "reason": "Rare repeating nova discovery, a real astronomy find",
-      "keptOn": "2026-12-22"
-    },
-    {
-      "item": {
-        "id": "bf6d19fc8869",
-        "title": "We may have spotted a cluster of the Universe's first stars",
-        "url": "https://arstechnica.com/science/2026/12/we-may-have-spotted-a-cluster-of-the-universes-first-stars/",
-        "sourceId": "ars-science",
-        "sourceName": "Ars Technica",
-        "rssCategories": [
+          "Global Good",
+          "Good News",
+          "Health",
+          "Innovations",
+          "Bacteria",
+          "battery",
+          "bio-inspired robotics",
+          "Global Good News",
+          "Innovation News",
+          "Intestines",
+          "Pollution",
+          "Research",
           "Science",
-          "astronomy",
-          "astrophysics",
-          "cosmology",
-          "first stars",
-          "james webb telescope"
+          "Technology",
+          "wastewater"
         ],
-        "publishedAt": "2026-12-21T16:54:31.000Z",
-        "description": "The earliest stars were built with little beyond hydrogen and helium.",
-        "detail": "The Universe began as a mixture of hydrogen and helium, with a tiny bit of lithium and almost none of the heavier elements. This made the formation of the first stars difficult. We have plenty of theoretical models about how these stars formed and what they looked like, but very little data to compare them with. Now, though, researchers are saying they may have found a cloud of gas illuminated by the light of the very first stars. New data from the Webb telescope indicates that the gas, located in the distant Universe, contains copious amounts of hydrogen and helium, but no heavier elements. And the photons it emits indicate it's being lit by intense UV radiation—radiation the first stars likely produced in abundance. The first stars It might seem counterintuitive, but you need to get rid of a lot of energy to make a star. The gravitational collapse of a cloud of gas imparts a lot of energy into the gas's atoms, which will push against the gravitational pull that is acting to draw it all into a single body. To get the gas to actually condense into a star, you have to get rid of some of that energy. Read full article Comments",
-        "imageUrl": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/image-1-1152x648-1797870471.jpeg"
+        "publishedAt": "2026-12-26T21:07:00.000Z",
+        "description": "An intestine-inspired bacteria-powered battery produces 8.3 times more power per unit of volume and could help monitor wastewater.",
+        "detail": "Key Takeaways A flexible, bacteria-powered battery inspired by the human small intestine generated 8.3 times more power per unit of volume than a conventional flat design. Artificial intestinal villi made from conductive hydrogel provide a three-dimensional environment where dormant bacterial spores can germinate and generate electricity. The technology could support wastewater energy recovery and self-powered environmental sensors, although its performance in actual wastewater remains untested. A tiny light glowing inside a laboratory pipe offers a glimpse of how bacteria could help power the infrastructure that carries our wastewater. The electricity comes from a flexible material covered in miniature finger-shaped pillars, a design borrowed from the human small intestine. The device represents a different approach to developing microbial batteries. Rather than simply improving how an electrode collects electricity, the engineers designed an environment that helps electricity-producing bacteria survive, grow and remain active. Professor Seokheun “Sean” Choi and doctoral students Ruohan “Astrid” Zhang and Botian Wang developed the technology at Binghamton University . Their research, supported by the National Science Foundation, appeared in the journal Small . The battery produced 8.3 times more power per unit of volume than a conventional flat design under controlled laboratory conditions. Its flexible construction could eventually make it useful for generating electricity and monitoring environmental conditions inside wastewater pipelines. Intestinal villi-inspired architecture for a spore-programmed living biobattery. (CREDIT: Small) Building a better home for bacteria The small intestine contains countless finger-shaped projections called villi. They increase the surface area available for nutrient absorption, while the surrounding fluids and mucus help maintain conditions that support microbial life. Applying this architecture to a battery involves a design...",
+        "imageUrl": "https://www.thebrighterside.news/uploads/2026/11/in-1.jpg?auto=webp"
       },
-      "score": 6,
+      "score": 5,
       "category": "science",
-      "reason": "Possible first-stars discovery changes what we know about the universe",
-      "keptOn": "2026-12-22"
+      "reason": "Lab battery prototype with no deployment yet",
+      "keptOn": "2026-12-27"
     },
     {
       "item": {
-        "id": "64f94392c9e7",
-        "title": "Japan’s Upside-Down Moon Lander May Have Found the First Piece of the Lunar Mantle",
-        "url": "https://www.zmescience.com/space/japans-upside-down-moon-lander-may-have-found-the-first-piece-of-the-lunar-mantle/",
-        "sourceId": "zme-science",
-        "sourceName": "ZME Science",
+        "id": "ff4cc3b1efc5",
+        "title": "This moth-shaped robot can grow a light sensor it wasn’t built with",
+        "url": "https://www.earth.com/science/this-moth-shaped-robot-can-grow-a-light-sensor-it-wasnt-built-with/",
+        "sourceId": "earth-com",
+        "sourceName": "Earth.com",
         "rssCategories": [
-          "News",
-          "Space",
-          "Dalmatian",
-          "mantle",
-          "Moon",
-          "moon's mantle",
-          "SLIM"
+          "Science"
         ],
-        "publishedAt": "2026-12-21T16:50:44.000Z",
-        "description": "A rock named Dalmatian could help scientists reconstruct the violent, molten beginnings of our nearest celestial neighbor.",
-        "imageUrl": "https://cdn.zmescience.com/wp-content/uploads/2026/12/Moon.jpg"
+        "publishedAt": "2026-12-26T19:41:11.000Z",
+        "description": "A moth-shaped robot pumped a chemical mix through printed veins, and UV light turned one spot into a working sensor in about a minute.",
+        "detail": "Every sensor on a robot is installed before it leaves the lab, based on a guess about what the robot will meet. A robot sent into a collapsed building or onto another planet can’t add a new sensor if that guess turns out wrong. In a lab in Estonia, a moth-shaped robot has now grown a light sensor it wasn’t built with. Researchers pumped a chemical mixture through veins printed into its body and wings, then shone ultraviolet light on one spot. A sensor for UV light formed there in about a minute. After that, the robot flapped its wings when UV light hit the new sensor. Kadri-Ann Pankratov of the University of Tartu was the lead author of the study, working with colleagues there and at the Italian Institute of Technology . The authors called the work a proof of concept. The robot was built in a lab, and the researchers themselves filled its veins and switched on the UV light. “I’m working on giving robots a circulatory system, so they can transport molecular building blocks across the whole body and create the hardware they need, on site, where and when it’s needed,” Pankratov said. Why a robot wants blood Building a new part takes raw materials and a way to deliver them. Animals get both from blood, and in insects that blood doesn’t stay in tubes. A pumping vessel stirs the blood, which mostly just bathes the organs inside the insect’s hard outer shell. The blood also fills the wings. “That makes the architecture simpler,” Pankratov said. “You can focus on the fluid content instead of optimizing its flow.” Like other insect-inspired robots , this one was modeled on a real animal, the blue underwing . It is one of the largest moths in Estonia. The team looked at the wing veins of dead specimens caught in a light trap in the summer of 2023. Veins in clear plastic The team, based at the university’s Institute of Technology , 3D-printed the body from a clear plastic called PETG. Channels about 0.04 inches (1 millimeter) wide, the robot’s veins, carry liquid across each...",
+        "imageUrl": "https://cff2.earth.com/media-2026/2026/12/26143839/moth-artificial-wings-veins_UTartu_Pankratov_1m.jpg"
       },
-      "score": 6,
+      "score": 5,
       "category": "science",
-      "reason": "Possible first sample of lunar mantle, a real discovery",
-      "keptOn": "2026-12-22"
+      "reason": "Clever lab robot, but no stated scale yet",
+      "keptOn": "2026-12-27"
     },
     {
       "item": {
-        "id": "571baccab4b1",
-        "title": "Asteroid Bennu Delivered the Missing Pieces of Life’s Energy Molecule",
-        "url": "https://www.universetoday.com/articles/asteroid-bennu-delivered-the-missing-pieces-of-lifes-energy-molecule",
-        "sourceId": "universe-today",
-        "sourceName": "Universe Today",
-        "rssCategories": [],
-        "publishedAt": "2026-12-21T16:47:34.000Z",
-        "description": "We’re still getting new news out of Bennu. After the successful return of samples from the asteroid back in September 2023, we’ve reported on a steady stream of research related to those precious 121.6 grams of material. Much of that has focused on ties to astrobiology, and this month there are two more landmark papers reporting on that front - one where researchers found the last piece of the puzzle to make adenosine triphosphate (ATP), and another where they found a class of chemicals called phosphoesters.",
-        "imageUrl": "https://www.universetoday.com/article_images/ATP-on-Bennu.jpg_20261221_164723.webp"
+        "id": "4ae3781fc17c",
+        "title": "Researchers built a humanoid AI that learns walking and object-handling separately and links them on its own",
+        "url": "https://www.earth.com/science/researchers-built-a-humanoid-ai-that-learns-walking-and-object-handling-separately-and-links-them-on-its-own/",
+        "sourceId": "earth-com",
+        "sourceName": "Earth.com",
+        "rssCategories": [
+          "Science"
+        ],
+        "publishedAt": "2026-12-26T19:28:16.000Z",
+        "description": "Teaching humanoid robots to walk and grab in sequence usually takes tedious training. A new AI called RISE learns each skill separately and smoothly links them together on real robots.",
+        "detail": "A humanoid robot that fetches a cup has to walk to a table, pick the cup up, walk somewhere else, and set it down. Robots learn tasks like that from recordings of a person steering them, and one failed step often spoils a long recording. A team in Seoul trained a humanoid robot on separate recordings of walking and grabbing. During a task, the robot’s control system worked out on its own when one step was finished and it was time for the next. On a real robot, the new system succeeded 50% of the time on average across six multi-step tasks. The system it was built on succeeded 30% of the time. The tests took place in one lab and appear in a conference paper, not a journal study. Songhwai Oh’s group at Seoul National University built the system, called RISE, with co-first authors Hogun Kee and Wooseok Oh. RISE is based on GR00T, a humanoid robot model from NVIDIA , where Kee now works. “For humanoid robots to perform a variety of tasks in real-world environments, they must be able to reliably learn behaviors with different characteristics, such as locomotion and object manipulation, and transition naturally between them as needed,” Songhwai Oh said. A real humanoid robot performing a continuous, multi-step task using RISE. Click to view YouTube video… Long recordings often go wrong Robots like this learn by imitation. A person steers the robot through a task, the recording becomes training data, and the model learns to reproduce it. The team recorded the training data with a Unitree G1 robot. An operator using a Meta Quest 3 or Apple Vision Pro headset steered its upper body, while a separate walking controller handled the legs. The team’s humanoid has 43 controllable joints. With that many to control, long recordings tend to fail. Short recordings of a single step, such as walking or picking something up, are more reliable. In all, the team made 2,600 of these short recordings in simulation and 600 with the real robot. But separate walking clips and grabbing clips...",
+        "imageUrl": "https://cff2.earth.com/media-2026/2026/12/26141821/humanoid-robot-continuous-action-montage_SNU_2m.jpg"
       },
-      "score": 6,
+      "score": 5,
       "category": "science",
-      "reason": "Bennu asteroid yields a missing piece of life's energy molecule",
-      "keptOn": "2026-12-22"
+      "reason": "Lab robotics research with no stated reach",
+      "keptOn": "2026-12-27"
+    },
+    {
+      "item": {
+        "id": "7e508194c052",
+        "title": "Physicists have directly timed hard X-ray flashes that last billionths of a billionth of a second",
+        "url": "https://www.earth.com/science/physicists-have-directly-timed-hard-x-ray-flashes-that-last-billionths-of-a-billionth-of-a-second/",
+        "sourceId": "earth-com",
+        "sourceName": "Earth.com",
+        "rssCategories": [
+          "Science"
+        ],
+        "publishedAt": "2026-12-26T18:55:57.000Z",
+        "description": "Physicists at SLAC have directly timed hard X-ray flashes. They last about 170 billionths of a billionth of a second on average.",
+        "detail": "To photograph something moving very fast, you need a flash that is quicker than the actual motion of the object. Electrons inside atoms move in attoseconds, which are billionths of a billionth of a second, so physicists have built X-ray flashes brief enough to catch them. A team at SLAC National Accelerator Laboratory has now directly timed the higher-energy kind of flash, made of hard X-rays, at about 170 attoseconds on average. Until now, physicists had mostly estimated the length of hard X-ray flashes from computer models. The new measurement shows that for the range of X-ray energies each flash contains, the flashes last longer than simple models had estimated. Diling Zhu, a senior scientist at SLAC, led the research, working with Agostino Marinelli and Yanwen Sun, the first author of the study. They worked at SLAC’s Linac Coherent Light Source , Stanford’s X-ray laser in Menlo Park, California. Colleagues from the RIKEN SPring-8 Center in Japan and McGill University in Canada joined them. The 170-attosecond figure is an average over millions of flashes, because the method can’t time a single one. Why the flashes went untimed For lower-energy X-rays , called soft X-rays, physicists already had a method. They let the flash knock electrons out of atoms and read the timing from how a laser field deflects those electrons. Flashes lasting hundreds of attoseconds have been timed that way. Hard X-rays carry more energy, and their wavelengths are about as small as an atom. That is small enough to show where electrons are inside a material. For hard X-ray flashes, physicists could usually measure only the range of X-ray energies in a flash, which is something like its spread of colors. They estimated the duration from models of how the laser works. Experiments with these flashes, which physicists call pulses, typically fire one short pulse to start a process and a second pulse to take a snapshot of it. When the first pulse comes from a separate laser, X-ray facilities...",
+        "imageUrl": "https://cff2.earth.com/media-2026/2026/12/26134911/attosecond_metrology_illustration_1m.jpg"
+      },
+      "score": 5,
+      "category": "science",
+      "reason": "Physics measurement, interesting but narrow and specialist",
+      "keptOn": "2026-12-27"
+    },
+    {
+      "item": {
+        "id": "2cecd07f7aaf",
+        "title": "AI may have solved one of math’s greatest mysteries, but no human understands the proof",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261220235615.htm",
+        "sourceId": "sciencedaily-science",
+        "sourceName": "ScienceDaily",
+        "rssCategories": [],
+        "publishedAt": "2026-12-26T17:47:54.000Z",
+        "description": "After more than 165 years, one of mathematics’ most famous unsolved problems may finally have met its match. Mathematician Levent Alpöge has used AI to produce a claimed proof of the generalized Riemann hypothesis, publishing it as more than 17 million lines of code. Experts believe the proof is highly likely to be correct, but no human fully understands it yet. The achievement could usher in a new era of AI-assisted mathematical discovery."
+      },
+      "score": 5,
+      "category": "science",
+      "reason": "Major claimed AI proof, but unverified and needs heavy jargon",
+      "keptOn": "2026-12-27"
+    },
+    {
+      "item": {
+        "id": "ef99330172bf",
+        "title": "Scientists identify 4,000-year-old smallpox relative in Bronze Age human bone",
+        "url": "https://interestingengineering.com/health/scientists-discover-4000-year-old-virus",
+        "sourceId": "interesting-engineering",
+        "sourceName": "Interesting Engineering",
+        "rssCategories": [
+          "Health"
+        ],
+        "publishedAt": "2026-12-26T17:35:57.000Z",
+        "description": "A 4,000-year-old human bone has yielded genetic evidence of an ancient virus related to smallpox...",
+        "detail": "A 4,000- year-old human bone has yielded genetic evidence of an ancient virus related to smallpox showing that such a virus existed during the Bronze Age. Scientists analyzed the bone and reconstructed most of the virus’s genome. They recognized that it belonged to a group of viruses that includes those that cause smallpox and mousepox. This particular virus was more closely related to mousepox viruses. The study has been published on the preprint server bioRxiv and has not been evaluated by other scientists. Scientists have now discovered the oldest genetic information showing that a person was infected with an orthopoxvirus. Ancient virus retained more intact genes Orthopoxviruses are large viruses that affect a variety of mammals such as cows, horses, mice and monkeys. While mpox can affect a number of animals, mousepox is more restricted in the animals that it affects. Scientists identified 191 intact genes in the ancient virus – more than the 172 in a modern strain of mousepox virus and 159 in the smallpox virus. Fewer intact genes in orthopoxviruses can suggest that a virus has specialized to affect one or a limited number of species. The analysis suggests that the Bronze Age virus could have affected a variety of animals, possibly even humans. In addition, the virus may have used its genes to overcome the immune systems of different animals. Analysis of the bone showed that the virus had entered the bloodstream of the person. However, this does not show that the virus was transmitted between people. Researchers found no genetic changes suggesting that the virus had adapted to avoid the human immune system. This suggests that the virus may not have been common in humans. How the virus infected humans remains unknown Scientists cannot determine whether this person became infected with the virus from animals, or whether they became infected as part of human-to-human transmission. The most recent common ancestor of this virus and mousepox goes back about 6,000...",
+        "imageUrl": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/IE-ABxKK-22-1.jpg"
+      },
+      "score": 5,
+      "category": "learning",
+      "reason": "Ancient virus finding, real but narrow in reach",
+      "keptOn": "2026-12-27"
+    },
+    {
+      "item": {
+        "id": "1ef5c2e5ad3b",
+        "title": "57,000-year-old bones challenge cannibalism explanation for Neanderthal cut marks",
+        "url": "https://interestingengineering.com/culture/neanderthal-bone-hint-ritual",
+        "sourceId": "interesting-engineering",
+        "sourceName": "Interesting Engineering",
+        "rssCategories": [
+          "Culture"
+        ],
+        "publishedAt": "2026-12-26T15:08:40.000Z",
+        "description": "Neanderthals removed flesh from their dead around 57,000 years ago, though they did not cut...",
+        "detail": "Neanderthals removed flesh from their dead around 57,000 years ago, though they did not cut them as they did reindeer, a new study finds. The conclusion is based on 13 Neanderthal long-bone fragments recovered from a single archaeological site. A team led by Marie-Cécile Soulier from the National Centre for Scientific Research (CNRS) in France studied both Neanderthal and reindeer bones recovered from Les Pradelles, a prehistoric hunting site in southwestern France. The team recorded the number, length and orientation of the cuts made on the bones and studied breakages. Around one in five cuts on the reindeer bones were made along their length, a pattern associated with slicing off large pieces of meat for drying. None of the Neanderthal bones had such cuts. However, 92 percent of Neanderthal long-bone fragments had cut marks, compared with 59 percent of reindeer long-bone fragments. How Neanderthal bones differed Such a high proportion of cut-marked bones is unusual in animal butchery, according to the researchers. They suggest that Neanderthals may have defleshed bodies without eating them. Each Neanderthal long-bone fragment had around 16 cuts on average, around four times as many as each reindeer fragment. The researchers also analyzed cuts by bone area and found about 50 percent more on Neanderthal bones for three of the four bone types. However, the reindeer bones came from one sediment layer, while the Neanderthal bones came from several. The American Association for the Advancement of Science , which publishes the journal, said in a news release that the Neanderthal remains were predominantly skull bones, whereas reindeer remains were mostly limb bones. Many of the reindeer bones seem to have been crushed, likely to extract the bone marrow. Neanderthal bones were bigger on average and it was less clear whether attempts were made to extract bone marrow. Most evidence of purposeful breakage in the Neanderthal remains was on skulls, which may be linked to...",
+        "imageUrl": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/Site.jpg"
+      },
+      "score": 5,
+      "category": "learning",
+      "reason": "Neanderthal burial finding, modest scale and interest",
+      "keptOn": "2026-12-27"
+    },
+    {
+      "item": {
+        "id": "a3fe0c1f2d43",
+        "title": "Wild bees do best in grasslands full of flowers where grazing is kept light",
+        "url": "https://www.earth.com/animals/wild-bees-do-best-in-grasslands-full-of-flowers-where-grazing-is-kept-light/",
+        "sourceId": "earth-com",
+        "sourceName": "Earth.com",
+        "rssCategories": [
+          "Animals"
+        ],
+        "publishedAt": "2026-12-26T15:01:44.000Z",
+        "description": "Wild bees on Europe's chalk and limestone grasslands were most numerous where grazing stayed light.",
+        "detail": "Some of Europe’s most important habitat for wild bees is dry, flower-rich grassland that grows over chalk and limestone. These places are called calcareous grasslands, and they took shape over a long history of traditional land use. A survey of 96 of these grasslands in three countries found the most wild bees where the land was still managed lightly. Grasslands abandoned for years tended to have fewer bees, and so did grasslands that were grazed hard. The pattern was clearest in Spain. The researchers concluded that these grasslands need to stay in light use if they’re going to keep their bees. Lead author Ira Hannappel works in the Agroecology and Functional Agrobiodiversity group at the University of Göttingen in Germany. Co-authors came from the University of Tartu in Estonia and from institutions in Spain and three other countries. “As traditional management of calcareous grasslands is often no longer economically viable, their use is currently being abandoned in many regions of Europe,” Hannappel said in a statement from the university. The team compared existing grasslands that were managed in different ways. So the results show which kinds of sites had more bees, without proving what caused the difference. How the bees were counted The researchers chose 32 grasslands in each of three regions: Pärnu and Saaremaa counties in Estonia, Göttingen and Northeim counties in Germany, and the Lleida Plains in Spain. Each site covered between about 1.2 and 25 acres (0.5 to 10 hectares). The team aimed for equal numbers of managed and abandoned sites, but in Germany only eight abandoned grasslands were available. In 2022 and 2023, team members walked strips of each grassland for five minutes at a time. Each strip was 164 feet (50 meters) long and about 6.5 feet (2 meters) wide. On each walk, they recorded every wild bee they saw visiting a flower. Afterward, they estimated the number of flowers along the same strip. In all, they counted 6,716 wild bees from 235...",
+        "imageUrl": "https://cff2.earth.com/media-2026/2026/12/25211147/red-mason-bee.jpg"
+      },
+      "score": 5,
+      "category": "planet",
+      "reason": "Modest grassland study; ordinary finding with limited scale",
+      "keptOn": "2026-12-27"
     },
     {
       "item": {
@@ -464,80 +552,6 @@
       "score": 5,
       "category": "planet",
       "reason": "Proposed dark-sky reserve, not yet designated",
-      "keptOn": "2026-12-26"
-    },
-    {
-      "item": {
-        "id": "adec843f7e7e",
-        "title": "India Adds 125.47 km of Metro Network in 2026 Across Eight Cities",
-        "url": "https://metrorailnews.in/metro-network-added-in-2026-mohua-year-end-review/",
-        "sourceId": "metro-rail-news",
-        "sourceName": "Metro Rail News",
-        "rssCategories": [
-          "Metro Rail Projects",
-          "Latest News",
-          "RRTS",
-          "Delhi Metro",
-          "Delhi-Meerut RRTS",
-          "metro expansion",
-          "Metro Network",
-          "Ministry of Housing and Urban Affairs",
-          "MoHUA",
-          "Mumbai Metro",
-          "Namo Bharat",
-          "year end review"
-        ],
-        "publishedAt": "2026-12-26T09:12:41.000Z",
-        "description": "Metro network added in 2026 reached 125.47 km by 11 December, per MoHUA’s year-end review. Largest additions were on the Delhi-Meerut RRTS: 21 km Meerut South-Modipuram and 6.15 km Ashok Nagar-Nizamuddin. The 82-km Delhi-Meerut Namo Bharat corridor was dedicated on 22 February 2026 and crossed five crore passenger journeys on 10 November.",
-        "imageUrl": "https://metrorailnews.in/wp-content/uploads/2026/12/metro-rail-news-sarai-kale-khan-namo-bharat-station-building.jpg"
-      },
-      "score": 5,
-      "category": "community",
-      "reason": "Metro additions are real but routine, no striking number",
-      "keptOn": "2026-12-26"
-    },
-    {
-      "item": {
-        "id": "a54f5f3bddd8",
-        "title": "Scientists turn waste plastic into construction blocks ready for mass production",
-        "url": "https://www.thebrighterside.news/post/scientists-turn-waste-plastic-into-construction-blocks-ready-for-mass-production/",
-        "sourceId": "the-brighter-side-of-news",
-        "sourceName": "The Brighter Side of News",
-        "rssCategories": [
-          "Global Good",
-          "Good News",
-          "Green Impact",
-          "Innovations",
-          "Carbon accounting",
-          "Circular Economy",
-          "coastal erosion",
-          "Construction materials",
-          "Continuous extrusion",
-          "Global Good News",
-          "Green Good News",
-          "Innovation News",
-          "Korea Science",
-          "Life cycle assessment",
-          "Material testing",
-          "Modular blocks",
-          "plastic waste",
-          "Recycled plastic",
-          "Research",
-          "Resource recovery",
-          "Science",
-          "Seoul National University",
-          "Sustainable construction",
-          "Technology",
-          "Thomas Kang"
-        ],
-        "publishedAt": "2026-12-25T21:07:00.000Z",
-        "description": "SNU reports mass production of extruded waste-plastic blocks, with material tests completed and carbon savings still to be quantified.",
-        "detail": "Key Takeaways Seoul National University and Korea Science report mass production of modular construction blocks extruded using waste plastic as the sole raw material. Reported tests found tensile strength about five times that of ordinary concrete and comparable compressive strength, with application-specific assessments still required. An emissions-accounting methodology underwent validation, but quantified carbon savings and wider construction uses remain to be established. Waste plastic is moving from small construction prototypes toward a continuous production line in South Korea. Researchers and a manufacturing partner report that they can extrude modular blocks using discarded plastic as the sole raw material. The approach targets a familiar obstacle for recycled construction : supplying enough consistent material for actual projects. Professor Thomas Kang’s team at Seoul National University , working with Korea Science Co., Ltd., developed the process and full-scale mass production had begun. The researchers did not give an output rate or list completed installations. The blocks combine a patented modular design with reported material tests and a validated carbon-accounting methodology. Those are separate achievements, with different implications. Production offers a route toward a larger plastics recycling market, while structural suitability and actual emissions savings still depend on the application. Rear view of a mock-up assembled into a retaining wall or coastal erosion protection structure using modular construction materials made from 100% waste plastic. (CREDIT: Seoul National University College of Engineering) Continuous production addresses a supply problem Extrusion pushes heated material through a shaped opening called a die. The resulting product maintains a consistent cross-section as production continues. That differs from compression molding, which presses material inside a mold to make individual components. According to the researchers,...",
-        "imageUrl": "https://www.thebrighterside.news/uploads/2026/12/extrusion-1.png?auto=webp"
-      },
-      "score": 5,
-      "category": "science",
-      "reason": "Plastic-waste blocks near production; scale and carbon benefit unstated",
       "keptOn": "2026-12-26"
     },
     {
@@ -860,89 +874,6 @@
     },
     {
       "item": {
-        "id": "2705af2a05a3",
-        "title": "Protecting Island Raptors Gets a Boost from a Global Network of Local Experts",
-        "url": "https://happyeconews.com/protecting-island-raptors-gets-a-boost/",
-        "sourceId": "happy-eco-news",
-        "sourceName": "Happy Eco News",
-        "rssCategories": [
-          "Wildlife"
-        ],
-        "publishedAt": "2026-12-25T07:00:00.000Z",
-        "description": "Happy Eco News Protecting Island Raptors Gets a Boost from a Global Network of Local Experts A new global network is protecting island raptors, linking experts who save eagles, hawks, and owls found only on islands, half of which are threatened.",
-        "detail": "Happy Eco News Protecting Island Raptors Gets a Boost from a Global Network of Local Experts Reading Time: 3 minutes A new network is protecting island raptors by linking local experts who save eagles, hawks, and owls found only on islands. Protecting island raptors now has a global network behind it. The Island Raptor Conservation Network links people who save birds of prey found only on islands. About 30 practitioners from 15 countries and territories met in the Philippines in November 2026. Until now, these experts have rarely worked together. The problem is large. Raptors are birds of prey, such as eagles, hawks, and owls. The Island Raptor Conservation Network says 161 raptor species live only on islands, and about half are threatened. Every recorded raptor extinction happened on an island. Islands cover about 7% of Earth’s land but hold about 90% of its bird extinctions. About 40% of island raptors have never been the subject of a published study. Threats include habitat loss, power-line electrocution, poisoning, invasive species, persecution, and cyclones. Small teams have already helped bring back some island raptors. The network credits them with the Mauritius Kestrel, Ridgway’s Hawk, Philippine Eagle, and Madagascar Fish-Eagle. These recoveries show that focused work can pay off. The lessons have not reached the islands that need them most. The Mohamed bin Zayed Raptor Conservation Fund in Abu Dhabi started the network. The IUCN World Conservation Congress announced it in 2025. Founding partners signed an agreement in May 2026. They include The Peregrine Fund, Hawk Mountain Sanctuary, and the Philippine Eagle Foundation. The network works in four ways. It builds shared survey methods so data from any island can be compared. It trains local people in nest finding, acoustic surveys, and record keeping. It also offers an education manual in seven languages and a community toolkit. A grant pipeline will help practitioners on under-supported islands win their...",
-        "imageUrl": "https://happyeconews.com/wp-content/uploads/2026/12/938590898_1603329045170776_6845261375805052403_n.jpg"
-      },
-      "score": 5,
-      "category": "animals",
-      "reason": "New expert network for island raptors; no counted result",
-      "keptOn": "2026-12-25"
-    },
-    {
-      "item": {
-        "id": "ccf63a5ae11e",
-        "title": "Rare all-white panda in China makes ‘amazing’ survival into adulthood",
-        "url": "https://www.theguardian.com/world/2026/dec/25/rare-all-white-giant-panda-china-survival-adulthood",
-        "sourceId": "guardian-wildlife",
-        "sourceName": "The Guardian",
-        "rssCategories": [
-          "Giant pandas",
-          "Wildlife",
-          "Mammals",
-          "Environment",
-          "Conservation",
-          "China",
-          "Asia Pacific",
-          "World news"
-        ],
-        "publishedAt": "2026-12-25T05:00:46.000Z",
-        "description": "Giant panda lacking usual black and white camouflage is estimated to be nine years old after first sighting in 2019 In one picture, the dusky-white giant panda trudges through a snow-filled forest. In another, he can be seen appearing to scratch his snout with a twig. This is the first ever all-white panda known to science; usually, pandas have large black and white patches on their fur. It was first sighted in 2019 in what is now Giant Panda national park, in China’s Sichuan province. But this month researchers shared images revealing that this mysterious creature has unexpectedly managed to...",
-        "detail": "Giant panda lacking usual black and white camouflage is estimated to be nine years old after first sighting in 2019 In one picture, the dusky-white giant panda trudges through a snow-filled forest. In another, he can be seen appearing to scratch his snout with a twig. This is the first ever all-white panda known to science; usually, pandas have large black and white patches on their fur. It was first sighted in 2019 in what is now Giant Panda national park, in China’s Sichuan province. But this month researchers shared images revealing that this mysterious creature has unexpectedly managed to survive well into adulthood. They estimate that he is about nine years old. “We are so happy,” said Tingting Dou of China West Normal University, who led the work. Continue reading...",
-        "imageUrl": "https://i.guim.co.uk/img/media/8b15fe4d377fee1bb27a2f5c4b24e6622900db81/1117_746_2698_2158/master/2698.jpg?width=700&quality=85&auto=format&fit=max&s=fe944105cf429f64a210515f758b2339"
-      },
-      "score": 5,
-      "category": "animals",
-      "reason": "Striking rare panda, but it is a single animal",
-      "keptOn": "2026-12-25"
-    },
-    {
-      "item": {
-        "id": "1c1b2920711b",
-        "title": "India Achieves 569 GW Power Capacity, Targets 1,121 GW by 2035-36",
-        "url": "https://solarquarter.com/2026/12/25/india-achieves-569-gw-power-capacity-targets-1121-gw-by-2035-36/",
-        "sourceId": "solarquarter",
-        "sourceName": "SolarQuarter",
-        "rssCategories": [
-          "News"
-        ],
-        "publishedAt": "2026-12-25T04:40:18.000Z",
-        "description": "India’s power sector has shifted from deficit to sufficiency, with installed capacity reaching 569 GW by November 2026 and energy shortages nearly eliminated. Planning projects 1,121 GW capacity by FY 2035-36 to meet rising demand. Government initiatives support storage, renewables, transmission, distribution modernization, electrification, and improved daily electricity availability nationwide.",
-        "imageUrl": "https://i0.wp.com/solarquarter.com/wp-content/uploads/2020/11/pexels-photo-236060.jpeg?fit=1040%2C1300&quality=89&ssl=1"
-      },
-      "score": 5,
-      "category": "energy",
-      "reason": "Capacity gain is real but mostly future targets",
-      "keptOn": "2026-12-25"
-    },
-    {
-      "item": {
-        "id": "895d53e31397",
-        "title": "No magnets, no brushes: Wireless motor fixes electric cars' biggest flaw",
-        "url": "https://newatlas.com/automotive/oak-ridge-borgwarner-magnet-free-motor/",
-        "sourceId": "new-atlas",
-        "sourceName": "New Atlas",
-        "rssCategories": [],
-        "publishedAt": "2026-12-25T04:03:00.000Z",
-        "description": "A completely new design of electric motor that could revolutionize the world's auto industry has been unveiled by American engineers. Instead of relying on expensive imported magnets or fragile brushes to spin a car's wheels, the new motor beams electricity wirelessly across an air gap straight into its moving core. Continue Reading Category: Automotive, Transport Tags: Oak Ridge National Laboratory, Electric Vehicles, Motor, Efficiency",
-        "imageUrl": "https://assets.newatlas.com/dims4/default/1a54b27/2147483647/strip/true/crop/6000x4000+0+0/resize/1440x960!/format/webp/quality/85/?url=https%3A%2F%2Fnewatlas-brightspot.s3.ap-southeast-2.amazonaws.com%2Ffa%2F86%2F563a51254be29fc2216f9ba324fa%2Fasb-8445.jpg"
-      },
-      "score": 5,
-      "category": "energy",
-      "reason": "Promising motor design, but early prototype with no numbers",
-      "keptOn": "2026-12-25"
-    },
-    {
-      "item": {
         "id": "56226fee2fb1",
         "title": "Handel's 'Messiah' now has a Spanish version meant to reach more people",
         "url": "https://www.npr.org/2026/12/24/nx-s1-6077483/handels-messiah-now-has-a-spanish-version-meant-to-reach-more-people",
@@ -1025,80 +956,6 @@
       "category": "health",
       "reason": "Brain atlas for obesity drugs; early, no striking number",
       "keptOn": "2026-12-26"
-    },
-    {
-      "item": {
-        "id": "7ec272ce668e",
-        "title": "Giant galaxies may have grown in bursts, like popcorn popping one kernel at a time",
-        "url": "https://www.earth.com/space/giant-galaxies-may-have-grown-in-bursts-like-popcorn-popping-one-kernel-at-a-time/",
-        "sourceId": "earth-com",
-        "sourceName": "Earth.com",
-        "rssCategories": [
-          "Space"
-        ],
-        "publishedAt": "2026-12-24T19:07:34.000Z",
-        "description": "Giant galaxies may have grown in bursts, each set off when a small galaxy or gas cloud fell toward the black hole at the center.",
-        "detail": "Galaxies look so calm and unchanging in telescope images. But giant galaxies were actually built up largely through a series of collisions with smaller galaxies. A new study of the nearby giant galaxy Coma A suggests that this growth happened in a series of bursts rather than as a slow, steady process. In the team’s view, each burst was triggered by a small galaxy or a cloud of gas falling in toward the supermassive black hole at the center of the galaxy. That additional supply of gas would then power up the black hole’s jets, streams of matter it launches into space, for a while. If that’s the case, it could go some way to explaining why black holes were so much more active 10 billion years ago than they are today. The work was led by George Miley, an emeritus professor at Leiden Observatory in the Netherlands. The study is based on a single galaxy, and the burst model is still a proposal that requires detailed testing. Coma A resembles early giant galaxies Coma A is a giant elliptical galaxy about 1 billion light-years away, which is close by astronomical standards. Its stars together weigh some 300 billion times as much as the Sun. Fainter galaxies and clumps of stars are all around it, and the team interprets those as galaxies merging with it. There’s a huge halo of hot gas, heated to around 18 million°F (10 million°C), surrounding the whole system. Coma A’s crowded and messy environment is what’s important here. It looks like the surroundings of massive galaxies at cosmic noon , about 10 billion years ago, when the universe was about 3 billion years old. During cosmic noon, stars were forming a lot faster than they are today. The big galaxies were growing up very quickly through a series of galaxy mergers . Coma A is far closer than those distant galaxies. As a result, a telescope can pick out details in it about five times finer than in a galaxy at cosmic noon. Miley led a study of Coma A as far back as 1981. In 1985, another group demonstrated that the...",
-        "imageUrl": "https://cff2.earth.com/media-2026/2026/12/24091002/giant-galaxies.jpg"
-      },
-      "score": 5,
-      "category": "science",
-      "reason": "Galaxy growth finding; interesting but no striking scale",
-      "keptOn": "2026-12-25"
-    },
-    {
-      "item": {
-        "id": "535ee2908a6c",
-        "title": "Repurposed antiviral drug reverses pulmonary hypertension in animal models",
-        "url": "https://www.news-medical.net/news/20261224/Repurposed-antiviral-drug-reverses-pulmonary-hypertension-in-animal-models.aspx",
-        "sourceId": "news-medical",
-        "sourceName": "News-Medical",
-        "rssCategories": [],
-        "publishedAt": "2026-12-24T18:54:23.000Z",
-        "description": "A team of researchers led by Queen Mary University of London have published their findings of a new disease mechanism behind pulmonary hypertension in Science Translational Medicine, and opened up the prospect of a treatment with an existing drug.",
-        "imageUrl": "https://www.news-medical.net/image-handler/picture/2016/3/Blood_pressure_-_kurhan_190c9e39c9604c7a8ce4b5999522f80a-620x480.jpg"
-      },
-      "score": 5,
-      "category": "health",
-      "reason": "Animal-model drug result; early, no counted scale",
-      "keptOn": "2026-12-25"
-    },
-    {
-      "item": {
-        "id": "0ef5bca0af16",
-        "title": "Swedish scientists design vaccine to block stomach cancer-causing bacteria",
-        "url": "https://www.news-medical.net/news/20261224/Swedish-scientists-design-vaccine-to-block-stomach-cancer-causing-bacteria.aspx",
-        "sourceId": "news-medical",
-        "sourceName": "News-Medical",
-        "rssCategories": [],
-        "publishedAt": "2026-12-24T18:14:16.000Z",
-        "description": "Researchers at Umeå university, Sweden, have discovered how the immune system can naturally protect the stomach against harmful bacteria.",
-        "imageUrl": "https://www.news-medical.net/image-handler/picture/2017/11/3d_rendered_illustration_of_the_male_stomach_-_cancer-Sebastian_Kaulitzki_1b7521bd675a4d9cad151cdbe71ef64b-620x480.jpg"
-      },
-      "score": 5,
-      "category": "health",
-      "reason": "Early vaccine design against stomach cancer bacteria, not yet tested",
-      "keptOn": "2026-12-26"
-    },
-    {
-      "item": {
-        "id": "146c804796fc",
-        "title": "Scientists have invented batteries you can eat, and they're shaped like noodles",
-        "url": "https://www.livescience.com/health/scientists-have-invented-batteries-you-can-eat-and-theyre-shaped-like-noodles",
-        "sourceId": "live-science",
-        "sourceName": "Live Science",
-        "rssCategories": [
-          "Health"
-        ],
-        "publishedAt": "2026-12-24T18:00:00.000Z",
-        "description": "A new noodle-shape battery can be safely consumed, early animal tests suggest. Scientists hope to use the battery to power implanted medical devices.",
-        "detail": "Edible battery \"noodles\" could become a new way to power medical devices implanted inside the body. Once eaten, this spaghetti-shaped power source is designed to automatically target and attach to an implanted device. In early experiments with rats and pigs, the approach successfully powered six different devices in this way, according to a study published Dec. 17 in the journal Science . One of the biggest challenges with medical implants is striking the balance between size and lifetime. Because these devices must operate continuously, they need a constant stream of power, which is typically supplied through a battery within the implant. However, the longer the device has to last, the bigger the battery becomes. This can lead to a bulky and cumbersome gadget that is harder to surgically implant. \"What these researchers have done is approach the problem differently,\" said Hammad Nazir , an energy-storage researcher at the University of South Wales who wasn't involved in the work. \"Instead of storing years' worth of energy inside the implant, they're proposing a small battery that can be swallowed and replaced regularly,\" Nazir told Live Science in an email. Inspired by how humans eat meals to power the body, the researchers devised a mini-battery that patients would consume daily. Tiny magnetic nanoparticles within the battery's casing guide the unit toward an existing implant as it travels through the gastrointestinal (GI) tract. Once latched onto a device, the battery noodle discharges power for around 24 hours. Just as it starts to run dry, the noodle disconnects from the implant and slowly decomposes as it finishes its journey through the digestive system. \"What's particularly interesting is the physical design,\" Nazir said. The battery, which measures about 0.04 by 0.19 inches (1 by 5 millimeters), contains two thin strips of zinc and gold, which are separated by a thin polymer layer and encapsulated within a biodegradable gel coating. \"This gives the battery...",
-        "imageUrl": "https://cdn.mos.cms.futurecdn.net/7DeLq5v9JMBtgy7uoVLZEL-1920-80.jpg"
-      },
-      "score": 5,
-      "category": "science",
-      "reason": "Edible battery idea, early animal tests only",
-      "keptOn": "2026-12-25"
     }
   ]
 }
