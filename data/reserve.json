@@ -2,23 +2,56 @@
   "items": [
     {
       "item": {
-        "id": "c3e21cd1bd32",
-        "title": "Hubble catches a spiral galaxy leaving part of itself behind",
-        "url": "https://www.earth.com/space/hubble-catches-a-spiral-galaxy-leaving-part-of-itself-behind/",
-        "sourceId": "earth-com",
-        "sourceName": "Earth.com",
+        "id": "0696ad61852e",
+        "title": "Mexico’s desert ecosystem is healing months after bison reintroduction",
+        "url": "https://www.optimistdaily.com/2026/12/mexicos-desert-ecosystem-is-healing-months-after-bison-reintroduction-2/",
+        "sourceId": "optimist-daily",
+        "sourceName": "The Optimist Daily",
         "rssCategories": [
-          "Space"
+          "Best of 2026",
+          "Climate Action",
+          "Conservation",
+          "Environment",
+          "Trending",
+          "biodiversity",
+          "bison",
+          "bison reintroduction Mexico",
+          "Chihuahuan Desert",
+          "Cuatrociénegas nature reserve",
+          "ecosystem recovery",
+          "Ecosystem Restoration",
+          "keystone species restoration",
+          "Mexico",
+          "Mexico conservation",
+          "Rewilding",
+          "rewilding Chihuahuan Desert",
+          "wildlife"
         ],
-        "publishedAt": "2026-12-26T20:29:04.000Z",
-        "description": "Hubble captured a faint blue plume extending from NGC 4388, a spiral galaxy that may be shedding gas as it moves through the Virgo Cluster.",
-        "detail": "Today’s Image of the Day shows a spiral galaxy with a faint blue plume stretching from its bright center toward the lower right. It’s easy to miss amid the pink knots and dark dust lanes that cross the galaxy’s disk. But that faint glow may hold a clue to what happened as the galaxy moved through the Virgo Cluster. The galaxy is NGC 4388, a spiral about 60 million light-years away in the constellation Virgo. We see it nearly edge-on, so much of its disk is compressed into a narrow strip. The plume extends well beyond that strip, into a part of the image where there are few bright features to compete with it. Hubble had photographed this galaxy before. In the earlier image, released in 2016, the plume wasn’t visible. The view released in December 2025 includes observations at additional wavelengths that bring the glowing gas into view. The space between galaxies If you could follow NGC 4388 through the Virgo Cluster, the galaxies themselves would be the easiest things to spot. The material that may be responsible for the plume would be much harder to see. Hot, thin gas fills much of the space between the cluster’s galaxies. Over the distances involved, a galaxy can encounter a great deal of that gas. As NGC 4388 moves through the cluster, the gas outside the galaxy pushes against the gas inside it. Astronomers call this ram pressure. Where that push is strong enough to overcome the galaxy’s gravitational hold on its gas, some of the gas can be swept out of the disk and trail behind. Stars respond differently. They’re held in the galaxy by gravity, too, but they aren’t swept along by the cluster gas the way a cloud of galactic gas can be. That helps explain how a spiral can keep its bright, recognizable disk even as it loses some of the gas it needs to make new stars. Why the plume is visible Moving gas out of the disk helps explain how it got there. Getting it to glow takes energy, and Hubble’s image leaves room for more than one source. One possibility lies near...",
-        "imageUrl": "https://cff2.earth.com/media-2026/2026/12/26152847/NGC-4388.jpg"
+        "publishedAt": "2026-12-28T00:00:17.000Z",
+        "description": "BY THE OPTIMIST DAILY EDITORIAL TEAM Welcome to the Best of 2026, starting with the stories our readers came back to again and again this year: the ones about the planet. Ecosystems that had been written off made real comebacks in 2026, and the people behind those recoveries rarely relied on one dramatic fix. They […] Mexico’s desert ecosystem is healing months after bison reintroduction first appeared on The Optimist Daily: Making Solutions the News.",
+        "detail": "BY THE OPTIMIST DAILY EDITORIAL TEAM Welcome to the Best of 2026, starting with the stories our readers came back to again and again this year: the ones about the planet. Ecosystems that had been written off made real comebacks in 2026, and the people behind those recoveries rarely relied on one dramatic fix. They worked with local knowledge and long timelines, and they were willing to try things that hadn’t been proven yet. This roundup collects the environmental stories that showed how quickly this beautiful Earth we call home responds once we work with it and not against it. The 200-year absence of bison from Mexico’s Chihuahuan Desert left a gap that most people stopped noticing. Grass accumulated unchecked, soil compacted, fire risk crept upward. Wildlife that depended on the cascade effects of bison grazing gradually disappeared. By the time anyone thought to ask what was missing, the degraded version had become the baseline. Then, in August 2025, three bison were released into El Santuario, a 4,000-hectare (roughly 9,900-acre) section of the Cuatrociénegas nature reserve in Coahuila state. By November, 44 more had joined them. Within months, things started moving. Cuatrociénegas is an unusual place. The 84,000-hectare (about 207,000-acre) reserve holds gypsum dunes, bright blue water pools, and hundreds of plant and animal species, including several classified as critically endangered . UNESCO has recognized it for its biological diversity. The El Santuario section, managed by the Fundación Pro Cuatrociénegas alongside Coahuila’s Museo del Desierto and the Mexican Fund for the Conservation of Nature , is the center of active conservation work there. More than grazers: what bison do to a landscape Gerardo Ruiz Smith, the Fundación’s director, calls bison “landscape architects,” and he means it more literally than it sounds. When bison run, their hooves break up the soil surface, creating small openings that pull in water. That shifts the conditions for plant...",
+        "imageUrl": "https://www.optimistdaily.com/wp-content/uploads/9-9.png"
+      },
+      "score": 6,
+      "category": "planet",
+      "reason": "Mexican desert ecosystem healing after bison return; clear habitat scale",
+      "keptOn": "2026-12-28"
+    },
+    {
+      "item": {
+        "id": "113b7943aa86",
+        "title": "The Moon may be hiding 100 million years of exploding stars",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261213035446.htm",
+        "sourceId": "sciencedaily-science",
+        "sourceName": "ScienceDaily",
+        "rssCategories": [],
+        "publishedAt": "2026-12-27T15:12:28.000Z",
+        "description": "The Moon’s battered surface may hold a remarkable record of exploding stars stretching back 100 million years or more. Researchers at the University of Hawai‘i have developed a mathematical model that decodes how billions of meteorite impacts have mixed and buried radioactive stardust deposited by distant supernovas. Successfully tested against lunar samples collected during NASA’s Apollo missions, the model accurately predicts how remnants of ancient stellar explosions are distributed beneath the Moon’s surface."
       },
       "score": 6,
       "category": "science",
-      "reason": "Hubble image of a galaxy shedding gas; striking space discovery",
-      "keptOn": "2026-12-27"
+      "reason": "Model reads 100 million years of supernova records from the",
+      "keptOn": "2026-12-28"
     },
     {
       "item": {
@@ -136,29 +169,6 @@
     },
     {
       "item": {
-        "id": "344ab73d2485",
-        "title": "Scientists discover precursor to building blocks of life on Saturn's giant moon Titan",
-        "url": "https://www.livescience.com/space/saturn/scientists-discover-precursor-to-building-blocks-of-life-on-saturns-giant-moon-titan",
-        "sourceId": "live-science",
-        "sourceName": "Live Science",
-        "rssCategories": [
-          "Saturn",
-          "Space",
-          "Astronomy",
-          "Planets"
-        ],
-        "publishedAt": "2026-12-23T10:00:00.000Z",
-        "description": "Scientists studying Saturn's largest moon, Titan, discovered evidence of a molecule that could lead to the building blocks of life.",
-        "detail": "Scientists have detected a chemical in the atmosphere of Saturn's largest moon that is a forerunner to complex organic molecules — showing a potential way that abiotic chemicals could synthesize to create the building blocks of life. The findings could hint at how life could have begun on Earth and guide the hunt for complex molecules on other planets. Titan, the largest of Saturn's nearly 300 known moons , is fascinating to astrophysicists and astrobiologists. It is the only world in the solar system, aside from Earth, to have a thick atmosphere . The distant moon also has a hydrological cycle like Earth does, except it is based on hydrocarbons, such as methane and ethane, instead of water. \"Titan is a very interesting place with lots of cool chemical environments that we can look at for both analogue to primordial Earth and also for methane-rich environments across the galaxy outside of our solar system,\" Alexander Thelen , first author of the new study and an astrochemist at Caltech, told Live Science. In the study, published Dec. 14 in The Astrophysical Journal Letters , Thelen and colleagues used the Atacama Large Millimeter/submillimeter Array (ALMA) in Chile to detect a molecule called methanimine (CH 2 NH) in Titan's atmosphere. ALMA is a radio telescope that detects light with a wavelength of about a millimeter. Chemicals emit light at particular frequencies and have unique spectral \"fingerprints.\" Through observation campaigns in 2024, 2025 and 2026, the team found the three distinctive spectral spikes that characterize methanimine — the first time this chemical has been detected on Titan. Stepping stone to the building blocks of life A 3D rendering of the organic molecules detected in Titan's atmosphere. (Image credit: NRAO/AUI/NSF) There are many questions about how life flickers into existence. Many scientists think life on Earth started through a sequence of chemical interactions that resulted in increasingly complex molecules . \"The chemistry of...",
-        "imageUrl": "https://cdn.mos.cms.futurecdn.net/aEzoCUmHJbHbHqxfQyXu86-1920-80.png"
-      },
-      "score": 6,
-      "category": "science",
-      "reason": "Discovery of a molecule linked to life's building blocks on",
-      "keptOn": "2026-12-23"
-    },
-    {
-      "item": {
         "id": "3ca53c14e317",
         "title": "Latest updates: BepiColombo's arrival at Mercury",
         "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/latest-updates-bepicolombo-s-arrival-at-mercury",
@@ -173,42 +183,6 @@
       "category": "science",
       "reason": "BepiColombo reaches Mercury after eight-year journey, historic space event",
       "keptOn": "2026-12-24"
-    },
-    {
-      "item": {
-        "id": "7c95c823c63f",
-        "title": "SpaceX catches Starship booster, setting stage for a rocket milestone",
-        "url": "https://phys.org/news/2026-12-spacex-starship-booster-stage-rocket.html",
-        "sourceId": "physorg",
-        "sourceName": "Phys.org",
-        "rssCategories": [
-          "Space Exploration"
-        ],
-        "publishedAt": "2026-12-22T21:20:01.000Z",
-        "description": "With a dramatic launch-pad grab, SpaceX took the first step toward what it hopes will be the first double recovery of its Super Heavy booster and Starship upper stage.",
-        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/spacex-catches-starshi.jpg"
-      },
-      "score": 6,
-      "category": "science",
-      "reason": "Rocket booster caught mid-air; striking space milestone",
-      "keptOn": "2026-12-23"
-    },
-    {
-      "item": {
-        "id": "8df5b18b2ee4",
-        "title": "Scientists Release First 3D Images of Solar Wind Taken By The PUNCH Mission",
-        "url": "https://www.universetoday.com/articles/scientists-release-first-3d-images-of-solar-wind",
-        "sourceId": "universe-today",
-        "sourceName": "Universe Today",
-        "rssCategories": [],
-        "publishedAt": "2026-12-22T20:58:00.000Z",
-        "description": "New visuals from NASA’s Polarimeter to Unify the Corona and Heliosphere (PUNCH) mission are making the solar wind visible through novel, three-dimensional imaging produced by the Southwest Research Institute (SwRI).",
-        "imageUrl": "https://www.universetoday.com/article_images/2026-12-15_punch_news_polarized-images-of-solar-wind_1200w_20261222_204305.jpg"
-      },
-      "score": 6,
-      "category": "science",
-      "reason": "First 3D images of solar wind, a new view",
-      "keptOn": "2026-12-23"
     },
     {
       "item": {
@@ -228,98 +202,291 @@
     },
     {
       "item": {
-        "id": "1398cec1c209",
-        "title": "Hundreds of radio-loud supermassive black hole candidates discovered in the early universe",
-        "url": "https://phys.org/news/2026-12-hundreds-radio-loud-supermassive-black.html",
-        "sourceId": "physorg",
-        "sourceName": "Phys.org",
-        "rssCategories": [
-          "Black Holes"
-        ],
-        "publishedAt": "2026-12-22T18:20:06.000Z",
-        "description": "A total of 352 supermassive black hole candidates emitting strong radio waves have been identified in the early universe, just 800 million to 1.6 billion years after the Big Bang. By combining deep, wide-field optical images from the Subaru Telescope with observations from the U.S. radio telescope known as the Very Large Array (VLA), the research team identified distant objects that have been difficult to find using previous methods. This discovery provides new clues to understanding how supermassive black hole activity evolved in the early universe. The findings are published in The...",
-        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/large-number-of-radio.jpg"
-      },
-      "score": 6,
-      "category": "science",
-      "reason": "352 early-universe black hole candidates identified; a clear discovery count",
-      "keptOn": "2026-12-23"
-    },
-    {
-      "item": {
-        "id": "0fde95d46f18",
-        "title": "How NASA flies moon spacecraft for decades on 1 tank of fuel",
-        "url": "https://phys.org/news/2026-12-nasa-flies-moon-spacecraft-decades.html",
-        "sourceId": "physorg",
-        "sourceName": "Phys.org",
-        "rssCategories": [
-          "Space Exploration"
-        ],
-        "publishedAt": "2026-12-22T15:40:03.000Z",
-        "description": "Nearly two decades into a mission planned to last only three years, NASA's LRO (Lunar Reconnaissance Orbiter) has enough fuel left in the tank to continue exploring the moon until about 2040.",
-        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/how-nasa-flies-moon-sp.jpg"
-      },
-      "score": 6,
-      "category": "science",
-      "reason": "Spacecraft running nearly two decades on one tank",
-      "keptOn": "2026-12-23"
-    },
-    {
-      "item": {
-        "id": "518b52d197ee",
-        "title": "Moon rocks sealed since 1972 reveal a chemical signature unlike anything on Earth",
-        "url": "https://www.sciencedaily.com/releases/2026/12/261222065140.htm",
-        "sourceId": "sciencedaily-science",
-        "sourceName": "ScienceDaily",
-        "rssCategories": [],
-        "publishedAt": "2026-12-22T13:59:40.000Z",
-        "description": "Scientists analyzing Apollo 17 samples discovered a mysterious sulfur signature unlike anything found on Earth. It could reveal evidence of the Moon’s ancient atmosphere or preserve chemical traces of the planetary collision that created it."
-      },
-      "score": 6,
-      "category": "science",
-      "reason": "Moon rock sulfur finding could change what we know",
-      "keptOn": "2026-12-23"
-    },
-    {
-      "item": {
-        "id": "a08d93bfa2e5",
-        "title": "Moment Space X launches and catches rocket booster from mid-air - video",
-        "url": "https://www.theguardian.com/us-news/video/2026/dec/22/moment-space-x-launches-and-catches-rocket-booster-from-mid-air-video",
+        "id": "a671312055e4",
+        "title": "Weight-loss drugs could slow ageing process, say scientists",
+        "url": "https://www.theguardian.com/science/2026/dec/28/weight-loss-drugs-could-slow-ageing-process-say-scientists",
         "sourceId": "guardian-science",
         "sourceName": "The Guardian",
         "rssCategories": [
+          "Weight-loss drugs",
+          "Science",
           "US news",
-          "SpaceX",
-          "Elon Musk",
-          "Space"
+          "World news",
+          "Ageing",
+          "Life expectancy",
+          "Society",
+          "Health",
+          "Obesity"
         ],
-        "publishedAt": "2026-12-22T13:43:20.000Z",
-        "description": "Space X successfully caught the first-stage Starship rocket booster, as the company hopes to pull off a historic 'double catch' mission. Last month, Elon Musk’s aerospace company successfully caught Starship, but the booster ended up in pieces in the Gulf of Mexico. Recovering and recycling both sections would set it apart from previous space vehicles and allow for cheaper, rapid-fire launches. The second catch is due to take place on Tuesday evening. Continue reading...",
-        "imageUrl": "https://i.guim.co.uk/img/media/57856554a79f453581d2d3d8242e18d73c1edc3c/344_0_1350_1080/master/1350.jpg?width=700&quality=85&auto=format&fit=max&s=70e17f61dc448636714651dd7a69da64"
+        "publishedAt": "2026-12-28T11:00:18.000Z",
+        "description": "Studies in animals show GLP-1s have effect on life expectancy independent of their ability to cut body mass Weight-loss drugs have revolutionised health, from type 2 diabetes to obesity and cardiovascular disease. Now researchers say they could influence a fundamental life process: ageing. Medications that mimic GLP-1 and other gut hormones in the body, including Mounjaro, Wegovy and Ozempic, are used in nearly one in 10 homes in the UK, according to a recent survey. The approval of new tablet-based forms this year and a rise in male users is expected to further boost uptake. Continue...",
+        "imageUrl": "https://i.guim.co.uk/img/media/edf292a6f5f15106124c45a083d811dc8760bace/672_0_4368_3494/master/4368.jpg?width=700&quality=85&auto=format&fit=max&s=1ca6e980e55c13d8073844d084d190b2"
       },
-      "score": 6,
-      "category": "science",
-      "reason": "Striking rocket booster catch, a real space record",
-      "keptOn": "2026-12-23"
+      "score": 5,
+      "category": "health",
+      "reason": "Animal-study speculation about GLP-1s and ageing; not yet established",
+      "keptOn": "2026-12-28"
     },
     {
       "item": {
-        "id": "4dddd7592a1c",
-        "title": "Euclid spots 10 possible new stellar streams in the Milky Way halo",
-        "url": "https://phys.org/news/2026-12-euclid-stellar-streams-milky-halo.html",
+        "id": "4f461fcee312",
+        "title": "Nok head: A 2,500-year-old sculpture from Nigeria made by a lost African culture",
+        "url": "https://www.livescience.com/archaeology/nok-head-a-2-500-year-old-sculpture-from-nigeria-made-by-a-lost-african-culture",
+        "sourceId": "live-science",
+        "sourceName": "Live Science",
+        "rssCategories": [
+          "Archaeology"
+        ],
+        "publishedAt": "2026-12-28T11:00:00.000Z",
+        "description": "Almost nothing is known about the enigmatic Nok culture that lived in central Nigeria two millennia ago, but they left behind dozens of life-size clay sculptures.",
+        "detail": "(Image credit: Cleveland Museum of Art; Andrew R. and Martha Holden Jennings Fund 1995.21 (Public Domain)) QUICK FACTS Name: Nok head What it is: Fired clay statue head Where it is from: Central Nigeria When it was made: Between 500 B.C. and A.D. 200 In the early 20th century, people mining for tin near the village of Nok in central Nigeria stumbled upon a series of ceramic sculptures depicting humans and animals. The life-size clay objects, known collectively as \" Nok terracottas ,\" have been dated to between 500 B.C. and A.D. 200, making them the oldest figural sculptures in sub-Saharan Africa. But almost nothing else is known about the mysterious Nok culture. This ceramic head, in the collection of the Cleveland Museum of Art (CMA), measures about 15 by 8 inches (38 by 20 centimeters). The elongated face has triangular eyes; thin, arched eyebrows; and full lips parted to reveal a hint of teeth. The head — whose gender is unclear — has a distinctive hairstyle consisting of a tilted cap set atop long, finger-like locks that extend over the ears. There is a triangular area on the left cheek that may represent a tattoo or scarification, according to a 1996 article by Margaret Young-Sánchez , then curator of art of the Americas, Africa and Oceania at the CMA. This head was likely once part of a life-size seated figure whose knees were drawn up and whose chin was resting on a forearm. Almost all of the Nok terracottas are hollow and made by coiling clay into the desired shape, then adding hair, beads and other ornaments, according to a 2014 paper by art historian Kira Jones . In many cases, the coiled clay bases were then carved using methods similar to prehistoric African woodworking techniques. Although experts initially assumed that Nok sculptures were made by men, the coil-building and firing techniques used to make them were commonly practiced by women, according to the CMA. But many questions remain about the Nok terracottas and the culture in general. Some of...",
+        "imageUrl": "https://cdn.mos.cms.futurecdn.net/HsXRnrkoP74CTwD7ZTJEzN-1920-80.png"
+      },
+      "score": 5,
+      "category": "learning",
+      "reason": "Vivid ancient sculpture, but a single artifact",
+      "keptOn": "2026-12-28"
+    },
+    {
+      "item": {
+        "id": "9dd6a9738c5f",
+        "title": "JWST detects the pure rotational spectrum of the methyl cation for the first time, with 22 lines toward the Herbig-Haro object HH 168, an Astrophysical Journal Letters study reports",
+        "url": "https://scienceblog.com/jwst-detects-the-pure-rotational-spectrum-of-the-methyl-cation-for-the-first-time-with-22-lines-toward-the-herbig-haro-object-hh-168-an-astrophysical-journal-letters-study-reports/",
+        "sourceId": "scienceblog",
+        "sourceName": "ScienceBlog",
+        "rssCategories": [
+          "Space"
+        ],
+        "publishedAt": "2026-12-28T08:59:00.000Z",
+        "description": "Webb recorded 22 faint infrared lines from CH3+ in the shocked gas of HH 168, a signal the ion can give off only because fast rotation distorts its symmetrical shape.",
+        "detail": "The James Webb Space Telescope has picked up 22 faint infrared lines from the methyl cation, an ion made of one carbon atom and three hydrogen atoms, in a cloud of shocked gas known as Herbig-Haro object HH 168. They are the first detection of the ion’s pure rotational spectrum, the pattern of light it gives off when only its rotation changes. The result was published on December 24 in The Astrophysical Journal Letters by David A. Neufeld of Johns Hopkins University and three colleagues. The finding is unusual because this ion ought to be nearly silent. A molecule normally gives off light as it rotates only if its electric charge is lopsided, a property called a permanent dipole moment. The methyl cation, written CH3+, is flat and symmetrical, so it has none. Fast rotation distorts the ion There is a loophole. When the ion rotates quickly, it is pulled slightly out of shape, and its threefold symmetry breaks. That leaves a very small dipole, enough to permit weak emission that physicists call “forbidden.” The effect grows with the square of the ion’s rotational quantum number, so the fastest rotators have the best chance of being seen. The lines Webb recorded come from ions in extreme rotational states, with quantum numbers from 21 to 36. Their energies correspond to temperatures of about 4,000 to 10,300 kelvin. According to the authors’ accepted manuscript , nobody had published a calculation, a laboratory measurement or a sky search for these lines before. A pattern in the leftovers The team pointed Webb’s Mid-Infrared Instrument at two patches of HH 168 on August 1, 2026. A blind search of the spectra turned up 57 features that matched nothing on the list of known lines. Fourteen of them fell into two neat ladders, with rungs that drew slowly closer together. The spacing fitted the methyl cation. With that clue the researchers could predict where other rungs should sit. They ended up with 22 lines in the first patch, known as knot G, at wavelengths between 10.8..."
+      },
+      "score": 5,
+      "category": "science",
+      "reason": "Niche molecule detection in space; passing scientific detail",
+      "keptOn": "2026-12-28"
+    },
+    {
+      "item": {
+        "id": "f20c7381a1b0",
+        "title": "Scientists Built a Quantum Battery That Charges Faster the Bigger It Gets",
+        "url": "https://www.zmescience.com/science/physics/science-physics-quantum-battery-faster-charging/",
+        "sourceId": "zme-science",
+        "sourceName": "ZME Science",
+        "rssCategories": [
+          "Inventions",
+          "News",
+          "Physics",
+          "battery technology",
+          "CSIRO",
+          "energy storage",
+          "quantum batteries",
+          "quantum computing",
+          "quantum mechanics",
+          "quantum physics"
+        ],
+        "publishedAt": "2026-12-28T06:28:00.000Z",
+        "description": "The strange rules of quantum physics could transform battery technology.",
+        "imageUrl": "https://cdn.zmescience.com/wp-content/uploads/2026/12/Bigger-Quantum-Batteries-Charge-Faster.png"
+      },
+      "score": 5,
+      "category": "science",
+      "reason": "Interesting quantum battery idea, but early lab research with no",
+      "keptOn": "2026-12-28"
+    },
+    {
+      "item": {
+        "id": "bbeb70e8f59e",
+        "title": "Humans can adapt to a robotic third thumb almost instantly, showing just how flexible the brain really is",
+        "url": "https://www.earth.com/science/humans-can-adapt-to-a-robotic-third-thumb-almost-instantly-showing-just-how-flexible-the-brain-really-is/",
+        "sourceId": "earth-com",
+        "sourceName": "Earth.com",
+        "rssCategories": [
+          "Science"
+        ],
+        "publishedAt": "2026-12-27T21:29:11.000Z",
+        "description": "Strap on a robotic Third Thumb and your brain picks up touch signals almost instantly, no sensors needed, and starts mapping the extra digit like a real finger",
+        "detail": "A robotic extra thumb called the Third Thumb has no sensors to detect touch. People wearing it for the first time could still tell soft foam from firm foam through it with their eyes closed. The thumb is strapped to the side of the hand. When it moves, it stretches the skin there, and when it touches an object, the skin picks up the vibration. People feel the ground through their shoes in much the same way. In a new study, people could interpret those signals almost right away. They reported feeling touch through the thumb only after a week of practice. Dr. Lucy Dowdall of the MRC Cognition and Brain Sciences Unit at the University of Cambridge and her colleagues ran the experiments with 102 people. None of them had used the thumb before. “One of our most striking findings was that people didn’t need to learn how to make sense of touch through the Third Thumb,” Dowdall said in an interview with Earth.com. How the extra thumb works Designer Dani Clode, who works with the lab of Cambridge professor Tamar Makin , created the 3D-printed device. It attaches to the pinky side of the right hand, opposite the wearer’s own thumb . Wearers control it with their feet. A pressure sensor sits under each big toe. The left toe controls how far the thumb swings in toward the hand, and the right toe controls how far it bends. The thumb has no sensors that report touch to the wearer. Researchers have tried to give artificial limbs, including prosthetic hands , a sense of touch with electrical stimulation of the nerves or with vibration. Some of those methods need surgery. The Cambridge team asked what the body could pick up with none of that. The signals in the study were the ones that pass from the thumb to the skin it’s strapped against. Beginners judged softness Twenty-two people who had never worn the thumb took two tests. They kept their eyes closed and wore headphones that played white noise. In one test, the thumb pressed down on two pieces of material, one after the other,...",
+        "imageUrl": "https://cff2.earth.com/media-2026/2026/12/27161937/third-thumb-coffee-cup_Dani-Clode-Design_1m.jpg"
+      },
+      "score": 5,
+      "category": "science",
+      "reason": "Interesting brain flexibility study, but small in scale",
+      "keptOn": "2026-12-28"
+    },
+    {
+      "item": {
+        "id": "25f9dc49cfb8",
+        "title": "Astronomers merged starlight from two telescopes using a glass chip about an inch wide",
+        "url": "https://www.earth.com/space/astronomers-merged-starlight-from-two-telescopes-using-a-glass-chip-about-an-inch-wide/",
+        "sourceId": "earth-com",
+        "sourceName": "Earth.com",
+        "rssCategories": [
+          "Space"
+        ],
+        "publishedAt": "2026-12-27T20:38:44.000Z",
+        "description": "A glass chip about an inch wide merged starlight from two telescopes on Mount Wilson and detected a star too faint for the system it replaced.",
+        "detail": "Astronomers can see stars in much finer detail by merging the light from several telescopes, so that the telescopes work together like one much larger instrument. On Mount Wilson in California, a glass chip about an inch (a couple of centimeters) across has now done that merging for two telescopes. Thin channels written inside the glass with a laser bring the two beams of starlight together. The instrument built around the chip combined starlight on three observing runs between May 2024 and July 2025. In the last run, it detected a star roughly 100 times fainter in infrared light than the bright star Vega. Aline Dinkelaker of the Leibniz Institute for Astrophysics Potsdam is the study’s lead author. Scientists at Heriot-Watt University in Edinburgh built the chip, and the team included researchers at the University of Cologne . The instrument, called CHARIOT, is a proof of concept. It links only two telescopes at a time, and the authors wrote that its precision on fainter stars still needs to improve. “This is a significant milestone for a research program that began more than 15 years ago,” said Robert Thomson, who developed the chip with Aurélien Benoît at Heriot-Watt. Why starlight gets merged The CHARA Array , run by Georgia State University at Mount Wilson Observatory, has six telescopes. Scientists can link them so that their light waves overlap. The overlapping waves make a pattern of brighter and dimmer light, called fringes, which carries finer detail than one telescope could capture alone. Astronomers call this technique interferometry. They have used it to track stars near the Milky Way’s black hole and find a hidden companion to a giant star. For interferometry to work in this instrument, the two beams must travel paths that match in length to within about 15 millionths of a meter, less than a thousandth of an inch. “Traditionally, combining the light from multiple telescopes requires bulky instruments with complex arrangements of mirrors and lenses,”...",
+        "imageUrl": "https://cff2.earth.com/media-2026/2026/12/26222040/5148-bright-star-vega.jpg"
+      },
+      "score": 5,
+      "category": "science",
+      "reason": "Clever optical chip tool, but a modest, technical result",
+      "keptOn": "2026-12-28"
+    },
+    {
+      "item": {
+        "id": "eeecc6f1349a",
+        "title": "An unfinished telescope on the seafloor finds no sign that Einstein’s relativity breaks down",
+        "url": "https://www.earth.com/science/an-unfinished-telescope-on-the-seafloor-finds-no-sign-that-einsteins-relativity-breaks-down/",
+        "sourceId": "earth-com",
+        "sourceName": "Earth.com",
+        "rssCategories": [
+          "Science"
+        ],
+        "publishedAt": "2026-12-27T20:24:25.000Z",
+        "description": "A partly built neutrino telescope on the seafloor tested Lorentz invariance, a core principle of relativity, and found no sign of a violation.",
+        "detail": "Einstein’s theory of relativity depends on a principle called Lorentz invariance. It says the laws of physics stay the same no matter which way an experiment is turned or how fast it moves at a steady speed. Physicists have now tested that principle with KM3NeT/ORCA, a partly built telescope on the floor of the Mediterranean Sea that detects particles called neutrinos. They found no sign of a violation and set new limits on how large one could be. Scientists keep running tests like this because some theories that try to unite gravity with quantum physics allow small violations. This one used 5,828 likely neutrino detections, recorded when the detector was only about 6% built. The KM3NeT collaboration did the work. Alba Domi and Lukas Hennig of the Erlangen Centre for Astroparticle Physics at FAU Erlangen-Nürnberg were corresponding authors. In an interview with Earth.com, Hennig and Domi said they were surprised by how much they could achieve with such a small fraction of the detector. They compared their limits with those from Super-Kamiokande, a neutrino detector in Japan. “With just six of the 108 detection units planned for KM3NeT/ORCA, or about 6 percent of the final detector, and 1.4 years of data, we set constraints on three Lorentz-violating parameters that are comparable to those from 12 years of Super-Kamiokande data,” they said. Why the rule gets tested Lorentz invariance underpins both relativity and the Standard Model of particle physics. Some attempts to merge gravity with quantum theory describe spacetime as grainy rather than smooth at the smallest scales. A grainy spacetime could break the rule. “We still don’t know whether our spacetime is continuous or might be discrete,” Domi said. “Looking for violations of Lorentz invariance is one way to investigate this possibility.” Neutrinos are tiny particles that rarely interact with matter, so they can travel even through the Earth. They also change type as they travel, switching among three “flavors.”...",
+        "imageUrl": "https://cff2.earth.com/media-2026/2026/12/26184119/5138-km3net-sensors.jpg"
+      },
+      "score": 5,
+      "category": "science",
+      "reason": "Physics test confirming relativity; no stated broad impact",
+      "keptOn": "2026-12-28"
+    },
+    {
+      "item": {
+        "id": "7fa5650a940a",
+        "title": "Sex change could protect anemonefish populations against extinction risk, study finds",
+        "url": "https://phys.org/news/2026-12-sex-anemonefish-populations-extinction.html",
         "sourceId": "physorg",
         "sourceName": "Phys.org",
         "rssCategories": [
-          "Galaxies & Cosmology"
+          "Marine Biology"
         ],
-        "publishedAt": "2026-12-22T13:00:06.000Z",
-        "description": "When a small galaxy or a globular cluster of stars orbits a large galaxy, the larger galaxy's gravity slowly pulls the smaller object apart, and its stars get strung out into a long, thin trail called a stellar stream. Astronomers have identified 10 new candidate stellar streams in the Milky Way's halo using data from the Euclid space telescope. These are thought to be remnants of globular clusters and dwarf galaxies torn apart by the Milky Way's gravity. The paper was posted to the arXiv preprint server on Dec. 8.",
-        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/euclid-spots-10-possib.jpg"
+        "publishedAt": "2026-12-27T20:20:01.000Z",
+        "description": "Anemonefish, also known as clownfish, are small, brightly colored fish that inhabit coral reefs in the Indo-Pacific. These fish live in organized social hierarchies, where only the two highest-ranking individuals breed.",
+        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/changing-sex-could-pro.jpg"
       },
-      "score": 6,
+      "score": 5,
+      "category": "animals",
+      "reason": "Interesting fish finding, but ordinary and not yet a clear",
+      "keptOn": "2026-12-28"
+    },
+    {
+      "item": {
+        "id": "065e40968dc6",
+        "title": "Chinese firm deploys all 72 satellites for global IoT network, targets 20 million users",
+        "url": "https://interestingengineering.com/space/chinese-firm-deploys-72-satellites",
+        "sourceId": "interesting-engineering",
+        "sourceName": "Interesting Engineering",
+        "rssCategories": [
+          "Space"
+        ],
+        "publishedAt": "2026-12-27T17:13:48.000Z",
+        "description": "China-based satellite company Geespace deployed 12 satellites into orbit on December 27, completing the first...",
+        "detail": "China-based satellite company Geespace deployed 12 satellites into orbit on December 27, completing the first phase of its constellation plan, GEESATCOM, the company announced Sunday. The satellites were launched into space using the Jielong-3 rocket and joined 60 satellites already in orbit, enabling them to operate as a continuous network, much like Starlink but for Internet of Things (IoT) communications and vehicle navigation. According to the company, the first phase covers the globe except the polar regions and is designed to handle 450 million communications per day and support 20 million connected users. “We are connecting previously isolated satellites into a network capable of providing communication services to users worldwide,” Wang Yang, chief commander of the constellation project at Zhejiang Spacetime Aerospace Technology Co. (Geespace), said in a statement. Built for connected vehicles, not broadband Although Geespace’s constellation is often compared with SpaceX’s Starlink because both rely on large numbers of low-Earth-orbit satellites, the two systems are designed for different purposes. Instead of delivering high-speed internet to homes, Geespace’s network focuses on satellite Internet of Things services, connecting vehicles, ships, industrial sensors and other remote assets beyond the reach of terrestrial cellular networks. The satellites transmit relatively small amounts of data for applications such as vehicle tracking, fleet management, infrastructure monitoring and location reporting while maintaining low power consumption. The network already supports several of parent company Geely’s connected-vehicle technologies, allowing vehicles to stay connected in areas where conventional mobile coverage is unavailable. With the completion of the 72-satellite constellation, Geespace now intends to launch 264 additional satellites during the second phase to expand network capacity and support more commercial applications. Expanding China’s commercial...",
+        "imageUrl": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/Geely-constellation-satellite-launch.jpg"
+      },
+      "score": 5,
       "category": "science",
-      "reason": "Euclid finds ten candidate stellar streams in Milky Way",
-      "keptOn": "2026-12-23"
+      "reason": "Satellite deployment with only a target user count",
+      "keptOn": "2026-12-28"
+    },
+    {
+      "item": {
+        "id": "2aec36b3b8ab",
+        "title": "Beneath Mozambique’s coastal waters, an old forest floor has a new role",
+        "url": "https://www.earth.com/science/beneath-mozambiques-coastal-waters-an-old-forest-floor-has-a-new-role/",
+        "sourceId": "earth-com",
+        "sourceName": "Earth.com",
+        "rssCategories": [
+          "Science"
+        ],
+        "publishedAt": "2026-12-27T15:18:41.000Z",
+        "description": "Off Mozambique, reefs made from the remains of drowned forests support juvenile fish and a diversity of small fish comparable to a nearby coral reef.",
+        "detail": "In two to four meters of water off the Bazaruto Archipelago, divers found hard, dark platforms rising from a seabed of shifting sand. Each platform was a peat reef. The platforms are made of peat, the compressed remains of coastal forests and swamps that rising seas flooded. The peat dates back roughly 300 to 5,000 years. Waves later swept away the sand covering it. Seagrass grows on them. Lobsters and oysters live in their cracks. Juvenile snapper shelter there. The researchers recorded 26 to 36 species of small fish at each of the three peat reefs. The work was done by the Bazaruto Center for Scientific Studies Ocean Observatory in Mozambique, with collaborators in the UK, US and Canada. How a forest becomes a peat reef The sequence is slow and entirely passive. Coastal forests and swamps accumulate peat over centuries. Sea level rises and floods them. This process began thousands of years ago here and has not stopped. Sand buries the peat. Then wave action, sometimes over long periods, scours the sand away and leaves the compressed plant matter exposed as a solid platform on the sea floor. At that point marine organisms treat it like any other hard surface, because on this coast hard surfaces are the scarce resource. “What was once a forest floor is now a nursery for reef fish . We were surprised by how much life these ancient peat deposits support, and how many species move between them and the coral reefs nearby,” said lead author Mario Lebrato, co-founder of the observatory. “This coastline has very little natural hard seabed, mostly shifting sand. When rising seas expose these old peat layers, they create a rare, solid habitat where marine life can settle, hide, and feed.” Radiocarbon dating put the peat between about 300 and 5,000 years old. Chemical analysis confirmed most of the material came from terrestrial plants and trees. In some samples, organic carbon makes up as much as 40 percent of the dry weight. What lives there The team surveyed three peat...",
+        "imageUrl": "https://cff2.earth.com/media-2026/2026/12/27102434/Mozambique-peat-reefs-1.jpg"
+      },
+      "score": 5,
+      "category": "planet",
+      "reason": "Reef habitat discovery; real but limited scale and no numbers",
+      "keptOn": "2026-12-28"
+    },
+    {
+      "item": {
+        "id": "92064f1aa8a6",
+        "title": "New method tracks how much air pollution people breathe, not just what’s in the air",
+        "url": "https://interestingengineering.com/innovation/wearable-sensors-track-air-pollution-holtair",
+        "sourceId": "interesting-engineering",
+        "sourceName": "Interesting Engineering",
+        "rssCategories": [
+          "Innovation"
+        ],
+        "publishedAt": "2026-12-27T14:30:00.000Z",
+        "description": "A new technique integrates air pollution data with information on people’s respiration and movement to...",
+        "detail": "A new technique integrates air pollution data with information on people’s respiration and movement to assess indoor and outdoor personal exposure to air pollution. Scientists at Politecnico di Milano have developed such a technique to assess how much air pollution individuals breathe. This goes further than simply providing information on air pollution in particular areas. The technology is made possible by a method recently patented by the team at the Respiratory Analysis Lab (LaRes) of the Department of Electronics, Information and Bioengineering (DEIB), coordinated by Professor Andrea Aliverti. It assesses how much air pollution is inhaled by individuals as they undertake different activities. While air pollution is routinely measured at various fixed locations, these do not indicate how much air people breathe. This becomes important, for example, where people travel between different locations and alter their activity. Calculating individual exposure to air pollutants An individual’s pollution intake is affected by the level of air pollutants and the amount of air they breathe, referred to as minute ventilation. For instance, a person running can breathe in much more air than someone sitting still in the same area. The new technique combines information on minute ventilation with air pollution information provided by wearable sensors to assess ambient air pollution and personal intakes. Information on respiration, heart rate, and the type and extent of physical activity, together with personal information, can be obtained. Such information could then be used by wearable devices to provide continuous assessments of personal exposure to air pollution outside and inside buildings. Fixed air pollution monitoring sites do not fully cover outdoor areas and are not available indoors. Consequently, they cannot indicate how an individual’s exposure varies as they go from one location to another. Respiration information provides an alternative means of evaluating...",
+        "imageUrl": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/holt-air.jpg"
+      },
+      "score": 5,
+      "category": "science",
+      "reason": "New measurement method; real but ordinary, no striking number",
+      "keptOn": "2026-12-28"
+    },
+    {
+      "item": {
+        "id": "00acb9fc999f",
+        "title": "Leisure-time exercise linked to lower risk of depression, anxiety and PTSD",
+        "url": "https://medicalxpress.com/news/2026-12-leisure-linked-depression-anxiety-ptsd.html",
+        "sourceId": "medicalxpress",
+        "sourceName": "Medical Xpress",
+        "rssCategories": [
+          "Fitness & Physical activity"
+        ],
+        "publishedAt": "2026-12-27T13:00:02.000Z",
+        "description": "The various health benefits of physical activity are widely known and well-documented. In addition to helping with weight management and improving the function of the heart, lungs, muscles and bones, exercise can improve people's mood and contribute to their mental health.",
+        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/study-links-physical-a-1.jpg"
+      },
+      "score": 5,
+      "category": "wellbeing",
+      "reason": "Exercise and mental health link; no numbers stated",
+      "keptOn": "2026-12-28"
+    },
+    {
+      "item": {
+        "id": "de05bc243fb3",
+        "title": "At cold seeps in Pacific trenches, tube worms and mussels live crammed together at up to 5,000 per square meter",
+        "url": "https://www.earth.com/animals/at-cold-seeps-in-a-pacific-trench-tube-worms-and-mussels-pack-in-at-up-to-5000-per-square-meter/",
+        "sourceId": "earth-com",
+        "sourceName": "Earth.com",
+        "rssCategories": [
+          "Animals"
+        ],
+        "publishedAt": "2026-12-27T13:00:00.000Z",
+        "description": "Scientists discover thriving deep-sea ecosystems in Pacific trenches, where tube worms and mussels survive nearly 6 miles below the surface.",
+        "detail": "Deep in two trenches of the northwest Pacific, a crewed submersible found stretches of seafloor crowded with life. Tube worms and mussels covered patches of mud where chemicals seep up from below. The communities stretch along about 1,550 miles (2,500 kilometers) of the Kuril-Kamchatka and western Aleutian trenches. They sit at depths of roughly 19,000 to 31,300 feet (5,800 to 9,533 meters). These animals live on chemical energy rather than sunlight. At some cold seeps, colonies reach up to about 465 individuals per square foot (5,000 per square meter). A dive into the hadal zone The expedition was led by the Chinese Academy of Sciences’ Institute of Deep-sea Science and Engineering ( LSSF ), working with Russian scientists. The team used the crewed submersible Fendouzhe , whose name means “Striver.” Hadal trenches are the deepest parts of the ocean, running from about 20,000 to 36,000 feet (6,000 to 11,000 meters) down. The lowest new site lies nearly 6 miles (9.5 kilometers) below the surface. Fendouzhe made 23 dives during the expedition, according to the University of Southern Denmark . On 19 of them, its three-person crew saw vast areas teeming with life. The findings appeared in 2025 in a study by 36 researchers from China, Russia and elsewhere, led by Xiaotong Peng and Mengran Du. A separate German-led expedition, redirected to the eastern Aleutian Trench, found no extensive chemosynthetic ecosystems there, the university reports. Worms and mussels in the dark The communities are dominated by siboglinid tube worms, a group of polychaete worms, and by bivalves such as mussels. The researchers traced them across both trenches. The most striking colonies were made up of white mussels and of worms with bright red, hemoglobin-rich tentacles. The densest colonies grew at cold seeps. There, methane and hydrogen sulfide leak from the seafloor and feed microbes that support the animals. Some of those microbes drift free in the mud, while others “exist in symbiosis...",
+        "imageUrl": "https://cff2.earth.com/media-2026/2026/12/27001041/Deep-sea-life-at-cold-seeps-Bureau-of-Ocean-Energy-Management-BOEM_1m.jpg"
+      },
+      "score": 5,
+      "category": "planet",
+      "reason": "Deep-sea seep ecosystems; striking density but narrow scale",
+      "keptOn": "2026-12-28"
+    },
+    {
+      "item": {
+        "id": "51b592e73d1a",
+        "title": "Human skin inspires an ingenious new coating that fights fire and repels water",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261220235618.htm",
+        "sourceId": "sciencedaily-science",
+        "sourceName": "ScienceDaily",
+        "rssCategories": [],
+        "publishedAt": "2026-12-27T11:04:16.000Z",
+        "description": "Inspired by human skin, researchers have engineered a waterproof, flame-retardant coating that dramatically reduces heat release and slows the growth of fires. The durable spray-on material could transform fire protection for everything from fabrics and cardboard to flexible devices."
+      },
+      "score": 5,
+      "category": "science",
+      "reason": "Lab coating inspired by skin; not yet deployed or counted",
+      "keptOn": "2026-12-28"
     },
     {
       "item": {
@@ -492,26 +659,6 @@
     },
     {
       "item": {
-        "id": "1ef5c2e5ad3b",
-        "title": "57,000-year-old bones challenge cannibalism explanation for Neanderthal cut marks",
-        "url": "https://interestingengineering.com/culture/neanderthal-bone-hint-ritual",
-        "sourceId": "interesting-engineering",
-        "sourceName": "Interesting Engineering",
-        "rssCategories": [
-          "Culture"
-        ],
-        "publishedAt": "2026-12-26T15:08:40.000Z",
-        "description": "Neanderthals removed flesh from their dead around 57,000 years ago, though they did not cut...",
-        "detail": "Neanderthals removed flesh from their dead around 57,000 years ago, though they did not cut them as they did reindeer, a new study finds. The conclusion is based on 13 Neanderthal long-bone fragments recovered from a single archaeological site. A team led by Marie-Cécile Soulier from the National Centre for Scientific Research (CNRS) in France studied both Neanderthal and reindeer bones recovered from Les Pradelles, a prehistoric hunting site in southwestern France. The team recorded the number, length and orientation of the cuts made on the bones and studied breakages. Around one in five cuts on the reindeer bones were made along their length, a pattern associated with slicing off large pieces of meat for drying. None of the Neanderthal bones had such cuts. However, 92 percent of Neanderthal long-bone fragments had cut marks, compared with 59 percent of reindeer long-bone fragments. How Neanderthal bones differed Such a high proportion of cut-marked bones is unusual in animal butchery, according to the researchers. They suggest that Neanderthals may have defleshed bodies without eating them. Each Neanderthal long-bone fragment had around 16 cuts on average, around four times as many as each reindeer fragment. The researchers also analyzed cuts by bone area and found about 50 percent more on Neanderthal bones for three of the four bone types. However, the reindeer bones came from one sediment layer, while the Neanderthal bones came from several. The American Association for the Advancement of Science , which publishes the journal, said in a news release that the Neanderthal remains were predominantly skull bones, whereas reindeer remains were mostly limb bones. Many of the reindeer bones seem to have been crushed, likely to extract the bone marrow. Neanderthal bones were bigger on average and it was less clear whether attempts were made to extract bone marrow. Most evidence of purposeful breakage in the Neanderthal remains was on skulls, which may be linked to...",
-        "imageUrl": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/Site.jpg"
-      },
-      "score": 5,
-      "category": "learning",
-      "reason": "Neanderthal burial finding, modest scale and interest",
-      "keptOn": "2026-12-27"
-    },
-    {
-      "item": {
         "id": "a3fe0c1f2d43",
         "title": "Wild bees do best in grasslands full of flowers where grazing is kept light",
         "url": "https://www.earth.com/animals/wild-bees-do-best-in-grasslands-full-of-flowers-where-grazing-is-kept-light/",
@@ -655,22 +802,6 @@
     },
     {
       "item": {
-        "id": "8bd18a8d71a5",
-        "title": "16,000 whales have found an unexpected feeding paradise in the Arctic",
-        "url": "https://www.sciencedaily.com/releases/2026/12/261215225731.htm",
-        "sourceId": "sciencedaily-science",
-        "sourceName": "ScienceDaily",
-        "rssCategories": [],
-        "publishedAt": "2026-12-25T15:33:18.000Z",
-        "description": "Rising ocean temperatures and disappearing sea ice have turned East Greenland into an unexpected feeding paradise for thousands of baleen whales. While these enormous newcomers are benefiting from a shifting abundance of fish, their arrival could dramatically reshape the Arctic food web."
-      },
-      "score": 5,
-      "category": "animals",
-      "reason": "Whale numbers large, but tied to warming; not a recovery",
-      "keptOn": "2026-12-26"
-    },
-    {
-      "item": {
         "id": "65baa215b212",
         "title": "JWST finds moons and magnetic flares around young planets in the Orion Nebula Cluster",
         "url": "https://www.thebrighterside.news/post/jwst-finds-moons-and-magnetic-flares-around-young-planets-in-the-orion-nebula-cluster/",
@@ -711,250 +842,6 @@
       "score": 5,
       "category": "science",
       "reason": "Telescope survey of young worlds; possible moons still unconfirmed",
-      "keptOn": "2026-12-26"
-    },
-    {
-      "item": {
-        "id": "a0464fcf93c8",
-        "title": "Solar-powered sponge removes up to 98% of microplastics and over 90% of pollutants",
-        "url": "https://interestingengineering.com/science/solar-powered-sponge-microplastics-lake-water",
-        "sourceId": "interesting-engineering",
-        "sourceName": "Interesting Engineering",
-        "rssCategories": [
-          "Science"
-        ],
-        "publishedAt": "2026-12-25T14:05:00.000Z",
-        "description": "Researchers at Wuhan University in China have developed a sponge that removes microplastics, as well...",
-        "detail": "Researchers at Wuhan University in China have developed a sponge that removes microplastics, as well as various chemicals that may be bound to them, from lake water. It also enables plastics to be released for further reuse following treatment using solar energy. Testing carried out with water from Yuehu Lake, Wuhan, showed that the sponge removed between 89% and 98% of polystyrene plastics added to the water by scientists. For different chemicals, pollutant levels were reduced by between 83% and 98% per gram of plastic. Microplastics can absorb a variety of substances such as dyes and medicines. As a result, plastics may require treatment to remove such substances before reprocessing. To overcome this problem, scientists from Wuhan created a sponge that removes microplastics and treats some of the associated pollutants using solar energy. Chitin, a natural substance, is used in the sponge to capture plastics. However, pollutants can adhere to the chitin and block areas where plastics might attach. Light-sensitive components were incorporated to assist in removing such pollutants. Solar energy helps remove chemicals trapped on captured microplastics Fangtian Liu and others positioned thin layers of carbon nitride between chitin layers and included tiny particles of titanium dioxide. The combination was then freeze-dried to create a pale yellow sponge. When exposed to light, both components generate short-lived “active oxygen” species that destroy pollutants adsorbed onto the sponge. This cleans both the plastics and the sponge. Scientists analyzed polystyrene plastics one-thousandth of a millimeter in size and 13 different pollutants. By analyzing each pollutant separately they were able to assess how well the sponge worked for different pollutants. Although least effective at removing nonylphenol, the sponge still removed around 70% of plastics and associated pollutants. Following laboratory analysis that confirmed that pollutants could be removed by more than...",
-        "imageUrl": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/IE-ABxKK-15-1.jpg"
-      },
-      "score": 5,
-      "category": "planet",
-      "reason": "Striking lab sponge figure, but early research with no scale",
-      "keptOn": "2026-12-26"
-    },
-    {
-      "item": {
-        "id": "70167f52b015",
-        "title": "Former coal waste dump becomes 85 MW solar farm, spans 127 American football fields",
-        "url": "https://interestingengineering.com/energy/coal-dump-becomes-solar-farm",
-        "sourceId": "interesting-engineering",
-        "sourceName": "Interesting Engineering",
-        "rssCategories": [
-          "Energy"
-        ],
-        "publishedAt": "2026-12-25T14:04:22.000Z",
-        "description": "An abandoned coal ash and slag dump has recently gotten a makeover after an energy...",
-        "detail": "An abandoned coal ash and slag dump has recently gotten a makeover after an energy company in Romania turned it into a massive 85.4-megawatt (MW) solar power plant the size of 127 American football fields. The solar farm, known as Helios, was developed by Enevo Group for Unigea Solar Projects Romania, based in the country’s capital. It is reportedly Eastern Europe’s largest east-west-oriented photovoltaic power plant. It has approximately 140,000 photovoltaic modules and occupies about 168 acres (68 hectares) of former industrial land near the city of Arad. According to the company, it was previously used for the disposal of ash and slag, generated by CET Arad, a coal-fired heat and power plant which has been inactive for over 10 years. “The 85.35 MWp Helios solar farm, which we delivered for Unigea Solar Projects Romania on the former ash and slag disposal site of the CET Arad combined heat and power plant, is now fully operational,” the company said in a LinkedIn post. From coal to solar Expected to produce about 100 gigawatt-hours (GWh) of renewable electricity a year, the solar farm has 258 inverters and nine transformer stations . Because it is east-west oriented, it requires 10 percent less land than south-facing solar plants. This means it can fit more solar panels on the same piece of land and produce electricity more evenly throughout the day. The engineering, procurement, and construction (EPC) work was carried out entirely by Enevo Group. “Our scope of work encompassed full EPC execution, including the 110/33 kilovolt [kV] substation,” the company pointed out. The solar farm’s construction began in August 2025 and was completed by May the following year. The plant received its operational license in October. “Following commissioning, our involvement extends to dispatch, operations and maintenance, reflecting our integrated capabilities across the full lifecycle of energy infrastructure projects,” Enevo Group added. Restoring industrial sites Abandoned...",
-        "imageUrl": "https://www.youtube.com/embed/ulp-qoGZMdw"
-      },
-      "score": 5,
-      "category": "energy",
-      "reason": "Repurposed coal dump becomes solar farm; ordinary project switched on",
-      "keptOn": "2026-12-26"
-    },
-    {
-      "item": {
-        "id": "9585bd629f42",
-        "title": "Redesigned mixer clears 98% of tiny air bubbles from thick liquids in just 10 minutes",
-        "url": "https://interestingengineering.com/science/japan-mixer-trapped-bubbles-material",
-        "sourceId": "interesting-engineering",
-        "sourceName": "Interesting Engineering",
-        "rssCategories": [
-          "Science"
-        ],
-        "publishedAt": "2026-12-25T13:30:00.000Z",
-        "description": "Scientists at Japan’s Nagoya Institute of Technology have developed a novel way of removing bubbles...",
-        "detail": "Scientists at Japan’s Nagoya Institute of Technology have developed a novel way of removing bubbles from viscous liquids, a problem that can occur with a range of materials such as those used to make polymers, and in chemical and slurry processes. Tiny air bubbles can get trapped inside these materials during mixing, and are unable to reach the top of the liquid due to high viscosity and yield stress. Air bubbles can affect the properties of products made using such liquids. Current techniques for removing bubbles include vacuum degassing, centrifugal separation, and ultrasonic or mechanical vibration. However, these may not work well for viscous liquids. The new technique uses naturally formed gas pockets that form behind mixer blades. Scientists altered mixers so that bubbles were attracted to and collected in these pockets and then removed from the liquid, without using any dedicated bubble removal system. The work was led by Assistant Professor Haruki Furukawa and included Professor Yoshihito Kato, Deng Xueer, Rikuto Denaga and Kaho Ikeda from the Department of Life Science and Applied Chemistry at Nagoya Institute of Technology (NITech), Japan. Additional contributors were Shinsuke Asayama and Norihiro Morikawa of Nippon Sosey Kogyo Co. Ltd., Japan, and Dr. Hyun-Gi Koh from Hongik University, South Korea. Gas pockets help capture tiny air bubbles As a mixer rotates within a viscous liquid, a low-pressure area develops behind the mixer blades and a gas pocket is created. Small bubbles are attracted to these pockets and come together to form bigger bubbles . When the mixer is turned off, the gas pockets separate from the mixer blades and float to the top of the liquid, taking the bubbles with them. “We wanted to explore whether naturally forming gas cavities could be used to collect and remove bubbles trapped in highly viscous liquids,” says Dr. Furukawa. Scientists analyzed Rushton turbines, concave turbines, and dual impellers. They then redesigned an existing...",
-        "imageUrl": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/air-bubbles-gel.jpg"
-      },
-      "score": 5,
-      "category": "science",
-      "reason": "Clever industrial fix, but scale and everyday impact are unclear",
-      "keptOn": "2026-12-26"
-    },
-    {
-      "item": {
-        "id": "0a173907e90e",
-        "title": "Dust caught high above Earth holds a clue to ancient water beyond Neptune",
-        "url": "https://www.earth.com/space/dust-caught-high-above-earth-holds-a-clue-to-ancient-water-beyond-neptune/",
-        "sourceId": "earth-com",
-        "sourceName": "Earth.com",
-        "rssCategories": [
-          "Space"
-        ],
-        "publishedAt": "2026-12-25T12:57:51.000Z",
-        "description": "Clay in 12 Kuiper Belt dust grains points to ancient water rich in heavy oxygen, a distant reservoir that Saturn may have kept apart.",
-        "detail": "Every molecule of water has one oxygen atom, but oxygen atoms don’t all weigh the same. Oxygen comes in three stable forms, and two of them are heavier than the common one. Dust caught high in Earth’s stratosphere suggests that water beyond Neptune once held more heavy oxygen than Earth’s oceans do. The dust came from the Kuiper Belt , a ring of icy bodies past Neptune’s orbit. Researchers studied 12 dust particles that contained clay minerals formed when water reacted with rock. The mix of oxygen isotopes in the dust suggests that the water was rich in heavier forms of oxygen. Lindsay Keller, a planetary scientist in the Astromaterials Research and Exploration Science division at NASA’s Johnson Space Center , led the analysis with colleagues at Johnson and at UCLA . In an interview with Earth.com, Keller was asked what was most surprising about the particles. “These particles are real survivors!” Keller said. “They survived in space for millions of years as they slowly spiraled in towards the Sun. They didn’t get ejected from the solar system by Jupiter or destroyed by collisions with other grains.” Dust caught in the stratosphere Dust shed by comets and asteroids slowly spirals in toward the Sun. Many of the particles are small and light enough to pass through Earth’s atmosphere without melting, and NASA aircraft collect them at high altitude. The 12 particles in this study are tiny, each no more than about a thousandth of an inch (10 to 30 micrometers) across. Inside the particles, rare crystals that water never altered carry tracks left by energetic particles from solar flares. The tracks are about 100 times denser than expected for dust from the asteroid belt or from Jupiter-family comets. Dust with that many tracks must have come from the outer solar system, and Keller’s earlier work tied it to the Kuiper Belt. By some estimates, that belt supplies up to a quarter of the dust reaching the inner solar system. Clay that needed liquid water Under the electron...",
-        "imageUrl": "https://cff2.earth.com/media-2026/2026/12/25075447/Kuiper-Belt-water.jpg"
-      },
-      "score": 5,
-      "category": "science",
-      "reason": "Real finding about ancient water, but niche and not striking",
-      "keptOn": "2026-12-26"
-    },
-    {
-      "item": {
-        "id": "39d7a09764f1",
-        "title": "Scientists capture first-ever recording of the brain at the time of death",
-        "url": "https://www.thebrighterside.news/post/scientists-capture-first-ever-recording-of-the-brain-at-the-time-of-death/",
-        "sourceId": "the-brighter-side-of-news",
-        "sourceName": "The Brighter Side of News",
-        "rssCategories": [
-          "Discoveries",
-          "Global Good",
-          "Good News",
-          "Health",
-          "brain death",
-          "Brain Waves",
-          "Cardiac Arrest",
-          "Consciousness",
-          "dreaming",
-          "dying brain",
-          "EEG",
-          "gamma oscillations",
-          "Health News",
-          "life review",
-          "Medical Good News",
-          "medical research",
-          "memory recall",
-          "near-death experience",
-          "Neuroscience",
-          "neurosurgery",
-          "Research",
-          "Science",
-          "traumatic brain injury"
-        ],
-        "publishedAt": "2026-12-25T12:51:00.000Z",
-        "description": "A rare EEG recording captured coordinated brain-wave changes around cardiac arrest, including gamma activity linked with memory and dreaming. The single case cannot show what the patient experienced.",
-        "detail": "Key Takeaways Continuous EEG captured coordinated brain-wave activity around cardiac arrest in an 87-year-old patient with traumatic brain injury. Gamma activity and cross-frequency coupling changed near death in patterns associated with memory, dreaming and conscious processing. The findings offer a possible mechanism for reported life reviews, but they come from one medically complex case and cannot prove what a person experiences while dying. The electrical activity of a brain does not necessarily disappear at the instant the heart stops. In a rare clinical recording, researchers observed organized changes in several brain-wave bands before and after cardiac arrest, including patterns linked in living people with memory retrieval, dreaming and attention. The recording came from an 87-year-old patient being monitored for seizures after a traumatic subdural hematoma. During continuous electroencephalography, or EEG, the patient suffered a heart attack and died. Because the equipment was already running, the team captured a short window that is almost impossible to study under controlled conditions. Researchers led by Ajmal Zemmar, a neurosurgeon at the University of Louisville , analyzed 900 seconds of brain activity around the event. Their findings, published in Frontiers in Aging Neuroscience , suggest that some coordinated neural activity can persist during the transition to death. They do not establish that the patient experienced a panoramic memory replay, or that the same pattern occurs in healthy brains. Axial and coronal non-contrast CT scans reveal acute subdural hematomas on both sides of the brain, with greater compression on the left, where the hematoma reaches a maximum thickness of 1.5 cm. (CREDIT: Frontiers in Aging Neuroscience) A rare recording at the edge of life EEG measures voltage changes produced by large groups of neurons. Researchers divide the signal into frequency bands because different rhythms tend to become more prominent during...",
-        "imageUrl": "https://www.thebrighterside.news/uploads/2026/12/brain-main.png?auto=webp"
-      },
-      "score": 5,
-      "category": "science",
-      "reason": "Striking brain recording, but a single case with no scale",
-      "keptOn": "2026-12-26"
-    },
-    {
-      "item": {
-        "id": "68a48020a6a7",
-        "title": "Chinese scientists achieve 21.51% efficiency in solar modules using 15-second process",
-        "url": "https://interestingengineering.com/energy/15-second-annealing-technique-for-solar-modules",
-        "sourceId": "interesting-engineering",
-        "sourceName": "Interesting Engineering",
-        "rssCategories": [
-          "Energy"
-        ],
-        "publishedAt": "2026-12-25T12:17:23.000Z",
-        "description": "Chinese researchers have developed a rapid heating technique that could help perovskite solar technology move...",
-        "detail": "Chinese researchers have developed a rapid heating technique that could help perovskite solar technology move closer to large-scale manufacturing. The study showed the technique on a small solar module that achieved 21.51 percent efficiency, with significantly lower efficiency losses during scale-up. The technique, called pulse-group annealing, controls how light energy is delivered to perovskite films during processing. It reduces the time needed for annealing to just 15 seconds while improving film quality and device stability, according to researchers. The research was led by Prof. Ge Ziyi and Prof. Yang Mengjin at the Ningbo Institute of Materials Technology and Engineering (NIMTE) of the Chinese Academy of Sciences (CAS), in collaboration with researchers from the University of Science and Technology of China. Scaling up perovskite solar cells remains a challenge Perovskite solar cells have been of interest as a potential alternative to conventional solar technology given their high power conversion efficiency (PCE) and the potential for lower manufacturing costs. Small-area perovskites have already hit a certified efficiency of 28 percent. However, translating that performance into larger modules is very difficult. Manufacturing larger devices often introduces defects and reduces efficiency. Conventional thermal annealing, which helps perovskite form the right crystal structure, takes 10 to 30 minutes, slowing industrial-scale production. Intense pulsed light annealing is a faster alternative. The problem with using a single high power pulse is that it leads to very uncontrolled temperature changes which in turn leads to poor film quality and essentially limits the practicality of the technology. Five light pulses control the heating process To address these problems, the researchers developed a pulse-group strategy that controls the timing of energy delivery. Instead of applying one continuous 2,500-microsecond pulse, the technique divides it into five...",
-        "imageUrl": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/Solar-module.jpg"
-      },
-      "score": 5,
-      "category": "science",
-      "reason": "Solar efficiency lab result, promising but not yet deployed",
-      "keptOn": "2026-12-26"
-    },
-    {
-      "item": {
-        "id": "a851afec1b9c",
-        "title": "No batteries required: Wood created that emits its own light",
-        "url": "https://newatlas.com/biology/scientists-create-wood-emits-own-light/",
-        "sourceId": "new-atlas",
-        "sourceName": "New Atlas",
-        "rssCategories": [],
-        "publishedAt": "2026-12-25T12:03:00.000Z",
-        "description": "Few interior decorating trends involve encouraging your furniture to rot. Yet giving a wood-munching fungus free rein over your timber could one day lend your home an otherworldly ambiance, with scientists from the Swiss Federal Laboratories for Materials Science and Technology (Empa) finding a way to make wood glow in the dark without turning it into expensive compost. Continue Reading Category: Biology, Science Tags: Bioluminescence, Wood, Fungus, Light, nature, Lighting, Fiber",
-        "imageUrl": "https://assets.newatlas.com/dims4/default/3d89ffe/2147483647/strip/true/crop/2000x1500+0+0/resize/1280x960!/format/webp/quality/85/?url=https%3A%2F%2Fnewatlas-brightspot.s3.ap-southeast-2.amazonaws.com%2Fad%2F97%2Fd33f4574495689d82c7637b5feda%2Fglowing-wood-hero.jpg"
-      },
-      "score": 5,
-      "category": "science",
-      "reason": "Glowing wood invention; clever but no scale",
-      "keptOn": "2026-12-26"
-    },
-    {
-      "item": {
-        "id": "56226fee2fb1",
-        "title": "Handel's 'Messiah' now has a Spanish version meant to reach more people",
-        "url": "https://www.npr.org/2026/12/24/nx-s1-6077483/handels-messiah-now-has-a-spanish-version-meant-to-reach-more-people",
-        "sourceId": "npr-goats-soda",
-        "sourceName": "NPR Goats and Soda",
-        "rssCategories": [],
-        "publishedAt": "2026-12-24T22:16:32.000Z",
-        "description": "Handel's \"Messiah\" now has a libretto in Spanish. The ensemble that sings it says it's a way the masterpiece can speak to more Americans."
-      },
-      "score": 5,
-      "category": "learning",
-      "reason": "Cultural translation, real but modest in reach and impact",
-      "keptOn": "2026-12-25"
-    },
-    {
-      "item": {
-        "id": "fc7f72efe947",
-        "title": "A new dinosaur discovery adds a piece to the evolutionary puzzle",
-        "url": "https://www.npr.org/2026/12/24/nx-s1-6083885/a-new-dinosaur-discovery-adds-a-piece-to-the-evolutionary-puzzle",
-        "sourceId": "npr-science",
-        "sourceName": "NPR",
-        "rssCategories": [],
-        "publishedAt": "2026-12-24T21:58:10.000Z",
-        "description": "Researchers at Johns Hopkins University have found a new dinosaur that sheds new light on the link between the prehistoric creatures and birds."
-      },
-      "score": 5,
-      "category": "science",
-      "reason": "New dinosaur links to birds; modest scale",
-      "keptOn": "2026-12-25"
-    },
-    {
-      "item": {
-        "id": "9a2c4ab75065",
-        "title": "JWST spots 'The Bazaar,' a group of early galaxies taking shape as a galaxy cluster core",
-        "url": "https://phys.org/news/2026-12-jwst-bazaar-group-early-galaxies.html",
-        "sourceId": "physorg",
-        "sourceName": "Phys.org",
-        "rssCategories": [
-          "Galaxies & Cosmology"
-        ],
-        "publishedAt": "2026-12-24T20:20:05.000Z",
-        "description": "Astronomers have found a compact group of five galaxies at redshift 3.74, nicknamed \"The Bazaar.\" Just 1.7 billion years after the Big Bang, this group appears to be assembling into a brightest cluster galaxy (BCG). Observed with the James Webb Space Telescope (JWST), the system contains a massive central galaxy and several close companions, including a gas-rich merging galaxy hosting an active black hole. The discovery paper was posted to the arXiv preprint server on Dec. 8.",
-        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/jwst-spots-the-bazaar.jpg"
-      },
-      "score": 5,
-      "category": "science",
-      "reason": "Early galaxy group; specialist finding needing jargon",
-      "keptOn": "2026-12-25"
-    },
-    {
-      "item": {
-        "id": "50a626c31a5b",
-        "title": "FDA authorizes 2 tests to screen urine for xylazine",
-        "url": "https://medicalxpress.com/news/2026-12-fda-authorizes-screen-urine-xylazine.html",
-        "sourceId": "medicalxpress",
-        "sourceName": "Medical Xpress",
-        "rssCategories": [],
-        "publishedAt": "2026-12-24T19:40:01.000Z",
-        "description": "The U.S. Food and Drug Administration has granted the first marketing authorizations for two urine-based drugs-of-abuse tests to detect the veterinary sedative xylazine.",
-        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2022/lab-tests.jpg"
-      },
-      "score": 5,
-      "category": "health",
-      "reason": "Test authorization, useful but modest reach",
-      "keptOn": "2026-12-25"
-    },
-    {
-      "item": {
-        "id": "713db5bfb097",
-        "title": "Human brain atlas reveals targets for safer obesity drugs",
-        "url": "https://www.news-medical.net/news/20261224/Human-brain-atlas-reveals-targets-for-safer-obesity-drugs.aspx",
-        "sourceId": "news-medical",
-        "sourceName": "News-Medical",
-        "rssCategories": [],
-        "publishedAt": "2026-12-24T19:34:00.000Z",
-        "description": "A new atlas of cell populations in the human hindbrain, a region critical for regulating appetite and food intake, identifies the neurons that carry the receptors targeted by modern obesity drugs.",
-        "imageUrl": "https://www.news-medical.net/image-handler/picture/2017/3/Obesity-Jakub_Cejpek_ead0fb8492f0437f96e9fd842630990c-620x480.jpg"
-      },
-      "score": 5,
-      "category": "health",
-      "reason": "Brain atlas for obesity drugs; early, no striking number",
       "keptOn": "2026-12-26"
     }
   ]
