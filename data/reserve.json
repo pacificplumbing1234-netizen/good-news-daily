@@ -2,40 +2,82 @@
   "items": [
     {
       "item": {
-        "id": "0696ad61852e",
-        "title": "Mexico’s desert ecosystem is healing months after bison reintroduction",
-        "url": "https://www.optimistdaily.com/2026/12/mexicos-desert-ecosystem-is-healing-months-after-bison-reintroduction-2/",
-        "sourceId": "optimist-daily",
-        "sourceName": "The Optimist Daily",
+        "id": "84d714975c45",
+        "title": "New Commercial CT Scanner Design Cuts Patient Radiation Exposure by 90%",
+        "url": "https://www.goodnewsnetwork.org/new-commercial-ct-scanner-design-cuts-patient-radiation-exposure-by-90/",
+        "sourceId": "gnn",
+        "sourceName": "Good News Network",
         "rssCategories": [
-          "Best of 2026",
-          "Climate Action",
-          "Conservation",
-          "Environment",
-          "Trending",
-          "biodiversity",
-          "bison",
-          "bison reintroduction Mexico",
-          "Chihuahuan Desert",
-          "Cuatrociénegas nature reserve",
-          "ecosystem recovery",
-          "Ecosystem Restoration",
-          "keystone species restoration",
-          "Mexico",
-          "Mexico conservation",
-          "Rewilding",
-          "rewilding Chihuahuan Desert",
-          "wildlife"
+          "Science",
+          "Health",
+          "Medicine",
+          "Technology",
+          "China"
         ],
-        "publishedAt": "2026-12-28T00:00:17.000Z",
-        "description": "BY THE OPTIMIST DAILY EDITORIAL TEAM Welcome to the Best of 2026, starting with the stories our readers came back to again and again this year: the ones about the planet. Ecosystems that had been written off made real comebacks in 2026, and the people behind those recoveries rarely relied on one dramatic fix. They […] Mexico’s desert ecosystem is healing months after bison reintroduction first appeared on The Optimist Daily: Making Solutions the News.",
-        "detail": "BY THE OPTIMIST DAILY EDITORIAL TEAM Welcome to the Best of 2026, starting with the stories our readers came back to again and again this year: the ones about the planet. Ecosystems that had been written off made real comebacks in 2026, and the people behind those recoveries rarely relied on one dramatic fix. They worked with local knowledge and long timelines, and they were willing to try things that hadn’t been proven yet. This roundup collects the environmental stories that showed how quickly this beautiful Earth we call home responds once we work with it and not against it. The 200-year absence of bison from Mexico’s Chihuahuan Desert left a gap that most people stopped noticing. Grass accumulated unchecked, soil compacted, fire risk crept upward. Wildlife that depended on the cascade effects of bison grazing gradually disappeared. By the time anyone thought to ask what was missing, the degraded version had become the baseline. Then, in August 2025, three bison were released into El Santuario, a 4,000-hectare (roughly 9,900-acre) section of the Cuatrociénegas nature reserve in Coahuila state. By November, 44 more had joined them. Within months, things started moving. Cuatrociénegas is an unusual place. The 84,000-hectare (about 207,000-acre) reserve holds gypsum dunes, bright blue water pools, and hundreds of plant and animal species, including several classified as critically endangered . UNESCO has recognized it for its biological diversity. The El Santuario section, managed by the Fundación Pro Cuatrociénegas alongside Coahuila’s Museo del Desierto and the Mexican Fund for the Conservation of Nature , is the center of active conservation work there. More than grazers: what bison do to a landscape Gerardo Ruiz Smith, the Fundación’s director, calls bison “landscape architects,” and he means it more literally than it sounds. When bison run, their hooves break up the soil surface, creating small openings that pull in water. That shifts the conditions for plant...",
-        "imageUrl": "https://www.optimistdaily.com/wp-content/uploads/9-9.png"
+        "publishedAt": "2026-12-28T20:30:32.000Z",
+        "description": "Chinese hospitals have started commercial use of photon-counting CT scanners, a substantially improved form of the technology that reduces a patient’s radiation exposure by up to 90%. Developed by Neusoft Medical Systems after a decade of R&D, hospitals in the far north and southeast of China took delivery of the new medical imager after it..."
+      },
+      "score": 6,
+      "category": "health",
+      "reason": "Commercial scanners cut patient radiation up to 90% across Chinese",
+      "keptOn": "2026-12-29"
+    },
+    {
+      "item": {
+        "id": "a8985b27bf61",
+        "title": "Mangroves can add billions of dollars to the value of coastal homes by reducing storm floods",
+        "url": "https://www.earth.com/environment/mangroves-can-add-billions-of-dollars-to-the-value-of-coastal-homes-by-reducing-storm-floods/",
+        "sourceId": "earth-com",
+        "sourceName": "Earth.com",
+        "rssCategories": [
+          "Environment"
+        ],
+        "publishedAt": "2026-12-28T19:02:00.000Z",
+        "description": "Florida mangroves add $14 billion to $18 billion to home values across seven counties by reducing storm flooding, researchers estimate.",
+        "detail": "Mangrove forests along Florida’s coast reduce flooding from storms for the homes behind them. Most estimates of what that protection is worth have counted the storm damage the trees prevent. A new study instead estimated how much mangroves add to the value of the homes they protect. Across seven counties, the sales-based estimate came to $18.08 billion. Figures like these, the authors wrote, give homeowners and others in the housing market a financial reason to help pay for protecting and restoring the trees. Galina Hale, a professor of economics at UC Santa Cruz , worked on the study with five colleagues at the university. Their estimates come from computer models of storms and home prices, and they cover flood protection only. In an interview with Earth.com, Hale was asked what Florida homeowners near mangroves should take from the study. “The main lesson for homeowners is that they need to value the protection and restoration of mangroves and should be willing to contribute funds to these causes since they personally benefit from storm protection mangroves provide to them,” she said. Older estimates counted damage Florida has more than 90% of the mangroves in the United States. Flood risk there is high, and the state holds more than a third of the policies in the National Flood Insurance Program. Earlier studies used the insurance industry’s storm models to estimate how much flood damage mangroves prevent. One found that mangroves in Collier County reduce losses from storm surge by about $67 million in an average year. Hale’s team simulated floods from four sizes of storm, from one expected about every 10 years to one expected every 100. Each flood was modeled with the mangroves in place and with them removed. The researchers then ran 1,000 simulated futures from 2024 through 2100, each with its own random sequence of storms. For each county, they calculated what a typical home would be worth with and without the trees. The older approach counted only how much...",
+        "imageUrl": "https://cff2.earth.com/media-2026/2026/12/26172410/6010-florida-mangroves-homes.jpg"
       },
       "score": 6,
       "category": "planet",
-      "reason": "Mexican desert ecosystem healing after bison return; clear habitat scale",
-      "keptOn": "2026-12-28"
+      "reason": "Florida mangroves add billions in value across seven counties",
+      "keptOn": "2026-12-29"
+    },
+    {
+      "item": {
+        "id": "2e5e4eb91e9a",
+        "title": "US developer completes 1.3 GW Mammoth Solar complex",
+        "url": "https://www.pv-magazine.com/2026/12/28/us-developer-completes-1-3-gw-mammoth-solar-complex/",
+        "sourceId": "pv-magazine",
+        "sourceName": "pv magazine",
+        "rssCategories": [
+          "Applications & Installations",
+          "Agrivoltaics",
+          "Utility-scale"
+        ],
+        "publishedAt": "2026-12-28T12:00:00.000Z",
+        "description": "Doral Renewables has completed its four-phase Mammoth Solar project in Indiana, with 1.3 GW of capacity generating enough electricity to power 250,000 homes and supporting agrivoltaics research led by Purdue University.",
+        "detail": "Mammoth South is now operational, bringing the 1.3 GW Mammoth Solar complex in Indiana fully online, according to developer Doral Renewables. The project broke ground in 2021 and was developed in four phases with Kyuden Energy Partners Corp. (KEPC), a provider of operations and maintenance (O&M), asset management and technical services. Construction began in 2022 on the 400 MW Mammoth North, which came online in 2024. Built on 4,500 acres in Starke County, about 20% of the land is used for solar, with the other 80% remaining green and/or used for growing crops. Construction of the next three phases, Mammoth South and Mammoth Central I and II, began soon after Mammoth North. According to Doral, the project started as a grassroots effort in 2019, culminating in 65 families leasing their land to Doral for the project. Upon decommissioning of the four solar projects, the landowners will receive their land back. In 2021, the company executed a long-term power purchase agreement with AEP Energy, a subsidiary of American Electric Power, which is the sole offtaker of Mammoth North and South. Additional offtakers for electricity from Mammoth Central I and II include Bank of America, PNC Bank, CVS Health and Dietz and Watson. Agrivoltaics is designed as part of each of the projects as part of a research project led by Purdue University under its Midwest Agrivoltaics for Resilient Communities (MARC) initiative. A demonstration zone is located on the Mammoth sites where crop trials, robotics testing and advanced monitoring will evaluate how agrivoltaics can optimize land use and improve agricultural performance. Nextpower is collaborating with the research program by contributing its NX Horizon trackers and proprietary planning software to support agricultural monitoring, performance modeling and resilience testing under challenging weather conditions. Under the solar trackers at Mammoth North, the vegetation management team includes more than 2,000 sheep, kunekune pigs,..."
+      },
+      "score": 6,
+      "category": "energy",
+      "reason": "1.3 GW solar complex completed, powering 250,000 homes",
+      "keptOn": "2026-12-29"
+    },
+    {
+      "item": {
+        "id": "ee7c27b3d6a3",
+        "title": "Rare 140,000-year-old bone reveals new secrets of a mysterious human relative",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261220235624.htm",
+        "sourceId": "sciencedaily-science",
+        "sourceName": "ScienceDaily",
+        "rssCategories": [],
+        "publishedAt": "2026-12-28T09:53:23.000Z",
+        "description": "Scientists have discovered the first known Denisovan forearm bone alongside four other fossils in a cave in Southwest China. Its surprising blend of Neanderthal-like and modern human features offers fresh clues to how these mysterious ancient humans lived and adapted."
+      },
+      "score": 6,
+      "category": "learning",
+      "reason": "First known Denisovan forearm bone changes what we know about",
+      "keptOn": "2026-12-29"
     },
     {
       "item": {
@@ -75,46 +117,6 @@
     },
     {
       "item": {
-        "id": "a18420fdf3a2",
-        "title": "Japan’s SLIM lander finds a lunar rock from deep inside the Moon’s mantle",
-        "url": "https://www.thebrighterside.news/post/japans-slim-lander-finds-a-lunar-rock-from-deep-inside-the-moons-mantle/",
-        "sourceId": "the-brighter-side-of-news",
-        "sourceName": "The Brighter Side of News",
-        "rssCategories": [
-          "Global Good",
-          "Good News",
-          "Space",
-          "Japan Aerospace Exploration Agency",
-          "JAXA",
-          "lunar geology",
-          "lunar mantle",
-          "lunar rocks",
-          "magma ocean",
-          "mantle overturn",
-          "Moon",
-          "Moon formation",
-          "olivine",
-          "Planetary Science",
-          "Research",
-          "Science",
-          "SELENE Kaguya",
-          "Shioli crater",
-          "SLIM lander",
-          "space exploration",
-          "Space News"
-        ],
-        "publishedAt": "2026-12-26T15:07:00.000Z",
-        "description": "Two SLIM studies identify a likely mantle-derived rock and reconstruct how the Moon’s magma ocean crystallized, overturned and partially melted.",
-        "detail": "Key Takeaways Japan’s SLIM lunar lander identified an olivine-rich rock whose composition is consistent with material from the Moon’s mantle. A second study analyzed ten rocks at the landing site and found evidence for magma-ocean crystallization, mantle overturn and later partial melting. The results offer the clearest surface evidence yet for lunar mantle material, but remote measurements cannot replace laboratory analysis of returned samples. The Moon’s mantle is the largest part of its interior, yet scientists have never had a confirmed hand-sized sample from it. Most lunar rocks collected by astronauts came from the crust or were mixed by impacts, leaving the Moon’s earliest internal history dependent on remote measurements and models. Two studies using Japan’s Smart Lander for Investigating Moon, or SLIM, now provide a closer look. One identifies an olivine-rich rock nicknamed Dalmatian that likely formed deep inside the Moon. The other examines a ten-rock assemblage at the landing site to reconstruct how the lunar magma ocean cooled and rearranged the young interior. The papers appear in Science and Science Advances . The findings build on earlier lunar sample studies that have shown how impacts reshape the surface. SLIM adds something different: instruments operating directly on the Moon can connect individual rocks with their local geological setting before the material is disturbed or returned to Earth. That distinction matters for lunar exploration because the most informative rocks may be scattered far from the sites where earlier missions landed. A false-color mosaic of the lunar surface south of Japan’s Smart Lander for Investigating Moon (SLIM), assembled from 333 images captured by its Multi-Band Camera (MBC). (CREDIT: Makiko Ohtake et al, Science Advances 2026) A rock from below the crust The Moon probably began with a global ocean of molten rock. As that ocean cooled, minerals crystallized at different temperatures and separated by density....",
-        "imageUrl": "https://www.thebrighterside.news/uploads/2026/12/lander.png?auto=webp"
-      },
-      "score": 6,
-      "category": "science",
-      "reason": "Lander finds a rock from deep inside the Moon",
-      "keptOn": "2026-12-27"
-    },
-    {
-      "item": {
         "id": "63fd8ac6d280",
         "title": "NASA’s Hubble spots a bizarre galaxy whose center spins sideways",
         "url": "https://www.sciencedaily.com/releases/2026/12/261213035439.htm",
@@ -150,699 +152,688 @@
     },
     {
       "item": {
-        "id": "558f95fb59ef",
-        "title": "Two massive galaxies had already stopped forming stars less than a billion years after the Big Bang",
-        "url": "https://phys.org/news/2026-12-massive-galaxies-stars-billion-years.html",
-        "sourceId": "physorg",
-        "sourceName": "Phys.org",
-        "rssCategories": [
-          "Galaxies & Cosmology"
-        ],
-        "publishedAt": "2026-12-23T13:00:01.000Z",
-        "description": "The James Webb Space Telescope (JWST) has been discovering many bright galaxies that appear to be forming stars vigorously just a few hundred million years after the Big Bang. On the other hand, it has found that some early galaxies have stopped forming stars.",
-        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/2-massive-galaxies-had.jpg"
-      },
-      "score": 6,
-      "category": "science",
-      "reason": "Early galaxies stopped star formation; changes what we know",
-      "keptOn": "2026-12-24"
-    },
-    {
-      "item": {
-        "id": "3ca53c14e317",
-        "title": "Latest updates: BepiColombo's arrival at Mercury",
-        "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/latest-updates-bepicolombo-s-arrival-at-mercury",
-        "sourceId": "esa-space-science",
-        "sourceName": "European Space Agency",
-        "rssCategories": [],
-        "publishedAt": "2026-12-23T09:00:00.000Z",
-        "description": "After eight years of travelling through the inner Solar System, BepiColombo is arriving at Mercury. This page will show the latest updates throughout the mission's arrival.",
-        "imageUrl": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2018/03/separation_of_mercury_magnetospheric_orbiter4/17405666-2-eng-GB/208298/image-thumb__208298__fit_large/Separation_of_Mercury_Magnetospheric_Orbiter.70670267.webp"
-      },
-      "score": 6,
-      "category": "science",
-      "reason": "BepiColombo reaches Mercury after eight-year journey, historic space event",
-      "keptOn": "2026-12-24"
-    },
-    {
-      "item": {
-        "id": "fce454b5ac9c",
-        "title": "A star hurtling around a black hole could reveal where Einstein’s theory breaks down",
-        "url": "https://www.sciencedaily.com/releases/2026/12/261216074042.htm",
-        "sourceId": "sciencedaily-science",
-        "sourceName": "ScienceDaily",
-        "rssCategories": [],
-        "publishedAt": "2026-12-22T19:08:51.000Z",
-        "description": "A newly discovered star hurtling around the Milky Way’s supermassive black hole could push Einstein’s theory of gravity to its limits. Its extreme orbit may help scientists uncover subtle flaws in our understanding of gravity and bring them closer to solving one of the biggest mysteries in physics."
-      },
-      "score": 6,
-      "category": "science",
-      "reason": "New star near black hole could test Einstein's gravity",
-      "keptOn": "2026-12-24"
-    },
-    {
-      "item": {
-        "id": "a671312055e4",
-        "title": "Weight-loss drugs could slow ageing process, say scientists",
-        "url": "https://www.theguardian.com/science/2026/dec/28/weight-loss-drugs-could-slow-ageing-process-say-scientists",
-        "sourceId": "guardian-science",
-        "sourceName": "The Guardian",
-        "rssCategories": [
-          "Weight-loss drugs",
-          "Science",
-          "US news",
-          "World news",
-          "Ageing",
-          "Life expectancy",
-          "Society",
-          "Health",
-          "Obesity"
-        ],
-        "publishedAt": "2026-12-28T11:00:18.000Z",
-        "description": "Studies in animals show GLP-1s have effect on life expectancy independent of their ability to cut body mass Weight-loss drugs have revolutionised health, from type 2 diabetes to obesity and cardiovascular disease. Now researchers say they could influence a fundamental life process: ageing. Medications that mimic GLP-1 and other gut hormones in the body, including Mounjaro, Wegovy and Ozempic, are used in nearly one in 10 homes in the UK, according to a recent survey. The approval of new tablet-based forms this year and a rise in male users is expected to further boost uptake. Continue...",
-        "imageUrl": "https://i.guim.co.uk/img/media/edf292a6f5f15106124c45a083d811dc8760bace/672_0_4368_3494/master/4368.jpg?width=700&quality=85&auto=format&fit=max&s=1ca6e980e55c13d8073844d084d190b2"
-      },
-      "score": 5,
-      "category": "health",
-      "reason": "Animal-study speculation about GLP-1s and ageing; not yet established",
-      "keptOn": "2026-12-28"
-    },
-    {
-      "item": {
-        "id": "4f461fcee312",
-        "title": "Nok head: A 2,500-year-old sculpture from Nigeria made by a lost African culture",
-        "url": "https://www.livescience.com/archaeology/nok-head-a-2-500-year-old-sculpture-from-nigeria-made-by-a-lost-african-culture",
-        "sourceId": "live-science",
-        "sourceName": "Live Science",
-        "rssCategories": [
-          "Archaeology"
-        ],
-        "publishedAt": "2026-12-28T11:00:00.000Z",
-        "description": "Almost nothing is known about the enigmatic Nok culture that lived in central Nigeria two millennia ago, but they left behind dozens of life-size clay sculptures.",
-        "detail": "(Image credit: Cleveland Museum of Art; Andrew R. and Martha Holden Jennings Fund 1995.21 (Public Domain)) QUICK FACTS Name: Nok head What it is: Fired clay statue head Where it is from: Central Nigeria When it was made: Between 500 B.C. and A.D. 200 In the early 20th century, people mining for tin near the village of Nok in central Nigeria stumbled upon a series of ceramic sculptures depicting humans and animals. The life-size clay objects, known collectively as \" Nok terracottas ,\" have been dated to between 500 B.C. and A.D. 200, making them the oldest figural sculptures in sub-Saharan Africa. But almost nothing else is known about the mysterious Nok culture. This ceramic head, in the collection of the Cleveland Museum of Art (CMA), measures about 15 by 8 inches (38 by 20 centimeters). The elongated face has triangular eyes; thin, arched eyebrows; and full lips parted to reveal a hint of teeth. The head — whose gender is unclear — has a distinctive hairstyle consisting of a tilted cap set atop long, finger-like locks that extend over the ears. There is a triangular area on the left cheek that may represent a tattoo or scarification, according to a 1996 article by Margaret Young-Sánchez , then curator of art of the Americas, Africa and Oceania at the CMA. This head was likely once part of a life-size seated figure whose knees were drawn up and whose chin was resting on a forearm. Almost all of the Nok terracottas are hollow and made by coiling clay into the desired shape, then adding hair, beads and other ornaments, according to a 2014 paper by art historian Kira Jones . In many cases, the coiled clay bases were then carved using methods similar to prehistoric African woodworking techniques. Although experts initially assumed that Nok sculptures were made by men, the coil-building and firing techniques used to make them were commonly practiced by women, according to the CMA. But many questions remain about the Nok terracottas and the culture in general. Some of...",
-        "imageUrl": "https://cdn.mos.cms.futurecdn.net/HsXRnrkoP74CTwD7ZTJEzN-1920-80.png"
-      },
-      "score": 5,
-      "category": "learning",
-      "reason": "Vivid ancient sculpture, but a single artifact",
-      "keptOn": "2026-12-28"
-    },
-    {
-      "item": {
-        "id": "9dd6a9738c5f",
-        "title": "JWST detects the pure rotational spectrum of the methyl cation for the first time, with 22 lines toward the Herbig-Haro object HH 168, an Astrophysical Journal Letters study reports",
-        "url": "https://scienceblog.com/jwst-detects-the-pure-rotational-spectrum-of-the-methyl-cation-for-the-first-time-with-22-lines-toward-the-herbig-haro-object-hh-168-an-astrophysical-journal-letters-study-reports/",
-        "sourceId": "scienceblog",
-        "sourceName": "ScienceBlog",
-        "rssCategories": [
-          "Space"
-        ],
-        "publishedAt": "2026-12-28T08:59:00.000Z",
-        "description": "Webb recorded 22 faint infrared lines from CH3+ in the shocked gas of HH 168, a signal the ion can give off only because fast rotation distorts its symmetrical shape.",
-        "detail": "The James Webb Space Telescope has picked up 22 faint infrared lines from the methyl cation, an ion made of one carbon atom and three hydrogen atoms, in a cloud of shocked gas known as Herbig-Haro object HH 168. They are the first detection of the ion’s pure rotational spectrum, the pattern of light it gives off when only its rotation changes. The result was published on December 24 in The Astrophysical Journal Letters by David A. Neufeld of Johns Hopkins University and three colleagues. The finding is unusual because this ion ought to be nearly silent. A molecule normally gives off light as it rotates only if its electric charge is lopsided, a property called a permanent dipole moment. The methyl cation, written CH3+, is flat and symmetrical, so it has none. Fast rotation distorts the ion There is a loophole. When the ion rotates quickly, it is pulled slightly out of shape, and its threefold symmetry breaks. That leaves a very small dipole, enough to permit weak emission that physicists call “forbidden.” The effect grows with the square of the ion’s rotational quantum number, so the fastest rotators have the best chance of being seen. The lines Webb recorded come from ions in extreme rotational states, with quantum numbers from 21 to 36. Their energies correspond to temperatures of about 4,000 to 10,300 kelvin. According to the authors’ accepted manuscript , nobody had published a calculation, a laboratory measurement or a sky search for these lines before. A pattern in the leftovers The team pointed Webb’s Mid-Infrared Instrument at two patches of HH 168 on August 1, 2026. A blind search of the spectra turned up 57 features that matched nothing on the list of known lines. Fourteen of them fell into two neat ladders, with rungs that drew slowly closer together. The spacing fitted the methyl cation. With that clue the researchers could predict where other rungs should sit. They ended up with 22 lines in the first patch, known as knot G, at wavelengths between 10.8..."
-      },
-      "score": 5,
-      "category": "science",
-      "reason": "Niche molecule detection in space; passing scientific detail",
-      "keptOn": "2026-12-28"
-    },
-    {
-      "item": {
-        "id": "f20c7381a1b0",
-        "title": "Scientists Built a Quantum Battery That Charges Faster the Bigger It Gets",
-        "url": "https://www.zmescience.com/science/physics/science-physics-quantum-battery-faster-charging/",
+        "id": "862ecec853c3",
+        "title": "Slow Earthquakes You Can’t Feel Could Hold the Key to Anticipating the Next Big One",
+        "url": "https://www.zmescience.com/science/geology/slow-earthquakes-you-cant-feel-could-hold-the-key-to-anticipating-the-next-big-one/",
         "sourceId": "zme-science",
         "sourceName": "ZME Science",
         "rssCategories": [
-          "Inventions",
-          "News",
-          "Physics",
-          "battery technology",
-          "CSIRO",
-          "energy storage",
-          "quantum batteries",
-          "quantum computing",
-          "quantum mechanics",
-          "quantum physics"
+          "Geology",
+          "News"
         ],
-        "publishedAt": "2026-12-28T06:28:00.000Z",
-        "description": "The strange rules of quantum physics could transform battery technology.",
-        "imageUrl": "https://cdn.zmescience.com/wp-content/uploads/2026/12/Bigger-Quantum-Batteries-Charge-Faster.png"
+        "publishedAt": "2026-12-29T10:35:23.000Z",
+        "description": "Monitoring these silent movements of tectonic plates is enabling seismologists to determine the precise location — and the approximate magnitude — of future major earthquakes",
+        "imageUrl": "https://cdn.zmescience.com/wp-content/uploads/2026/12/central-america-slow-earthquakes.webp"
       },
       "score": 5,
       "category": "science",
-      "reason": "Interesting quantum battery idea, but early lab research with no",
-      "keptOn": "2026-12-28"
+      "reason": "Earthquake research progress; ordinary, no striking number",
+      "keptOn": "2026-12-29"
     },
     {
       "item": {
-        "id": "bbeb70e8f59e",
-        "title": "Humans can adapt to a robotic third thumb almost instantly, showing just how flexible the brain really is",
-        "url": "https://www.earth.com/science/humans-can-adapt-to-a-robotic-third-thumb-almost-instantly-showing-just-how-flexible-the-brain-really-is/",
-        "sourceId": "earth-com",
-        "sourceName": "Earth.com",
+        "id": "546acb07827c",
+        "title": "Intercepting cancer allows us to stop the disease before it even starts",
+        "url": "https://www.newscientist.com/article/2603860-cancer-inception-is-allowing-us-to-stop-the-disease-before-it-even-starts/",
+        "sourceId": "new-scientist",
+        "sourceName": "New Scientist",
         "rssCategories": [
-          "Science"
+          "Cancer",
+          "Health",
+          "Blood",
+          "vaccine"
         ],
-        "publishedAt": "2026-12-27T21:29:11.000Z",
-        "description": "Strap on a robotic Third Thumb and your brain picks up touch signals almost instantly, no sensors needed, and starts mapping the extra digit like a real finger",
-        "detail": "A robotic extra thumb called the Third Thumb has no sensors to detect touch. People wearing it for the first time could still tell soft foam from firm foam through it with their eyes closed. The thumb is strapped to the side of the hand. When it moves, it stretches the skin there, and when it touches an object, the skin picks up the vibration. People feel the ground through their shoes in much the same way. In a new study, people could interpret those signals almost right away. They reported feeling touch through the thumb only after a week of practice. Dr. Lucy Dowdall of the MRC Cognition and Brain Sciences Unit at the University of Cambridge and her colleagues ran the experiments with 102 people. None of them had used the thumb before. “One of our most striking findings was that people didn’t need to learn how to make sense of touch through the Third Thumb,” Dowdall said in an interview with Earth.com. How the extra thumb works Designer Dani Clode, who works with the lab of Cambridge professor Tamar Makin , created the 3D-printed device. It attaches to the pinky side of the right hand, opposite the wearer’s own thumb . Wearers control it with their feet. A pressure sensor sits under each big toe. The left toe controls how far the thumb swings in toward the hand, and the right toe controls how far it bends. The thumb has no sensors that report touch to the wearer. Researchers have tried to give artificial limbs, including prosthetic hands , a sense of touch with electrical stimulation of the nerves or with vibration. Some of those methods need surgery. The Cambridge team asked what the body could pick up with none of that. The signals in the study were the ones that pass from the thumb to the skin it’s strapped against. Beginners judged softness Twenty-two people who had never worn the thumb took two tests. They kept their eyes closed and wore headphones that played white noise. In one test, the thumb pressed down on two pieces of material, one after the other,...",
-        "imageUrl": "https://cff2.earth.com/media-2026/2026/12/27161937/third-thumb-coffee-cup_Dani-Clode-Design_1m.jpg"
+        "publishedAt": "2026-12-29T10:30:00.000Z",
+        "description": "We are starting to use less aggressive, preventative cancer treatments to target people most at risk of some breast, pancreatic and blood cancers before disease even takes hold",
+        "imageUrl": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_324875429.jpg"
       },
       "score": 5,
-      "category": "science",
-      "reason": "Interesting brain flexibility study, but small in scale",
-      "keptOn": "2026-12-28"
+      "category": "health",
+      "reason": "Preventive cancer approach; general concept, no stated numbers",
+      "keptOn": "2026-12-29"
     },
     {
       "item": {
-        "id": "25f9dc49cfb8",
-        "title": "Astronomers merged starlight from two telescopes using a glass chip about an inch wide",
-        "url": "https://www.earth.com/space/astronomers-merged-starlight-from-two-telescopes-using-a-glass-chip-about-an-inch-wide/",
-        "sourceId": "earth-com",
-        "sourceName": "Earth.com",
-        "rssCategories": [
-          "Space"
-        ],
-        "publishedAt": "2026-12-27T20:38:44.000Z",
-        "description": "A glass chip about an inch wide merged starlight from two telescopes on Mount Wilson and detected a star too faint for the system it replaced.",
-        "detail": "Astronomers can see stars in much finer detail by merging the light from several telescopes, so that the telescopes work together like one much larger instrument. On Mount Wilson in California, a glass chip about an inch (a couple of centimeters) across has now done that merging for two telescopes. Thin channels written inside the glass with a laser bring the two beams of starlight together. The instrument built around the chip combined starlight on three observing runs between May 2024 and July 2025. In the last run, it detected a star roughly 100 times fainter in infrared light than the bright star Vega. Aline Dinkelaker of the Leibniz Institute for Astrophysics Potsdam is the study’s lead author. Scientists at Heriot-Watt University in Edinburgh built the chip, and the team included researchers at the University of Cologne . The instrument, called CHARIOT, is a proof of concept. It links only two telescopes at a time, and the authors wrote that its precision on fainter stars still needs to improve. “This is a significant milestone for a research program that began more than 15 years ago,” said Robert Thomson, who developed the chip with Aurélien Benoît at Heriot-Watt. Why starlight gets merged The CHARA Array , run by Georgia State University at Mount Wilson Observatory, has six telescopes. Scientists can link them so that their light waves overlap. The overlapping waves make a pattern of brighter and dimmer light, called fringes, which carries finer detail than one telescope could capture alone. Astronomers call this technique interferometry. They have used it to track stars near the Milky Way’s black hole and find a hidden companion to a giant star. For interferometry to work in this instrument, the two beams must travel paths that match in length to within about 15 millionths of a meter, less than a thousandth of an inch. “Traditionally, combining the light from multiple telescopes requires bulky instruments with complex arrangements of mirrors and lenses,”...",
-        "imageUrl": "https://cff2.earth.com/media-2026/2026/12/26222040/5148-bright-star-vega.jpg"
+        "id": "6f8b4a2ac96b",
+        "title": "NUS team builds CRISPR nanoparticles to boost chemotherapy immunity",
+        "url": "https://www.news-medical.net/news/20261229/NUS-team-builds-CRISPR-nanoparticles-to-boost-chemotherapy-immunity.aspx",
+        "sourceId": "news-medical",
+        "sourceName": "News-Medical",
+        "rssCategories": [],
+        "publishedAt": "2026-12-29T06:39:35.000Z",
+        "description": "​Assistant Professor Andy Tay and his team from the National University of Singapore have created an innovative gene editing nanoparticle treatment that significantly enhances the effectiveness of cancer therapy.",
+        "imageUrl": "https://www.news-medical.net/image-handler/picture/2014/7/nanoparticles-620x480.jpg"
       },
       "score": 5,
-      "category": "science",
-      "reason": "Clever optical chip tool, but a modest, technical result",
-      "keptOn": "2026-12-28"
+      "category": "health",
+      "reason": "Early lab cancer research; no striking stated result",
+      "keptOn": "2026-12-29"
     },
     {
       "item": {
-        "id": "eeecc6f1349a",
-        "title": "An unfinished telescope on the seafloor finds no sign that Einstein’s relativity breaks down",
-        "url": "https://www.earth.com/science/an-unfinished-telescope-on-the-seafloor-finds-no-sign-that-einsteins-relativity-breaks-down/",
-        "sourceId": "earth-com",
-        "sourceName": "Earth.com",
-        "rssCategories": [
-          "Science"
-        ],
-        "publishedAt": "2026-12-27T20:24:25.000Z",
-        "description": "A partly built neutrino telescope on the seafloor tested Lorentz invariance, a core principle of relativity, and found no sign of a violation.",
-        "detail": "Einstein’s theory of relativity depends on a principle called Lorentz invariance. It says the laws of physics stay the same no matter which way an experiment is turned or how fast it moves at a steady speed. Physicists have now tested that principle with KM3NeT/ORCA, a partly built telescope on the floor of the Mediterranean Sea that detects particles called neutrinos. They found no sign of a violation and set new limits on how large one could be. Scientists keep running tests like this because some theories that try to unite gravity with quantum physics allow small violations. This one used 5,828 likely neutrino detections, recorded when the detector was only about 6% built. The KM3NeT collaboration did the work. Alba Domi and Lukas Hennig of the Erlangen Centre for Astroparticle Physics at FAU Erlangen-Nürnberg were corresponding authors. In an interview with Earth.com, Hennig and Domi said they were surprised by how much they could achieve with such a small fraction of the detector. They compared their limits with those from Super-Kamiokande, a neutrino detector in Japan. “With just six of the 108 detection units planned for KM3NeT/ORCA, or about 6 percent of the final detector, and 1.4 years of data, we set constraints on three Lorentz-violating parameters that are comparable to those from 12 years of Super-Kamiokande data,” they said. Why the rule gets tested Lorentz invariance underpins both relativity and the Standard Model of particle physics. Some attempts to merge gravity with quantum theory describe spacetime as grainy rather than smooth at the smallest scales. A grainy spacetime could break the rule. “We still don’t know whether our spacetime is continuous or might be discrete,” Domi said. “Looking for violations of Lorentz invariance is one way to investigate this possibility.” Neutrinos are tiny particles that rarely interact with matter, so they can travel even through the Earth. They also change type as they travel, switching among three “flavors.”...",
-        "imageUrl": "https://cff2.earth.com/media-2026/2026/12/26184119/5138-km3net-sensors.jpg"
+        "id": "6489f3d056b8",
+        "title": "Study validates PrecivityAD2 for Alzheimer’s diagnosis accuracy",
+        "url": "https://www.news-medical.net/news/20261229/Study-validates-PrecivityAD2-for-Alzheimere28099s-diagnosis-accuracy.aspx",
+        "sourceId": "news-medical",
+        "sourceName": "News-Medical",
+        "rssCategories": [],
+        "publishedAt": "2026-12-29T06:17:37.000Z",
+        "description": "A blood test from St. Louis-based C2N Diagnostics, a Washington University startup, can accurately detect one of the brain changes of Alzheimer's disease in people with memory and thinking problems, and can substantially improve doctors' ability to diagnose the disease.",
+        "imageUrl": "https://www.news-medical.net/image-handler/picture/2016/3/Blood_Testing_6c4f4bff47c24f5ba754ed98c75bd512-620x480.jpg"
       },
       "score": 5,
-      "category": "science",
-      "reason": "Physics test confirming relativity; no stated broad impact",
-      "keptOn": "2026-12-28"
+      "category": "health",
+      "reason": "Alzheimer's blood test validation; useful but ordinary",
+      "keptOn": "2026-12-29"
     },
     {
       "item": {
-        "id": "7fa5650a940a",
-        "title": "Sex change could protect anemonefish populations against extinction risk, study finds",
-        "url": "https://phys.org/news/2026-12-sex-anemonefish-populations-extinction.html",
+        "id": "58182798afd1",
+        "title": "Astronomers Just Doubled the Number of Known Transiting Exocomet Systems",
+        "url": "https://www.universetoday.com/articles/astronomers-just-doubled-the-number-of-known-transiting-exocomet-systems",
+        "sourceId": "universe-today",
+        "sourceName": "Universe Today",
+        "rssCategories": [],
+        "publishedAt": "2026-12-29T04:28:29.000Z",
+        "description": "Comets are relatively small things in the grand scheme of the cosmos. Sometimes we even have a hard time detecting them in our own backyard, so it might come as a surprise that, in some cases, we’ve been able to detect them around other stars. A new paper by lead author Aislyn Bell at Johns Hopkins University using the Transiting Exoplanet Survey Satellite (TESS) has officially doubled the number of transiting exocomet systems we’ve found so far, and more than doubled the number of individual transiting exocomets.",
+        "imageUrl": "https://www.universetoday.com/article_images/comet_family_20261229_042758.jpg"
+      },
+      "score": 5,
+      "category": "science",
+      "reason": "Doubled exocomet count; real but modest, niche discovery",
+      "keptOn": "2026-12-29"
+    },
+    {
+      "item": {
+        "id": "99365050bb33",
+        "title": "Robots can now pinpoint their location without GPS – just by looking around",
+        "url": "https://newatlas.com/robotics/meridian-gps-free-navigation-system-robots/",
+        "sourceId": "new-atlas",
+        "sourceName": "New Atlas",
+        "rssCategories": [],
+        "publishedAt": "2026-12-29T04:03:00.000Z",
+        "description": "If dropped in the middle of an unfamiliar town with nothing but an aerial map, many people could figure out where they were within a few minutes. Scientists have now given robots this ability. Continue Reading Category: Robotics, Engineering Tags: MIT, GPS, Navigation",
+        "imageUrl": "https://assets.newatlas.com/dims4/default/6ce3dbc/2147483647/strip/true/crop/3000x2000+0+0/resize/1440x960!/format/webp/quality/85/?url=https%3A%2F%2Fnewatlas-brightspot.s3.ap-southeast-2.amazonaws.com%2F56%2F30%2F349df9ca418ea57fb887abeb69f8%2Fmit-meridian-01-press.jpg"
+      },
+      "score": 5,
+      "category": "science",
+      "reason": "GPS-free robot localization; research, ordinary reach",
+      "keptOn": "2026-12-29"
+    },
+    {
+      "item": {
+        "id": "8b954607eb80",
+        "title": "AI models boost early warning of grasshopper plagues",
+        "url": "https://phys.org/news/2026-12-ai-boost-early-grasshopper-plagues.html",
         "sourceId": "physorg",
         "sourceName": "Phys.org",
         "rssCategories": [
-          "Marine Biology"
+          "Ecology & Conservation"
         ],
-        "publishedAt": "2026-12-27T20:20:01.000Z",
-        "description": "Anemonefish, also known as clownfish, are small, brightly colored fish that inhabit coral reefs in the Indo-Pacific. These fish live in organized social hierarchies, where only the two highest-ranking individuals breed.",
-        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/changing-sex-could-pro.jpg"
+        "publishedAt": "2026-12-29T02:20:01.000Z",
+        "description": "Researchers have developed two new machine-learning frameworks that integrate grasshopper developmental mechanisms to improve outbreak prediction accuracy and practical usability, addressing key limitations of existing early-warning models.",
+        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/ai-models-boost-early.jpg"
       },
       "score": 5,
-      "category": "animals",
-      "reason": "Interesting fish finding, but ordinary and not yet a clear",
-      "keptOn": "2026-12-28"
+      "category": "science",
+      "reason": "Improved grasshopper plague prediction models, no stated results",
+      "keptOn": "2026-12-29"
     },
     {
       "item": {
-        "id": "065e40968dc6",
-        "title": "Chinese firm deploys all 72 satellites for global IoT network, targets 20 million users",
-        "url": "https://interestingengineering.com/space/chinese-firm-deploys-72-satellites",
+        "id": "10838928de74",
+        "title": "Italy’s satellite constellation adds six new spacecraft for all-weather Earth imaging",
+        "url": "https://interestingengineering.com/space/italy-adds-six-radar-satellites-to-constellation",
         "sourceId": "interesting-engineering",
         "sourceName": "Interesting Engineering",
         "rssCategories": [
           "Space"
         ],
-        "publishedAt": "2026-12-27T17:13:48.000Z",
-        "description": "China-based satellite company Geespace deployed 12 satellites into orbit on December 27, completing the first...",
-        "detail": "China-based satellite company Geespace deployed 12 satellites into orbit on December 27, completing the first phase of its constellation plan, GEESATCOM, the company announced Sunday. The satellites were launched into space using the Jielong-3 rocket and joined 60 satellites already in orbit, enabling them to operate as a continuous network, much like Starlink but for Internet of Things (IoT) communications and vehicle navigation. According to the company, the first phase covers the globe except the polar regions and is designed to handle 450 million communications per day and support 20 million connected users. “We are connecting previously isolated satellites into a network capable of providing communication services to users worldwide,” Wang Yang, chief commander of the constellation project at Zhejiang Spacetime Aerospace Technology Co. (Geespace), said in a statement. Built for connected vehicles, not broadband Although Geespace’s constellation is often compared with SpaceX’s Starlink because both rely on large numbers of low-Earth-orbit satellites, the two systems are designed for different purposes. Instead of delivering high-speed internet to homes, Geespace’s network focuses on satellite Internet of Things services, connecting vehicles, ships, industrial sensors and other remote assets beyond the reach of terrestrial cellular networks. The satellites transmit relatively small amounts of data for applications such as vehicle tracking, fleet management, infrastructure monitoring and location reporting while maintaining low power consumption. The network already supports several of parent company Geely’s connected-vehicle technologies, allowing vehicles to stay connected in areas where conventional mobile coverage is unavailable. With the completion of the 72-satellite constellation, Geespace now intends to launch 264 additional satellites during the second phase to expand network capacity and support more commercial applications. Expanding China’s commercial...",
-        "imageUrl": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/Geely-constellation-satellite-launch.jpg"
+        "publishedAt": "2026-12-29T02:19:04.000Z",
+        "description": "Italy’s IRIDE Earth observation constellation added another six satellites on December 28. The constellation already...",
+        "detail": "Italy’s IRIDE Earth observation constellation added another six satellites on December 28. The constellation already had 39 satellites in orbit, bringing the new total to 45. The satellites launched on a Vega-C rocket from Europe’s Spaceport in French Guiana. The six satellites can capture high-resolution images of the Earth’s surface day and night in varying weather conditions, according to Thales Alenia Space. The satellites are based on the company’s NIMBUS (New Italian Micro Bus) platform, which will serve as the backbone for 13 spacecraft in the IRIDE program. These include 12 radar satellites and one high-resolution optical unit. Modular satellites join IRIDE Thales Alenia Space built the satellites around a modular architecture designed to support various payloads. Thanks to their compact design, multiple NIMBUS satellites can share a single launch vehicle to deploy constellations faster. The platform supports both radar and optical instruments. Each Synthetic Aperture Radar (SAR) satellite can capture 60 seconds of imagery per orbit. Once operational, IRIDE’s newly launched satellites will supply high-resolution imagery of Italy and neighboring European regions. They will focus on changes to the Earth’s surface, land, and coastline. “The IRIDE system will make Italy more competitive than ever in the Earth Observation sector,” said Giampiero Di Paolo, Deputy CEO and Senior Vice President of Observation, Exploration and Navigation at Thales Alenia Space. “Leveraging our contributions to major Earth observation programs, our company has become a pivotal player in this unique, innovative Italian constellation,” he added. Constellation of constellations IRIDE is dubbed a “constellation of constellations,” which will eventually comprise 68 satellites across six different fleets. The network combines radar, optical, multispectral, and hyperspectral sensors to monitor Italy and adjoining regions. The new NIMBUS satellites join 39 optical satellites already...",
+        "imageUrl": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/vega-c-rocket-launch.jpg"
       },
       "score": 5,
       "category": "science",
-      "reason": "Satellite deployment with only a target user count",
-      "keptOn": "2026-12-28"
+      "reason": "Routine satellite launch; ordinary milestone with little scale",
+      "keptOn": "2026-12-29"
     },
     {
       "item": {
-        "id": "2aec36b3b8ab",
-        "title": "Beneath Mozambique’s coastal waters, an old forest floor has a new role",
-        "url": "https://www.earth.com/science/beneath-mozambiques-coastal-waters-an-old-forest-floor-has-a-new-role/",
-        "sourceId": "earth-com",
-        "sourceName": "Earth.com",
+        "id": "f408e79a578f",
+        "title": "Exomoons Found Around a Hot Jupiter in the Orion Nebula",
+        "url": "https://www.universetoday.com/articles/exomoons-found-around-a-hot-jupiter-in-the-orion-nebula",
+        "sourceId": "universe-today",
+        "sourceName": "Universe Today",
+        "rssCategories": [],
+        "publishedAt": "2026-12-29T01:59:00.000Z",
+        "description": "The Orion Nebula is turning out to be a treasure trove of objects, from newborn stars and brown dwarfs to strange objects that may be hiding planetary systems. When we look at it with the naked eye, we see a glowing cloud of gas and dust, generally greenish-gray. Zero in on it with a telescope, and individual stars poke out. Look at it with Hubble Space Telescope, and oddly shaped circumstellar disks show up around newborn stars and swarms of brown dwarfs show up in infrared studies. With each extended and magnified view, we find more and more objects in this nearby starbirth region. Now,...",
+        "detail": "The Orion Nebula is turning out to be a treasure trove of objects, from newborn stars and brown dwarfs to strange objects that may be hiding planetary systems. When we look at it with the naked eye, we see a glowing cloud of gas and dust, generally greenish-gray. Zero in on it with a telescope, and individual stars poke out. Look at it with Hubble Space Telescope, and oddly shaped circumstellar disks show up around newborn stars and swarms of brown dwarfs show up in infrared studies. With each extended and magnified view, we find more and more objects in this nearby starbirth region. Now, astronomers have peered even deeper using the James Webb Space Telescope (JWST) and found at least three exomoons orbiting a Jupiter-type planet in the nebula. It's an amazing find thanks to the high resolution of the telescopes infrared sensors.",
+        "imageUrl": "https://www.universetoday.com/article_images/cfa-056-exoplanet_exomoons3F_lrg_3_small_20261229_025707.jpg"
+      },
+      "score": 5,
+      "category": "science",
+      "reason": "Exomoon find is notable but narrow in scale",
+      "keptOn": "2026-12-29"
+    },
+    {
+      "item": {
+        "id": "908e78fe7a8f",
+        "title": "From ex-poachers to fishers, local communities led Southeast Asia’s conservation wins in 2026",
+        "url": "https://news.mongabay.com/2026/12/from-ex-poachers-to-fishers-local-communities-led-southeast-asias-conservation-wins-in-2026/",
+        "sourceId": "mongabay-solutions",
+        "sourceName": "Mongabay",
         "rssCategories": [
-          "Science"
+          "Uncategorized"
         ],
-        "publishedAt": "2026-12-27T15:18:41.000Z",
-        "description": "Off Mozambique, reefs made from the remains of drowned forests support juvenile fish and a diversity of small fish comparable to a nearby coral reef.",
-        "detail": "In two to four meters of water off the Bazaruto Archipelago, divers found hard, dark platforms rising from a seabed of shifting sand. Each platform was a peat reef. The platforms are made of peat, the compressed remains of coastal forests and swamps that rising seas flooded. The peat dates back roughly 300 to 5,000 years. Waves later swept away the sand covering it. Seagrass grows on them. Lobsters and oysters live in their cracks. Juvenile snapper shelter there. The researchers recorded 26 to 36 species of small fish at each of the three peat reefs. The work was done by the Bazaruto Center for Scientific Studies Ocean Observatory in Mozambique, with collaborators in the UK, US and Canada. How a forest becomes a peat reef The sequence is slow and entirely passive. Coastal forests and swamps accumulate peat over centuries. Sea level rises and floods them. This process began thousands of years ago here and has not stopped. Sand buries the peat. Then wave action, sometimes over long periods, scours the sand away and leaves the compressed plant matter exposed as a solid platform on the sea floor. At that point marine organisms treat it like any other hard surface, because on this coast hard surfaces are the scarce resource. “What was once a forest floor is now a nursery for reef fish . We were surprised by how much life these ancient peat deposits support, and how many species move between them and the coral reefs nearby,” said lead author Mario Lebrato, co-founder of the observatory. “This coastline has very little natural hard seabed, mostly shifting sand. When rising seas expose these old peat layers, they create a rare, solid habitat where marine life can settle, hide, and feed.” Radiocarbon dating put the peat between about 300 and 5,000 years old. Chemical analysis confirmed most of the material came from terrestrial plants and trees. In some samples, organic carbon makes up as much as 40 percent of the dry weight. What lives there The team surveyed three peat...",
-        "imageUrl": "https://cff2.earth.com/media-2026/2026/12/27102434/Mozambique-peat-reefs-1.jpg"
+        "publishedAt": "2026-12-29T01:41:18.000Z",
+        "description": "From dugong-friendly fishing practices in Thailand to former poachers switching to monitoring the birds they once hunted in Indonesia, grassroots conservation efforts across Southeast Asia provided some precious glimmers of hope in 2026. The past year has seen conservation in the region contend with booming demand for natural resources and infrastructure growth to fuel emerging...",
+        "detail": "From dugong-friendly fishing practices in Thailand to former poachers switching to monitoring the birds they once hunted in Indonesia, grassroots conservation efforts across Southeast Asia provided some precious glimmers of hope in 2026. The past year has seen conservation in the region contend with booming demand for natural resources and infrastructure growth to fuel emerging technologies. While efforts to safeguard species and ecosystems have been stymied by ever-dwindling overseas funding that saw national and NGO program budgets slashed, multiple locally led conservation efforts persevered, demonstrating there are many paths to drive positive change. As countries continue to navigate their commitments to the Global Biodiversity Framework’s 30×30 initiative — protecting 30% of Earth’s land and oceans by 2030 — amid surging interest in nature-based climate solutions, grassroots initiatives implemented at a local level have become powerful catalysts, even in the face of inconsistent government recognition and support in many parts of the region. Most of all, the collective local action highlights that conservation can be long-lasting and impactful when it’s deeply rooted in the local cultures of the communities who live and depend on natural ecosystems. Here’s a look at some of the stories from across Southeast Asia in 2026 that show the positive outcomes of community-led conservation: Nursery worker Feli Sundalo, who starts her day at around 4:00am to balance family responsibilities with her work at the nursery. Image by Keith Anthony Fabro for Mongabay. Community- and Indigenous-led forest monitoring Communities launched efforts in many parts of Southeast Asia to...This article was originally published on Mongabay",
+        "imageUrl": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/05/19143502/Azman-Shah-PHOTO-2026-05-18-06-30-16.jpg"
       },
       "score": 5,
       "category": "planet",
-      "reason": "Reef habitat discovery; real but limited scale and no numbers",
-      "keptOn": "2026-12-28"
+      "reason": "Regional roundup of community conservation; ordinary, no striking counted result",
+      "keptOn": "2026-12-29"
     },
     {
       "item": {
-        "id": "92064f1aa8a6",
-        "title": "New method tracks how much air pollution people breathe, not just what’s in the air",
-        "url": "https://interestingengineering.com/innovation/wearable-sensors-track-air-pollution-holtair",
-        "sourceId": "interesting-engineering",
-        "sourceName": "Interesting Engineering",
+        "id": "1b5e594696e3",
+        "title": "Wet coffee waste becomes coal-grade fuel in under two minutes",
+        "url": "https://www.optimistdaily.com/2026/12/wet-coffee-waste-becomes-coal-grade-fuel-in-under-two-minutes-2/",
+        "sourceId": "optimist-daily",
+        "sourceName": "The Optimist Daily",
         "rssCategories": [
-          "Innovation"
+          "Best of 2026",
+          "Circularity",
+          "Energy",
+          "Environment",
+          "Science",
+          "Technology",
+          "biochar",
+          "biochar coal alternative",
+          "biomass conversion technology",
+          "coffee",
+          "coffee grounds biochar",
+          "coffee waste fuel",
+          "energy",
+          "Innovation",
+          "plasma biochar process",
+          "science",
+          "Sustainability",
+          "Waste to energy",
+          "wet biomass energy"
         ],
-        "publishedAt": "2026-12-27T14:30:00.000Z",
-        "description": "A new technique integrates air pollution data with information on people’s respiration and movement to...",
-        "detail": "A new technique integrates air pollution data with information on people’s respiration and movement to assess indoor and outdoor personal exposure to air pollution. Scientists at Politecnico di Milano have developed such a technique to assess how much air pollution individuals breathe. This goes further than simply providing information on air pollution in particular areas. The technology is made possible by a method recently patented by the team at the Respiratory Analysis Lab (LaRes) of the Department of Electronics, Information and Bioengineering (DEIB), coordinated by Professor Andrea Aliverti. It assesses how much air pollution is inhaled by individuals as they undertake different activities. While air pollution is routinely measured at various fixed locations, these do not indicate how much air people breathe. This becomes important, for example, where people travel between different locations and alter their activity. Calculating individual exposure to air pollutants An individual’s pollution intake is affected by the level of air pollutants and the amount of air they breathe, referred to as minute ventilation. For instance, a person running can breathe in much more air than someone sitting still in the same area. The new technique combines information on minute ventilation with air pollution information provided by wearable sensors to assess ambient air pollution and personal intakes. Information on respiration, heart rate, and the type and extent of physical activity, together with personal information, can be obtained. Such information could then be used by wearable devices to provide continuous assessments of personal exposure to air pollution outside and inside buildings. Fixed air pollution monitoring sites do not fully cover outdoor areas and are not available indoors. Consequently, they cannot indicate how an individual’s exposure varies as they go from one location to another. Respiration information provides an alternative means of evaluating...",
-        "imageUrl": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/holt-air.jpg"
+        "publishedAt": "2026-12-29T00:00:06.000Z",
+        "description": "BY THE OPTIMIST DAILY EDITORIAL TEAM Where does a breakthrough come from? This year the answer was often something we’d overlooked or dismissed. Our Best of 2026 Science roundup gathers the discoveries that made readers stop scrolling. In each one, something familiar became something new, and shows how far invention and discovery can go when […] Wet coffee waste becomes coal-grade fuel in under two minutes first appeared on The Optimist Daily: Making Solutions the News.",
+        "detail": "BY THE OPTIMIST DAILY EDITORIAL TEAM Where does a breakthrough come from? This year the answer was often something we’d overlooked or dismissed. Our Best of 2026 Science roundup gathers the discoveries that made readers stop scrolling. In each one, something familiar became something new, and shows how far invention and discovery can go when we let our curiosity lead. Researchers at the Korea Institute of Geoscience and Mineral Resources developed a plasma-based process that converts wet coffee grounds into coal-grade biochar in under 90 seconds, with no pre-drying required. The system, described in Chemical Engineering Journal , uses high-temperature plasma flames to process moisture-rich biomass directly, with the water content working as part of the conversion rather than against it. Why wet biomass has been a persistent problem High moisture content has long been one of the hardest obstacles in biomass energy recovery. Most conversion technologies require feedstocks to be dried before processing, which adds cost, energy, and time to a supply chain that is already difficult to operate at scale. Spent coffee grounds are particularly moisture-heavy, and conventional approaches treat that water as a problem to be removed before anything useful can happen. The KIGAM team’s Flame Plasma Pyrolysis system takes a different approach. Plasma flames generated from liquefied petroleum gas and compressed air reach temperatures between 1,470 and 1,650 degrees Fahrenheit (800 to 900 degrees Celsius). At those temperatures, water trapped inside coffee particles vaporizes rapidly, building internal pressure until the particles fracture. Researchers call this the “popcorn effect”: the steam-driven bursts open the biomass structure, increase porosity, and accelerate carbonization faster than dry processing allows. Under optimized conditions, complete conversion takes 90 seconds. What the resulting material delivers The biochar is competitive with anthracite coal in energy...",
+        "imageUrl": "https://www.optimistdaily.com/wp-content/uploads/Depositphotos_831781826_L.jpg"
+      },
+      "score": 5,
+      "category": "energy",
+      "reason": "Coffee waste fuel is clever, but no stated scale",
+      "keptOn": "2026-12-29"
+    },
+    {
+      "item": {
+        "id": "389569c06e0b",
+        "title": "Researchers build a hemp plastic that rivals PET",
+        "url": "https://www.optimistdaily.com/2026/12/researchers-build-a-hemp-plastic-that-rivals-pet-2/",
+        "sourceId": "optimist-daily",
+        "sourceName": "The Optimist Daily",
+        "rssCategories": [
+          "Best of 2026",
+          "Circularity",
+          "Climate Action",
+          "Environment",
+          "Science",
+          "Technology",
+          "bio-based thermoplastic",
+          "CBD polycarbonate",
+          "environment",
+          "hemp plastic alternative",
+          "Innovation",
+          "Materials science",
+          "packaging",
+          "PET plastic replacement",
+          "Sustainability",
+          "Sustainable packaging"
+        ],
+        "publishedAt": "2026-12-29T00:00:04.000Z",
+        "description": "BY THE OPTIMIST DAILY EDITORIAL TEAM Where does a breakthrough come from? This year the answer was often something we’d overlooked or dismissed. Our Best of 2026 Science roundup gathers the discoveries that made readers stop scrolling. In each one, something familiar became something new, and shows how far invention and discovery can go when […] Researchers build a hemp plastic that rivals PET first appeared on The Optimist Daily: Making Solutions the News.",
+        "detail": "BY THE OPTIMIST DAILY EDITORIAL TEAM Where does a breakthrough come from? This year the answer was often something we’d overlooked or dismissed. Our Best of 2026 Science roundup gathers the discoveries that made readers stop scrolling. In each one, something familiar became something new, and shows how far invention and discovery can go when we let our curiosity lead. PET is in water bottles, food packaging, and flexible electronics. It’s made from fossil fuels, breaks down into microplastics, and carries chemicals linked to inflammation and cell damage. Researchers have been trying to replace it for years. Most bio-based alternatives couldn’t handle heat or stretching at an industrial scale. A team from the University of Connecticut and Purdue University has now built one that can. Their material is a polycarbonate derived from cannabidiol (CBD), the main compound in hemp flowers. It stretches to 1,600 percent of its original size. It stays hard and dry when submerged in boiling water. It can be melted and reshaped using existing manufacturing equipment. What makes this different The glass transition temperature is the point at which a plastic becomes workable. Most bio-based plastics can’t reach it without losing structural integrity. This one does. “Very few, if any, plastics made from natural resources have this quality,” says Gregory Sotzing of the University of Connecticut, one of the authors of the study. The hemp material also replaces bisphenol-A (BPA), a chemical in current polycarbonate plastics classified as an endocrine disruptor. CBD fills the same structural role without the health risk. “The hope here is that cannabidiol can take the place of bisphenol-A found in today’s processed plastics,” Sotzing says. Earlier attempts at bio-based alternatives ran into a wall at the production stage: the catalysts required high temperatures and were difficult to remove, making large-scale manufacturing impractical. The team resolved that by developing a...",
+        "imageUrl": "https://www.optimistdaily.com/wp-content/uploads/185829767_m.jpg"
       },
       "score": 5,
       "category": "science",
-      "reason": "New measurement method; real but ordinary, no striking number",
-      "keptOn": "2026-12-28"
+      "reason": "Hemp plastic rivaling PET is promising but no scale yet",
+      "keptOn": "2026-12-29"
     },
     {
       "item": {
-        "id": "00acb9fc999f",
-        "title": "Leisure-time exercise linked to lower risk of depression, anxiety and PTSD",
-        "url": "https://medicalxpress.com/news/2026-12-leisure-linked-depression-anxiety-ptsd.html",
-        "sourceId": "medicalxpress",
-        "sourceName": "Medical Xpress",
+        "id": "ff017373c33d",
+        "title": "Cancer-fighting bacteria: how engineered microbes could “eat” tumors from the inside out",
+        "url": "https://www.optimistdaily.com/2026/12/cancer-fighting-bacteria-how-engineered-microbes-could-eat-tumors-from-the-inside-out-2/",
+        "sourceId": "optimist-daily",
+        "sourceName": "The Optimist Daily",
         "rssCategories": [
-          "Fitness & Physical activity"
+          "Best of 2026",
+          "Health",
+          "Medicine",
+          "Science",
+          "Technology",
+          "bacteria eat tumors",
+          "Clostridium sporogenes therapy",
+          "engineered bacteria cancer treatment",
+          "oxygen tolerant bacteria tumor",
+          "preclinical cancer therapy innovation",
+          "quorum sensing synthetic biology",
+          "tumor hypoxia bacteria",
+          "University of Waterloo cancer research"
         ],
-        "publishedAt": "2026-12-27T13:00:02.000Z",
-        "description": "The various health benefits of physical activity are widely known and well-documented. In addition to helping with weight management and improving the function of the heart, lungs, muscles and bones, exercise can improve people's mood and contribute to their mental health.",
-        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/study-links-physical-a-1.jpg"
+        "publishedAt": "2026-12-29T00:00:01.000Z",
+        "description": "BY THE OPTIMIST DAILY EDITORIAL TEAM Where does a breakthrough come from? This year the answer was often something we’d overlooked or dismissed. Our Best of 2026 Science roundup gathers the discoveries that made readers stop scrolling. In each one, something familiar became something new, and shows how far invention and discovery can go when […] Cancer-fighting bacteria: how engineered microbes could “eat” tumors from the inside out first appeared on The Optimist Daily: Making Solutions the News.",
+        "detail": "BY THE OPTIMIST DAILY EDITORIAL TEAM Where does a breakthrough come from? This year the answer was often something we’d overlooked or dismissed. Our Best of 2026 Science roundup gathers the discoveries that made readers stop scrolling. In each one, something familiar became something new, and shows how far invention and discovery can go when we let our curiosity lead. Cancer treatment has no shortage of big ideas, but this one has a certain dark charm: send in bacteria that thrive where healthy human cells struggle, then let them chew through a tumor’s interior. A research team led by the University of Waterloo is working on a therapy concept that uses engineered bacteria to infiltrate solid tumors and consume them from the inside out. The organism at the center of the project is Clostridium sporogenes, a soil bacterium that only grows in environments with absolutely no oxygen. Conveniently (for the bacteria, less so for us), the core of many solid, cancerous tumors contains dead cells and becomes oxygen-free, creating an ideal pocket for C. sporogenes to multiply. “Bacteria spores enter the tumor, finding an environment where there are lots of nutrients and no oxygen, which this organism prefers, and so it starts eating those nutrients and growing in size,” said Dr. Marc Aucoin , a chemical engineering professor at Waterloo. “So, we are now colonizing that central space, and the bacterium is essentially ridding the body of the tumor.” Why tumors make a good hideout for these microbes Solid tumors often develop a harsh internal geography: the center gets starved of oxygen, while the outer rim sits closer to blood supply and retains some. That matters because Clostridium sporogenes does well in the oxygen-free middle, then runs into trouble as it reaches the edges. That’s the problem the Waterloo team is working to solve. When these cancer-eating microbes push toward the tumor’s outer boundary, they encounter low levels of oxygen and die before they can finish the...",
+        "imageUrl": "https://www.optimistdaily.com/wp-content/uploads/109015116_m.jpg"
+      },
+      "score": 5,
+      "category": "health",
+      "reason": "Engineered tumor-eating bacteria, early and no stated effect",
+      "keptOn": "2026-12-29"
+    },
+    {
+      "item": {
+        "id": "b8840b6eecaa",
+        "title": "New blood test can detect changes associated with Alzheimer's disease",
+        "url": "https://www.npr.org/2026/12/28/nx-s1-6019546-e1/new-blood-test-can-detect-changes-associated-with-alzheimers-disease",
+        "sourceId": "npr-health",
+        "sourceName": "NPR",
+        "rssCategories": [],
+        "publishedAt": "2026-12-28T22:04:32.000Z",
+        "description": "Brain changes associated with Alzheimer's disease can be detected by a new type of blood test -- and a growing number of patients are asking their doctors about it."
+      },
+      "score": 5,
+      "category": "health",
+      "reason": "New Alzheimer's blood test; promising but narrow and early",
+      "keptOn": "2026-12-29"
+    },
+    {
+      "item": {
+        "id": "c1e338e4e327",
+        "title": "Trump's attempts to prop up coal aren't working",
+        "url": "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/",
+        "sourceId": "ars-science",
+        "sourceName": "Ars Technica",
+        "rssCategories": [
+          "Science",
+          "coal",
+          "electricity",
+          "Energy",
+          "gas",
+          "nuclear",
+          "solar",
+          "US Grid",
+          "Wind"
+        ],
+        "publishedAt": "2026-12-28T21:06:04.000Z",
+        "description": "Coal is down over 6% from a year ago, with wind and solar still expanding.",
+        "detail": "Last week, the US Energy Information Administration released its latest report on the state of the US power grid. The report is based on data that runs through October 2026, and so should provide a pretty clear picture of what the year as a whole looked like. The data show a strong growth in demand, with power use up three percent compared to the same period a year before. The added demand is being met by a mix of generating sources—though despite the Trump administration's promises, coal use is down by over six percent, dropping it to just 15 percent of the overall generation. (You can always find the most recent month's data, along with links to past months, at the EIA website .) If you look at the fraction of the grid derived from each source of power, then not a lot has changed compared to the same period a year before. Natural gas, nuclear, hydro, and wind were all within a fraction of a percent of where they were the year prior, with any apparent differences due rounding to the nearest integer. The exceptions are solar, which is up over a percent, and coal, which is down by 1.5 percent. Read full article Comments",
+        "imageUrl": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2210570481.jpg"
+      },
+      "score": 5,
+      "category": "energy",
+      "reason": "Real coal decline, but politically framed and modest in tone",
+      "keptOn": "2026-12-29"
+    },
+    {
+      "item": {
+        "id": "e93b1e08290a",
+        "title": "Rapid, Single-Shot Learning Mechanism Discovered in the Neocortex",
+        "url": "https://neurosciencenews.com/neocortex-neuroplasticity-learning-neuroscience-32519/",
+        "sourceId": "neuroscience-news",
+        "sourceName": "Neuroscience News",
+        "rssCategories": [
+          "Featured",
+          "Neuroscience",
+          "adult learning",
+          "brain research",
+          "learning",
+          "MIT",
+          "neocortex",
+          "neuoplasticity",
+          "neurobiology",
+          "neurogenesis",
+          "synaptic plasticity",
+          "visual neuroscience"
+        ],
+        "publishedAt": "2026-12-28T20:06:05.000Z",
+        "description": "Researchers report that the adult neocortex can rewire itself far faster than previously believed. Using recordings and optogenetics in mice, the team found that layer 5 visual cortex neurons use behavioral timescale synaptic plasticity (BTSP), driven by long-lasting plateau potentials, to rapidly learn new reward associations.",
+        "imageUrl": "https://neurosciencenews.com/files/2026/12/neocortex-learning-synaptic-plasticity-neuroscience-1155x770.jpg"
+      },
+      "score": 5,
+      "category": "science",
+      "reason": "Mouse brain learning mechanism; real but not vivid",
+      "keptOn": "2026-12-29"
+    },
+    {
+      "item": {
+        "id": "540d2ffd62db",
+        "title": "New Year’s Resolutions Work Better Than You Think",
+        "url": "https://neurosciencenews.com/new-years-resolutions-persistence-psychology-32517/",
+        "sourceId": "neuroscience-news",
+        "sourceName": "Neuroscience News",
+        "rssCategories": [
+          "Featured",
+          "Neuroscience",
+          "Psychology",
+          "brain research",
+          "neurobiology",
+          "New Years resolutions",
+          "Stockholm University"
+        ],
+        "publishedAt": "2026-12-28T19:35:18.000Z",
+        "description": "New Year's resolutions are far more successful than their reputation suggests. A new study tracked resolutions across 2024 and 2025 and found that 59.4% of year-end respondents were still largely sticking to their goals after 12 months, highlighting the value of a patient, long-term approach.",
+        "imageUrl": "https://neurosciencenews.com/files/2026/12/Why-Adding-a-Habit-Beats-Quitting-One-for-Resolutions-1155x770.jpg"
       },
       "score": 5,
       "category": "wellbeing",
-      "reason": "Exercise and mental health link; no numbers stated",
-      "keptOn": "2026-12-28"
+      "reason": "Resolution study with a number, but ordinary and not striking",
+      "keptOn": "2026-12-29"
     },
     {
       "item": {
-        "id": "de05bc243fb3",
-        "title": "At cold seeps in Pacific trenches, tube worms and mussels live crammed together at up to 5,000 per square meter",
-        "url": "https://www.earth.com/animals/at-cold-seeps-in-a-pacific-trench-tube-worms-and-mussels-pack-in-at-up-to-5000-per-square-meter/",
-        "sourceId": "earth-com",
-        "sourceName": "Earth.com",
-        "rssCategories": [
-          "Animals"
-        ],
-        "publishedAt": "2026-12-27T13:00:00.000Z",
-        "description": "Scientists discover thriving deep-sea ecosystems in Pacific trenches, where tube worms and mussels survive nearly 6 miles below the surface.",
-        "detail": "Deep in two trenches of the northwest Pacific, a crewed submersible found stretches of seafloor crowded with life. Tube worms and mussels covered patches of mud where chemicals seep up from below. The communities stretch along about 1,550 miles (2,500 kilometers) of the Kuril-Kamchatka and western Aleutian trenches. They sit at depths of roughly 19,000 to 31,300 feet (5,800 to 9,533 meters). These animals live on chemical energy rather than sunlight. At some cold seeps, colonies reach up to about 465 individuals per square foot (5,000 per square meter). A dive into the hadal zone The expedition was led by the Chinese Academy of Sciences’ Institute of Deep-sea Science and Engineering ( LSSF ), working with Russian scientists. The team used the crewed submersible Fendouzhe , whose name means “Striver.” Hadal trenches are the deepest parts of the ocean, running from about 20,000 to 36,000 feet (6,000 to 11,000 meters) down. The lowest new site lies nearly 6 miles (9.5 kilometers) below the surface. Fendouzhe made 23 dives during the expedition, according to the University of Southern Denmark . On 19 of them, its three-person crew saw vast areas teeming with life. The findings appeared in 2025 in a study by 36 researchers from China, Russia and elsewhere, led by Xiaotong Peng and Mengran Du. A separate German-led expedition, redirected to the eastern Aleutian Trench, found no extensive chemosynthetic ecosystems there, the university reports. Worms and mussels in the dark The communities are dominated by siboglinid tube worms, a group of polychaete worms, and by bivalves such as mussels. The researchers traced them across both trenches. The most striking colonies were made up of white mussels and of worms with bright red, hemoglobin-rich tentacles. The densest colonies grew at cold seeps. There, methane and hydrogen sulfide leak from the seafloor and feed microbes that support the animals. Some of those microbes drift free in the mud, while others “exist in symbiosis...",
-        "imageUrl": "https://cff2.earth.com/media-2026/2026/12/27001041/Deep-sea-life-at-cold-seeps-Bureau-of-Ocean-Energy-Management-BOEM_1m.jpg"
-      },
-      "score": 5,
-      "category": "planet",
-      "reason": "Deep-sea seep ecosystems; striking density but narrow scale",
-      "keptOn": "2026-12-28"
-    },
-    {
-      "item": {
-        "id": "51b592e73d1a",
-        "title": "Human skin inspires an ingenious new coating that fights fire and repels water",
-        "url": "https://www.sciencedaily.com/releases/2026/12/261220235618.htm",
-        "sourceId": "sciencedaily-science",
-        "sourceName": "ScienceDaily",
-        "rssCategories": [],
-        "publishedAt": "2026-12-27T11:04:16.000Z",
-        "description": "Inspired by human skin, researchers have engineered a waterproof, flame-retardant coating that dramatically reduces heat release and slows the growth of fires. The durable spray-on material could transform fire protection for everything from fabrics and cardboard to flexible devices."
-      },
-      "score": 5,
-      "category": "science",
-      "reason": "Lab coating inspired by skin; not yet deployed or counted",
-      "keptOn": "2026-12-28"
-    },
-    {
-      "item": {
-        "id": "856500f57858",
-        "title": "Superconductivity appears in hexalayer rhombohedral graphene when an in-plane magnetic field is applied, rather than being suppressed, a Physical Review Letters study reports",
-        "url": "https://scienceblog.com/superconductivity-appears-in-hexalayer-rhombohedral-graphene-when-an-in-plane-magnetic-field-is-applied-rather-than-being-suppressed-a-physical-review-letters-study-reports/",
-        "sourceId": "scienceblog",
-        "sourceName": "ScienceBlog",
-        "rssCategories": [
-          "Physics & Mathematics"
-        ],
-        "publishedAt": "2026-12-27T08:59:00.000Z",
-        "description": "An in-plane magnetic field made superconductivity appear in hexalayer rhombohedral graphene, and the state survived fields of up to 14 tesla, a Cornell-led study reports.",
-        "detail": "A magnetic field applied parallel to a sheet of hexalayer rhombohedral graphene made superconductivity appear where none existed before, a study by physicists at Cornell University has found. The state survived in-plane fields of up to 14 tesla, far above the limit expected for a conventional superconductor. The study, “ Magnetic-field-induced superconductivity in hexalayer rhombohedral graphene “, was published in Physical Review Letters on 23 December 2026. Jinghao Deng wrote the study with Jiabin Xie, Hongyuan Li, Jie Shan, Kin Fai Mak and Xiaomeng Liu of Cornell, and Takashi Taniguchi and Kenji Watanabe of Japan’s National Institute for Materials Science. In conventional superconductors, electrons pair up with opposite spins. A magnetic field tends to line the spins up in the same direction, which breaks those pairs apart. The field strength at which this happens is called the Pauli limit. Some superconductors resist magnetic fields far beyond that limit, and physicists take this as a sign that the electrons may pair with their spins aligned, a form known as spin-triplet pairing. Rhombohedral graphene is a stack of graphene layers arranged in a repeating pattern. Earlier work found signs of spin-polarised superconductivity in trilayer graphene. The team measured the electrical resistance of a hexalayer device in a dilution refrigerator, which reached a base temperature of 10 millikelvin in these measurements. They mapped the resistance while changing the number of charge carriers, the electric field applied perpendicular to the layers and the in-plane magnetic field. At zero magnetic field, the maps showed a boundary where the resistance changed suddenly. The authors say this boundary likely marks a Lifshitz transition, a change in the shape of the Fermi surface, which describes the energies of the electrons that carry current. When a small in-plane field of 0.5 tesla was applied, a dip in resistance appeared along the low-electric-field part of that boundary...."
-      },
-      "score": 5,
-      "category": "science",
-      "reason": "Real physics result, but highly technical and narrow",
-      "keptOn": "2026-12-27"
-    },
-    {
-      "item": {
-        "id": "2056b9761425",
-        "title": "Deer and foxes can put on their own GPS collars, now scientists don’t have to catch them",
-        "url": "https://www.earth.com/animals/deer-and-foxes-can-put-on-their-own-gps-collars-now-scientists-dont-have-to-catch-them/",
-        "sourceId": "earth-com",
-        "sourceName": "Earth.com",
-        "rssCategories": [
-          "Animals"
-        ],
-        "publishedAt": "2026-12-27T08:11:00.000Z",
-        "description": "Red deer and red foxes in Norway fitted their own GPS collars by going for bait at special devices, with no capture, drugs or handling.",
-        "detail": "To put a GPS tracking collar on a wild deer or fox, researchers normally have to catch the animal first. Capture is often the riskiest and hardest part of the job, for the animal and sometimes for the people doing it. In trials in Norway, red deer and red foxes have now put GPS collars on themselves. Each animal went for the bait at a device and left wearing a collar. No one had to catch or handle it. The work is a proof of concept, carried out under controlled conditions. The success rates have not been published yet. Richard Bischof, a professor at the Norwegian University of Life Sciences , developed the system and is the paper’s only author. A patent application has been filed on the technology, and a Research Council of Norway project is funding work toward selling it. “I was surprised by how quickly animals returned to the deployment site after being collared,” Bischof said in an interview with Earth.com. Catching is the risky part Collars, tags and tracking devices have advanced rapidly. However, the way they get onto a land animal has changed very little in six decades. Someone still has to trap it, drug it or hold it down. Capture can cause stress and injury, and it sometimes kills the animal. The animal’s behavior can also change afterward, which is a problem for scientists trying to record natural behavior. Because catching is so hard and so expensive, most tracking studies follow a small number of animals for a long time, sometimes years. To save battery, the collars often record a position only once every few hours or days. Bischof wrote that studies designed this way can miss the moment-to-moment decisions that animals make. How the animals collar themselves The core of the device is a snare, an old tool that tightens a loop around an animal’s neck. Bischof built a GPS collar into the loop. A locking ring slides over flexible barbs so the collar adjusts to the size of the neck. A breakaway link lets the collar separate from the line that anchors the...",
-        "imageUrl": "https://cff2.earth.com/media-2026/2026/12/26225606/red-deer-collaring-before-during-after_NMBU-Bischof_3m.jpg"
-      },
-      "score": 5,
-      "category": "science",
-      "reason": "Clever animal-tracking method, but limited scale and reach",
-      "keptOn": "2026-12-27"
-    },
-    {
-      "item": {
-        "id": "8c9a947b6e0a",
-        "title": "The human intestine inspires a new approach to bacteria-powered batteries",
-        "url": "https://www.thebrighterside.news/post/the-human-intestine-inspires-a-new-approach-to-bacteria-powered-batteries/",
-        "sourceId": "the-brighter-side-of-news",
-        "sourceName": "The Brighter Side of News",
-        "rssCategories": [
-          "Global Good",
-          "Good News",
-          "Health",
-          "Innovations",
-          "Bacteria",
-          "battery",
-          "bio-inspired robotics",
-          "Global Good News",
-          "Innovation News",
-          "Intestines",
-          "Pollution",
-          "Research",
-          "Science",
-          "Technology",
-          "wastewater"
-        ],
-        "publishedAt": "2026-12-26T21:07:00.000Z",
-        "description": "An intestine-inspired bacteria-powered battery produces 8.3 times more power per unit of volume and could help monitor wastewater.",
-        "detail": "Key Takeaways A flexible, bacteria-powered battery inspired by the human small intestine generated 8.3 times more power per unit of volume than a conventional flat design. Artificial intestinal villi made from conductive hydrogel provide a three-dimensional environment where dormant bacterial spores can germinate and generate electricity. The technology could support wastewater energy recovery and self-powered environmental sensors, although its performance in actual wastewater remains untested. A tiny light glowing inside a laboratory pipe offers a glimpse of how bacteria could help power the infrastructure that carries our wastewater. The electricity comes from a flexible material covered in miniature finger-shaped pillars, a design borrowed from the human small intestine. The device represents a different approach to developing microbial batteries. Rather than simply improving how an electrode collects electricity, the engineers designed an environment that helps electricity-producing bacteria survive, grow and remain active. Professor Seokheun “Sean” Choi and doctoral students Ruohan “Astrid” Zhang and Botian Wang developed the technology at Binghamton University . Their research, supported by the National Science Foundation, appeared in the journal Small . The battery produced 8.3 times more power per unit of volume than a conventional flat design under controlled laboratory conditions. Its flexible construction could eventually make it useful for generating electricity and monitoring environmental conditions inside wastewater pipelines. Intestinal villi-inspired architecture for a spore-programmed living biobattery. (CREDIT: Small) Building a better home for bacteria The small intestine contains countless finger-shaped projections called villi. They increase the surface area available for nutrient absorption, while the surrounding fluids and mucus help maintain conditions that support microbial life. Applying this architecture to a battery involves a design...",
-        "imageUrl": "https://www.thebrighterside.news/uploads/2026/11/in-1.jpg?auto=webp"
-      },
-      "score": 5,
-      "category": "science",
-      "reason": "Lab battery prototype with no deployment yet",
-      "keptOn": "2026-12-27"
-    },
-    {
-      "item": {
-        "id": "ff4cc3b1efc5",
-        "title": "This moth-shaped robot can grow a light sensor it wasn’t built with",
-        "url": "https://www.earth.com/science/this-moth-shaped-robot-can-grow-a-light-sensor-it-wasnt-built-with/",
-        "sourceId": "earth-com",
-        "sourceName": "Earth.com",
-        "rssCategories": [
-          "Science"
-        ],
-        "publishedAt": "2026-12-26T19:41:11.000Z",
-        "description": "A moth-shaped robot pumped a chemical mix through printed veins, and UV light turned one spot into a working sensor in about a minute.",
-        "detail": "Every sensor on a robot is installed before it leaves the lab, based on a guess about what the robot will meet. A robot sent into a collapsed building or onto another planet can’t add a new sensor if that guess turns out wrong. In a lab in Estonia, a moth-shaped robot has now grown a light sensor it wasn’t built with. Researchers pumped a chemical mixture through veins printed into its body and wings, then shone ultraviolet light on one spot. A sensor for UV light formed there in about a minute. After that, the robot flapped its wings when UV light hit the new sensor. Kadri-Ann Pankratov of the University of Tartu was the lead author of the study, working with colleagues there and at the Italian Institute of Technology . The authors called the work a proof of concept. The robot was built in a lab, and the researchers themselves filled its veins and switched on the UV light. “I’m working on giving robots a circulatory system, so they can transport molecular building blocks across the whole body and create the hardware they need, on site, where and when it’s needed,” Pankratov said. Why a robot wants blood Building a new part takes raw materials and a way to deliver them. Animals get both from blood, and in insects that blood doesn’t stay in tubes. A pumping vessel stirs the blood, which mostly just bathes the organs inside the insect’s hard outer shell. The blood also fills the wings. “That makes the architecture simpler,” Pankratov said. “You can focus on the fluid content instead of optimizing its flow.” Like other insect-inspired robots , this one was modeled on a real animal, the blue underwing . It is one of the largest moths in Estonia. The team looked at the wing veins of dead specimens caught in a light trap in the summer of 2023. Veins in clear plastic The team, based at the university’s Institute of Technology , 3D-printed the body from a clear plastic called PETG. Channels about 0.04 inches (1 millimeter) wide, the robot’s veins, carry liquid across each...",
-        "imageUrl": "https://cff2.earth.com/media-2026/2026/12/26143839/moth-artificial-wings-veins_UTartu_Pankratov_1m.jpg"
-      },
-      "score": 5,
-      "category": "science",
-      "reason": "Clever lab robot, but no stated scale yet",
-      "keptOn": "2026-12-27"
-    },
-    {
-      "item": {
-        "id": "4ae3781fc17c",
-        "title": "Researchers built a humanoid AI that learns walking and object-handling separately and links them on its own",
-        "url": "https://www.earth.com/science/researchers-built-a-humanoid-ai-that-learns-walking-and-object-handling-separately-and-links-them-on-its-own/",
-        "sourceId": "earth-com",
-        "sourceName": "Earth.com",
-        "rssCategories": [
-          "Science"
-        ],
-        "publishedAt": "2026-12-26T19:28:16.000Z",
-        "description": "Teaching humanoid robots to walk and grab in sequence usually takes tedious training. A new AI called RISE learns each skill separately and smoothly links them together on real robots.",
-        "detail": "A humanoid robot that fetches a cup has to walk to a table, pick the cup up, walk somewhere else, and set it down. Robots learn tasks like that from recordings of a person steering them, and one failed step often spoils a long recording. A team in Seoul trained a humanoid robot on separate recordings of walking and grabbing. During a task, the robot’s control system worked out on its own when one step was finished and it was time for the next. On a real robot, the new system succeeded 50% of the time on average across six multi-step tasks. The system it was built on succeeded 30% of the time. The tests took place in one lab and appear in a conference paper, not a journal study. Songhwai Oh’s group at Seoul National University built the system, called RISE, with co-first authors Hogun Kee and Wooseok Oh. RISE is based on GR00T, a humanoid robot model from NVIDIA , where Kee now works. “For humanoid robots to perform a variety of tasks in real-world environments, they must be able to reliably learn behaviors with different characteristics, such as locomotion and object manipulation, and transition naturally between them as needed,” Songhwai Oh said. A real humanoid robot performing a continuous, multi-step task using RISE. Click to view YouTube video… Long recordings often go wrong Robots like this learn by imitation. A person steers the robot through a task, the recording becomes training data, and the model learns to reproduce it. The team recorded the training data with a Unitree G1 robot. An operator using a Meta Quest 3 or Apple Vision Pro headset steered its upper body, while a separate walking controller handled the legs. The team’s humanoid has 43 controllable joints. With that many to control, long recordings tend to fail. Short recordings of a single step, such as walking or picking something up, are more reliable. In all, the team made 2,600 of these short recordings in simulation and 600 with the real robot. But separate walking clips and grabbing clips...",
-        "imageUrl": "https://cff2.earth.com/media-2026/2026/12/26141821/humanoid-robot-continuous-action-montage_SNU_2m.jpg"
-      },
-      "score": 5,
-      "category": "science",
-      "reason": "Lab robotics research with no stated reach",
-      "keptOn": "2026-12-27"
-    },
-    {
-      "item": {
-        "id": "7e508194c052",
-        "title": "Physicists have directly timed hard X-ray flashes that last billionths of a billionth of a second",
-        "url": "https://www.earth.com/science/physicists-have-directly-timed-hard-x-ray-flashes-that-last-billionths-of-a-billionth-of-a-second/",
-        "sourceId": "earth-com",
-        "sourceName": "Earth.com",
-        "rssCategories": [
-          "Science"
-        ],
-        "publishedAt": "2026-12-26T18:55:57.000Z",
-        "description": "Physicists at SLAC have directly timed hard X-ray flashes. They last about 170 billionths of a billionth of a second on average.",
-        "detail": "To photograph something moving very fast, you need a flash that is quicker than the actual motion of the object. Electrons inside atoms move in attoseconds, which are billionths of a billionth of a second, so physicists have built X-ray flashes brief enough to catch them. A team at SLAC National Accelerator Laboratory has now directly timed the higher-energy kind of flash, made of hard X-rays, at about 170 attoseconds on average. Until now, physicists had mostly estimated the length of hard X-ray flashes from computer models. The new measurement shows that for the range of X-ray energies each flash contains, the flashes last longer than simple models had estimated. Diling Zhu, a senior scientist at SLAC, led the research, working with Agostino Marinelli and Yanwen Sun, the first author of the study. They worked at SLAC’s Linac Coherent Light Source , Stanford’s X-ray laser in Menlo Park, California. Colleagues from the RIKEN SPring-8 Center in Japan and McGill University in Canada joined them. The 170-attosecond figure is an average over millions of flashes, because the method can’t time a single one. Why the flashes went untimed For lower-energy X-rays , called soft X-rays, physicists already had a method. They let the flash knock electrons out of atoms and read the timing from how a laser field deflects those electrons. Flashes lasting hundreds of attoseconds have been timed that way. Hard X-rays carry more energy, and their wavelengths are about as small as an atom. That is small enough to show where electrons are inside a material. For hard X-ray flashes, physicists could usually measure only the range of X-ray energies in a flash, which is something like its spread of colors. They estimated the duration from models of how the laser works. Experiments with these flashes, which physicists call pulses, typically fire one short pulse to start a process and a second pulse to take a snapshot of it. When the first pulse comes from a separate laser, X-ray facilities...",
-        "imageUrl": "https://cff2.earth.com/media-2026/2026/12/26134911/attosecond_metrology_illustration_1m.jpg"
-      },
-      "score": 5,
-      "category": "science",
-      "reason": "Physics measurement, interesting but narrow and specialist",
-      "keptOn": "2026-12-27"
-    },
-    {
-      "item": {
-        "id": "2cecd07f7aaf",
-        "title": "AI may have solved one of math’s greatest mysteries, but no human understands the proof",
-        "url": "https://www.sciencedaily.com/releases/2026/12/261220235615.htm",
-        "sourceId": "sciencedaily-science",
-        "sourceName": "ScienceDaily",
-        "rssCategories": [],
-        "publishedAt": "2026-12-26T17:47:54.000Z",
-        "description": "After more than 165 years, one of mathematics’ most famous unsolved problems may finally have met its match. Mathematician Levent Alpöge has used AI to produce a claimed proof of the generalized Riemann hypothesis, publishing it as more than 17 million lines of code. Experts believe the proof is highly likely to be correct, but no human fully understands it yet. The achievement could usher in a new era of AI-assisted mathematical discovery."
-      },
-      "score": 5,
-      "category": "science",
-      "reason": "Major claimed AI proof, but unverified and needs heavy jargon",
-      "keptOn": "2026-12-27"
-    },
-    {
-      "item": {
-        "id": "ef99330172bf",
-        "title": "Scientists identify 4,000-year-old smallpox relative in Bronze Age human bone",
-        "url": "https://interestingengineering.com/health/scientists-discover-4000-year-old-virus",
+        "id": "16cd13554156",
+        "title": "China launches first single-track passenger railway designed for 124-mph trains",
+        "url": "https://interestingengineering.com/transportation/china-124-mph-railway-bayanhot-yinchuans",
         "sourceId": "interesting-engineering",
         "sourceName": "Interesting Engineering",
         "rssCategories": [
-          "Health"
+          "Transportation"
         ],
-        "publishedAt": "2026-12-26T17:35:57.000Z",
-        "description": "A 4,000-year-old human bone has yielded genetic evidence of an ancient virus related to smallpox...",
-        "detail": "A 4,000- year-old human bone has yielded genetic evidence of an ancient virus related to smallpox showing that such a virus existed during the Bronze Age. Scientists analyzed the bone and reconstructed most of the virus’s genome. They recognized that it belonged to a group of viruses that includes those that cause smallpox and mousepox. This particular virus was more closely related to mousepox viruses. The study has been published on the preprint server bioRxiv and has not been evaluated by other scientists. Scientists have now discovered the oldest genetic information showing that a person was infected with an orthopoxvirus. Ancient virus retained more intact genes Orthopoxviruses are large viruses that affect a variety of mammals such as cows, horses, mice and monkeys. While mpox can affect a number of animals, mousepox is more restricted in the animals that it affects. Scientists identified 191 intact genes in the ancient virus – more than the 172 in a modern strain of mousepox virus and 159 in the smallpox virus. Fewer intact genes in orthopoxviruses can suggest that a virus has specialized to affect one or a limited number of species. The analysis suggests that the Bronze Age virus could have affected a variety of animals, possibly even humans. In addition, the virus may have used its genes to overcome the immune systems of different animals. Analysis of the bone showed that the virus had entered the bloodstream of the person. However, this does not show that the virus was transmitted between people. Researchers found no genetic changes suggesting that the virus had adapted to avoid the human immune system. This suggests that the virus may not have been common in humans. How the virus infected humans remains unknown Scientists cannot determine whether this person became infected with the virus from animals, or whether they became infected as part of human-to-human transmission. The most recent common ancestor of this virus and mousepox goes back about 6,000...",
-        "imageUrl": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/IE-ABxKK-22-1.jpg"
+        "publishedAt": "2026-12-28T19:28:21.000Z",
+        "description": "China has started operating a new railway linking Yinchuan in the Ningxia Hui autonomous region...",
+        "detail": "China has started operating a new railway linking Yinchuan in the Ningxia Hui autonomous region with the Inner Mongolian city of Bayanhot. Chinese media said that this is the country’s first single-track passenger railway with a maximum train speed of 124 miles per hour. The Yinba Railway diverges from the Baotou-Yinchuan high-speed rail. From Yinchuan Station, the railway passes over the Helan Mountains and enters Alxa Left Banner of the Alxa League in Inner Mongolia and terminates at Bayanhot Station. The main line is about 69 miles long and has a maximum speed of 124 miles per hour. There are three stations along the railway: Yinchuan, an existing station, and two newly built stations, Barunbieli and Bayanhot. With the new railway, Bayanhot can be directly linked to Yinchuan by rail and travel time between the two locations has been reduced. Three daily train services to connect Bayanhot and Yinchuan Railway officials plan to run three sets of multiple unit trains per day in the early stages of operation. One of these will cross administrative boundaries. Travel time from Bayanhot to Yinchuan is expected to be under 50 minutes, significantly quicker than the about two hours required before the railway’s opening. Passengers can then transfer to further trains to travel to other locations. The quickest travel time from Bayanhot to Hohhot (with change at Yinchuan) is 4 hours 36 minutes. Fastest travel times to Lanzhou and Xi’an are 3 hours 50 minutes. To meet diverse travel requirements, railway officials have also set up a flexible discount and differentiated market-based pricing mechanism. Detailed information on ticket prices can be obtained via China’s railway 12306 website on the Yinba Railway. Three sets of trains per day provide the initial service and the travel times indicate how passengers can use Yinchuan as a transfer point. The new railway provides further travel options for people in the area and those needing to transfer between trains. Trains will...",
+        "imageUrl": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/IE-ABxKK-29-1.jpg"
       },
       "score": 5,
-      "category": "learning",
-      "reason": "Ancient virus finding, real but narrow in reach",
-      "keptOn": "2026-12-27"
+      "category": "progress",
+      "reason": "Real new railway, but regional and ordinary; slow-day only",
+      "keptOn": "2026-12-29"
     },
     {
       "item": {
-        "id": "a3fe0c1f2d43",
-        "title": "Wild bees do best in grasslands full of flowers where grazing is kept light",
-        "url": "https://www.earth.com/animals/wild-bees-do-best-in-grasslands-full-of-flowers-where-grazing-is-kept-light/",
-        "sourceId": "earth-com",
-        "sourceName": "Earth.com",
-        "rssCategories": [
-          "Animals"
-        ],
-        "publishedAt": "2026-12-26T15:01:44.000Z",
-        "description": "Wild bees on Europe's chalk and limestone grasslands were most numerous where grazing stayed light.",
-        "detail": "Some of Europe’s most important habitat for wild bees is dry, flower-rich grassland that grows over chalk and limestone. These places are called calcareous grasslands, and they took shape over a long history of traditional land use. A survey of 96 of these grasslands in three countries found the most wild bees where the land was still managed lightly. Grasslands abandoned for years tended to have fewer bees, and so did grasslands that were grazed hard. The pattern was clearest in Spain. The researchers concluded that these grasslands need to stay in light use if they’re going to keep their bees. Lead author Ira Hannappel works in the Agroecology and Functional Agrobiodiversity group at the University of Göttingen in Germany. Co-authors came from the University of Tartu in Estonia and from institutions in Spain and three other countries. “As traditional management of calcareous grasslands is often no longer economically viable, their use is currently being abandoned in many regions of Europe,” Hannappel said in a statement from the university. The team compared existing grasslands that were managed in different ways. So the results show which kinds of sites had more bees, without proving what caused the difference. How the bees were counted The researchers chose 32 grasslands in each of three regions: Pärnu and Saaremaa counties in Estonia, Göttingen and Northeim counties in Germany, and the Lleida Plains in Spain. Each site covered between about 1.2 and 25 acres (0.5 to 10 hectares). The team aimed for equal numbers of managed and abandoned sites, but in Germany only eight abandoned grasslands were available. In 2022 and 2023, team members walked strips of each grassland for five minutes at a time. Each strip was 164 feet (50 meters) long and about 6.5 feet (2 meters) wide. On each walk, they recorded every wild bee they saw visiting a flower. Afterward, they estimated the number of flowers along the same strip. In all, they counted 6,716 wild bees from 235...",
-        "imageUrl": "https://cff2.earth.com/media-2026/2026/12/25211147/red-mason-bee.jpg"
-      },
-      "score": 5,
-      "category": "planet",
-      "reason": "Modest grassland study; ordinary finding with limited scale",
-      "keptOn": "2026-12-27"
-    },
-    {
-      "item": {
-        "id": "6f9bd6c8e316",
-        "title": "‘Darkest accessible skies in Europe’: astronomers back reserve in Scottish Highlands",
-        "url": "https://www.theguardian.com/uk-news/2026/dec/26/astronomers-stargazers-dark-sky-reserve-scottish-highlands",
-        "sourceId": "guardian-science",
-        "sourceName": "The Guardian",
-        "rssCategories": [
-          "Scotland",
-          "Astronomy",
-          "Space",
-          "UK news",
-          "Edinburgh",
-          "Science"
-        ],
-        "publishedAt": "2026-12-26T10:00:19.000Z",
-        "description": "Designated area over glens and munros would protect ‘darkest skies in Europe that are accessible’ from light pollution It is so dark at Whiteadder reservoir on the edge of Edinburgh that is hard to see your own hands. But look into the freezing night sky, and billions of galaxies beckon. The lip of the reservoir blocks out most of the nearby city lights, revealing the Milky Way and scores of twinkling stars above. “This is the closest we’ll get to dark sky conditions near the city,” says Catherine Heymans, Scotland’s astronomer royal and a professor at the University of Edinburgh. Continue...",
-        "imageUrl": "https://i.guim.co.uk/img/media/9b718466b35c840a1ea8831fc51d370db335ec37/0_170_5184_4146/master/5184.jpg?width=700&quality=85&auto=format&fit=max&s=f6803362428215f536e2ff5ad60dc60f"
-      },
-      "score": 5,
-      "category": "planet",
-      "reason": "Proposed dark-sky reserve, not yet designated",
-      "keptOn": "2026-12-26"
-    },
-    {
-      "item": {
-        "id": "1decda356117",
-        "title": "Robots are hard to teach, so researchers put AI agents in charge of the code",
-        "url": "https://www.earth.com/science/robots-are-hard-to-teach-so-researchers-put-ai-agents-in-charge-of-the-code/",
-        "sourceId": "earth-com",
-        "sourceName": "Earth.com",
-        "rssCategories": [
-          "Science"
-        ],
-        "publishedAt": "2026-12-25T19:41:28.000Z",
-        "description": "AI agents wrote robot programs from a library of skills, tested them in simulation, and the code then ran on a real robot arm.",
-        "detail": "Two common ways to teach a robot a job are to program it by hand or train it on demonstrations. The first takes a lot of skilled labor, and the second takes data that mostly doesn’t exist. Researchers from UC Berkeley, NVIDIA, and Bosch tried a third way. They handed the job to a group of AI coding agents. The agents built each robot program out of ready-made skills. When a program failed in a physics simulator, they rewrote the code and tested it again. On a real robot arm , the agents’ programs fetched the right grocery item in 25 trials out of 25. Another program finished a popcorn-making task on a real stove in 18 trials out of 20. Ken Goldberg, a professor of engineering at UC Berkeley , and Spencer Huang, director of robotics engineering at NVIDIA , call the approach agentic robotics. The paper was presented at a robotics conference in November and has not been published in a journal. Two costly ways to teach Goldberg’s team is aiming at a middle class of jobs that the paper calls variational automation. A welding robot repeats one motion on identical parts, and a home robot would have to do many different chores. In between are warehouses and commercial kitchens, where a robot repeats the same task on objects that differ in shape and position. Engineers set up factory robots today with classical methods, which are reliable. The in-between jobs, the authors wrote, take even more human effort to set up and tune. The alternative, training a robot on demonstrations, needs enormous amounts of data. Last year Goldberg said a “100,000-year data gap” would keep robots from gaining real-world skills as quickly as chatbots gained fluency with language. “I was discouraged by the daunting amount of data that we would need to collect,” he said. Agentic robotics could offer a way around both costs, the team said. “It’s a way forward that doesn’t require any additional data,” Goldberg said. Building programs from skills The team built a library of 51 robot skills: finding...",
-        "imageUrl": "https://cff2.earth.com/media-2026/2026/12/25144108/AI-agent.jpg"
-      },
-      "score": 5,
-      "category": "science",
-      "reason": "Research tool for robots; early and ordinary",
-      "keptOn": "2026-12-26"
-    },
-    {
-      "item": {
-        "id": "5625af99ba99",
-        "title": "Rare earths hiding in aluminum waste could meet over 30% of US oxide import needs",
-        "url": "https://interestingengineering.com/science/rare-earths-extracted-from-aluminum-waste-red-mud",
-        "sourceId": "interesting-engineering",
-        "sourceName": "Interesting Engineering",
-        "rssCategories": [
-          "Science"
-        ],
-        "publishedAt": "2026-12-25T19:08:02.000Z",
-        "description": "Researchers at the Pacific Northwest National Laboratory (PNNL) have figured out how to recover over...",
-        "detail": "Researchers at the Pacific Northwest National Laboratory (PNNL) have figured out how to recover over 70 percent of the rare earth elements trapped in an industrial waste material called red mud. Red mud is the leftover residue after alumina (aluminum oxide) is extracted from bauxite ore through the Bayer process. While its distinctive red color comes from its high iron oxide content, it also contains rare earth elements, such as scandium and gallium, which are in high demand for clean energy and electronics. In a bid to extract these elements from the material, the US team led by Xiaoxu Li, PhD, a researcher at PNNL, introduced a multilevel analytical approach, based on their distribution. Through the process, the team was reportedly able to recover over 70 percent of the rare earth elements in the residue. It yielded three separate streams of rare earth oxides, each exceeding 96 percent purity. Minerals from waste For their effort, the team examined red mud from Jamaican bauxite at the Atalco refinery in Louisiana. Located in Gramercy, the 3,300-acre facility is the country’s only active alumina producer as of 2026. To better examine the material, the researchers combined synchrotron high-resolution x-ray diffraction (XRD) and millimeter-scale SEM-energy-dispersive x-ray spectroscopy (EDS) elemental mapping, along with nanoscale scanning transmission electron microscopy (STEM) . They eventually realized that the Bayer process redistributes the critical elements among different minerals and alters the positions within crystalline structures . In addition, the changes influenced how easily these elements could be extracted from the residue. These findings prompted the team to develop the multistep extraction process that targets three main mineral groups, including carbonate-bearing materials, iron oxides and titanium-rich perovskite. US mineral supplies The process recovered over two-thirds of the rare earth elements in the red mud. It also enabled the extraction...",
-        "imageUrl": "https://www.youtube.com/embed/nuSm8_uQvZo"
-      },
-      "score": 5,
-      "category": "science",
-      "reason": "Could-meet projection from research, not yet happened",
-      "keptOn": "2026-12-26"
-    },
-    {
-      "item": {
-        "id": "d1fded28fd45",
-        "title": "A dying star left a glowing Christmas ornament in space",
-        "url": "https://www.earth.com/space/a-dying-star-left-a-glowing-christmas-ornament-in-space/",
-        "sourceId": "earth-com",
-        "sourceName": "Earth.com",
-        "rssCategories": [
-          "Space"
-        ],
-        "publishedAt": "2026-12-25T17:08:55.000Z",
-        "description": "Hubble captured a delicate red shell in the Large Magellanic Cloud, where a supernova’s blast wave is still sweeping through space.",
-        "detail": "Today’s Image of the Day shows what looks like a red glass ornament suspended in a field of stars. Its rim is thin enough to follow with your eye, and the stars scattered across its center make the whole thing look almost transparent. Along the upper left edge, the thin red rim wrinkles into delicate folds. That edge is where the action is. The Hubble Space Telescope captured gas glowing as a shock wave from an exploded star sweeps through it. The shell spans about 23 light-years, more than five times the distance from the Sun to its nearest stellar neighbor. The object has a decidedly unseasonal name, SNR 0509-67.5. It lies in the Large Magellanic Cloud , a neighboring galaxy about 160,000 light-years away. Earlier this week, we saw that galaxy in a wide view from the Nancy Grace Roman Space Telescope. Today, we’re looking at what one star did to a small corner of it. Why the rim glows Imagine looking through a thin, hollow sphere. A line of sight through the middle passes through the front and back walls, crossing each fairly directly. A line of sight near the edge runs almost along the wall, passing through a longer stretch of it. When the wall is made of glowing gas, that extra material can make the edge stand out. That geometry helps explain why the shell looks like a ring in Hubble’s image. The bright outline is the edge of a three-dimensional structure seen from far away. The stars that appear within the circle share that patch of sky in the image, even though they can lie at different distances along our line of sight. Hubble used several filters to build this view. One of them picks up a wavelength emitted by hydrogen, helping bring the thin shell into view. The red rim makes the outline easy to trace, including places where the blast wave has left a more complicated pattern. Where the circle wrinkles The upper left is worth a second look. The outline there bunches into several fine ridges. Elsewhere, the rim follows a smoother curve. Those differences are...",
-        "imageUrl": "https://cff2.earth.com/media-2026/2026/12/25120456/SNR-0509-67.5.jpg"
-      },
-      "score": 5,
-      "category": "science",
-      "reason": "Pretty Hubble image of a supernova remnant; nothing new",
-      "keptOn": "2026-12-26"
-    },
-    {
-      "item": {
-        "id": "82f87b30c5d6",
-        "title": "Ancient graves hold clues to how Peru’s coastal communities weathered El Niño",
-        "url": "https://www.earth.com/science/ancient-graves-hold-clues-to-how-perus-coastal-communities-weathered-el-nino/",
-        "sourceId": "earth-com",
-        "sourceName": "Earth.com",
-        "rssCategories": [
-          "Science"
-        ],
-        "publishedAt": "2026-12-25T16:01:00.000Z",
-        "description": "Skeletons from 30 sites in Peru's Lambayeque Valley show everyday violence stayed rare through 3,000 years of El Niño floods and droughts.",
-        "detail": "On the desert coast of northern Peru, ancient rulers sometimes carried out mass human sacrifices. Some of those killings have been linked to catastrophic El Niño floods. Archaeologists wondered whether ordinary people also turned violent in hard times, fighting each other when floods or drought made food scarce. A new study of skeletons from the Lambayeque Valley, on the same coast, found very few signs of everyday violence. Out of 1,519 skeletons spanning more than 3,000 years, only 25 had head injuries of the kind that usually come from violence. The researchers found no clear link between those head injuries and periods of lower highland rainfall or more frequent El Niño floods. Thomas Snyder of New York University and Haagen Klaus of George Mason University compared the injuries on those skeletons with reconstructions of the region’s past climate. Skeletons only show injuries that damaged bone, so some violence would have left no trace. “Violence and social unraveling are not destined outcomes, ever,” Klaus said. Sacrifices were linked to floods During some El Niño events, unusually warm waters off northern Peru bring heavy rain to the normally dry coast. The floods can knock out the canals that carry mountain water to the fields. Two mass sacrifices were found alongside signs of flooding. The Moche, one of the societies that ruled this coast, killed up to 107 men in six events around 550 to 600 CE at the temple of Huaca de la Luna. Near Chan Chan, the capital of the Chimú kingdom , more than 140 children were sacrificed around 1450 CE. The site had a layer of mud that may have come from El Niño flooding. Leaders of the Moche and of the Sicán, a later state in the Lambayeque region, appear to have held power partly by claiming to be go-betweens with the natural world, Klaus explained. Large sacrifices just before the Moche and Sicán political systems collapsed, he said, look like attempts to bring nature back into balance. Reading the bones The skeletons come...",
-        "imageUrl": "https://cff2.earth.com/media-2026/2026/12/25180104/floods-violence.jpg"
-      },
-      "score": 5,
-      "category": "learning",
-      "reason": "Archaeology of El Niño resilience; modest scale, no vivid find",
-      "keptOn": "2026-12-26"
-    },
-    {
-      "item": {
-        "id": "d3a32364a566",
-        "title": "New mouse brain map offers a clearer picture of how mammalian brains are wired",
-        "url": "https://phys.org/news/2026-12-mouse-brain-clearer-picture-mammalian.html",
+        "id": "da56318fbabb",
+        "title": "Antarctic air bubbles reveal a 500-year lag between temperature and CO₂ peaks during past warmings",
+        "url": "https://phys.org/news/2026-12-antarctic-air-reveal-year-lag.html",
         "sourceId": "physorg",
         "sourceName": "Phys.org",
         "rssCategories": [
-          "Cell & Molecular Biology"
+          "Weather & Climate"
         ],
-        "publishedAt": "2026-12-25T16:00:02.000Z",
-        "description": "Scientists have spent decades working to understand how billions of interconnected brain cells produce everything from movement and memory to thought and behavior. Now, an international team that includes George Mason University researchers in a leading role has taken a major step toward that goal.",
-        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/george-mason-researche-1.jpg"
+        "publishedAt": "2026-12-28T19:00:06.000Z",
+        "description": "During the major deglaciations of the past, roughly 500 years elapsed between the peak temperature in Antarctica and the peak in atmospheric CO₂ concentration. Without calling into question the role of CO₂ in today's human-induced warming, these new results from research led by CNRS scientists suggest that natural carbon reservoirs kept responding to the initial warming for several centuries. The results are the subject of two studies published on Dec. 21 in Nature Communications.",
+        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/a-gloved-hand-holds-a.jpg"
       },
       "score": 5,
       "category": "science",
-      "reason": "Mouse brain wiring map; real progress but no striking number",
-      "keptOn": "2026-12-26"
+      "reason": "Interesting climate finding, but technical and not vivid",
+      "keptOn": "2026-12-29"
     },
     {
       "item": {
-        "id": "65baa215b212",
-        "title": "JWST finds moons and magnetic flares around young planets in the Orion Nebula Cluster",
-        "url": "https://www.thebrighterside.news/post/jwst-finds-moons-and-magnetic-flares-around-young-planets-in-the-orion-nebula-cluster/",
-        "sourceId": "the-brighter-side-of-news",
-        "sourceName": "The Brighter Side of News",
+        "id": "80f25af05ba5",
+        "title": "New Law Aims to Protect Californians from an AI Doom Loop. Here’s How",
+        "url": "https://ww2.kqed.org/news/2026/12/28/new-law-aims-to-protect-californians-from-an-ai-doom-loop-heres-how/",
+        "sourceId": "kqed",
+        "sourceName": "KQED",
+        "rssCategories": [],
+        "publishedAt": "2026-12-28T19:00:00.000Z",
+        "description": "State regulators have been discussing special electrical rates and rules for data centers since April. A new law forces them to wrap it up.",
+        "detail": "This story was originally published by CalMatters . Sign up for their newsletters. A new law requires state utility regulators to finally act on a topic that is increasingly upsetting Californians: the proliferation of data centers . Data centers are windowless facilities that hold hundreds of rack-mounted computers, which stream your favorite Netflix show, facilitate your office-gossip chats and compile information for your favorite artificial intelligence chatbot. They need gobs of electricity, not just for the computers but also for air conditioners that keep them from overheating. Californians take issue with how data centers can harm the environment and, perhaps most of all, how they could drive up residential electric bills. An aerial view of buildings in the Alviso neighborhood of San José that Google is converting into data centers for internal research. (Martin do Nascimento/KQED) Local utilities have to spend money to wire up and acquire electricity for the facilities; Pacific Gas & Electric has disclosed that data centers account for roughly two-thirds of recent grid interconnection requests. The California Public Utilities Commission is already in the process of forcing data center builders to pick up more of the tab. Or more precisely, commissioners are talking about how they will eventually change how utilities charge for electricity. They have been talking since April. Worried the proceedings could drag on too long, Los Angeles Assemblymember Rick Zbur wrote the new law in part to, as the Democrat diplomatically put it in an interview, “provide a firm deadline to complete that rulemaking so it can’t take one more year.” His bill was signed alongside a similar measure that emerged from the state Senate, co-authored by Democrats Steve Padilla of Chula Vista and Jerry McNerney of Stockton. “ These are commonsense things we need to do. ” -Assemblymember Rick Zbur, D-Los Angeles In addition to speeding up rulemaking, the legislators also want to make sure...",
+        "imageUrl": "https://cdn.kqed.org/wp-content/uploads/sites/10/2026/12/083126_DATA-CENTERS_AHK_CM_21-e9a2e92a.jpg"
+      },
+      "score": 5,
+      "category": "energy",
+      "reason": "Regulatory deadline rule, procedural and mostly ordinary",
+      "keptOn": "2026-12-29"
+    },
+    {
+      "item": {
+        "id": "8d0e31c598e1",
+        "title": "Conservationists are turning to AI to count Arctic beluga whales from the sky",
+        "url": "https://www.earth.com/animals/conservationists-are-turning-to-ai-to-count-arctic-beluga-whales-from-the-sky/",
+        "sourceId": "earth-com",
+        "sourceName": "Earth.com",
         "rssCategories": [
-          "Canada",
-          "Global Good",
-          "Good News",
-          "Space",
-          "Astronomy",
-          "brown dwarfs",
-          "Cosmology",
-          "exomoons",
-          "exoplanet research",
-          "infrared astronomy",
-          "James Webb Space Telescope",
-          "JWST",
-          "magnetic flares",
-          "NASA",
-          "Orion Nebula Cluster",
-          "planet formation",
-          "planetary mass objects",
-          "Planetary Science",
-          "protoplanetary disks",
-          "Research",
-          "Science",
-          "Space News",
-          "transit method",
-          "University of Michigan",
-          "young planets"
+          "Animals"
         ],
-        "publishedAt": "2026-12-25T15:07:00.000Z",
-        "description": "A JWST survey of the Orion Nebula Cluster monitored hundreds of young objects at once, finding planetary-mass worlds, flares and possible exomoons that still need confirmation.",
-        "detail": "Key Takeaways A University of Michigan-led JWST program monitored hundreds of young objects in the Orion Nebula Cluster, including nearly 40 with planetary-scale masses. The light curves revealed flares, rotating variability, dusty “dippers” and three possible exomoon systems, but the moon signals still require confirmation. The survey more than doubled the number of planetary-mass objects studied this way and gives astronomers a population-level view of worlds about one million years old. Astronomers usually study young planets one system at a time. That makes it difficult to tell which features belong to one unusual world and which are common among planets still cooling, spinning and gathering material after formation. That problem also limits what astronomers can say about planet formation, because a single remarkable object may not represent the wider population. A program led by the University of Michigan used the James Webb Space Telescope to change that scale. During 36 hours of infrared monitoring, the team measured brightness changes from hundreds of objects in the Orion Nebula Cluster, including nearly 40 with masses below 13 times that of Jupiter. The overview appears in the Astrophysical Journal Letters . The survey extends the kind of population-level view that Webb has begun to provide for young planetary systems , while focusing on objects too faint to study easily with older instruments. The survey found a young planetary population full of activity. Some objects flared, others showed repeating changes consistent with rotation, and about 25 displayed dips that may come from dusty material around them. Three fast-moving objects also produced transit-like signals that could be caused by large moons, although the observations do not yet establish that they are exomoons. The Orion Nebula Cluster as observed by the James Webb Space Telescope’s Near-Infrared Camera (NIRCam), showing the field of view for the GO 8155 observing program. (CREDIT:...",
-        "imageUrl": "https://www.thebrighterside.news/uploads/2026/12/planetary-systems-main-1.png?auto=webp"
+        "publishedAt": "2026-12-28T18:40:14.000Z",
+        "description": "A new AI model spots Arctic beluga whales and hard-to-see calves in aerial drone photos while needing 5 to 10 times less human-labeled data",
+        "detail": "Teaching a computer to find beluga whales in drone photos usually starts with experts drawing a box around every whale in thousands of images. A new study suggests much of that hand labeling may not be needed. Software that learned from only 34 labeled photos, plus thousands of unlabeled ones, found 27.8% of the beluga calves in a set of test images. A conventional program trained on the same 34 photos found 1.3%. Engineers and marine scientists at Florida Atlantic University (FAU) did the work. Mohammed G. Al-Jassani, a Ph.D. student there, is the first author, and Hanqi Zhuang, a professor in FAU’s College of Engineering and Computer Science , is the senior author. The FAU group worked with colleagues at Fisheries and Oceans Canada and the University of Manitoba . Even when it was trained on 1,709 labeled photos, the software still missed about a quarter of the calves. It was tested only on belugas. Video : Beluga whales in the High Arctic in summer. Credit: Greg O’Corry-Crowe and Cortney Watt, Arctic Whale Research Program, FAU/DFO Why calves are hard to count Researchers monitor beluga whales to follow their migrations and how they respond to environmental change in the Arctic . The presence of calves is one sign of whether a population is reproducing well. Calves are the hardest belugas to find from the air. They’re smaller than adults, there are fewer of them, and they vary more in how they look. “[The technology] gives us the potential to look across far more images and observations than we could realistically process by hand, allowing us to better understand where belugas are, how they move, how successfully they reproduce and how those patterns are changing,” Greg O’Corry-Crowe, a co-author and research professor at FAU’s Harbor Branch Oceanographic Institute , said in a university news release. Drones flown by the team filmed belugas over coastal Arctic waters in the summers of 2022 and 2023, when the whales gather in shallow estuaries to molt and give...",
+        "imageUrl": "https://cff2.earth.com/media-2026/2026/12/27154946/5767-beluga-calves.jpg"
+      },
+      "score": 5,
+      "category": "animals",
+      "reason": "Clever AI counting method, but scale and striking result are",
+      "keptOn": "2026-12-29"
+    },
+    {
+      "item": {
+        "id": "b2d390cad3ee",
+        "title": "First Surgery for Neuralink Pivotal Trial for ALS Patients Performed at The Miami Project to Cure Paralysis at University of Miami Miller School of Medicine",
+        "url": "https://news.med.miami.edu/university-miami-neuralink-als-trial/",
+        "sourceId": "university-of-miami-health",
+        "sourceName": "University of Miami Health",
+        "rssCategories": [
+          "Research and Innovation",
+          "brain-computer interface",
+          "Department of Neurological Surgery",
+          "Dr. Allan D. Levi",
+          "Dr. Jonathan Jagid",
+          "Dr. Michael Ivan",
+          "Dr. W. Dalton Dietrich III",
+          "Neuralink",
+          "neurological surgery",
+          "spinal cord injuries",
+          "technology",
+          "The Miami Project to Cure Paralysis"
+        ],
+        "publishedAt": "2026-12-28T18:22:24.000Z",
+        "description": "University of Miami neurosurgeons perform the first Neuralink LINK Pivotal Study implantation, advancing brain-computer interface research for ALS.",
+        "detail": "First U.S. Pivotal trial for an implantable brain-computer interface aims to enable ALS patients to control external devices with their thoughts. The Neuralink team: Drs. Jonathan Jagid, Allan Levi, Michael Ivan and Seth Tigchelaar. Earlier this month, the first participant in the LINK Pivotal Study received a Neuralink implant at The Miami Project to Cure Paralysis and the Department of Neurological Surgery at the University of Miami Miller School of Medicine. LINK is the first pivotal trial for an implantable brain-computer interface (BCI) in the United States. The LINK study is evaluating the safety and effectiveness of the N1 System: a fully implanted BCI that is placed in the motor cortex with the R1 Robot and designed to enable users to control digital devices with their thoughts. The Miami Project/Miller School is one of three sites in the United States to offer this experimental treatment. The procedure was performed by Jonathan Jagid, M.D., who is the principal investigator for LINK at the Miller School, professor in the Departments of Neurological Surgery, Neurology, Orthopedics and Rehabilitation Medicine and faculty at The Miami Project, and was assisted by Michael Ivan, M.D., professor of neurosurgery at the Miller School. This follows 10 prior Neuralink implantations completed at the University of Miami/The Miami Project as part of Neuralink’s early feasibility studies. “For decades, our ability to restore function in individuals living with profound neurological disabilities has been limited by the constraints of biology,” Dr. Jagid said. “This new technology offers us an unprecedented opportunity to transcend those limitations. What makes this technology so remarkable is not simply the sophistication of its engineering, but its potential to restore independence, autonomy and a sense of possibility to individuals who have lost so much. We are no longer simply imagining the future of restorative neuroscience. We are actively shaping it.” Miami...",
+        "imageUrl": "https://i0.wp.com/news.med.miami.edu/wp-content/uploads/2026/12/img-UM-Neuralink-team.jpg?fit=1024%2C587&ssl=1"
+      },
+      "score": 5,
+      "category": "health",
+      "reason": "First implant in one trial; early, limited reach",
+      "keptOn": "2026-12-29"
+    },
+    {
+      "item": {
+        "id": "b60ef01555e7",
+        "title": "First infrared detection of class of carbon-based molecules offers new insights into the life cycle of stars",
+        "url": "https://phys.org/news/2026-12-infrared-class-carbon-based-molecules.html",
+        "sourceId": "physorg",
+        "sourceName": "Phys.org",
+        "rssCategories": [
+          "Stellar Astronomy"
+        ],
+        "publishedAt": "2026-12-28T18:00:06.000Z",
+        "description": "A Chapman University researcher is helping advance our understanding of the chemistry of the universe after using observations from NASA's James Webb Space Telescope (JWST) to identify evidence of a class of carbon-based molecules not previously detected in space at infrared wavelengths.",
+        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/first-infrared-detecti.jpg"
       },
       "score": 5,
       "category": "science",
-      "reason": "Telescope survey of young worlds; possible moons still unconfirmed",
-      "keptOn": "2026-12-26"
+      "reason": "Space chemistry detection, real but niche and jargon-heavy",
+      "keptOn": "2026-12-29"
+    },
+    {
+      "item": {
+        "id": "eb36cc00212c",
+        "title": "Scientists uncover natural safety mechanism in cancer-fighting immune cells",
+        "url": "https://medicalxpress.com/news/2026-12-scientists-uncover-natural-safety-mechanism.html",
+        "sourceId": "medicalxpress",
+        "sourceName": "Medical Xpress",
+        "rssCategories": [],
+        "publishedAt": "2026-12-28T17:40:04.000Z",
+        "description": "UCLA scientists have uncovered a biological mechanism that helps explain why a promising type of cancer immunotherapy may be safer than conventional CAR T cell therapy without sacrificing its ability to fight cancer. The researchers found that genetically engineered natural killer T cells, known as CAR-NKT cells, have a natural ability to recognize and eliminate overactive immune cells called macrophages that drive cytokine release syndrome, a potentially life-threatening inflammatory response associated with cellular immunotherapy. The findings are published in Nature Progress Oncology.",
+        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/three-colorful-immune.jpg"
+      },
+      "score": 5,
+      "category": "health",
+      "reason": "Safer cancer cell therapy mechanism, early lab stage",
+      "keptOn": "2026-12-29"
+    },
+    {
+      "item": {
+        "id": "276eeeec79bc",
+        "title": "This Brainless Sea Anemone May Hold the Secret to How the First Brains Evolved",
+        "url": "https://www.zmescience.com/ecology/animals-ecology/this-brainless-sea-anemone-may-hold-the-secret-to-how-the-first-brains-evolved/",
+        "sourceId": "zme-science",
+        "sourceName": "ZME Science",
+        "rssCategories": [
+          "Animals",
+          "News",
+          "brain evolution",
+          "cnidarians",
+          "evolutionary biology",
+          "marine biology",
+          "Nematostella vectensis",
+          "nervous system",
+          "neurons",
+          "neuroscience",
+          "sea anemones"
+        ],
+        "publishedAt": "2026-12-28T17:16:02.000Z",
+        "description": "The building blocks of complex nervous systems may be far older than brains themselves.",
+        "imageUrl": "https://cdn.zmescience.com/wp-content/uploads/2026/12/feat-2.jpg"
+      },
+      "score": 5,
+      "category": "science",
+      "reason": "Interesting evolution research, but no clear scale or result yet",
+      "keptOn": "2026-12-29"
+    },
+    {
+      "item": {
+        "id": "034e9342a9ec",
+        "title": "Selections from 2026: A Second Young Planet Around WISPIT 2",
+        "url": "https://aasnova.org/2026/12/28/selections-from-2026-a-second-young-planet-around-wispit-2/",
+        "sourceId": "aas-nova",
+        "sourceName": "AAS Nova",
+        "rssCategories": [
+          "Features",
+          "Highlights",
+          "direct imaging",
+          "exoplanets",
+          "protoplanetary disks",
+          "spectroscopy"
+        ],
+        "publishedAt": "2026-12-28T17:00:51.000Z",
+        "description": "Researchers confirmed the discovery of the massive protoplanet WISPIT 2c, making the WISPIT 2 planetary system just the second system with two directly imaged protoplanets.",
+        "detail": "Editor’s Note: For the remainder of 2026, we’ll be looking at a few selections that we haven’t yet discussed on AAS Nova from among the most-downloaded articles published in AAS journals this year. The usual posting schedule will resume on 4 January 2027. Direct Spectroscopic Confirmation of the Young Embedded Protoplanet WISPIT 2c Published March 2026 Main takeaway: Another view of WISPIT 2’s two directly imaged planets. This image combines data from the Very Large Telescope and the Large Binocular Telescope. [Lawlor et al. 2026] Chloe Lawlor (University of Galway) and coauthors confirmed the discovery of a second young, massive protoplanet around the star WISPIT 2. The newfound planet, WISPIT 2c, has a mass of 8–12 Jupiter masses and orbits at 14 au from its host star. (If placed in our solar system, this would put it about halfway between Saturn and Uranus.) This discovery makes the WISPIT 2 planetary system only the second system with more than one directly imaged giant protoplanet. Why it’s interesting: WISPIT 2 is a Sun-like star that is only 5 million years old. WISPIT 2c is still embedded within the disk of gas and dust that encircles the star, and the team has estimated the planet’s temperature at 1,500–2,600K and its radius at 0.91–2.2 Jupiter radii. The young age of the star and high temperature of the planet suggest that we are seeing the early stages of planet formation in this system, demonstrating how giant planets like those in our own solar system form and grow. More on the WISPIT 2 system: In 2025, researchers searching for planets around Sun-like stars through the WIde Separation Planets In Time (WISPIT) survey reported their direct-imaging discovery of a 5-Jupiter-mass baby planet orbiting WISPIT 2 at a distance of 57 au. After this discovery, the authors suspected that WISPIT 2 hosted a second planet, and they performed follow-up observations with the Very Large Telescope (VLT) and the VLT Interferometer to confirm this suspicion. Part of the...",
+        "imageUrl": "https://aasnova.org/wp-content/uploads/2026/12/eso2604b.jpg"
+      },
+      "score": 5,
+      "category": "science",
+      "reason": "Second protoplanet found; real discovery but roundup-style feature",
+      "keptOn": "2026-12-29"
+    },
+    {
+      "item": {
+        "id": "1ec12e32fc7c",
+        "title": "New technology enables gut bacteria to record environmental changes in their DNA",
+        "url": "https://phys.org/news/2026-12-technology-enables-gut-bacteria-environmental.html",
+        "sourceId": "physorg",
+        "sourceName": "Phys.org",
+        "rssCategories": [
+          "Biotechnology"
+        ],
+        "publishedAt": "2026-12-28T17:00:03.000Z",
+        "description": "A KAIST-led research team has developed a technology that enables gut bacteria to record their responses to dietary components and changes over time directly in their DNA, allowing researchers to track bacterial responses and evolution over time. In experiments with mice, the researchers successfully reconstructed past events in the gut using fecal samples alone. The technology could open new avenues for research into personalized nutrition and the early signs of disease. The study, led by Professor Sung Sun Yim from the Graduate School of Engineering Biology, in collaboration with Professor...",
+        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/kaist-develops-technol.jpg"
+      },
+      "score": 5,
+      "category": "science",
+      "reason": "Clever gut bacteria recording tech, mice only so far",
+      "keptOn": "2026-12-29"
+    },
+    {
+      "item": {
+        "id": "1495a2d18360",
+        "title": "3D-printed lithium-ion battery anodes made from waste solar cells, household plastics",
+        "url": "https://pv-magazine-usa.com/2026/12/28/3d-printed-lithium-ion-battery-anodes-made-from-waste-solar-cells-household-plastics/",
+        "sourceId": "pv-magazine-usa",
+        "sourceName": "pv magazine USA",
+        "rssCategories": [
+          "Research & Development",
+          "Batteries",
+          "Modules"
+        ],
+        "publishedAt": "2026-12-28T15:20:59.000Z",
+        "description": "Canadian researchers have developed a circular manufacturing process combining recycled silicon with waste-derived carbon nanotubes. The resulting electrodes achieved a specific capacity of up to 1,044 mAh/g and retained 73% of their capacity after 120 cycles.",
+        "detail": "A group of researchers led by Western University in Canada has developed a new method to fabricate lithium-ion battery anodes using silicon recovered from end-of-life PV cells and carbon nanotubes (CNTs) derived from household plastic waste. The proposed technique relies on 3D printing to manufacture the electrodes. “This work demonstrates a circular-materials approach to fabricating silicon-based anodes by incorporating waste-derived carbon nanotubes (CNTs) into a recycled-silicon (Si) composite,” the research group said. “The resulting materials were analyzed using scanning electron microscopy, X-ray diffraction, energy-dispersive X-ray and Raman spectroscopy. Electrochemical performance was evaluated through galvanostatic charge–discharge, cyclic voltammetry, and electrochemical impedance spectroscopy analyses.” To manufacture the anodes, the scientists mechanically fragmented and ground end-of-life crystalline silicon PV cells before sieving the material through a 32 μm mesh and purifying it via nitric acid leaching. They produced the CNTs by pyrolyzing household plastic waste at 500 C and processing the resulting hydrocarbon gases via catalytic chemical vapor deposition (CVD) at 800 C. The recycled silicon and CNTs were then incorporated into a commercial photocurable resin at a mass ratio of 80:20, with a combined solid loading of 20% relative to the resin mass. Using a commercial stereolithography (SLA) 3D printer, the team fabricated coin-shaped electrodes with a nominal diameter of 18.5 mm and a thickness of 0.9 mm. The researchers subsequently pyrolyzed the structures at 1,200 C for two hours under a nitrogen flow, converting the polymer matrix into a conductive carbon framework. The resulting electrodes were assembled into CR2032 coin half-cells and tested at a current density of 0.88 A/g within a voltage window of 0.01 V to 1.5 V. “The CNT-containing composite delivered a specific capacity of 862 mAh g−1 in the first measured cycle after formation, with..."
+      },
+      "score": 5,
+      "category": "science",
+      "reason": "Lab battery recycling result; striking but early and modest",
+      "keptOn": "2026-12-29"
+    },
+    {
+      "item": {
+        "id": "bece170f3a83",
+        "title": "Webb Telescope Brings Hidden Stars to Light",
+        "url": "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/",
+        "sourceId": "nasa",
+        "sourceName": "NASA",
+        "rssCategories": [
+          "James Webb Space Telescope (JWST)",
+          "Star Clusters"
+        ],
+        "publishedAt": "2026-12-28T15:13:01.000Z",
+        "description": "NGC 602, a star cluster in the Small Magellanic Cloud, is featured in this Dec. 18 image from NASA’s James Webb Space Telescope. This region likely began its star-formation journey 8 million years ago, when two shells of hydrogen gas crashed into one another. The first stars here began to shine 4 or 5 million...",
+        "detail": "ESA/Webb, NASA & CSA, P. Zeidler, E. Sabbi, A. Nota NGC 602, a star cluster in the Small Magellanic Cloud, is featured in this Dec. 18 image from NASA’s James Webb Space Telescope. This region likely began its star-formation journey 8 million years ago, when two shells of hydrogen gas crashed into one another. The first stars here began to shine 4 or 5 million years ago, with another burst of new stars 2 million years ago. Learn more about NGC 602. Image credit: ESA/Webb, NASA & CSA, P. Zeidler, E. Sabbi, A. Nota",
+        "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/55716231374-e720c2fe31-o.jpg?w=2016"
+      },
+      "score": 5,
+      "category": "science",
+      "reason": "Striking image of a star cluster, but no new discovery",
+      "keptOn": "2026-12-29"
+    },
+    {
+      "item": {
+        "id": "dc08b0745137",
+        "title": "Two protected Marshall Islands atolls reveal a remarkable wealth of tropical ocean life",
+        "url": "https://www.thebrighterside.news/post/two-protected-marshall-islands-atolls-reveal-a-remarkable-wealth-of-tropical-ocean-life/",
+        "sourceId": "the-brighter-side-of-news",
+        "sourceName": "The Brighter Side of News",
+        "rssCategories": [
+          "Discoveries",
+          "Global Good",
+          "Good News",
+          "Green Impact",
+          "Breeding",
+          "deep sea research",
+          "ecosystems",
+          "Forests",
+          "Global Good News",
+          "marshall islands",
+          "New Discoveries",
+          "Ocean Research",
+          "Reefs",
+          "Research",
+          "Science",
+          "seabird"
+        ],
+        "publishedAt": "2026-12-28T15:07:00.000Z",
+        "description": "Bikar and Bokak surveys reveal predator-rich reefs and diverse deep-sea life, creating a baseline for monitoring these protected atolls.",
+        "detail": "Key Takeaways Surveys of Bikar and Bokak documented seabird breeding, native vegetation, predator-rich reefs and diverse deep-water communities under relatively low direct local human pressure. The 2023 expedition combined land surveys, diving, underwater video, submersible observations and deep-sea cameras to establish an ecological baseline. The protected atolls offer valuable reference systems, but introduced rats, climate pressures and unexplained differences between the sites prevent describing them as untouched. Sharks, nesting seabirds and mature native forests still coexist across two remote Marshall Islands atolls, with diverse marine communities extending into deep water. A broad survey of Bikar and Bokak documents ecological features increasingly uncommon in tropical oceans. The findings make these atolls valuable reference points for understanding coral reefs and the habitats surrounding them. First author Alan Friedlander, a marine ecologist affiliated with the University of Hawai‘i , served as Pristine Seas’ chief scientist on the expedition. The team assessed land, shallow reefs, open water and deep-sea habitats, rather than treating the visible reef as the entire ecosystem. The study appeared in Frontiers in Marine Science . Protection builds on Marshallese stewardship Bikar and Bokak are the Marshall Islands’ northernmost atolls, more than 850 kilometers north of the capital, Majuro. Bikar lies approximately 116 kilometers from Utirik, the nearest inhabited atoll; Bokak lies about 385 kilometers away. Their isolation reduces some direct local pressures, supporting their value for marine conservation . Location of Bikar and Bokak atolls in the northern Republic of the Marshall Islands. (CREDIT: Frontiers in Marine Science) Both atolls are uninhabited, but their conservation history includes human care. Friedlander credits Utirik’s community with safeguarding them for decades. The work supports Reimaanlok, meaning “looking towards the future,” a...",
+        "imageUrl": "https://www.thebrighterside.news/uploads/2026/11/oc-1.webp?auto=webp"
+      },
+      "score": 5,
+      "category": "planet",
+      "reason": "Baseline surveys of protected atolls; real but ordinary",
+      "keptOn": "2026-12-29"
     }
   ]
 }

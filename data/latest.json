@@ -1,198 +1,28 @@
 {
-  "date": "2026-12-28",
-  "generatedAt": "2026-12-28T11:20:28.710Z",
+  "date": "2026-12-29",
+  "generatedAt": "2026-12-29T11:11:57.049Z",
   "stories": [
     {
-      "id": "16c2e4ccc8c2",
-      "slug": "niger-regrows-five-million-hectares-of-savanna-without-plant",
-      "category": "planet",
-      "headline": "Niger regrows five million hectares of savanna without planting trees",
-      "summary": "Farmers in Niger have brought back about five million hectares (12.4 million acres) of savanna by protecting sprouts from old tree roots, with no seedlings planted. The method, called Farmer Managed Natural Regeneration, lets farmers choose which shoots to keep and which to prune.",
-      "more": "Estimates from the World Agroforestry Centre and NDC Partnership put restored trees above 200 million, benefiting roughly 2.5 million people. The idea began in 1983, when Australian adviser Tony Rinaudo noticed living roots beneath soil that looked barren. Because farmers own the trees, they gain shade, firewood, fruit, fodder and erosion control, which gives them a reason to protect them.",
+      "id": "ce090abb45b9",
+      "slug": "record-83-8-million-americans-volunteered-through-groups-in",
+      "category": "kindness",
+      "headline": "Record 83.8 million Americans volunteered through groups in 2025",
+      "summary": "A two-year study found that 83.8 million Americans volunteered through organizations in 2025, the most ever recorded. Nearly one in three Americans gave time to food banks, schools, hospitals and shelters.",
+      "more": "The estimated economic value of that service reached $198.1 billion, from 5.5 billion hours of work. Another 143.7 million Americans helped neighbors informally, running errands and looking after children. The Census Bureau ran the biennial study with AmeriCorps, and Rhode Island posted the biggest jump, up 13.8 percentage points since 2023.",
       "keywords": [
-        "fmnr",
-        "farmer managed regeneration",
-        "savanna restoration",
-        "tree restoration",
-        "niger",
-        "sahel",
-        "land restoration"
+        "volunteering",
+        "american volunteers",
+        "civic life",
+        "americorps",
+        "census survey",
+        "informal helping",
+        "rhode island",
+        "community service"
       ],
-      "stage": "happening-now",
+      "stage": "milestone",
       "keyNumber": {
-        "value": "200 million",
-        "label": "trees restored across five million hectares"
-      },
-      "location": {
-        "label": "Niger",
-        "countryCode": "NE",
-        "isGlobal": false
-      },
-      "source": {
-        "name": "The Optimist Daily",
-        "url": "https://www.optimistdaily.com/2026/12/how-niger-restored-5-million-hectares-without-planting-a-single-tree-2/"
-      },
-      "publishedAt": "2026-12-28T00:00:25.000Z",
-      "image": {
-        "url": "https://www.optimistdaily.com/wp-content/uploads/10-9.png",
-        "kind": "publisher",
-        "credit": "Photo: The Optimist Daily",
-        "creditUrl": "https://www.optimistdaily.com/2026/12/how-niger-restored-5-million-hectares-without-planting-a-single-tree-2/",
-        "alt": "Photo from the The Optimist Daily story",
-        "width": 950,
-        "height": 630
-      },
-      "score": 9
-    },
-    {
-      "id": "66c6e8e6fd93",
-      "slug": "submarine-finds-deepest-explosive-volcanic-rock-in-mariana-t",
-      "category": "science",
-      "headline": "Submarine finds deepest explosive volcanic rock in Mariana Trench",
-      "summary": "A robotic submarine has found rock from explosive undersea eruptions more than 19,700 feet down on the Mariana Trench wall. The rock forms thin flat layers, the deepest deposits of their kind recorded anywhere in the ocean.",
-      "more": "Deep water pressure usually keeps gas in magma from expanding enough to blast it apart, so explosive eruptions here were unexpected. The seafloor there is normally too cool for the rock below to melt, which makes the finding even more surprising. A remotely operated vehicle named Jason made seven dives along about 190 miles of the wall and returned 155 rock samples.",
-      "keywords": [
-        "mariana trench",
-        "challenger deep",
-        "underwater volcano",
-        "explosive eruption",
-        "deep sea robot",
-        "ocean floor",
-        "volcanic rock"
-      ],
-      "stage": "early-research",
-      "keyNumber": {
-        "value": "19,700 feet",
-        "label": "down, where rock from explosive eruptions was found"
-      },
-      "location": {
-        "label": "Mariana Trench",
-        "isGlobal": false
-      },
-      "source": {
-        "name": "Earth.com",
-        "url": "https://www.earth.com/earth-science/robot-sub-finds-the-worlds-deepest-explosive-volcanic-eruptions-along-with-some-odd-creatures/"
-      },
-      "publishedAt": "2026-12-28T08:11:00.000Z",
-      "image": {
-        "url": "https://cff2.earth.com/media-2026/2026/12/27222544/deep-sea-expedition-jason-madea-montage_NSF_1m.jpg",
-        "kind": "publisher",
-        "credit": "Photo: Earth.com",
-        "creditUrl": "https://www.earth.com/earth-science/robot-sub-finds-the-worlds-deepest-explosive-volcanic-eruptions-along-with-some-odd-creatures/",
-        "alt": "Photo from the Earth.com story",
-        "width": 2400,
-        "height": 1350
-      },
-      "score": 8
-    },
-    {
-      "id": "90d80ddbe6c0",
-      "slug": "crispr-therapy-frees-55-of-56-beta-thalassemia-patients-from",
-      "category": "health",
-      "headline": "CRISPR therapy frees 55 of 56 beta-thalassemia patients from transfusions",
-      "summary": "A single dose of the CRISPR gene therapy exa-cel left 55 of 56 patients with transfusion-dependent beta-thalassemia no longer needing regular blood transfusions. Final phase 3 results, published in Nature Medicine, followed some patients for up to 7.4 years.",
-      "more": "The therapy edits a patient's own blood stem cells outside the body, switching on fetal hemoglobin to make up for missing adult beta-globin. Transfusion independence meant keeping hemoglobin at 9 grams per deciliter or more for at least 12 months without transfusions. Investigators at 13 hospitals in five countries treated adults and adolescents aged 12 to 35.",
-      "whyItMatters": "The edit targets blood stem cells, so the change is not passed on to children.",
-      "keywords": [
-        "gene therapy",
-        "thalassemia",
-        "crispr",
-        "blood disorder",
-        "exa-cel",
-        "transfusions",
-        "stem cells"
-      ],
-      "stage": "clinical-trial",
-      "keyNumber": {
-        "value": "55 of 56",
-        "label": "patients free from regular transfusions after one dose"
-      },
-      "location": {
-        "label": null,
-        "isGlobal": false
-      },
-      "source": {
-        "name": "ScienceBlog",
-        "url": "https://scienceblog.com/crispr-gene-therapy-exagamglogene-autotemcel-achieved-transfusion-independence-in-55-of-56-patients-with-transfusion-dependent-%ce%b2-thalassemia-over-up-to-7-4-years-of-follow-up-final-phase-3-resul/"
-      },
-      "publishedAt": "2026-12-28T01:00:00.000Z",
-      "image": {
-        "url": "https://images.unsplash.com/photo-1631556096543-23fdcb5896da?ixid=M3wxMTYzMzIxfDB8MXxzZWFyY2h8MXx8Ymxvb2QlMjBjZWxscyUyMG1pY3Jvc2NvcGV8ZW58MXwxfHx8MTc5ODQ1NjgyMnww&ixlib=rb-4.1.0",
-        "kind": "unsplash",
-        "credit": "Photo by National Cancer Institute on Unsplash",
-        "creditUrl": "https://unsplash.com/photos/a-close-up-of-a-bunch-of-plants-and-rocks-8jfIIrkHeII?utm_source=good_news_daily&utm_medium=referral",
-        "photographerUrl": "https://unsplash.com/@nci?utm_source=good_news_daily&utm_medium=referral",
-        "alt": "a close up of a bunch of plants and rocks",
-        "width": 3600,
-        "height": 4478
-      },
-      "score": 8
-    },
-    {
-      "id": "6c4526be1cd3",
-      "slug": "james-webb-captures-stars-sculpting-the-carina-nebula",
-      "category": "science",
-      "headline": "James Webb captures stars sculpting the Carina Nebula",
-      "summary": "James Webb imaged the Carina Nebula, about 7,500 light-years away, where new stars are born alongside the aftermath of ageing stars. Its standout is WR 25, a trio of massive stars with a rare Wolf-Rayet star that is about 60 times the Sun's mass.",
-      "more": "Intense radiation from hot stars strips electrons from atoms and heats the gas, carving shapes that look like cliffs and towers. Wolf-Rayet stars are an advanced stage of certain massive stars, which lose huge quantities of material through strong winds. The formations are temporary, because the environment keeps changing.",
-      "keywords": [
-        "james webb telescope",
-        "carina nebula",
-        "wolf-rayet star",
-        "star formation",
-        "nebula",
-        "space telescope",
-        "milky way",
-        "astronomy",
-        "space and astronomy"
-      ],
-      "stage": "happening-now",
-      "keyNumber": {
-        "value": "7,500",
-        "label": "light-years from Earth"
-      },
-      "location": {
-        "label": null,
-        "isGlobal": false
-      },
-      "source": {
-        "name": "Earth.com",
-        "url": "https://www.earth.com/space/webb-captures-a-battle-between-creation-and-destruction-in-the-carina-nebula/"
-      },
-      "publishedAt": "2026-12-27T18:36:26.000Z",
-      "image": {
-        "url": "https://cff2.earth.com/media-2026/2026/12/27131637/Carina-Nebula.jpg",
-        "kind": "publisher",
-        "credit": "Photo: Earth.com",
-        "creditUrl": "https://www.earth.com/space/webb-captures-a-battle-between-creation-and-destruction-in-the-carina-nebula/",
-        "alt": "Photo from the Earth.com story",
-        "width": 2500,
-        "height": 1552
-      },
-      "score": 6
-    },
-    {
-      "id": "41677dfb8c8c",
-      "slug": "coached-online-therapy-lifts-mental-health-care-for-us-colle",
-      "category": "health",
-      "headline": "Coached online therapy lifts mental health care for US college students",
-      "summary": "A trial at 26 US colleges found a campus screening survey plus guided online therapy lowered anxiety, depression and eating disorders for up to two years. Within six months, students with the digital option began care at more than double the rate of others.",
-      "more": "Only 20 to 34 percent of US college students with mental health problems get treatment, with wider gaps for students of color. The comparison group was only referred to campus counseling, where demand already outpaces available staff.",
-      "keywords": [
-        "college mental health",
-        "mental health app",
-        "online therapy",
-        "campus counseling",
-        "eating disorders",
-        "anxiety",
-        "depression",
-        "united states",
-        "mental health"
-      ],
-      "stage": "clinical-trial",
-      "keyNumber": {
-        "value": "26",
-        "label": "US colleges in the randomized trial"
+        "value": "83.8 million",
+        "label": "Americans volunteered through organizations in 2025"
       },
       "location": {
         "label": "United States",
@@ -200,42 +30,329 @@
         "isGlobal": false
       },
       "source": {
-        "name": "PsyPost",
-        "url": "https://www.psypost.org/coached-digital-therapy-boosts-college-mental-health-care-and-lowers-disorder-ra/"
+        "name": "Good News Network",
+        "url": "https://www.goodnewsnetwork.org/2025-saw-more-americans-than-ever-recorded-formally-volunteer-1-in-3/"
       },
-      "publishedAt": "2026-12-27T23:00:32.000Z",
+      "publishedAt": "2026-12-28T16:30:32.000Z",
       "image": {
-        "url": "https://www.psypost.org/wp-content/uploads/2023/04/black-college-woman.jpg",
+        "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/volunteer-volunteering-credit-unsplash.jpg",
         "kind": "publisher",
-        "credit": "Photo: PsyPost",
-        "creditUrl": "https://www.psypost.org/coached-digital-therapy-boosts-college-mental-health-care-and-lowers-disorder-ra/",
-        "alt": "Photo from the PsyPost story",
-        "width": 1140,
-        "height": 570
+        "credit": "Photo: Good News Network",
+        "creditUrl": "https://www.goodnewsnetwork.org/2025-saw-more-americans-than-ever-recorded-formally-volunteer-1-in-3/",
+        "alt": "Photo from the Good News Network story",
+        "width": 1125,
+        "height": 750
+      },
+      "score": 8
+    },
+    {
+      "id": "6dedfa7d6537",
+      "slug": "china-s-sichuan-plants-add-1-57-gw-of-clean-power",
+      "category": "energy",
+      "headline": "China's Sichuan plants add 1.57 GW of clean power",
+      "summary": "Two clean energy plants at the Yalong River base in Sichuan started feeding power to China's grid at the same time. Together they add 1.57 million kilowatts, just as winter demand peaks.",
+      "more": "The base's installed capacity along the river now exceeds 24.5 million kilowatts, with output nearing 100 billion kWh a year. By 2035, the completed base is planned to reach 78 million kilowatts. Engineers also built China's first high-altitude intelligent computing center inside a rock cavern, where the cool air keeps servers chilled.",
+      "whyItMatters": "Over 40 million kilowatts more is under construction or in planning.",
+      "keywords": [
+        "china hydropower",
+        "yalong river",
+        "sichuan",
+        "wind and solar",
+        "solar power",
+        "clean energy",
+        "energy storage",
+        "computing center",
+        "batteries"
+      ],
+      "stage": "happening-now",
+      "keyNumber": {
+        "value": "1.57 GW",
+        "label": "of new capacity added to the national grid"
+      },
+      "location": {
+        "label": "Sichuan, China",
+        "countryCode": "CN",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Interesting Engineering",
+        "url": "https://interestingengineering.com/energy/chinas-water-battery-powers-million-homes"
+      },
+      "publishedAt": "2026-12-28T19:51:11.000Z",
+      "image": {
+        "url": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/Solar-Panels-1.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Interesting Engineering",
+        "creditUrl": "https://interestingengineering.com/energy/chinas-water-battery-powers-million-homes",
+        "alt": "Photo from the Interesting Engineering story",
+        "width": 1920,
+        "height": 1080
+      },
+      "score": 7
+    },
+    {
+      "id": "ce21c8b4098b",
+      "slug": "reef-sounds-draw-more-young-fish-to-hawaii-reefs",
+      "category": "planet",
+      "headline": "Reef sounds draw more young fish to Hawaii reefs",
+      "summary": "Scientists at Scripps Institution of Oceanography found that playing healthy reef sounds drew 4 to 14 times more fish larvae to a Hawaii reef. The method, called acoustic enrichment, gives restorers a way to repopulate worn-out reefs.",
+      "more": "Earlier versions needed divers to pull tiles and light traps from the water every day, which removed larvae from the site. The team used custom-built, low-power cameras that counted larvae for up to three weeks without disturbing them. Healthy reefs are noisy, with snapping shrimp and damselfish sounds that larval fish can hear.",
+      "keywords": [
+        "reef sounds",
+        "fish larvae",
+        "coral reef",
+        "hawaii",
+        "acoustic enrichment",
+        "reef restoration",
+        "marine biology",
+        "coral reefs"
+      ],
+      "stage": "early-research",
+      "keyNumber": {
+        "value": "4 to 14 times",
+        "label": "more fish larvae at sites playing healthy reef sounds"
+      },
+      "location": {
+        "label": "Hawaii, United States",
+        "countryCode": "US",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Happy Eco News",
+        "url": "https://happyeconews.com/playing-reef-sounds-to-attract-fish-larvae/"
+      },
+      "publishedAt": "2026-12-29T07:00:00.000Z",
+      "image": {
+        "url": "https://happyeconews.com/wp-content/uploads/2026/11/Damselfish-artificial-reef-1200x628-1.png",
+        "kind": "publisher",
+        "credit": "Photo: Happy Eco News",
+        "creditUrl": "https://happyeconews.com/playing-reef-sounds-to-attract-fish-larvae/",
+        "alt": "Photo from the Happy Eco News story",
+        "width": 1200,
+        "height": 628
+      },
+      "score": 7
+    },
+    {
+      "id": "845ea273ec84",
+      "slug": "uk-solar-hits-records-as-plug-in-balcony-panels-become-legal",
+      "category": "energy",
+      "headline": "UK solar hits records as plug-in balcony panels become legal",
+      "summary": "The UK's solar market set new milestones in 2026, with record installs and a new rule letting households fit small plug-in panels. Homes in England, Wales and Scotland can now add plug-in units up to 800 W without a certified installer.",
+      "more": "Total solar capacity in the UK stood at 24.2 GW by late November, while a record 286,000 new installs came in the first 11 months. In February, the government's seventh contracts for difference round awarded a record 4.9 GW to utility-scale solar. Home battery installs reached more than 73,000 by October, compared with roughly 41,000 across all of 2025.",
+      "whyItMatters": "Renters and flat residents gain a route into home solar without a roof.",
+      "keywords": [
+        "uk solar",
+        "balcony solar",
+        "plug-in solar",
+        "solar power",
+        "home batteries",
+        "rooftop solar",
+        "contracts for difference"
+      ],
+      "stage": "happening-now",
+      "keyNumber": {
+        "value": "24.2 GW",
+        "label": "of installed solar capacity by late November"
+      },
+      "location": {
+        "label": "United Kingdom",
+        "countryCode": "GB",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "pv magazine",
+        "url": "https://www.pv-magazine.com/2026/12/29/solar-yearbook-2026-uk-solar-breaks-records-as-balcony-pv-opens-new-market/"
+      },
+      "publishedAt": "2026-12-29T10:00:00.000Z",
+      "image": {
+        "url": "https://www.pv-magazine.com/wp-content/uploads/2026/12/British-Gas-Solar-Images-PlugIn-Asset-web.jpg",
+        "kind": "publisher",
+        "credit": "Photo: pv magazine",
+        "creditUrl": "https://www.pv-magazine.com/2026/12/29/solar-yearbook-2026-uk-solar-breaks-records-as-balcony-pv-opens-new-market/",
+        "alt": "Photo from the pv magazine story",
+        "width": 2048,
+        "height": 1358
       },
       "score": 6
     },
     {
-      "id": "cb422ac1af48",
-      "slug": "lab-tests-show-a-living-nautilus-can-make-a-natural-pearl",
+      "id": "2ae640086550",
+      "slug": "yale-team-restores-blood-flow-and-cell-activity-in-pigs",
       "category": "science",
-      "headline": "Lab tests show a living nautilus can make a natural pearl",
-      "summary": "Scientists at the Swiss Gemmological Institute SSEF used DNA and chemical tests to confirm the pearl came from a Nautilus pompilius. The DNA matched two Nautilus pompilius pearls from Indonesia and the Philippines, pointing to Indonesia or the Philippines as its origin.",
-      "more": "Reports of nautilus pearls date back to 1705, but none had confirmed that a live cephalopod made one. Analysts drilled into the pearl to sample 1.7 milligrams of its inner layer. Its look, close to natural pearls from marine oysters, could not identify its maker.",
+      "headline": "Yale team restores blood flow and cell activity in pigs",
+      "summary": "Yale researchers used OrganEx to restore circulation and some cell functions in pigs one hour after cardiac arrest. Several organs, including the heart, liver and kidneys, showed renewed activity, but the pigs did not wake or show coordinated brain activity linked to consciousness.",
+      "more": "The system shows cells can recover, but it does not bring a whole animal back. Its likeliest uses are keeping organs for transplant and limiting tissue harm after heart attacks and strokes. Use in people is still far off, and it raises serious ethical questions.",
       "keywords": [
-        "nautilus pearl",
-        "natural pearl",
-        "cephalopod",
-        "nautilus pompilius",
-        "pearl dna testing",
-        "indonesia",
-        "philippines",
-        "mollusks"
+        "organ preservation",
+        "organex",
+        "yale",
+        "pigs",
+        "cardiac arrest",
+        "organ transplant",
+        "cell recovery"
+      ],
+      "stage": "early-research",
+      "location": {
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "The Brighter Side of News",
+        "url": "https://www.thebrighterside.news/post/yale-scientists-restore-organ-function-after-death/"
+      },
+      "publishedAt": "2026-12-28T12:51:00.000Z",
+      "image": {
+        "url": "https://www.thebrighterside.news/uploads/2026/12/organ-main.png?auto=webp",
+        "kind": "publisher",
+        "credit": "Photo: The Brighter Side of News",
+        "creditUrl": "https://www.thebrighterside.news/post/yale-scientists-restore-organ-function-after-death/",
+        "alt": "Photo from the The Brighter Side of News story",
+        "width": 1672,
+        "height": 941
+      },
+      "score": 7
+    },
+    {
+      "id": "bae43cbc4ba5",
+      "slug": "ukraine-nears-its-biggest-wind-and-solar-boost-since-invasio",
+      "category": "energy",
+      "headline": "Ukraine nears its biggest wind and solar boost since invasion",
+      "summary": "Industry data suggests Ukraine's 2026 renewable additions will beat every year since the full-scale war began. New wind and solar farms are expected to power the equivalent of almost 2 million homes as the country rebuilds damaged energy infrastructure.",
+      "keywords": [
+        "ukraine",
+        "wind power",
+        "solar power",
+        "renewable energy",
+        "war damage",
+        "energy grid",
+        "russia invasion"
+      ],
+      "stage": "happening-now",
+      "keyNumber": {
+        "value": "2 million",
+        "label": "homes' worth of new wind and solar power"
+      },
+      "location": {
+        "label": "Ukraine",
+        "countryCode": "UA",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "The Guardian",
+        "url": "https://www.theguardian.com/environment/2026/dec/29/ukraine-renewable-energy-wind-solar-power"
+      },
+      "publishedAt": "2026-12-29T06:00:42.000Z",
+      "image": {
+        "url": "https://i.guim.co.uk/img/media/579cfd43e1451f955bcf0f6d4753433180f76fc8/161_0_3750_3000/master/3750.jpg?width=700&quality=85&auto=format&fit=max&s=eb362dd9c3d6ecea6bbca6a023443f0d",
+        "kind": "publisher",
+        "credit": "Photo: The Guardian",
+        "creditUrl": "https://www.theguardian.com/environment/2026/dec/29/ukraine-renewable-energy-wind-solar-power",
+        "alt": "Photo from the The Guardian story",
+        "width": 700,
+        "height": 560
+      },
+      "score": 6
+    },
+    {
+      "id": "504b0ca31597",
+      "slug": "us-states-and-localities-secure-environmental-wins-despite-f",
+      "category": "planet",
+      "headline": "US states and localities secure environmental wins despite federal rollbacks",
+      "summary": "Environmental groups, lawmakers and researchers in the US have won several victories at state and local levels. The wins came even as the federal government kept weakening protections for national forests, wildlife habitat and limits on climate-heating pollution.",
+      "keywords": [
+        "us environment",
+        "national forests",
+        "climate pollution",
+        "conservation",
+        "environmental rollbacks",
+        "state and local",
+        "wildlife habitat"
+      ],
+      "stage": "milestone",
+      "location": {
+        "label": "United States",
+        "countryCode": "US",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "The Guardian",
+        "url": "https://www.theguardian.com/environment/2026/dec/28/good-environment-news-trump-rollbacks"
+      },
+      "publishedAt": "2026-12-28T13:00:22.000Z",
+      "image": {
+        "url": "https://i.guim.co.uk/img/media/fd5081d62d4cf197539ebc06ffd9153ee4ca8759/692_0_3847_3078/master/3847.jpg?width=700&quality=85&auto=format&fit=max&s=a6dc5f02635f314e50e62b357b7fb30c",
+        "kind": "publisher",
+        "credit": "Photo: The Guardian",
+        "creditUrl": "https://www.theguardian.com/environment/2026/dec/28/good-environment-news-trump-rollbacks",
+        "alt": "Photo from the The Guardian story",
+        "width": 700,
+        "height": 560
+      },
+      "score": 7
+    },
+    {
+      "id": "6a93f45cc674",
+      "slug": "akkuyu-unit-1-in-turkey-loads-first-nuclear-fuel-assemblies",
+      "category": "energy",
+      "headline": "Akkuyu unit 1 in Turkey loads first nuclear fuel assemblies",
+      "summary": "Workers at Turkey's Akkuyu plant began handling real nuclear fuel, moving unit 1 from construction into start-up. Rosatom, the Russian state company that will own and operate it, says the start-up met a promised deadline.",
+      "more": "Planned as four units with 4.8 GW overall, the plant is set to supply consumers in more than ten provinces. Nine of the 30 licensed operators are Turkish citizens who trained at Russian technical universities and at operating Russian plants. Talks are underway for a Turkish company to take an equity stake, under a deal allowing up to 49% to be sold.",
+      "whyItMatters": "It is the first nuclear plant project worldwide to use a build-own-operate model.",
+      "keywords": [
+        "akkuyu nuclear plant",
+        "turkey nuclear power",
+        "rosatom",
+        "nuclear fuel loading",
+        "mersin",
+        "build-own-operate",
+        "nuclear start-up"
       ],
       "stage": "milestone",
       "keyNumber": {
-        "value": "285",
-        "label": "published nautilid DNA sequences compared"
+        "value": "4.8 GW",
+        "label": "planned overall across four units"
+      },
+      "location": {
+        "label": "Akkuyu, Turkey",
+        "countryCode": "TR",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Balkan Green Energy News",
+        "url": "https://balkangreenenergynews.com/rosatom-starts-loading-fuel-at-turkeys-first-nuclear-power-plant-akkuyu/"
+      },
+      "publishedAt": "2026-12-28T21:54:35.000Z",
+      "image": {
+        "url": "https://balkangreenenergynews.com/wp-content/uploads/2026/12/Rosatom-starts-loading-fuel-at-Turkey-first-nuclear-power-plant-Akkuyu.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Balkan Green Energy News",
+        "creditUrl": "https://balkangreenenergynews.com/rosatom-starts-loading-fuel-at-turkeys-first-nuclear-power-plant-akkuyu/",
+        "alt": "Photo from the Balkan Green Energy News story",
+        "width": 840,
+        "height": 430
+      },
+      "score": 6
+    },
+    {
+      "id": "e522e029f4b1",
+      "slug": "hong-kong-team-transmits-77-6-terabits-per-second-over-hollo",
+      "category": "science",
+      "headline": "Hong Kong team transmits 77.6 terabits per second over hollow-core fiber",
+      "summary": "A Hong Kong Polytechnic University team sent data at 77.6 terabits per second through hollow-core fiber in a field trial. The one-way run covered 155 miles (249 kilometers) using commercial gear, a measure about three times that of comparable field tests worldwide.",
+      "more": "Alibaba Cloud, China Mobile Research Institute and Accelink Technologies worked with the university, combining commercial systems with their own signal-monitoring tools. Amplifier stations, which boost fading signals on long links, were absent from the two-way route. University of Southampton and Microsoft reported a 2025 hollow-core design where light traveled about 21 miles before losing half its power.",
+      "keywords": [
+        "hollow-core fiber",
+        "fiber optic",
+        "terabits per second",
+        "alibaba cloud",
+        "data center links",
+        "internet speed"
+      ],
+      "stage": "milestone",
+      "keyNumber": {
+        "value": "77.6 Tb/s",
+        "label": "per second through hollow-core fiber in a field trial"
       },
       "location": {
         "label": null,
@@ -243,14 +360,14 @@
       },
       "source": {
         "name": "Interesting Engineering",
-        "url": "https://interestingengineering.com/science/dna-evidence-nautilus-cephalopod-pearl"
+        "url": "https://interestingengineering.com/science/hollow-core-fiber-77-tbps-field-trial"
       },
-      "publishedAt": "2026-12-27T15:40:02.000Z",
+      "publishedAt": "2026-12-29T09:18:45.000Z",
       "image": {
-        "url": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/Nautilus-pompilius.jpg",
+        "url": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/china-researchers.jpg",
         "kind": "publisher",
         "credit": "Photo: Interesting Engineering",
-        "creditUrl": "https://interestingengineering.com/science/dna-evidence-nautilus-cephalopod-pearl",
+        "creditUrl": "https://interestingengineering.com/science/hollow-core-fiber-77-tbps-field-trial",
         "alt": "Photo from the Interesting Engineering story",
         "width": 1920,
         "height": 1080
@@ -258,112 +375,561 @@
       "score": 6
     },
     {
-      "id": "9798614b392d",
-      "slug": "trees-around-china-s-taklamakan-desert-now-absorb-more-carbo",
+      "id": "3b51ed4690d1",
+      "slug": "new-mexico-court-upholds-limits-on-oil-wastewater-reuse",
       "category": "planet",
-      "headline": "Trees around China's Taklamakan Desert now absorb more carbon than it emits",
-      "summary": "Scientists report that plants around China's Taklamakan Desert now take in more carbon dioxide than the desert gives off. The change follows decades of tree planting under the Great Green Wall, a 1978 program that has planted more than 66 billion trees.",
-      "more": "The desert is slightly larger than Montana, with more than 95 percent of it under shifting sand and mountains blocking most moisture. City growth and farmland expansion in China since the 1950s added to land degradation and let the desert spread. The program aims to plant billions of trees along the desert margins by 2050, and officials completed enclosing the desert with vegetation in 2024.",
+      "headline": "New Mexico court upholds limits on oil wastewater reuse",
+      "summary": "The state's appeals court kept rules that keep treated oil and gas wastewater out of rivers and off pastures and crops. The court rejected an industry challenge to the restrictions set by the state's water commission.",
+      "more": "The industry argued the commission had no authority to adopt these limits, and the court did not agree. The case followed a lawsuit from environmental and Indigenous groups who wanted the state's protections kept in place. A separate industry petition seeking looser wastewater rules is still pending before the commission.",
       "keywords": [
-        "taklamakan desert",
-        "great green wall",
-        "desertification",
-        "carbon sink",
-        "tree planting",
-        "china",
-        "desert restoration",
-        "land restoration"
+        "new mexico",
+        "wastewater reuse",
+        "court ruling",
+        "produced water",
+        "rivers",
+        "indigenous groups"
       ],
-      "stage": "happening-now",
-      "keyNumber": {
-        "value": "66 billion",
-        "label": "trees planted across northern China so far"
-      },
+      "stage": "approved",
       "location": {
-        "label": "Taklamakan Desert, China",
-        "countryCode": "CN",
+        "label": "New Mexico, United States",
+        "countryCode": "US",
         "isGlobal": false
       },
       "source": {
-        "name": "The Optimist Daily",
-        "url": "https://www.optimistdaily.com/2026/12/chinas-great-green-wall-turns-taklamakan-desert-into-a-growing-carbon-sink-2/"
+        "name": "Water & Wastes Digest",
+        "url": "https://www.wwdmag.com/wastewater-treatment/news/55427227/new-mexico-appeals-court-upholds-restrictions-on-oil-and-gas-wastewater-discharges"
       },
-      "publishedAt": "2026-12-28T00:00:24.000Z",
+      "publishedAt": "2026-12-28T17:16:04.000Z",
       "image": {
-        "url": "https://www.optimistdaily.com/wp-content/uploads/11-2.png",
+        "url": "https://img.wwdmag.com/files/base/ebm/wwdmag/image/2026/12/6b3299e3de3fd34c4d1677ff-dreamstime_m_192663848.png",
         "kind": "publisher",
-        "credit": "Photo: The Optimist Daily",
-        "creditUrl": "https://www.optimistdaily.com/2026/12/chinas-great-green-wall-turns-taklamakan-desert-into-a-growing-carbon-sink-2/",
-        "alt": "Photo from the The Optimist Daily story",
-        "width": 950,
-        "height": 630
-      },
-      "score": 8
-    },
-    {
-      "id": "24ac0e915c87",
-      "slug": "chad-fossil-hints-at-early-human-relative-walking-on-two-leg",
-      "category": "science",
-      "headline": "Chad fossil hints at early human relative walking on two legs",
-      "summary": "Researchers studying a 7 million-year-old ape fossil from what is now Chad found a small bump on its thigh bone. They say the bump points to two-legged walking, adding weight to the idea that this ape sat near the start of our family tree.",
-      "more": "Jeremy DeSilva, a biological anthropologist at Dartmouth College who took no part in the work, weighed in on the find.",
-      "keywords": [
-        "human evolution",
-        "sahelanthropus",
-        "chad fossil",
-        "early human ancestors",
-        "bipedalism",
-        "ancient ape",
-        "thigh bone"
-      ],
-      "stage": "early-research",
-      "keyNumber": {
-        "value": "7 million",
-        "label": "years old fossil from what is now Chad"
-      },
-      "location": {
-        "label": "Chad",
-        "countryCode": "TD",
-        "isGlobal": false
-      },
-      "source": {
-        "name": "Live Science",
-        "url": "https://www.livescience.com/archaeology/human-evolution/is-this-our-earliest-known-human-relative"
-      },
-      "publishedAt": "2026-12-27T15:00:00.000Z",
-      "image": {
-        "url": "https://cdn.mos.cms.futurecdn.net/TGcbTokNwvEHQdUkKtu5Ta-1920-80.png",
-        "kind": "publisher",
-        "credit": "Photo: Live Science",
-        "creditUrl": "https://www.livescience.com/archaeology/human-evolution/is-this-our-earliest-known-human-relative",
-        "alt": "Photo from the Live Science story",
-        "width": 1920,
-        "height": 1080
+        "credit": "Photo: Water & Wastes Digest",
+        "creditUrl": "https://www.wwdmag.com/wastewater-treatment/news/55427227/new-mexico-appeals-court-upholds-restrictions-on-oil-and-gas-wastewater-discharges",
+        "alt": "Photo from the Water & Wastes Digest story",
+        "width": 2264,
+        "height": 1273
       },
       "score": 6
     },
     {
-      "id": "b9e691a20fd9",
-      "slug": "india-commissions-20-2-gwh-of-battery-storage-in-2026",
+      "id": "aa81b7d7d9bc",
+      "slug": "ireland-s-wind-farms-set-a-new-power-output-record",
       "category": "energy",
-      "headline": "India commissions 20.2 GWh of battery storage in 2026",
-      "summary": "India brought 20.2 GWh of battery storage online in 2026, with most of it from merchant-led projects. Tenders for storage nearly doubled to 197 GWh across 84 tenders, a sign the pipeline is growing.",
-      "more": "Among the commissioned projects were Adani's 10.14 GWh site in Gujarat and ACME's 6.98 GWh site in Rajasthan. Average tender size doubled, and storage duration rose to four hours. Of the energy storage tendered in 2024, only 4% is operational and 23% was canceled.",
-      "whyItMatters": "Tender-to-award time fell to 3.5 months, from seven months in 2023.",
+      "headline": "Ireland's wind farms set a new power output record",
+      "summary": "Ireland's wind farms produced more electricity than ever before on December 18. The new high beat a record that had stood for 10 months.",
       "keywords": [
-        "battery storage",
-        "energy storage",
-        "india",
-        "bess",
-        "adani",
-        "acme",
-        "iesa report",
-        "batteries"
+        "wind power",
+        "ireland",
+        "wind farms",
+        "renewable energy",
+        "electricity record",
+        "wind turbines"
+      ],
+      "stage": "milestone",
+      "location": {
+        "label": "Ireland",
+        "countryCode": "IE",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Electrek",
+        "url": "https://electrek.co/2026/12/28/ireland-just-broke-its-wind-power-record-but-theres-a-catch/"
+      },
+      "publishedAt": "2026-12-28T20:20:12.000Z",
+      "image": {
+        "url": "https://electrek.co/wp-content/uploads/sites/3/2026/12/Statkraft-Ireland.jpg?quality=82&strip=all&w=1200",
+        "kind": "publisher",
+        "credit": "Photo: Electrek",
+        "creditUrl": "https://electrek.co/2026/12/28/ireland-just-broke-its-wind-power-record-but-theres-a-catch/",
+        "alt": "Photo from the Electrek story",
+        "width": 1200,
+        "height": 675
+      },
+      "score": 6
+    },
+    {
+      "id": "7a31939b71a3",
+      "slug": "record-20-nations-join-artemis-accords-bringing-total-to-79",
+      "category": "science",
+      "headline": "Record 20 nations join Artemis Accords, bringing total to 79",
+      "summary": "20 nations joined the Artemis Accords in 2026, a record year, lifting the count to 79. Now 40% of world nations partner with NASA on peaceful, safe space exploration.",
+      "more": "Each partner got a chance to apply the accords' 10 principles to the Moon Base, with examples like data sharing and debris mitigation. Signatories also pitched science and technology experiments for lunar landers, with flights slated from 2027.",
+      "whyItMatters": "About two-thirds of Outer Space Treaty parties have now signed the accords.",
+      "keywords": [
+        "artemis accords",
+        "nasa",
+        "moon base",
+        "lunar exploration",
+        "space exploration",
+        "outer space treaty",
+        "cubesats",
+        "space and astronomy"
+      ],
+      "stage": "milestone",
+      "keyNumber": {
+        "value": "40%",
+        "label": "of world nations partner with NASA on the accords"
+      },
+      "location": {
+        "label": "Global",
+        "isGlobal": true
+      },
+      "source": {
+        "name": "NASA",
+        "url": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/"
+      },
+      "publishedAt": "2026-12-28T20:58:44.000Z",
+      "image": {
+        "url": "https://www.nasa.gov/wp-content/uploads/2026/12/hua5pxixmaarj-g.jpg?w=2048",
+        "kind": "publisher",
+        "credit": "Photo: NASA",
+        "creditUrl": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/",
+        "alt": "Photo from the NASA story",
+        "width": 2048,
+        "height": 1152
+      },
+      "score": 6
+    },
+    {
+      "id": "59243cd4d644",
+      "slug": "small-wireless-implant-restores-reading-in-people-with-advan",
+      "category": "health",
+      "headline": "Small wireless implant restores reading in people with advanced macular disease",
+      "summary": "A clinical trial tested a wireless retinal implant in 38 patients with advanced age-related macular degeneration. Within a year, 81% regained meaningful central vision and 84% could read numbers or words at home.",
+      "more": "The international trial ran at 17 medical centers across France, Germany, Italy, the Netherlands and the UK. On average, participants could read 25 more letters on the vision chart after a year, and one person gained 59. Glasses with a built-in camera send images by near-infrared light to the implant, which turns them into electrical pulses.",
+      "whyItMatters": "More than five million people worldwide have geographic atrophy, the advanced form.",
+      "keywords": [
+        "macular degeneration",
+        "retinal implant",
+        "eye implant",
+        "vision loss",
+        "primavera trial",
+        "upmc vision institute",
+        "reading",
+        "brain implants"
+      ],
+      "stage": "clinical-trial",
+      "keyNumber": {
+        "value": "81%",
+        "label": "of patients regained meaningful central vision"
+      },
+      "location": {
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "The Optimist Daily",
+        "url": "https://www.optimistdaily.com/2026/12/a-wireless-eye-implant-is-helping-people-with-macular-degeneration-read-again-2/"
+      },
+      "publishedAt": "2026-12-29T00:00:18.000Z",
+      "image": {
+        "url": "https://www.optimistdaily.com/wp-content/uploads/46627293_m.jpg",
+        "kind": "publisher",
+        "credit": "Photo: The Optimist Daily",
+        "creditUrl": "https://www.optimistdaily.com/2026/12/a-wireless-eye-implant-is-helping-people-with-macular-degeneration-read-again-2/",
+        "alt": "Photo from the The Optimist Daily story",
+        "width": 2508,
+        "height": 1672
+      },
+      "score": 7
+    },
+    {
+      "id": "0696ad61852e",
+      "slug": "bison-return-to-mexico-s-chihuahuan-desert-and-the-ecosystem",
+      "category": "planet",
+      "headline": "Bison return to Mexico's Chihuahuan Desert and the ecosystem is recovering",
+      "summary": "Three bison were freed in August 2025 onto a 4,000-hectare patch of Mexico's Cuatrociénegas reserve, and 44 more joined by November. Within months, the land began to change as hooves loosened the ground and let water soak in.",
+      "more": "Bison had been missing from the Chihuahuan Desert for 200 years, leaving grass to build up unchecked. Cuatrociénegas holds 84,000 hectares of gypsum dunes, blue pools and several critically endangered species. The El Santuario section is managed by the Fundación Pro Cuatrociénegas with Coahuila's Museo del Desierto.",
+      "keywords": [
+        "bison",
+        "mexico",
+        "chihuahuan desert",
+        "cuatrociénegas",
+        "ecosystem recovery",
+        "wildlife conservation",
+        "coahuila",
+        "grasslands"
       ],
       "stage": "happening-now",
       "keyNumber": {
-        "value": "20.2 GWh",
-        "label": "of battery storage commissioned during 2026"
+        "value": "200 years",
+        "label": "without bison in Mexico's Chihuahuan Desert"
+      },
+      "location": {
+        "label": "Coahuila, Mexico",
+        "countryCode": "MX",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "The Optimist Daily",
+        "url": "https://www.optimistdaily.com/2026/12/mexicos-desert-ecosystem-is-healing-months-after-bison-reintroduction-2/"
+      },
+      "publishedAt": "2026-12-28T00:00:17.000Z",
+      "image": {
+        "url": "https://www.optimistdaily.com/wp-content/uploads/9-9.png",
+        "kind": "publisher",
+        "credit": "Photo: The Optimist Daily",
+        "creditUrl": "https://www.optimistdaily.com/2026/12/mexicos-desert-ecosystem-is-healing-months-after-bison-reintroduction-2/",
+        "alt": "Photo from the The Optimist Daily story",
+        "width": 950,
+        "height": 630
+      },
+      "score": 6
+    },
+    {
+      "id": "dd9e7c54df77",
+      "slug": "plug-in-solar-gains-ground-across-us-states",
+      "category": "energy",
+      "headline": "Plug-in solar gains ground across US states",
+      "summary": "Ten US states have now passed laws setting rules for plugging small solar devices into home outlets. Legislation has been introduced in 36 states, though many bills stalled in 2026.",
+      "more": "Germany, where these devices are called Stecker-Solar-Geräte, has more than 1.5 million installations. Anyone with a sunny outdoor space can set up a balcony system in under an hour, but its output covers only the owner's immediate needs. New York's governor vetoed a plug-in solar bill that the state legislature passed in May.",
+      "whyItMatters": "Renters and owners of older roofs can adopt it without standard installs' complicated permits.",
+      "keywords": [
+        "plug-in solar",
+        "balcony solar",
+        "solar panels",
+        "renters",
+        "united states",
+        "utah",
+        "new york",
+        "solar policy",
+        "solar power"
+      ],
+      "stage": "happening-now",
+      "keyNumber": {
+        "value": "1.5 million",
+        "label": "installations in Germany"
+      },
+      "location": {
+        "label": "United States",
+        "countryCode": "US",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "pv magazine USA",
+        "url": "https://pv-magazine-usa.com/2026/12/28/how-plug-in-solar-captured-the-american-imagination-in-2026/"
+      },
+      "publishedAt": "2026-12-28T15:35:00.000Z",
+      "image": {
+        "url": "https://pv-magazine-usa.com/wp-content/uploads/2025/04/NonProfitBalcony.image_.featured.jpg",
+        "kind": "publisher",
+        "credit": "Photo: pv magazine USA",
+        "creditUrl": "https://pv-magazine-usa.com/2026/12/28/how-plug-in-solar-captured-the-american-imagination-in-2026/",
+        "alt": "Photo from the pv magazine USA story",
+        "width": 1000,
+        "height": 683
+      },
+      "score": 6
+    },
+    {
+      "id": "591d1873e40b",
+      "slug": "study-finds-a-way-to-extract-rare-earths-from-aluminum-waste",
+      "category": "science",
+      "headline": "Study finds a way to extract rare earths from aluminum waste",
+      "summary": "A new study in Science describes a way to recover rare earth elements from the waste of US aluminum refineries. The waste holds plenty of these metals, but no one had found an affordable way to extract them.",
+      "more": "The study puts the recoverable share of rare earths in the waste above 70%. Imports now meet much of US demand for these metals, which are used in magnets and clean-energy equipment.",
+      "keywords": [
+        "rare earth elements",
+        "aluminum waste",
+        "rare earth recovery",
+        "aluminum refinery",
+        "united states",
+        "clean energy metals"
+      ],
+      "stage": "early-research",
+      "location": {
+        "label": "United States",
+        "countryCode": "US",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Phys.org",
+        "url": "https://phys.org/news/2026-12-rare-earth-elements-aluminum-refinery.html"
+      },
+      "publishedAt": "2026-12-28T15:20:02.000Z",
+      "image": {
+        "url": "https://scx1.b-cdn.net/csz/news/800a/2026/more-than-70-of-the-ra.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Phys.org",
+        "creditUrl": "https://phys.org/news/2026-12-rare-earth-elements-aluminum-refinery.html",
+        "alt": "Photo from the Phys.org story",
+        "width": 800,
+        "height": 414
+      },
+      "score": 6
+    },
+    {
+      "id": "713b9ac12691",
+      "slug": "archaeologists-uncover-roman-camp-beside-celtic-settlement-i",
+      "category": "learning",
+      "headline": "Archaeologists uncover Roman camp beside Celtic settlement in Germany",
+      "summary": "Archaeologists in southwestern Germany have uncovered a Roman camp beside a Celtic village at Langenbrücken. Digging covered about 13 hectares before shops and housing went up, and the camp is the region's first of its kind.",
+      "more": "Digs also turned up older traces, from the Late Bronze Age onward, such as a bronze arrowhead and waste pits. A large Celtic building, built in several phases, proved especially useful to the archaeologists. Finds dated to the 1st century AD point to a possible stop on the way to campaigns against Germanic tribes.",
+      "keywords": [
+        "roman camp",
+        "celtic settlement",
+        "germany",
+        "archaeology",
+        "langenbrücken",
+        "iron age",
+        "excavation"
+      ],
+      "stage": "milestone",
+      "keyNumber": {
+        "value": "13 hectares",
+        "label": "of land excavated before construction began"
+      },
+      "location": {
+        "label": "Langenbrücken, Germany",
+        "countryCode": "DE",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "The History Blog",
+        "url": "https://www.thehistoryblog.com/archives/77685"
+      },
+      "publishedAt": "2026-12-29T08:11:29.000Z",
+      "image": {
+        "url": "https://www.thehistoryblog.com/wp-content/uploads/2026/12/Bad-Schonborn-excavation.jpg",
+        "kind": "publisher",
+        "credit": "Photo: The History Blog",
+        "creditUrl": "https://www.thehistoryblog.com/archives/77685",
+        "alt": "Photo from the The History Blog story",
+        "width": 1200,
+        "height": 675
+      },
+      "score": 6
+    },
+    {
+      "id": "fdeb144c9421",
+      "slug": "fda-cleared-blood-test-improves-alzheimer-s-diagnosis-accura",
+      "category": "health",
+      "headline": "FDA-cleared blood test improves Alzheimer's diagnosis accuracy",
+      "summary": "A blood test from C2N Diagnostics helped doctors diagnose Alzheimer's more accurately in a study of more than 3,300 people. Standard evaluation alone misjudged the cause in about 26% of cases, and the blood test pointed to the right diagnosis in about 75% of those.",
+      "more": "Researchers led by WashU Medicine tested the PrecivityAD2 test in JAMA Neurology, and the FDA cleared it in August. Participants included people with problems ranging from mild memory complaints to dementia, seen at clinics in the US, Sweden, Taiwan and South Korea. Early diagnosis matters because drugs such as lecanemab and donanemab can slow disease when begun in early stages.",
+      "whyItMatters": "Blood test is cheaper and easier to reach than brain scans or spinal taps.",
+      "keywords": [
+        "alzheimer's blood test",
+        "alzheimer's diagnosis",
+        "dementia",
+        "c2n diagnostics",
+        "washu medicine",
+        "fda clearance",
+        "memory loss",
+        "alzheimer's blood tests"
+      ],
+      "stage": "approved",
+      "keyNumber": {
+        "value": "3,300",
+        "label": "people with memory or thinking problems studied"
+      },
+      "location": {
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "WashU Medicine",
+        "url": "https://medicine.washu.edu/news/fda-cleared-blood-test-helped-improve-accuracy-of-alzheimers-diagnosis/"
+      },
+      "publishedAt": "2026-12-28T16:00:40.000Z",
+      "image": {
+        "url": "https://medicine.washu.edu/app/uploads/2026/12/Schindler-precivity-v4.png",
+        "kind": "publisher",
+        "credit": "Photo: WashU Medicine",
+        "creditUrl": "https://medicine.washu.edu/news/fda-cleared-blood-test-helped-improve-accuracy-of-alzheimers-diagnosis/",
+        "alt": "Photo from the WashU Medicine story",
+        "width": 1200,
+        "height": 800
+      },
+      "score": 7
+    },
+    {
+      "id": "780b61e04761",
+      "slug": "nearly-1-7-million-animal-species-now-have-dna-barcodes-on-r",
+      "category": "science",
+      "headline": "Nearly 1.7 million animal species now have DNA barcodes on record",
+      "summary": "Researchers have logged nearly 1.7 million animal species in a digital registry of DNA barcodes. Some scientists say this catalogue is essential for tracking biodiversity loss caused by climate change and human activity.",
+      "keywords": [
+        "dna barcoding",
+        "biodiversity",
+        "animal species",
+        "species registry",
+        "climate change",
+        "biodiversity loss"
+      ],
+      "stage": "milestone",
+      "keyNumber": {
+        "value": "1.7 million",
+        "label": "animal species with recorded DNA barcodes"
+      },
+      "location": {
+        "label": "Global",
+        "isGlobal": true
+      },
+      "source": {
+        "name": "New Scientist",
+        "url": "https://www.newscientist.com/article/2604455-the-ambitious-plan-to-catalogue-all-life-on-earth-through-dna-barcoding/"
+      },
+      "publishedAt": "2026-12-28T12:00:00.000Z",
+      "image": {
+        "url": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_323731010.jpg",
+        "kind": "publisher",
+        "credit": "Photo: New Scientist",
+        "creditUrl": "https://www.newscientist.com/article/2604455-the-ambitious-plan-to-catalogue-all-life-on-earth-through-dna-barcoding/",
+        "alt": "Photo from the New Scientist story",
+        "width": 2520,
+        "height": 1681
+      },
+      "score": 6
+    },
+    {
+      "id": "efb3102f873b",
+      "slug": "ancient-saudi-stone-points-carry-traces-of-arrow-poison-plan",
+      "category": "learning",
+      "headline": "Ancient Saudi stone points carry traces of arrow poison plant",
+      "summary": "About 125,000 years ago, people living around a lake in Saudi Arabia's Empty Quarter made stone tools. A new study found chemical compounds linked to the arrow poison tree on some of their stone points.",
+      "more": "The site, called 'Uruq Aljelibah, lies where a lake once covered about 130 square miles. Sand grains from the shoreline were dated to between roughly 119,000 and 127,000 years ago, during a warm period between ice ages. Chris Clarkson of Griffith University led the team, which included researchers in Saudi Arabia and Germany.",
+      "keywords": [
+        "saudi arabia",
+        "stone tools",
+        "arrow poison",
+        "empty quarter",
+        "ancient hunters",
+        "poison weapons",
+        "prehistoric lake",
+        "archaeology"
+      ],
+      "stage": "early-research",
+      "keyNumber": {
+        "value": "125,000",
+        "label": "years ago, when people made the stone points"
+      },
+      "location": {
+        "label": "Empty Quarter, Saudi Arabia",
+        "countryCode": "SA",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Earth.com",
+        "url": "https://www.earth.com/science/hunters-may-have-tipped-their-weapons-with-plant-poison-125000-years-ago/"
+      },
+      "publishedAt": "2026-12-28T14:46:00.000Z",
+      "image": {
+        "url": "https://cff2.earth.com/media-2026/2026/12/26210038/5360-stone-point-plain.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Earth.com",
+        "creditUrl": "https://www.earth.com/science/hunters-may-have-tipped-their-weapons-with-plant-poison-125000-years-ago/",
+        "alt": "Photo from the Earth.com story",
+        "width": 2400,
+        "height": 1350
+      },
+      "score": 6
+    },
+    {
+      "id": "4682c93e2688",
+      "slug": "loggerhead-sea-turtles-now-nest-on-spain-s-mediterranean-bea",
+      "category": "animals",
+      "headline": "Loggerhead sea turtles now nest on Spain's Mediterranean beaches",
+      "summary": "Loggerhead sea turtles have begun laying eggs on Spanish Mediterranean sand once judged unsuitable because it was chilly. Tracking 69 nests with DNA over 23 years showed that some mothers came back to lay again, sometimes years later.",
+      "more": "Eggs need warm sand for a long stretch, and earlier work put that at 35 days or longer in a row. Before 2010 the species mostly nested in the east of the Mediterranean, while the first confirmed Spanish nest dates to 2001. The team sampled DNA from 330 hatchlings and 13 of the females that laid the eggs.",
+      "keywords": [
+        "loggerhead turtles",
+        "sea turtles",
+        "mediterranean beaches",
+        "spain",
+        "turtle nesting",
+        "global warming",
+        "marine biology"
+      ],
+      "stage": "happening-now",
+      "keyNumber": {
+        "value": "69 nests",
+        "label": "tracked along Spain's coast, 2001 to 2023"
+      },
+      "location": {
+        "label": "Mediterranean coast, Spain",
+        "countryCode": "ES",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Earth.com",
+        "url": "https://www.earth.com/animals/loggerhead-sea-turtles-have-a-new-nesting-area-on-mediterranean-beaches-once-thought-too-cold-for-their-eggs/"
+      },
+      "publishedAt": "2026-12-29T07:20:00.000Z",
+      "image": {
+        "url": "https://cff2.earth.com/media-2026/2026/12/29020016/6196-loggerhead-turtle-beach.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Earth.com",
+        "creditUrl": "https://www.earth.com/animals/loggerhead-sea-turtles-have-a-new-nesting-area-on-mediterranean-beaches-once-thought-too-cold-for-their-eggs/",
+        "alt": "Photo from the Earth.com story",
+        "width": 2400,
+        "height": 1350
+      },
+      "score": 6
+    },
+    {
+      "id": "7310d90b127f",
+      "slug": "forests-where-elephants-roam-hold-more-carbon-in-congo-basin",
+      "category": "planet",
+      "headline": "Forests where elephants roam hold more carbon in Congo Basin",
+      "summary": "Forests with elephants hold about 27% more carbon above ground than those where hunters have left few or no elephants. Elephants help forests hold carbon for centuries by scattering seeds of tall, dense-wooded trees.",
+      "more": "Lead author Jenna Keany of Northern Arizona University and her team gathered laser measurements of the forests between 2019 and 2023. Three of the six parks have lost most elephants to hunting over about 200 years. Ivindo, Lobeke and Nouabale-Ndoki national parks still have at least one elephant per square mile.",
+      "keywords": [
+        "forest elephants",
+        "congo basin",
+        "carbon storage",
+        "rainforests",
+        "central africa",
+        "seed dispersal",
+        "gedi lidar",
+        "forests and mangroves"
+      ],
+      "stage": "early-research",
+      "keyNumber": {
+        "value": "27%",
+        "label": "more carbon above ground in forests with elephants"
+      },
+      "location": {
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Earth.com",
+        "url": "https://www.earth.com/animals/congo-basin-rainforests-that-still-have-elephants-store-more-carbon-than-those-that-lost-most-of-theirs/"
+      },
+      "publishedAt": "2026-12-29T07:30:00.000Z",
+      "image": {
+        "url": "https://cff2.earth.com/media-2026/2026/12/26172726/6194-african-forest-elephants.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Earth.com",
+        "creditUrl": "https://www.earth.com/animals/congo-basin-rainforests-that-still-have-elephants-store-more-carbon-than-those-that-lost-most-of-theirs/",
+        "alt": "Photo from the Earth.com story",
+        "width": 2400,
+        "height": 1350
+      },
+      "score": 5
+    },
+    {
+      "id": "8ab8f7291860",
+      "slug": "non-fossil-sources-now-make-up-55-of-india-s-power-capacity",
+      "category": "energy",
+      "headline": "Non-fossil sources now make up 55% of India's power capacity",
+      "summary": "India's installed electricity capacity reached 563.11 GW by October 2026, and non-fossil sources now make up 55.45% of it. That share passed the country's 50% target nearly five years early.",
+      "more": "Solar power accounts for the largest share of the renewable capacity added since 2014. Peak power demand hit a record of around 271 GW, while energy shortages fell to 0.2%. A new scheme with an outlay of 145 billion rupees was approved to add 92 GWh of storage, mostly batteries and pumped hydro.",
+      "whyItMatters": "Rural areas now average 22.6 hours of power availability each day.",
+      "keywords": [
+        "india power",
+        "solar power",
+        "renewable energy",
+        "energy storage",
+        "pumped storage",
+        "electricity demand",
+        "transmission grid"
+      ],
+      "stage": "milestone",
+      "keyNumber": {
+        "value": "563.11 GW",
+        "label": "of installed power capacity as of October 2026"
       },
       "location": {
         "label": "India",
@@ -371,891 +937,330 @@
         "isGlobal": false
       },
       "source": {
-        "name": "ESS News",
-        "url": "https://www.ess-news.com/2026/12/28/india-commissions-20-2-gwh-of-bess-capacity-in-2026/"
+        "name": "SolarQuarter",
+        "url": "https://solarquarter.com/2026/12/29/indias-power-sector-2026-review-installed-capacity-reaches-563-gw-non-fossil-share-hits-55-45-92-gwh-storage-vgf-scheme-approved/"
       },
-      "publishedAt": "2026-12-28T10:15:00.000Z",
+      "publishedAt": "2026-12-29T05:26:09.000Z",
       "image": {
-        "url": "https://www.ess-news.com/wp-content/uploads/2026/10/Battery-energy-storage-system-by-Adani-Green-Energy-Ltd-2048x1221-1.jpg",
+        "url": "https://i0.wp.com/solarquarter.com/wp-content/uploads/2026/12/Indias-Power-Sector-2026-Review-1.png?fit=1672%2C941&quality=80&ssl=1",
         "kind": "publisher",
-        "credit": "Photo: ESS News",
-        "creditUrl": "https://www.ess-news.com/2026/12/28/india-commissions-20-2-gwh-of-bess-capacity-in-2026/",
-        "alt": "Photo from the ESS News story",
-        "width": 2048,
-        "height": 1221
+        "credit": "Photo: SolarQuarter",
+        "creditUrl": "https://solarquarter.com/2026/12/29/indias-power-sector-2026-review-installed-capacity-reaches-563-gw-non-fossil-share-hits-55-45-92-gwh-storage-vgf-scheme-approved/",
+        "alt": "Photo from the SolarQuarter story",
+        "width": 1672,
+        "height": 941
+      },
+      "score": 5
+    },
+    {
+      "id": "51a7381ec8c2",
+      "slug": "community-lunch-movement-brings-80-000-neighbors-together-at",
+      "category": "kindness",
+      "headline": "Community lunch movement brings 80,000 neighbors together at 210 tables",
+      "summary": "The Longest Table began during COVID-19 when a New York lunch drew 500 people to a street. Across more than 30 cities, 210 tables now bring together over 80,000 neighbors.",
+      "more": "Growth came from volunteers who signed up as hosts, with the team providing tools and support. Participants say they have met new neighbors and feel less lonely. Banikarim stresses that neighbors can get along without sharing every opinion.",
+      "keywords": [
+        "the longest table",
+        "community meals",
+        "neighbors",
+        "street lunch",
+        "new york",
+        "covid-19",
+        "community",
+        "volunteering"
+      ],
+      "stage": "happening-now",
+      "keyNumber": {
+        "value": "80,000",
+        "label": "neighbors brought together at 210 tables"
+      },
+      "location": {
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "DailyGood",
+        "url": "https://www.dailygood.org/view.php?qid=10929"
+      },
+      "publishedAt": "2026-12-28T08:00:00.000Z",
+      "image": {
+        "url": "https://images.unsplash.com/photo-1781461565785-f7dadb03b716?ixid=M3wxMTYzMzIxfDB8MXxzZWFyY2h8MXx8bG9uZyUyMHRhYmxlJTIwc3RyZWV0JTIwZGlubmVyfGVufDF8MXx8fDE3OTg1NDI3MTJ8MA&ixlib=rb-4.1.0",
+        "kind": "unsplash",
+        "credit": "Photo by Barney Goodman on Unsplash",
+        "creditUrl": "https://unsplash.com/photos/crowded-european-street-with-people-dining-at-long-tables-i0O-AZrySH0?utm_source=good_news_daily&utm_medium=referral",
+        "photographerUrl": "https://unsplash.com/@bgoodpic?utm_source=good_news_daily&utm_medium=referral",
+        "alt": "Crowded european street with people dining at long tables",
+        "width": 4492,
+        "height": 6774
       },
       "score": 7
     },
     {
-      "id": "c3e21cd1bd32",
-      "slug": "hubble-image-shows-galaxy-trailing-a-glowing-gas-plume",
-      "category": "science",
-      "headline": "Hubble image shows galaxy trailing a glowing gas plume",
-      "summary": "Hubble imaged spiral galaxy NGC 4388, about 60 million light-years away, showing a faint blue plume from its center. As it moves through the Virgo Cluster, outside gas pushes on the galaxy and can strip some from its disk.",
-      "more": "An earlier Hubble picture from 2016 did not show the plume at all. A December 2025 view added light at other wavelengths, which brought the glowing gas into sight. Its stars stay bound by gravity and are not swept along, so the galaxy keeps a bright, recognizable disk.",
+      "id": "0555dad3f427",
+      "slug": "stockholm-men-get-follow-up-prostate-exams-sooner-in-program",
+      "category": "health",
+      "headline": "Stockholm men get follow-up prostate exams sooner in program",
+      "summary": "Men in Stockholm's organized prostate cancer testing program received follow-up exams faster when cancer was suspected. A study from Karolinska Institutet compared them with men tested outside the program.",
       "keywords": [
-        "hubble telescope",
-        "spiral galaxy",
-        "ngc 4388",
-        "virgo cluster",
-        "galactic gas",
-        "ram pressure",
-        "astronomy",
+        "prostate cancer",
+        "prostate screening",
+        "stockholm",
+        "karolinska institutet",
+        "mri",
+        "biopsy",
+        "cancer testing",
+        "sweden",
+        "cancer"
+      ],
+      "stage": "happening-now",
+      "location": {
+        "label": "Stockholm, Sweden",
+        "countryCode": "SE",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Medical Xpress",
+        "url": "https://medicalxpress.com/news/2026-12-prostate-cancer-mri-biopsy-stockholm.html"
+      },
+      "publishedAt": "2026-12-28T21:00:03.000Z",
+      "image": {
+        "url": "https://scx1.b-cdn.net/csz/news/800a/2026/prostate-cancer-4.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Medical Xpress",
+        "creditUrl": "https://medicalxpress.com/news/2026-12-prostate-cancer-mri-biopsy-stockholm.html",
+        "alt": "Photo from the Medical Xpress story",
+        "width": 800,
+        "height": 530
+      },
+      "score": 6
+    },
+    {
+      "id": "a18420fdf3a2",
+      "slug": "japan-s-lander-spots-rock-that-likely-formed-deep-inside-the",
+      "category": "science",
+      "headline": "Japan's lander spots rock that likely formed deep inside the Moon",
+      "summary": "Japan's SLIM lander on the Moon identified an olivine-rich rock, nicknamed Dalmatian, that probably formed deep in the lunar interior. Its composition fits material from the mantle, the largest layer of the Moon's interior, which scientists have not yet been able to sample directly.",
+      "more": "A separate study examined a group of ten rocks found at the landing site, tracing how an early molten ocean cooled and reshuffled the interior. Astronaut samples mostly come from the crust or were jumbled by impacts, so early interior history relies on distant readings and models. Both studies were published in the journals Science and Science Advances.",
+      "whyItMatters": "Surface instruments can link a rock to its setting before it is moved.",
+      "keywords": [
+        "japan lunar lander",
+        "slim lander",
+        "moon mantle",
+        "olivine rock",
+        "lunar samples",
+        "moon geology",
+        "magma ocean",
         "space and astronomy"
       ],
-      "stage": "early-research",
-      "keyNumber": {
-        "value": "60 million",
-        "label": "light-years away in the Virgo constellation"
-      },
+      "stage": "milestone",
       "location": {
         "label": null,
         "isGlobal": false
       },
       "source": {
-        "name": "Earth.com",
-        "url": "https://www.earth.com/space/hubble-catches-a-spiral-galaxy-leaving-part-of-itself-behind/"
+        "name": "The Brighter Side of News",
+        "url": "https://www.thebrighterside.news/post/japans-slim-lander-finds-a-lunar-rock-from-deep-inside-the-moons-mantle/"
       },
-      "publishedAt": "2026-12-26T20:29:04.000Z",
+      "publishedAt": "2026-12-26T15:07:00.000Z",
       "image": {
-        "url": "https://cff2.earth.com/media-2026/2026/12/26152847/NGC-4388.jpg",
+        "url": "https://www.thebrighterside.news/uploads/2026/12/lander.png?auto=webp",
         "kind": "publisher",
-        "credit": "Photo: Earth.com",
-        "creditUrl": "https://www.earth.com/space/hubble-catches-a-spiral-galaxy-leaving-part-of-itself-behind/",
-        "alt": "Photo from the Earth.com story",
-        "width": 2500,
-        "height": 1468
+        "credit": "Photo: The Brighter Side of News",
+        "creditUrl": "https://www.thebrighterside.news/post/japans-slim-lander-finds-a-lunar-rock-from-deep-inside-the-moons-mantle/",
+        "alt": "Photo from the The Brighter Side of News story",
+        "width": 1672,
+        "height": 941
       },
       "score": 6
     },
     {
-      "id": "ad58781f59c8",
-      "slug": "brain-scan-pattern-picks-out-older-adults-who-decline-faster",
-      "category": "health",
-      "headline": "Brain scan pattern picks out older adults who decline faster",
-      "summary": "A brain scan pattern separated older adults with normal memory scores into a higher-risk group that declined sooner. Those whose scans resembled Alzheimer's patients built up amyloid faster and more went on to develop cognitive impairment.",
-      "more": "At the outset these adults scored as well as their peers, but later they lost ground faster on thinking tests. It remains a research tool, as participants were observed and not treated.",
+      "id": "ecaf4f243ea1",
+      "slug": "giant-sequoia-clones-are-being-planted-across-detroit",
+      "category": "planet",
+      "headline": "Giant sequoia clones are being planted across Detroit",
+      "summary": "Volunteers are planting hundreds of giant sequoia clones on vacant lots and underused land across Detroit. The clones are cuttings from ancient California trees, including the famous Amos Alonzo Stagg tree.",
+      "more": "Each sapling is grown from a cutting rather than a seed, so it carries the exact genetics of its parent tree. Recent wildfires have burned through several California groves, and thousands of mature trees are gone. Copies grown in other climates protect that genetic material if the original groves burn or dry out.",
+      "whyItMatters": "Creates a backup for sequoia genetics as wildfires thin California's groves",
       "keywords": [
-        "alzheimer's",
-        "brain scans",
-        "superagers",
-        "memory decline",
-        "amyloid",
-        "stanford university",
-        "brain connectivity",
-        "the brain"
+        "giant sequoia",
+        "sequoia clones",
+        "detroit",
+        "california",
+        "wildfires",
+        "tree cloning",
+        "urban forestry",
+        "conservation"
       ],
-      "stage": "early-research",
+      "stage": "happening-now",
       "keyNumber": {
-        "value": "110",
-        "label": "Alzheimer's patients in the comparison group"
+        "value": "300 feet",
+        "label": "the height the largest sequoias top"
       },
       "location": {
-        "label": null,
+        "label": "Detroit, Michigan",
+        "countryCode": "US",
         "isGlobal": false
       },
       "source": {
-        "name": "Earth.com",
-        "url": "https://www.earth.com/lifestyle/brain-scans-of-superagers-may-help-flag-alzheimers-risk-years-before-memory-starts-to-fail/"
+        "name": "The Optimist Daily",
+        "url": "https://www.optimistdaily.com/2026/12/giant-sequoia-clones-from-3000-year-old-trees-are-taking-root-in-detroit-2/"
       },
-      "publishedAt": "2026-12-28T07:22:00.000Z",
+      "publishedAt": "2026-12-29T00:00:19.000Z",
       "image": {
-        "url": "https://cff2.earth.com/media-2026/2026/12/26124958/5204-superager-woman.jpg",
+        "url": "https://www.optimistdaily.com/wp-content/uploads/143151137_m.jpg",
         "kind": "publisher",
-        "credit": "Photo: Earth.com",
-        "creditUrl": "https://www.earth.com/lifestyle/brain-scans-of-superagers-may-help-flag-alzheimers-risk-years-before-memory-starts-to-fail/",
-        "alt": "Photo from the Earth.com story",
-        "width": 2400,
-        "height": 1350
+        "credit": "Photo: The Optimist Daily",
+        "creditUrl": "https://www.optimistdaily.com/2026/12/giant-sequoia-clones-from-3000-year-old-trees-are-taking-root-in-detroit-2/",
+        "alt": "Photo from the The Optimist Daily story",
+        "width": 2508,
+        "height": 1672
       },
       "score": 5
     },
     {
-      "id": "aeb598e56c0d",
-      "slug": "dutch-nonprofit-pulls-record-25-million-kilos-of-plastic-fro",
-      "category": "planet",
-      "headline": "Dutch nonprofit pulls record 25 million kilos of plastic from oceans",
-      "summary": "The Ocean Cleanup, a Dutch nonprofit, removed more than 25 million kilograms of plastic from global waters in 2025, a record for the group. Its total now tops 45 million kilos, yet the UN says 11 million metric tons of plastic enter oceans yearly.",
-      "more": "That is over 55 million pounds, about the load of 2,000 garbage trucks. The group now also works to stop plastic before it reaches the sea, and it co-published a breakthrough study on rivers in Science Advances. Set against the yearly inflow, the 2025 haul is a small fraction of the plastic entering the sea.",
-      "keywords": [
-        "the ocean cleanup",
-        "ocean plastic",
-        "plastic pollution",
-        "plastic in rivers",
-        "dutch nonprofit"
-      ],
-      "stage": "milestone",
-      "keyNumber": {
-        "value": "25 million",
-        "label": "kilograms of plastic removed from global waters in 2025"
-      },
-      "location": {
-        "label": "Global",
-        "isGlobal": true
-      },
-      "source": {
-        "name": "The Optimist Daily",
-        "url": "https://www.optimistdaily.com/2026/12/the-ocean-cleanup-removed-a-record-25-million-kilos-of-plastic-in-2025-and-theyre-just-getting-started-2/"
-      },
-      "publishedAt": "2026-12-28T00:00:05.000Z",
-      "image": {
-        "url": "https://www.optimistdaily.com/wp-content/uploads/12-1.png",
-        "kind": "publisher",
-        "credit": "Photo: The Optimist Daily",
-        "creditUrl": "https://www.optimistdaily.com/2026/12/the-ocean-cleanup-removed-a-record-25-million-kilos-of-plastic-in-2025-and-theyre-just-getting-started-2/",
-        "alt": "Photo from the The Optimist Daily story",
-        "width": 950,
-        "height": 630
-      },
-      "score": 8
-    },
-    {
-      "id": "9dc58478ed4d",
-      "slug": "china-powers-up-first-unit-of-salt-cavern-air-storage-plant",
+      "id": "f1aa6baa804a",
+      "slug": "new-sodium-ion-battery-electrolyte-holds-92-7-capacity-over",
       "category": "energy",
-      "headline": "China powers up first unit of salt cavern air storage plant",
-      "summary": "PowerChina has started the first 300 MW unit of a plant in Feicheng, Shandong, that stores power by compressing air into salt caverns. When complete, the full plant is expected to supply roughly 600,000 homes a year.",
-      "more": "During the startup test, the unit ran eight hours of compression and storage before releasing energy, though that release lasted two hours against a six-hour design. With both units running, each cycle will provide 3,600 MWh, twice what the existing 300 MW Feicheng plant offers. Early readings on vibration, temperature and response time came in better than design values.",
+      "headline": "New sodium-ion battery electrolyte holds 92.7% capacity over 1,670 cycles",
+      "summary": "Chinese researchers have developed a new electrolyte that helps large sodium-ion batteries hold up over thousands of charge cycles. In 210 Ah cells, it kept 92.7% of capacity after 1,670 cycles of charging and discharging.",
+      "more": "The electrolyte combines four sodium salts, each playing a different role in how the battery ages. One salt keeps ions moving well, while two others help form protective films on the electrodes. Measurements showed the protective layer on the anode became thinner, dropping to about 7 nm.",
+      "whyItMatters": "Sodium is abundant and widely available, seen as a low-cost alternative to lithium-ion.",
       "keywords": [
+        "sodium-ion battery",
+        "electrolyte",
+        "battery life",
+        "large-format battery",
+        "hina battery",
         "energy storage",
-        "salt caverns",
-        "compressed air",
-        "powerchina",
-        "feicheng",
-        "china",
-        "power grid",
+        "lithium alternative",
         "batteries"
       ],
-      "stage": "milestone",
+      "stage": "early-research",
       "keyNumber": {
-        "value": "3,600 MWh",
-        "label": "stored per cycle once both units are running"
+        "value": "92.7%",
+        "label": "capacity kept after 1,670 cycles"
       },
       "location": {
-        "label": "Feicheng, China",
+        "label": "China",
         "countryCode": "CN",
         "isGlobal": false
       },
       "source": {
         "name": "Interesting Engineering",
-        "url": "https://interestingengineering.com/energy/compressed-air-energy-storage-china-feicheng"
+        "url": "https://interestingengineering.com/energy/270ah-sodium-ion-battery-89-percent-capacity-3333-cycles"
       },
-      "publishedAt": "2026-12-28T10:00:46.000Z",
+      "publishedAt": "2026-12-29T02:14:24.000Z",
       "image": {
-        "url": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/power-plant.jpg",
+        "url": "https://cms.interestingengineering.com/wp-content/uploads/2026/06/Z1_a22af8.jpg",
         "kind": "publisher",
         "credit": "Photo: Interesting Engineering",
-        "creditUrl": "https://interestingengineering.com/energy/compressed-air-energy-storage-china-feicheng",
+        "creditUrl": "https://interestingengineering.com/energy/270ah-sodium-ion-battery-89-percent-capacity-3333-cycles",
         "alt": "Photo from the Interesting Engineering story",
         "width": 1920,
         "height": 1080
       },
-      "score": 7
-    },
-    {
-      "id": "eed984175917",
-      "slug": "archaeologists-unveil-giant-pebble-mosaic-in-northern-greece",
-      "category": "learning",
-      "headline": "Archaeologists unveil giant pebble mosaic in Northern Greece",
-      "summary": "Archaeologists in Northern Greece have unveiled a mosaic floor of thousands of tiny pebbles, covering 150 square meters. The floor, about 2,500 years old, lies in Mieza, in a royal school where Aristotle taught Alexander the Great.",
-      "more": "Four golden nymphs, part woman and part flower, appear in the corners around a large white flower. Only half the floor has been uncovered so far, and the other half is due to be uncovered and cleaned late next year. The find reflects Philip II's belief that Alexander and other princes should be educated in body, mind and soul.",
-      "whyItMatters": "The school is thought to be loosely the world's first university",
-      "keywords": [
-        "ancient greece",
-        "mosaic floor",
-        "aristotle",
-        "alexander the great",
-        "mieza",
-        "archaeology",
-        "pebble mosaic"
-      ],
-      "stage": "milestone",
-      "keyNumber": {
-        "value": "150 sq meters",
-        "label": "of floor, only half unveiled so far"
-      },
-      "location": {
-        "label": "Mieza, Greece",
-        "countryCode": "GR",
-        "isGlobal": false
-      },
-      "source": {
-        "name": "Good News Network",
-        "url": "https://www.goodnewsnetwork.org/greeks-uncover-ancient-mosaic-floor-in-hall-where-aristotle-taught/"
-      },
-      "publishedAt": "2026-12-27T16:39:05.000Z",
-      "image": {
-        "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Detail-of-a-nymph-from-mosaic-floor-in-Mieza-copyright-Greek-Ministry-of-Culture.jpg",
-        "kind": "publisher",
-        "credit": "Photo: Good News Network",
-        "creditUrl": "https://www.goodnewsnetwork.org/greeks-uncover-ancient-mosaic-floor-in-hall-where-aristotle-taught/",
-        "alt": "Photo from the Good News Network story",
-        "width": 1300,
-        "height": 705
-      },
-      "score": 7
-    },
-    {
-      "id": "eb3c1793f3ea",
-      "slug": "more-companies-now-sell-laser-weeders-for-farms",
-      "category": "science",
-      "headline": "More companies now sell laser weeders for farms",
-      "summary": "Laser weeders now draw many makers and start-ups worldwide, compared with just one supplier two years earlier. Chinese firms have joined too, and a tractor-mounted model from Carbon Robotics is run by over 100 growers on three continents.",
-      "more": "Start-ups such as Cropr, TOR and Artlinum are emerging in the Netherlands, a country already full of farm machinery makers. Adoption took off once the machine could ride on a tractor's three-point linkage, with a driver watching from the cab. An overview earlier this year listed eight models on sale to growers.",
-      "keywords": [
-        "laser weeding",
-        "weed control",
-        "carbon robotics",
-        "farm machinery",
-        "netherlands",
-        "smart weeders",
-        "tractor"
-      ],
-      "stage": "happening-now",
-      "keyNumber": {
-        "value": "More than 100",
-        "label": "growers across three continents operate the machine"
-      },
-      "location": {
-        "label": "Global",
-        "isGlobal": true
-      },
-      "source": {
-        "name": "Future Farming",
-        "url": "https://www.futurefarming.com/crop-solutions/weed-pest-control/2026-the-year-laser-weeders-made-their-breakthrough/"
-      },
-      "publishedAt": "2026-12-28T06:30:00.000Z",
-      "image": {
-        "url": "https://www.futurefarming.com/app/uploads/2026/12/Photoheyler_Laserweeder-resize-2000.jpeg",
-        "kind": "publisher",
-        "credit": "Photo: Future Farming",
-        "creditUrl": "https://www.futurefarming.com/crop-solutions/weed-pest-control/2026-the-year-laser-weeders-made-their-breakthrough/",
-        "alt": "Photo from the Future Farming story",
-        "width": 2000,
-        "height": 1333
-      },
       "score": 5
     },
     {
-      "id": "86a72e199d46",
-      "slug": "review-finds-lab-grown-organoids-and-ai-tools-can-partly-rep",
-      "category": "health",
-      "headline": "Review finds lab-grown organoids and AI tools can partly replace animal tests",
-      "summary": "The US Food and Drug Administration is phasing out required animal tests for some drugs, and a new review weighed alternatives against them. Some of the alternatives already work well, but animals are still needed for whole-body immune reactions and first human doses.",
-      "more": "The review covered three kinds of stand-in tools, among them organoids, specks of human tissue grown from stem cells in three dimensions. Human and mouse livers share only 35.3% of active genes, so a drug that looks safe in mice can act differently in people. A newer liver organoid forms the zoned layout of a real liver and can be used to model liver disease.",
+      "id": "d2e8c28073f5",
+      "slug": "free-online-conservation-courses-draw-more-than-95-000-learn",
+      "category": "learning",
+      "headline": "Free online conservation courses draw more than 95,000 learners",
+      "summary": "The International Union for Conservation of Nature runs a free online training platform for people working in conservation. More than 95,000 learners have taken part, and about 9,000 had earned a certificate by 2024.",
+      "more": "Courses cover protected area management, wildlife monitoring, marine protected areas and ranger skills, in English and French at no cost. A score of at least 75% on the exams earns a certificate, and a phone or computer with internet is all that is needed. Shorter tutorials cover topics such as human-wildlife conflict, mangrove restoration and sustainable finance.",
+      "whyItMatters": "Open to anyone, regardless of education level or job",
       "keywords": [
-        "animal testing",
-        "fda",
-        "organoids",
-        "lab-grown tissue",
-        "drug testing",
-        "zhejiang university",
-        "liver disease",
-        "artificial intelligence"
+        "conservation training",
+        "free online courses",
+        "iucn",
+        "mooc",
+        "protected areas",
+        "africa",
+        "wildlife rangers",
+        "conservation"
       ],
-      "stage": "early-research",
+      "stage": "happening-now",
       "keyNumber": {
-        "value": "35.3%",
-        "label": "of human liver genes shared with mice"
+        "value": "95,000",
+        "label": "learners have taken part in the courses"
       },
       "location": {
         "label": null,
         "isGlobal": false
       },
       "source": {
-        "name": "Earth.com",
-        "url": "https://www.earth.com/science/as-the-fda-phases-out-mandatory-animal-testing-lab-grown-mini-organs-and-ai-are-stepping-in/"
+        "name": "Happy Eco News",
+        "url": "https://happyeconews.com/free-online-courses-for-conservation-professionals/"
       },
-      "publishedAt": "2026-12-28T04:47:09.000Z",
+      "publishedAt": "2026-12-29T09:00:00.000Z",
       "image": {
-        "url": "https://cff2.earth.com/media-2026/2026/12/26125043/5245-lab-mouse.jpg",
+        "url": "https://happyeconews.com/wp-content/uploads/2026/11/makmot-robin-KBPP21-bg3o-unsplash.jpg",
         "kind": "publisher",
-        "credit": "Photo: Earth.com",
-        "creditUrl": "https://www.earth.com/science/as-the-fda-phases-out-mandatory-animal-testing-lab-grown-mini-organs-and-ai-are-stepping-in/",
-        "alt": "Photo from the Earth.com story",
-        "width": 2400,
-        "height": 1350
+        "credit": "Photo: Happy Eco News",
+        "creditUrl": "https://happyeconews.com/free-online-courses-for-conservation-professionals/",
+        "alt": "Photo from the Happy Eco News story",
+        "width": 2774,
+        "height": 2786
       },
       "score": 5
     },
     {
-      "id": "6fdd9cf8e5d2",
-      "slug": "bubble-curtains-in-rivers-catch-86-percent-of-surface-plasti",
-      "category": "planet",
-      "headline": "Bubble curtains in rivers catch 86 percent of surface plastic",
-      "summary": "A Dutch company's bubble barrier is catching about 86 percent of surface plastic in rivers before it reaches the sea. Air pumped through a perforated tube on the riverbed creates a rising curtain that pushes floating debris to the bank.",
-      "more": "Angled across the river, the barrier lets the flow sweep debris, including material sitting lower in the water, toward a bank collection spot. Fish and boats are not obstructed, because the system spans the full width and depth of the waterway. Universities and independent research institutes have verified its capture rate, and units already run in Amsterdam, Katwijk, Harlingen and near Vila do Conde, Portugal.",
-      "keywords": [
-        "river plastic",
-        "bubble barrier",
-        "plastic pollution",
-        "netherlands",
-        "portugal",
-        "ocean plastic",
-        "great bubble barrier"
-      ],
-      "stage": "happening-now",
-      "keyNumber": {
-        "value": "86%",
-        "label": "of surface plastic captured"
-      },
-      "location": {
-        "label": "Netherlands",
-        "countryCode": "NL",
-        "isGlobal": false
-      },
-      "source": {
-        "name": "The Optimist Daily",
-        "url": "https://www.optimistdaily.com/2026/12/the-great-bubble-barrier-bubble-curtains-are-intercepting-86-percent-of-river-plastic-2/"
-      },
-      "publishedAt": "2026-12-28T00:00:29.000Z",
-      "image": {
-        "url": "https://www.optimistdaily.com/wp-content/uploads/8-8.png",
-        "kind": "publisher",
-        "credit": "Photo: The Optimist Daily",
-        "creditUrl": "https://www.optimistdaily.com/2026/12/the-great-bubble-barrier-bubble-curtains-are-intercepting-86-percent-of-river-plastic-2/",
-        "alt": "Photo from the The Optimist Daily story",
-        "width": 950,
-        "height": 630
-      },
-      "score": 7
-    },
-    {
-      "id": "3f04a29fe868",
-      "slug": "ancient-tombs-in-southern-spain-were-used-far-longer-than-th",
-      "category": "learning",
-      "headline": "Ancient tombs in southern Spain were used far longer than thought",
-      "summary": "Ancient tombs found in southern Spain suggest large shared burial monuments were used far longer than scientists understood. Researchers suspect the monuments date back to the Bronze Age, a finding that would revise part of Iberia's prehistory.",
-      "keywords": [
-        "southern spain",
-        "bronze age",
-        "prehistoric tombs",
-        "burial monuments",
-        "iberia",
-        "archaeology",
-        "communal burials"
-      ],
-      "stage": "early-research",
-      "location": {
-        "label": "Spain",
-        "countryCode": "ES",
-        "isGlobal": false
-      },
-      "source": {
-        "name": "ScienceDaily",
-        "url": "https://www.sciencedaily.com/releases/2026/12/261215010446.htm"
-      },
-      "publishedAt": "2026-12-27T15:36:54.000Z",
-      "image": {
-        "url": "https://www.sciencedaily.com/images/1920/aerial-view-of-tomb-ii.webp",
-        "kind": "publisher",
-        "credit": "Photo: ScienceDaily",
-        "creditUrl": "https://www.sciencedaily.com/releases/2026/12/261215010446.htm",
-        "alt": "Photo from the ScienceDaily story",
-        "width": 1920,
-        "height": 1080
-      },
-      "score": 6
-    },
-    {
-      "id": "8e7ea69192f8",
-      "slug": "scientists-find-neuron-ring-around-mouth-of-brainless-sea-an",
+      "id": "ff9eaee1fa75",
+      "slug": "sikkim-s-first-snow-leopard-count-finds-21-cats-in-the-state",
       "category": "animals",
-      "headline": "Scientists find neuron ring around mouth of brainless sea anemone",
-      "summary": "Scientists at the Stowers Institute found a ring of enlarged nerve cells around the mouth of a brainless sea anemone. Its clusters look like those of animals with a central nervous system, and the team sees a signal-processing hub rather than a sensor.",
-      "more": "A student, Ruohan Zhong, led the work and found a DNA marker that lit up the cells she wanted. Turning the animal over let the team image straight into its mouth, where larger neurons form clumps. The team did not record electrical activity, so its reading rests on the genes these cells switch on.",
+      "headline": "Sikkim's first snow leopard count finds 21 cats in the state",
+      "summary": "Sikkim's first scientific population assessment of snow leopards, released in May 2025, puts the state's population at an estimated 21 animals. Surveys across nearly 5,179 square kilometres of alpine habitat, run with WWF-India, found the most signs in North Sikkim.",
+      "more": "Density is estimated at 0.40 individuals per 100 square kilometres, though some study areas show 3.0 per 100 square kilometres. Camera traps are the most useful tool, since individual cats can be recognised from their coat patterns. The findings also show the value of conservation that combines authorities, researchers, indigenous institutions and border communities.",
       "keywords": [
-        "sea anemone",
-        "nematostella",
-        "nerve cells",
-        "brainless animals",
-        "neurons",
-        "stowers institute",
-        "marine biology",
-        "nervous system",
-        "sea anemones"
-      ],
-      "stage": "early-research",
-      "location": {
-        "label": null,
-        "isGlobal": false
-      },
-      "source": {
-        "name": "Earth.com",
-        "url": "https://www.earth.com/animals/scientists-discover-a-ring-of-brain-like-neurons-inside-the-mouth-of-a-brainless-sea-anemone/"
-      },
-      "publishedAt": "2026-12-27T21:03:40.000Z",
-      "image": {
-        "url": "https://cff2.earth.com/media-2026/2026/12/26172423/6184-anemone-nerve-ring.jpg",
-        "kind": "publisher",
-        "credit": "Photo: Earth.com",
-        "creditUrl": "https://www.earth.com/animals/scientists-discover-a-ring-of-brain-like-neurons-inside-the-mouth-of-a-brainless-sea-anemone/",
-        "alt": "Photo from the Earth.com story",
-        "width": 2400,
-        "height": 1350
-      },
-      "score": 6
-    },
-    {
-      "id": "b909a81c5b72",
-      "slug": "cambridge-study-finds-brains-adapt-to-a-robotic-extra-thumb",
-      "category": "science",
-      "headline": "Cambridge study finds brains adapt to a robotic extra thumb",
-      "summary": "People who wore a robotic extra thumb for the first time were able to feel what it touched. After a week of roughly two hours of daily wear, their brains began treating the thumb more like one of their own fingers.",
-      "more": "Volunteers who had never worn the thumb compared foam and silicone pieces by softness and texture, eyes closed. A separate test of 50 volunteers found they spotted which digit a buzz hit first, the robotic thumb or a real finger, about as well as two real fingers. The brain's hand map drifted back toward its starting point a week after people stopped wearing the thumb, in a 2021 study.",
-      "whyItMatters": "Feeling came through the mount, with no engineered touch feedback.",
-      "keywords": [
-        "robotic thumb",
-        "third thumb",
-        "prosthetic limbs",
-        "brain body map",
-        "touch sensing",
-        "university of cambridge",
-        "cyborg",
-        "the brain"
-      ],
-      "stage": "clinical-trial",
-      "keyNumber": {
-        "value": "22 volunteers",
-        "label": "who had never worn the thumb before"
-      },
-      "location": {
-        "label": null,
-        "isGlobal": false
-      },
-      "source": {
-        "name": "New Atlas",
-        "url": "https://newatlas.com/robotics/third-thumb-robotic-fmri-cambridge-prosthetics/"
-      },
-      "publishedAt": "2026-12-28T04:03:00.000Z",
-      "image": {
-        "url": "https://assets.newatlas.com/dims4/default/bdf97c5/2147483647/strip/true/crop/9629x6410+0+0/resize/1440x959!/format/webp/quality/85/?url=https%3A%2F%2Fnewatlas-brightspot.s3.ap-southeast-2.amazonaws.com%2F61%2Ffa%2Fc2685d6a4ffea226dc225a65abae%2Fthird-thumb-2024-2.jpg",
-        "kind": "publisher",
-        "credit": "Photo: New Atlas",
-        "creditUrl": "https://newatlas.com/robotics/third-thumb-robotic-fmri-cambridge-prosthetics/",
-        "alt": "Photo from the New Atlas story",
-        "width": 1440,
-        "height": 959
-      },
-      "score": 5
-    },
-    {
-      "id": "792a0e182ebc",
-      "slug": "nus-researchers-strip-cancer-s-shield-so-immune-cells-can-at",
-      "category": "health",
-      "headline": "NUS researchers strip cancer's shield so immune cells can attack",
-      "summary": "NUS researchers developed a nanoparticle treatment that combines CRISPR/Cas9 gene editing with chemotherapy to strip away a tumour's protection. Tumours make adenosine to hide from immune cells, and stripping that shield is meant to alert natural killer cells.",
-      "more": "Pancreatic, breast and some colorectal cancers often form cold tumours, which provoke only feeble immune responses. Chemotherapy drug doxorubicin kills cancer cells and releases distress signals, but tumours can block those signals from triggering an attack. The target is an enzyme called CD73 that makes adenosine, and earlier ways to block it have faced many difficulties.",
-      "keywords": [
-        "cancer immunotherapy",
-        "nanoparticle treatment",
-        "crispr gene editing",
-        "chemotherapy",
-        "tumours",
-        "adenosine",
-        "cancer"
-      ],
-      "stage": "early-research",
-      "location": {
-        "label": "Singapore",
-        "countryCode": "SG",
-        "isGlobal": false
-      },
-      "source": {
-        "name": "National University of Singapore",
-        "url": "https://news.nus.edu.sg/nus-scientists-develop-nanoparticle-treatment-to-activate-immune-attack-on-cancer/"
-      },
-      "publishedAt": "2026-12-28T02:14:27.000Z",
-      "image": {
-        "url": "https://content.presspage.com/uploads/2580/4ddfd1a5-71f5-4d21-b52d-3fd018aa062d/1920_photo1.jpg?10000",
-        "kind": "publisher",
-        "credit": "Photo: National University of Singapore",
-        "creditUrl": "https://news.nus.edu.sg/nus-scientists-develop-nanoparticle-treatment-to-activate-immune-attack-on-cancer/",
-        "alt": "Photo from the National University of Singapore story",
-        "width": 1920,
-        "height": 1080
-      },
-      "score": 5
-    },
-    {
-      "id": "6b99d24bd1d1",
-      "slug": "nine-us-states-have-legalized-plug-in-balcony-solar",
-      "category": "energy",
-      "headline": "Nine US states have legalized plug-in balcony solar",
-      "summary": "Nine US states have now passed laws allowing plug-in balcony solar panels, up from just Utah at the start of 2026. Some of the new laws are already in effect, while others start in 2027, and one governor vetoed a bill over safety concerns.",
-      "more": "Kits of one to a few panels, from 180 watts to 1,200 watts, feed power straight into a home's wiring. New state laws let these systems skip the utility permission that rooftop solar usually requires. Safety certification is still pending in California, Maine, and Vermont, where no certified kits are yet on sale.",
-      "whyItMatters": "Congress has seen several federal balcony solar bills, but none has passed yet.",
-      "keywords": [
-        "balcony solar",
-        "plug-in solar",
-        "solar power",
-        "united states",
-        "state laws",
-        "solar panels",
-        "rooftop solar"
-      ],
-      "stage": "approved",
-      "location": {
-        "label": "United States",
-        "countryCode": "US",
-        "isGlobal": false
-      },
-      "source": {
-        "name": "Canary Media",
-        "url": "https://www.canarymedia.com/articles/balcony-solar/balcony-plug-in-solar-panels-us-states"
-      },
-      "publishedAt": "2026-12-28T08:30:00.000Z",
-      "image": {
-        "url": "https://img.canarymedia.com/content/uploads/Balcony-solar-metal-railing-peach-wall_AP26351702258139.jpg?auto=compress%2Cformat&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=630&q=82&w=1200&s=8def1468169c317b189c79f484d7c223",
-        "kind": "publisher",
-        "credit": "Photo: Canary Media",
-        "creditUrl": "https://www.canarymedia.com/articles/balcony-solar/balcony-plug-in-solar-panels-us-states",
-        "alt": "Photo from the Canary Media story",
-        "width": 1200,
-        "height": 630
-      },
-      "score": 5
-    },
-    {
-      "id": "34e127c7b456",
-      "slug": "los-angeles-captures-3-3-billion-gallons-of-stormwater-in-de",
-      "category": "planet",
-      "headline": "Los Angeles captures 3.3 billion gallons of stormwater in December storms",
-      "summary": "Los Angeles captured 3.3 billion gallons of stormwater during recent storms, roughly the volume of over 5,000 Olympic pools. The water was gathered between November 30 and December 2, after days of heavy rain.",
-      "more": "Officials said it was roughly enough to meet the yearly water needs of over 40,000 households. Stored rain seeps into underground aquifers, where it can be pumped out, treated and sent to homes. Households can get rebates, from $50 for a rain barrel to $300 to $500 for larger cisterns.",
-      "whyItMatters": "Officials say more capture is needed before an anticipated El Niño season",
-      "keywords": [
-        "los angeles",
-        "stormwater capture",
-        "rainwater",
-        "groundwater",
-        "rain barrels",
-        "water supply",
-        "ladwp"
-      ],
-      "stage": "happening-now",
-      "keyNumber": {
-        "value": "3.3 billion",
-        "label": "gallons of stormwater captured during recent storms"
-      },
-      "location": {
-        "label": "Los Angeles, California",
-        "countryCode": "US",
-        "isGlobal": false
-      },
-      "source": {
-        "name": "Good News Network",
-        "url": "https://www.goodnewsnetwork.org/la-collects-3-bil-gallons-of-rainwater-during-storms/"
-      },
-      "publishedAt": "2026-12-27T19:28:23.000Z",
-      "image": {
-        "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Los-Angeles-River-in-Glendale-PUBLIC-DOMAIN.jpeg",
-        "kind": "publisher",
-        "credit": "Photo: Good News Network",
-        "creditUrl": "https://www.goodnewsnetwork.org/la-collects-3-bil-gallons-of-rainwater-during-storms/",
-        "alt": "Photo from the Good News Network story",
-        "width": 1300,
-        "height": 700
-      },
-      "score": 7
-    },
-    {
-      "id": "38354d657509",
-      "slug": "chennai-trains-now-stop-if-doors-catch-clothing",
-      "category": "progress",
-      "headline": "Chennai trains now stop if doors catch clothing",
-      "summary": "Chennai Metro has fitted its anti-drag system across the whole train fleet, so a train halts if clothing gets caught in its doors. Chennai Metro Rail Limited says it is the first metro operator in India to cover its full fleet.",
-      "more": "It detects items caught in doors and stops the train from moving. Between October and December 2026, it acted in several cases, including ones with shawls, handkerchiefs and lanyards. The contract for fitting it covers 52 Phase 1 trains, signed in October 2025 with Faiveley Transport Rail Technologies India.",
-      "whyItMatters": "Passengers are protected on every train, not just selected ones",
-      "keywords": [
-        "chennai metro",
-        "anti drag system",
-        "metro train safety",
-        "train doors",
+        "snow leopards",
+        "sikkim",
         "india",
-        "cmrl",
-        "metro rail",
-        "trains"
+        "wwf-india",
+        "wildlife conservation",
+        "camera traps",
+        "population survey",
+        "conservation"
       ],
-      "stage": "happening-now",
+      "stage": "milestone",
       "keyNumber": {
-        "value": "52",
-        "label": "Phase 1 trains covered by the anti-drag contract"
+        "value": "21",
+        "label": "snow leopards estimated in the state"
       },
       "location": {
-        "label": "Chennai, India",
+        "label": "Sikkim, India",
         "countryCode": "IN",
         "isGlobal": false
       },
       "source": {
-        "name": "Metro Rail News",
-        "url": "https://metrorailnews.in/chennai-metro-anti-drag-system-entire-fleet/"
+        "name": "Mongabay India",
+        "url": "https://india.mongabay.com/2026/12/snow-leopard-conservation-in-sikkim-thrives-on-science-and-local-governance/"
       },
-      "publishedAt": "2026-12-28T06:31:52.000Z",
+      "publishedAt": "2026-12-29T09:53:03.000Z",
       "image": {
-        "url": "https://metrorailnews.in/wp-content/uploads/2026/12/metro-rail-news-guindy-metro-station-train-platform.jpg",
+        "url": "https://imgs.mongabay.com/wp-content/uploads/sites/30/2026/12/29000819/IMG_5613-scaled-e1798483153717.jpg",
         "kind": "publisher",
-        "credit": "Photo: Metro Rail News",
-        "creditUrl": "https://metrorailnews.in/chennai-metro-anti-drag-system-entire-fleet/",
-        "alt": "Photo from the Metro Rail News story",
-        "width": 1600,
-        "height": 1123
-      },
-      "score": 6
-    },
-    {
-      "id": "515dff72c3f9",
-      "slug": "researchers-map-how-forever-chemicals-break-down-in-flames",
-      "category": "science",
-      "headline": "Researchers map how forever chemicals break down in flames",
-      "summary": "Researchers have tracked the short-lived chemical steps that break apart PFAS, the long-lasting 'forever chemicals' found in nonstick coatings and firefighting foam. Using a mass spectrometer placed beside a flame, the team caught intermediate products that vanish in a fraction of a second.",
-      "more": "The work examined two families of PFAS, perfluoroalkyl carboxylic acids and perfluoroalkyl sulfonic acids, in a systematic way for the first time. Scientists at the New Jersey Institute of Technology and the University of Missouri used isotope labeling and chemical trapping to follow the reactions. Their findings appeared in the Journal of Hazardous Materials.",
-      "keywords": [
-        "forever chemicals",
-        "pfas",
-        "chemical breakdown",
-        "mass spectrometry",
-        "university of missouri",
-        "environmental chemistry"
-      ],
-      "stage": "early-research",
-      "location": {
-        "label": null,
-        "isGlobal": false
-      },
-      "source": {
-        "name": "Interesting Engineering",
-        "url": "https://interestingengineering.com/science/pfas-destruction-chemical-reactions-revealed"
-      },
-      "publishedAt": "2026-12-27T16:31:02.000Z",
-      "image": {
-        "url": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/Flame-Ionization-Mass-Spectrometry.jpg",
-        "kind": "publisher",
-        "credit": "Photo: Interesting Engineering",
-        "creditUrl": "https://interestingengineering.com/science/pfas-destruction-chemical-reactions-revealed",
-        "alt": "Photo from the Interesting Engineering story",
-        "width": 1920,
-        "height": 1080
-      },
-      "score": 5
-    },
-    {
-      "id": "e16c4b036426",
-      "slug": "blocking-one-protein-sharpens-immune-cells-against-cancer-in",
-      "category": "health",
-      "headline": "Blocking one protein sharpens immune cells against cancer in lab studies",
-      "summary": "Researchers at Hebrew University and partner institutions found that blocking one protein, Ant2, reshapes T cells. The altered cells keep working longer, multiply faster, and target cancer cells more effectively.",
-      "more": "Blocking Ant2 shifts how the mitochondria, the cell's energy-producing parts, fuel the immune cells. Drugs alone triggered the same metabolic shift in the researchers' tests, without always requiring genetic modification. Additional research and clinical trials are still needed, according to the team.",
-      "keywords": [
-        "cancer immunotherapy",
-        "t cells",
-        "immune system",
-        "metabolism",
-        "ant2 protein",
-        "mitochondria",
-        "hebrew university",
-        "cancer"
-      ],
-      "stage": "early-research",
-      "location": {
-        "label": null,
-        "isGlobal": false
-      },
-      "source": {
-        "name": "ScienceDaily",
-        "url": "https://www.sciencedaily.com/releases/2026/12/261222011858.htm"
-      },
-      "publishedAt": "2026-12-27T01:41:20.000Z",
-      "image": {
-        "url": "https://www.sciencedaily.com/images/1920/car-t-cell-therapy-attacking-cancer-cell.webp",
-        "kind": "publisher",
-        "credit": "Photo: ScienceDaily",
-        "creditUrl": "https://www.sciencedaily.com/releases/2026/12/261222011858.htm",
-        "alt": "Photo from the ScienceDaily story",
-        "width": 1920,
-        "height": 1080
-      },
-      "score": 5
-    },
-    {
-      "id": "3a777459b47e",
-      "slug": "china-connects-a-solar-plant-that-stores-heat-for-night-powe",
-      "category": "energy",
-      "headline": "China connects a solar plant that stores heat for night power",
-      "summary": "China connected a 100 MW solar plant in Jilin province to the grid on December 26. Its 19,720 mirrors focus sunlight on a central tower, and stored heat keeps power flowing after sunset.",
-      "more": "It should average 170 million kWh a year and cut about 165,300 US tons of carbon dioxide emissions annually. The plant heats molten salt, which is kept in insulated tanks and later makes steam to turn a turbine-generator. Jixi Base this year gained a second molten salt plant, joining a 100 MW tower plant that started in June.",
-      "whyItMatters": "Valuable in northeast China, where winter weather shapes renewable supply.",
-      "keywords": [
-        "solar power",
-        "molten salt storage",
-        "concentrated solar",
-        "jilin province",
-        "china",
-        "heat storage",
-        "renewable energy"
-      ],
-      "stage": "happening-now",
-      "keyNumber": {
-        "value": "19,720 mirrors",
-        "label": "focus sunlight onto one central tower"
-      },
-      "location": {
-        "label": "Jilin, China",
-        "countryCode": "CN",
-        "isGlobal": false
-      },
-      "source": {
-        "name": "Interesting Engineering",
-        "url": "https://interestingengineering.com/energy/china-molten-salt-solar-plant"
-      },
-      "publishedAt": "2026-12-27T14:06:17.000Z",
-      "image": {
-        "url": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/china_molten_salt_plant.jpg",
-        "kind": "publisher",
-        "credit": "Photo: Interesting Engineering",
-        "creditUrl": "https://interestingengineering.com/energy/china-molten-salt-solar-plant",
-        "alt": "Photo from the Interesting Engineering story",
-        "width": 1920,
-        "height": 1080
-      },
-      "score": 5
-    },
-    {
-      "id": "1ef5c2e5ad3b",
-      "slug": "study-suggests-neanderthals-stripped-flesh-from-their-dead",
-      "category": "learning",
-      "headline": "Study suggests Neanderthals stripped flesh from their dead",
-      "summary": "A new study of bones from Les Pradelles in France suggests Neanderthals stripped flesh from their dead about 57,000 years ago. Their bones carried far more cut marks than reindeer remains, a pattern unusual in animal butchery.",
-      "more": "The team logged how many cuts there were, how long they ran and which way they pointed. Neanderthal fragments averaged roughly 16 cuts apiece, about four times what reindeer pieces carried. Reindeer remains sat in one soil layer, whereas the Neanderthal material spanned several.",
-      "whyItMatters": "Undercuts the view that these cut marks came from eating the dead.",
-      "keywords": [
-        "neanderthals",
-        "neanderthal bones",
-        "cut marks",
-        "reindeer bones",
-        "les pradelles",
-        "france archaeology",
-        "prehistoric meat",
-        "human evolution"
-      ],
-      "stage": "early-research",
-      "keyNumber": {
-        "value": "92%",
-        "label": "of Neanderthal long-bone fragments had cut marks"
-      },
-      "location": {
-        "label": "Les Pradelles, France",
-        "countryCode": "FR",
-        "isGlobal": false
-      },
-      "source": {
-        "name": "Interesting Engineering",
-        "url": "https://interestingengineering.com/culture/neanderthal-bone-hint-ritual"
-      },
-      "publishedAt": "2026-12-26T15:08:40.000Z",
-      "image": {
-        "url": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/Site.jpg",
-        "kind": "publisher",
-        "credit": "Photo: Interesting Engineering",
-        "creditUrl": "https://interestingengineering.com/culture/neanderthal-bone-hint-ritual",
-        "alt": "Photo from the Interesting Engineering story",
-        "width": 1920,
-        "height": 1080
-      },
-      "score": 5
-    },
-    {
-      "id": "8bd18a8d71a5",
-      "slug": "around-16-000-whales-feed-off-east-greenland-in-warming-arct",
-      "category": "animals",
-      "headline": "Around 16,000 whales feed off East Greenland in warming Arctic waters",
-      "summary": "Warmer seas and thinner sea ice have drawn thousands of baleen whales to East Greenland's coast, where food is plentiful. Researchers estimate roughly 16,000 whales visited the Greenland Sea in summer 2024, including fin, humpback and minke whales.",
-      "more": "Capelin, a small cold-water fish, has moved north from warmer waters near Iceland, and the whales appear to be following it. Humpback sightings on ship surveys went from none before 2006 to more than 150 in 2024. The researchers warn that narwhals, which rely on icy habitat, are increasingly sharing space with or being pushed out by these whales.",
-      "keywords": [
-        "whales",
-        "east greenland",
-        "baleen whales",
-        "capelin fish",
-        "climate change",
-        "arctic ecosystem",
-        "narwhals"
-      ],
-      "stage": "happening-now",
-      "keyNumber": {
-        "value": "16,000",
-        "label": "whales in Greenland Sea summer 2024"
-      },
-      "location": {
-        "label": "East Greenland, Greenland",
-        "countryCode": "GL",
-        "isGlobal": false
-      },
-      "source": {
-        "name": "ScienceDaily",
-        "url": "https://www.sciencedaily.com/releases/2026/12/261215225731.htm"
-      },
-      "publishedAt": "2026-12-25T15:33:18.000Z",
-      "image": {
-        "url": "https://www.sciencedaily.com/images/1920/humpback-whale-in-greenland-sea.webp",
-        "kind": "publisher",
-        "credit": "Photo: ScienceDaily",
-        "creditUrl": "https://www.sciencedaily.com/releases/2026/12/261215225731.htm",
-        "alt": "Photo from the ScienceDaily story",
-        "width": 1920,
-        "height": 1080
-      },
-      "score": 5
-    },
-    {
-      "id": "adf86722d0e7",
-      "slug": "fresh-snow-and-rain-bring-relief-to-kashmir-s-dry-farmland",
-      "category": "poverty",
-      "headline": "Fresh snow and rain bring relief to Kashmir's dry farmland",
-      "summary": "Snow and rain across Jammu and Kashmir in late December eased weeks of unusually dry weather that had worried farmers. Snow covered several parts of the Valley, including Srinagar, and brought record December rainfall to some areas.",
-      "more": "Melting snow in the higher Himalayan reaches releases water slowly through spring and summer, feeding rivers, springs and groundwater. Orchards and farms in Kashmir rely heavily on this winter water, so the recent dry spell had raised concerns about moisture. Further rain and snow through the rest of winter are still needed before water reserves recover fully.",
-      "keywords": [
-        "kashmir farming",
-        "snowfall",
-        "jammu and kashmir",
-        "orchards",
-        "irrigation",
-        "winter rain",
-        "srinagar"
-      ],
-      "stage": "happening-now",
-      "location": {
-        "label": "Kashmir, India",
-        "countryCode": "IN",
-        "isGlobal": false
-      },
-      "source": {
-        "name": "The Better India",
-        "url": "https://thebetterindia.com/farming/kashmir-snowfall-farmers-crops-12956351"
-      },
-      "publishedAt": "2026-12-28T08:31:01.000Z",
-      "image": {
-        "url": "https://img-cdn.publive.online/fit-in/1280x960/english-betterindia/media/media_files/2026/12/28/kashmir-snowfall-for-crops-2026-12-28-16-29-22.png",
-        "kind": "publisher",
-        "credit": "Photo: The Better India",
-        "creditUrl": "https://thebetterindia.com/farming/kashmir-snowfall-farmers-crops-12956351",
-        "alt": "Photo from the The Better India story"
+        "credit": "Photo: Mongabay India",
+        "creditUrl": "https://india.mongabay.com/2026/12/snow-leopard-conservation-in-sikkim-thrives-on-science-and-local-governance/",
+        "alt": "Photo from the Mongabay India story",
+        "width": 2556,
+        "height": 1680
       },
       "score": 5
     }
   ],
-  "affirmation": "Niger's five million hectares grew back from roots left alone, and Taklamakan's trees now absorb more carbon.",
+  "affirmation": "Bison walked back into Mexico's Chihuahuan Desert, and the land is slowly beginning to answer.",
   "counts": {
-    "health": 6,
-    "science": 8,
-    "planet": 5,
-    "energy": 4,
-    "progress": 1,
+    "health": 3,
+    "science": 6,
+    "planet": 6,
+    "energy": 8,
+    "progress": 0,
     "community": 0,
     "wellbeing": 0,
-    "kindness": 0,
+    "kindness": 2,
     "animals": 2,
     "learning": 3,
     "women": 0,
-    "poverty": 1
+    "poverty": 0
   }
 }
