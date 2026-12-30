@@ -1,0 +1,1282 @@
+{
+  "date": "2026-12-30",
+  "generatedAt": "2026-12-30T11:21:28.208Z",
+  "stories": [
+    {
+      "id": "81c285aaf787",
+      "slug": "inch-cape-wind-farm-off-scotland-starts-feeding-power-into-g",
+      "category": "energy",
+      "headline": "Inch Cape wind farm off Scotland starts feeding power into grid",
+      "summary": "The 1.1-gigawatt Inch Cape offshore wind farm in the North Sea has begun sending electricity to the grid. Once fully running in 2027, it is expected to supply 1.4 million Scottish households.",
+      "more": "About 12 miles east of Arbroath, the site is being built by Angus-based Inch Cape Offshore Limited. Its 72 Vestas turbines each have a capacity of 15 megawatts, and together they total 1,080 megawatts. Danish firm Cadeler is installing the turbines with its vessel Wind Mover, which can carry four turbines per trip.",
+      "whyItMatters": "Counted among the UK's largest wind farms once every turbine is installed.",
+      "keywords": [
+        "offshore wind",
+        "wind farm",
+        "scotland",
+        "north sea",
+        "inch cape",
+        "renewable energy",
+        "cadeler",
+        "wind power"
+      ],
+      "stage": "happening-now",
+      "keyNumber": {
+        "value": "1.4 million",
+        "label": "Scottish households expected to be powered"
+      },
+      "location": {
+        "label": "North Sea, Scotland",
+        "countryCode": "GB",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Interesting Engineering",
+        "url": "https://interestingengineering.com/energy/wind-farm-power-million-homes"
+      },
+      "publishedAt": "2026-12-29T19:02:47.000Z",
+      "image": {
+        "url": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/plant_1_41ef4a.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Interesting Engineering",
+        "creditUrl": "https://interestingengineering.com/energy/wind-farm-power-million-homes",
+        "alt": "Photo from the Interesting Engineering story",
+        "width": 1920,
+        "height": 1080
+      },
+      "score": 8
+    },
+    {
+      "id": "55e37399c6d1",
+      "slug": "china-makes-record-99-space-launches-in-2026",
+      "category": "science",
+      "headline": "China makes record 99 space launches in 2026",
+      "summary": "China carried out 99 space launches in a single year, the most it has ever managed. Commercial companies handled 66 of them, a record for the country's private space sector, according to the China National Space Administration.",
+      "more": "Eleven of the launches took off from ships at sea, adding to the country's land-based launch sites. The agency also reported progress in recovering reusable rocket boosters, both at sea and on land. Two crewed missions were flown to the Tiangong space station during the year.",
+      "keywords": [
+        "china space launches",
+        "commercial space",
+        "rocket boosters",
+        "tiangong space station",
+        "satellites",
+        "space industry",
+        "reusable rockets",
+        "space and astronomy"
+      ],
+      "stage": "milestone",
+      "keyNumber": {
+        "value": "99",
+        "label": "space launches in a single year, the most ever"
+      },
+      "location": {
+        "label": "China",
+        "countryCode": "CN",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Interesting Engineering",
+        "url": "https://interestingengineering.com/space/china-record-space-activity-launches-missions"
+      },
+      "publishedAt": "2026-12-29T18:14:44.000Z",
+      "image": {
+        "url": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/IE-ABxKK-33-1.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Interesting Engineering",
+        "creditUrl": "https://interestingengineering.com/space/china-record-space-activity-launches-missions",
+        "alt": "Photo from the Interesting Engineering story",
+        "width": 1920,
+        "height": 1080
+      },
+      "score": 8
+    },
+    {
+      "id": "9ef7a5e29102",
+      "slug": "over-300-driverless-trucks-work-in-a-chinese-mine",
+      "category": "energy",
+      "headline": "Over 300 driverless trucks work in a Chinese mine",
+      "summary": "More than 300 driverless, battery-electric haul trucks are already working in a Chinese open-pit mine. Battery swaps are automated and take under six minutes, and the trucks keep running around the clock even at -40°C.",
+      "keywords": [
+        "autonomous trucks",
+        "mining",
+        "china",
+        "electric trucks",
+        "battery swapping",
+        "xcmg",
+        "yimin mine",
+        "electric vehicles"
+      ],
+      "stage": "happening-now",
+      "keyNumber": {
+        "value": "300+",
+        "label": "driverless haul trucks working in one mine"
+      },
+      "location": {
+        "label": "China",
+        "countryCode": "CN",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Electrek",
+        "url": "https://electrek.co/2026/12/29/300-xcmg-autonomous-battery-swapping-haul-trucks-get-trucks-to-work/"
+      },
+      "publishedAt": "2026-12-30T01:47:41.000Z",
+      "image": {
+        "url": "https://electrek.co/wp-content/uploads/sites/3/2026/12/xcmg_MAIN.jpg?quality=82&strip=all&w=1408",
+        "kind": "publisher",
+        "credit": "Photo: Electrek",
+        "creditUrl": "https://electrek.co/2026/12/29/300-xcmg-autonomous-battery-swapping-haul-trucks-get-trucks-to-work/",
+        "alt": "Photo from the Electrek story",
+        "width": 1408,
+        "height": 704
+      },
+      "score": 7
+    },
+    {
+      "id": "65f5fbe5faa4",
+      "slug": "telescope-spots-early-galaxy-with-the-cleanest-gas-ever-meas",
+      "category": "science",
+      "headline": "Telescope spots early galaxy with the cleanest gas ever measured",
+      "summary": "Astronomers using the Gemini South telescope in Chile found a galaxy whose neutral hydrogen gas holds 11,000 times less carbon than the Sun. Seen 1.1 billion years after the Big Bang, it is four times purer than any galaxy gas measured before.",
+      "more": "Too faint to see directly, it was revealed by gas absorbing light from the background quasar J1941-4500. Observations totalled 5.8 hours over four nights between June and September, using the GHOST instrument. The galaxy likely holds fewer than 10,000 stars, while the Milky Way has 100 billion to 400 billion.",
+      "keywords": [
+        "early galaxy",
+        "pristine gas",
+        "gemini south telescope",
+        "quasar",
+        "big bang",
+        "chile",
+        "astronomy",
+        "hydrogen gas",
+        "space and astronomy"
+      ],
+      "stage": "milestone",
+      "keyNumber": {
+        "value": "11,000 times",
+        "label": "less carbon than the Sun in this galaxy's gas"
+      },
+      "location": {
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "ScienceBlog",
+        "url": "https://scienceblog.com/a-galaxy-one-billion-years-after-the-big-bang-contains-the-most-chemically-pristine-gas-ever-found-observations-with-the-ghost-instrument-indicate-a-nature-study-reports/"
+      },
+      "publishedAt": "2026-12-30T01:00:00.000Z",
+      "image": {
+        "url": "https://images.unsplash.com/photo-1505506874110-6a7a69069a08?ixid=M3wxMTYzMzIxfDB8MXxzZWFyY2h8MXx8Z2FsYXh5JTIwbmlnaHQlMjBza3klMjB0ZWxlc2NvcGV8ZW58MXwxfHx8MTc5ODYyOTY4Mnww&ixlib=rb-4.1.0",
+        "kind": "unsplash",
+        "credit": "Photo by Ivana Cajina on Unsplash",
+        "creditUrl": "https://unsplash.com/photos/milky-way-asuyh-_ZX54?utm_source=good_news_daily&utm_medium=referral",
+        "photographerUrl": "https://unsplash.com/@von_co?utm_source=good_news_daily&utm_medium=referral",
+        "alt": "milky way",
+        "width": 2893,
+        "height": 4340
+      },
+      "score": 7
+    },
+    {
+      "id": "f0b65c30c552",
+      "slug": "india-s-renewable-power-generation-rises-11-7-in-first-eight",
+      "category": "energy",
+      "headline": "India's renewable power generation rises 11.7% in first eight months",
+      "summary": "India generated 382.45 billion units of renewable power, including large hydropower, from April to November, up 11.71% on last year. Solar drove most of the gain, with output rising 50.53% to 161.95 billion units, while large hydropower fell 13.99%.",
+      "more": "Wind output also grew, reaching 90.44 billion units after an 8.13% rise. Solar now makes up 11.66% of the country's total electricity generation of 1,388.73 billion units for the period. Including large hydropower, renewables supplied 27.54% of electricity, up from 24.99% a year earlier.",
+      "keywords": [
+        "india renewable energy",
+        "solar power",
+        "wind power",
+        "hydropower",
+        "electricity generation",
+        "central electricity authority"
+      ],
+      "stage": "happening-now",
+      "keyNumber": {
+        "value": "11.7%",
+        "label": "rise in renewable generation, April to November"
+      },
+      "location": {
+        "label": "India",
+        "countryCode": "IN",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Saur Energy International",
+        "url": "https://www.saurenergy.com/solar-energy-news/indias-renewable-energy-generation-rises-117-in-first-8-months-of-fy27-12962461"
+      },
+      "publishedAt": "2026-12-30T03:51:54.000Z",
+      "image": {
+        "url": "https://img-cdn.publive.online/fit-in/1280x960/saur-energy/media/media_files/2026/12/30/india-renewable-energy-rise-2026-12-30-09-20-41.png",
+        "kind": "publisher",
+        "credit": "Photo: Saur Energy International",
+        "creditUrl": "https://www.saurenergy.com/solar-energy-news/indias-renewable-energy-generation-rises-117-in-first-8-months-of-fy27-12962461",
+        "alt": "Photo from the Saur Energy International story"
+      },
+      "score": 6
+    },
+    {
+      "id": "fef763ac1ade",
+      "slug": "scientists-decode-genomes-of-living-fossil-marine-worms",
+      "category": "science",
+      "headline": "Scientists decode genomes of living fossil marine worms",
+      "summary": "Scientists have read the genomes of two priapulid species, marine worms whose bodies resemble fossils from around 540 million years ago. Their genes still sit in ancient chromosome groups, and they have shed fewer genes than any relative the team checked.",
+      "more": "Early in their evolution, the worms' entire genome was copied, a surprise to the researchers. Relatives such as insects, spiders and roundworms have heavily rearranged genomes and lost many genes, suggesting those changes happened separately in several branches. Priapulid species today range from under 1 centimeter to about 40 centimeters long.",
+      "keywords": [
+        "priapulid worms",
+        "living fossils",
+        "marine worms",
+        "genome",
+        "evolution",
+        "st andrews",
+        "insects and spiders"
+      ],
+      "stage": "early-research",
+      "keyNumber": {
+        "value": "540 million",
+        "label": "years since fossils that look like these worms appeared"
+      },
+      "location": {
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Earth.com",
+        "url": "https://www.earth.com/animals/sea-worms-that-look-like-540-million-year-old-fossils-have-also-kept-many-of-their-genes-in-an-ancient-arrangement/"
+      },
+      "publishedAt": "2026-12-30T10:15:00.000Z",
+      "image": {
+        "url": "https://cff2.earth.com/media-2026/2026/12/26172419/6163-priapulid-worm.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Earth.com",
+        "creditUrl": "https://www.earth.com/animals/sea-worms-that-look-like-540-million-year-old-fossils-have-also-kept-many-of-their-genes-in-an-ancient-arrangement/",
+        "alt": "Photo from the Earth.com story",
+        "width": 2400,
+        "height": 1350
+      },
+      "score": 6
+    },
+    {
+      "id": "43bdb46d4867",
+      "slug": "chinese-coal-plant-can-now-go-six-hours-without-grid-power",
+      "category": "energy",
+      "headline": "Chinese coal plant can now go six hours without grid power",
+      "summary": "A coal plant in China can now go over six hours without sending electricity to the grid. It relies on 7,300 tons of molten salt, freeing grid room for wind and solar while still heating homes.",
+      "keywords": [
+        "coal plant",
+        "molten salt",
+        "china",
+        "wind and solar",
+        "energy storage",
+        "power grid",
+        "home heating"
+      ],
+      "stage": "happening-now",
+      "keyNumber": {
+        "value": "7,300 tons",
+        "label": "of molten salt in the plant"
+      },
+      "location": {
+        "label": "China",
+        "countryCode": "CN",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Electrek",
+        "url": "https://electrek.co/2026/12/29/china-is-using-7300-tons-of-molten-salt-to-make-room-for-wind-and-solar/"
+      },
+      "publishedAt": "2026-12-29T23:03:57.000Z",
+      "image": {
+        "url": "https://electrek.co/wp-content/uploads/sites/3/2026/12/37c0ee7c-54ea-4c54-8395-af1a85b1760c.jpeg?quality=82&strip=all&w=1200",
+        "kind": "publisher",
+        "credit": "Photo: Electrek",
+        "creditUrl": "https://electrek.co/2026/12/29/china-is-using-7300-tons-of-molten-salt-to-make-room-for-wind-and-solar/",
+        "alt": "Photo from the Electrek story",
+        "width": 1200,
+        "height": 720
+      },
+      "score": 6
+    },
+    {
+      "id": "d710b4c1d5f6",
+      "slug": "scientists-identify-13-new-biodiversity-hotspots-needing-urg",
+      "category": "planet",
+      "headline": "Scientists identify 13 new biodiversity hotspots needing urgent protection",
+      "summary": "Researchers mapped about 110,000 rare plant species and found 49 biodiversity hotspots, 13 more than the 36 on today's list. The new list adds regions such as the Amazon Basin, the Congo Basin and the Appalachian Mountains, which the older habitat-loss rule kept out.",
+      "more": "The old rule demanded that a region lose at least 70% of its original vegetation, which kept out forests that remain largely intact. Liu said the Amazon and the Congo Basin face rapidly growing threats even though they still hold extensive native habitat. The map relies on preserved plant specimens in collections, and some parts of the world have been collected far more thoroughly than others.",
+      "keywords": [
+        "biodiversity hotspots",
+        "conservation",
+        "amazon basin",
+        "congo basin",
+        "appalachian mountains",
+        "rare plants",
+        "yunnan university",
+        "plant species"
+      ],
+      "stage": "early-research",
+      "keyNumber": {
+        "value": "49",
+        "label": "hotspots on the new list, 13 more than before"
+      },
+      "location": {
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Earth.com",
+        "url": "https://www.earth.com/environment/the-amazon-is-too-intact-to-count-as-a-biodiversity-hotspot-and-scientists-want-that-changed/"
+      },
+      "publishedAt": "2026-12-30T11:15:00.000Z",
+      "image": {
+        "url": "https://cff2.earth.com/media-2026/2026/12/26172625/6048-macaws-amazon.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Earth.com",
+        "creditUrl": "https://www.earth.com/environment/the-amazon-is-too-intact-to-count-as-a-biodiversity-hotspot-and-scientists-want-that-changed/",
+        "alt": "Photo from the Earth.com story",
+        "width": 2400,
+        "height": 1350
+      },
+      "score": 7
+    },
+    {
+      "id": "3765cb5a81da",
+      "slug": "stretchy-gold-electrodes-hold-steady-when-pulled-to-three-ti",
+      "category": "science",
+      "headline": "Stretchy gold electrodes hold steady when pulled to three times length",
+      "summary": "A gold electrode design survives being pulled to three times its resting length with almost no shift in electrical resistance. Standard metal electrodes tend to crack under stretching, which limits accurate readings from organs like the heart and bladder that keep expanding and contracting.",
+      "keywords": [
+        "gold electrodes",
+        "stretchable electronics",
+        "biosignals",
+        "heart monitoring",
+        "bladder",
+        "wearable devices",
+        "medical devices",
+        "materials science"
+      ],
+      "stage": "early-research",
+      "location": {
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Tech Xplore",
+        "url": "https://techxplore.com/news/2026-12-gold-electrodes-triple-length-resistance.html"
+      },
+      "publishedAt": "2026-12-29T18:00:05.000Z",
+      "image": {
+        "url": "https://scx1.b-cdn.net/csz/news/800a/2026/vacuum-processable-org.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Tech Xplore",
+        "creditUrl": "https://techxplore.com/news/2026-12-gold-electrodes-triple-length-resistance.html",
+        "alt": "Photo from the Tech Xplore story",
+        "width": 800,
+        "height": 530
+      },
+      "score": 6
+    },
+    {
+      "id": "0233dd09f06d",
+      "slug": "romania-s-solar-capacity-nears-its-2030-target-four-years-ea",
+      "category": "energy",
+      "headline": "Romania's solar capacity nears its 2030 target four years early",
+      "summary": "Romania expects about 3 GW of new solar in 2026, marking a fourth record year in a row. That would push total capacity close to its 2030 goal of 10 GW.",
+      "more": "Large utility-scale plants led the expansion, with 2.1 GWp added in 2026 and a 47% rise in their total. Battery storage kept pace with about 3.2 GWh installed in 2026, helping to prevent frequent periods of negative power prices. Approval takes between one and two years for big plants, and only one to three months for systems under 500 kW.",
+      "whyItMatters": "Negative-price periods stay scarce because batteries grew alongside solar.",
+      "keywords": [
+        "romania solar",
+        "solar growth",
+        "solar power",
+        "battery storage",
+        "europe renewable energy",
+        "solar capacity",
+        "utility-scale solar",
+        "solar permits"
+      ],
+      "stage": "milestone",
+      "keyNumber": {
+        "value": "3 GW",
+        "label": "of new solar expected to be installed in 2026"
+      },
+      "location": {
+        "label": "Romania",
+        "countryCode": "RO",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Balkan Green Energy News",
+        "url": "https://balkangreenenergynews.com/romania-posts-yet-another-solar-growth-record-approaches-2030-target/"
+      },
+      "publishedAt": "2026-12-29T17:17:37.000Z",
+      "image": {
+        "url": "https://balkangreenenergynews.com/wp-content/uploads/2026/12/romania-solar-growth-2026.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Balkan Green Energy News",
+        "creditUrl": "https://balkangreenenergynews.com/romania-posts-yet-another-solar-growth-record-approaches-2030-target/",
+        "alt": "Photo from the Balkan Green Energy News story",
+        "width": 840,
+        "height": 430
+      },
+      "score": 6
+    },
+    {
+      "id": "9702fc515c0e",
+      "slug": "excavation-uncovers-rare-chinese-bronze-mirror-in-japan",
+      "category": "learning",
+      "headline": "Excavation uncovers rare Chinese bronze mirror in Japan",
+      "summary": "Excavators in Asuka Village, Japan, found a complete Chinese bronze mirror inside a wooden-coffin burial. It is the first complete mirror of this type found in Japan, and only two others with the same patterns are known from China.",
+      "more": "The mirror, decorated with a dragon among clouds, birds and flowers, dates to the 8th century Tang Dynasty. A silver hairpin and a lacquered box were also found, pointing to a wealthy person of high social rank. Charcoal surrounding the coffin helped keep out moisture, a method so rare that this is only the 22nd such burial found in the country.",
+      "keywords": [
+        "chinese bronze mirror",
+        "asuka village",
+        "nara prefecture",
+        "tang dynasty",
+        "japan archaeology",
+        "wooden coffin burial",
+        "silver hairpin",
+        "archaeology"
+      ],
+      "stage": "milestone",
+      "keyNumber": {
+        "value": "22nd",
+        "label": "wooden-coffin burial of this type found in Japan"
+      },
+      "location": {
+        "label": "Asuka Village, Japan",
+        "countryCode": "JP",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "The History Blog",
+        "url": "https://www.thehistoryblog.com/archives/77690"
+      },
+      "publishedAt": "2026-12-30T06:38:17.000Z",
+      "image": {
+        "url": "https://www.thehistoryblog.com/wp-content/uploads/2026/12/Dragon-mirror.jpg",
+        "kind": "publisher",
+        "credit": "Photo: The History Blog",
+        "creditUrl": "https://www.thehistoryblog.com/archives/77690",
+        "alt": "Photo from the The History Blog story",
+        "width": 4967,
+        "height": 3332
+      },
+      "score": 6
+    },
+    {
+      "id": "957292eeae1d",
+      "slug": "low-cost-incunest-incubators-save-newborns-in-37-countries",
+      "category": "health",
+      "headline": "Low-cost IncuNest incubators save newborns in 37 countries",
+      "summary": "A portable incubator called the IncuNest has helped save thousands of premature babies in places such as India and Senegal. Its designers aimed to tackle the cost, energy use and portability problems that keep hospitals in lower-income countries from getting incubators.",
+      "more": "Each unit costs just €350 in materials and needs only 130 watts, so it can run on unusual sources such as a car battery. The nonprofit Medical Open World developed the device, and 305 units have reached hospitals in 37 countries so far. Together the units have logged 81,000 hours of operation, caring for over 5,000 premature infants.",
+      "whyItMatters": "At €350 in materials, it costs a fraction of other existing incubator designs.",
+      "keywords": [
+        "incubator",
+        "premature babies",
+        "newborn care",
+        "low-cost medical device",
+        "india",
+        "senegal",
+        "medical open world",
+        "incunest"
+      ],
+      "stage": "happening-now",
+      "keyNumber": {
+        "value": "5,000",
+        "label": "premature infants helped so far"
+      },
+      "location": {
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Good News Network",
+        "url": "https://www.goodnewsnetwork.org/hundreds-of-new-low-cost-incubators-have-saved-thousands-of-newborns-in-37-countries/"
+      },
+      "publishedAt": "2026-12-29T14:00:45.000Z",
+      "image": {
+        "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/A-bank-of-IncuNests-in-Togo-credit-Medical-Open-World-e1798536153982.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Good News Network",
+        "creditUrl": "https://www.goodnewsnetwork.org/hundreds-of-new-low-cost-incubators-have-saved-thousands-of-newborns-in-37-countries/",
+        "alt": "Photo from the Good News Network story",
+        "width": 1124,
+        "height": 684
+      },
+      "score": 8
+    },
+    {
+      "id": "3134ccf7c8af",
+      "slug": "uc-berkeley-team-maps-11-brain-areas-used-for-navigation",
+      "category": "science",
+      "headline": "UC Berkeley team maps 11 brain areas used for navigation",
+      "summary": "UC Berkeley researchers used MRI scans of volunteers driving through a virtual city to map the brain's navigation network. They pinpointed 11 regions, and all but three had been unknown or poorly located.",
+      "more": "The team built a computational model drawing on 38 theories of how brain regions work during navigation. A map of the healthy network could help physicians diagnose illnesses such as Alzheimer's, which erode navigation skills. Self-driving car models can also be checked against the data for how human-like they are.",
+      "keywords": [
+        "brain navigation",
+        "fmri scan",
+        "self-driving cars",
+        "alzheimer's",
+        "uc berkeley",
+        "virtual reality",
+        "brain mapping",
+        "the brain"
+      ],
+      "stage": "early-research",
+      "keyNumber": {
+        "value": "11",
+        "label": "brain regions for navigation, most previously unknown or poorly located"
+      },
+      "location": {
+        "label": "Berkeley, California",
+        "countryCode": "US",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "UC Berkeley",
+        "url": "https://news.berkeley.edu/2026/12/29/with-the-aid-of-a-video-game-neuroscientists-map-every-brain-area-we-use-to-navigate-the-world/"
+      },
+      "publishedAt": "2026-12-29T16:36:02.000Z",
+      "image": {
+        "url": "https://news.berkeley.edu/wp-content/uploads/2026/12/driving-screencap_0001_Layer-2-crop.jpg",
+        "kind": "publisher",
+        "credit": "Photo: UC Berkeley",
+        "creditUrl": "https://news.berkeley.edu/2026/12/29/with-the-aid-of-a-video-game-neuroscientists-map-every-brain-area-we-use-to-navigate-the-world/",
+        "alt": "Photo from the UC Berkeley story",
+        "width": 1230,
+        "height": 703
+      },
+      "score": 6
+    },
+    {
+      "id": "ef98b9db4587",
+      "slug": "epa-signs-first-good-samaritan-permit-for-abandoned-washingt",
+      "category": "planet",
+      "headline": "EPA signs first Good Samaritan permit for abandoned Washington mine",
+      "summary": "The EPA has signed the first Good Samaritan permit for the Bodie mine in Okanogan County, Washington, a site idle since 1945. The permit opens the first of 15 pilot projects that aim to clean up abandoned hardrock mines by protecting cleanup groups from liability.",
+      "more": "The gold mine, 12 miles north of Wauconda, closed in 1945 and now has only some cabins and a former bunkhouse left. Under the pilot, the EPA says low-risk cleanups will be tested, with lessons and feedback guiding a possible permanent program. Congress created the Good Samaritan Act of 2024 to offer liability protection to cleanup groups that had been reluctant to act.",
+      "whyItMatters": "Applies to tens of thousands of US abandoned mines, many still untouched.",
+      "keywords": [
+        "abandoned mines",
+        "mine cleanup",
+        "good samaritan permit",
+        "epa",
+        "washington state",
+        "bodie mine",
+        "mine remediation"
+      ],
+      "stage": "milestone",
+      "keyNumber": {
+        "value": "15",
+        "label": "pilot projects under the new cleanup program"
+      },
+      "location": {
+        "label": "Okanogan County, Washington",
+        "countryCode": "US",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "YES! Magazine",
+        "url": "https://www.yesmagazine.org/environmental-justice/2026/12/29/long-abandoned-mines-may-finally-get-cleaned-up-under-new-epa-program"
+      },
+      "publishedAt": "2026-12-29T19:45:28.000Z",
+      "image": {
+        "url": "https://images.unsplash.com/photo-1657741753578-f17c5ca72bf6?ixid=M3wxMTYzMzIxfDB8MXxzZWFyY2h8MXx8YWJhbmRvbmVkJTIwbWluZSUyMGNhYmluJTIwV2FzaGluZ3RvbnxlbnwxfDF8fHwxNzk4NjI5NjgzfDA&ixlib=rb-4.1.0",
+        "kind": "unsplash",
+        "credit": "Photo by Leslie Cross on Unsplash",
+        "creditUrl": "https://unsplash.com/photos/a-blue-barn-in-the-snow-EdbBUrnUh4E?utm_source=good_news_daily&utm_medium=referral",
+        "photographerUrl": "https://unsplash.com/@leslie_outofdoors?utm_source=good_news_daily&utm_medium=referral",
+        "alt": "a blue barn in the snow",
+        "width": 2211,
+        "height": 3070
+      },
+      "score": 6
+    },
+    {
+      "id": "ab53fc9ef6a9",
+      "slug": "battery-storage-failure-rates-fall-98-since-2018",
+      "category": "energy",
+      "headline": "Battery storage failure rates fall 98% since 2018",
+      "summary": "Failure rates for large-scale lithium-ion battery storage systems worldwide fell 98% between 2018 and 2025, according to a new Electric Power Research Institute report. Annual incidents dropped to 24 in 2025, while installed capacity reached 634 GWh by the end of that year.",
+      "more": "US storage failures dropped 97% from their pre-2021 high, with 149 GWh now in place nationwide. Of 150 incidents logged worldwide from 2018 to 2025, 93% caused no injuries or deaths. Eleven incidents caused 24 injuries and four deaths, nearly all among first responders and site staff.",
+      "whyItMatters": "US sites logged zero battery-related injuries or deaths after the 2019 Surprise, Arizona blast.",
+      "keywords": [
+        "battery storage",
+        "lithium-ion batteries",
+        "grid storage",
+        "battery safety",
+        "battery fires",
+        "energy storage",
+        "batteries"
+      ],
+      "stage": "milestone",
+      "keyNumber": {
+        "value": "98%",
+        "label": "drop in failure rates between 2018 and 2025"
+      },
+      "location": {
+        "label": "Global",
+        "isGlobal": true
+      },
+      "source": {
+        "name": "pv magazine USA",
+        "url": "https://pv-magazine-usa.com/2026/12/29/utility-scale-battery-failure-rates-drop-98-since-2018/"
+      },
+      "publishedAt": "2026-12-29T13:22:00.000Z",
+      "image": {
+        "url": "https://pv-magazine-usa.com/wp-content/uploads/2024/02/Fire.jpg",
+        "kind": "publisher",
+        "credit": "Photo: pv magazine USA",
+        "creditUrl": "https://pv-magazine-usa.com/2026/12/29/utility-scale-battery-failure-rates-drop-98-since-2018/",
+        "alt": "Photo from the pv magazine USA story",
+        "width": 1076,
+        "height": 813
+      },
+      "score": 6
+    },
+    {
+      "id": "3e405bf82ae8",
+      "slug": "renovated-anganwadi-wins-children-over-in-jharkhand-village",
+      "category": "learning",
+      "headline": "Renovated Anganwadi wins children over in Jharkhand village",
+      "summary": "A dilapidated Anganwadi in Bhaluwani village, Jharkhand, has been renovated with a swing, a slide and colourful learning materials. Children now arrive keen to learn, without their mothers needing to stay with them.",
+      "more": "Before the work, the centre had broken floors, no drinking water and no compound wall shielding children from a nearby road. Daily sessions open with prayer, then rhymes, puzzles, counting and storytelling that make learning playful. The renovation is part of Nayi Disha, a Larsen Toubro CSR programme for migrant communities across Jharkhand, Bihar and Odisha.",
+      "keywords": [
+        "anganwadi",
+        "jharkhand",
+        "early childhood education",
+        "larsen toubro",
+        "nayi disha",
+        "bihar",
+        "odisha",
+        "schools"
+      ],
+      "stage": "happening-now",
+      "keyNumber": {
+        "value": "5000+",
+        "label": "children in Jharkhand, Bihar and Odisha reached"
+      },
+      "location": {
+        "label": "Bhaluwani village, Jharkhand, India",
+        "countryCode": "IN",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "The Better India",
+        "url": "https://thebetterindia.com/changemakers/anganwadi-education-rural-india-nayi-disha-12939955"
+      },
+      "publishedAt": "2026-12-29T11:30:38.000Z",
+      "image": {
+        "url": "https://img-cdn.publive.online/fit-in/1280x960/english-betterindia/media/media_files/2026/12/23/larsen-and-toubro-2026-12-23-16-11-41.png",
+        "kind": "publisher",
+        "credit": "Photo: The Better India",
+        "creditUrl": "https://thebetterindia.com/changemakers/anganwadi-education-rural-india-nayi-disha-12939955",
+        "alt": "Photo from the The Better India story"
+      },
+      "score": 6
+    },
+    {
+      "id": "ec27d57f7a5d",
+      "slug": "up-to-10-000-elephant-seals-return-to-a-california-park-each",
+      "category": "animals",
+      "headline": "Up to 10,000 elephant seals return to a California park each year",
+      "summary": "Northern elephant seals were down to under 200 by 1892, but they have bounced back strongly. Now up to 10,000 gather each winter at Año Nuevo State Park, south of San Francisco, from December to March.",
+      "more": "Heavy hunting in the 1800s brought the species close to extinction, and a small group survived in Mexico. Nursing mothers produce milk up to 55% fat, which lets pups grow fast during their first month. The seals are now protected under the Marine Mammal Protection Act, and about 80% of the US population lives on the Channel Islands.",
+      "whyItMatters": "Numbers have recovered, though DNA studies show lasting genetic scars from the hunting.",
+      "keywords": [
+        "elephant seals",
+        "año nuevo",
+        "california",
+        "marine mammals",
+        "wildlife recovery",
+        "seal breeding",
+        "channel islands",
+        "species recovery"
+      ],
+      "stage": "milestone",
+      "keyNumber": {
+        "value": "10,000",
+        "label": "elephant seals return to one park each year"
+      },
+      "location": {
+        "label": "Año Nuevo, California",
+        "countryCode": "US",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Earth.com",
+        "url": "https://www.earth.com/animals/by-1892-fewer-than-200-northern-elephant-seals-were-left-and-now-up-to-10000-return-to-one-california-park/"
+      },
+      "publishedAt": "2026-12-29T13:00:00.000Z",
+      "image": {
+        "url": "https://cff2.earth.com/media-2026/2026/12/22082013/Northern-elephant-seal-pup-%C2%A9-Kara-Capaldo.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Earth.com",
+        "creditUrl": "https://www.earth.com/animals/by-1892-fewer-than-200-northern-elephant-seals-were-left-and-now-up-to-10000-return-to-one-california-park/",
+        "alt": "Photo from the Earth.com story",
+        "width": 2000,
+        "height": 1200
+      },
+      "score": 8
+    },
+    {
+      "id": "6fb45fa36804",
+      "slug": "us-life-expectancy-hits-a-record-high-of-79-3-years",
+      "category": "health",
+      "headline": "US life expectancy hits a record high of 79.3 years",
+      "summary": "Life expectancy at birth in the United States climbed to 79.3 years in 2025, up from 79.0 in 2024, the highest the CDC has recorded. Fewer people died from accidents, COVID-19, cancer, homicide and heart disease, driving most of the gain.",
+      "more": "The 2025 figure is an average, reflecting the years a baby born that year would live if 2025 death rates held. Deaths registered in 2025 totalled 3,096,843, yet the age-adjusted death rate still fell by 4.5%. Women gained the most, with life expectancy rising from 81.4 to 81.8 years.",
+      "whyItMatters": "Gains were smaller at age 65, where an average person could expect 19.8 more years.",
+      "keywords": [
+        "life expectancy",
+        "death rates",
+        "united states",
+        "cdc",
+        "mortality",
+        "public health",
+        "health statistics",
+        "death certificates"
+      ],
+      "stage": "milestone",
+      "keyNumber": {
+        "value": "79.3 years",
+        "label": "average life expectancy at birth in 2025"
+      },
+      "location": {
+        "label": "United States",
+        "countryCode": "US",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Earth.com",
+        "url": "https://www.earth.com/lifestyle/u-s-life-expectancy-reached-a-new-high-as-death-rates-fell-for-most-age-groups/"
+      },
+      "publishedAt": "2026-12-29T17:45:00.000Z",
+      "image": {
+        "url": "https://cff2.earth.com/media-2026/2026/12/29052325/grandfather-walk.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Earth.com",
+        "creditUrl": "https://www.earth.com/lifestyle/u-s-life-expectancy-reached-a-new-high-as-death-rates-fell-for-most-age-groups/",
+        "alt": "Photo from the Earth.com story",
+        "width": 2500,
+        "height": 1667
+      },
+      "score": 7
+    },
+    {
+      "id": "c4bed470bba4",
+      "slug": "new-method-splits-velociraptor-fossils-into-four-dinosaur-sp",
+      "category": "science",
+      "headline": "New method splits Velociraptor fossils into four dinosaur species",
+      "summary": "Fossils once labeled as one Velociraptor species now look like four separate species, according to a new study. The team used a new method built on skull features that form early and stay stable.",
+      "more": "The three newly named species include Velociraptor galtuul, a Mongolian word meaning volcano, after the area where its fossils were found. Most came from Mongolia's Gobi Desert, gathered in the 1990s by the museum together with Mongolian researchers. Several fossils keep the old name, including the holotype, the original specimen that defines the species, held in the museum's collection.",
+      "keywords": [
+        "velociraptor",
+        "dinosaur species",
+        "fossils",
+        "mongolia",
+        "paleontology",
+        "skull anatomy",
+        "dinosaurs and fossils"
+      ],
+      "stage": "early-research",
+      "location": {
+        "label": "Mongolia",
+        "countryCode": "MN",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "ScienceDaily",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261219225150.htm"
+      },
+      "publishedAt": "2026-12-29T15:02:37.000Z",
+      "image": {
+        "url": "https://www.sciencedaily.com/images/1920/velociraptor-mongoliensis.webp",
+        "kind": "publisher",
+        "credit": "Photo: ScienceDaily",
+        "creditUrl": "https://www.sciencedaily.com/releases/2026/12/261219225150.htm",
+        "alt": "Photo from the ScienceDaily story",
+        "width": 1920,
+        "height": 1080
+      },
+      "score": 6
+    },
+    {
+      "id": "c20203384b27",
+      "slug": "copenhagen-stockholm-and-helsinki-lead-europe-in-clean-air",
+      "category": "planet",
+      "headline": "Copenhagen, Stockholm and Helsinki lead Europe in clean air",
+      "summary": "Copenhagen, Stockholm and Helsinki are the only major European cities meeting EU pollution limits due in 2030, an analysis of 40 cities found. Air pollution still kills about 300,000 people a year across the EU, a toll far above car crashes.",
+      "keywords": [
+        "air pollution",
+        "clean air",
+        "copenhagen",
+        "stockholm",
+        "helsinki",
+        "nordic cities",
+        "eu pollution limits",
+        "europe"
+      ],
+      "stage": "happening-now",
+      "keyNumber": {
+        "value": "300,000",
+        "label": "people killed each year by air pollution in the EU"
+      },
+      "location": {
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "The Guardian",
+        "url": "https://www.theguardian.com/environment/2026/dec/29/nordic-capitals-clean-air-copenhagen-stockholm-helsinki"
+      },
+      "publishedAt": "2026-12-29T14:29:51.000Z",
+      "image": {
+        "url": "https://i.guim.co.uk/img/media/c27eae68e10fa4c89f72c516132e5b074ebc04c6/0_0_4776_3823/master/4776.jpg?width=700&quality=85&auto=format&fit=max&s=673025dfd387ae691c3c7b93351b1f34",
+        "kind": "publisher",
+        "credit": "Photo: The Guardian",
+        "creditUrl": "https://www.theguardian.com/environment/2026/dec/29/nordic-capitals-clean-air-copenhagen-stockholm-helsinki",
+        "alt": "Photo from the The Guardian story",
+        "width": 700,
+        "height": 560
+      },
+      "score": 6
+    },
+    {
+      "id": "2e5e4eb91e9a",
+      "slug": "indiana-s-mammoth-solar-complex-is-now-fully-online",
+      "category": "energy",
+      "headline": "Indiana's Mammoth Solar complex is now fully online",
+      "summary": "Doral Renewables says its Mammoth South phase is now running, completing the 1.3 GW Mammoth Solar complex in Indiana. The project covers 4,500 acres in Starke County, where only about 20% of the land holds solar panels.",
+      "more": "Sixty-five local families leased their land to the developer, and the land returns to them once the solar projects are decommissioned. Researchers at Purdue University are testing crops, robotics and monitoring beneath the panels as part of an agrivoltaics project. AEP Energy, a subsidiary of American Electric Power, is the sole buyer of power from the Mammoth North and South sites.",
+      "keywords": [
+        "solar power",
+        "indiana",
+        "mammoth solar",
+        "doral renewables",
+        "agrivoltaics",
+        "purdue university",
+        "solar farm",
+        "starke county"
+      ],
+      "stage": "happening-now",
+      "keyNumber": {
+        "value": "1.3 GW",
+        "label": "solar complex now fully online"
+      },
+      "location": {
+        "label": "Starke County, Indiana",
+        "countryCode": "US",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "pv magazine",
+        "url": "https://www.pv-magazine.com/2026/12/28/us-developer-completes-1-3-gw-mammoth-solar-complex/"
+      },
+      "publishedAt": "2026-12-28T12:00:00.000Z",
+      "image": {
+        "url": "https://www.pv-magazine.com/wp-content/uploads/2026/12/MammothAgrivoltaicsSourceDoralRenewables-1.jpg",
+        "kind": "publisher",
+        "credit": "Photo: pv magazine",
+        "creditUrl": "https://www.pv-magazine.com/2026/12/28/us-developer-completes-1-3-gw-mammoth-solar-complex/",
+        "alt": "Photo from the pv magazine story",
+        "width": 755,
+        "height": 554
+      },
+      "score": 6
+    },
+    {
+      "id": "ee7c27b3d6a3",
+      "slug": "ancient-forearm-bone-reveals-new-denisovan-features-in-china",
+      "category": "learning",
+      "headline": "Ancient forearm bone reveals new Denisovan features in China",
+      "summary": "Scientists in Southwest China have identified five Denisovan fossils, including the first confirmed Denisovan forearm bone. The find comes from Bianfu Cave in Yunnan Province and helps fill a geographic gap in their fossil record.",
+      "more": "Researchers first screened more than 60,000 fragments by shape, and protein analysis then confirmed five Denisovan fossils. The fossils date from roughly 134,000 to 167,000 years ago, according to the two cave layers where they were found. Protein variants tied all five specimens to Denisovans, and the two teeth came from males.",
+      "whyItMatters": "Few Denisovan bones below the skull are known, making this forearm bone rare.",
+      "keywords": [
+        "denisovans",
+        "ancient humans",
+        "bianfu cave",
+        "yunnan province",
+        "ancient proteins",
+        "fossil forearm",
+        "human relatives",
+        "southwest china",
+        "archaeology"
+      ],
+      "stage": "milestone",
+      "keyNumber": {
+        "value": "60,000",
+        "label": "bone fragments sorted to find five fossils"
+      },
+      "location": {
+        "label": "Yunnan Province, China",
+        "countryCode": "CN",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "ScienceDaily",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261220235624.htm"
+      },
+      "publishedAt": "2026-12-28T09:53:23.000Z",
+      "image": {
+        "url": "https://www.sciencedaily.com/images/1920/primeval-caveman-holding-torch-fire-in-cave.webp",
+        "kind": "publisher",
+        "credit": "Photo: ScienceDaily",
+        "creditUrl": "https://www.sciencedaily.com/releases/2026/12/261220235624.htm",
+        "alt": "Photo from the ScienceDaily story",
+        "width": 1920,
+        "height": 1080
+      },
+      "score": 6
+    },
+    {
+      "id": "629756fc97ea",
+      "slug": "big-joy-project-draws-over-120-000-people-worldwide",
+      "category": "wellbeing",
+      "headline": "Big JOY Project draws over 120,000 people worldwide",
+      "summary": "Since 2021, the Big JOY Project has asked people to fit joy into their day through seven-minute activities. Working with Harvard, UC Berkeley and 15 other universities, it runs the largest citizen science project on happiness ever.",
+      "more": "Each session takes seven minutes of a person's day and can involve micro-acts such as making lists, watching videos or going outdoors. Its organisers say finding happiness is an ongoing habit that changes as life does.",
+      "keywords": [
+        "big joy project",
+        "happiness",
+        "citizen science",
+        "micro-acts",
+        "wellbeing",
+        "harvard",
+        "uc berkeley"
+      ],
+      "stage": "happening-now",
+      "keyNumber": {
+        "value": "120,000",
+        "label": "people across 221 countries and territories"
+      },
+      "location": {
+        "label": "Global",
+        "isGlobal": true
+      },
+      "source": {
+        "name": "Good Good Good",
+        "url": "https://www.goodgoodgood.co/articles/big-joy-project-citizen-science-project"
+      },
+      "publishedAt": "2026-12-29T20:21:00.000Z",
+      "image": {
+        "url": "https://cdn.prod.website-files.com/6ac7f2e22eaacd2873850a17/6b34158b351191bbb374756f_6b34158ad3b0f52383bbf3d5_big-joy-project-citizen-science-project-featured.webp",
+        "kind": "publisher",
+        "credit": "Photo: Good Good Good",
+        "creditUrl": "https://www.goodgoodgood.co/articles/big-joy-project-citizen-science-project",
+        "alt": "Photo from the Good Good Good story",
+        "width": 1200,
+        "height": 675
+      },
+      "score": 5
+    },
+    {
+      "id": "f81ceaf7f01b",
+      "slug": "simple-ai-tool-finds-hidden-heart-inflammation-in-routine-sc",
+      "category": "health",
+      "headline": "Simple AI tool finds hidden heart inflammation in routine scans",
+      "summary": "A new AI program reads routine heart scans and flags hidden inflammation years before it can trigger a heart attack. Inflammation damages the heart by destabilising vessel walls and stiffening muscle, and millions of people carry it unnoticed.",
+      "more": "The tool runs on low-radiation CT heart scans that are already used to measure calcium scores.",
+      "keywords": [
+        "heart inflammation",
+        "ai tool",
+        "heart attack",
+        "ct scans",
+        "cardiac health",
+        "artificial intelligence",
+        "heart disease"
+      ],
+      "stage": "early-research",
+      "location": {
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "The Guardian",
+        "url": "https://www.theguardian.com/society/2026/dec/29/new-ai-tool-spots-heart-inflammation-years-before-it-can-cause-heart-attack"
+      },
+      "publishedAt": "2026-12-29T17:00:03.000Z",
+      "image": {
+        "url": "https://i.guim.co.uk/img/media/0c20456ee5a1003997702736244263af745416d5/405_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=016faa23a3e55fd09ba4b2ad526ee7a6",
+        "kind": "publisher",
+        "credit": "Photo: The Guardian",
+        "creditUrl": "https://www.theguardian.com/society/2026/dec/29/new-ai-tool-spots-heart-inflammation-years-before-it-can-cause-heart-attack",
+        "alt": "Photo from the The Guardian story",
+        "width": 700,
+        "height": 560
+      },
+      "score": 6
+    },
+    {
+      "id": "22853b74b933",
+      "slug": "water-voles-are-back-on-the-river-wey-in-hampshire",
+      "category": "animals",
+      "headline": "Water voles are back on the River Wey in Hampshire",
+      "summary": "Water voles, the shy riverbank rodent made famous by The Wind in the Willows, are living again along the River Wey. For over two decades the species was effectively absent here, with predatory American mink that had been released from farms to blame.",
+      "more": "Faint, star-shaped footprints in the riverbank were enough to confirm the animals are living there again. The scheme has been helped by fines imposed on water firms.",
+      "keywords": [
+        "water voles",
+        "river wey",
+        "hampshire wildlife",
+        "american mink",
+        "river conservation",
+        "surrey",
+        "wildlife recovery"
+      ],
+      "stage": "milestone",
+      "location": {
+        "label": "Hampshire, United Kingdom",
+        "countryCode": "GB",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "The Guardian",
+        "url": "https://www.theguardian.com/environment/2026/dec/29/water-vole-scheme-brings-ratty-back-river-wey"
+      },
+      "publishedAt": "2026-12-29T15:00:00.000Z",
+      "image": {
+        "url": "https://i.guim.co.uk/img/media/5e70f2f8858c3c245f76762660f93169c094b8a0/1092_0_6827_5464/master/6827.jpg?width=700&quality=85&auto=format&fit=max&s=876269134ade33ea6cd2a4af9830affe",
+        "kind": "publisher",
+        "credit": "Photo: The Guardian",
+        "creditUrl": "https://www.theguardian.com/environment/2026/dec/29/water-vole-scheme-brings-ratty-back-river-wey",
+        "alt": "Photo from the The Guardian story",
+        "width": 700,
+        "height": 560
+      },
+      "score": 6
+    },
+    {
+      "id": "a8985b27bf61",
+      "slug": "mangroves-add-billions-to-coastal-home-values-in-florida",
+      "category": "planet",
+      "headline": "Mangroves add billions to coastal home values in Florida",
+      "summary": "A new study estimates that mangroves along Florida's coast add $18.08 billion to the value of homes across seven counties. The estimate is based on sales, rather than on storm damage the trees prevent.",
+      "more": "Earlier estimates counted only the flood damage the trees prevent, such as about $67 million a year in Collier County. Florida holds over 90% of the country's mangroves, and more than a third of its flood insurance policies. The team modeled four storm sizes across 1,000 simulated futures, with and without the mangroves in place.",
+      "whyItMatters": "Homeowners directly benefit, so the researchers say they should help fund restoration.",
+      "keywords": [
+        "mangroves",
+        "coastal homes",
+        "flood protection",
+        "florida",
+        "storm surge",
+        "property values",
+        "home values"
+      ],
+      "stage": "early-research",
+      "keyNumber": {
+        "value": "$18.08 billion",
+        "label": "added to home values across seven counties"
+      },
+      "location": {
+        "label": "Florida, United States",
+        "countryCode": "US",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Earth.com",
+        "url": "https://www.earth.com/environment/mangroves-can-add-billions-of-dollars-to-the-value-of-coastal-homes-by-reducing-storm-floods/"
+      },
+      "publishedAt": "2026-12-28T19:02:00.000Z",
+      "image": {
+        "url": "https://cff2.earth.com/media-2026/2026/12/26172410/6010-florida-mangroves-homes.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Earth.com",
+        "creditUrl": "https://www.earth.com/environment/mangroves-can-add-billions-of-dollars-to-the-value-of-coastal-homes-by-reducing-storm-floods/",
+        "alt": "Photo from the Earth.com story",
+        "width": 2400,
+        "height": 1350
+      },
+      "score": 6
+    },
+    {
+      "id": "67e9c3cfa005",
+      "slug": "ai-model-iris-maps-cell-signals-guiding-stem-cell-developmen",
+      "category": "science",
+      "headline": "AI model IRIS maps cell signals guiding stem-cell development",
+      "summary": "IRIS is a machine-learning model that reads gene activity to work out which chemical signals cells have received during development. Researchers trained it on stem-cell experiments and used it on mouse embryo data, covering roughly 40 cell populations.",
+      "more": "A prediction from the model was used to improve a lab method for producing lung-supporting cells. Controlled stem-cell experiments supplied known signals, which the team used to interpret embryo data with different cell types. Graduate researcher Nicholas Hutchins and Pulin Li led the work, published in Nature Methods.",
+      "keywords": [
+        "iris ai",
+        "stem cells",
+        "gene activity",
+        "cell signaling",
+        "mouse embryos",
+        "lung development",
+        "machine learning",
+        "whitehead institute",
+        "artificial intelligence"
+      ],
+      "stage": "early-research",
+      "keyNumber": {
+        "value": "Roughly 40",
+        "label": "mouse embryonic cell populations mapped for signaling"
+      },
+      "location": {
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "The Brighter Side of News",
+        "url": "https://www.thebrighterside.news/post/iris-ai-tool-helps-decode-gene-activity-that-steers-stem-cell-development/"
+      },
+      "publishedAt": "2026-12-29T21:07:00.000Z",
+      "image": {
+        "url": "https://www.thebrighterside.news/uploads/2026/12/cl-1-scaled.jpg?auto=webp",
+        "kind": "publisher",
+        "credit": "Photo: The Brighter Side of News",
+        "creditUrl": "https://www.thebrighterside.news/post/iris-ai-tool-helps-decode-gene-activity-that-steers-stem-cell-development/",
+        "alt": "Photo from the The Brighter Side of News story",
+        "width": 2560,
+        "height": 1350
+      },
+      "score": 5
+    },
+    {
+      "id": "24c15f2131ab",
+      "slug": "fujiyama-adds-2-gwh-of-battery-capacity-in-india",
+      "category": "energy",
+      "headline": "Fujiyama adds 2 GWh of battery capacity in India",
+      "summary": "Fujiyama Power Systems Limited has switched on 2 GWh of lithium-ion battery manufacturing at its Ratlam plant in Madhya Pradesh. That lifts its total capacity to about 2.5 GWh, and a further 1 GWh is planned there.",
+      "more": "Its older Greater Noida site accounts for 0.5 GWh of that total. Once the next phase is done, the company expects to reach roughly 3.5 GWh.",
+      "keywords": [
+        "battery manufacturing",
+        "lithium-ion batteries",
+        "fujiyama power systems",
+        "ratlam",
+        "madhya pradesh",
+        "india",
+        "energy storage",
+        "battery factory",
+        "batteries"
+      ],
+      "stage": "happening-now",
+      "keyNumber": {
+        "value": "2 GWh",
+        "label": "of lithium-ion battery capacity commissioned at Ratlam"
+      },
+      "location": {
+        "label": "Madhya Pradesh, India",
+        "countryCode": "IN",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Renewable Watch",
+        "url": "https://renewablewatch.in/news/fujiyama-commissions-2-gwh-battery-manufacturing-capacity-at-ratlam-facility-12963355"
+      },
+      "publishedAt": "2026-12-30T07:41:48.000Z",
+      "image": {
+        "url": "https://img-cdn.publive.online/fit-in/1280x960/renewable-watch/media/media_files/2026/10/22/rw-website-2026-10-22-14-03-08.png",
+        "kind": "publisher",
+        "credit": "Photo: Renewable Watch",
+        "creditUrl": "https://renewablewatch.in/news/fujiyama-commissions-2-gwh-battery-manufacturing-capacity-at-ratlam-facility-12963355",
+        "alt": "Photo from the Renewable Watch story",
+        "width": 1280,
+        "height": 720
+      },
+      "score": 5
+    },
+    {
+      "id": "94a50a62928c",
+      "slug": "yale-makes-tuition-free-for-families-earning-under-200-000",
+      "category": "learning",
+      "headline": "Yale makes tuition free for families earning under $200,000",
+      "summary": "Starting in the 2026-2027 academic year, Yale will waive tuition for families earning less than $200,000 a year. Families earning under $100,000 will also have housing, meals and other essentials fully covered.",
+      "more": "About half of American households with school-aged children now qualify for a zero-tuition path to Yale. Around 1,000 students already qualify for a fully no-cost education, and this expansion extends that support to more families. The full sticker price is around $90,000 a year, and 56 percent of undergraduates already receive need-based aid.",
+      "keywords": [
+        "yale university",
+        "free tuition",
+        "college tuition",
+        "college affordability",
+        "university financial aid",
+        "united states",
+        "higher education",
+        "family income",
+        "schools"
+      ],
+      "stage": "happening-now",
+      "keyNumber": {
+        "value": "$200,000",
+        "label": "a year family income threshold for free tuition at Yale"
+      },
+      "location": {
+        "label": "United States",
+        "countryCode": "US",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "The Optimist Daily",
+        "url": "https://www.optimistdaily.com/2026/12/yale-will-offer-free-tuition-to-families-earning-under-200000-starting-in-2026-2/"
+      },
+      "publishedAt": "2026-12-30T00:00:14.000Z",
+      "image": {
+        "url": "https://www.optimistdaily.com/wp-content/uploads/8-10.png",
+        "kind": "publisher",
+        "credit": "Photo: The Optimist Daily",
+        "creditUrl": "https://www.optimistdaily.com/2026/12/yale-will-offer-free-tuition-to-families-earning-under-200000-starting-in-2026-2/",
+        "alt": "Photo from the The Optimist Daily story",
+        "width": 950,
+        "height": 630
+      },
+      "score": 5
+    },
+    {
+      "id": "90d445974593",
+      "slug": "six-in-ten-new-year-s-resolutions-still-going-after-one-year",
+      "category": "wellbeing",
+      "headline": "Six in ten New Year's resolutions still going after one year",
+      "summary": "Stockholm University researchers tracked resolutions for 2024 and 2025, finding about six in ten still largely kept by December. Popular tips like leaning on a friend and setting measurable goals did no better than receiving no advice at all.",
+      "more": "Early on, 81% said they were keeping their resolutions fully or partly, a share that slipped to 67% by April. The team argues that slips are expected, and that heading in the right overall direction counts for more than doing everything perfectly each day. The findings appeared in the journal PLOS One.",
+      "keywords": [
+        "resolutions",
+        "goal setting",
+        "habit change",
+        "self help tips",
+        "psychology",
+        "stockholm university",
+        "plos one",
+        "behavior change",
+        "new year's resolutions"
+      ],
+      "stage": "early-research",
+      "keyNumber": {
+        "value": "81%",
+        "label": "of respondents still keeping resolutions at end of January"
+      },
+      "location": {
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "The Brighter Side of News",
+        "url": "https://www.thebrighterside.news/post/new-years-resolutions-are-not-doomed-after-all-study-finds/"
+      },
+      "publishedAt": "2026-12-29T19:07:00.000Z",
+      "image": {
+        "url": "https://www.thebrighterside.news/uploads/2026/12/new-years-resolution-main.png?auto=webp",
+        "kind": "publisher",
+        "credit": "Photo: The Brighter Side of News",
+        "creditUrl": "https://www.thebrighterside.news/post/new-years-resolutions-are-not-doomed-after-all-study-finds/",
+        "alt": "Photo from the The Brighter Side of News story",
+        "width": 1672,
+        "height": 941
+      },
+      "score": 5
+    }
+  ],
+  "affirmation": "Water voles are back on the River Wey, and the Hampshire banks have a voice again.",
+  "counts": {
+    "health": 3,
+    "science": 7,
+    "planet": 4,
+    "energy": 8,
+    "progress": 0,
+    "community": 0,
+    "wellbeing": 2,
+    "kindness": 0,
+    "animals": 2,
+    "learning": 4,
+    "women": 0,
+    "poverty": 0
+  }
+}

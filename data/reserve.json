@@ -2,82 +2,56 @@
   "items": [
     {
       "item": {
-        "id": "84d714975c45",
-        "title": "New Commercial CT Scanner Design Cuts Patient Radiation Exposure by 90%",
-        "url": "https://www.goodnewsnetwork.org/new-commercial-ct-scanner-design-cuts-patient-radiation-exposure-by-90/",
-        "sourceId": "gnn",
-        "sourceName": "Good News Network",
-        "rssCategories": [
-          "Science",
-          "Health",
-          "Medicine",
-          "Technology",
-          "China"
-        ],
-        "publishedAt": "2026-12-28T20:30:32.000Z",
-        "description": "Chinese hospitals have started commercial use of photon-counting CT scanners, a substantially improved form of the technology that reduces a patient’s radiation exposure by up to 90%. Developed by Neusoft Medical Systems after a decade of R&D, hospitals in the far north and southeast of China took delivery of the new medical imager after it..."
+        "id": "66fc7e017adb",
+        "title": "JWST Spies More of the Earliest Stars in the Universe",
+        "url": "https://www.universetoday.com/articles/jwst-spies-more-of-the-earliest-stars-in-the-universe",
+        "sourceId": "universe-today",
+        "sourceName": "Universe Today",
+        "rssCategories": [],
+        "publishedAt": "2026-12-29T20:38:59.000Z",
+        "description": "The hunt for the first stars to form in the Universe continues to heat up with new data from the James Webb Space Telescope (Webb/JWST). They show up in a study of an ancient galaxy named Hebe that appears as it looked when the Universe was a scant 440 million years old. It seems to have a huge number of stars that very much fit the appearance and models of what the earliest stars should look like.",
+        "imageUrl": "https://www.universetoday.com/article_images/STScI-01M4RGRNK1RM91ZMJHWVPRT7C6_20261229_203101.jpg"
       },
       "score": 6,
-      "category": "health",
-      "reason": "Commercial scanners cut patient radiation up to 90% across Chinese",
-      "keptOn": "2026-12-29"
+      "category": "science",
+      "reason": "Webb finds many likely first-generation stars; major discovery",
+      "keptOn": "2026-12-30"
     },
     {
       "item": {
-        "id": "a8985b27bf61",
-        "title": "Mangroves can add billions of dollars to the value of coastal homes by reducing storm floods",
-        "url": "https://www.earth.com/environment/mangroves-can-add-billions-of-dollars-to-the-value-of-coastal-homes-by-reducing-storm-floods/",
+        "id": "f75a42d69299",
+        "title": "Webb captures the remarkable transformation of a dying star",
+        "url": "https://www.earth.com/space/webb-captures-the-remarkable-transformation-of-a-dying-star/",
         "sourceId": "earth-com",
         "sourceName": "Earth.com",
         "rssCategories": [
-          "Environment"
+          "Space"
         ],
-        "publishedAt": "2026-12-28T19:02:00.000Z",
-        "description": "Florida mangroves add $14 billion to $18 billion to home values across seven counties by reducing storm flooding, researchers estimate.",
-        "detail": "Mangrove forests along Florida’s coast reduce flooding from storms for the homes behind them. Most estimates of what that protection is worth have counted the storm damage the trees prevent. A new study instead estimated how much mangroves add to the value of the homes they protect. Across seven counties, the sales-based estimate came to $18.08 billion. Figures like these, the authors wrote, give homeowners and others in the housing market a financial reason to help pay for protecting and restoring the trees. Galina Hale, a professor of economics at UC Santa Cruz , worked on the study with five colleagues at the university. Their estimates come from computer models of storms and home prices, and they cover flood protection only. In an interview with Earth.com, Hale was asked what Florida homeowners near mangroves should take from the study. “The main lesson for homeowners is that they need to value the protection and restoration of mangroves and should be willing to contribute funds to these causes since they personally benefit from storm protection mangroves provide to them,” she said. Older estimates counted damage Florida has more than 90% of the mangroves in the United States. Flood risk there is high, and the state holds more than a third of the policies in the National Flood Insurance Program. Earlier studies used the insurance industry’s storm models to estimate how much flood damage mangroves prevent. One found that mangroves in Collier County reduce losses from storm surge by about $67 million in an average year. Hale’s team simulated floods from four sizes of storm, from one expected about every 10 years to one expected every 100. Each flood was modeled with the mangroves in place and with them removed. The researchers then ran 1,000 simulated futures from 2024 through 2100, each with its own random sequence of storms. For each county, they calculated what a typical home would be worth with and without the trees. The older approach counted only how much...",
-        "imageUrl": "https://cff2.earth.com/media-2026/2026/12/26172410/6010-florida-mangroves-homes.jpg"
+        "publishedAt": "2026-12-29T17:40:13.000Z",
+        "description": "The James Webb Space Telescope captures a glowing cosmic bow tie that may reveal the dramatic final stages in the life of a star.",
+        "detail": "Today’s Image of the Day features an extraordinary celestial structure that appears to be the product of a star approaching the end of its life. Resembling a glowing cosmic bow tie, the nebula features brilliant orange clouds framed by deep red ridges of gas. At the center of this remarkably symmetrical structure is a small point of light that may hold the key to its unusual appearance. The image was captured by the James Webb Space Telescope and released on December 3, 2026, as part of a wider exploration of the Carina Nebula. Although the Carina Nebula is famous for its abundance of newly forming stars, astronomers suspect that this particular object is a planetary nebula located somewhere behind it. If that interpretation is correct, today’s image captures the consequences of stellar aging against a backdrop of cosmic creation. The final chapter of a star For most of its existence, a star maintains a delicate balance between two opposing forces. Gravity continually pulls material toward its center, while energy generated through nuclear fusion produces pressure that helps resist gravitational collapse. This balance can persist for billions of years, but eventually the supply of hydrogen available for fusion in the stellar core begins to run low. For stars similar to our sun, this marks the beginning of a dramatic transformation. The outer layers expand and cool as the star becomes a red giant, sometimes growing to hundreds of times its original diameter. During the later stages of its evolution, the star gradually releases enormous quantities of material into space. What remains is an extremely hot, exposed stellar core. Radiation from this remnant can illuminate the surrounding gas, producing one of the most beautiful phenomena in astronomy – a planetary nebula. The origins of a cosmic sculpture One of the enduring mysteries surrounding planetary nebulae is the remarkable diversity of their shapes. If stars are generally spherical, it might seem reasonable to...",
+        "imageUrl": "https://cff2.earth.com/media-2026/2026/12/29123331/planetary-nebula.jpg"
       },
       "score": 6,
-      "category": "planet",
-      "reason": "Florida mangroves add billions in value across seven counties",
-      "keptOn": "2026-12-29"
+      "category": "science",
+      "reason": "Striking Webb image of a dying star; space wow",
+      "keptOn": "2026-12-30"
     },
     {
       "item": {
-        "id": "2e5e4eb91e9a",
-        "title": "US developer completes 1.3 GW Mammoth Solar complex",
-        "url": "https://www.pv-magazine.com/2026/12/28/us-developer-completes-1-3-gw-mammoth-solar-complex/",
-        "sourceId": "pv-magazine",
-        "sourceName": "pv magazine",
-        "rssCategories": [
-          "Applications & Installations",
-          "Agrivoltaics",
-          "Utility-scale"
-        ],
-        "publishedAt": "2026-12-28T12:00:00.000Z",
-        "description": "Doral Renewables has completed its four-phase Mammoth Solar project in Indiana, with 1.3 GW of capacity generating enough electricity to power 250,000 homes and supporting agrivoltaics research led by Purdue University.",
-        "detail": "Mammoth South is now operational, bringing the 1.3 GW Mammoth Solar complex in Indiana fully online, according to developer Doral Renewables. The project broke ground in 2021 and was developed in four phases with Kyuden Energy Partners Corp. (KEPC), a provider of operations and maintenance (O&M), asset management and technical services. Construction began in 2022 on the 400 MW Mammoth North, which came online in 2024. Built on 4,500 acres in Starke County, about 20% of the land is used for solar, with the other 80% remaining green and/or used for growing crops. Construction of the next three phases, Mammoth South and Mammoth Central I and II, began soon after Mammoth North. According to Doral, the project started as a grassroots effort in 2019, culminating in 65 families leasing their land to Doral for the project. Upon decommissioning of the four solar projects, the landowners will receive their land back. In 2021, the company executed a long-term power purchase agreement with AEP Energy, a subsidiary of American Electric Power, which is the sole offtaker of Mammoth North and South. Additional offtakers for electricity from Mammoth Central I and II include Bank of America, PNC Bank, CVS Health and Dietz and Watson. Agrivoltaics is designed as part of each of the projects as part of a research project led by Purdue University under its Midwest Agrivoltaics for Resilient Communities (MARC) initiative. A demonstration zone is located on the Mammoth sites where crop trials, robotics testing and advanced monitoring will evaluate how agrivoltaics can optimize land use and improve agricultural performance. Nextpower is collaborating with the research program by contributing its NX Horizon trackers and proprietary planning software to support agricultural monitoring, performance modeling and resilience testing under challenging weather conditions. Under the solar trackers at Mammoth North, the vegetation management team includes more than 2,000 sheep, kunekune pigs,..."
-      },
-      "score": 6,
-      "category": "energy",
-      "reason": "1.3 GW solar complex completed, powering 250,000 homes",
-      "keptOn": "2026-12-29"
-    },
-    {
-      "item": {
-        "id": "ee7c27b3d6a3",
-        "title": "Rare 140,000-year-old bone reveals new secrets of a mysterious human relative",
-        "url": "https://www.sciencedaily.com/releases/2026/12/261220235624.htm",
+        "id": "cc6381be69e7",
+        "title": "Decades-old Apollo Moon rocks are rewriting the story of Earth’s oceans",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261217201322.htm",
         "sourceId": "sciencedaily-science",
         "sourceName": "ScienceDaily",
         "rssCategories": [],
-        "publishedAt": "2026-12-28T09:53:23.000Z",
-        "description": "Scientists have discovered the first known Denisovan forearm bone alongside four other fossils in a cave in Southwest China. Its surprising blend of Neanderthal-like and modern human features offers fresh clues to how these mysterious ancient humans lived and adapted."
+        "publishedAt": "2026-12-29T15:52:13.000Z",
+        "description": "Apollo Moon rocks have revealed that water-rich meteorites arriving over the past 4 billion years could not have supplied most of Earth’s water. The discovery challenges a long-standing theory about the origin of our oceans and offers fresh clues to how Earth became habitable."
       },
       "score": 6,
-      "category": "learning",
-      "reason": "First known Denisovan forearm bone changes what we know about",
-      "keptOn": "2026-12-29"
+      "category": "science",
+      "reason": "Apollo rocks challenge the long-held theory of Earth's oceans",
+      "keptOn": "2026-12-30"
     },
     {
       "item": {
@@ -133,707 +107,623 @@
     },
     {
       "item": {
-        "id": "6a1dd172289d",
-        "title": "Hubble spots signs of a star's magnetic field siphoning a planet's escaping atmosphere",
-        "url": "https://phys.org/news/2026-12-hubble-star-magnetic-field-siphoning.html",
+        "id": "3d195a4894f4",
+        "title": "Juniper Green's Operational Portfolio Crosses 3 GW, BESS Capacity Nears 700 MWh",
+        "url": "https://www.saurenergy.com/solar-energy-news/juniper-greens-operational-portfolio-crosses-3-gw-bess-capacity-nears-700-mwh-12963130",
+        "sourceId": "saur-energy-international",
+        "sourceName": "Saur Energy International",
+        "rssCategories": [
+          "News"
+        ],
+        "publishedAt": "2026-12-30T09:23:29.000Z",
+        "description": "Juniper Green Energy Limited's operational renewable energy capacity has reached approximately 3,068 MWp, supported by nearly 698 MWh of commissioned battery energy storage system (BESS) capacity. The latest addition follows the commissioning of 6.6 MW of wind power capacity at its 200 MW Firm and Dispatchable Renewable Energy (FDRE) project. The newly commissioned capacity is part of the company's ongoing project execution programme, which combines renewable energy generation with battery storage to support more flexible power supply. According to the company's stock exchange filing, the...",
+        "detail": "Juniper Green Energy Limited's operational renewable energy capacity has reached approximately 3,068 MWp, supported by nearly 698 MWh of commissioned battery energy storage system (BESS) capacity. The latest addition follows the commissioning of 6.6 MW of wind power capacity at its 200 MW Firm and Dispatchable Renewable Energy (FDRE) project. The newly commissioned capacity is part of the company's ongoing project execution programme, which combines renewable energy generation with battery storage to support more flexible power supply. According to the company's stock exchange filing, the commissioning was carried out through Juniper Green Stellar Private Limited, a wholly owned subsidiary. FDRE Project Reaches 486 MWp Capacity With the latest commissioning, the FDRE project's installed renewable energy capacity has reached 486.35 MWp, alongside approximately 201 MWh of BESS. The project has a planned configuration of 550.6 MWp of renewable energy capacity and approximately 201 MWh of battery storage. The latest addition follows another 12.4 MW wind capacity commissioning reported by the company on December 24, 2026. The integration of battery storage with wind and solar generation is intended to support the delivery of more predictable renewable electricity, including during periods of peak demand. Juniper Green's Battery Storage Portfolio Expands The latest operational figures highlight the company's growing exposure to battery storage alongside its renewable energy generation business. Juniper Green's contracted renewable energy capacity has also crossed 7 GWp, with an associated BESS portfolio of 4.4 GWh, according to its announcement. More than 3 GWp of renewable energy capacity and approximately 700 MWh of BESS are already operational. The company has been expanding its portfolio across solar, wind, hybrid and FDRE projects, with battery storage forming an important part of its integrated renewable energy strategy. The increase in operational capacity also...",
+        "imageUrl": "https://img-cdn.publive.online/fit-in/1280x960/saur-energy/media/media_files/2026/10/13/bess-2026-10-13-22-38-30.jpg"
+      },
+      "score": 5,
+      "category": "energy",
+      "reason": "One company's operational capacity milestone, ordinary",
+      "keptOn": "2026-12-30"
+    },
+    {
+      "item": {
+        "id": "ddd1e68600fa",
+        "title": "Most people are liked and admired more than they realize: studies find we underestimate how much new acquaintances enjoy our company and how much our thanks and compliments mean",
+        "url": "https://scienceblog.com/most-people-are-liked-and-admired-more-than-they-realize-studies-find-we-underestimate-how-much-new-acquaintances-enjoy-our-company-and-how-much-our-thanks-and-compliments-mean/",
+        "sourceId": "scienceblog",
+        "sourceName": "ScienceBlog",
+        "rssCategories": [
+          "Brain & Behavior"
+        ],
+        "publishedAt": "2026-12-30T08:59:00.000Z",
+        "description": "Experiments suggest people underestimate how much others like them after conversations and how much their thanks and compliments mean, so admiration often goes unnoticed.",
+        "detail": "Lists of “signs people admire you” tend to describe flattering behavior: people seek your opinion, remember what you said, or quietly copy your habits. Those signs are real. Research on prestige finds that people freely defer to, listen to and learn from those they respect, as Science Blog has reported . But a growing body of experiments points to a more surprising conclusion. Most of us miss many of the signals that others think well of us, and we consistently guess too low. The liking gap The clearest evidence comes from a 2018 paper in Psychological Science by Erica Boothby, then at Cornell University, Gus Cooney of Harvard, Gillian Sandstrom of the University of Essex and Margaret Clark of Yale. Across five studies, they asked people to rate how much they liked a conversation partner and how much they thought that partner liked them. The results were consistent. After talking with someone new, people underestimated how much their partner liked them and enjoyed their company, an illusion the authors named the liking gap. Because both people in each pair made the same mistake, it could not be true that each liked the other more than they were liked in return. The averages showed that people were simply too pessimistic. The gap held up in very different settings. It appeared in five-minute chats between students, in conversations lasting up to 45 minutes between strangers from the public, and in workshops on talking to strangers. It also lasted. When the team followed first-year students at Yale who had been assigned to share suites, the students underestimated how much their suite-mates liked them at every survey from September through the spring, until the final one in May. “We call this a liking gap, and it can hinder our ability to develop new relationships,” Clark said in a Yale news release . The researchers suggested several reasons. After a conversation, people tend to replay their own awkward moments and judge themselves harshly. While talking, they are..."
+      },
+      "score": 5,
+      "category": "wellbeing",
+      "reason": "Warm finding about everyday life, modest scale",
+      "keptOn": "2026-12-30"
+    },
+    {
+      "item": {
+        "id": "bfb96b43a1c6",
+        "title": "Saatvik Solar commences solar cell production at its Odisha facility",
+        "url": "https://renewablewatch.in/news/saatvik-solar-commences-solar-cell-production-at-its-odisha-facility-12963383",
+        "sourceId": "renewable-watch",
+        "sourceName": "Renewable Watch",
+        "rssCategories": [
+          "Solar Power",
+          "News",
+          "Projects"
+        ],
+        "publishedAt": "2026-12-30T07:43:18.000Z",
+        "description": "Saatvik Solar Industries Private Limited, a wholly owned subsidiary of Saatvik Green Energy, has commenced production at its solar cell manufacturing facility in Gopalpur Industrial Park, Ganjam district, Odisha. The facility will have a proposed capacity of 2.4 GW for N-type TOPCon solar cells, with completion targeted for the financial year 2026-27. The project involves an investment of approximately Rs 12.25 billion, funded through borrowings and internal accruals. Earlier, in November 2026, Saatvik Green Energy Limited launched its Quad-Cut TOPCon 3.0 dual-glass bifacial solar...",
+        "detail": "Saatvik Solar Industries Private Limited, a wholly owned subsidiary of Saatvik Green Energy, has commenced production at its solar cell manufacturing facility in Gopalpur Industrial Park, Ganjam district, Odisha. The facility will have a proposed capacity of 2.4 GW for N-type TOPCon solar cells, with completion targeted for the financial year 2026-27. The project involves an investment of approximately Rs 12.25 billion, funded through borrowings and internal accruals. Earlier, in November 2026, Saatvik Green Energy Limited launched its Quad-Cut TOPCon 3.0 dual-glass bifacial solar photovoltaic (PV) module, offering a power output of up to 670 Wp and a maximum module efficiency of 24.8 per cent. Additionally, in the same month, Saatvik Solar Industries Private Limited commenced commercial production of solar PV modules at its 1.3 GW manufacturing facility in Gopalpur Industrial Park, Ganjam district, Odisha.",
+        "imageUrl": "https://img-cdn.publive.online/fit-in/1280x960/renewable-watch/media/media_files/2026/10/22/rw-website-2026-10-22-14-03-08.png"
+      },
+      "score": 5,
+      "category": "energy",
+      "reason": "Large solar cell factory starts production; modest overall scale",
+      "keptOn": "2026-12-30"
+    },
+    {
+      "item": {
+        "id": "2092029339ba",
+        "title": "AES and TotalEnergies launch 552.4 MWh battery project in Dominican Republic",
+        "url": "https://www.pv-magazine.com/2026/12/30/aes-and-totalenergies-launch-552-4-mwh-battery-project-in-dominican-republic/",
+        "sourceId": "pv-magazine",
+        "sourceName": "pv magazine",
+        "rssCategories": [
+          "Applications & Installations",
+          "Energy Storage",
+          "Utility-scale"
+        ],
+        "publishedAt": "2026-12-30T06:00:00.000Z",
+        "description": "AES Dominicana and TotalEnergies have inaugurated the first phase of a $94 million battery energy storage project in the Dominican Republic, comprising four systems with combined capacity of 138.1 MW and 552.4 MWh.",
+        "detail": "Dominican Republic President Luis Abinader led the inauguration of the first phase of a battery energy storage system (BESS) project developed by AES Dominicana Renewable Energy (ADRE), a company jointly owned by AES Dominicana and TotalEnergies. The first 47 MW comprises systems at the Santanasol and Bayasol solar plants, while the other two systems are in the final stages of commissioning. According to an investor presentation by AES Dominicana, the storage systems at Bayasol, Santanasol, Mirasol and Peravia Solar I have power capacities of 20.2 MW, 27 MW, 40.5 MW and 50.4 MW, respectively. The four solar plants have a combined nominal capacity of 270 MW. The batteries have a nominal four-hour duration and will allow daytime solar generation to supply electricity during periods of higher demand at night, while also reducing renewable energy curtailment. Fluence Energy handled the technology integration of the systems, while Isotron carried out construction work at Santanasol, Servinca at Bayasol, and Imasa at Mirasol and Peravia Solar I. As reported by pv magazine in January, ADRE secured $425 million in financing to refinance five solar plants and one wind farm, as well as add storage systems to four of those facilities. In July 2025, TotalEnergies formalized the acquisition of a 50% stake in AES Dominicana’s portfolio of solar, wind and energy storage assets. At the inauguration, Energy and Mines Minister Joel Santos said the government expects to add around 800 MW of storage and at least 1,000 MW of additional nonconventional renewable generation by 2028."
+      },
+      "score": 5,
+      "category": "energy",
+      "reason": "Single battery project phase, routine utility installation",
+      "keptOn": "2026-12-30"
+    },
+    {
+      "item": {
+        "id": "ef9f31eb269b",
+        "title": "Study quantifies bevacizumab’s safety for HHT bleeding",
+        "url": "https://www.news-medical.net/news/20261229/Study-quantifies-bevacizumabe28099s-safety-for-HHT-bleeding.aspx",
+        "sourceId": "news-medical",
+        "sourceName": "News-Medical",
+        "rssCategories": [],
+        "publishedAt": "2026-12-30T04:39:37.000Z",
+        "description": "A cancer drug significantly reduced chronic bleeding, improved anemia and decreased the need for iron infusions and blood transfusions in patients with an inherited blood vessel disorder, according to a new study co-led by Houston Methodist.",
+        "imageUrl": "https://www.news-medical.net/images/tags/TagImage-1299-45840437273148151691-620x480.jpg"
+      },
+      "score": 5,
+      "category": "health",
+      "reason": "Drug helps a rare vascular disorder; real but limited reach",
+      "keptOn": "2026-12-30"
+    },
+    {
+      "item": {
+        "id": "73249a5c0600",
+        "title": "Saatvik's Solar Manufacturing Game Gets Bigger, 2.4 GW Cell Plant Goes Live",
+        "url": "https://www.saurenergy.com/solar-energy-news/saatviks-solar-manufacturing-game-gets-bigger-24-gw-cell-plant-goes-live-12962359",
+        "sourceId": "saur-energy-international",
+        "sourceName": "Saur Energy International",
+        "rssCategories": [
+          "News"
+        ],
+        "publishedAt": "2026-12-30T03:57:54.000Z",
+        "description": "Saatvik Solar Industries Private Limited (SSIPL), a material subsidiary of the company, has commenced commercial production of a 2.4 GW N-type TOPCon solar cell line at its facility in Gopalpur Industrial Park, Ganjam district, Odisha. In a regulatory filing, the company stated that its existing solar cell manufacturing capacity was nil, making this the Group’s first solar cell manufacturing line. The company has proposed setting up a 2.4 GW N-type TOPCon solar cell manufacturing line in the state, involving an investment of approximately Rs. 1,225 crore. The investment will be funded through...",
+        "detail": "Saatvik Solar Industries Private Limited (SSIPL), a material subsidiary of the company, has commenced commercial production of a 2.4 GW N-type TOPCon solar cell line at its facility in Gopalpur Industrial Park, Ganjam district, Odisha. In a regulatory filing, the company stated that its existing solar cell manufacturing capacity was nil, making this the Group's first solar cell manufacturing line. The company has proposed setting up a 2.4 GW N-type TOPCon solar cell manufacturing line in the state, involving an investment of approximately Rs. 1,225 crore. The investment will be funded through borrowings and internal accruals. The proposed capacity is expected to be added by FY 2027 and will support the Group's backward integration strategy for its solar module manufacturing business. Meanwhile, the company's existing solar module manufacturing capacity stands at 4.8 GW at Ambala, Haryana, and 1.3 GW at Gopalpur, Odisha. At the Gopalpur facility, according to investors' presentation , major construction and infrastructure works for Phase I, comprising 4 GW of module and 2.4 GW of cell manufacturing capacity, have been completed. Saatvik Solar's Manufacturing Expansion The company had previously undertaken trial runs for its 2.4 GW solar cell manufacturing capacity and 4 GW solar module manufacturing capacity. With the commencement of commercial production, it is moving towards achieving the production ramp-up target of December 2026, as outlined in its earlier investor presentation. Previously, under Phase I , the company commenced commercial production at its 4 GW solar module manufacturing line. Commercial production at the Gopalpur facility in Odisha became effective on November 2, 2026, with approximately 1.3 GW of Phase I capacity now operational. Want to know why companies like Saatvik Solar invested in Odisha, watch the full video podcast with Mr Hemant Sharma, Additional Chief Secretary of Odisha.",
+        "imageUrl": "https://img-cdn.publive.online/fit-in/1280x960/saur-energy/media/media_files/2026/12/30/saatvik-solar-manufacturing-expands-2026-12-30-09-27-17.png"
+      },
+      "score": 5,
+      "category": "energy",
+      "reason": "Real factory start, but single company; ordinary manufacturing news",
+      "keptOn": "2026-12-30"
+    },
+    {
+      "item": {
+        "id": "7afcab71b306",
+        "title": "Astronomers just doubled the number of known transiting exocomet systems",
+        "url": "https://phys.org/news/2026-12-astronomers-transiting-exocomet.html",
         "sourceId": "physorg",
         "sourceName": "Phys.org",
         "rssCategories": [
           "Exoplanets & Astrobiology"
         ],
-        "publishedAt": "2026-12-24T15:47:12.000Z",
-        "description": "Young planets outside our solar system, called exoplanets, can be subjected to severe stresses under the influence of their host star, particularly if they are in close orbits. The active star's powerful winds and strong radiation can strip the planet's atmosphere, blowing it away into space. Astronomers using NASA's Hubble Space Telescope have found a planet whose atmosphere is not only being removed but also being funneled toward the star by the star's magnetic field. This represents a never-before-seen example of magnetic siphoning, a type of phenomenon known as magnetic star-planet...",
-        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/ds-tucanae-a-system-ar.jpg"
+        "publishedAt": "2026-12-30T03:20:01.000Z",
+        "description": "Comets are relatively small things in the grand scheme of the cosmos. Sometimes we even have a hard time detecting them in our own backyard, so it might come as a surprise that, in some cases, we've been able to detect them around other stars.",
+        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/artists-depiction-of-e.jpg"
       },
-      "score": 6,
+      "score": 5,
       "category": "science",
-      "reason": "Hubble sees a star's magnetism pulling a planet's air; a",
-      "keptOn": "2026-12-25"
+      "reason": "Doubled count of exocomet systems; real but niche",
+      "keptOn": "2026-12-30"
     },
     {
       "item": {
-        "id": "862ecec853c3",
-        "title": "Slow Earthquakes You Can’t Feel Could Hold the Key to Anticipating the Next Big One",
-        "url": "https://www.zmescience.com/science/geology/slow-earthquakes-you-cant-feel-could-hold-the-key-to-anticipating-the-next-big-one/",
-        "sourceId": "zme-science",
-        "sourceName": "ZME Science",
+        "id": "3686e80c9900",
+        "title": "Forming Planet WISPIT 2b Shows Moderately Eccentric Orbit",
+        "url": "https://www.universetoday.com/articles/forming-planet-wispit-2b-shows-moderately-eccentric-orbit",
+        "sourceId": "universe-today",
+        "sourceName": "Universe Today",
+        "rssCategories": [],
+        "publishedAt": "2026-12-30T03:13:58.000Z",
+        "description": "Studying protoplanets, also called planetary embryos or “baby” planets, is essential for understanding how the Earth formed and evolved and how we might search for life beyond Earth. To accomplish this, astronomers observe and analyze protoplanets in exoplanetary systems that display similar characteristics hypothesized to have existed in the early days of our solar system when our planets were forming and evolving. But how well can protoplanets be observed and studied and what can they teach us about planetary formation and evolution?",
+        "imageUrl": "https://www.universetoday.com/article_images/VLT_images_of_two_planets_forming_around_the_young_star_WISPIT_2_eso2604a_20261230_030928.jpg"
+      },
+      "score": 5,
+      "category": "science",
+      "reason": "Protoplanet orbit detail; niche and modest in scale",
+      "keptOn": "2026-12-30"
+    },
+    {
+      "item": {
+        "id": "9e62306b92b2",
+        "title": "RSV vaccine effectiveness wanes but still provides protection over 2 seasons",
+        "url": "https://medicalxpress.com/news/2026-12-rsv-vaccine-effectiveness-wanes-seasons.html",
+        "sourceId": "medicalxpress",
+        "sourceName": "Medical Xpress",
         "rssCategories": [
-          "Geology",
+          "Common illnesses & Prevention"
+        ],
+        "publishedAt": "2026-12-29T23:40:01.000Z",
+        "description": "Despite waning effectiveness with longer time since vaccination, respiratory syncytial virus (RSV) vaccination provides protection against RSV-associated emergency department encounters, hospitalization and critical illness across two RSV seasons, according to a study published online in the Annals of Internal Medicine.",
+        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2021/12-vaccine.jpg"
+      },
+      "score": 5,
+      "category": "health",
+      "reason": "Vaccine protection persists, but a study with no striking number",
+      "keptOn": "2026-12-30"
+    },
+    {
+      "item": {
+        "id": "1f9cf2966ab4",
+        "title": "11 MW solar rollout turns unused highway slopes into power as it skips in-road panel flaws",
+        "url": "https://interestingengineering.com/energy/solar-rollout-turns-highway-slopes-into-power",
+        "sourceId": "interesting-engineering",
+        "sourceName": "Interesting Engineering",
+        "rssCategories": [
+          "Energy"
+        ],
+        "publishedAt": "2026-12-29T23:15:18.000Z",
+        "description": "Nineteen new solar power plants are set to begin commercial operation across South Korea. Korea...",
+        "detail": "Nineteen new solar power plants are set to begin commercial operation across South Korea. Korea Southern Power (Kospo) has placed the 11-megawatt (MW) arrays on idle highway embankments. It did not build them on farmland or embed them into asphalt. The project flips the script on a decade of struggling “solar roadway” experiments. Earlier schemes put photovoltaic cells directly inside the driving surface. France spent about €5 million in 2016 to pave 1 km (0.62 miles) of road with 2,880 m² (31,000 sq ft) of Wattway panels . In Jinan, China, a 1-km solar expressway lost panels to damage and theft within days of its launch. A 23-meter (75-foot) SolaRoad bike path in the Netherlands supplied electricity for roughly three homes. Even so, none of these in-road builds ever reached positive cash flow. Solving a problem Driving surfaces simply punish solar hardware . Tires scrape across the glass covers, turning them cloudy and slashing how much sunlight reaches the cells beneath. Sloped embankments solve that problem. They keep traffic away from the glass, simplify repairs, and let engineers tilt panels directly at the sun or add trackers for far more power at a much lower cost. Kospo’s 19 sites span three provinces. Most of them, which are 16 in total, sit in Anseong and Pyeongtaek in Gyeonggi Province. Two operate in Chuncheon and Wonju in Gangwon Province, and one stands in Cheonan in Chungcheong Province. The build also feeds into South Korea’s 1st Renewable Energy Basic Plan, which the Ministry of Climate and Environment released in May 2026. That policy calls for solar expansion on underused public land alongside local profit sharing. “This power plant, built with direct participation from local residents and using domestically produced equipment, will serve as a model example of a renewable energy project where the region and industry grow together,” said Lee Young-jae, Executive Vice President of Renewable Energy at Kospo. “We will actively identify underutilized...",
+        "imageUrl": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/Road-Solar-panel.jpg"
+      },
+      "score": 5,
+      "category": "energy",
+      "reason": "Clever highway solar, but plants only set to begin",
+      "keptOn": "2026-12-30"
+    },
+    {
+      "item": {
+        "id": "e759c88286d7",
+        "title": "BYD brings free Tesla FSD-style tech to 3 million cars, even its $10K EV. See it in action",
+        "url": "https://electrek.co/2026/12/29/byd-brings-free-tesla-fsd-style-tech-to-3-million-cars-even-its-10k-ev/",
+        "sourceId": "electrek",
+        "sourceName": "Electrek",
+        "rssCategories": [
           "News"
         ],
-        "publishedAt": "2026-12-29T10:35:23.000Z",
-        "description": "Monitoring these silent movements of tectonic plates is enabling seismologists to determine the precise location — and the approximate magnitude — of future major earthquakes",
-        "imageUrl": "https://cdn.zmescience.com/wp-content/uploads/2026/12/central-america-slow-earthquakes.webp"
+        "publishedAt": "2026-12-29T23:11:24.000Z",
+        "description": "BYD is making advanced driver assistance much more accessible, bringing Tesla FSD-style city navigation to around 3 million vehicles in China for free, including some of its most affordable models like the Seagull, which starts under $10,000. more…",
+        "imageUrl": "https://electrek.co/wp-content/uploads/sites/3/2026/12/BYD-free-city-navigation.jpeg?quality=82&strip=all&w=1400"
       },
       "score": 5,
       "category": "science",
-      "reason": "Earthquake research progress; ordinary, no striking number",
-      "keptOn": "2026-12-29"
+      "reason": "Company rollout of driver assist; mostly promotional tone",
+      "keptOn": "2026-12-30"
     },
     {
       "item": {
-        "id": "546acb07827c",
-        "title": "Intercepting cancer allows us to stop the disease before it even starts",
-        "url": "https://www.newscientist.com/article/2603860-cancer-inception-is-allowing-us-to-stop-the-disease-before-it-even-starts/",
-        "sourceId": "new-scientist",
-        "sourceName": "New Scientist",
-        "rssCategories": [
-          "Cancer",
-          "Health",
-          "Blood",
-          "vaccine"
-        ],
-        "publishedAt": "2026-12-29T10:30:00.000Z",
-        "description": "We are starting to use less aggressive, preventative cancer treatments to target people most at risk of some breast, pancreatic and blood cancers before disease even takes hold",
-        "imageUrl": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_324875429.jpg"
-      },
-      "score": 5,
-      "category": "health",
-      "reason": "Preventive cancer approach; general concept, no stated numbers",
-      "keptOn": "2026-12-29"
-    },
-    {
-      "item": {
-        "id": "6f8b4a2ac96b",
-        "title": "NUS team builds CRISPR nanoparticles to boost chemotherapy immunity",
-        "url": "https://www.news-medical.net/news/20261229/NUS-team-builds-CRISPR-nanoparticles-to-boost-chemotherapy-immunity.aspx",
-        "sourceId": "news-medical",
-        "sourceName": "News-Medical",
+        "id": "79f53fa444ad",
+        "title": "The “impossible” LED breakthrough that could change everything",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261222034215.htm",
+        "sourceId": "sciencedaily-technology",
+        "sourceName": "ScienceDaily",
         "rssCategories": [],
-        "publishedAt": "2026-12-29T06:39:35.000Z",
-        "description": "​Assistant Professor Andy Tay and his team from the National University of Singapore have created an innovative gene editing nanoparticle treatment that significantly enhances the effectiveness of cancer therapy.",
-        "imageUrl": "https://www.news-medical.net/image-handler/picture/2014/7/nanoparticles-620x480.jpg"
-      },
-      "score": 5,
-      "category": "health",
-      "reason": "Early lab cancer research; no striking stated result",
-      "keptOn": "2026-12-29"
-    },
-    {
-      "item": {
-        "id": "6489f3d056b8",
-        "title": "Study validates PrecivityAD2 for Alzheimer’s diagnosis accuracy",
-        "url": "https://www.news-medical.net/news/20261229/Study-validates-PrecivityAD2-for-Alzheimere28099s-diagnosis-accuracy.aspx",
-        "sourceId": "news-medical",
-        "sourceName": "News-Medical",
-        "rssCategories": [],
-        "publishedAt": "2026-12-29T06:17:37.000Z",
-        "description": "A blood test from St. Louis-based C2N Diagnostics, a Washington University startup, can accurately detect one of the brain changes of Alzheimer's disease in people with memory and thinking problems, and can substantially improve doctors' ability to diagnose the disease.",
-        "imageUrl": "https://www.news-medical.net/image-handler/picture/2016/3/Blood_Testing_6c4f4bff47c24f5ba754ed98c75bd512-620x480.jpg"
-      },
-      "score": 5,
-      "category": "health",
-      "reason": "Alzheimer's blood test validation; useful but ordinary",
-      "keptOn": "2026-12-29"
-    },
-    {
-      "item": {
-        "id": "58182798afd1",
-        "title": "Astronomers Just Doubled the Number of Known Transiting Exocomet Systems",
-        "url": "https://www.universetoday.com/articles/astronomers-just-doubled-the-number-of-known-transiting-exocomet-systems",
-        "sourceId": "universe-today",
-        "sourceName": "Universe Today",
-        "rssCategories": [],
-        "publishedAt": "2026-12-29T04:28:29.000Z",
-        "description": "Comets are relatively small things in the grand scheme of the cosmos. Sometimes we even have a hard time detecting them in our own backyard, so it might come as a surprise that, in some cases, we’ve been able to detect them around other stars. A new paper by lead author Aislyn Bell at Johns Hopkins University using the Transiting Exoplanet Survey Satellite (TESS) has officially doubled the number of transiting exocomet systems we’ve found so far, and more than doubled the number of individual transiting exocomets.",
-        "imageUrl": "https://www.universetoday.com/article_images/comet_family_20261229_042758.jpg"
+        "publishedAt": "2026-12-29T23:07:29.000Z",
+        "description": "Scientists have overcome a fundamental barrier in electronics by using tiny molecular antennas to make electrically insulating nanoparticles emit exceptionally pure light. The breakthrough could unlock powerful new technologies for cancer detection, deep-tissue imaging, and high-speed data transmission."
       },
       "score": 5,
       "category": "science",
-      "reason": "Doubled exocomet count; real but modest, niche discovery",
-      "keptOn": "2026-12-29"
+      "reason": "Promising light tech, but hasn't reached people yet",
+      "keptOn": "2026-12-30"
     },
     {
       "item": {
-        "id": "99365050bb33",
-        "title": "Robots can now pinpoint their location without GPS – just by looking around",
-        "url": "https://newatlas.com/robotics/meridian-gps-free-navigation-system-robots/",
-        "sourceId": "new-atlas",
-        "sourceName": "New Atlas",
-        "rssCategories": [],
-        "publishedAt": "2026-12-29T04:03:00.000Z",
-        "description": "If dropped in the middle of an unfamiliar town with nothing but an aerial map, many people could figure out where they were within a few minutes. Scientists have now given robots this ability. Continue Reading Category: Robotics, Engineering Tags: MIT, GPS, Navigation",
-        "imageUrl": "https://assets.newatlas.com/dims4/default/6ce3dbc/2147483647/strip/true/crop/3000x2000+0+0/resize/1440x960!/format/webp/quality/85/?url=https%3A%2F%2Fnewatlas-brightspot.s3.ap-southeast-2.amazonaws.com%2F56%2F30%2F349df9ca418ea57fb887abeb69f8%2Fmit-meridian-01-press.jpg"
+        "id": "40fb218e5fa9",
+        "title": "Astronauts restore ISS functionality on third spacewalk to repair station’s cooling system",
+        "url": "https://www.theguardian.com/science/2026/dec/29/international-space-station-repairs-spacewalk",
+        "sourceId": "guardian-science",
+        "sourceName": "The Guardian",
+        "rssCategories": [
+          "International Space Station",
+          "Space",
+          "Nasa",
+          "Canada",
+          "US news",
+          "Americas"
+        ],
+        "publishedAt": "2026-12-29T21:03:34.000Z",
+        "description": "American Anil Menon and Canadian Joshua Kutryk spent six and a half hours finishing repair work to restore cooling Nasa and the Canadian Space Agency (CSA) conducted a third and final spacewalk outside the International Space Station, completing work to restore full functionality to one of the space station’s two external cooling loops, according to a statement from the US space agency. Nasa astronaut Anil Menon and CSA astronaut Joshua Kutryk’s final spacewalk spanned six hours and 27 minutes. During that time, the duo connected four fluid lines to finish installing a spare pump module that...",
+        "imageUrl": "https://i.guim.co.uk/img/media/1b93b3eea4238d2af601bf8931fd074deea796c1/457_0_1782_1426/master/1782.jpg?width=700&quality=85&auto=format&fit=max&s=990a1adb9384b2d8043e64abcd3c2f03"
       },
       "score": 5,
       "category": "science",
-      "reason": "GPS-free robot localization; research, ordinary reach",
-      "keptOn": "2026-12-29"
+      "reason": "Routine repair spacewalk, restores station cooling",
+      "keptOn": "2026-12-30"
     },
     {
       "item": {
-        "id": "8b954607eb80",
-        "title": "AI models boost early warning of grasshopper plagues",
-        "url": "https://phys.org/news/2026-12-ai-boost-early-grasshopper-plagues.html",
-        "sourceId": "physorg",
-        "sourceName": "Phys.org",
-        "rssCategories": [
-          "Ecology & Conservation"
-        ],
-        "publishedAt": "2026-12-29T02:20:01.000Z",
-        "description": "Researchers have developed two new machine-learning frameworks that integrate grasshopper developmental mechanisms to improve outbreak prediction accuracy and practical usability, addressing key limitations of existing early-warning models.",
-        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/ai-models-boost-early.jpg"
-      },
-      "score": 5,
-      "category": "science",
-      "reason": "Improved grasshopper plague prediction models, no stated results",
-      "keptOn": "2026-12-29"
-    },
-    {
-      "item": {
-        "id": "10838928de74",
-        "title": "Italy’s satellite constellation adds six new spacecraft for all-weather Earth imaging",
-        "url": "https://interestingengineering.com/space/italy-adds-six-radar-satellites-to-constellation",
-        "sourceId": "interesting-engineering",
-        "sourceName": "Interesting Engineering",
-        "rssCategories": [
-          "Space"
-        ],
-        "publishedAt": "2026-12-29T02:19:04.000Z",
-        "description": "Italy’s IRIDE Earth observation constellation added another six satellites on December 28. The constellation already...",
-        "detail": "Italy’s IRIDE Earth observation constellation added another six satellites on December 28. The constellation already had 39 satellites in orbit, bringing the new total to 45. The satellites launched on a Vega-C rocket from Europe’s Spaceport in French Guiana. The six satellites can capture high-resolution images of the Earth’s surface day and night in varying weather conditions, according to Thales Alenia Space. The satellites are based on the company’s NIMBUS (New Italian Micro Bus) platform, which will serve as the backbone for 13 spacecraft in the IRIDE program. These include 12 radar satellites and one high-resolution optical unit. Modular satellites join IRIDE Thales Alenia Space built the satellites around a modular architecture designed to support various payloads. Thanks to their compact design, multiple NIMBUS satellites can share a single launch vehicle to deploy constellations faster. The platform supports both radar and optical instruments. Each Synthetic Aperture Radar (SAR) satellite can capture 60 seconds of imagery per orbit. Once operational, IRIDE’s newly launched satellites will supply high-resolution imagery of Italy and neighboring European regions. They will focus on changes to the Earth’s surface, land, and coastline. “The IRIDE system will make Italy more competitive than ever in the Earth Observation sector,” said Giampiero Di Paolo, Deputy CEO and Senior Vice President of Observation, Exploration and Navigation at Thales Alenia Space. “Leveraging our contributions to major Earth observation programs, our company has become a pivotal player in this unique, innovative Italian constellation,” he added. Constellation of constellations IRIDE is dubbed a “constellation of constellations,” which will eventually comprise 68 satellites across six different fleets. The network combines radar, optical, multispectral, and hyperspectral sensors to monitor Italy and adjoining regions. The new NIMBUS satellites join 39 optical satellites already...",
-        "imageUrl": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/vega-c-rocket-launch.jpg"
-      },
-      "score": 5,
-      "category": "science",
-      "reason": "Routine satellite launch; ordinary milestone with little scale",
-      "keptOn": "2026-12-29"
-    },
-    {
-      "item": {
-        "id": "f408e79a578f",
-        "title": "Exomoons Found Around a Hot Jupiter in the Orion Nebula",
-        "url": "https://www.universetoday.com/articles/exomoons-found-around-a-hot-jupiter-in-the-orion-nebula",
-        "sourceId": "universe-today",
-        "sourceName": "Universe Today",
-        "rssCategories": [],
-        "publishedAt": "2026-12-29T01:59:00.000Z",
-        "description": "The Orion Nebula is turning out to be a treasure trove of objects, from newborn stars and brown dwarfs to strange objects that may be hiding planetary systems. When we look at it with the naked eye, we see a glowing cloud of gas and dust, generally greenish-gray. Zero in on it with a telescope, and individual stars poke out. Look at it with Hubble Space Telescope, and oddly shaped circumstellar disks show up around newborn stars and swarms of brown dwarfs show up in infrared studies. With each extended and magnified view, we find more and more objects in this nearby starbirth region. Now,...",
-        "detail": "The Orion Nebula is turning out to be a treasure trove of objects, from newborn stars and brown dwarfs to strange objects that may be hiding planetary systems. When we look at it with the naked eye, we see a glowing cloud of gas and dust, generally greenish-gray. Zero in on it with a telescope, and individual stars poke out. Look at it with Hubble Space Telescope, and oddly shaped circumstellar disks show up around newborn stars and swarms of brown dwarfs show up in infrared studies. With each extended and magnified view, we find more and more objects in this nearby starbirth region. Now, astronomers have peered even deeper using the James Webb Space Telescope (JWST) and found at least three exomoons orbiting a Jupiter-type planet in the nebula. It's an amazing find thanks to the high resolution of the telescopes infrared sensors.",
-        "imageUrl": "https://www.universetoday.com/article_images/cfa-056-exoplanet_exomoons3F_lrg_3_small_20261229_025707.jpg"
-      },
-      "score": 5,
-      "category": "science",
-      "reason": "Exomoon find is notable but narrow in scale",
-      "keptOn": "2026-12-29"
-    },
-    {
-      "item": {
-        "id": "908e78fe7a8f",
-        "title": "From ex-poachers to fishers, local communities led Southeast Asia’s conservation wins in 2026",
-        "url": "https://news.mongabay.com/2026/12/from-ex-poachers-to-fishers-local-communities-led-southeast-asias-conservation-wins-in-2026/",
-        "sourceId": "mongabay-solutions",
-        "sourceName": "Mongabay",
-        "rssCategories": [
-          "Uncategorized"
-        ],
-        "publishedAt": "2026-12-29T01:41:18.000Z",
-        "description": "From dugong-friendly fishing practices in Thailand to former poachers switching to monitoring the birds they once hunted in Indonesia, grassroots conservation efforts across Southeast Asia provided some precious glimmers of hope in 2026. The past year has seen conservation in the region contend with booming demand for natural resources and infrastructure growth to fuel emerging...",
-        "detail": "From dugong-friendly fishing practices in Thailand to former poachers switching to monitoring the birds they once hunted in Indonesia, grassroots conservation efforts across Southeast Asia provided some precious glimmers of hope in 2026. The past year has seen conservation in the region contend with booming demand for natural resources and infrastructure growth to fuel emerging technologies. While efforts to safeguard species and ecosystems have been stymied by ever-dwindling overseas funding that saw national and NGO program budgets slashed, multiple locally led conservation efforts persevered, demonstrating there are many paths to drive positive change. As countries continue to navigate their commitments to the Global Biodiversity Framework’s 30×30 initiative — protecting 30% of Earth’s land and oceans by 2030 — amid surging interest in nature-based climate solutions, grassroots initiatives implemented at a local level have become powerful catalysts, even in the face of inconsistent government recognition and support in many parts of the region. Most of all, the collective local action highlights that conservation can be long-lasting and impactful when it’s deeply rooted in the local cultures of the communities who live and depend on natural ecosystems. Here’s a look at some of the stories from across Southeast Asia in 2026 that show the positive outcomes of community-led conservation: Nursery worker Feli Sundalo, who starts her day at around 4:00am to balance family responsibilities with her work at the nursery. Image by Keith Anthony Fabro for Mongabay. Community- and Indigenous-led forest monitoring Communities launched efforts in many parts of Southeast Asia to...This article was originally published on Mongabay",
-        "imageUrl": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/05/19143502/Azman-Shah-PHOTO-2026-05-18-06-30-16.jpg"
-      },
-      "score": 5,
-      "category": "planet",
-      "reason": "Regional roundup of community conservation; ordinary, no striking counted result",
-      "keptOn": "2026-12-29"
-    },
-    {
-      "item": {
-        "id": "1b5e594696e3",
-        "title": "Wet coffee waste becomes coal-grade fuel in under two minutes",
-        "url": "https://www.optimistdaily.com/2026/12/wet-coffee-waste-becomes-coal-grade-fuel-in-under-two-minutes-2/",
-        "sourceId": "optimist-daily",
-        "sourceName": "The Optimist Daily",
-        "rssCategories": [
-          "Best of 2026",
-          "Circularity",
-          "Energy",
-          "Environment",
-          "Science",
-          "Technology",
-          "biochar",
-          "biochar coal alternative",
-          "biomass conversion technology",
-          "coffee",
-          "coffee grounds biochar",
-          "coffee waste fuel",
-          "energy",
-          "Innovation",
-          "plasma biochar process",
-          "science",
-          "Sustainability",
-          "Waste to energy",
-          "wet biomass energy"
-        ],
-        "publishedAt": "2026-12-29T00:00:06.000Z",
-        "description": "BY THE OPTIMIST DAILY EDITORIAL TEAM Where does a breakthrough come from? This year the answer was often something we’d overlooked or dismissed. Our Best of 2026 Science roundup gathers the discoveries that made readers stop scrolling. In each one, something familiar became something new, and shows how far invention and discovery can go when […] Wet coffee waste becomes coal-grade fuel in under two minutes first appeared on The Optimist Daily: Making Solutions the News.",
-        "detail": "BY THE OPTIMIST DAILY EDITORIAL TEAM Where does a breakthrough come from? This year the answer was often something we’d overlooked or dismissed. Our Best of 2026 Science roundup gathers the discoveries that made readers stop scrolling. In each one, something familiar became something new, and shows how far invention and discovery can go when we let our curiosity lead. Researchers at the Korea Institute of Geoscience and Mineral Resources developed a plasma-based process that converts wet coffee grounds into coal-grade biochar in under 90 seconds, with no pre-drying required. The system, described in Chemical Engineering Journal , uses high-temperature plasma flames to process moisture-rich biomass directly, with the water content working as part of the conversion rather than against it. Why wet biomass has been a persistent problem High moisture content has long been one of the hardest obstacles in biomass energy recovery. Most conversion technologies require feedstocks to be dried before processing, which adds cost, energy, and time to a supply chain that is already difficult to operate at scale. Spent coffee grounds are particularly moisture-heavy, and conventional approaches treat that water as a problem to be removed before anything useful can happen. The KIGAM team’s Flame Plasma Pyrolysis system takes a different approach. Plasma flames generated from liquefied petroleum gas and compressed air reach temperatures between 1,470 and 1,650 degrees Fahrenheit (800 to 900 degrees Celsius). At those temperatures, water trapped inside coffee particles vaporizes rapidly, building internal pressure until the particles fracture. Researchers call this the “popcorn effect”: the steam-driven bursts open the biomass structure, increase porosity, and accelerate carbonization faster than dry processing allows. Under optimized conditions, complete conversion takes 90 seconds. What the resulting material delivers The biochar is competitive with anthracite coal in energy...",
-        "imageUrl": "https://www.optimistdaily.com/wp-content/uploads/Depositphotos_831781826_L.jpg"
-      },
-      "score": 5,
-      "category": "energy",
-      "reason": "Coffee waste fuel is clever, but no stated scale",
-      "keptOn": "2026-12-29"
-    },
-    {
-      "item": {
-        "id": "389569c06e0b",
-        "title": "Researchers build a hemp plastic that rivals PET",
-        "url": "https://www.optimistdaily.com/2026/12/researchers-build-a-hemp-plastic-that-rivals-pet-2/",
-        "sourceId": "optimist-daily",
-        "sourceName": "The Optimist Daily",
-        "rssCategories": [
-          "Best of 2026",
-          "Circularity",
-          "Climate Action",
-          "Environment",
-          "Science",
-          "Technology",
-          "bio-based thermoplastic",
-          "CBD polycarbonate",
-          "environment",
-          "hemp plastic alternative",
-          "Innovation",
-          "Materials science",
-          "packaging",
-          "PET plastic replacement",
-          "Sustainability",
-          "Sustainable packaging"
-        ],
-        "publishedAt": "2026-12-29T00:00:04.000Z",
-        "description": "BY THE OPTIMIST DAILY EDITORIAL TEAM Where does a breakthrough come from? This year the answer was often something we’d overlooked or dismissed. Our Best of 2026 Science roundup gathers the discoveries that made readers stop scrolling. In each one, something familiar became something new, and shows how far invention and discovery can go when […] Researchers build a hemp plastic that rivals PET first appeared on The Optimist Daily: Making Solutions the News.",
-        "detail": "BY THE OPTIMIST DAILY EDITORIAL TEAM Where does a breakthrough come from? This year the answer was often something we’d overlooked or dismissed. Our Best of 2026 Science roundup gathers the discoveries that made readers stop scrolling. In each one, something familiar became something new, and shows how far invention and discovery can go when we let our curiosity lead. PET is in water bottles, food packaging, and flexible electronics. It’s made from fossil fuels, breaks down into microplastics, and carries chemicals linked to inflammation and cell damage. Researchers have been trying to replace it for years. Most bio-based alternatives couldn’t handle heat or stretching at an industrial scale. A team from the University of Connecticut and Purdue University has now built one that can. Their material is a polycarbonate derived from cannabidiol (CBD), the main compound in hemp flowers. It stretches to 1,600 percent of its original size. It stays hard and dry when submerged in boiling water. It can be melted and reshaped using existing manufacturing equipment. What makes this different The glass transition temperature is the point at which a plastic becomes workable. Most bio-based plastics can’t reach it without losing structural integrity. This one does. “Very few, if any, plastics made from natural resources have this quality,” says Gregory Sotzing of the University of Connecticut, one of the authors of the study. The hemp material also replaces bisphenol-A (BPA), a chemical in current polycarbonate plastics classified as an endocrine disruptor. CBD fills the same structural role without the health risk. “The hope here is that cannabidiol can take the place of bisphenol-A found in today’s processed plastics,” Sotzing says. Earlier attempts at bio-based alternatives ran into a wall at the production stage: the catalysts required high temperatures and were difficult to remove, making large-scale manufacturing impractical. The team resolved that by developing a...",
-        "imageUrl": "https://www.optimistdaily.com/wp-content/uploads/185829767_m.jpg"
-      },
-      "score": 5,
-      "category": "science",
-      "reason": "Hemp plastic rivaling PET is promising but no scale yet",
-      "keptOn": "2026-12-29"
-    },
-    {
-      "item": {
-        "id": "ff017373c33d",
-        "title": "Cancer-fighting bacteria: how engineered microbes could “eat” tumors from the inside out",
-        "url": "https://www.optimistdaily.com/2026/12/cancer-fighting-bacteria-how-engineered-microbes-could-eat-tumors-from-the-inside-out-2/",
-        "sourceId": "optimist-daily",
-        "sourceName": "The Optimist Daily",
-        "rssCategories": [
-          "Best of 2026",
-          "Health",
-          "Medicine",
-          "Science",
-          "Technology",
-          "bacteria eat tumors",
-          "Clostridium sporogenes therapy",
-          "engineered bacteria cancer treatment",
-          "oxygen tolerant bacteria tumor",
-          "preclinical cancer therapy innovation",
-          "quorum sensing synthetic biology",
-          "tumor hypoxia bacteria",
-          "University of Waterloo cancer research"
-        ],
-        "publishedAt": "2026-12-29T00:00:01.000Z",
-        "description": "BY THE OPTIMIST DAILY EDITORIAL TEAM Where does a breakthrough come from? This year the answer was often something we’d overlooked or dismissed. Our Best of 2026 Science roundup gathers the discoveries that made readers stop scrolling. In each one, something familiar became something new, and shows how far invention and discovery can go when […] Cancer-fighting bacteria: how engineered microbes could “eat” tumors from the inside out first appeared on The Optimist Daily: Making Solutions the News.",
-        "detail": "BY THE OPTIMIST DAILY EDITORIAL TEAM Where does a breakthrough come from? This year the answer was often something we’d overlooked or dismissed. Our Best of 2026 Science roundup gathers the discoveries that made readers stop scrolling. In each one, something familiar became something new, and shows how far invention and discovery can go when we let our curiosity lead. Cancer treatment has no shortage of big ideas, but this one has a certain dark charm: send in bacteria that thrive where healthy human cells struggle, then let them chew through a tumor’s interior. A research team led by the University of Waterloo is working on a therapy concept that uses engineered bacteria to infiltrate solid tumors and consume them from the inside out. The organism at the center of the project is Clostridium sporogenes, a soil bacterium that only grows in environments with absolutely no oxygen. Conveniently (for the bacteria, less so for us), the core of many solid, cancerous tumors contains dead cells and becomes oxygen-free, creating an ideal pocket for C. sporogenes to multiply. “Bacteria spores enter the tumor, finding an environment where there are lots of nutrients and no oxygen, which this organism prefers, and so it starts eating those nutrients and growing in size,” said Dr. Marc Aucoin , a chemical engineering professor at Waterloo. “So, we are now colonizing that central space, and the bacterium is essentially ridding the body of the tumor.” Why tumors make a good hideout for these microbes Solid tumors often develop a harsh internal geography: the center gets starved of oxygen, while the outer rim sits closer to blood supply and retains some. That matters because Clostridium sporogenes does well in the oxygen-free middle, then runs into trouble as it reaches the edges. That’s the problem the Waterloo team is working to solve. When these cancer-eating microbes push toward the tumor’s outer boundary, they encounter low levels of oxygen and die before they can finish the...",
-        "imageUrl": "https://www.optimistdaily.com/wp-content/uploads/109015116_m.jpg"
-      },
-      "score": 5,
-      "category": "health",
-      "reason": "Engineered tumor-eating bacteria, early and no stated effect",
-      "keptOn": "2026-12-29"
-    },
-    {
-      "item": {
-        "id": "b8840b6eecaa",
-        "title": "New blood test can detect changes associated with Alzheimer's disease",
-        "url": "https://www.npr.org/2026/12/28/nx-s1-6019546-e1/new-blood-test-can-detect-changes-associated-with-alzheimers-disease",
-        "sourceId": "npr-health",
+        "id": "1f41cef60bbc",
+        "title": "Spacewalk to replace faulty pump on ISS successful",
+        "url": "https://www.npr.org/2026/12/29/nx-s1-6095121/spacewalk-to-replace-faulty-pump-on-iss-successful",
+        "sourceId": "npr-science",
         "sourceName": "NPR",
         "rssCategories": [],
-        "publishedAt": "2026-12-28T22:04:32.000Z",
-        "description": "Brain changes associated with Alzheimer's disease can be detected by a new type of blood test -- and a growing number of patients are asking their doctors about it."
-      },
-      "score": 5,
-      "category": "health",
-      "reason": "New Alzheimer's blood test; promising but narrow and early",
-      "keptOn": "2026-12-29"
-    },
-    {
-      "item": {
-        "id": "c1e338e4e327",
-        "title": "Trump's attempts to prop up coal aren't working",
-        "url": "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/",
-        "sourceId": "ars-science",
-        "sourceName": "Ars Technica",
-        "rssCategories": [
-          "Science",
-          "coal",
-          "electricity",
-          "Energy",
-          "gas",
-          "nuclear",
-          "solar",
-          "US Grid",
-          "Wind"
-        ],
-        "publishedAt": "2026-12-28T21:06:04.000Z",
-        "description": "Coal is down over 6% from a year ago, with wind and solar still expanding.",
-        "detail": "Last week, the US Energy Information Administration released its latest report on the state of the US power grid. The report is based on data that runs through October 2026, and so should provide a pretty clear picture of what the year as a whole looked like. The data show a strong growth in demand, with power use up three percent compared to the same period a year before. The added demand is being met by a mix of generating sources—though despite the Trump administration's promises, coal use is down by over six percent, dropping it to just 15 percent of the overall generation. (You can always find the most recent month's data, along with links to past months, at the EIA website .) If you look at the fraction of the grid derived from each source of power, then not a lot has changed compared to the same period a year before. Natural gas, nuclear, hydro, and wind were all within a fraction of a percent of where they were the year prior, with any apparent differences due rounding to the nearest integer. The exceptions are solar, which is up over a percent, and coal, which is down by 1.5 percent. Read full article Comments",
-        "imageUrl": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2210570481.jpg"
-      },
-      "score": 5,
-      "category": "energy",
-      "reason": "Real coal decline, but politically framed and modest in tone",
-      "keptOn": "2026-12-29"
-    },
-    {
-      "item": {
-        "id": "e93b1e08290a",
-        "title": "Rapid, Single-Shot Learning Mechanism Discovered in the Neocortex",
-        "url": "https://neurosciencenews.com/neocortex-neuroplasticity-learning-neuroscience-32519/",
-        "sourceId": "neuroscience-news",
-        "sourceName": "Neuroscience News",
-        "rssCategories": [
-          "Featured",
-          "Neuroscience",
-          "adult learning",
-          "brain research",
-          "learning",
-          "MIT",
-          "neocortex",
-          "neuoplasticity",
-          "neurobiology",
-          "neurogenesis",
-          "synaptic plasticity",
-          "visual neuroscience"
-        ],
-        "publishedAt": "2026-12-28T20:06:05.000Z",
-        "description": "Researchers report that the adult neocortex can rewire itself far faster than previously believed. Using recordings and optogenetics in mice, the team found that layer 5 visual cortex neurons use behavioral timescale synaptic plasticity (BTSP), driven by long-lasting plateau potentials, to rapidly learn new reward associations.",
-        "imageUrl": "https://neurosciencenews.com/files/2026/12/neocortex-learning-synaptic-plasticity-neuroscience-1155x770.jpg"
+        "publishedAt": "2026-12-29T20:40:14.000Z",
+        "description": "Astronauts Joshua Kutryk and Anil Menon have completed a spacewalk — their third in the last week — to repair a cooling system that failed last week on the International Space Station.",
+        "imageUrl": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1920x1280+0+0/resize/1920x1280!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F3a%2F0e%2F9f737717425bb77a4d51821e429e%2Fiss075e0330117-large.jpg"
       },
       "score": 5,
       "category": "science",
-      "reason": "Mouse brain learning mechanism; real but not vivid",
-      "keptOn": "2026-12-29"
+      "reason": "Successful spacewalk repair; ordinary mission event, few people affected",
+      "keptOn": "2026-12-30"
     },
     {
       "item": {
-        "id": "540d2ffd62db",
-        "title": "New Year’s Resolutions Work Better Than You Think",
-        "url": "https://neurosciencenews.com/new-years-resolutions-persistence-psychology-32517/",
-        "sourceId": "neuroscience-news",
-        "sourceName": "Neuroscience News",
+        "id": "0d48d17d0575",
+        "title": "Buildings Reflect Early Christian Life in Dendera",
+        "url": "https://archaeology.org/news/2026/12/29/buildings-reflect-early-christian-life-in-dendera/",
+        "sourceId": "archaeology-magazine",
+        "sourceName": "Archaeology Magazine",
         "rssCategories": [
-          "Featured",
-          "Neuroscience",
-          "Psychology",
-          "brain research",
-          "neurobiology",
-          "New Years resolutions",
-          "Stockholm University"
+          "News",
+          "Coptic",
+          "Dendera",
+          "Egypt",
+          "mud brick"
         ],
-        "publishedAt": "2026-12-28T19:35:18.000Z",
-        "description": "New Year's resolutions are far more successful than their reputation suggests. A new study tracked resolutions across 2024 and 2025 and found that 59.4% of year-end respondents were still largely sticking to their goals after 12 months, highlighting the value of a patient, long-term approach.",
-        "imageUrl": "https://neurosciencenews.com/files/2026/12/Why-Adding-a-Habit-Beats-Quitting-One-for-Resolutions-1155x770.jpg"
+        "publishedAt": "2026-12-29T19:00:00.000Z",
+        "description": "DENDERA, EGYPT—The Egyptian Gazette reports that excavations conducted by Ain Shams University and the Supreme...",
+        "detail": "DENDERA, EGYPT—The Egyptian Gazette reports that excavations conducted by Ain Shams University and the Supreme Council of Antiquities at the site of Dendera have revealed mudbrick buildings and artifacts that are offering new insight into the city’s early Christian life. Dendera became the region’s episcopal seat in the fourth century A.D. —the site contains remnants of a significant basilica dating to that era—but little else is known about its Coptic past. The team recently unearthed a large residential building seemingly connected with religious facilities and services. Several small rooms still contain painted red and white decoration on their walls and floors. Amphoras, a possible wine storage basin, and evidence of ceramic production were also recovered from the complex. Additionally, archaeologists found other features and objects across the site that attest to Dendera’s long and diverse history, including an Old Kingdom pottery kiln, inscriptions bearing the names of King Senusret I and Ptolemy II, and a Roman-era shrine. For more on Coptic Egypt, go to “ Divine Initiation .” Inscription, Dendera, Egypt",
+        "imageUrl": "https://archaeology.org/wp-content/uploads/2026/12/News-20261229-Egypt-Dendera-Inscription.jpg"
       },
       "score": 5,
-      "category": "wellbeing",
-      "reason": "Resolution study with a number, but ordinary and not striking",
-      "keptOn": "2026-12-29"
+      "category": "learning",
+      "reason": "Archaeology find with little vivid detail",
+      "keptOn": "2026-12-30"
     },
     {
       "item": {
-        "id": "16cd13554156",
-        "title": "China launches first single-track passenger railway designed for 124-mph trains",
-        "url": "https://interestingengineering.com/transportation/china-124-mph-railway-bayanhot-yinchuans",
-        "sourceId": "interesting-engineering",
-        "sourceName": "Interesting Engineering",
-        "rssCategories": [
-          "Transportation"
-        ],
-        "publishedAt": "2026-12-28T19:28:21.000Z",
-        "description": "China has started operating a new railway linking Yinchuan in the Ningxia Hui autonomous region...",
-        "detail": "China has started operating a new railway linking Yinchuan in the Ningxia Hui autonomous region with the Inner Mongolian city of Bayanhot. Chinese media said that this is the country’s first single-track passenger railway with a maximum train speed of 124 miles per hour. The Yinba Railway diverges from the Baotou-Yinchuan high-speed rail. From Yinchuan Station, the railway passes over the Helan Mountains and enters Alxa Left Banner of the Alxa League in Inner Mongolia and terminates at Bayanhot Station. The main line is about 69 miles long and has a maximum speed of 124 miles per hour. There are three stations along the railway: Yinchuan, an existing station, and two newly built stations, Barunbieli and Bayanhot. With the new railway, Bayanhot can be directly linked to Yinchuan by rail and travel time between the two locations has been reduced. Three daily train services to connect Bayanhot and Yinchuan Railway officials plan to run three sets of multiple unit trains per day in the early stages of operation. One of these will cross administrative boundaries. Travel time from Bayanhot to Yinchuan is expected to be under 50 minutes, significantly quicker than the about two hours required before the railway’s opening. Passengers can then transfer to further trains to travel to other locations. The quickest travel time from Bayanhot to Hohhot (with change at Yinchuan) is 4 hours 36 minutes. Fastest travel times to Lanzhou and Xi’an are 3 hours 50 minutes. To meet diverse travel requirements, railway officials have also set up a flexible discount and differentiated market-based pricing mechanism. Detailed information on ticket prices can be obtained via China’s railway 12306 website on the Yinba Railway. Three sets of trains per day provide the initial service and the travel times indicate how passengers can use Yinchuan as a transfer point. The new railway provides further travel options for people in the area and those needing to transfer between trains. Trains will...",
-        "imageUrl": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/IE-ABxKK-29-1.jpg"
-      },
-      "score": 5,
-      "category": "progress",
-      "reason": "Real new railway, but regional and ordinary; slow-day only",
-      "keptOn": "2026-12-29"
-    },
-    {
-      "item": {
-        "id": "da56318fbabb",
-        "title": "Antarctic air bubbles reveal a 500-year lag between temperature and CO₂ peaks during past warmings",
-        "url": "https://phys.org/news/2026-12-antarctic-air-reveal-year-lag.html",
-        "sourceId": "physorg",
-        "sourceName": "Phys.org",
-        "rssCategories": [
-          "Weather & Climate"
-        ],
-        "publishedAt": "2026-12-28T19:00:06.000Z",
-        "description": "During the major deglaciations of the past, roughly 500 years elapsed between the peak temperature in Antarctica and the peak in atmospheric CO₂ concentration. Without calling into question the role of CO₂ in today's human-induced warming, these new results from research led by CNRS scientists suggest that natural carbon reservoirs kept responding to the initial warming for several centuries. The results are the subject of two studies published on Dec. 21 in Nature Communications.",
-        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/a-gloved-hand-holds-a.jpg"
-      },
-      "score": 5,
-      "category": "science",
-      "reason": "Interesting climate finding, but technical and not vivid",
-      "keptOn": "2026-12-29"
-    },
-    {
-      "item": {
-        "id": "80f25af05ba5",
-        "title": "New Law Aims to Protect Californians from an AI Doom Loop. Here’s How",
-        "url": "https://ww2.kqed.org/news/2026/12/28/new-law-aims-to-protect-californians-from-an-ai-doom-loop-heres-how/",
-        "sourceId": "kqed",
-        "sourceName": "KQED",
-        "rssCategories": [],
-        "publishedAt": "2026-12-28T19:00:00.000Z",
-        "description": "State regulators have been discussing special electrical rates and rules for data centers since April. A new law forces them to wrap it up.",
-        "detail": "This story was originally published by CalMatters . Sign up for their newsletters. A new law requires state utility regulators to finally act on a topic that is increasingly upsetting Californians: the proliferation of data centers . Data centers are windowless facilities that hold hundreds of rack-mounted computers, which stream your favorite Netflix show, facilitate your office-gossip chats and compile information for your favorite artificial intelligence chatbot. They need gobs of electricity, not just for the computers but also for air conditioners that keep them from overheating. Californians take issue with how data centers can harm the environment and, perhaps most of all, how they could drive up residential electric bills. An aerial view of buildings in the Alviso neighborhood of San José that Google is converting into data centers for internal research. (Martin do Nascimento/KQED) Local utilities have to spend money to wire up and acquire electricity for the facilities; Pacific Gas & Electric has disclosed that data centers account for roughly two-thirds of recent grid interconnection requests. The California Public Utilities Commission is already in the process of forcing data center builders to pick up more of the tab. Or more precisely, commissioners are talking about how they will eventually change how utilities charge for electricity. They have been talking since April. Worried the proceedings could drag on too long, Los Angeles Assemblymember Rick Zbur wrote the new law in part to, as the Democrat diplomatically put it in an interview, “provide a firm deadline to complete that rulemaking so it can’t take one more year.” His bill was signed alongside a similar measure that emerged from the state Senate, co-authored by Democrats Steve Padilla of Chula Vista and Jerry McNerney of Stockton. “ These are commonsense things we need to do. ” -Assemblymember Rick Zbur, D-Los Angeles In addition to speeding up rulemaking, the legislators also want to make sure...",
-        "imageUrl": "https://cdn.kqed.org/wp-content/uploads/sites/10/2026/12/083126_DATA-CENTERS_AHK_CM_21-e9a2e92a.jpg"
-      },
-      "score": 5,
-      "category": "energy",
-      "reason": "Regulatory deadline rule, procedural and mostly ordinary",
-      "keptOn": "2026-12-29"
-    },
-    {
-      "item": {
-        "id": "8d0e31c598e1",
-        "title": "Conservationists are turning to AI to count Arctic beluga whales from the sky",
-        "url": "https://www.earth.com/animals/conservationists-are-turning-to-ai-to-count-arctic-beluga-whales-from-the-sky/",
+        "id": "4378b83f441c",
+        "title": "At a remote atoll, green turtles and seagrass are testing the limits of coexistence",
+        "url": "https://www.earth.com/animals/seagrass-grazed-down-by-green-turtles-can-still-recover-when-most-turtles-are-kept-away/",
         "sourceId": "earth-com",
         "sourceName": "Earth.com",
         "rssCategories": [
           "Animals"
         ],
-        "publishedAt": "2026-12-28T18:40:14.000Z",
-        "description": "A new AI model spots Arctic beluga whales and hard-to-see calves in aerial drone photos while needing 5 to 10 times less human-labeled data",
-        "detail": "Teaching a computer to find beluga whales in drone photos usually starts with experts drawing a box around every whale in thousands of images. A new study suggests much of that hand labeling may not be needed. Software that learned from only 34 labeled photos, plus thousands of unlabeled ones, found 27.8% of the beluga calves in a set of test images. A conventional program trained on the same 34 photos found 1.3%. Engineers and marine scientists at Florida Atlantic University (FAU) did the work. Mohammed G. Al-Jassani, a Ph.D. student there, is the first author, and Hanqi Zhuang, a professor in FAU’s College of Engineering and Computer Science , is the senior author. The FAU group worked with colleagues at Fisheries and Oceans Canada and the University of Manitoba . Even when it was trained on 1,709 labeled photos, the software still missed about a quarter of the calves. It was tested only on belugas. Video : Beluga whales in the High Arctic in summer. Credit: Greg O’Corry-Crowe and Cortney Watt, Arctic Whale Research Program, FAU/DFO Why calves are hard to count Researchers monitor beluga whales to follow their migrations and how they respond to environmental change in the Arctic . The presence of calves is one sign of whether a population is reproducing well. Calves are the hardest belugas to find from the air. They’re smaller than adults, there are fewer of them, and they vary more in how they look. “[The technology] gives us the potential to look across far more images and observations than we could realistically process by hand, allowing us to better understand where belugas are, how they move, how successfully they reproduce and how those patterns are changing,” Greg O’Corry-Crowe, a co-author and research professor at FAU’s Harbor Branch Oceanographic Institute , said in a university news release. Drones flown by the team filmed belugas over coastal Arctic waters in the summers of 2022 and 2023, when the whales gather in shallow estuaries to molt and give...",
-        "imageUrl": "https://cff2.earth.com/media-2026/2026/12/27154946/5767-beluga-calves.jpg"
+        "publishedAt": "2026-12-29T19:00:00.000Z",
+        "description": "Green turtles can graze seagrass thin, but fenced-off patches on a remote atoll grew back far denser in just over two years.",
+        "detail": "Green turtles are one of conservation’s rare success stories, and their numbers are stable or increasing in much of the world. But turtles eat seagrass. On one remote coral atoll, they’re grazing the meadows so hard that the seagrass stays thin year after year. A new study suggests those meadows can still recover. After just over two years, seagrass grew much denser in patches where cages reduced turtle grazing. They had more shoots, larger leaves and considerably more roots and buried stems below the sand. Researchers at Edith Cowan University in Western Australia carried out the experiment in partnership with members of the island community. Caitlyn O’Dea, a PhD candidate at the university’s Centre for Marine Ecosystems Research , is the lead author. The aim was to find out whether seagrass had the capacity to recover once it was given a bit of protection. “And very quickly we realized that it did,” O’Dea said. Where green turtles thrive The study was conducted in the Cocos Keeling Islands , a group of 27 coral islands in the Indian Ocean. Some 600 people live there. The islands lie about 1,300 miles (2,100 kilometers) northwest of mainland Australia. Seagrass provides food, shelter and a nursery for a wide range of marine life and is in decline worldwide . The islanders call it lumut. In this lagoon, it shelters the young of over 70 species of fish and invertebrates. In the 1990s, seagrass covered between 10% and 75% of the lagoon floor. Earlier work estimated that some 80% of the lagoon’s seagrass had been lost between 2006 and 2018. The likely causes were warming seas, poor water clarity and grazing. The seagrass hasn’t vanished, though. It still grows over most of its former range, just very thinly. It now covers 1% to 5% of the seabed, and what remains is predominantly one species, Thalassia hemprichii . The green turtles , locally known as penyu, have gone the other way. They were hunted by the islanders for food from the 1820s until the mid-1980s. Since...",
+        "imageUrl": "https://cff2.earth.com/media-2026/2026/12/28051211/green-turtle.jpg"
       },
       "score": 5,
-      "category": "animals",
-      "reason": "Clever AI counting method, but scale and striking result are",
-      "keptOn": "2026-12-29"
+      "category": "planet",
+      "reason": "Seagrass regrowth on one atoll; real but small scale",
+      "keptOn": "2026-12-30"
     },
     {
       "item": {
-        "id": "b2d390cad3ee",
-        "title": "First Surgery for Neuralink Pivotal Trial for ALS Patients Performed at The Miami Project to Cure Paralysis at University of Miami Miller School of Medicine",
-        "url": "https://news.med.miami.edu/university-miami-neuralink-als-trial/",
-        "sourceId": "university-of-miami-health",
-        "sourceName": "University of Miami Health",
+        "id": "80625dcf385e",
+        "title": "Rare Votive Stele Depicting Mesopotamian Moon God Identified in Turkey",
+        "url": "https://archaeology.org/news/2026/12/29/rare-votive-stele-depicting-mesopotamian-moon-god-identified-in-turkey/",
+        "sourceId": "archaeology-magazine",
+        "sourceName": "Archaeology Magazine",
         "rssCategories": [
-          "Research and Innovation",
-          "brain-computer interface",
-          "Department of Neurological Surgery",
-          "Dr. Allan D. Levi",
-          "Dr. Jonathan Jagid",
-          "Dr. Michael Ivan",
-          "Dr. W. Dalton Dietrich III",
-          "Neuralink",
-          "neurological surgery",
-          "spinal cord injuries",
-          "technology",
-          "The Miami Project to Cure Paralysis"
-        ],
-        "publishedAt": "2026-12-28T18:22:24.000Z",
-        "description": "University of Miami neurosurgeons perform the first Neuralink LINK Pivotal Study implantation, advancing brain-computer interface research for ALS.",
-        "detail": "First U.S. Pivotal trial for an implantable brain-computer interface aims to enable ALS patients to control external devices with their thoughts. The Neuralink team: Drs. Jonathan Jagid, Allan Levi, Michael Ivan and Seth Tigchelaar. Earlier this month, the first participant in the LINK Pivotal Study received a Neuralink implant at The Miami Project to Cure Paralysis and the Department of Neurological Surgery at the University of Miami Miller School of Medicine. LINK is the first pivotal trial for an implantable brain-computer interface (BCI) in the United States. The LINK study is evaluating the safety and effectiveness of the N1 System: a fully implanted BCI that is placed in the motor cortex with the R1 Robot and designed to enable users to control digital devices with their thoughts. The Miami Project/Miller School is one of three sites in the United States to offer this experimental treatment. The procedure was performed by Jonathan Jagid, M.D., who is the principal investigator for LINK at the Miller School, professor in the Departments of Neurological Surgery, Neurology, Orthopedics and Rehabilitation Medicine and faculty at The Miami Project, and was assisted by Michael Ivan, M.D., professor of neurosurgery at the Miller School. This follows 10 prior Neuralink implantations completed at the University of Miami/The Miami Project as part of Neuralink’s early feasibility studies. “For decades, our ability to restore function in individuals living with profound neurological disabilities has been limited by the constraints of biology,” Dr. Jagid said. “This new technology offers us an unprecedented opportunity to transcend those limitations. What makes this technology so remarkable is not simply the sophistication of its engineering, but its potential to restore independence, autonomy and a sense of possibility to individuals who have lost so much. We are no longer simply imagining the future of restorative neuroscience. We are actively shaping it.” Miami...",
-        "imageUrl": "https://i0.wp.com/news.med.miami.edu/wp-content/uploads/2026/12/img-UM-Neuralink-team.jpg?fit=1024%2C587&ssl=1"
-      },
-      "score": 5,
-      "category": "health",
-      "reason": "First implant in one trial; early, limited reach",
-      "keptOn": "2026-12-29"
-    },
-    {
-      "item": {
-        "id": "b60ef01555e7",
-        "title": "First infrared detection of class of carbon-based molecules offers new insights into the life cycle of stars",
-        "url": "https://phys.org/news/2026-12-infrared-class-carbon-based-molecules.html",
-        "sourceId": "physorg",
-        "sourceName": "Phys.org",
-        "rssCategories": [
-          "Stellar Astronomy"
-        ],
-        "publishedAt": "2026-12-28T18:00:06.000Z",
-        "description": "A Chapman University researcher is helping advance our understanding of the chemistry of the universe after using observations from NASA's James Webb Space Telescope (JWST) to identify evidence of a class of carbon-based molecules not previously detected in space at infrared wavelengths.",
-        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/first-infrared-detecti.jpg"
-      },
-      "score": 5,
-      "category": "science",
-      "reason": "Space chemistry detection, real but niche and jargon-heavy",
-      "keptOn": "2026-12-29"
-    },
-    {
-      "item": {
-        "id": "eb36cc00212c",
-        "title": "Scientists uncover natural safety mechanism in cancer-fighting immune cells",
-        "url": "https://medicalxpress.com/news/2026-12-scientists-uncover-natural-safety-mechanism.html",
-        "sourceId": "medicalxpress",
-        "sourceName": "Medical Xpress",
-        "rssCategories": [],
-        "publishedAt": "2026-12-28T17:40:04.000Z",
-        "description": "UCLA scientists have uncovered a biological mechanism that helps explain why a promising type of cancer immunotherapy may be safer than conventional CAR T cell therapy without sacrificing its ability to fight cancer. The researchers found that genetically engineered natural killer T cells, known as CAR-NKT cells, have a natural ability to recognize and eliminate overactive immune cells called macrophages that drive cytokine release syndrome, a potentially life-threatening inflammatory response associated with cellular immunotherapy. The findings are published in Nature Progress Oncology.",
-        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/three-colorful-immune.jpg"
-      },
-      "score": 5,
-      "category": "health",
-      "reason": "Safer cancer cell therapy mechanism, early lab stage",
-      "keptOn": "2026-12-29"
-    },
-    {
-      "item": {
-        "id": "276eeeec79bc",
-        "title": "This Brainless Sea Anemone May Hold the Secret to How the First Brains Evolved",
-        "url": "https://www.zmescience.com/ecology/animals-ecology/this-brainless-sea-anemone-may-hold-the-secret-to-how-the-first-brains-evolved/",
-        "sourceId": "zme-science",
-        "sourceName": "ZME Science",
-        "rssCategories": [
-          "Animals",
           "News",
-          "brain evolution",
-          "cnidarians",
-          "evolutionary biology",
-          "marine biology",
-          "Nematostella vectensis",
-          "nervous system",
-          "neurons",
-          "neuroscience",
-          "sea anemones"
+          "Gre Filla",
+          "Mesopotamia",
+          "Moon God",
+          "relief sculpture",
+          "Sanliurfa",
+          "Sin",
+          "Turkey"
         ],
-        "publishedAt": "2026-12-28T17:16:02.000Z",
-        "description": "The building blocks of complex nervous systems may be far older than brains themselves.",
-        "imageUrl": "https://cdn.zmescience.com/wp-content/uploads/2026/12/feat-2.jpg"
+        "publishedAt": "2026-12-29T18:30:00.000Z",
+        "description": "GRE FILLA, TURKEY—Türkiye Today reports that a rare Roman-era votive stele depicting a Mesopotamian god...",
+        "detail": "GRE FILLA, TURKEY— Türkiye Today reports that a rare Roman-era votive stele depicting a Mesopotamian god was uncovered at Gre Fılla, an archaeological mound in Diyarbakir Province. The second-century A.D. monument, which stands three feet tall and measures two feet wide, features a central figure framed by columns and a shell-shaped arch. While the artwork is damaged and contains no inscription indicating who it might represent, research by Dicle University archaeologist Ahmet Emirhan Bulut suggests that it portrays the moon god Sin. Bulut identified two crescent moons carved into the limestone block that are commonly associated with the deity. The relief is also similar in design to one that was previously discovered in nearby Şanlıurfa and is known to represent Sin. The moon god was one of the most celebrated deities throughout northern Mesopotamia and was particularly worshipped at the site of Harran in southeastern Turkey. The newly discovered object is just the second known Roman-period sculptural depiction of Sin in human form, and the first ever found in present-day Turkey. Read the original scholarly article about this research in the journal Adalya . To read about a rock relief with a carving of Sin, go to “ Assyrian Soft Power .”"
       },
       "score": 5,
-      "category": "science",
-      "reason": "Interesting evolution research, but no clear scale or result yet",
-      "keptOn": "2026-12-29"
+      "category": "learning",
+      "reason": "Rare stele find, modest and ordinary",
+      "keptOn": "2026-12-30"
     },
     {
       "item": {
-        "id": "034e9342a9ec",
-        "title": "Selections from 2026: A Second Young Planet Around WISPIT 2",
-        "url": "https://aasnova.org/2026/12/28/selections-from-2026-a-second-young-planet-around-wispit-2/",
-        "sourceId": "aas-nova",
-        "sourceName": "AAS Nova",
+        "id": "ad201e2f8808",
+        "title": "Robot monitors 30-minute aerosol chemotherapy session to protect hospital staff",
+        "url": "https://interestingengineering.com/ai-robotics/china-humanoid-robot-chemotherapy-watch",
+        "sourceId": "interesting-engineering",
+        "sourceName": "Interesting Engineering",
         "rssCategories": [
-          "Features",
-          "Highlights",
-          "direct imaging",
-          "exoplanets",
-          "protoplanetary disks",
-          "spectroscopy"
+          "AI and Robotics"
         ],
-        "publishedAt": "2026-12-28T17:00:51.000Z",
-        "description": "Researchers confirmed the discovery of the massive protoplanet WISPIT 2c, making the WISPIT 2 planetary system just the second system with two directly imaged protoplanets.",
-        "detail": "Editor’s Note: For the remainder of 2026, we’ll be looking at a few selections that we haven’t yet discussed on AAS Nova from among the most-downloaded articles published in AAS journals this year. The usual posting schedule will resume on 4 January 2027. Direct Spectroscopic Confirmation of the Young Embedded Protoplanet WISPIT 2c Published March 2026 Main takeaway: Another view of WISPIT 2’s two directly imaged planets. This image combines data from the Very Large Telescope and the Large Binocular Telescope. [Lawlor et al. 2026] Chloe Lawlor (University of Galway) and coauthors confirmed the discovery of a second young, massive protoplanet around the star WISPIT 2. The newfound planet, WISPIT 2c, has a mass of 8–12 Jupiter masses and orbits at 14 au from its host star. (If placed in our solar system, this would put it about halfway between Saturn and Uranus.) This discovery makes the WISPIT 2 planetary system only the second system with more than one directly imaged giant protoplanet. Why it’s interesting: WISPIT 2 is a Sun-like star that is only 5 million years old. WISPIT 2c is still embedded within the disk of gas and dust that encircles the star, and the team has estimated the planet’s temperature at 1,500–2,600K and its radius at 0.91–2.2 Jupiter radii. The young age of the star and high temperature of the planet suggest that we are seeing the early stages of planet formation in this system, demonstrating how giant planets like those in our own solar system form and grow. More on the WISPIT 2 system: In 2025, researchers searching for planets around Sun-like stars through the WIde Separation Planets In Time (WISPIT) survey reported their direct-imaging discovery of a 5-Jupiter-mass baby planet orbiting WISPIT 2 at a distance of 57 au. After this discovery, the authors suspected that WISPIT 2 hosted a second planet, and they performed follow-up observations with the Very Large Telescope (VLT) and the VLT Interferometer to confirm this suspicion. Part of the...",
-        "imageUrl": "https://aasnova.org/wp-content/uploads/2026/12/eso2604b.jpg"
+        "publishedAt": "2026-12-29T18:10:40.000Z",
+        "description": "A humanoid robot monitored a patient receiving aerosol chemotherapy for around half an hour while...",
+        "detail": "A humanoid robot monitored a patient receiving aerosol chemotherapy for around half an hour while medical personnel remained outside the treatment room, and there were no medication leaks, according to Chongqing University Cancer Hospital. However, the hospital reported just one case, and the robot did not perform the surgery. The treatment is called pressurized intraperitoneal aerosol chemotherapy (PIPAC). It converts cancer drugs into a mist which is then used to treat cancer that has spread to the lining of the abdomen (peritoneum). Doctors conducted an initial keyhole operation to examine the abdomen, then attached the PIPAC apparatus and confirmed an airtight seal before leaving the treatment area. The Chinese humanoid robot then took over the watch inside the room. The patient recovered well from treatment and was released from hospital. Staff have traditionally stayed in the room in high-level protective gear during the treatment, according to the hospital. Training the Chinese humanoid robot Leaks pose important risks during PIPAC because they can reduce the treatment’s effectiveness and expose medical staff to cancer medications, according to Science and Technology Daily . To transfer responsibility for monitoring to a robot, a group at the hospital collaborated with the Jialingjiang Laboratory and the Institute of Medical Robots and Intelligent Systems at Tianjin University. The group first operated the robot remotely so it could learn the procedure. A large language model, a type of AI, similar to that used in chatbots, was then added to the robot and the system was trained with actual clinical information. This enables the robot to analyze screens, sounds and aerosol conditions, and make relevant adjustments. During treatment, the robot tracked anesthesia and vital signs, ready to notify doctors of any irregularities. It also turned the PIPAC apparatus on and off, controlled both pressure and flow, and watched the tubing for leaks. The robot’s reported...",
+        "imageUrl": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/6b338c2fe4b03ebf74669698.jpg"
       },
       "score": 5,
-      "category": "science",
-      "reason": "Second protoplanet found; real discovery but roundup-style feature",
-      "keptOn": "2026-12-29"
+      "category": "health",
+      "reason": "Robot protects staff; narrow hospital tool, modest scale",
+      "keptOn": "2026-12-30"
     },
     {
       "item": {
-        "id": "1ec12e32fc7c",
-        "title": "New technology enables gut bacteria to record environmental changes in their DNA",
-        "url": "https://phys.org/news/2026-12-technology-enables-gut-bacteria-environmental.html",
-        "sourceId": "physorg",
-        "sourceName": "Phys.org",
+        "id": "23cc1782141a",
+        "title": "Eggs survive 13-meter drop thanks to sponge soaked in hydrogel",
+        "url": "https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel/",
+        "sourceId": "ars-science",
+        "sourceName": "Ars Technica",
         "rssCategories": [
-          "Biotechnology"
+          "Science",
+          "egg drop challenge",
+          "hydrogels",
+          "materials science"
         ],
-        "publishedAt": "2026-12-28T17:00:03.000Z",
-        "description": "A KAIST-led research team has developed a technology that enables gut bacteria to record their responses to dietary components and changes over time directly in their DNA, allowing researchers to track bacterial responses and evolution over time. In experiments with mice, the researchers successfully reconstructed past events in the gut using fecal samples alone. The technology could open new avenues for research into personalized nutrition and the early signs of disease. The study, led by Professor Sung Sun Yim from the Graduate School of Engineering Biology, in collaboration with Professor...",
-        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/kaist-develops-technol.jpg"
+        "publishedAt": "2026-12-29T18:10:01.000Z",
+        "description": "Five out of six times, the egg (including the yolk) was still intact after impact.",
+        "detail": "Egg drop competitions are a staple of physics classes . Students must build a device designed to hold an egg and keep it intact after being dropped from a substantial height. It's not an easy feat; most of the dropped eggs break. Future competitors might have a new material at their disposal to keep their eggs unscrambled: a low-cost hydrogel developed by researchers at Tsinghua University in China. According to a new paper published in the journal Advanced Functional Materials, soaking the hydrogel into an ordinary sponge protected an egg dropped from an impressive height of 13 meters (nearly 42 feet). Check it out: Credit: Zhuoyuan Lin et al., 2026 Credit: Zhuoyuan Lin et al., 2026 From a physics standpoint, hydrogel is a non-Newtonian fluid, in this case of the shear-thickening variety . Ketchup, for instance, is also a shear-thickening non-Newtonian fluid, which is one reason smacking the bottom of the bottle doesn’t make the ketchup come out any faster—the application of force increases its viscosity. By contrast, non-drip paint exhibits a “shear-thinning” effect, brushing on easily but becoming more viscous once it’s on the wall. A 2023 study on oobleck (a popular water-and-corn starch mixture used in science demonstrations) found that the friction between particles was critical to the liquid-to-solid transition, identifying a tipping point when the friction reached a certain level and the viscosity abruptly increased. Read full article Comments",
+        "imageUrl": "https://cdn.arstechnica.net/wp-content/uploads/2025/05/eggdrop1-1152x648-1748090954.jpg"
       },
       "score": 5,
       "category": "science",
-      "reason": "Clever gut bacteria recording tech, mice only so far",
-      "keptOn": "2026-12-29"
+      "reason": "Clever packaging trick, but a small, single-product gain",
+      "keptOn": "2026-12-30"
     },
     {
       "item": {
-        "id": "1495a2d18360",
-        "title": "3D-printed lithium-ion battery anodes made from waste solar cells, household plastics",
-        "url": "https://pv-magazine-usa.com/2026/12/28/3d-printed-lithium-ion-battery-anodes-made-from-waste-solar-cells-household-plastics/",
-        "sourceId": "pv-magazine-usa",
-        "sourceName": "pv magazine USA",
+        "id": "e64d030e9e88",
+        "title": "Unusual Double-Doored Temple Unearthed in Greece",
+        "url": "https://archaeology.org/news/2026/12/29/unusual-double-doored-temple-unearthed-in-greece/",
+        "sourceId": "archaeology-magazine",
+        "sourceName": "Archaeology Magazine",
         "rssCategories": [
-          "Research & Development",
-          "Batteries",
-          "Modules"
+          "News",
+          "ancient Greece",
+          "Corinthia",
+          "Double-door",
+          "Greek temples",
+          "Tenea"
         ],
-        "publishedAt": "2026-12-28T15:20:59.000Z",
-        "description": "Canadian researchers have developed a circular manufacturing process combining recycled silicon with waste-derived carbon nanotubes. The resulting electrodes achieved a specific capacity of up to 1,044 mAh/g and retained 73% of their capacity after 120 cycles.",
-        "detail": "A group of researchers led by Western University in Canada has developed a new method to fabricate lithium-ion battery anodes using silicon recovered from end-of-life PV cells and carbon nanotubes (CNTs) derived from household plastic waste. The proposed technique relies on 3D printing to manufacture the electrodes. “This work demonstrates a circular-materials approach to fabricating silicon-based anodes by incorporating waste-derived carbon nanotubes (CNTs) into a recycled-silicon (Si) composite,” the research group said. “The resulting materials were analyzed using scanning electron microscopy, X-ray diffraction, energy-dispersive X-ray and Raman spectroscopy. Electrochemical performance was evaluated through galvanostatic charge–discharge, cyclic voltammetry, and electrochemical impedance spectroscopy analyses.” To manufacture the anodes, the scientists mechanically fragmented and ground end-of-life crystalline silicon PV cells before sieving the material through a 32 μm mesh and purifying it via nitric acid leaching. They produced the CNTs by pyrolyzing household plastic waste at 500 C and processing the resulting hydrocarbon gases via catalytic chemical vapor deposition (CVD) at 800 C. The recycled silicon and CNTs were then incorporated into a commercial photocurable resin at a mass ratio of 80:20, with a combined solid loading of 20% relative to the resin mass. Using a commercial stereolithography (SLA) 3D printer, the team fabricated coin-shaped electrodes with a nominal diameter of 18.5 mm and a thickness of 0.9 mm. The researchers subsequently pyrolyzed the structures at 1,200 C for two hours under a nitrogen flow, converting the polymer matrix into a conductive carbon framework. The resulting electrodes were assembled into CR2032 coin half-cells and tested at a current density of 0.88 A/g within a voltage window of 0.01 V to 1.5 V. “The CNT-containing composite delivered a specific capacity of 862 mAh g−1 in the first measured cycle after formation, with..."
+        "publishedAt": "2026-12-29T18:00:00.000Z",
+        "description": "CHILIOMODI, GREECE—The Greek Ministry of Culture and Sports announced several new discoveries at ancient Tenea,...",
+        "detail": "CHILIOMODI, GREECE—The Greek Ministry of Culture and Sports announced several new discoveries at ancient Tenea, including an unusual Archaic-period temple, La Brújula Verde reports. Tenea, said to have been founded by the descendants of Trojan War prisoners, eventually grew into the most important city in the Greek Corinthia after Corinth itself. Archaeologists recently unearthed the area’s oldest temple, which dates to between 700 and 480 B.C. , at a place called Kastraki-Dafnias. It was located on a lofty 2,500-foot hilltop that provided sweeping views across the Teneans’ territory. However, the structure’s most unusual characteristic is its architectural plan. While most Greek temples contained a single main entranceway, the recently uncovered building features a double doorway on its main facade. Although experts are still unsure to which deity the structure was dedicated, temples with twin doorways were often associated with chthonic cults, oracles, and gods connected to the underworld. To read about the later history of the Corinthia, go to “ Letter from Greece: Searching for Washingtonia .”"
       },
       "score": 5,
-      "category": "science",
-      "reason": "Lab battery recycling result; striking but early and modest",
-      "keptOn": "2026-12-29"
+      "category": "learning",
+      "reason": "Temple find is interesting but small in scale",
+      "keptOn": "2026-12-30"
     },
     {
       "item": {
-        "id": "bece170f3a83",
-        "title": "Webb Telescope Brings Hidden Stars to Light",
-        "url": "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/",
-        "sourceId": "nasa",
-        "sourceName": "NASA",
-        "rssCategories": [
-          "James Webb Space Telescope (JWST)",
-          "Star Clusters"
-        ],
-        "publishedAt": "2026-12-28T15:13:01.000Z",
-        "description": "NGC 602, a star cluster in the Small Magellanic Cloud, is featured in this Dec. 18 image from NASA’s James Webb Space Telescope. This region likely began its star-formation journey 8 million years ago, when two shells of hydrogen gas crashed into one another. The first stars here began to shine 4 or 5 million...",
-        "detail": "ESA/Webb, NASA & CSA, P. Zeidler, E. Sabbi, A. Nota NGC 602, a star cluster in the Small Magellanic Cloud, is featured in this Dec. 18 image from NASA’s James Webb Space Telescope. This region likely began its star-formation journey 8 million years ago, when two shells of hydrogen gas crashed into one another. The first stars here began to shine 4 or 5 million years ago, with another burst of new stars 2 million years ago. Learn more about NGC 602. Image credit: ESA/Webb, NASA & CSA, P. Zeidler, E. Sabbi, A. Nota",
-        "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/55716231374-e720c2fe31-o.jpg?w=2016"
-      },
-      "score": 5,
-      "category": "science",
-      "reason": "Striking image of a star cluster, but no new discovery",
-      "keptOn": "2026-12-29"
-    },
-    {
-      "item": {
-        "id": "dc08b0745137",
-        "title": "Two protected Marshall Islands atolls reveal a remarkable wealth of tropical ocean life",
-        "url": "https://www.thebrighterside.news/post/two-protected-marshall-islands-atolls-reveal-a-remarkable-wealth-of-tropical-ocean-life/",
+        "id": "447df9dfedde",
+        "title": "JWST finds a new class of carbon molecules in the Jewel Bug Nebula",
+        "url": "https://www.thebrighterside.news/post/jwst-finds-a-new-class-of-carbon-molecules-in-the-jewel-bug-nebula/",
         "sourceId": "the-brighter-side-of-news",
         "sourceName": "The Brighter Side of News",
         "rssCategories": [
           "Discoveries",
           "Global Good",
           "Good News",
-          "Green Impact",
-          "Breeding",
-          "deep sea research",
-          "ecosystems",
-          "Forests",
-          "Global Good News",
-          "marshall islands",
-          "New Discoveries",
-          "Ocean Research",
-          "Reefs",
+          "Space",
+          "astrochemistry",
+          "Astronomy",
+          "carbon cycle",
+          "carbon molecules",
+          "Chapman University",
+          "Cosmology",
+          "cyano-PAHs",
+          "infrared spectroscopy",
+          "James Webb Space Telescope",
+          "Jewel Bug Nebula",
+          "JWST",
+          "molecular chemistry",
+          "NASA",
+          "NGC 7027",
+          "PAHs",
+          "planetary nebula",
           "Research",
           "Science",
-          "seabird"
+          "Space News",
+          "Stellar Evolution"
         ],
-        "publishedAt": "2026-12-28T15:07:00.000Z",
-        "description": "Bikar and Bokak surveys reveal predator-rich reefs and diverse deep-sea life, creating a baseline for monitoring these protected atolls.",
-        "detail": "Key Takeaways Surveys of Bikar and Bokak documented seabird breeding, native vegetation, predator-rich reefs and diverse deep-water communities under relatively low direct local human pressure. The 2023 expedition combined land surveys, diving, underwater video, submersible observations and deep-sea cameras to establish an ecological baseline. The protected atolls offer valuable reference systems, but introduced rats, climate pressures and unexplained differences between the sites prevent describing them as untouched. Sharks, nesting seabirds and mature native forests still coexist across two remote Marshall Islands atolls, with diverse marine communities extending into deep water. A broad survey of Bikar and Bokak documents ecological features increasingly uncommon in tropical oceans. The findings make these atolls valuable reference points for understanding coral reefs and the habitats surrounding them. First author Alan Friedlander, a marine ecologist affiliated with the University of Hawai‘i , served as Pristine Seas’ chief scientist on the expedition. The team assessed land, shallow reefs, open water and deep-sea habitats, rather than treating the visible reef as the entire ecosystem. The study appeared in Frontiers in Marine Science . Protection builds on Marshallese stewardship Bikar and Bokak are the Marshall Islands’ northernmost atolls, more than 850 kilometers north of the capital, Majuro. Bikar lies approximately 116 kilometers from Utirik, the nearest inhabited atoll; Bokak lies about 385 kilometers away. Their isolation reduces some direct local pressures, supporting their value for marine conservation . Location of Bikar and Bokak atolls in the northern Republic of the Marshall Islands. (CREDIT: Frontiers in Marine Science) Both atolls are uninhabited, but their conservation history includes human care. Friedlander credits Utirik’s community with safeguarding them for decades. The work supports Reimaanlok, meaning “looking towards the future,” a...",
-        "imageUrl": "https://www.thebrighterside.news/uploads/2026/11/oc-1.webp?auto=webp"
+        "publishedAt": "2026-12-29T17:07:00.000Z",
+        "description": "Laboratory spectra and JWST observations point to cyano-PAHs in NGC 7027, offering new clues about how complex carbon molecules survive around aging stars.",
+        "detail": "Key Takeaways JWST observations provide the first plausible infrared detection of cyano-substituted PAHs outside a cold molecular cloud. Laboratory spectroscopy and quantum-chemical calculations helped distinguish CN-PAH signatures from related deuterated PAHs. The detection remains plausible rather than definitive, but it suggests complex carbon molecules can survive in warmer, later stages of stellar evolution. Space is not chemically empty. Between stars, around young suns and inside the shells of dying stars, carbon atoms assemble into molecules that can survive for millions of years or be broken apart by radiation. Some of those molecules are familiar on Earth, while others have only recently become visible to astronomers. Now, observations from NASA’s James Webb Space Telescope have provided the first plausible infrared evidence for a previously undetected class of carbon-based molecules outside a cold molecular cloud. The suspected molecules are cyano-substituted polycyclic aromatic hydrocarbons, or CN-PAHs, and they may be present in the planetary nebula NGC 7027, known as the Jewel Bug Nebula. The research was led by Vincent Esposito, an assistant professor at Chapman University , in collaboration with scientists at NASA Ames, the HFML-FELIX laboratory in the Netherlands, the University of Mississippi, MIT and the Center for Astrophysics | Harvard & Smithsonian. The results appear in companion papers in Nature Communications and Astronomy & Astrophysics . The papers do two different jobs. One establishes the infrared fingerprints of CN-PAHs and related deuterated PAHs in the laboratory and through calculations. The other compares those reference signatures with JWST observations of NGC 7027 and finds a spectral feature consistent with CN-PAHs. A three-color Hubble Space Telescope (HST) image of the planetary nebula NGC 7027 shows the James Webb Space Telescope’s (JWST) field of view outlined by a white rectangle. The accompanying near-infrared spectrum...",
+        "imageUrl": "https://www.thebrighterside.news/uploads/2026/12/jewel-bug-nebula-e1798494745263.png?auto=webp"
       },
       "score": 5,
-      "category": "planet",
-      "reason": "Baseline surveys of protected atolls; real but ordinary",
-      "keptOn": "2026-12-29"
+      "category": "science",
+      "reason": "Molecule discovery, too technical for general readers",
+      "keptOn": "2026-12-30"
+    },
+    {
+      "item": {
+        "id": "036d8c960822",
+        "title": "A chemistry shortcut toward personalized mRNA cancer vaccines",
+        "url": "https://medicalxpress.com/news/2026-12-chemistry-shortcut-personalized-mrna-cancer.html",
+        "sourceId": "medicalxpress",
+        "sourceName": "Medical Xpress",
+        "rssCategories": [],
+        "publishedAt": "2026-12-29T17:00:01.000Z",
+        "description": "Nagoya University researchers have developed a way to produce and purify mRNA within one week without using DNA templates. An mRNA vaccine for colon cancer made using this technique slowed down tumor growth in mice. The findings have been published in the Journal of the American Chemical Society.",
+        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/a-chemistry-shortcut-t.jpg"
+      },
+      "score": 5,
+      "category": "health",
+      "reason": "Mouse cancer vaccine method, early and modest results",
+      "keptOn": "2026-12-30"
+    },
+    {
+      "item": {
+        "id": "adffa9fbe514",
+        "title": "A 150-km high-speed quantum chip network to counter cybersecurity threats posed by AI and quantum computing",
+        "url": "https://techxplore.com/news/2026-12-km-high-quantum-chip-network.html",
+        "sourceId": "techxplore",
+        "sourceName": "Tech Xplore",
+        "rssCategories": [
+          "Security"
+        ],
+        "publishedAt": "2026-12-29T16:00:03.000Z",
+        "description": "As artificial intelligence (AI) and quantum computing technologies advance rapidly, conventional encryption systems are facing growing security challenges worldwide. Countries are accelerating their transition toward post-quantum cybersecurity and their deployment of quantum encryption security measures.",
+        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/cybersecurity-4.jpg"
+      },
+      "score": 5,
+      "category": "science",
+      "reason": "Quantum network is promising but no clear scale yet",
+      "keptOn": "2026-12-30"
+    },
+    {
+      "item": {
+        "id": "e1a42b90a032",
+        "title": "China’s 300 driverless mining trucks swap batteries in 6 minutes, firms say",
+        "url": "https://interestingengineering.com/energy/china-driverless-electric-mining-trucks-batteries",
+        "sourceId": "interesting-engineering",
+        "sourceName": "Interesting Engineering",
+        "rssCategories": [
+          "Energy"
+        ],
+        "publishedAt": "2026-12-29T15:38:29.000Z",
+        "description": "China has deployed 300 cabless electric mining trucks at its Yimin open-pit coal mine in...",
+        "detail": "China has deployed 300 cabless electric mining trucks at its Yimin open-pit coal mine in Inner Mongolia. The most recent 100 trucks came into service Dec. 1, 2026. Details of the deployment were revealed at the Bauma China exhibition. A front-mounted lithium iron phosphate battery can be changed in less than six minutes, so trucks do not need to be charged and can resume work immediately. As such, China Huaneng Group and XCMG say they have established the world’s first commercialized set of autonomous 300 cabless electric mining trucks. 5G-A technology and smart systems coordinate driverless mining trucks Apart from China Huaneng Group and XCMG, the scheme also involves Huawei and State Grid Smart Internet of Vehicles. Huawei provides a 5G-Advanced (5G-A) communications system and automated control system. XCMG provides trucks and battery change facilities. Trucks, roads and a cloud system are used to optimize truck paths, loading and unloading. The trucks analyze their environment using a combination of millimeter wave radar, cameras and lidar as well as real-time navigation. A smart service provides information on truck locations to help optimize paths and minimize periods when trucks must stop. Information about the trucks varies. According to XCMG’s stock market information, the trucks have a 94-ton carrying capacity and a 568-kilowatt-hour battery. An international stock market announcement states that trucks have a 99-ton carrying capacity and a 509-kilowatt-hour battery and produce 585 kilowatts of power. Some information relating to Yimin indicates that trucks have a 564-kilowatt-hour battery. Trucks are about 34 feet long and have a 59-cubic-yard load area. They have reportedly reached speeds of 31 mph and can travel some 37 miles when fully loaded. The initial 100 trucks came into service in May 2025. By December 2026, XCMG said that the trucks had transported more than 78.5 million tons of material, equivalent to 4.5 million miles traveled. Huaneng said...",
+        "imageUrl": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/trucks-china.jpg"
+      },
+      "score": 5,
+      "category": "energy",
+      "reason": "Driverless fleet with battery swaps; ordinary, not clearly clean",
+      "keptOn": "2026-12-30"
+    },
+    {
+      "item": {
+        "id": "7f944f5ff2eb",
+        "title": "Dramatic, Colorful Scene in Orion A",
+        "url": "https://www.nasa.gov/image-article/dramatic-colorful-scene-in-orion-a/",
+        "sourceId": "nasa",
+        "sourceName": "NASA",
+        "rssCategories": [
+          "Chandra X-Ray Observatory"
+        ],
+        "publishedAt": "2026-12-29T15:23:02.000Z",
+        "description": "Orion A, a giant cloud of interstellar gas and dust, is featured in this image released on Dec. 16, 2026. Clouds like this are ideal locations for star formation. X-rays from the Chandra X-ray Observatory and ESA’s (European Space Agency) XMM-Newton (pink and purple) reveal young stars that send bursts of X-rays and strong winds out...",
+        "detail": "Orion A is a star-forming region that resembles icicles. X-ray: (Chandra) NASA/CXC/SAO, (XMM) ESA/XMM-Newton; Infrared: ESA/Webb/NASA/CSA/T. Megeath, M. Zamani; Image Processing: NASA/CXC/SAO/L. Frattare Orion A, a giant cloud of interstellar gas and dust, is featured in this image released on Dec. 16, 2026. Clouds like this are ideal locations for star formation. X-rays from the Chandra X-ray Observatory and ESA’s (European Space Agency) XMM-Newton (pink and purple) reveal young stars that send bursts of X-rays and strong winds out into the cloud complex. NASA’s James Webb Space Telescope (red, green, cyan, and blue) shows the spectacular structure of the gas that serves as the raw material for future generations of stars. See more winter-themed photos from Chandra. Image credit: X-ray: (Chandra) NASA/CXC/SAO, (XMM) ESA/XMM-Newton; Infrared: ESA/Webb/NASA/CSA/T. Megeath, M. Zamani; Image Processing: NASA/CXC/SAO/L. Frattare",
+        "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/winter-oriona-copy.jpg?w=2048"
+      },
+      "score": 5,
+      "category": "science",
+      "reason": "Striking space image, but no new finding announced",
+      "keptOn": "2026-12-30"
+    },
+    {
+      "item": {
+        "id": "f652db61012e",
+        "title": "New mapping method helps cities pinpoint sources of neighborhood air pollution",
+        "url": "https://phys.org/news/2026-12-method-cities-sources-neighborhood-air.html",
+        "sourceId": "physorg",
+        "sourceName": "Phys.org",
+        "rssCategories": [
+          "Pollution & Waste"
+        ],
+        "publishedAt": "2026-12-29T14:40:05.000Z",
+        "description": "Almost everyone on the planet is exposed to polluted air of some sort, whether from cooking over a gas stove or traveling in a city packed with fuel-burning cars, according to the World Health Organization. That exposure increases the risk of cancer, heart disease, stroke and other serious health conditions. But one major challenge to addressing urban air pollution has been collecting enough information to fully understand it at the local level, said Joshua Apte, an associate professor of civil and environmental engineering and public health at UC Berkeley.",
+        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/new-mapping-method-hel.jpg"
+      },
+      "score": 5,
+      "category": "science",
+      "reason": "Useful city air mapping tool, but early and unscaled",
+      "keptOn": "2026-12-30"
+    },
+    {
+      "item": {
+        "id": "3d9ef79b62ce",
+        "title": "New coating lets power lines carry 18% more electricity",
+        "url": "https://newatlas.com/energy/power-line-heat-shedding-coating/",
+        "sourceId": "new-atlas",
+        "sourceName": "New Atlas",
+        "rssCategories": [],
+        "publishedAt": "2026-12-29T14:28:19.000Z",
+        "description": "Heat increases electrical resistance in cables. Ironically, the cables themselves generate heat as electricity flows through them. Add the sun's heat to the mix, as is the case with overhead power lines, and things really start heating up (pun intended). Continue Reading Category: Energy, Engineering Tags: KAUST, Heating, Coatings, Power delivery",
+        "imageUrl": "https://assets.newatlas.com/dims4/default/145b389/2147483647/strip/true/crop/5664x3776+0+0/resize/1440x960!/format/webp/quality/85/?url=https%3A%2F%2Fnewatlas-brightspot.s3.ap-southeast-2.amazonaws.com%2Fcc%2F81%2Fe73254cc4ff9846693d904b0c05a%2Fsteel-lattice-utility-pylon-carrying-depositphotos-840571922-xl.jpeg"
+      },
+      "score": 5,
+      "category": "energy",
+      "reason": "Promising grid coating with 18% gain; scale not shown",
+      "keptOn": "2026-12-30"
+    },
+    {
+      "item": {
+        "id": "4fa68492d21e",
+        "title": "US Navy expands at-sea 3D printing to cut equipment repair and supply delays",
+        "url": "https://interestingengineering.com/military/us-navy-sea-3d-printing-equipment",
+        "sourceId": "interesting-engineering",
+        "sourceName": "Interesting Engineering",
+        "rssCategories": [
+          "Military"
+        ],
+        "publishedAt": "2026-12-29T14:24:24.000Z",
+        "description": "The U.S. Navy is adding new capabilities to support warships and Marines to make specific...",
+        "detail": "The U.S. Navy is adding new capabilities to support warships and Marines to make specific replacement items, avoiding weeks of waiting for supplies to be sent out via the traditional supply chain. On-board Sailors and Marines can manufacture them onboard in a matter of hours and maintain essential ship and military equipment. Parts, specialized tools and key items can be made by this group, avoiding dependence on traditional supply chain to provide such items. For forces at sea, lack of specific parts or support equipment can cause interruptions to maintenance work and affect force availability. Where appropriate, forces can use on-ship manufactured items as an alternative to waiting for items to be sent from land-based suppliers. “If we can manufacture that component aboard the ship, we can potentially eliminate weeks of waiting and get equipment operational sooner,” Gunnery Sgt. Samuel Margarini, a fabrication specialist assigned to Combat Logistics Battalion 13, 13th Marine Expeditionary Unit, said. Reverse engineering and 3D printing help create hard-to-find components Requests for parts come from ships and Marines and are analyzed to determine if items can be suitably and safely made on board. Appropriate methods, including reverse engineering, computer numerical control machining, metal and polymer 3D printing , and welding and fabrication, are then selected to create the required item. Among other items, the group has made electrical items, maintenance tools, supports and aircraft-related items on board the USS Makin Island (LHD 8), a Wasp-class amphibious ship, Margarini said . While not replacing existing Navy supply processes, on-board manufacturing provides forces with an additional resource to help overcome problems where key items cannot easily be obtained and where sending items from land would disrupt work. Forces can therefore take further control of meeting their own maintenance and other requirements without solely depending on land-supplied...",
+        "imageUrl": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/IE-ABxKK-30-1.jpg"
+      },
+      "score": 5,
+      "category": "science",
+      "reason": "Navy repair tool, clever but military and modest scale",
+      "keptOn": "2026-12-30"
+    },
+    {
+      "item": {
+        "id": "13a6de843b9e",
+        "title": "Boston's MBTA extends fare-free bus program",
+        "url": "https://www.planetizen.com/news/2026/12/139139-bostons-mbta-extends-fare-free-bus-program",
+        "sourceId": "planetizen",
+        "sourceName": "Planetizen",
+        "rssCategories": [],
+        "publishedAt": "2026-12-29T14:20:00.000Z",
+        "description": "Boston's MBTA extends fare-free bus program Christine McLaren Tue, 12/29/2026 - 06:20 Primary Image Boston's three fare-free bus routes have another lease on life, thanks to another extension of the fare-free pilot program. The fourth extension of the program since its launch in 2022, this week's extension will last for three months — albeit with no details of how it will be funded in the long term, reports the Boston Globe. \"A spokesperson for the MBTA told the Globe Monday that the city of Boston is footing the bill for the three-month extension, but deferred to the city on questions about...",
+        "detail": "Boston's MBTA extends fare-free bus program Christine McLaren Tue, 12/29/2026 - 06:20 Primary Image Boston's three fare-free bus routes have another lease on life, thanks to another extension of the fare-free pilot program. The fourth extension of the program since its launch in 2022, this week's extension will last for three months — albeit with no details of how it will be funded in the long term, reports the Boston Globe. \"A spokesperson for the MBTA told the Globe Monday that the city of Boston is footing the bill for the three-month extension, but deferred to the city on questions about how much it will cost and where the money is coming from,\" writes the Globe. Until now, the program has mostly been funded by COVID-19 relief funding. The announcement comes just days before the program was set to end at the end of the year. Geography Massachusetts Category Transportation Tags MBTA Fare-Free Transit Free Bus Boston Publication Boston Globe Publication Date Mon, 12/28/2026 - 12:00 Publication Links Boston, MBTA extend fare free program on three bus routes through end of March … View the discussion thread. 1 minute",
+        "imageUrl": "https://www.planetizen.com/files/styles/large/public/images/shutterstock_1463955566_0.jpg.webp?itok=-vPEmc0x"
+      },
+      "score": 5,
+      "category": "community",
+      "reason": "Fourth three-month extension of a pilot with unclear funding",
+      "keptOn": "2026-12-30"
+    },
+    {
+      "item": {
+        "id": "ab65b0741647",
+        "title": "Dog urine can carry signs of cancer months before a vet can find a tumor",
+        "url": "https://www.earth.com/animals/dog-urine-can-carry-signs-of-cancer-months-before-a-vet-can-find-a-tumor/",
+        "sourceId": "earth-com",
+        "sourceName": "Earth.com",
+        "rssCategories": [
+          "Animals"
+        ],
+        "publishedAt": "2026-12-29T14:14:00.000Z",
+        "description": "A urine test found a mutation tied to bladder cancer in 30 healthy-looking dogs, and 29 were diagnosed with the cancer within two years.",
+        "detail": "The most common bladder cancer in dogs is usually diagnosed after a dog starts straining to urinate or has blood in its urine. By then the cancer, called urothelial carcinoma, has often reached an advanced stage. A urine test can pick up a mutation tied to that cancer much earlier. The mutation is in a gene called BRAF. Researchers found low levels of the mutation in the urine of 30 dogs that seemed healthy. Within two years, 29 of those dogs were diagnosed with the cancer. On average, the positive urine test came 7.8 months before vets could confirm the disease with an ultrasound scan or other standard methods. Matthew Breen, a professor of comparative oncology genetics at North Carolina State University (NC State), led the study with Shelly Vaden, a professor of nephrology and urology there. The test was developed at NC State. Every dog in the study belonged to a breed with a high risk of this cancer, so the results may not apply to other dogs. A cancer of older dogs Urothelial carcinoma mostly affects older dogs , with about 95% of cases in dogs 6 years or older. The cancer occurs in every breed, but Scottish terriers , beagles, Shetland sheepdogs, and West Highland white terriers are among the breeds at higher risk. Catching it early is hard because its signs look like those of more common urinary problems. About one dog in five already has cancer that has spread by the time it’s diagnosed. Most tumors share one mutation Breen’s earlier research showed that about 85% of these tumors carry the same mutation in BRAF , a mutation that pushes cells to keep multiplying. A measurable sign of a disease, like this mutation, is called a biomarker. “This mutation is absent in healthy bladder tissue, making it a good biomarker for early cancer detection,” Breen said. The test looks for the mutation in cells that end up in a dog’s urine, so it needs only a sample the owner collects at home. Screening 956 healthy dogs With help from the American Kennel Club , the team...",
+        "imageUrl": "https://cff2.earth.com/media-2026/2026/12/26193133/6064-scottish-terrier.jpg"
+      },
+      "score": 5,
+      "category": "health",
+      "reason": "Dog urine cancer test on 30 dogs; too small",
+      "keptOn": "2026-12-30"
     }
   ]
 }
