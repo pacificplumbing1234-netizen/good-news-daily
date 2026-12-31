@@ -1,0 +1,1291 @@
+{
+  "date": "2026-12-31",
+  "generatedAt": "2026-12-31T11:13:34.079Z",
+  "stories": [
+    {
+      "id": "f67c61625a5c",
+      "slug": "wildcats-have-started-breeding-wild-in-england-after-a-centu",
+      "category": "animals",
+      "headline": "Wildcats have started breeding wild in England after a century",
+      "summary": "Wildcats have started breeding in the wild in England, a first in more than a century. Landowners quietly released 36 wildcats near Bruton in Somerset from the end of 2025, and kittens arrived this summer.",
+      "more": "Trail cameras have picked the animals up in woods within the Forest of Selwood, an ancient hunting area.",
+      "keywords": [
+        "wildcats",
+        "somerset",
+        "forest of selwood",
+        "wildlife return",
+        "england",
+        "bruton",
+        "british wildlife",
+        "wild cats"
+      ],
+      "stage": "milestone",
+      "keyNumber": {
+        "value": "36",
+        "label": "native animals released into the wild by landowners"
+      },
+      "location": {
+        "label": "Somerset, United Kingdom",
+        "countryCode": "GB",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "The Guardian",
+        "url": "https://www.theguardian.com/environment/2026/dec/31/wildcats-breed-in-english-countryside-for-first-time-in-more-than-a-century"
+      },
+      "publishedAt": "2026-12-31T07:00:45.000Z",
+      "image": {
+        "url": "https://i.guim.co.uk/img/media/54bc10d359b2b498c2a77d95c224445bb1b62d14/0_227_1075_859/master/1075.jpg?width=700&quality=85&auto=format&fit=max&s=2e332904741161054e6fb7a0d6658620",
+        "kind": "publisher",
+        "credit": "Photo: The Guardian",
+        "creditUrl": "https://www.theguardian.com/environment/2026/dec/31/wildcats-breed-in-english-countryside-for-first-time-in-more-than-a-century",
+        "alt": "Photo from the The Guardian story",
+        "width": 700,
+        "height": 559
+      },
+      "score": 8
+    },
+    {
+      "id": "9f0b5220756f",
+      "slug": "nasa-regains-science-data-from-voyager-1-after-a-computer-re",
+      "category": "science",
+      "headline": "NASA regains science data from Voyager 1 after a computer reset",
+      "summary": "Voyager 1 is sending science readings again, picked up on December 19 after over a month of gaps. Engineers reset an old onboard computer, and notes from a 1981 failure guided which settings to bring back.",
+      "more": "The spacecraft is now about 16.1 billion miles from Earth, after 49 years of flight. In November, a Canberra antenna received only an empty radio carrier, which pointed engineers to the flight data subsystem. A chip failure in 2023 had hit that same computer, and engineers moved its code to other memory spots.",
+      "keywords": [
+        "voyager 1",
+        "nasa",
+        "deep space probe",
+        "deep space network",
+        "spacecraft computer",
+        "space",
+        "canberra antenna",
+        "space and astronomy"
+      ],
+      "stage": "milestone",
+      "keyNumber": {
+        "value": "49 years",
+        "label": "of flight before the data came back"
+      },
+      "location": {
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Earth.com",
+        "url": "https://www.earth.com/space/voyager-1-sends-science-data-again/"
+      },
+      "publishedAt": "2026-12-30T22:03:50.000Z",
+      "image": {
+        "url": "https://cff2.earth.com/media-2026/2026/12/30151040/voyager-2-spacecraft-engineers-jpl-1977.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Earth.com",
+        "creditUrl": "https://www.earth.com/space/voyager-1-sends-science-data-again/",
+        "alt": "Photo from the Earth.com story",
+        "width": 1800,
+        "height": 1013
+      },
+      "score": 7
+    },
+    {
+      "id": "9955e5d12711",
+      "slug": "india-installs-record-solar-with-adani-driving-battery-growt",
+      "category": "energy",
+      "headline": "India installs record solar, with Adani driving battery growth",
+      "summary": "India added a record 44.7 gigawatts of solar power in the first 11 months of 2026. Adani Green Energy Limited's battery storage at Khavda reached 10.14 GWh, nearly half of India's grid-connected storage.",
+      "more": "Ground-mounted projects drove most of the solar growth, while rooftop systems added 11.35 GW in the first ten months. Adani Green Energy Limited's operating renewable capacity rose about 3.5 GW since end-2025, to 20.76 GW. The 2027 test is whether that output reaches buyers at peak demand, at prices they can pay.",
+      "whyItMatters": "Installed solar reached 180.54 GW by November, with wind at 59.77 GW.",
+      "keywords": [
+        "india solar",
+        "solar power",
+        "battery storage",
+        "adani green",
+        "renewable energy",
+        "khavda",
+        "wind power"
+      ],
+      "stage": "milestone",
+      "keyNumber": {
+        "value": "44.7 gigawatts",
+        "label": "solar capacity added in first 11 months"
+      },
+      "location": {
+        "label": "India",
+        "countryCode": "IN",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "CleanTechnica",
+        "url": "https://cleantechnica.com/2026/12/30/indias-solar-additions-rise-28-to-record-as-adani-leads-battery-buildout/"
+      },
+      "publishedAt": "2026-12-31T02:55:40.000Z",
+      "image": {
+        "url": "https://images.unsplash.com/photo-1679046410011-b6bf7ce71f22?ixid=M3wxMTYzMzIxfDB8MXxzZWFyY2h8MXx8c29sYXIlMjBwYW5lbHMlMjBmaWVsZHxlbnwxfDF8fHwxNzk4NzE1NjA4fDA&ixlib=rb-4.1.0",
+        "kind": "unsplash",
+        "credit": "Photo by Soren H on Unsplash",
+        "creditUrl": "https://unsplash.com/photos/a-large-solar-panel-with-a-sky-background-1PKAYeA_nZ4?utm_source=good_news_daily&utm_medium=referral",
+        "photographerUrl": "https://unsplash.com/@hosoren?utm_source=good_news_daily&utm_medium=referral",
+        "alt": "a large solar panel with a sky background",
+        "width": 4000,
+        "height": 6000
+      },
+      "score": 8
+    },
+    {
+      "id": "81ec6ef16367",
+      "slug": "xiaomi-s-new-robot-model-handles-boxes-for-20-hours-straight",
+      "category": "science",
+      "headline": "Xiaomi's new robot model handles boxes for 20 hours straight",
+      "summary": "Xiaomi has unveiled Xiaomi-Robotics-2, a general-purpose model that lets robots handle unfamiliar tasks and settings. In a 20-hour factory trial, robots powered by it folded 3,294 boxes without a break.",
+      "more": "On six hard handling tasks, it succeeded at over double the average rate of its predecessor and a rival model, π0.5. It matched those models with one-fifth of the fine-tuning data they needed. In testing, robots carried out tasks like pushing a cart, mopping a floor and picking up a parcel in places never seen in training.",
+      "keywords": [
+        "xiaomi",
+        "robot foundation model",
+        "generalist robots",
+        "box folding",
+        "factory robots",
+        "robot training data",
+        "xiaomi-robotics-2"
+      ],
+      "stage": "happening-now",
+      "keyNumber": {
+        "value": "3,294",
+        "label": "boxes folded in a 20-hour continuous run"
+      },
+      "location": {
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Interesting Engineering",
+        "url": "https://interestingengineering.com/ai-robotics/xiaomi-robotics-2-general-purpose-robot-foundation-model"
+      },
+      "publishedAt": "2026-12-30T22:53:40.000Z",
+      "image": {
+        "url": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/xiaomi-robotics-2.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Interesting Engineering",
+        "creditUrl": "https://interestingengineering.com/ai-robotics/xiaomi-robotics-2-general-purpose-robot-foundation-model",
+        "alt": "Photo from the Interesting Engineering story",
+        "width": 1920,
+        "height": 1080
+      },
+      "score": 6
+    },
+    {
+      "id": "e74b471027a9",
+      "slug": "india-s-cheetah-population-rises-to-63-after-record-births",
+      "category": "animals",
+      "headline": "India's cheetah population rises to 63 after record births",
+      "summary": "In 2026, India's cheetah program saw a record 36 cubs born, a sharp rise. The country's cheetah total now stands at 63, the highest in Asia and above Iran.",
+      "more": "Of those 36 cubs, 27 survived, lifting the number of surviving India-born cheetahs to 44. Madhya Pradesh Forest Department figures show far better cub survival than in earlier years. It began about seven decades after cheetahs had been declared gone from India.",
+      "keywords": [
+        "cheetahs",
+        "india cheetah",
+        "cheetah reintroduction",
+        "madhya pradesh",
+        "asia",
+        "wildlife",
+        "big cats",
+        "wild cats"
+      ],
+      "stage": "milestone",
+      "keyNumber": {
+        "value": "63",
+        "label": "cheetahs in India, the highest total in Asia"
+      },
+      "location": {
+        "label": "India",
+        "countryCode": "IN",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Human Progress",
+        "url": "https://humanprogress.org/indias-cheetah-count-hits-63-after-record-births/"
+      },
+      "publishedAt": "2026-12-31T04:18:29.000Z",
+      "image": {
+        "url": "https://humanprogress.org/wp-content/uploads/2026/12/image-126.png",
+        "kind": "publisher",
+        "credit": "Photo: Human Progress",
+        "creditUrl": "https://humanprogress.org/indias-cheetah-count-hits-63-after-record-births/",
+        "alt": "Photo from the Human Progress story",
+        "width": 1024,
+        "height": 1024
+      },
+      "score": 7
+    },
+    {
+      "id": "ad6ead612bf9",
+      "slug": "antarctic-water-climbs-through-a-gap-in-atlantic-undersea-mo",
+      "category": "science",
+      "headline": "Antarctic water climbs through a gap in Atlantic undersea mountains",
+      "summary": "A new study traces cold Antarctic water as it climbs more than a mile through a gap in an undersea mountain range in the Atlantic. Researchers followed a gas released in 1996, and water samples gathered over 22 years showed where the tagged water went.",
+      "more": "Jim Ledwell's team at Woods Hole Oceanographic Institution released an inert gas, sulfur hexafluoride, into the Brazil Basin in 1996. Ships collected seawater samples in later years, and the tracer showed the water rising through the Rio de Janeiro Fracture Zone.",
+      "keywords": [
+        "antarctic water",
+        "atlantic ocean",
+        "ocean currents",
+        "deep ocean",
+        "brazil basin",
+        "ocean tracer",
+        "woods hole",
+        "exeter"
+      ],
+      "stage": "early-research",
+      "keyNumber": {
+        "value": "22 years",
+        "label": "of seawater samples tracking the gas"
+      },
+      "location": {
+        "label": "Atlantic Ocean",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Earth.com",
+        "url": "https://www.earth.com/earth-science/antarctic-water-rises-more-than-a-mile-through-a-crack-in-the-atlantics-undersea-mountains/"
+      },
+      "publishedAt": "2026-12-30T20:30:00.000Z",
+      "image": {
+        "url": "https://cff2.earth.com/media-2026/2026/12/29023805/6164-iceberg-dark-sky.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Earth.com",
+        "creditUrl": "https://www.earth.com/earth-science/antarctic-water-rises-more-than-a-mile-through-a-crack-in-the-atlantics-undersea-mountains/",
+        "alt": "Photo from the Earth.com story",
+        "width": 2400,
+        "height": 1350
+      },
+      "score": 6
+    },
+    {
+      "id": "6372e3f49e91",
+      "slug": "brazil-logs-lowest-deforestation-in-amazon-and-cerrado-on-re",
+      "category": "planet",
+      "headline": "Brazil logs lowest deforestation in Amazon and Cerrado on record",
+      "summary": "Forest loss in the Amazon fell 42% to 1,288 square miles from July 2025 to 2026, the lowest since monitoring began. Cerrado savannah loss dropped 24% to 2,130 square miles, also its lowest annual figure on record.",
+      "more": "Mapped restoration in the Amazon rose 61% to 63,800 hectares, according to Brazil's Restoration Observatory. An initiative called Araticum aims to restore about 2 million hectares of Cerrado savannah, and the UN recently honored it with a World Restoration Flagship award. A developing El Niño in the Pacific threatens to reverse the gain in 2027, since it typically brings hotter, drier weather that makes fires more likely.",
+      "keywords": [
+        "brazil deforestation",
+        "amazon rainforest",
+        "cerrado savannah",
+        "forest restoration",
+        "araticum",
+        "el niño",
+        "conservation",
+        "forests"
+      ],
+      "stage": "milestone",
+      "keyNumber": {
+        "value": "42%",
+        "label": "drop in Amazon deforestation in the latest year"
+      },
+      "location": {
+        "label": "Brazil",
+        "countryCode": "BR",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Good News Network",
+        "url": "https://www.goodnewsnetwork.org/record-low-deforestation-in-2026-seen-in-not-just-the-amazon-but-another-critical-ecosystem/"
+      },
+      "publishedAt": "2026-12-30T14:00:39.000Z",
+      "image": {
+        "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/The-Amazon-rainforest-near-Manaus-credit-Neil-Palmer-CIAT-CC-2.0.-via-Flickr.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Good News Network",
+        "creditUrl": "https://www.goodnewsnetwork.org/record-low-deforestation-in-2026-seen-in-not-just-the-amazon-but-another-critical-ecosystem/",
+        "alt": "Photo from the Good News Network story",
+        "width": 1129,
+        "height": 750
+      },
+      "score": 8
+    },
+    {
+      "id": "a7a7410f96ed",
+      "slug": "costa-rica-forest-yields-79-unnamed-species-of-caterpillar-k",
+      "category": "science",
+      "headline": "Costa Rica forest yields 79 unnamed species of caterpillar-killing flies",
+      "summary": "Northwestern Costa Rica's protected Guanacaste conservation area hosts 81 species of small gray flies in a single genus. Seventy-nine of those 81 species had no name until a new study examined them.",
+      "more": "The flies belong to the tachinid family, whose young grow inside a caterpillar and kill it. Costa Rican field workers, called parataxonomists, have raised more than 750,000 wild caterpillars since the inventory began in the late 1970s.",
+      "whyItMatters": "Tachinid flies help keep forests in check by killing caterpillars that eat plants.",
+      "keywords": [
+        "caterpillar flies",
+        "tachinid flies",
+        "costa rica",
+        "guanacaste",
+        "new species",
+        "insect taxonomy",
+        "parasitoid flies",
+        "insects"
+      ],
+      "stage": "milestone",
+      "keyNumber": {
+        "value": "79 species",
+        "label": "of the 81 species in one forest had no name"
+      },
+      "location": {
+        "label": "Guanacaste, Costa Rica",
+        "countryCode": "CR",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Earth.com",
+        "url": "https://www.earth.com/animals/one-central-american-forest-was-home-to-79-species-of-caterpillar-killing-flies-that-nobody-had-ever-named/"
+      },
+      "publishedAt": "2026-12-30T19:30:00.000Z",
+      "image": {
+        "url": "https://cff2.earth.com/media-2026/2026/12/26172344/6149-lespesia-fly.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Earth.com",
+        "creditUrl": "https://www.earth.com/animals/one-central-american-forest-was-home-to-79-species-of-caterpillar-killing-flies-that-nobody-had-ever-named/",
+        "alt": "Photo from the Earth.com story",
+        "width": 2400,
+        "height": 1350
+      },
+      "score": 6
+    },
+    {
+      "id": "70c8cd9d5416",
+      "slug": "shanghai-electric-produces-first-25-mw-offshore-wind-turbine",
+      "category": "energy",
+      "headline": "Shanghai Electric produces first 25 MW offshore wind turbine",
+      "summary": "Shanghai Electric has finished its first 25-megawatt offshore wind turbine in China. Each unit can come with its own energy storage system.",
+      "keywords": [
+        "offshore wind",
+        "wind turbine",
+        "shanghai electric",
+        "china wind power",
+        "energy storage",
+        "renewable energy",
+        "25 mw turbine",
+        "wind power"
+      ],
+      "stage": "milestone",
+      "keyNumber": {
+        "value": "25 MW",
+        "label": "for the company's first turbine of this size"
+      },
+      "location": {
+        "label": "China",
+        "countryCode": "CN",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Electrek",
+        "url": "https://electrek.co/2026/12/30/china-just-rolled-out-a-massive-25-mw-offshore-wind-turbine/"
+      },
+      "publishedAt": "2026-12-30T23:13:41.000Z",
+      "image": {
+        "url": "https://electrek.co/wp-content/uploads/sites/3/2026/12/Shanghai-Electric-25-MW-wind-turbine.jpg?quality=82&strip=all&w=1200",
+        "kind": "publisher",
+        "credit": "Photo: Electrek",
+        "creditUrl": "https://electrek.co/2026/12/30/china-just-rolled-out-a-massive-25-mw-offshore-wind-turbine/",
+        "alt": "Photo from the Electrek story",
+        "width": 1200,
+        "height": 675
+      },
+      "score": 7
+    },
+    {
+      "id": "c07d7a8f1ba0",
+      "slug": "chinese-team-boosts-fusion-materials-test-device-s-particle",
+      "category": "science",
+      "headline": "Chinese team boosts fusion materials test device's particle flux tenfold",
+      "summary": "Researchers in China have raised the particle flux of a fusion materials testing device tenfold, to 10²⁵ particles per square meter per second. The upgraded SWORD machine lets scientists screen materials that must survive the harsh conditions inside future fusion reactors.",
+      "more": "The device was running at 10²⁴ particles when it started operating in 2025. It sits at the Institute of Plasma Physics in Hefei, part of the Chinese Academy of Sciences. Testing materials here avoids running them directly inside costly fusion experiments.",
+      "keywords": [
+        "fusion reactor",
+        "plasma device",
+        "fusion materials",
+        "china",
+        "fusion energy",
+        "hefei",
+        "superconducting device",
+        "fusion and nuclear"
+      ],
+      "stage": "milestone",
+      "keyNumber": {
+        "value": "10 times",
+        "label": "increase in particle flux for fusion materials tests"
+      },
+      "location": {
+        "label": "Hefei, China",
+        "countryCode": "CN",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Interesting Engineering",
+        "url": "https://interestingengineering.com/energy/chinas-plasma-device-boosts-particle-flux"
+      },
+      "publishedAt": "2026-12-30T15:54:30.000Z",
+      "image": {
+        "url": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/The-upgraded-SWORD-device-produces-10-fold-higher-particle-flux-than-January-2025-levels.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Interesting Engineering",
+        "creditUrl": "https://interestingengineering.com/energy/chinas-plasma-device-boosts-particle-flux",
+        "alt": "Photo from the Interesting Engineering story",
+        "width": 1920,
+        "height": 1080
+      },
+      "score": 6
+    },
+    {
+      "id": "b4221301dabd",
+      "slug": "a-stable-flamingo-population-returns-to-florida-after-decade",
+      "category": "animals",
+      "headline": "A stable flamingo population returns to Florida after decades",
+      "summary": "Flamingos that were nearly wiped out by hunting in Florida early last century are back in a stable population. Conservation groups hope evidence of successful breeding will follow soon.",
+      "more": "Demand for their long pink feathers in women's hats drove the hunting that nearly wiped them out.",
+      "keywords": [
+        "florida flamingos",
+        "flamingo population",
+        "wading birds",
+        "plumage hunting",
+        "florida wildlife",
+        "bird conservation",
+        "flamingo breeding"
+      ],
+      "stage": "happening-now",
+      "location": {
+        "label": "Florida, United States",
+        "countryCode": "US",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "The Guardian",
+        "url": "https://www.theguardian.com/us-news/2026/dec/31/flamingos-florida-breeding"
+      },
+      "publishedAt": "2026-12-31T11:00:48.000Z",
+      "image": {
+        "url": "https://i.guim.co.uk/img/media/01c7aeb7156ba4cc90266874ce6bd4fe309eade5/377_348_2065_1651/master/2065.jpg?width=700&quality=85&auto=format&fit=max&s=6dee98e0a963ed55be1519ae204ed0d7",
+        "kind": "publisher",
+        "credit": "Photo: The Guardian",
+        "creditUrl": "https://www.theguardian.com/us-news/2026/dec/31/flamingos-florida-breeding",
+        "alt": "Photo from the The Guardian story",
+        "width": 700,
+        "height": 560
+      },
+      "score": 6
+    },
+    {
+      "id": "c338c9356f10",
+      "slug": "hong-kong-researchers-link-five-hubs-with-chip-based-quantum",
+      "category": "science",
+      "headline": "Hong Kong researchers link five hubs with chip-based quantum encryption",
+      "summary": "Researchers at Hong Kong Polytechnic University have built a quantum key distribution network running 93 miles over commercial-grade fiber-optic cable. The chip-based network links five central ports and supports both post-quantum and AES encryption.",
+      "more": "Last year the team built a 34-mile trial version of the network. Sites include data centers in Tseung Kwan O and Tuen Mun, plus PolyU's Hung Hom campus. Liu Ai-Qun of RIQT led the work with China Mobile Hong Kong and Hong Kong Broadband Network.",
+      "keywords": [
+        "quantum encryption",
+        "quantum key distribution",
+        "chip-based quantum",
+        "hong kong",
+        "fiber optic network",
+        "post-quantum cryptography",
+        "cybersecurity",
+        "quantum technology"
+      ],
+      "stage": "milestone",
+      "keyNumber": {
+        "value": "93 miles",
+        "label": "of fiber-optic cable covered by the network"
+      },
+      "location": {
+        "label": "Hong Kong",
+        "countryCode": "HK",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Interesting Engineering",
+        "url": "https://interestingengineering.com/innovation/93-mile-long-chip-based-qkd-network"
+      },
+      "publishedAt": "2026-12-30T14:37:31.000Z",
+      "image": {
+        "url": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/PolyU-RIQT-developed-network.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Interesting Engineering",
+        "creditUrl": "https://interestingengineering.com/innovation/93-mile-long-chip-based-qkd-network",
+        "alt": "Photo from the Interesting Engineering story",
+        "width": 1920,
+        "height": 1080
+      },
+      "score": 6
+    },
+    {
+      "id": "f191103814ba",
+      "slug": "scotland-requires-swift-nesting-bricks-in-new-buildings",
+      "category": "planet",
+      "headline": "Scotland requires swift nesting bricks in new buildings",
+      "summary": "Scottish lawmakers voted to make swift bricks mandatory in new buildings wherever that is practical and suitable. The bird-friendly bricks aim to reverse the sharp fall in swift numbers and other cavity-nesting birds.",
+      "more": "Viewed from the street, the bricks pass as ordinary ones, yet each holds a hidden nest chamber reached through a tiny opening. Built into the wall, they hold up in storms and need little upkeep, unlike outdoor nest boxes. Green MSP Mark Ruskell brought the amendment that the parliament backed.",
+      "keywords": [
+        "swift bricks",
+        "swifts",
+        "bird nesting",
+        "scotland",
+        "wildlife",
+        "building law",
+        "conservation"
+      ],
+      "stage": "approved",
+      "location": {
+        "label": "Scotland, United Kingdom",
+        "countryCode": "GB",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "The Optimist Daily",
+        "url": "https://www.optimistdaily.com/2026/12/scotland-becomes-first-uk-nation-to-mandate-swift-bricks-in-all-new-homes-2/"
+      },
+      "publishedAt": "2026-12-31T00:00:48.000Z",
+      "image": {
+        "url": "https://www.optimistdaily.com/wp-content/uploads/12-4.png",
+        "kind": "publisher",
+        "credit": "Photo: The Optimist Daily",
+        "creditUrl": "https://www.optimistdaily.com/2026/12/scotland-becomes-first-uk-nation-to-mandate-swift-bricks-in-all-new-homes-2/",
+        "alt": "Photo from the The Optimist Daily story",
+        "width": 950,
+        "height": 630
+      },
+      "score": 7
+    },
+    {
+      "id": "6f1014d7c181",
+      "slug": "swiss-lab-grows-glowing-wood-in-blocks-with-no-electricity",
+      "category": "science",
+      "headline": "Swiss lab grows glowing wood in blocks, with no electricity",
+      "summary": "Swiss researchers have grown a natural glow in small wood blocks on purpose, using Desarmillaria tabescens, a fungus that feeds on the wood. Pine and maple gave the strongest light, while beech lost the most mass to the fungus.",
+      "more": "The glow peaked before the wood had lost much strength, giving a window to shape glowing objects while it stayed largely intact. The wood must stay wet to glow, and the light is not yet strong or long-lasting enough for practical use. Francis Schwarze of Empa in St. Gallen led the study, which compared four wood types and tested blocks aged three to nine months.",
+      "keywords": [
+        "foxfire",
+        "glowing wood",
+        "wood-decay fungus",
+        "desarmillaria tabescens",
+        "empa",
+        "switzerland",
+        "bioluminescence",
+        "wood materials"
+      ],
+      "stage": "early-research",
+      "keyNumber": {
+        "value": "160 blocks",
+        "label": "of four wood types tested in the lab"
+      },
+      "location": {
+        "label": "St. Gallen, Switzerland",
+        "countryCode": "CH",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Earth.com",
+        "url": "https://www.earth.com/plants/wood-that-glows-in-the-dark-tends-to-shine-brightest-before-the-fungus-inside-does-much-damage/"
+      },
+      "publishedAt": "2026-12-30T13:30:00.000Z",
+      "image": {
+        "url": "https://cff2.earth.com/media-2026/2026/12/29023726/6138-ghost-fungus-tree.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Earth.com",
+        "creditUrl": "https://www.earth.com/plants/wood-that-glows-in-the-dark-tends-to-shine-brightest-before-the-fungus-inside-does-much-damage/",
+        "alt": "Photo from the Earth.com story",
+        "width": 2400,
+        "height": 1350
+      },
+      "score": 6
+    },
+    {
+      "id": "cb08538b8de0",
+      "slug": "north-carolina-erases-medical-debt-for-about-2-5-million-res",
+      "category": "poverty",
+      "headline": "North Carolina erases medical debt for about 2.5 million residents",
+      "summary": "About 2.5 million North Carolinians no longer owe old medical bills after a statewide deal with the state's hospitals. All 99 hospitals agreed to drop some medical debts stretching back to 2014.",
+      "more": "Dawn Daly-Mack, a 60-year-old from Gaston, found her $459 bill from a 2014 emergency visit erased. Hospitals will also discount care automatically for patients who qualify for financial aid, with no application needed. Ironically, Daly-Mack was also a nurse at the hospital that had been pursuing the bill.",
+      "keywords": [
+        "medical debt",
+        "north carolina",
+        "hospitals",
+        "debt relief",
+        "financial assistance",
+        "health care costs"
+      ],
+      "stage": "milestone",
+      "keyNumber": {
+        "value": "2.5 million",
+        "label": "North Carolinians had medical debt erased"
+      },
+      "location": {
+        "label": "North Carolina, United States",
+        "countryCode": "US",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "The Optimist Daily",
+        "url": "https://www.optimistdaily.com/2026/12/from-past-due-to-forgiven-inside-north-carolinas-massive-medical-debt-reset-2/"
+      },
+      "publishedAt": "2026-12-31T00:00:54.000Z",
+      "image": {
+        "url": "https://www.optimistdaily.com/wp-content/uploads/11-5.png",
+        "kind": "publisher",
+        "credit": "Photo: The Optimist Daily",
+        "creditUrl": "https://www.optimistdaily.com/2026/12/from-past-due-to-forgiven-inside-north-carolinas-massive-medical-debt-reset-2/",
+        "alt": "Photo from the The Optimist Daily story",
+        "width": 950,
+        "height": 630
+      },
+      "score": 7
+    },
+    {
+      "id": "8b6ddac4ba84",
+      "slug": "study-dates-sealing-of-dunhuang-cave-holding-60-000-document",
+      "category": "learning",
+      "headline": "Study dates sealing of Dunhuang cave holding 60,000 documents",
+      "summary": "Researchers have dated the sealing of Cave 17 at Dunhuang, China, to between 1002 and 1022. They reached that window by testing straw mixed into the plaster at the entrance, because the documents inside date from many periods.",
+      "more": "The straw was cut just before it went into the plaster, so these samples fix when the entrance closed. Its oldest plaster dates to 657 to 774, showing centuries of upkeep and changes before closure. The sealing falls near the end of a Buddhist kingdom in 1006, though the study does not confirm why it was closed.",
+      "keywords": [
+        "dunhuang",
+        "mogao caves",
+        "china archaeology",
+        "silk road",
+        "ancient manuscripts",
+        "buddhist cave",
+        "cave documents",
+        "archaeology"
+      ],
+      "stage": "early-research",
+      "keyNumber": {
+        "value": "60,000",
+        "label": "documents found in the sealed cave"
+      },
+      "location": {
+        "label": "Dunhuang, China",
+        "countryCode": "CN",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Interesting Engineering",
+        "url": "https://interestingengineering.com/science/sealing-china-ancient-dunhuang-library-cave"
+      },
+      "publishedAt": "2026-12-30T13:02:43.000Z",
+      "image": {
+        "url": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/cave-entrance.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Interesting Engineering",
+        "creditUrl": "https://interestingengineering.com/science/sealing-china-ancient-dunhuang-library-cave",
+        "alt": "Photo from the Interesting Engineering story",
+        "width": 1920,
+        "height": 1080
+      },
+      "score": 7
+    },
+    {
+      "id": "6958f95a05db",
+      "slug": "electric-tram-style-buses-now-run-in-merida-mexico",
+      "category": "energy",
+      "headline": "Electric tram-style buses now run in Mérida, Mexico",
+      "summary": "Since December 2023, fully electric tram-style buses have run on dedicated lanes in Mérida, Yucatán. Parts of the route follow an old railway line, and the system is regarded as the first fully electric BRT in south-eastern Mexico.",
+      "more": "Six lines link the city centre with Kanasín, Umán, a university engineering campus and two nearby towns. Each of the 32 buses carries up to 105 passengers and is mostly charged overnight at the depot. Charging takes about three to four hours at the depot, while pantograph chargers at route ends can recharge batteries in around five minutes.",
+      "whyItMatters": "Four of its five routes were reported loss-making in August 2025",
+      "keywords": [
+        "electric buses",
+        "mérida mexico",
+        "yucatán",
+        "bus rapid transit",
+        "tram-style buses",
+        "railway conversion",
+        "public transport",
+        "va y ven",
+        "electric vehicles"
+      ],
+      "stage": "happening-now",
+      "keyNumber": {
+        "value": "32 buses",
+        "label": "fully electric buses in the Mérida fleet"
+      },
+      "location": {
+        "label": "Mérida, Mexico",
+        "countryCode": "MX",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Urban Transport Magazine",
+        "url": "https://www.urban-transport-magazine.com/en/ie-tram-merida-electric-brt-with-tram-style-design-on-a-former-railway-line/"
+      },
+      "publishedAt": "2026-12-31T00:59:13.000Z",
+      "image": {
+        "url": "https://www.urban-transport-magazine.com/wp-content/uploads/2026/12/Mexico_2026_03_14_1258.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Urban Transport Magazine",
+        "creditUrl": "https://www.urban-transport-magazine.com/en/ie-tram-merida-electric-brt-with-tram-style-design-on-a-former-railway-line/",
+        "alt": "Photo from the Urban Transport Magazine story",
+        "width": 1024,
+        "height": 683
+      },
+      "score": 6
+    },
+    {
+      "id": "d91a075ee75f",
+      "slug": "computer-model-suggests-humpbacks-shed-heat-through-flippers",
+      "category": "animals",
+      "headline": "Computer model suggests humpbacks shed heat through flippers and tails",
+      "summary": "A new study uses a computer model to estimate that humpback whales lose most of their body heat through their long flippers and tail flukes. The calculations suggest that all but the largest whales avoid overheating off Hawaiʻi, where they breed.",
+      "more": "Its flippers reach roughly 30% of body length, the largest relative to body size of any whale, dolphin, or porpoise. Between 2018 and 2025, drones photographed 5,929 whales, including 1,159 calves, at both ends of the migration. Gough, of the Marine Mammal Research Program, led the study with Lars Bejder, and every heat figure comes from a model.",
+      "whyItMatters": "Big humpbacks already run close to their heat limit in Hawaiʻi's warm waters",
+      "keywords": [
+        "humpback whales",
+        "whale migration",
+        "whale heat",
+        "hawaiʻi",
+        "blubber",
+        "marine mammals",
+        "whale flippers",
+        "overheating",
+        "marine animals"
+      ],
+      "stage": "early-research",
+      "keyNumber": {
+        "value": "5,929 whales",
+        "label": "measured by drone, including 1,159 calves"
+      },
+      "location": {
+        "label": "Hawaiʻi, United States",
+        "countryCode": "US",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Earth.com",
+        "url": "https://www.earth.com/animals/humpback-whales-may-rely-on-their-giant-flippers-and-tails-to-keep-from-overheating-in-tropical-water/"
+      },
+      "publishedAt": "2026-12-30T15:13:00.000Z",
+      "image": {
+        "url": "https://cff2.earth.com/media-2026/2026/12/26172327/5961-humpback-mother-calf.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Earth.com",
+        "creditUrl": "https://www.earth.com/animals/humpback-whales-may-rely-on-their-giant-flippers-and-tails-to-keep-from-overheating-in-tropical-water/",
+        "alt": "Photo from the Earth.com story",
+        "width": 2400,
+        "height": 1350
+      },
+      "score": 6
+    },
+    {
+      "id": "4a77584ff1d1",
+      "slug": "longi-reports-record-35-5-efficiency-for-a-lab-solar-cell",
+      "category": "science",
+      "headline": "Longi reports record 35.5% efficiency for a lab solar cell",
+      "summary": "Longi said its perovskite-silicon tandem solar cell reached 35.5% efficiency, a new world record certified by the European Solar Test Installation. It applies to a lab cell, rather than a module.",
+      "more": "Researchers at EPFL and CSEM in Switzerland reported a triple-junction cell with 30.02% certified efficiency, up from 27.1%. Rival JinkoSolar reached 35.24% in November, up from its earlier 34.82%, using an n-type TOPCon bottom cell. To move toward sales, Longi plans to spend $29.9 million on a 100 MW pilot line.",
+      "whyItMatters": "Oxford PV plans mass production in 2027 after pilot production in Germany",
+      "keywords": [
+        "solar cell",
+        "perovskite",
+        "tandem solar",
+        "solar efficiency",
+        "longi",
+        "jinkosolar",
+        "epfl",
+        "oxford pv",
+        "solar power"
+      ],
+      "stage": "milestone",
+      "keyNumber": {
+        "value": "35.5%",
+        "label": "efficiency in a laboratory perovskite-silicon cell"
+      },
+      "location": {
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "pv magazine",
+        "url": "https://www.pv-magazine.com/2026/12/30/energy-shifts-2026-perovskite-silicon-tandems-hit-35-5-efficiency/"
+      },
+      "publishedAt": "2026-12-30T13:00:00.000Z",
+      "image": {
+        "url": "https://www.pv-magazine.com/wp-content/uploads/2026/12/Flexiable_Perovskite_CIGS_Tandem_Cell-1024x683-1.jpg",
+        "kind": "publisher",
+        "credit": "Photo: pv magazine",
+        "creditUrl": "https://www.pv-magazine.com/2026/12/30/energy-shifts-2026-perovskite-silicon-tandems-hit-35-5-efficiency/",
+        "alt": "Photo from the pv magazine story",
+        "width": 1024,
+        "height": 683
+      },
+      "score": 6
+    },
+    {
+      "id": "54d7e93d77fb",
+      "slug": "silk-gel-paces-pig-hearts-for-28-days-in-animal-study",
+      "category": "health",
+      "headline": "Silk gel paces pig hearts for 28 days in animal study",
+      "summary": "Researchers in Taiwan injected a silk gel into pig hearts, which kept them beating steadily for 28 days with electronic pacing turned off. The result came from a single pig, and the approach has not yet been tested in people.",
+      "more": "The aim was a natural pacemaker, built from cells that keep time by themselves rather than batteries. Treated pigs averaged around 71 beats per minute during the day, against 51 in the control group. Fainting-like spells hit 80 percent of control pigs, and none of the treated ones.",
+      "whyItMatters": "Standard battery pacemakers carry infection risk and lack natural nerve control, the team said.",
+      "keywords": [
+        "silk gel",
+        "biological pacemaker",
+        "heart block",
+        "pig heart",
+        "taiwan",
+        "heart rhythm",
+        "heart health"
+      ],
+      "stage": "early-research",
+      "keyNumber": {
+        "value": "28 days",
+        "label": "of steady pacing with the backup switched off"
+      },
+      "location": {
+        "label": "Taiwan",
+        "countryCode": "TW",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Interesting Engineering",
+        "url": "https://interestingengineering.com/science/silk-gel-biological-pacemaker-pig-heart"
+      },
+      "publishedAt": "2026-12-31T09:27:13.000Z",
+      "image": {
+        "url": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/sow-and-piglets.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Interesting Engineering",
+        "creditUrl": "https://interestingengineering.com/science/silk-gel-biological-pacemaker-pig-heart",
+        "alt": "Photo from the Interesting Engineering story",
+        "width": 1920,
+        "height": 1080
+      },
+      "score": 6
+    },
+    {
+      "id": "5c07619920be",
+      "slug": "eu-begins-banning-goods-from-land-deforested-since-2020",
+      "category": "planet",
+      "headline": "EU begins banning goods from land deforested since 2020",
+      "summary": "From today, large and medium companies in the EU cannot sell cattle, cocoa, palm oil, soy, rubber or timber from land deforested since 2020. They must prove the goods are not linked to recent deforestation, with GPS coordinates and satellite images.",
+      "more": "Smaller businesses have until June 2027, and leather has been dropped from the list of covered products. The law was first due at the end of 2024, but was postponed twice before taking effect. Producer groups in Brazil and Malaysia worry that smallholders lack the resources to prove compliance.",
+      "keywords": [
+        "eu deforestation law",
+        "deforestation",
+        "palm oil",
+        "cocoa",
+        "european union",
+        "supply chains",
+        "amazon",
+        "forests"
+      ],
+      "stage": "happening-now",
+      "keyNumber": {
+        "value": "27 nations",
+        "label": "in the bloc where the rules now apply"
+      },
+      "location": {
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Geographical",
+        "url": "https://geographical.co.uk/news/eus-new-anti-deforestation-law-comes-into-effect"
+      },
+      "publishedAt": "2026-12-30T09:00:00.000Z",
+      "image": {
+        "url": "https://geographical.co.uk/wp-content/uploads/deforestation-amazon-4.webp",
+        "kind": "publisher",
+        "credit": "Photo: Geographical",
+        "creditUrl": "https://geographical.co.uk/news/eus-new-anti-deforestation-law-comes-into-effect",
+        "alt": "Photo from the Geographical story",
+        "width": 750,
+        "height": 500
+      },
+      "score": 7
+    },
+    {
+      "id": "96729646a55d",
+      "slug": "pakistan-drops-sales-levy-on-period-products",
+      "category": "women",
+      "headline": "Pakistan drops sales levy on period products",
+      "summary": "The government in Pakistan will drop the sales levy on period items, the finance minister said this month. The move follows a legal challenge that called the charges a discriminatory tax on women.",
+      "more": "Mahnoor Omer, 25, and Ahsan Jehangir Khan, 29, brought the challenge last year, and their petition drew thousands of signatures. Locally made products carry an 18 percent sales tax, and imports face an extra 25 percent customs charge. UNICEF research found few women buy commercial products, and most improvise with cloth or home-made substitutes.",
+      "keywords": [
+        "period products",
+        "pakistan",
+        "sales tax",
+        "menstrual products",
+        "unicef",
+        "women"
+      ],
+      "stage": "approved",
+      "keyNumber": {
+        "value": "18%",
+        "label": "sales tax on locally made period products"
+      },
+      "location": {
+        "label": "Pakistan",
+        "countryCode": "PK",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "The Optimist Daily",
+        "url": "https://www.optimistdaily.com/2026/12/period-tax-scrapped-in-pakistan-what-the-ruling-means-for-women-2/"
+      },
+      "publishedAt": "2026-12-31T00:00:43.000Z",
+      "image": {
+        "url": "https://www.optimistdaily.com/wp-content/uploads/10-12.png",
+        "kind": "publisher",
+        "credit": "Photo: The Optimist Daily",
+        "creditUrl": "https://www.optimistdaily.com/2026/12/period-tax-scrapped-in-pakistan-what-the-ruling-means-for-women-2/",
+        "alt": "Photo from the The Optimist Daily story",
+        "width": 950,
+        "height": 630
+      },
+      "score": 7
+    },
+    {
+      "id": "dec84be320f6",
+      "slug": "butterfly-numbers-rise-sharply-in-an-unexpected-area",
+      "category": "animals",
+      "headline": "Butterfly numbers rise sharply in an unexpected area",
+      "summary": "Butterfly numbers have climbed 60% in an area that volunteers keep watch over. Volunteers have tracked the numbers since 1976, giving a long record of the change.",
+      "keywords": [
+        "butterflies",
+        "insect numbers",
+        "volunteer monitoring",
+        "wildlife recovery",
+        "butterfly count",
+        "nature",
+        "insects"
+      ],
+      "stage": "happening-now",
+      "keyNumber": {
+        "value": "60%",
+        "label": "rise in butterfly numbers in the monitored area"
+      },
+      "location": {
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "BBC News",
+        "url": "https://www.bbc.co.uk/news/articles/cmkgg8g8e720o"
+      },
+      "publishedAt": "2026-12-30T14:14:11.000Z",
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/5651/live/b46c6b20-0447-11f2-b2f2-99ab563de293.jpg",
+        "kind": "publisher",
+        "credit": "Photo: BBC News",
+        "creditUrl": "https://www.bbc.co.uk/news/articles/cmkgg8g8e720o",
+        "alt": "Photo from the BBC News story",
+        "width": 1200,
+        "height": 675
+      },
+      "score": 6
+    },
+    {
+      "id": "b05030d2c79f",
+      "slug": "death-rates-from-malnutrition-fall-sharply-worldwide-since-1",
+      "category": "poverty",
+      "headline": "Death rates from malnutrition fall sharply worldwide since 1990",
+      "summary": "Death rates from protein-energy malnutrition fell 64% between 1990 and 2023, a global analysis of 204 countries and territories found. The condition still caused 246,000 deaths in 2023, with children under five facing the highest burden.",
+      "more": "Measured in DALYs, the burden of the condition fell 70% over the same period. Worldwide, the condition produced 127.7 million existing cases in 2023, with 109.8 million new ones. Children under five accounted for 46.4 million of the existing cases, with the highest rate of any age group.",
+      "keywords": [
+        "malnutrition",
+        "child nutrition",
+        "global health",
+        "death rates",
+        "the lancet"
+      ],
+      "stage": "happening-now",
+      "keyNumber": {
+        "value": "64%",
+        "label": "drop in death rates since 1990"
+      },
+      "location": {
+        "label": "Global",
+        "isGlobal": true
+      },
+      "source": {
+        "name": "Human Progress",
+        "url": "https://humanprogress.org/the-global-toll-of-protein-energy-malnutrition-has-fallen/"
+      },
+      "publishedAt": "2026-12-31T04:07:54.000Z",
+      "image": {
+        "url": "https://humanprogress.org/wp-content/uploads/2026/12/image-116.png",
+        "kind": "publisher",
+        "credit": "Photo: Human Progress",
+        "creditUrl": "https://humanprogress.org/the-global-toll-of-protein-energy-malnutrition-has-fallen/",
+        "alt": "Photo from the Human Progress story",
+        "width": 1024,
+        "height": 1024
+      },
+      "score": 6
+    },
+    {
+      "id": "66fc7e017adb",
+      "slug": "webb-telescope-finds-galaxy-hebe-with-massive-early-stars",
+      "category": "science",
+      "headline": "Webb telescope finds galaxy Hebe with massive early stars",
+      "summary": "The James Webb Space Telescope has spotted Hebe, a galaxy seen as it was when the Universe was only 440 million years old. Its stars match models of the earliest stars and appear to be at least a hundred times the Sun's mass.",
+      "more": "Spectra show clear helium and hydrogen signals with no metal lines, the mark of metal-free Population III stars. Hebe is a primordial galaxy orbiting GN-z11, a larger galaxy whose gravity appears to have stirred its gas and started star formation. The stars are expected to end as supernovae, enriching nearby gas with heavier elements.",
+      "keywords": [
+        "james webb telescope",
+        "first stars",
+        "population iii stars",
+        "hebe galaxy",
+        "gn-z11",
+        "early universe",
+        "supernovae",
+        "astronomy",
+        "space and astronomy"
+      ],
+      "stage": "early-research",
+      "keyNumber": {
+        "value": "440 million",
+        "label": "years old when Hebe is seen"
+      },
+      "location": {
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Universe Today",
+        "url": "https://www.universetoday.com/articles/jwst-spies-more-of-the-earliest-stars-in-the-universe"
+      },
+      "publishedAt": "2026-12-29T20:38:59.000Z",
+      "image": {
+        "url": "https://www.universetoday.com/article_images/STScI-01M4RGRNK1RM91ZMJHWVPRT7C6_20261229_203101.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Universe Today",
+        "creditUrl": "https://www.universetoday.com/articles/jwst-spies-more-of-the-earliest-stars-in-the-universe",
+        "alt": "Photo from the Universe Today story",
+        "width": 900,
+        "height": 436
+      },
+      "score": 6
+    },
+    {
+      "id": "024ab78d6aac",
+      "slug": "ancient-hair-in-siberian-tomb-reveals-early-cannabis-use-for",
+      "category": "learning",
+      "headline": "Ancient hair in Siberian tomb reveals early cannabis use for highs",
+      "summary": "Researchers found cannabis seeds and human hair in one 2,800-year-old tomb in southern Siberia. The hair carried a chemical that forms as THC breaks down, the earliest direct evidence that people used cannabis to get high.",
+      "more": "One body rested on a pile of cannabis seeds inside Tunnug 1, a huge burial mound. Hair results cannot say how much was used, or whether it was inhaled or eaten. Seeds alone would not settle it, since the plant also supplied oil and fiber.",
+      "whyItMatters": "Such evidence rarely survives, making this find unusually lucky for researchers.",
+      "keywords": [
+        "cannabis",
+        "ancient hair",
+        "siberia",
+        "tuva",
+        "thc",
+        "burial mound",
+        "archaeology",
+        "russia"
+      ],
+      "stage": "milestone",
+      "keyNumber": {
+        "value": "2,800-year-old",
+        "label": "old tomb whose hair carried THC traces"
+      },
+      "location": {
+        "label": "Tuva, Russia",
+        "countryCode": "RU",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Earth.com",
+        "url": "https://www.earth.com/science/hair-from-a-2800-year-old-tomb-offers-the-earliest-direct-evidence-that-people-used-cannabis-to-get-high/"
+      },
+      "publishedAt": "2026-12-26T20:27:12.000Z",
+      "image": {
+        "url": "https://cff2.earth.com/media-2026/2026/12/26152013/cannabis-seeds-ancient-siberian-tomb_Gino-Caspari_2m.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Earth.com",
+        "creditUrl": "https://www.earth.com/science/hair-from-a-2800-year-old-tomb-offers-the-earliest-direct-evidence-that-people-used-cannabis-to-get-high/",
+        "alt": "Photo from the Earth.com story",
+        "width": 2400,
+        "height": 1350
+      },
+      "score": 6
+    },
+    {
+      "id": "559e6eb353ab",
+      "slug": "two-immunotherapy-drugs-cut-risk-in-hard-to-treat-myeloma",
+      "category": "health",
+      "headline": "Two immunotherapy drugs cut risk in hard-to-treat myeloma",
+      "summary": "Patients with hard-to-treat multiple myeloma given two immunotherapy drugs had an 89% lower risk of dying or worsening disease in a new trial. The MonumenTAL-6 trial found they fared better than similar patients given three standard chemotherapy drugs.",
+      "more": "The trial is the first phase III myeloma study to combine teclistamab and talquetamab over a set length of treatment. Each drug directs T cells, a type of white blood cell, to attack two different targets on myeloma cells.",
+      "keywords": [
+        "multiple myeloma",
+        "blood cancer",
+        "immunotherapy",
+        "bispecific antibodies",
+        "teclistamab",
+        "talquetamab",
+        "cancer trial",
+        "chemotherapy",
+        "cancer"
+      ],
+      "stage": "clinical-trial",
+      "keyNumber": {
+        "value": "89%",
+        "label": "lower risk of dying or disease getting worse"
+      },
+      "location": {
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Human Progress",
+        "url": "https://humanprogress.org/dual-therapy-cuts-risk-in-hard-to-treat-myeloma/"
+      },
+      "publishedAt": "2026-12-31T04:14:01.000Z",
+      "image": {
+        "url": "https://humanprogress.org/wp-content/uploads/2026/12/image-121-680x680.png",
+        "kind": "publisher",
+        "credit": "Photo: Human Progress",
+        "creditUrl": "https://humanprogress.org/dual-therapy-cuts-risk-in-hard-to-treat-myeloma/",
+        "alt": "Photo from the Human Progress story",
+        "width": 680,
+        "height": 680
+      },
+      "score": 6
+    },
+    {
+      "id": "f99925ea4b48",
+      "slug": "snap-settles-with-more-than-30-states-over-teen-safety",
+      "category": "progress",
+      "headline": "Snap settles with more than 30 states over teen safety",
+      "summary": "Snap, the company behind Snapchat, has reached a settlement with more than 30 states that said the app put minors at risk. Under the deal, Snap will pay $337 million over eight years and add stricter limits for users under 18.",
+      "more": "The money goes to the states, which can use it for after-school programs and youth mental health prevention. Teen users get a default 90-minute daily limit, and a block on use from midnight to 6 a.m. Beauty filters will also be pulled from teen accounts, and Snap plans stronger age checks.",
+      "whyItMatters": "California alone will receive $47 million from the settlement.",
+      "keywords": [
+        "snapchat",
+        "snap inc",
+        "child safety",
+        "social media",
+        "attorneys general",
+        "teen mental health",
+        "online safety"
+      ],
+      "stage": "milestone",
+      "keyNumber": {
+        "value": "$337 million",
+        "label": "to be paid to states over eight years"
+      },
+      "location": {
+        "label": "United States",
+        "countryCode": "US",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "KQED",
+        "url": "https://ww2.kqed.org/news/2026/12/30/snapchat-parent-company-agrees-to-settlement-over-child-safety-standards/"
+      },
+      "publishedAt": "2026-12-31T00:47:28.000Z",
+      "image": {
+        "url": "https://cdn.kqed.org/wp-content/uploads/sites/10/2026/12/GettyImages-2150185976-bf514c30.jpg",
+        "kind": "publisher",
+        "credit": "Photo: KQED",
+        "creditUrl": "https://ww2.kqed.org/news/2026/12/30/snapchat-parent-company-agrees-to-settlement-over-child-safety-standards/",
+        "alt": "Photo from the KQED story",
+        "width": 5500,
+        "height": 3659
+      },
+      "score": 6
+    },
+    {
+      "id": "476472712588",
+      "slug": "most-tested-electric-cars-in-europe-keep-batteries-above-90",
+      "category": "energy",
+      "headline": "Most tested electric cars in Europe keep batteries above 90% health",
+      "summary": "Diagnostic app maker Carly tested electric cars in Europe from October 2025 to September 2026. Nine in ten kept battery health above 90%, with a median of 96.6% across all cars tested.",
+      "more": "Only 46.6% of EVs built before 2020 stayed above 90%, against over nine in ten of 2023 and 2024 models. Mileage matters less than age, since cars past 62,000 miles still have a median of 92.5%.",
+      "whyItMatters": "Carly's data suggests buyer worries about used EV batteries are largely unfounded.",
+      "keywords": [
+        "electric cars",
+        "battery health",
+        "used evs",
+        "car diagnostics",
+        "carly",
+        "europe",
+        "obd scanner",
+        "batteries"
+      ],
+      "stage": "happening-now",
+      "keyNumber": {
+        "value": "96.6%",
+        "label": "median battery health across all cars tested"
+      },
+      "location": {
+        "label": "Europe",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "The Energyst",
+        "url": "https://theenergyst.com/carly-nine-in-ten-batteries-are-still-going-strong/"
+      },
+      "publishedAt": "2026-12-30T11:29:22.000Z",
+      "image": {
+        "url": "https://theenergyst.com/wp-content/uploads/2026/12/EV.jpg",
+        "kind": "publisher",
+        "credit": "Photo: The Energyst",
+        "creditUrl": "https://theenergyst.com/carly-nine-in-ten-batteries-are-still-going-strong/",
+        "alt": "Photo from the The Energyst story",
+        "width": 1200,
+        "height": 776
+      },
+      "score": 5
+    },
+    {
+      "id": "fa04743b8d84",
+      "slug": "baltimore-is-reworking-its-911-system-with-400-million-behin",
+      "category": "community",
+      "headline": "Baltimore is reworking its 911 system with $400 million behind it",
+      "summary": "Baltimore is reworking its 911 system with $400 million behind the effort. In 2024 the city took 1.68 million calls, and tens of thousands needed neither officers, firefighters nor paramedics.",
+      "more": "In one case, a mental health clinician, Michala Williams, met a distressed woman in a parking lot and left her with referrals to a psychiatrist, a therapist and legal aid. That woman had already been through the emergency system twice without getting help before the clinician reached her.",
+      "keywords": [
+        "baltimore",
+        "911 calls",
+        "crisis response",
+        "mental health",
+        "police alternatives",
+        "emergency services",
+        "maryland"
+      ],
+      "stage": "happening-now",
+      "keyNumber": {
+        "value": "1.68 million",
+        "label": "calls to 911 in 2024"
+      },
+      "location": {
+        "label": "Baltimore, Maryland",
+        "countryCode": "US",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "The Optimist Daily",
+        "url": "https://www.optimistdaily.com/2026/12/baltimore-reimagines-what-911-can-do-with-400-million-to-back-it-up-2/"
+      },
+      "publishedAt": "2026-12-31T00:00:34.000Z",
+      "image": {
+        "url": "https://www.optimistdaily.com/wp-content/uploads/9-12.png",
+        "kind": "publisher",
+        "credit": "Photo: The Optimist Daily",
+        "creditUrl": "https://www.optimistdaily.com/2026/12/baltimore-reimagines-what-911-can-do-with-400-million-to-back-it-up-2/",
+        "alt": "Photo from the The Optimist Daily story",
+        "width": 950,
+        "height": 630
+      },
+      "score": 5
+    }
+  ],
+  "affirmation": "After a century, wildcats are breeding wild in England, and India's cheetahs have climbed to 63.",
+  "counts": {
+    "health": 2,
+    "science": 9,
+    "planet": 3,
+    "energy": 4,
+    "progress": 1,
+    "community": 1,
+    "wellbeing": 0,
+    "kindness": 0,
+    "animals": 5,
+    "learning": 2,
+    "women": 1,
+    "poverty": 2
+  }
+}
