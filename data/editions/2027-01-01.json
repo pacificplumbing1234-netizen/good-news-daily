@@ -1,0 +1,1267 @@
+{
+  "date": "2027-01-01",
+  "generatedAt": "2027-01-01T11:14:03.175Z",
+  "stories": [
+    {
+      "id": "6710607ba5f0",
+      "slug": "uk-law-now-bars-tobacco-sales-to-anyone-born-from-2009-on",
+      "category": "health",
+      "headline": "UK law now bars tobacco sales to anyone born from 2009 on",
+      "summary": "Retailers can no longer sell tobacco to anyone born on or after 1 January 2009 in the UK. The law, in force from today, is designed to create a smokefree generation and will prevent thousands of future cancers.",
+      "more": "Shops will use their existing age checks to confirm a customer's birth date, and the rules cover cigarettes, cigars, shisha and herbal products too. Local trading standards officers can issue on-the-spot fines or prosecute retailers, and the law does not penalise people for smoking. Cancer Research UK notes that around 4.9 million people in the UK still smoke and wants better stop-smoking support.",
+      "keywords": [
+        "tobacco sales",
+        "smokefree generation",
+        "smoking ban",
+        "uk law",
+        "cancer prevention",
+        "age of sale"
+      ],
+      "stage": "happening-now",
+      "keyNumber": {
+        "value": "14 million",
+        "label": "young people growing up today will be protected"
+      },
+      "location": {
+        "label": "United Kingdom",
+        "countryCode": "GB",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Cancer Research UK",
+        "url": "https://news.cancerresearchuk.org/2027/01/01/uk-begins-phasing-out-legal-sale-of-tobacco/"
+      },
+      "publishedAt": "2027-01-01T00:01:27.000Z",
+      "image": {
+        "url": "https://news.cancerresearchuk.org/wp-content/uploads/2024/04/Savyata-middle.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Cancer Research UK",
+        "creditUrl": "https://news.cancerresearchuk.org/2027/01/01/uk-begins-phasing-out-legal-sale-of-tobacco/",
+        "alt": "Photo from the Cancer Research UK story",
+        "width": 1800,
+        "height": 1200
+      },
+      "score": 8
+    },
+    {
+      "id": "af41357ec6b5",
+      "slug": "trees-now-absorb-25-more-carbon-than-a-century-ago",
+      "category": "science",
+      "headline": "Trees now absorb 25% more carbon than a century ago",
+      "summary": "Tree species worldwide have become far more efficient at photosynthesis since 1901, according to a study of tree rings. The team found forests now absorb 25% more CO2 than a century earlier, which strengthens their role in countering rising CO2 levels.",
+      "more": "The analysis drew on tree-ring records from 144 species in 500 forests. Lead author Marja Haagsma said the data offer strong evidence that higher atmospheric CO2 has driven a big rise in tree photosynthesis. Boreal forests showed the strongest relative gains, while tropical forests saw the largest absolute increases.",
+      "whyItMatters": "Forests already soak up roughly a quarter of the carbon people emit yearly.",
+      "keywords": [
+        "tree photosynthesis",
+        "forests",
+        "carbon absorption",
+        "co2",
+        "tree rings",
+        "climate",
+        "oregon state university",
+        "carbon dioxide"
+      ],
+      "stage": "happening-now",
+      "keyNumber": {
+        "value": "25%",
+        "label": "more CO2 taken in by forests than a century ago"
+      },
+      "location": {
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Good News Network",
+        "url": "https://www.goodnewsnetwork.org/trees-are-absorbing-25-more-carbon-now-than-a-century-ago-100-year-analysis-shows/"
+      },
+      "publishedAt": "2026-12-31T14:00:15.000Z",
+      "image": {
+        "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Tree-rings-photo-by-Andrew-Merschel-OSU.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Good News Network",
+        "creditUrl": "https://www.goodnewsnetwork.org/trees-are-absorbing-25-more-carbon-now-than-a-century-ago-100-year-analysis-shows/",
+        "alt": "Photo from the Good News Network story",
+        "width": 1124,
+        "height": 750
+      },
+      "score": 8
+    },
+    {
+      "id": "213fba22c4a7",
+      "slug": "solar-power-in-greece-hits-a-record-in-first-ten-months",
+      "category": "energy",
+      "headline": "Solar power in Greece hits a record in first ten months",
+      "summary": "Greece added 2,935 MW of new solar capacity in the first ten months of 2026, the most ever in one year. The year is set to pass 3 GW, against about 1.9 GW installed in 2025.",
+      "more": "Cumulative solar capacity is set to reach 14.5 GW by the end of 2026. Much of the new capacity connects to the transmission grid, but many smaller 500 kW cluster projects are also being linked. Psomas warned the sector will see a market correction in later years, as installations settle to a level suited to Greece's size.",
+      "keywords": [
+        "solar power",
+        "greece",
+        "photovoltaic",
+        "solar installations",
+        "energy communities",
+        "helapco",
+        "renewable energy"
+      ],
+      "stage": "milestone",
+      "keyNumber": {
+        "value": "2,935 MW",
+        "label": "of new solar capacity added in ten months"
+      },
+      "location": {
+        "label": "Greece",
+        "countryCode": "GR",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "pv magazine",
+        "url": "https://www.pv-magazine.com/2027/01/01/greece-installs-record-2-9-gw-of-solar-in-first-10-months-of-2026/"
+      },
+      "publishedAt": "2027-01-01T08:30:00.000Z",
+      "image": {
+        "url": "https://www.pv-magazine.com/wp-content/uploads/2026/07/sander-crombach-OQr38nR9DDs-unsplash.jpg",
+        "kind": "publisher",
+        "credit": "Photo: pv magazine",
+        "creditUrl": "https://www.pv-magazine.com/2027/01/01/greece-installs-record-2-9-gw-of-solar-in-first-10-months-of-2026/",
+        "alt": "Photo from the pv magazine story",
+        "width": 1920,
+        "height": 1080
+      },
+      "score": 7
+    },
+    {
+      "id": "710ba6d822c8",
+      "slug": "curiosity-rover-outlasts-opportunity-as-longest-running-mars",
+      "category": "science",
+      "headline": "Curiosity rover outlasts Opportunity as longest-running Mars surface mission",
+      "summary": "NASA's Curiosity rover has become the longest-running mission on the Martian surface, passing its predecessor Opportunity by a single sol. It logged its 5,112th sol on December 23, 2026, after more than 14 years exploring Gale Crater.",
+      "more": "Since landing in August 2012, it has found signs that rivers once fed lakes billions of years ago, along with organic molecules. To celebrate, the rover snapped a selfie stitched from two images taken on sols 5,101 and 5,106.",
+      "keywords": [
+        "curiosity rover",
+        "mars",
+        "nasa",
+        "gale crater",
+        "mars rover",
+        "opportunity rover",
+        "space exploration",
+        "space and astronomy"
+      ],
+      "stage": "milestone",
+      "keyNumber": {
+        "value": "5,112",
+        "label": "sols on the Martian surface, a record"
+      },
+      "location": {
+        "label": "Gale Crater, Mars",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Universe Today",
+        "url": "https://www.universetoday.com/articles/curiosity-hits-5112-sols-breaks-mars-surface-record"
+      },
+      "publishedAt": "2027-01-01T00:14:58.000Z",
+      "image": {
+        "url": "https://www.universetoday.com/article_images/1_-_PIA26844_-_Curiosity_Selfie_.jpeg_750_20261231_235733.jpeg",
+        "kind": "publisher",
+        "credit": "Photo: Universe Today",
+        "creditUrl": "https://www.universetoday.com/articles/curiosity-hits-5112-sols-breaks-mars-surface-record",
+        "alt": "Photo from the Universe Today story",
+        "width": 750,
+        "height": 938
+      },
+      "score": 7
+    },
+    {
+      "id": "56884de95480",
+      "slug": "electric-cars-hit-a-record-34-share-of-european-sales",
+      "category": "energy",
+      "headline": "Electric cars hit a record 34% share of European sales",
+      "summary": "Pure electric cars hit a record 34% share of new passenger car registrations in Europe last month, with 395,000 registered. Registrations rose 50% on a year earlier, and battery cars overtook hybrids without plugs as the best-selling type.",
+      "more": "Tesla's Model Y was the best-selling electric car in November, with 26,348 registrations, up 130% on the year. Plug-in vehicles overall rose 40% on the year, though plug-in hybrids grew only 18%. Plugless hybrids grew just 2% in November, well behind the 7% growth of the overall market.",
+      "keywords": [
+        "electric cars",
+        "europe",
+        "tesla",
+        "byd",
+        "ev sales",
+        "battery cars",
+        "plugin hybrids",
+        "electric vehicles"
+      ],
+      "stage": "milestone",
+      "keyNumber": {
+        "value": "34%",
+        "label": "share of European car registrations, a record"
+      },
+      "location": {
+        "label": "Europe",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "CleanTechnica",
+        "url": "https://cleantechnica.com/2026/12/31/tesla-byd-shine-in-34-bev-share-european-market-november-ev-sales-update/"
+      },
+      "publishedAt": "2027-01-01T02:33:52.000Z",
+      "image": {
+        "url": "https://cleantechnica.com/wp-content/uploads/2026/12/2026-11-Europe-EV-Sales-Report-November.png",
+        "kind": "publisher",
+        "credit": "Photo: CleanTechnica",
+        "creditUrl": "https://cleantechnica.com/2026/12/31/tesla-byd-shine-in-34-bev-share-european-market-november-ev-sales-update/",
+        "alt": "Photo from the CleanTechnica story",
+        "width": 1600,
+        "height": 890
+      },
+      "score": 7
+    },
+    {
+      "id": "275d7d340e4a",
+      "slug": "team-reports-nearest-known-black-hole-420-light-years-away",
+      "category": "science",
+      "headline": "Team reports nearest known black hole, 420 light-years away",
+      "summary": "A white dwarf, the remnant of a Sun-like star, orbits a dark object in the Hercules constellation. Astronomers say the object is a black hole named Gaia BH27, about 420 light-years away, making it the nearest black hole known.",
+      "more": "The white dwarf completes one lap around the black hole every 16.3 years. Kareem El-Badry of Caltech described the system with colleagues, and their preprint has not yet been checked through peer review. The European Space Agency had called Gaia BH21, about 650 light-years away, the closest known until this claim.",
+      "keywords": [
+        "black hole",
+        "white dwarf",
+        "gaia spacecraft",
+        "hercules constellation",
+        "european space agency",
+        "dormant black hole",
+        "astronomy",
+        "space and astronomy"
+      ],
+      "stage": "early-research",
+      "keyNumber": {
+        "value": "16.3 years",
+        "label": "for the white dwarf to orbit the black hole once"
+      },
+      "location": {
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Earth.com",
+        "url": "https://www.earth.com/space/the-nearest-known-black-hole-about-420-light-years-away-has-a-dead-star-circling-it-astronomers-report/"
+      },
+      "publishedAt": "2026-12-31T19:00:00.000Z",
+      "image": {
+        "url": "https://cff2.earth.com/media-2026/2026/12/30205738/6310-gaia-bh1-artist-view.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Earth.com",
+        "creditUrl": "https://www.earth.com/space/the-nearest-known-black-hole-about-420-light-years-away-has-a-dead-star-circling-it-astronomers-report/",
+        "alt": "Photo from the Earth.com story",
+        "width": 1600,
+        "height": 900
+      },
+      "score": 7
+    },
+    {
+      "id": "b2fddfbee6cc",
+      "slug": "bones-suggest-people-carried-live-wallabies-by-sea-42-000-ye",
+      "category": "learning",
+      "headline": "Bones suggest people carried live wallabies by sea 42,000 years ago",
+      "summary": "Hundreds of wallaby bones lay in a rock shelter on Fordata, one of Indonesia's Tanimbar Islands, never joined to Australia or New Guinea. The archaeologists who dug there think people brought them by sea on purpose around 42,000 years ago.",
+      "more": "Wallabies can swim, but they are not known to cross long stretches of water on their own. Stone tools and seashells sit in the same layers, left by the island's first people. The bones themselves could not be dated, so the estimate rests on seashells from the pit's base, which fall between 42,230 and 40,695 years old.",
+      "keywords": [
+        "wallabies",
+        "tanimbar islands",
+        "indonesia",
+        "archaeology",
+        "ancient sea travel",
+        "rock shelter",
+        "australian national university"
+      ],
+      "stage": "early-research",
+      "location": {
+        "label": "Tanimbar Islands, Indonesia",
+        "countryCode": "ID",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Earth.com",
+        "url": "https://www.earth.com/animals/people-may-have-carried-live-wallabies-across-more-than-60-miles-of-open-sea-42000-years-ago/"
+      },
+      "publishedAt": "2026-12-31T14:30:00.000Z",
+      "image": {
+        "url": "https://cff2.earth.com/media-2026/2026/12/26222705/5932-agile-wallaby-face.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Earth.com",
+        "creditUrl": "https://www.earth.com/animals/people-may-have-carried-live-wallabies-across-more-than-60-miles-of-open-sea-42000-years-ago/",
+        "alt": "Photo from the Earth.com story",
+        "width": 2400,
+        "height": 1350
+      },
+      "score": 7
+    },
+    {
+      "id": "35ebb4882c43",
+      "slug": "china-runs-megawatt-scale-trial-making-hydrogen-from-seawate",
+      "category": "energy",
+      "headline": "China runs megawatt-scale trial making hydrogen from seawater",
+      "summary": "Chinese reports describe the largest megawatt-scale sea trial yet of hydrogen extracted from seawater, skipping desalination. The 80-hour run yielded 16,000 cubic meters of gas, with purity of 99.99% or better.",
+      "more": "The test in Jieyang ran non-stop and beat the scale of China's earlier sea trials by more than 160 times. The project grew from a 2022 discovery by Xie Heping's team, which first ran a 10-day test on a floating platform off Fujian. Now State Power Investment Corporation, Dongfang Electric Innovation Research Institute and Xie's team are scaling the technology up together.",
+      "whyItMatters": "Lays groundwork for industrial-scale equipment and commercial seawater hydrogen production.",
+      "keywords": [
+        "hydrogen",
+        "seawater",
+        "green hydrogen",
+        "china",
+        "offshore wind",
+        "desalination",
+        "clean fuel"
+      ],
+      "stage": "milestone",
+      "keyNumber": {
+        "value": "99.99%",
+        "label": "pure hydrogen from the seawater trial"
+      },
+      "location": {
+        "label": "Jieyang, China",
+        "countryCode": "CN",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Interesting Engineering",
+        "url": "https://interestingengineering.com/energy/china-seawater-hydrogen-production-megawatt-sea-trial"
+      },
+      "publishedAt": "2026-12-31T21:42:21.000Z",
+      "image": {
+        "url": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/China-completes-worlds-largest-megawatt-scale-sea-trial-of-hydrogen-production-directly-from-seawater.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Interesting Engineering",
+        "creditUrl": "https://interestingengineering.com/energy/china-seawater-hydrogen-production-megawatt-sea-trial",
+        "alt": "Photo from the Interesting Engineering story",
+        "width": 1920,
+        "height": 1080
+      },
+      "score": 7
+    },
+    {
+      "id": "2a73dedc4468",
+      "slug": "mit-simulations-find-defect-layouts-lift-superconductor-curr",
+      "category": "science",
+      "headline": "MIT simulations find defect layouts lift superconductor current up to 15 times",
+      "summary": "MIT researchers used reinforcement learning to simulate thousands of tiny defect layouts in superconducting films. The best layouts raised the maximum current density of thin films by up to 15 times compared with random ones.",
+      "more": "Researchers used an established model of superconductivity to test which defect arrangements let the material carry more current. Tiny defects hold magnetic vortices in place, so they waste less energy and let more current flow. Fusion plants need powerful magnetic fields to hold extremely hot plasma, which is why better magnet materials matter.",
+      "keywords": [
+        "superconducting magnets",
+        "fusion reactors",
+        "mit",
+        "defect engineering",
+        "superconductors",
+        "reinforcement learning",
+        "particle accelerators"
+      ],
+      "stage": "early-research",
+      "keyNumber": {
+        "value": "15 times",
+        "label": "more current than random defect layouts"
+      },
+      "location": {
+        "label": "Massachusetts, United States",
+        "countryCode": "US",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Interesting Engineering",
+        "url": "https://interestingengineering.com/innovation/mit-reinforcement-learning-superconducting-magnets-fusion"
+      },
+      "publishedAt": "2027-01-01T03:51:35.000Z",
+      "image": {
+        "url": "https://cms.interestingengineering.com/wp-content/uploads/2027/01/fusion.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Interesting Engineering",
+        "creditUrl": "https://interestingengineering.com/innovation/mit-reinforcement-learning-superconducting-magnets-fusion",
+        "alt": "Photo from the Interesting Engineering story",
+        "width": 1920,
+        "height": 1080
+      },
+      "score": 6
+    },
+    {
+      "id": "154e839e5ac3",
+      "slug": "egyptian-archaeologists-uncover-burial-complex-in-ancient-al",
+      "category": "learning",
+      "headline": "Egyptian archaeologists uncover burial complex in ancient Alexandria",
+      "summary": "Archaeologists in Egypt found a burial complex from the Ptolemaic and Roman periods in the western necropolis of Alexandria. It holds a wide mix of burial styles, from shared chambers to stone coffins and water jars reused for ashes.",
+      "more": "Rows of uniform niches cut into bedrock could hold several bodies each, and one area had coffins shaped like Greek couches. Dozens of objects were recovered, including a faience figurine of the god Bes and a female sphinx sculpture. Officials expect the range of burial methods at one site to show how funeral customs shifted over time.",
+      "keywords": [
+        "alexandria",
+        "ancient egypt",
+        "burial complex",
+        "ptolemaic period",
+        "roman period",
+        "archaeology",
+        "sphinx",
+        "necropolis"
+      ],
+      "stage": "milestone",
+      "location": {
+        "label": "Alexandria, Egypt",
+        "countryCode": "EG",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Archaeology Magazine",
+        "url": "https://archaeology.org/news/2026/12/31/burial-complex-uncovered-in-alexandria/"
+      },
+      "publishedAt": "2026-12-31T19:00:00.000Z",
+      "image": {
+        "url": "https://archaeology.org/wp-content/uploads/2026/12/News-20261231-Egypt-Alexandria-Sphinx-Sculpture.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Archaeology Magazine",
+        "creditUrl": "https://archaeology.org/news/2026/12/31/burial-complex-uncovered-in-alexandria/",
+        "alt": "Photo from the Archaeology Magazine story",
+        "width": 1117,
+        "height": 650
+      },
+      "score": 6
+    },
+    {
+      "id": "808dce556185",
+      "slug": "us-grid-batteries-now-store-a-day-s-power-for-7-million-home",
+      "category": "energy",
+      "headline": "US grid batteries now store a day's power for 7 million homes",
+      "summary": "Battery storage connected to the US grid now holds enough energy to run 7 million homes for a full day. Grid-scale batteries boomed in 2026, a gain for renewable power.",
+      "keywords": [
+        "grid batteries",
+        "battery storage",
+        "renewables",
+        "energy storage",
+        "united states",
+        "power grid",
+        "batteries"
+      ],
+      "stage": "happening-now",
+      "keyNumber": {
+        "value": "7 million",
+        "label": "homes powered for a full day"
+      },
+      "location": {
+        "label": "United States",
+        "countryCode": "US",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Yale Climate Connections",
+        "url": "https://yaleclimateconnections.org/2026/12/in-a-boost-to-renewables-grid-scale-batteries-boomed-in-2026/"
+      },
+      "publishedAt": "2026-12-31T11:59:00.000Z",
+      "image": {
+        "url": "https://i0.wp.com/yaleclimateconnections.org/wp-content/uploads/2026/12/123126_battery_1600.jpg?fit=1024%2C576&ssl=1",
+        "kind": "publisher",
+        "credit": "Photo: Yale Climate Connections",
+        "creditUrl": "https://yaleclimateconnections.org/2026/12/in-a-boost-to-renewables-grid-scale-batteries-boomed-in-2026/",
+        "alt": "Photo from the Yale Climate Connections story",
+        "width": 1024,
+        "height": 576
+      },
+      "score": 7
+    },
+    {
+      "id": "60dd754f9ae3",
+      "slug": "century-old-belgian-concrete-seals-up-to-94-of-cracks-in-lab",
+      "category": "science",
+      "headline": "Century-old Belgian concrete seals up to 94% of cracks in lab tests",
+      "summary": "Concrete from a 132-year-old law court in Belgium sealed up to 94% of some cracks over 28 days in lab tests. Water leaking through the cracked areas dropped too, though the old concrete is more porous than modern versions.",
+      "more": "Cracks were cut into concrete discs and soaked in tap or seawater, some continuously and some through wet-dry cycles. White calcium carbonate crystals formed on the cracks, the material behind the self-healing. Wider cracks, over 150 micrometers, were much harder to seal completely, and most healing happened in the first two weeks.",
+      "keywords": [
+        "self-healing concrete",
+        "belgium",
+        "old concrete",
+        "crack repair",
+        "hennebique",
+        "building materials",
+        "calcium carbonate"
+      ],
+      "stage": "early-research",
+      "keyNumber": {
+        "value": "94%",
+        "label": "of some cracks sealed in 28 days"
+      },
+      "location": {
+        "label": "Verviers, Belgium",
+        "countryCode": "BE",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Interesting Engineering",
+        "url": "https://interestingengineering.com/science/132-year-belgian-concrete-cracks-repairs"
+      },
+      "publishedAt": "2026-12-31T16:07:15.000Z",
+      "image": {
+        "url": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/self-repairing-concrete_new.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Interesting Engineering",
+        "creditUrl": "https://interestingengineering.com/science/132-year-belgian-concrete-cracks-repairs",
+        "alt": "Photo from the Interesting Engineering story",
+        "width": 1920,
+        "height": 1080
+      },
+      "score": 6
+    },
+    {
+      "id": "471e1d2e551e",
+      "slug": "thousands-of-1931-works-join-us-public-domain-on-january-1-2",
+      "category": "learning",
+      "headline": "Thousands of 1931 works join US public domain on January 1, 2027",
+      "summary": "Thousands of works from 1931, plus 1926 sound recordings, will pass into the public domain on January 1, 2027. That makes them free for anyone to reuse.",
+      "more": "Classic films join, among them Dracula, Frankenstein, Dr. Jekyll and Mr. Hyde, and Charlie Chaplin's City Lights. Books include Pearl S. Buck's The Good Earth, Virginia Woolf's The Waves, and Dr. Seuss's first published books.",
+      "keywords": [
+        "public domain",
+        "us copyright",
+        "copyright expiry",
+        "classic films",
+        "charlie chaplin",
+        "virginia woolf"
+      ],
+      "stage": "milestone",
+      "location": {
+        "label": "United States",
+        "countryCode": "US",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Human Progress",
+        "url": "https://humanprogress.org/thousands-of-works-enter-us-public-domain-in-2027/"
+      },
+      "publishedAt": "2026-12-31T16:44:58.000Z",
+      "image": {
+        "url": "https://humanprogress.org/wp-content/uploads/2026/12/image-102.png",
+        "kind": "publisher",
+        "credit": "Photo: Human Progress",
+        "creditUrl": "https://humanprogress.org/thousands-of-works-enter-us-public-domain-in-2027/",
+        "alt": "Photo from the Human Progress story",
+        "width": 1024,
+        "height": 1024
+      },
+      "score": 6
+    },
+    {
+      "id": "aa8b7d5707e9",
+      "slug": "large-hadron-collider-team-finds-evidence-of-new-all-charm-p",
+      "category": "science",
+      "headline": "Large Hadron Collider team finds evidence of new all-charm particles",
+      "summary": "Physicists at the CMS Collaboration at the Large Hadron Collider report strong evidence for a family of exotic particles built only from charm quarks and antiquarks. It is the first such family observed, and the new data pick out three distinct structures within it.",
+      "more": "Researchers studied up to four times as many J/ψ particle pairs as the 2024 study, which had only suggested the particle. Three structures, named X(6600), X(6900) and X(7100), share the same spin and symmetry, so they appear to belong to one family. Heavier structures also lived longer, a pattern the researchers found in their masses and lifetimes.",
+      "keywords": [
+        "large hadron collider",
+        "cms experiment",
+        "exotic particles",
+        "charm quarks",
+        "tetraquark",
+        "particle physics",
+        "quarks"
+      ],
+      "stage": "milestone",
+      "keyNumber": {
+        "value": "4 times",
+        "label": "as many J/ψ pairs as the 2024 paper"
+      },
+      "location": {
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Interesting Engineering",
+        "url": "https://interestingengineering.com/science/new-exotic-particles-made-charm-quarks"
+      },
+      "publishedAt": "2026-12-31T15:55:23.000Z",
+      "image": {
+        "url": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/New-family-of-quarks-observed-at-LHC-facility-1.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Interesting Engineering",
+        "creditUrl": "https://interestingengineering.com/science/new-exotic-particles-made-charm-quarks",
+        "alt": "Photo from the Interesting Engineering story",
+        "width": 2475,
+        "height": 1650
+      },
+      "score": 6
+    },
+    {
+      "id": "9a430248c360",
+      "slug": "nuclear-reactor-building-worldwide-climbs-to-a-35-year-peak",
+      "category": "energy",
+      "headline": "Nuclear reactor building worldwide climbs to a 35-year peak",
+      "summary": "The IEA counted close to 90 GW of new nuclear capacity under construction in 17 countries in 2026. That is the highest level in over 35 years, at a time when Middle East conflicts are disrupting energy markets.",
+      "more": "More than 50 countries have plans for nuclear power in place or under discussion, many interested in small reactors. Small reactor projects are underway in Argentina, Canada, China and Russia.",
+      "keywords": [
+        "nuclear power",
+        "small reactors",
+        "nuclear construction",
+        "iea",
+        "world energy outlook",
+        "strait of hormuz",
+        "energy markets",
+        "fusion and nuclear"
+      ],
+      "stage": "milestone",
+      "keyNumber": {
+        "value": "90 GW",
+        "label": "of new nuclear capacity under construction worldwide"
+      },
+      "location": {
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Human Progress",
+        "url": "https://humanprogress.org/global-nuclear-capacity-under-construction-hits-a-35-year-high/"
+      },
+      "publishedAt": "2026-12-31T16:46:02.000Z",
+      "image": {
+        "url": "https://humanprogress.org/wp-content/uploads/2026/12/image-101.png",
+        "kind": "publisher",
+        "credit": "Photo: Human Progress",
+        "creditUrl": "https://humanprogress.org/global-nuclear-capacity-under-construction-hits-a-35-year-high/",
+        "alt": "Photo from the Human Progress story",
+        "width": 1024,
+        "height": 1024
+      },
+      "score": 6
+    },
+    {
+      "id": "4ac48cb54089",
+      "slug": "library-of-congress-nearly-finishes-digitizing-175-000-depre",
+      "category": "learning",
+      "headline": "Library of Congress nearly finishes digitizing 175,000 Depression-era photos",
+      "summary": "After 16 years of work, the Library of Congress is nearly done digitizing about 175,000 black-and-white photos from the Great Depression. Made for the Farm Security Administration in the 1930s and 1940s, the photos capture a nation climbing out of a severe economic crisis.",
+      "more": "The archive holds work by Walker Evans, Dorothea Lange, Russell Lee and Marion Post Walcott. Lange's 'Migrant Mother' portrait from 1936 is among the most recognizable images of the 20th century. Pairs of workers rotating in shifts still processed roughly 50 pictures a day, despite uneven film and condition.",
+      "keywords": [
+        "library of congress",
+        "great depression photos",
+        "digitization",
+        "farm security administration",
+        "dorothea lange",
+        "migrant mother",
+        "photo archives",
+        "photography history"
+      ],
+      "stage": "happening-now",
+      "keyNumber": {
+        "value": "175,000",
+        "label": "photographs from the Great Depression era"
+      },
+      "location": {
+        "label": "United States",
+        "countryCode": "US",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Popular Science",
+        "url": "https://www.popsci.com/technology/library-of-congress-new-deal-photos/"
+      },
+      "publishedAt": "2026-12-31T15:34:16.000Z",
+      "image": {
+        "url": "https://www.popsci.com/wp-content/uploads/2026/12/Migrant-Mother-Photo.jpg?quality=85",
+        "kind": "publisher",
+        "credit": "Photo: Popular Science",
+        "creditUrl": "https://www.popsci.com/technology/library-of-congress-new-deal-photos/",
+        "alt": "Photo from the Popular Science story",
+        "width": 2000,
+        "height": 1125
+      },
+      "score": 6
+    },
+    {
+      "id": "d228f380356d",
+      "slug": "rare-frogmouth-bird-reappears-in-india-s-meghalaya-after-75",
+      "category": "animals",
+      "headline": "Rare frogmouth bird reappears in India's Meghalaya after 75 years",
+      "summary": "After 75 years, a hard-to-see nocturnal bird, the Hodgson's frogmouth, reappeared in Meghalaya's Garo Hills. Researchers Daniel Miranda and Tribhuwan Singh logged a male in Balpakram National Park, then heard its call repeatedly.",
+      "more": "Its call was heard several times between February and May 2025, which suggests it lives in the area rather than just passing through. While surveying small carnivores, the pair first recorded the male on January 30, 2025. The find, published in the journal Indian BIRDS, raises questions about its spread and calls for more study.",
+      "keywords": [
+        "hodgsons frogmouth",
+        "nocturnal birds",
+        "meghalaya",
+        "balpakram national park",
+        "bird rediscovery",
+        "india birds",
+        "garo hills",
+        "birds"
+      ],
+      "stage": "milestone",
+      "keyNumber": {
+        "value": "75 years",
+        "label": "since the bird was last recorded in the region"
+      },
+      "location": {
+        "label": "Garo Hills, India",
+        "countryCode": "IN",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Mongabay India",
+        "url": "https://india.mongabay.com/2027/01/elusive-bird-hodgsons-frogmouth-recorded-after-75-years/"
+      },
+      "publishedAt": "2027-01-01T10:00:10.000Z",
+      "image": {
+        "url": "https://imgs.mongabay.com/wp-content/uploads/sites/30/2026/12/30172305/another-glimpse-of-a-Hodgson_sFrogmouth.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Mongabay India",
+        "creditUrl": "https://india.mongabay.com/2027/01/elusive-bird-hodgsons-frogmouth-recorded-after-75-years/",
+        "alt": "Photo from the Mongabay India story",
+        "width": 1500,
+        "height": 1000
+      },
+      "score": 5
+    },
+    {
+      "id": "df34e7341832",
+      "slug": "landowners-in-south-africa-protect-over-22-000-acres",
+      "category": "planet",
+      "headline": "Landowners in South Africa protect over 22,000 acres",
+      "summary": "Private landowners in South Africa's Western Cape turned their land into new nature reserves this year. Over 22,000 acres were protected between April and December, and 70% of the region's roughly 9,500 plant species grow nowhere else.",
+      "more": "Driekuil is the largest reserve declared this year and links to an existing CapeNature reserve, creating a larger connected area. Oranjevlei on the West Coast shelters a critically endangered plant community that has little other protection. Although it is the smallest of six Floral Kingdoms, UNESCO counts it among the world's most botanically diverse places.",
+      "whyItMatters": "Long-term protection now covers some of the region's most threatened habitats.",
+      "keywords": [
+        "south africa",
+        "western cape",
+        "nature reserves",
+        "private landowners",
+        "conservation",
+        "biodiversity",
+        "capenature",
+        "plant species"
+      ],
+      "stage": "milestone",
+      "keyNumber": {
+        "value": "22,000 acres",
+        "label": "of new reserves set up April to December"
+      },
+      "location": {
+        "label": "Western Cape, South Africa",
+        "countryCode": "ZA",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Good News Network",
+        "url": "https://www.goodnewsnetwork.org/private-landowners-in-south-africas-flower-kingdom-volunteer-their-properties-to-conservation/"
+      },
+      "publishedAt": "2026-12-31T16:30:19.000Z",
+      "image": {
+        "url": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Countryside-in-Sewejaarskop-Nature-Reserve-part-of-the-Western-Cape-Floral-Region-credit-CapeNature-released.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Good News Network",
+        "creditUrl": "https://www.goodnewsnetwork.org/private-landowners-in-south-africas-flower-kingdom-volunteer-their-properties-to-conservation/",
+        "alt": "Photo from the Good News Network story",
+        "width": 1250,
+        "height": 750
+      },
+      "score": 7
+    },
+    {
+      "id": "d8ca92123b33",
+      "slug": "australian-engineer-s-drone-claims-451-mph-speed-record",
+      "category": "science",
+      "headline": "Australian engineer's drone claims 451 mph speed record",
+      "summary": "Australian engineer Ben Biggs clocked his battery-powered quadcopter at an average 451 mph over two-way runs, topping the existing Guinness mark. Guinness has yet to publicly confirm the result, and its online listing still names the earlier holders.",
+      "more": "Biggs's Blackbird won a drone contest in South Africa, beating a South African team and a team representing the US and Canada. The Peregreen V4, the previous record holder, reached 378 mph in one direction with its motor cover removed. Biggs had only 10 days to prepare a less advanced drone after changing plans close to the competition.",
+      "keywords": [
+        "record drone",
+        "drone speed",
+        "blackbird drone",
+        "ben biggs",
+        "south africa",
+        "guinness record",
+        "quadcopter",
+        "bambu lab"
+      ],
+      "stage": "milestone",
+      "keyNumber": {
+        "value": "451 mph",
+        "label": "average two-way speed claimed by the Blackbird drone"
+      },
+      "location": {
+        "label": "South Africa",
+        "countryCode": "ZA",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Interesting Engineering",
+        "url": "https://interestingengineering.com/innovation/3d-printed-quadcopter-guiness-world-record"
+      },
+      "publishedAt": "2026-12-31T15:30:44.000Z",
+      "image": {
+        "url": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/IE-ABxKK-42-1.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Interesting Engineering",
+        "creditUrl": "https://interestingengineering.com/innovation/3d-printed-quadcopter-guiness-world-record",
+        "alt": "Photo from the Interesting Engineering story",
+        "width": 1920,
+        "height": 1080
+      },
+      "score": 6
+    },
+    {
+      "id": "49ab16a654d9",
+      "slug": "south-korea-approves-14-community-zones-pairing-solar-with-s",
+      "category": "energy",
+      "headline": "South Korea approves 14 community zones pairing solar with storage",
+      "summary": "An energy committee approved 14 community zones across eight provinces and cities, each pairing solar power with energy storage. Local governments and residents lead the zones, which aim to meet at least 70% of local electricity demand inside each zone.",
+      "more": "Under the zone rules, operators can sell power straight to households and businesses at prices the ministry says will undercut Kepco. Four zones plan to use flow batteries for storage, and Jeju has more zones than any other region. Goseong's zone will first power 22 public and commercial buildings, with biogas and heat planned for 202 households later.",
+      "keywords": [
+        "microgrid",
+        "solar power",
+        "energy storage",
+        "flow batteries",
+        "south korea",
+        "distributed energy",
+        "jeju island",
+        "batteries"
+      ],
+      "stage": "approved",
+      "keyNumber": {
+        "value": "70%",
+        "label": "of local power demand targeted within each zone"
+      },
+      "location": {
+        "label": "South Korea",
+        "countryCode": "KR",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "pv magazine",
+        "url": "https://www.pv-magazine.com/2026/12/31/south-korea-designates-14-microgrid-zones-four-with-flow-batteries/"
+      },
+      "publishedAt": "2026-12-31T10:00:00.000Z",
+      "image": {
+        "url": "https://www.pv-magazine.com/wp-content/uploads/2026/12/sugarman-joe-VwZsqx6L9Io-unsplash-1.jpg",
+        "kind": "publisher",
+        "credit": "Photo: pv magazine",
+        "creditUrl": "https://www.pv-magazine.com/2026/12/31/south-korea-designates-14-microgrid-zones-four-with-flow-batteries/",
+        "alt": "Photo from the pv magazine story",
+        "width": 1000,
+        "height": 750
+      },
+      "score": 6
+    },
+    {
+      "id": "d72804a9044e",
+      "slug": "conservators-uncover-a-crucifix-painting-hidden-behind-a-cor",
+      "category": "learning",
+      "headline": "Conservators uncover a crucifix painting hidden behind a Cortés portrait",
+      "summary": "Conservators at the Gilcrease Museum in Tulsa, Oklahoma, found a hidden crucifix painting stuck to the back of a Cortés portrait. The 200-year-old work depicts Christ on the cross, and came to light while the museum prepares for its March 2027 reopening.",
+      "more": "Cristiana Acerbi Ginatta, a conservator, removed thick adhesive layers with solvents, hydrogels and swabs to reveal the nearly intact painting. Christ appears amid ex-votos and milagros, charms and offerings given in thanks for divine help or healing. Staff believe the extra canvases were added as reinforcement before the portrait reached the museum, and the painting shows little sign of damage.",
+      "keywords": [
+        "gilcrease museum",
+        "tulsa oklahoma",
+        "hernán cortés",
+        "crucifix painting",
+        "art conservation",
+        "hidden painting",
+        "mexican art",
+        "art history"
+      ],
+      "stage": "milestone",
+      "keyNumber": {
+        "value": "200-year-old",
+        "label": "crucifix painting hidden behind a portrait"
+      },
+      "location": {
+        "label": "Tulsa, Oklahoma",
+        "countryCode": "US",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Smithsonian Magazine",
+        "url": "https://www.smithsonianmag.com/smart-news/a-200-year-old-crucifix-painting-was-found-hidden-behind-a-portrait-of-spanish-conquistador-hernan-cortes-180990123/"
+      },
+      "publishedAt": "2026-12-31T15:40:01.000Z",
+      "image": {
+        "url": "https://th-thumbnailer.cdn-si-edu.com/d62TxTlI6SJp-khwzucD690Ub4c=/fit-in/1600x0/filters:focal(700x527:701x528)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/15/4c/154c524e-7cb2-4666-ae5c-62f7d21e80aa/untitled_design_35.png",
+        "kind": "publisher",
+        "credit": "Photo: Smithsonian Magazine",
+        "creditUrl": "https://www.smithsonianmag.com/smart-news/a-200-year-old-crucifix-painting-was-found-hidden-behind-a-portrait-of-spanish-conquistador-hernan-cortes-180990123/",
+        "alt": "Photo from the Smithsonian Magazine story",
+        "width": 1400,
+        "height": 1050
+      },
+      "score": 5
+    },
+    {
+      "id": "10595570036c",
+      "slug": "southern-dog-faced-bat-recognised-as-its-own-species",
+      "category": "animals",
+      "headline": "Southern dog-faced bat recognised as its own species",
+      "summary": "A small brown bat from southern South America was long mistaken for an Amazon species. A new study comparing skulls and two genes shows it is a separate species, now named Molossops olrogi.",
+      "more": "Its first description, in 1980, rested on one female taken in Suriname. A wide empty stretch across central South America kept the southern bats apart from the Amazon ones. The new name honours the late Claes Christian Olrog, a Swedish-Argentine zoologist.",
+      "keywords": [
+        "dog faced bat",
+        "molossops olrogi",
+        "south american bats",
+        "brazil",
+        "argentina",
+        "bat species",
+        "bat taxonomy"
+      ],
+      "stage": "milestone",
+      "location": {
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Earth.com",
+        "url": "https://www.earth.com/animals/a-dog-faced-bat-found-in-city-parks-was-mistaken-for-an-amazon-species-for-decades/"
+      },
+      "publishedAt": "2026-12-31T17:30:00.000Z",
+      "image": {
+        "url": "https://cff2.earth.com/media-2026/2026/12/27154953/5906-dog-faced-bat.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Earth.com",
+        "creditUrl": "https://www.earth.com/animals/a-dog-faced-bat-found-in-city-parks-was-mistaken-for-an-amazon-species-for-decades/",
+        "alt": "Photo from the Earth.com story",
+        "width": 2400,
+        "height": 1350
+      },
+      "score": 5
+    },
+    {
+      "id": "13138644ea14",
+      "slug": "researchers-log-nearly-2-100-wild-species-living-inside-nort",
+      "category": "science",
+      "headline": "Researchers log nearly 2,100 wild species living inside North American homes",
+      "summary": "Researchers documented 23,782 observations of nearly 2,100 species living in homes, offices and schools across the US and Canada. About 95% were arthropods, a group that includes insects and spiders, with reptiles, mammals and plants also recorded.",
+      "more": "North Carolina State University researchers led the work, which drew on taxonomists, ecologists and citizen scientists using iNaturalist. Indoor spaces cover about 0.5% of Earth's ice-free land, yet people spend roughly 90% of their lives inside buildings. The records are a baseline rather than a full count, shaped by where people looked and which organisms experts could identify.",
+      "keywords": [
+        "indoor wildlife",
+        "house insects",
+        "inaturalist",
+        "citizen science",
+        "urban ecology",
+        "house spiders",
+        "home biodiversity"
+      ],
+      "stage": "early-research",
+      "keyNumber": {
+        "value": "23,782",
+        "label": "indoor wildlife observations in the US and Canada"
+      },
+      "location": {
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "The Brighter Side of News",
+        "url": "https://www.thebrighterside.news/post/nearly-2100-species-have-been-found-living-inside-north-american-homes/"
+      },
+      "publishedAt": "2026-12-31T15:07:00.000Z",
+      "image": {
+        "url": "https://www.thebrighterside.news/uploads/2026/12/creatures-in-home.png?auto=webp",
+        "kind": "publisher",
+        "credit": "Photo: The Brighter Side of News",
+        "creditUrl": "https://www.thebrighterside.news/post/nearly-2100-species-have-been-found-living-inside-north-american-homes/",
+        "alt": "Photo from the The Brighter Side of News story",
+        "width": 1672,
+        "height": 941
+      },
+      "score": 6
+    },
+    {
+      "id": "602c6ad52a4d",
+      "slug": "136-countries-now-report-multi-hazard-disaster-warning-syste",
+      "category": "progress",
+      "headline": "136 countries now report multi-hazard disaster warning systems",
+      "summary": "Nations with more complete multi-hazard early warning systems see much lower disaster death tolls and fewer people affected. Now 136 countries report having such systems in place.",
+      "more": "Earthquakes, flash floods, wildfires and heat extremes struck hard in the first half of 2026.",
+      "keywords": [
+        "early warning systems",
+        "disaster warning",
+        "el niño",
+        "natural disasters",
+        "earthquakes",
+        "flash floods",
+        "climate extremes"
+      ],
+      "stage": "happening-now",
+      "keyNumber": {
+        "value": "136",
+        "label": "countries now report having such systems"
+      },
+      "location": {
+        "label": "Global",
+        "isGlobal": true
+      },
+      "source": {
+        "name": "Human Progress",
+        "url": "https://humanprogress.org/more-countries-report-multi-hazard-warning-systems/"
+      },
+      "publishedAt": "2026-12-31T16:43:57.000Z",
+      "image": {
+        "url": "https://humanprogress.org/wp-content/uploads/2026/12/image-104.png",
+        "kind": "publisher",
+        "credit": "Photo: Human Progress",
+        "creditUrl": "https://humanprogress.org/more-countries-report-multi-hazard-warning-systems/",
+        "alt": "Photo from the Human Progress story",
+        "width": 1024,
+        "height": 1024
+      },
+      "score": 6
+    },
+    {
+      "id": "a4322d42d66a",
+      "slug": "padsplit-turns-spare-bedrooms-into-affordable-rentals",
+      "category": "poverty",
+      "headline": "PadSplit turns spare bedrooms into affordable rentals",
+      "summary": "PadSplit, a startup founded in 2017, has housed more than 90,000 residents in shared homes. It rents out spare bedrooms instead of building new homes, mainly for low-income workers.",
+      "more": "Its chief executive, Atticus LeBlanc, says the people it serves include commuters without a car and airport staff. Most of these residents have jobs but earn little, the company says. Like Uber and Lyft, it puts existing assets to work, in this case the nation's bedrooms.",
+      "whyItMatters": "Expands affordable rentals without waiting for regulatory reform",
+      "keywords": [
+        "affordable housing",
+        "shared housing",
+        "rooming house",
+        "spare bedrooms",
+        "atlanta",
+        "padsplit",
+        "low-income renters"
+      ],
+      "stage": "happening-now",
+      "keyNumber": {
+        "value": "90,000",
+        "label": "residents housed in shared housing so far"
+      },
+      "location": {
+        "label": "Atlanta, Georgia",
+        "countryCode": "US",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Human Progress",
+        "url": "https://humanprogress.org/padsplit-adds-affordable-rentals-in-spare-rooms/"
+      },
+      "publishedAt": "2026-12-31T16:42:30.000Z",
+      "image": {
+        "url": "https://humanprogress.org/wp-content/uploads/2026/12/image-123.png",
+        "kind": "publisher",
+        "credit": "Photo: Human Progress",
+        "creditUrl": "https://humanprogress.org/padsplit-adds-affordable-rentals-in-spare-rooms/",
+        "alt": "Photo from the Human Progress story",
+        "width": 1024,
+        "height": 1024
+      },
+      "score": 6
+    },
+    {
+      "id": "c8d045e8688a",
+      "slug": "royal-navy-recycles-a-nuclear-submarine-reactor-for-the-firs",
+      "category": "energy",
+      "headline": "Royal Navy recycles a nuclear submarine reactor for the first time",
+      "summary": "Scrapping the decommissioned HMS Swiftsure set a first, as its reactor section was cut up and recycled rather than buried whole. The Ministry of Defence expects 90% of the boat's 4,900 tonnes to go back into use or recycling.",
+      "more": "Contractors dismantled the reactor part onsite, leaving only the pressure vessel that holds the core, to be interred at Capehurst in northwest England. The work serves as a proof of concept for the Ministry's strategy, which covers 22 more submarines. It also frees storage space and builds recycling skills for future submarines.",
+      "keywords": [
+        "hms swiftsure",
+        "nuclear submarine",
+        "royal navy",
+        "submarine recycling",
+        "reactor dismantling",
+        "britain defence",
+        "rosyth",
+        "fusion and nuclear"
+      ],
+      "stage": "milestone",
+      "keyNumber": {
+        "value": "380 tonnes",
+        "label": "of special steel set for future AUKUS boats"
+      },
+      "location": {
+        "label": "Scotland, United Kingdom",
+        "countryCode": "GB",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "New Atlas",
+        "url": "https://newatlas.com/military/first-submarine-reactor-dismantling/"
+      },
+      "publishedAt": "2026-12-31T13:57:17.000Z",
+      "image": {
+        "url": "https://assets.newatlas.com/dims4/default/ce2320a/2147483647/strip/true/crop/1200x800+0+0/resize/1200x800!/format/webp/quality/85/?url=https%3A%2F%2Fnewatlas-brightspot.s3.ap-southeast-2.amazonaws.com%2Ff6%2F7f%2Fb0c5bccf4159b2175aa7657bd7e9%2Fswiftsure1-edited.jpg",
+        "kind": "publisher",
+        "credit": "Photo: New Atlas",
+        "creditUrl": "https://newatlas.com/military/first-submarine-reactor-dismantling/",
+        "alt": "Photo from the New Atlas story",
+        "width": 1200,
+        "height": 800
+      },
+      "score": 5
+    },
+    {
+      "id": "5b78c24ddb9a",
+      "slug": "dutch-city-records-reveal-threatened-plants-growing-only-in",
+      "category": "planet",
+      "headline": "Dutch city records reveal threatened plants growing only in urban areas",
+      "summary": "In the Netherlands, 27 threatened plant species were recorded only in cities, 15.5% of those analysed. The study finds nature reserves still hold the most threatened plants, but cities can add chances to protect species that are easily overlooked.",
+      "more": "Kaixuan Pan of Naturalis Biodiversity Center and Leiden University ran the analysis with three colleagues, drawing on several million verified plant sightings from 2010 to 2017. A third of threatened species were recorded only in natural areas, and the team concluded reserves remain essential but not enough alone. Pan added that a plant seen only in cities is not necessarily absent from reserves, just not yet spotted there.",
+      "keywords": [
+        "urban nature",
+        "threatened plants",
+        "cities wildlife",
+        "netherlands plants",
+        "nature reserves",
+        "plant biodiversity",
+        "citizen science",
+        "leiden university"
+      ],
+      "stage": "early-research",
+      "keyNumber": {
+        "value": "15.5%",
+        "label": "of analysed threatened species found only in cities"
+      },
+      "location": {
+        "label": "Netherlands",
+        "countryCode": "NL",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Earth.com",
+        "url": "https://www.earth.com/plants/some-threatened-plants-in-one-european-country-turned-up-only-in-cities-not-in-nature-reserves/"
+      },
+      "publishedAt": "2027-01-01T10:15:00.000Z",
+      "image": {
+        "url": "https://cff2.earth.com/media-2026/2026/12/26222711/5936-small-ferns-on-brick-wall.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Earth.com",
+        "creditUrl": "https://www.earth.com/plants/some-threatened-plants-in-one-european-country-turned-up-only-in-cities-not-in-nature-reserves/",
+        "alt": "Photo from the Earth.com story",
+        "width": 2400,
+        "height": 1350
+      },
+      "score": 5
+    },
+    {
+      "id": "e7fee515bb78",
+      "slug": "ancient-dog-dna-shows-some-breed-lines-diverging-by-about-12",
+      "category": "learning",
+      "headline": "Ancient dog DNA shows some breed lines diverging by about 1200",
+      "summary": "Genomes from ancient European dogs reveal that certain lineages were already distinct around 1200. A medieval Barcelona dog sat nearer the galgo español on the family tree than any other modern breed.",
+      "more": "Laura Botigué's team at the Centre for Research in Agricultural Genomics read 51 ancient dogs' genomes from Spain, Germany and Hungary. All but two of the 51 dogs lived within the last 4,000 years, a period earlier work had covered sparsely. They were also checked against 331 modern breeds.",
+      "keywords": [
+        "ancient dna",
+        "dog breeds",
+        "spanish greyhound",
+        "dachshund",
+        "medieval dogs",
+        "dog genomes",
+        "dog history"
+      ],
+      "stage": "early-research",
+      "keyNumber": {
+        "value": "51 dogs",
+        "label": "ancient dog genomes read from three countries"
+      },
+      "location": {
+        "label": null,
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Earth.com",
+        "url": "https://www.earth.com/animals/dachshunds-and-some-other-dog-breeds-have-family-lines-centuries-older-than-the-first-kennel-clubs/"
+      },
+      "publishedAt": "2026-12-31T13:30:00.000Z",
+      "image": {
+        "url": "https://cff2.earth.com/media-2026/2026/12/30224745/spanish-greyhound-dog-breed_shutterstock_1m.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Earth.com",
+        "creditUrl": "https://www.earth.com/animals/dachshunds-and-some-other-dog-breeds-have-family-lines-centuries-older-than-the-first-kennel-clubs/",
+        "alt": "Photo from the Earth.com story",
+        "width": 2400,
+        "height": 1350
+      },
+      "score": 5
+    },
+    {
+      "id": "8a379d151e72",
+      "slug": "wood-frogs-in-alaska-survive-193-days-frozen",
+      "category": "animals",
+      "headline": "Wood frogs in Alaska survive 193 days frozen",
+      "summary": "Wood frogs tracked in Interior Alaska stayed frozen for an average of 193 consecutive days and all 18 survived. Ice forms around their cells, but the liver produces large amounts of sugar that slips into cells and blocks ice from forming within them.",
+      "more": "Wood frogs spend winter on land under leaves or in damp soil, unlike most northern frogs that hibernate underwater. While frozen, all of the frog's muscles stop and ice fills its belly and wraps around its organs. The coldest reading for any single frog was about -1°F, or -18°C.",
+      "keywords": [
+        "wood frog",
+        "frog hibernation",
+        "alaska",
+        "frozen animals",
+        "amphibians",
+        "winter survival",
+        "glucose"
+      ],
+      "stage": "early-research",
+      "keyNumber": {
+        "value": "193 days",
+        "label": "consecutive days frozen, all 18 frogs survived"
+      },
+      "location": {
+        "label": "Interior Alaska, United States",
+        "countryCode": "US",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Earth.com",
+        "url": "https://www.earth.com/animals/how-wood-frogs-survive-winter-freezes/"
+      },
+      "publishedAt": "2026-12-30T22:33:00.000Z",
+      "image": {
+        "url": "https://cff2.earth.com/media-2026/2026/12/30164941/wood-frog-fallen-leaves.jpg",
+        "kind": "publisher",
+        "credit": "Photo: Earth.com",
+        "creditUrl": "https://www.earth.com/animals/how-wood-frogs-survive-winter-freezes/",
+        "alt": "Photo from the Earth.com story",
+        "width": 2400,
+        "height": 1350
+      },
+      "score": 5
+    },
+    {
+      "id": "797f1763ad0f",
+      "slug": "times-square-new-year-s-eve-adds-calm-spaces-for-sensory-nee",
+      "category": "community",
+      "headline": "Times Square New Year's Eve adds calm spaces for sensory needs",
+      "summary": "Organisers of Times Square's New Year's Eve are adding quiet refuges for people with sensory processing needs. Run with KultureCity, the vehicles will offer comfortable seating, tactile wall art, calming flow walls and adjustable lighting.",
+      "more": "The organisers hope the night will be more accessible than ever before. Roughly one in four people has sensory needs or a hidden disability, such as autism, dementia or epilepsy. Everyday sounds, shifting light, crowds and certain smells can overwhelm these people and lead them to pull back from events.",
+      "keywords": [
+        "times square",
+        "new years eve",
+        "sensory friendly",
+        "sensory processing",
+        "kulturecity",
+        "new york city",
+        "accessibility",
+        "autism"
+      ],
+      "stage": "happening-now",
+      "location": {
+        "label": "New York City, United States",
+        "countryCode": "US",
+        "isGlobal": false
+      },
+      "source": {
+        "name": "Planetizen",
+        "url": "https://www.planetizen.com/news/2026/12/139142-can-most-overwhelming-nye-party-america-be-sensory-friendly"
+      },
+      "publishedAt": "2026-12-31T14:00:00.000Z",
+      "image": {
+        "url": "https://www.planetizen.com/files/styles/large/public/images/shutterstock_2720714569.jpg.webp?itok=VoEo6V-c",
+        "kind": "publisher",
+        "credit": "Photo: Planetizen",
+        "creditUrl": "https://www.planetizen.com/news/2026/12/139142-can-most-overwhelming-nye-party-america-be-sensory-friendly",
+        "alt": "Photo from the Planetizen story",
+        "width": 960,
+        "height": 640
+      },
+      "score": 5
+    }
+  ],
+  "affirmation": "Seventy-five years away, and the rare frogmouth has reappeared in Meghalaya.",
+  "counts": {
+    "health": 1,
+    "science": 8,
+    "planet": 2,
+    "energy": 7,
+    "progress": 1,
+    "community": 1,
+    "wellbeing": 0,
+    "kindness": 0,
+    "animals": 3,
+    "learning": 6,
+    "women": 0,
+    "poverty": 1
+  }
+}

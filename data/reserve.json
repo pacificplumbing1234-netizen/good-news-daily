@@ -2,6 +2,138 @@
   "items": [
     {
       "item": {
+        "id": "758ead966e2e",
+        "title": "Billion-light-year ‘Cosmic Ring’ raises new questions about the structure of the Universe",
+        "url": "https://www.thebrighterside.news/post/billion-light-year-cosmic-ring-raises-new-questions-about-the-structure-of-the-universe/",
+        "sourceId": "the-brighter-side-of-news",
+        "sourceName": "The Brighter Side of News",
+        "rssCategories": [
+          "Discoveries",
+          "Global Good",
+          "Good News",
+          "Space",
+          "Astronomy",
+          "baryon acoustic oscillations",
+          "Big Ring on the Sky",
+          "Cosmic Strings",
+          "Cosmological Principle",
+          "Cosmology",
+          "Dark Energy",
+          "early universe",
+          "Galaxies",
+          "Giant Arc",
+          "large-scale structure",
+          "New Discoveries",
+          "Quasars",
+          "Research",
+          "Science",
+          "Sloan Digital Sky Survey",
+          "Space News",
+          "Universe",
+          "University of Central Lancashire"
+        ],
+        "publishedAt": "2026-12-31T17:07:00.000Z",
+        "description": "A newly identified cosmic ring near the Giant Arc is forcing astronomers to reconsider how uniform the universe is on the largest scales.",
+        "detail": "Key Takeaways Astronomers identified the Big Ring, an apparent ultra-large structure about 9.2 billion light-years away with a diameter of roughly 1.3 billion light-years. The structure lies near the Giant Arc, another enormous feature found in the same cosmic neighborhood, challenging assumptions about how matter is distributed across the universe. The finding is not evidence that the standard cosmological model has failed, but it does raise questions about the Cosmological Principle and the statistical significance of rare structures. The universe looks smooth from a great enough distance. Galaxies gather into a vast cosmic web, but on the largest scales, cosmologists expect dense regions and empty regions to balance out. That assumption helps make the universe mathematically manageable. Now, another enormous pattern of galaxies and intervening matter is testing that picture. The Big Ring on the Sky appears about 9.2 billion light-years from Earth. Its diameter is roughly 1.3 billion light-years, and its circumference stretches about four billion light-years. The result adds to wider debates about cosmic expansion. The structure was identified by Alexia Lopez, a PhD researcher at the University of Central Lancashire . The study was published in the Monthly Notices of the Royal Astronomical Society . The Big Ring is not a solid object or a structure held together like a galaxy. It is a large-scale arrangement traced through matter between Earth and distant quasars. Its apparent ring also seems to have a coil-like shape when examined in greater detail. The work was carried out through UCLan’s Jeremiah Horrocks Institute . The Big Ring, an enormous cosmic structure, is centered near zero on the horizontal axis and extends from approximately −650 to +650 million light-years, spanning roughly 1.3 billion light-years. (CREDIT: University of Central Lancashire) The scale is difficult to picture. If the ring could be viewed from outside, its diameter would span the width...",
+        "imageUrl": "https://www.thebrighterside.news/uploads/2026/12/Galactic-ring-1-scaled-e1798665718590.webp?auto=webp"
+      },
+      "score": 7,
+      "category": "science",
+      "reason": "Billion-light-year cosmic ring challenges what we know about the universe",
+      "keptOn": "2027-01-01"
+    },
+    {
+      "item": {
+        "id": "10c602a7fbc7",
+        "title": "China Sets Records for Total and Commercial Space Launches",
+        "url": "https://humanprogress.org/china-sets-records-for-total-and-commercial-space-launches/",
+        "sourceId": "human-progress",
+        "sourceName": "Human Progress",
+        "rssCategories": [],
+        "publishedAt": "2026-12-31T16:40:58.000Z",
+        "description": "“In 2026, China’s space launches 99 times, the number of launches hit a new high. Among them, commercial space launches reached a record 66, accounting for two-thirds of the number of space launches in the year. Shan Zhongde, director of the National Space Administration, said that in 2026, China’s commercial space development as a whole...",
+        "detail": "“In 2026, China’s space launches 99 times, the number of launches hit a new high. Among them, commercial space launches reached a record 66, accounting for two-thirds of the number of space launches in the year. Shan Zhongde, director of the National Space Administration, said that in 2026, China’s commercial space development as a whole showed the characteristics of steady improvement in launch capabilities, continuous enhancement of scientific and technological innovation, stable growth of industrial volume, more accurate safety supervision, and tight quality and safety system. Reuse launch vehicles to achieve double breakthrough in marine and land recycling. 11 sea launches were completed throughout the year, forming a new situation of land-based, sea-based, coordinated space launch by land and sea. Shan Zhongde said that China’s commercial space is transforming and upgrading from ‘research and development test, flight verification’ to ‘batch launch and large-scale networking’, and gradually building a complete industrial chain covering rockets, satellites, launch, measurement and control, applications and services, and is becoming an important growth pole for space infrastructure construction and high-quality development of the space industry.” From China National Space Administration ."
+      },
+      "score": 7,
+      "category": "science",
+      "reason": "China record 99 space launches, 66 commercial, a new high",
+      "keptOn": "2027-01-01"
+    },
+    {
+      "item": {
+        "id": "a3c4d5794f86",
+        "title": "NASA’s Webb reveals what happened inside a star just hours before it exploded",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261215010430.htm",
+        "sourceId": "sciencedaily-science",
+        "sourceName": "ScienceDaily",
+        "rssCategories": [],
+        "publishedAt": "2026-12-31T15:38:52.000Z",
+        "description": "NASA’s James Webb Space Telescope has uncovered evidence that a massive star underwent a dramatic internal transformation possibly just hours before exploding. Chemical fingerprints hidden in its scattered remains are allowing astronomers to reconstruct the star’s final moments centuries after its destruction."
+      },
+      "score": 7,
+      "category": "science",
+      "reason": "Webb reveals a star's final hours before exploding; a real",
+      "keptOn": "2027-01-01"
+    },
+    {
+      "item": {
+        "id": "be646f1d2b56",
+        "title": "Voyager 1 Sends Science Data Again After 33-Day Blackout",
+        "url": "https://www.universetoday.com/articles/voyager-1-sends-science-data-again-after-33-day-blackout",
+        "sourceId": "universe-today",
+        "sourceName": "Universe Today",
+        "rssCategories": [],
+        "publishedAt": "2027-01-01T02:09:22.000Z",
+        "description": "NASA’s Voyager 1 spacecraft has helped scientists and the space-faring public gain exciting new insights into Jupiter, Saturn, and its many moons before its trajectory took it on an exit path out of the solar system while its sister spacecraft, Voyager 2, continued onward to Uranus and Neptune. Even after traveling in space for almost 50 years, scientists continue using its data and images to conduct groundbreaking research. However, with age comes with operational decline, as Voyager 1 stopped transmitting science data on November 14.",
+        "detail": "Artist’s illustration of one of the twin Voyager spacecraft on its outbound journey. (Credit: NASA/JPL-Caltech) NASA’s Voyager 1 spacecraft has helped scientists and the space-faring public gain exciting new insights into Jupiter, Saturn, and its many moons before its trajectory took it on an exit path out of the solar system while its sister spacecraft, Voyager 2, continued onward to Uranus and Neptune. Even after traveling in space for almost 50 years, scientists continue using its data and images to conduct groundbreaking research. However, with age comes with operational decline, as Voyager 1 stopped transmitting science data on November 14. Fear not, as mission engineers recently announced that Voyager 1 began transmitting science data on December 17 after more than a month of silence. Despite the spacecraft’s age and reduced signal strength, mission engineers used a software trick that was used in 1981 to address a similar glitch. This involved an intricate, step-by-step processes including resetting specific computers to normal settings and confirming the spacecraft was healthy. Upon confirmation, the engineers sent the command to transit science data, which it successfully did. However, the team notes this fix might have triggered a new issue they hope to address in early 2027 regarding the spacecraft’s computer clock being out of sync with the flight system clock. Watch the video on YouTube “A timing test we’ve uplinked to the spacecraft will tell us if we need to reset the clock,” said Kareem Badaruddin , who is a Voyager Mission Manager at NASA’s Jet Propulsion Laboratory. “We also plan to correct the timing of the stored sequence that controls where the spacecraft points. Both fixes are planned for the first few weeks of the new year.” Launched on September 5, 1977, Voyager 1 took a faster trajectory than its sister spacecraft, Voyager 2, the latter of which was launched on August 20, 1977. As a result, Voyager 1 overtook Voyager 2 as both spacecraft...",
+        "imageUrl": "https://www.universetoday.com/article_images/1_Voyager_artist_concept_3qXUetU.jpg_750_20270101_020556.jpg"
+      },
+      "score": 6,
+      "category": "science",
+      "reason": "Voyager 1 resumes science data after a 33-day blackout",
+      "keptOn": "2027-01-01"
+    },
+    {
+      "item": {
+        "id": "2010bda7fe0d",
+        "title": "Webb reveals a hidden generation of stars in a distant galaxy",
+        "url": "https://www.earth.com/space/webb-reveals-a-hidden-generation-of-stars-in-a-distant-galaxy/",
+        "sourceId": "earth-com",
+        "sourceName": "Earth.com",
+        "rssCategories": [
+          "Space"
+        ],
+        "publishedAt": "2026-12-31T17:32:27.000Z",
+        "description": "The James Webb Space Telescope reveals hidden generations of young stars within glowing clouds of gas and dust in the distant star cluster NGC 602.",
+        "detail": "Today’s Image of the Day takes us beyond the Milky Way to a spectacular region of space where generations of stars are transforming the environment around them. Brilliant points of light shine through glowing red clouds, while towering blue ridges of gas and dust frame an enormous cosmic cavity. Concealed within this extraordinary landscape are some of the youngest stars in the region. Captured by the James Webb Space Telescope and released on December 18, 2026, the image features the star cluster NGC 602, located approximately 200,000 light-years from Earth. As Webb’s final Picture of the Month for 2026, the image offers a remarkable glimpse into the ongoing process of stellar creation. Beyond the Milky Way NGC 602 is situated in the Small Magellanic Cloud, a dwarf galaxy that accompanies our Milky Way through space. Unlike the Milky Way, with its sweeping spiral arms and hundreds of billions of stars, the Small Magellanic Cloud has an irregular structure. The galaxy is particularly interesting to astronomers because it contains relatively low concentrations of elements heavier than hydrogen and helium. Such conditions were more common in the early universe, before successive generations of stars enriched their surroundings with heavier elements. By studying regions like NGC 602, astronomers can investigate how stars develop under conditions that differ considerably from those found in our own galactic neighborhood. The beginning of a star cluster The origins of NGC 602 may stretch back approximately eight million years, when two expanding structures of hydrogen gas collided. The encounter likely compressed material, creating conditions favorable for star formation. As dense pockets of gas accumulated, gravity pulled material inward. Over time, temperatures and pressures increased within these collapsing clouds, eventually allowing nuclear fusion to begin in the cores of developing stars. The first generation of stars in NGC 602 emerged roughly four to five...",
+        "imageUrl": "https://cff2.earth.com/media-2026/2026/12/31123209/NGC-602-1.jpg"
+      },
+      "score": 6,
+      "category": "science",
+      "reason": "Webb reveals hidden star generations in a galaxy cluster",
+      "keptOn": "2027-01-01"
+    },
+    {
+      "item": {
+        "id": "e0d335fc166b",
+        "title": "Giant galaxy at cosmic dawn is building stars in an unexpected ring",
+        "url": "https://phys.org/news/2026-12-giant-galaxy-cosmic-dawn-stars.html",
+        "sourceId": "physorg",
+        "sourceName": "Phys.org",
+        "rssCategories": [
+          "Galaxies & Cosmology"
+        ],
+        "publishedAt": "2026-12-31T12:20:01.000Z",
+        "description": "Astronomers have found an unusual ring-like structure in RUBIES-166691, a massive, dust-obscured galaxy seen when the universe was about 1.5 billion years old. James Webb Space Telescope observations reveal that although most of the galaxy's mass is concentrated toward its center, nearly half of its ongoing star formation occurs in an extended outer ring. The paper was posted to the arXiv preprint server on Dec. 18.",
+        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/a-giant-galaxy-at-cosm.jpg"
+      },
+      "score": 6,
+      "category": "science",
+      "reason": "Webb spots a surprising star-forming ring in an early giant",
+      "keptOn": "2027-01-01"
+    },
+    {
+      "item": {
         "id": "6ab041aef875",
         "title": "Giant radio bubbles offer clues to the origin of odd radio circles",
         "url": "https://phys.org/news/2026-12-giant-radio-clues-odd-circles.html",
@@ -73,6 +205,480 @@
     },
     {
       "item": {
+        "id": "090af0635143",
+        "title": "Ancient seal impressions found in Jerusalem may offer a glimpse into early Hasmonean state economy",
+        "url": "https://www.jpost.com/archaeology/article-919916",
+        "sourceId": "the-jerusalem-post",
+        "sourceName": "The Jerusalem Post",
+        "rssCategories": [],
+        "publishedAt": "2027-01-01T11:04:43.000Z",
+        "description": "Two of the handles were stamped with the ancient name of Jerusalem, “yršlm,” the third with the inscription “yhd-t,” and the fourth bears an image of a fishing net.",
+        "imageUrl": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/753111"
+      },
+      "score": 5,
+      "category": "learning",
+      "reason": "Ancient seal find, interesting but modest reach",
+      "keptOn": "2027-01-01"
+    },
+    {
+      "item": {
+        "id": "c7210a4b9524",
+        "title": "Video: Galbot’s humanoid robot learns breakdance moves by watching human dancer perform",
+        "url": "https://interestingengineering.com/ai-robotics/galbots-humanoid-robot-learns-breakdance",
+        "sourceId": "interesting-engineering",
+        "sourceName": "Interesting Engineering",
+        "rssCategories": [
+          "AI and Robotics"
+        ],
+        "publishedAt": "2027-01-01T10:00:48.000Z",
+        "description": "Galbot has demonstrated how its ET1 humanoid robot can learn dance moves by watching a...",
+        "detail": "Galbot has demonstrated how its ET1 humanoid robot can learn dance moves by watching a human performer and then replicate the routine. In a video released on December 30, the robot performs the footwork, the floor work, and a one-handed handstand after watching the dancer. ET1 has done this before. It copied a street dancer when it first came out in Beijing in August and then did a synchronized dance routine with five other ET1 robots on stage in December. Separately, the company and researchers also posted a research paper describing AstraBrain URA to the arXiv preprint server. This system updates a humanoid robot’s controller after just a few minutes of practice on the actual machine. Tests with two Unitree G1 robots demonstrated a 5 to 21 percent reduction in average movement tracking error, according to the researchers. ET1 learns dance moves by watching humans In the demo , a dancer asks ET1 if it can learn a more difficult move. The robot turns on the “You Demonstrate, I Learn” feature, and there’s an inset that is tracking the dancer’s movements. ET1 then performs the routine, with the original performance visible in a corner of the video for comparison. Galbot describes the learning process as requiring “No motion capture. No motion videos.” The underlying motion model, however, was trained on 100,000 hours of human movement data, Sina Tech reported following the company’s ecosystem conference in Beijing on December 9. The report also stated that ET1 can learn movements through videos and motion capture. URA helps humanoids adapt to real-world conditions Galbot’s AstraBrain URA , which stands for Universal Real-World Adaptation, tackles a common problem in humanoid robotics. Movements that work in simulation can become less accurate on real robots because of worn joints or extra weight. The system was initially trained on 61 simulated humanoid designs. It then used movement data from a real robot to learn how that robot responds and adapt its controller,...",
+        "imageUrl": "https://cms.interestingengineering.com/wp-content/uploads/2027/01/GALBOT-humanoid.jpg"
+      },
+      "score": 5,
+      "category": "science",
+      "reason": "Fun robot demo, but a single showcase with no real",
+      "keptOn": "2027-01-01"
+    },
+    {
+      "item": {
+        "id": "8d7fa9742d19",
+        "title": "DNA in 1.7 milligrams of powder drilled from a pearl shows a nautilus made it, the first loose pearl confirmed to come from any relative of squid and octopus",
+        "url": "https://scienceblog.com/dna-in-1-7-milligrams-of-powder-drilled-from-a-pearl-shows-a-nautilus-made-it-the-first-loose-pearl-confirmed-to-come-from-any-relative-of-squid-and-octopus/",
+        "sourceId": "scienceblog",
+        "sourceName": "ScienceBlog",
+        "rssCategories": [
+          "Life & Non-humans"
+        ],
+        "publishedAt": "2027-01-01T08:59:00.000Z",
+        "description": "DNA from 1.7 milligrams of powder matched the chambered nautilus, settling the origin of a pearl that standard gem tests could not tell apart from an oyster's.",
+        "detail": "A cream-colored pearl about 1.5 centimeters across reached a gem laboratory in Basel, Switzerland, with an unusual story attached. Its owner had heard from a supplier that it might have come from a nautilus, the spiral-shelled relative of squid and octopus. On standard tests it looked like something an oyster had made. DNA in 1.7 milligrams of its powder says otherwise. The pearl was produced by a chambered nautilus, Nautilus pompilius , according to a study published on December 21 in Current Biology . The authors, led by Bertalan Lendvay of the University of Zurich, describe it as the first scientific evidence of a loose, naturally formed pearl from any cephalopod. A rumor that began with a pebble in 1705 Many bivalves and some snails are known to make pearls. Whether cephalopods could do it had been argued over since 1705, when the naturalist Georg Eberhard Rumphius wrote about a small, shiny “pebble” supposedly found in a nautilus. From the late 1800s, traders offered pearls said to be from nautiluses in the Philippines, Indonesia and Australia. None had been conclusively traced to one. The nearest thing on record was a fossil. In 2020, researchers reported a pearl stuck to the shell wall of a belemnite, an extinct squid-like animal. Living nautiluses are the only cephalopods that still carry an outer shell, and shell is what a pearl is built from. When the tissue that lays it down is injured, some of its cells can be displaced and begin wrapping themselves in layers of the same material. Looks were no help The team put the pearl through the usual gemological checks. X-rays showed a small round center inside many concentric layers, with no sign of the bead that is often planted to start a cultured pearl. High strontium, and no detectable manganese or barium, pointed to the sea and away from fresh water. Radiocarbon supplied a date. The pearl held extra carbon-14 of the kind that nuclear weapons tests added to the atmosphere, which places its growth in the..."
+      },
+      "score": 5,
+      "category": "science",
+      "reason": "Interesting pearl origin finding, but narrow and ordinary",
+      "keptOn": "2027-01-01"
+    },
+    {
+      "item": {
+        "id": "02159f689110",
+        "title": "17th c. cannon found in Vietnam lagoon",
+        "url": "https://www.thehistoryblog.com/archives/77701",
+        "sourceId": "the-history-blog",
+        "sourceName": "The History Blog",
+        "rssCategories": [
+          "Modern(ish)"
+        ],
+        "publishedAt": "2027-01-01T06:55:30.000Z",
+        "description": "A rare bronze cannon-fired gun from the 17th century was discovered in Tam Giang Lagoon in Thanh Hóa City, in Vietnam’s North Central Coast. It was found and salvaged by a fisherman who contacted the Hue Imperial Antiquities Museum. Experts transported it to the museum for conservation and study. The gun is in excellent condition, … Read the full post →\"17th c. cannon found in Vietnam lagoon\"",
+        "detail": "A rare bronze cannon-fired gun from the 17th century was discovered in Tam Giang Lagoon in Thanh Hóa City, in Vietnam’s North Central Coast. It was found and salvaged by a fisherman who contacted the Hue Imperial Antiquities Museum. Experts transported it to the museum for conservation and study. The gun is in excellent condition, with only a few small spots of green corrosion material and sediment encrustations. It features two dolphin-shaped handles which originally held the gun mount. The mount was attached with two cylindrical pins in the middle of the low bottle. It is 5.4 feet long and one foot wide between the handles. It is embossed with decorative floral swirls, symbols and inscriptions in Latin. Inscriptions on the cannon identify the founder and the date. Experts at the Hue Imperial City Relics Conservation Center determined the cannon dates to 1660 or 1663 and was made by half-Portuguese cannon founder João da Cruz who worked at the court of the Nguyen lords of Đàng Trong (aka Cochinchina, central and southern Vietnam), a functionally independent kingdom under the nominal suzerainty of the Lê dynasty emperors in what is now Hanoi. Lord Nguyễn Phúc Tần was successful in a number of battles against Tonkin (Northern Vietnam), the Champa kingdoms and Cambodia. Joao’s cannons were of excellent quality and are believed to have played a key role in his defeat of Tonkin’s attempt to conquer Cochinchina in the 1650s and 1670s, and in his annexation of all of the Champa kingdoms. He assisted the Nguyễn lords in Đàng Trong (Southern Vietnam) in building and developing a weapons foundry to serve the defense needs against attacks from the Trịnh lords in Đàng Ngoài (Northern Vietnam), as well as to strengthen the military in the South. The foundry was located near the Phu Xuan riverbank, in the area near the present-day Phuong Duc church (Hue).",
+        "imageUrl": "https://www.thehistoryblog.com/wp-content/uploads/2027/01/Cannon-recovered.jpg"
+      },
+      "score": 5,
+      "category": "learning",
+      "reason": "Single cannon find, vivid but limited scale",
+      "keptOn": "2027-01-01"
+    },
+    {
+      "item": {
+        "id": "f9b0fbf4df44",
+        "title": "Wild worms from high altitudes reveal a surprising genetic twist in how group behavior evolves",
+        "url": "https://www.earth.com/animals/wild-worms-from-high-altitudes-reveal-a-surprising-genetic-twist-in-how-group-behavior-evolves/",
+        "sourceId": "earth-com",
+        "sourceName": "Earth.com",
+        "rssCategories": [
+          "Animals"
+        ],
+        "publishedAt": "2027-01-01T02:14:00.000Z",
+        "description": "How does group behavior evolve? Studying 194 wild worm populations, scientists found natural selection shapes how long they clump by elevation",
+        "detail": "Put a group of roundworms on a patch of bacteria, and they can bunch together into clusters while they eat. In a new study of the worm Caenorhabditis elegans , strains collected at higher elevations stayed clustered longer in lab tests than strains from lower ground. That link to elevation was still there after the researchers accounted for how closely related the strains were. They see it as evidence that natural selection has shaped how long these worms stay together. The worms belonged to 194 wild strains collected around the world, and every strain was tested in a laboratory. Youn Jae Kang of the Max Planck Institute of Animal Behavior (MPI-AB) in Germany is the study’s first author. The senior authors are Serena Ding of MPI-AB and André Brown of Imperial College London and the MRC Laboratory of Medical Sciences . In an interview with Earth.com, Ding said the clustering her team measured is how the worms behave under standardized lab conditions. “Worms clustering on food patches like this hasn’t yet been observed in the wild, and how this behavior is expressed likely depends on the environment the worms are in,” she said. Group behavior is hard to trace Many animals live in groups , from bird flocks to marching army ants. But animals of the same species don’t all group the same way. Earlier research has shown that natural selection can change how single animals behave from one wild population to the next. Few studies have looked at what drives the same kind of change in group behavior. “Studying how behavior evolves is hard, and studying how collective behavior evolves is even harder,” Ding said. C. elegans lives in decaying organic matter and eats bacteria. It’s one of the most studied animals in biology, and much of what’s known about its behavior comes from strains kept in laboratories. Genetic studies suggest the species spread from the Hawaiian Pacific region to the rest of the world within the past 100 to 200 years. Little is known about how the worms...",
+        "imageUrl": "https://cff2.earth.com/media-2026/2026/12/28192536/6098-c-elegans-worm.jpg"
+      },
+      "score": 5,
+      "category": "science",
+      "reason": "Interesting research but a passing finding, not scaled impact",
+      "keptOn": "2027-01-01"
+    },
+    {
+      "item": {
+        "id": "25f72d1dd485",
+        "title": "Healthier habits linked to lower risk of three eye diseases, with one surprising exception",
+        "url": "https://www.news-medical.net/news/20261231/Healthier-habits-linked-to-lower-risk-of-three-eye-diseases-with-one-surprising-exception.aspx",
+        "sourceId": "news-medical",
+        "sourceName": "News-Medical",
+        "rssCategories": [],
+        "publishedAt": "2026-12-31T23:33:00.000Z",
+        "description": "A UK Biobank study of 98,658 adults linked healthier lifestyle habits to lower risks of cataract, cataract surgery, age-related macular degeneration and diabetic retinopathy, with no clear association for glaucoma. Differences in biological age may explain up to 37% of these associations, but the observational preprint cannot establish causation.",
+        "imageUrl": "https://www.news-medical.net/images/news/ImageForNews_855412_17987598578805397.jpg"
+      },
+      "score": 5,
+      "category": "health",
+      "reason": "Large UK study, but preprint and observational only",
+      "keptOn": "2027-01-01"
+    },
+    {
+      "item": {
+        "id": "e69334833087",
+        "title": "OpenAI Says AI May Have Solved a Math Conjecture",
+        "url": "https://humanprogress.org/openai-says-ai-may-have-solved-a-math-conjecture/",
+        "sourceId": "human-progress",
+        "sourceName": "Human Progress",
+        "rssCategories": [],
+        "publishedAt": "2026-12-31T20:10:48.000Z",
+        "description": "“OpenAI said on Saturday that it solved yet another of math’s Millennium Problems, a set of seven famously tough conjectures formalized by leading mathematicians in 2000. This time, OpenAI said it has proven the Birch and Swinnerton-Dyer conjecture, which concerns elliptic curves… Should it stand, this would mark the third Millennium Problem solved with help...",
+        "detail": "“OpenAI said on Saturday that it solved yet another of math’s Millennium Problems, a set of seven famously tough conjectures formalized by leading mathematicians in 2000. This time, OpenAI said it has proven the Birch and Swinnerton-Dyer conjecture, which concerns elliptic curves… Should it stand, this would mark the third Millennium Problem solved with help from AI. Only one, the Poincaré conjecture, was definitively solved by a human working alone. Three remain, though OpenAI has already made significant progress on one of those.” From Clay Mathematics Institute ."
+      },
+      "score": 5,
+      "category": "science",
+      "reason": "Unconfirmed AI math claim; proof not yet verified",
+      "keptOn": "2027-01-01"
+    },
+    {
+      "item": {
+        "id": "ebfabdf52aad",
+        "title": "Chemists made a liquid that turns into plastic by soaking up carbon dioxide from the air",
+        "url": "https://www.earth.com/environment/chemists-made-a-liquid-that-turns-into-plastic-by-soaking-up-carbon-dioxide-from-the-air/",
+        "sourceId": "earth-com",
+        "sourceName": "Earth.com",
+        "rssCategories": [
+          "Environment"
+        ],
+        "publishedAt": "2026-12-31T19:30:00.000Z",
+        "description": "Can we make plastic out of thin air? Researchers created a room-temperature mixture that pulls CO2 from air to make recyclable, impact-hardening plastic",
+        "detail": "Most plastics today are made from fossil fuels, and both producing and burning plastic add carbon dioxide to the air. In Japan, chemists have made plastics that use carbon dioxide (CO2) itself as one of their building blocks. The team mixed two liquids at room temperature and bubbled pure carbon dioxide through them. The mixture turned cloudy and hardened within seconds, with no heating and no catalyst. In ordinary air, it took in the gas and formed plastic over several hours. Takuzo Aida, a group director at the RIKEN Center for Emergent Matter Science , led the study with colleagues there and at the University of Tokyo . In an interview with Earth.com, Aida said, “We hope that this research will help change the way society views CO2 – from an unwanted greenhouse gas into a valuable resource for creating functional and sustainable materials.” One of the plastics stays soft until something hits it, and then it stiffens. After use, the plastics can be turned back into the two liquids, and the carbon dioxide ends up in a solid mineral. So far, the team has made and tested the plastics only in the laboratory. RIKEN’s video shows the plastic forming, a tomato surviving a hammer blow, and the recycling. Video: RIKEN. Carbon dioxide is hard to use Carbon dioxide is abundant, and chemists have long seen it as an attractive raw material for plastics. A plastic made with the gas was reported as early as 1969. The gas doesn’t react easily, though. With few exceptions, turning it into plastic takes high pressure, a lot of energy, and high-performance catalysts. The authors wrote that these demands make the manufacturing hard to fit with sustainability goals. One family of nitrogen compounds, called amines, does react with carbon dioxide at room temperature and normal pressure. Amines have been studied for carbon capture , which means taking the gas out of smokestack exhaust or out of the air. But the reaction between amines and carbon dioxide is fully reversible, which makes...",
+        "imageUrl": "https://cff2.earth.com/media-2026/2026/12/29031923/6134-plastic-sheet-leaves.jpg"
+      },
+      "score": 5,
+      "category": "science",
+      "reason": "Clever green chemistry but lab-stage with no scale",
+      "keptOn": "2027-01-01"
+    },
+    {
+      "item": {
+        "id": "c5ae75c15584",
+        "title": "Can 'slow earthquakes' help scientists predict where the next mega-quake will hit?",
+        "url": "https://www.livescience.com/planet-earth/earthquakes/can-slow-earthquakes-help-scientists-predict-where-the-next-mega-quake-will-hit",
+        "sourceId": "live-science",
+        "sourceName": "Live Science",
+        "rssCategories": [
+          "Earthquakes",
+          "Planet Earth"
+        ],
+        "publishedAt": "2026-12-31T19:00:00.000Z",
+        "description": "Monitoring these silent movements of tectonic plates is enabling seismologists to determine the precise location — and the approximate magnitude — of future major earthquakes",
+        "detail": "On September 5, 2012, at 8:42 a.m., the ground jolted beneath seismologist Marino Protti 's feet in his office in Heredia, Costa Rica. Instinctively, he began counting the seconds — one, two, three … — to measure the arrival of the seismic waves and estimate the distance to the rupture. He walked to the office across the hall and said to a colleague, \"Quepos,\" pointing toward the country's Central Pacific region. He was wrong. Seismographs revealed that the epicenter was on the Nicoya Peninsula, in the northwest of the Central American country. His senses had failed him, but — and this is what mattered — his models had not. By then, Protti had spent a decade studying features called slow earthquakes, which typically occur at subduction zones, where one tectonic plate slides beneath another. Unlike conventional earthquakes, these movements, also known as silent earthquakes, do not generate violent shaking and people don’t perceive them. Rather, the slippages release tectonic stress over the course of days or months. But that doesn't mean they're harmless. Slow earthquakes can act as precursors to major earthquakes because they can transfer some of the stress they release to the most locked-up areas of a fault and, on occasion, trigger a larger rupture. As it happens, just three months before the Nicoya earthquake, Protti and his team had published a precise mathematical map of the \"tectonic patch\" of the fault that had ruptured — the section that was rigidly locked and where stress was accumulating. When such locked rocks suddenly slip, the energy they accumulated over years dissipates in seconds. Protti's data pinpointed the exact geographic location in Nicoya where the magnitude 7.6 earthquake had struck on that September 5. That accurate prediction supports a paradigm shift in contemporary seismology. After decades of pursuing the still-elusive goal of seismic prediction — the exact timing of a geological fault rupture — research today focuses on something...",
+        "imageUrl": "https://cdn.mos.cms.futurecdn.net/Ce8ynYKAvKXBT8LJfTttTe-1920-80.jpg"
+      },
+      "score": 5,
+      "category": "science",
+      "reason": "Earthquake prediction research; promising but not yet proven",
+      "keptOn": "2027-01-01"
+    },
+    {
+      "item": {
+        "id": "776cd78e309d",
+        "title": "Oddball galaxy nicknamed ‘Leviathan’ could break cosmic record",
+        "url": "https://www.popsci.com/science/leviathan-galaxy-jwst/",
+        "sourceId": "popular-science",
+        "sourceName": "Popular Science",
+        "rssCategories": [
+          "Science",
+          "Deep Space",
+          "Space",
+          "Space Telescope"
+        ],
+        "publishedAt": "2026-12-31T17:15:44.000Z",
+        "description": "RUBIES-166691 formed when the universe was 1.5 billion years old.",
+        "detail": "An ancient galaxy so large that it earned the “Leviathan” features a puzzling detail that could set a new cosmic record. Observations taken by the James Webb Space Telescope (JWST) and the Atacama Large Millimeter/submillimeter Array in Chile indicate RUBIES-166691 is encased in an odd, ring-like halo featuring almost half of its newly forming stars. At roughly 75,000 light-years from Earth, Leviathan’s stellar ring may be the most distant example ever observed. The findings are detailed by a team at the University of Colorado in a recent study currently awaiting review . Leviathan is what’s known as a submillimeter galaxy, which is extremely bright but also obscured by large amounts of dust. This cloud of gaseous debris absorbs ultraviolet and shorter-wavelength optical light while re-emitting longer wavelengths. The escaping light is then stretched to submillimeter wavelengths. A submillimeter galaxy is also extremely active, and forms upwards of thousands of stellar objects every year. These galaxies are typically visible at a redshift of around 2 or 3. Redshifting refers to light stretching towards the infrared spectrum as it travels through the universe. But Leviathan possesses a redshift of 4.05, meaning its stellar light extends across an impressively wide region of space. JWST and data from Atacama revealed Leviathan contains a bright core surrounded by a disk measuring nearly 49,000 light-years across the galaxy at its widest point. This disk is divided into two primary areas, with about 46 percent of stellar activity in the outer circle and another 44 percent in its inner ring. Meanwhile, Leviathan’s core features only about eight percent of star formations. Galactic rings like those in Leviathan typically occur after colliding with another galaxy. In these cases, a companion galaxy with at least 10 percent the mass of the larger “collisional ring galaxy” is located nearby. Astronomers spotted a nearby galaxy only about four percent the mass of Leviathan,...",
+        "imageUrl": "https://www.popsci.com/wp-content/uploads/2026/12/Leviathan-Galaxy.jpg?quality=85"
+      },
+      "score": 5,
+      "category": "science",
+      "reason": "Galaxy record only 'could' be broken; not yet confirmed",
+      "keptOn": "2027-01-01"
+    },
+    {
+      "item": {
+        "id": "53adcffe5c5b",
+        "title": "Dalian Terminal Reports Higher Shift Throughput",
+        "url": "https://humanprogress.org/dalian-terminal-reports-higher-shift-throughput/",
+        "sourceId": "human-progress",
+        "sourceName": "Human Progress",
+        "rssCategories": [],
+        "publishedAt": "2026-12-31T16:46:52.000Z",
+        "description": "“Liaoning Port Group began operating Northeast China’s first fully automated, near-zero-carbon container terminal on 17 December. The facility occupies Zone 3 of the Dalian Container Terminal. All eight quay cranes now work by remote control, 24 rail-mounted yard cranes are automated, 40 driverless trucks are in service and all mobile machinery is electric; production energy...",
+        "detail": "“Liaoning Port Group began operating Northeast China’s first fully automated, near-zero-carbon container terminal on 17 December. The facility occupies Zone 3 of the Dalian Container Terminal. All eight quay cranes now work by remote control, 24 rail-mounted yard cranes are automated, 40 driverless trucks are in service and all mobile machinery is electric; production energy is fully clean. The scheduling system behind it, an AI-plus port resource orchestration platform, simulates terminal operations across space and time and is configurable rather than built for a single site, which the group says makes it replicable; the patent behind its workload balancer has been granted. It claims to have cut large-vessel stowage planning from four to eight hours to under five minutes, raised per-crane productivity 4.5% and the direct berthing rate 2.1%, and shortened vessel and truck time in port by 4% each. Shift throughput is up 1.7% to 10.2%; energy use per move is down 5% at the quay cranes and 7% at the yard cranes.” From Seatrade Maritime News ."
+      },
+      "score": 5,
+      "category": "energy",
+      "reason": "Automated port terminal is real but ordinary; slow-day filler",
+      "keptOn": "2027-01-01"
+    },
+    {
+      "item": {
+        "id": "e27e487f171a",
+        "title": "Argentina Passes Bill Easing Port-to-Port Rules for Foreign Ships",
+        "url": "https://humanprogress.org/argentina-passes-bill-easing-port-to-port-rules-for-foreign-ships/",
+        "sourceId": "human-progress",
+        "sourceName": "Human Progress",
+        "rssCategories": [],
+        "publishedAt": "2026-12-31T16:42:00.000Z",
+        "description": "“Argentina’s congress has passed a major rollback of the nation’s cabotage laws, which date back to WWII. Under existing law, only Argentine-flagged vessels can move cargo between Argentine ports – much like the Jones Act in the United States or similar cabotage restrictions elsewhere. The newly-passed bill will allow foreign vessels to carry most coastwise...",
+        "detail": "“Argentina’s congress has passed a major rollback of the nation’s cabotage laws, which date back to WWII. Under existing law, only Argentine-flagged vessels can move cargo between Argentine ports – much like the Jones Act in the United States or similar cabotage restrictions elsewhere. The newly-passed bill will allow foreign vessels to carry most coastwise cargoes, with exceptions. The bill passed by a margin of 42-24 in the Senate and 137-103 in the Chamber of Deputies, with strong support from rural regions in the northwest that stand to benefit most. Argentina’s libertarian president, Javier Milei, is expected to sign the measure into law.” From The Maritime Executive ."
+      },
+      "score": 5,
+      "category": "progress",
+      "reason": "Shipping rule eased; trade policy with little wow",
+      "keptOn": "2027-01-01"
+    },
+    {
+      "item": {
+        "id": "57fe48c917f4",
+        "title": "NASA pointed a spacecraft at Earth to practice spotting oceans on distant planets",
+        "url": "https://www.earth.com/space/nasa-pointed-a-spacecraft-at-earth-to-practice-spotting-oceans-on-distant-planets/",
+        "sourceId": "earth-com",
+        "sourceName": "Earth.com",
+        "rssCategories": [
+          "Space"
+        ],
+        "publishedAt": "2026-12-31T16:30:00.000Z",
+        "description": "Ocean glint recorded by OSIRIS-APEX may one day help telescopes tell which worlds around other stars have liquid on their surfaces.",
+        "detail": "Sunlight glints off the ocean most strongly when the Sun is low, as it is at sunset. Astronomers hope the same glint could someday point to an ocean on a planet that appears only as a dot of light around another star. A NASA spacecraft called OSIRIS-APEX has now tested that idea on Earth. As it flew toward the planet in 2025, one of its cameras photographed sunlight reflecting off the sea. A second instrument recorded a rise in reflected infrared light, and the researchers attribute part of that rise to ocean glint. Together, the two results give astronomers a real example to compare with the light of distant planets. “By observing our own planet from far away, we can test how to recognize that signal when we eventually look at other worlds,” Dani Mendoza DellaGiustina, the mission’s principal investigator, said in an interview with Earth.com. Earth is a good place to practice, because satellites and weather stations can check what a spacecraft sees. The observations also help scientists prepare for a telescope that could look for the same signal around other stars, although its launch is still years away. “This research was really about looking at Earth as if you had never seen it before,” Amy Simon, the OSIRIS-APEX project scientist at NASA’s Goddard Space Flight Center , said in a press release. Simon is the study’s lead author. The other authors are at Goddard, at the University of Arizona , which leads the mission’s science team, and at the Johns Hopkins Applied Physics Laboratory . Studying Earth on the way past OSIRIS-APEX is traveling to the asteroid Apophis . In September 2025, it flew past Earth for a gravity assist , a close pass that uses a planet’s gravity to bend a spacecraft’s path. DellaGiustina, an associate professor at the University of Arizona, said the trip to Apophis gives the team opportunities to address questions beyond asteroid science. “For me, this is also a story about bringing planetary science and astrophysics together,” DellaGiustina...",
+        "imageUrl": "https://cff2.earth.com/media-2026/2026/12/29031845/6165-ocean-glint-from-orbit.jpg"
+      },
+      "score": 5,
+      "category": "science",
+      "reason": "Spacecraft practice for future ocean detection, limited scale",
+      "keptOn": "2027-01-01"
+    },
+    {
+      "item": {
+        "id": "906af0ccad1a",
+        "title": "AI-powered approach could unlock more powerful magnets for fusion energy",
+        "url": "https://news.mit.edu/2026/ai-powered-approach-could-unlock-more-powerful-magnets-fusion-energy-1231",
+        "sourceId": "mit-news",
+        "sourceName": "MIT News",
+        "rssCategories": [
+          "Research",
+          "Fusion",
+          "Superconductivity",
+          "Magnets",
+          "Artificial intelligence",
+          "Machine learning",
+          "Computer modeling",
+          "Materials science and engineering",
+          "Energy",
+          "Nuclear power and reactors",
+          "Nuclear science and engineering",
+          "School of Engineering",
+          "Department of Energy (DoE)",
+          "National Science Foundation (NSF)"
+        ],
+        "publishedAt": "2026-12-31T16:00:00.000Z",
+        "description": "MIT researchers developed a way to simulate the effect of microstructural defects in the superconducting magnets that enable smaller fusion reactors.",
+        "detail": "For decades, building fusion power plants required building stadium-sized structures. But the creation of better superconducting magnets, which confine the reactor’s plasma fuel, dramatically shrink the cost and size of fusion reactor designs. Although no one has built a complete fusion power plant yet, tests have shown the superconducting magnets meet the strength requirements for smaller reactors, raising hopes of delivering clean, abundant energy from fusion power plants in the 2030s. Increasing the amount of electric current that such magnets can carry could further reduce the size and cost of not only of fusion reactors, but also particle accelerators, advanced medical imaging machines, and more. Now MIT researchers have developed an artificial intelligence-powered approach that quickly simulates the results of thousands of experiments to improve the current density of superconducting magnets. The approach, which involves an AI technique called reinforcement learning, simulates the effects of different arrangements of tiny microstructural defects in the magnets, which influence current. Using an established technique for modeling superconductors, the researchers showed their approach increases the maximum current density of superconducting thin films by 15-fold compared to random defect configurations. The researchers say the approach could be used to accelerate the design of materials for a range of energy, medical, and quantum devices. “Designing for defects gives our materials better properties, but that requires exploring an enormous chemical space,” explains Mingda Li, an MIT associate professor of nuclear science and engineering. “In this paper, we propose a new approach that complements experiments. As long as you have a well-defined target like current density, you can use reinforcement learning to explore high-dimensional design spaces. It’s basically a very efficient way of doing inverse design for real-world materials.” The paper appears today in...",
+        "imageUrl": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT-Fusion-Magnets-01.jpg?itok=2fNklFlC"
+      },
+      "score": 5,
+      "category": "science",
+      "reason": "Useful simulation research, not yet a breakthrough with clear scale",
+      "keptOn": "2027-01-01"
+    },
+    {
+      "item": {
+        "id": "d10df18835fe",
+        "title": "A West African fruit protein, far sweeter than sugar, turns on our sweet taste sensor from the outside",
+        "url": "https://www.earth.com/science/a-west-african-fruit-protein-far-sweeter-than-sugar-turns-on-our-sweet-taste-sensor-from-the-outside/",
+        "sourceId": "earth-com",
+        "sourceName": "Earth.com",
+        "rssCategories": [
+          "Science"
+        ],
+        "publishedAt": "2026-12-31T16:00:00.000Z",
+        "description": "A West African fruit protein is 100,000 times sweeter than sugar, and too big for our taste receptor's pocket. Scientists found it latches onto the outside.",
+        "detail": "Sugar tastes sweet because its molecules fit into a small pocket on a sensor in the tongue. Thaumatin, an intensely sweet protein from a West African fruit, is too big to get in. New images show it gripping other parts of the sensor instead, with the pocket closed and no sugar or sweetener in it. That suggests the pocket has to close for the sensor to switch on, but it doesn’t have to be filled. The sensor is a protein called the sweet taste receptor. The researchers studied human receptors made by lab-grown cells, and nobody tasted anything for the study. Zhengyuan Lu and Juen Zhang led the work in Charles Zuker’s lab at Columbia University’s Zuckerman Institute . “We discovered the sweet taste receptor over 25 years ago,” Zuker said. “It is wonderful to see how it operates at near atomic resolution.” Sweetness without sugar Thaumatin comes from the fruit of Thaumatococcus daniellii , a perennial herb. In earlier taste tests, people perceived it as more than 100,000 times sweeter than sugar when the two were compared molecule for molecule. By weight the gap is smaller, because one thaumatin molecule is more than 60 times heavier than a sugar molecule. It’s the largest sweet protein scientists have characterized, and it wasn’t clear how something that big could switch on the receptor. The receptor has two halves, and scientists compare the outer part of each one to a Venus flytrap . Each trap has two lobes. When a sugar or an artificial sweetener slips into the pocket between one trap’s lobes, they close around it. Thaumatin can’t fit in there, so scientists had proposed other places where it might attach. Some suggested the flytraps themselves, and others suggested the linkers that join them to the rest of the receptor. How the images were made To see where thaumatin attaches, the team used cryo-electron microscopy . In this method, researchers freeze molecules in a solution and fire beams of electrons at them. The pictures show the molecules from many angles, and...",
+        "imageUrl": "https://cff2.earth.com/media-2026/2026/12/29204230/6260-woman-watermelon.jpg"
+      },
+      "score": 5,
+      "category": "science",
+      "reason": "Interesting sweet-protein finding, but small scale and explainer-like",
+      "keptOn": "2027-01-01"
+    },
+    {
+      "item": {
+        "id": "5b424e8697cd",
+        "title": "Artemis III SLS Short Stack Rolls Out",
+        "url": "https://www.nasa.gov/image-article/artemis-iii-sls-short-stack-rolls-out/",
+        "sourceId": "nasa",
+        "sourceName": "NASA",
+        "rssCategories": [
+          "Artemis 3",
+          "Kennedy Space Center"
+        ],
+        "publishedAt": "2026-12-31T15:38:20.000Z",
+        "description": "NASA’s Artemis III SLS (Space Launch System) rocket is seen in this Dec. 28, 2026, photo in its short stack configuration as it rolls out of the Vehicle Assembly Building to Launch Complex 39B at NASA’s Kennedy Space Center in Florida. The short stack, consisting of the rocket’s core stage and twin solid rocket boosters,...",
+        "detail": "NASA/John Kraus NASA’s Artemis III SLS (Space Launch System) rocket is seen in this Dec. 28, 2026, photo in its short stack configuration as it rolls out of the Vehicle Assembly Building to Launch Complex 39B at NASA’s Kennedy Space Center in Florida. The short stack, consisting of the rocket’s core stage and twin solid rocket boosters, will undergo a tanking test to evaluate redesigned propellant loading hardware and demonstrate countdown procedures ahead of the Artemis III mission. Artemis III will send four astronauts into low Earth orbit aboard NASA’s Orion spacecraft to demonstrate rendezvous and docking capabilities with test versions of commercial human landing systems in preparation for future crewed lunar landings. Image credit: NASA/John Kraus",
+        "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/nhq20261228-admin-0011orig.jpg?w=1365"
+      },
+      "score": 5,
+      "category": "science",
+      "reason": "Rocket rollout photo; milestone without a result yet",
+      "keptOn": "2027-01-01"
+    },
+    {
+      "item": {
+        "id": "425227da0315",
+        "title": "This mysterious “blind snake” has been hiding in plain sight for over 120 years",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261216074032.htm",
+        "sourceId": "sciencedaily-science",
+        "sourceName": "ScienceDaily",
+        "rssCategories": [],
+        "publishedAt": "2026-12-31T14:48:01.000Z",
+        "description": "A mysterious snake-like amphibian that spends most of its life underground has been identified as a new species in Brazil. Scientists discovered that the creature had been hiding in plain sight for more than a century, with specimens mistakenly classified as another species as early as 1902."
+      },
+      "score": 5,
+      "category": "animals",
+      "reason": "New snake species identified; one species, little scale",
+      "keptOn": "2027-01-01"
+    },
+    {
+      "item": {
+        "id": "156fb179bc16",
+        "title": "Experiment finds first evidence of solar neutrino absorption on argon",
+        "url": "https://phys.org/news/2026-12-evidence-solar-neutrino-absorption-argon.html",
+        "sourceId": "physorg",
+        "sourceName": "Phys.org",
+        "rssCategories": [
+          "Particle & Nuclear Physics"
+        ],
+        "publishedAt": "2026-12-31T14:40:01.000Z",
+        "description": "Neutrinos are elementary particles with no electric charge that interact very weakly with other matter. While the fusion reactions in the sun produce a vast number of neutrinos, detecting their interactions with other matter can be challenging and requires highly sensitive instruments.",
+        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/experiment-finds-first.jpg"
+      },
+      "score": 5,
+      "category": "science",
+      "reason": "First neutrino absorption evidence; real but highly technical",
+      "keptOn": "2027-01-01"
+    },
+    {
+      "item": {
+        "id": "338b7a879064",
+        "title": "‘Grand unified theory’ of maths may have been partly solved by AI",
+        "url": "https://www.newscientist.com/article/2606229-grand-unified-theory-of-maths-may-have-been-partly-solved-by-ai/",
+        "sourceId": "new-scientist",
+        "sourceName": "New Scientist",
+        "rssCategories": [
+          "Mathematics",
+          "AI"
+        ],
+        "publishedAt": "2026-12-31T14:39:29.000Z",
+        "description": "An anonymous post on GitHub claims to prove a central pillar of the Langlands programme, a mooted bridge between disparate fields of mathematics. If verified, it would be a transformative breakthrough",
+        "imageUrl": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_325447501.jpg"
+      },
+      "score": 5,
+      "category": "science",
+      "reason": "Unverified anonymous claim; may not hold up",
+      "keptOn": "2027-01-01"
+    },
+    {
+      "item": {
+        "id": "32b8cd412efe",
+        "title": "Amazon's “indigenous breads,” thought to be a fungus, were actually bread",
+        "url": "https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread/",
+        "sourceId": "ars-science",
+        "sourceName": "Ars Technica",
+        "rssCategories": [
+          "Science",
+          "anthropology",
+          "Biology",
+          "bread",
+          "chemistry"
+        ],
+        "publishedAt": "2026-12-31T13:00:55.000Z",
+        "description": "Misidentified as fungus, humans apparently prepared them and stored them in the soil.",
+        "detail": "People living in the Amazon sometimes dig up strange lumps while planting their gardens or walking forest trails. They are dark on the outside, pale inside, and soft when they first come out of the ground. Locals call them pães-de-índio, “indigenous breads,” and some say they're good to eat if you slice them and fry them in a pan. For decades, though, scientists thought they were something else entirely: the growth of an underground fungus. Now, it turns out the locals were right. A team of archaeologists led by Laura Pereira Furquim of the University of São Paulo, Brazil, analyzed 44 of these lumps and confirmed they are breads, some made as early as the 13th century and deliberately buried for storage. Amazonian truffles The oldest known bread, found in Jordan, is about 14,400 years old. Ancient bread there and elsewhere usually turns up as charred crumbs that fell into an oven. In the Amazon, the record was blank. Tropical soils teem with microbes, so organic remains rarely survive. “Here, we don't have any record of research that could identify bread pieces in archaeological sites,” Furquim said. Read full article Comments",
+        "imageUrl": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1486128235.jpg"
+      },
+      "score": 5,
+      "category": "learning",
+      "reason": "Archaeology correction of ancient bread; interesting but modest reach",
+      "keptOn": "2027-01-01"
+    },
+    {
+      "item": {
+        "id": "f7df066a4b13",
+        "title": "NASA Just Funded a Self-Refilling Balloon That Could Float in Venus’s Skies Indefinitely",
+        "url": "https://www.universetoday.com/articles/nasa-just-funded-a-self-refilling-balloon-that-could-float-in-venuss-skies-indefinitely",
+        "sourceId": "universe-today",
+        "sourceName": "Universe Today",
+        "rssCategories": [],
+        "publishedAt": "2026-12-31T12:35:38.000Z",
+        "description": "Venus’s surface is notoriously hostile, even to robots. Crushing pressure equivalent to a kilometer underwater on Earth combines with temperatures hot enough to melt lead. But if you read enough about the planet you’ll start to realize the middle part of its atmosphere isn’t really so bad. It’s the closest match in both pressure and temperature to our home planet anywhere else in the Solar System—it’s just full of carbon dioxide and clouds of sulfuric acid. Yet the first of those chemicals might be useful in keeping a balloon afloat, according to a new NASA Innovative Advanced Concepts (NIAC)...",
+        "detail": "Picture of a \"aerobot\" flying above the Blackrock Desert in Nevada. Credit - NASA JPL Venus’s surface is notoriously hostile, even to robots. Crushing pressure equivalent to a kilometer underwater on Earth combines with temperatures hot enough to melt lead. But if you read enough about the planet you’ll start to realize the middle part of its atmosphere isn’t really so bad. It’s the closest match in both pressure and temperature to our home planet anywhere else in the Solar System—it’s just full of carbon dioxide and clouds of sulfuric acid. Yet the first of those chemicals might be useful in keeping a balloon afloat, according to a new NASA Innovative Advanced Concepts (NIAC) Phase II award, given to Michael Hecht—who’s now at the Planetary Science Institute after having run the NIAC Phase I project from MIT—for what he’s calling Exploring Venus with Electrolysis, or EVE. If the name Michael Hecht sounds familiar, it’s probably because he was the lead on the MOXIE project. That toaster-sized technology demonstrator, which is attached to the Martian rover Perseverance, famously successfully turned Martian carbon dioxide into oxygen that future astronauts can breathe. Fraser even interviewed him about that particular mission a while back. MOXIE is an electrolysis unit, specifically a solid oxide electrolyzer (SOE). It takes in carbon dioxide – which is present in Mars’s atmosphere, and overwhelmingly abundant in Venus’s – zaps it with some electricity, and produces oxygen and carbon monoxide. On Mars, oxygen is one of the most valuable gases for astronauts, as it's useful not only for breathing but also for rocket fuel. But on Venus, EVE plans to use both gases for a very different purpose. Watch the video on YouTube Fraser talks about the NIAC Phase I award for EVE with an interview with Dr. Hecht Staying aloft in Venus’s atmosphere will most likely require a balloon with neutral buoyancy. Planetary scientists have taken to calling this system an “aerobot”, which...",
+        "imageUrl": "https://www.universetoday.com/article_images/1-blackrock.original_20261231_123529.jpg"
+      },
+      "score": 5,
+      "category": "science",
+      "reason": "Funded early concept study; not yet a real result",
+      "keptOn": "2027-01-01"
+    },
+    {
+      "item": {
+        "id": "b8b685c88b1d",
+        "title": "Birds lost their dinosaur leg feathers and then evolved them again about 29 separate times",
+        "url": "https://www.earth.com/animals/birds-lost-their-dinosaur-leg-feathers-and-then-evolved-them-again-about-29-separate-times/",
+        "sourceId": "earth-com",
+        "sourceName": "Earth.com",
+        "rssCategories": [
+          "Animals"
+        ],
+        "publishedAt": "2026-12-31T12:30:00.000Z",
+        "description": "In living species, feathered legs are linked to walking on snow and, in owls, to catching prey. Some dinosaurs likely used theirs in flight.",
+        "detail": "Most birds have bare lower legs, but owls and some other birds have legs covered in feathers. Researchers have now traced those leg feathers through more than 170 million years of dinosaur and bird evolution. Many of the dinosaur relatives of the first birds had feathered legs, and birds lost them early in their evolution. Birds later evolved them again an estimated 29 separate times. In living birds, the feathers are linked to walking on snow and to catching prey with the feet, particularly in owls. They likely play no part in flight. Itai Bloch, a postdoctoral researcher at the Steinhardt Museum of Natural History at Tel Aviv University , led the study. He worked with Yosef Kiat, a senior lecturer and curator of ornithology at the museum and the university’s School of Zoology. “Feathered legs seem to re-emerge where they are useful, and disappear where they are not,” Kiat said in an interview with Earth.com. How the legs were scored The feathers that cover a bird’s lower leg are called tarsal feathers. Bloch and Kiat checked 10,566 living bird species for them, about 95% of all known species. A species counted as feathered when feathers covered more than half the length of its lower leg. The two worked from specimens in the museum’s bird collection and from published descriptions. They also used images in the Macaulay Library , an archive at the Cornell Lab of Ornithology . For the extinct branches of the family tree, they added 44 kinds of dinosaurs and early birds known from fossils that preserve feathers. A statistical model then estimated whether the ancestors on each branch of that tree had feathered legs. The counts of losses and returns in this study are estimates from that model. Some dinosaurs had leg feathers Birds belong to a larger group of feathered dinosaurs. The model estimated a 96.5% probability that the common ancestor of that group had feathered legs. Among the fossil members of the group outside the bird line, 10 of 15 had them. What surprised...",
+        "imageUrl": "https://cff2.earth.com/media-2026/2026/12/26172617/6034-snowy-owl-flight.jpg"
+      },
+      "score": 5,
+      "category": "science",
+      "reason": "Interesting evolution fact, but a passing finding without scale",
+      "keptOn": "2027-01-01"
+    },
+    {
+      "item": {
+        "id": "df7d8c7e8f58",
+        "title": "Snapchat unveils settlement with US states in youth addiction suit",
+        "url": "https://techxplore.com/news/2026-12-snapchat-unveils-settlement-states-youth.html",
+        "sourceId": "techxplore",
+        "sourceName": "Tech Xplore",
+        "rssCategories": [
+          "Policy & Society"
+        ],
+        "publishedAt": "2026-12-31T12:00:01.000Z",
+        "description": "Snapchat on Wednesday became the latest social media company to strike an agreement with U.S. states to settle a youth addiction suit, imposing time limits for users younger than 18.",
+        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/snapchat-agrees-to-lim.jpg"
+      },
+      "score": 5,
+      "category": "progress",
+      "reason": "Settlement with time limits; youth addiction framing, modest good news",
+      "keptOn": "2027-01-01"
+    },
+    {
+      "item": {
+        "id": "17b1e1f185cd",
+        "title": "Scientists unlock nature’s secret recipe for a rare cancer-fighting compound",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261222011751.htm",
+        "sourceId": "sciencedaily-science",
+        "sourceName": "ScienceDaily",
+        "rssCategories": [],
+        "publishedAt": "2026-12-31T10:27:35.000Z",
+        "description": "Researchers have decoded how plants produce mitraphylline, a rare compound with promising anticancer and anti-inflammatory properties. The discovery could unlock sustainable production of valuable natural compounds that have long been difficult to obtain."
+      },
+      "score": 5,
+      "category": "science",
+      "reason": "Plant pathway decoded for a compound; lab research, no stated",
+      "keptOn": "2027-01-01"
+    },
+    {
+      "item": {
         "id": "268af7a337e0",
         "title": "Ruto Issues Sh276.8 Million Bonus to 5,612 Sony Sugar Farmers",
         "url": "https://kilimonews.co.ke/agricultural-products/ruto-issues-sh276-8-million-bonus-to-5612-sony-sugar-farmers/",
@@ -101,29 +707,6 @@
     },
     {
       "item": {
-        "id": "5541a710c740",
-        "title": "South Korea designates 14 microgrid zones, four with flow batteries",
-        "url": "https://www.ess-news.com/2026/12/31/south-korea-designates-14-microgrid-zones-four-with-flow-batteries/",
-        "sourceId": "ess-news",
-        "sourceName": "ESS News",
-        "rssCategories": [
-          "Markets",
-          "Policy",
-          "Battery Storage",
-          "Flow batteries",
-          "Microgrid"
-        ],
-        "publishedAt": "2026-12-31T07:45:00.000Z",
-        "description": "The South Korean government has approved local zones where solar and batteries supply apartments, villages and industrial parks directly under regulatory exemptions that allow direct power trading.",
-        "detail": "South Korea’s Ministry of Climate, Energy and Environment (MCEE) said that it has designated 14 areas in eight provinces and cities as community microgrid-type distributed energy zones, each pairing solar generation with energy storage. An energy committee under the MCEE approved the designations after a call for proposals that opened in September and a review by government ministries and experts, the ministry said. The zones are led by local governments and residents and aim to produce and supply at least 70% of local power demand within the zone. Under the zone rules, distributed energy operators can sell power directly to consumers, which the ministry said would let residents and businesses buy clean electricity at lower prices than Korea Electric Power Corp. (Kepco) tariffs. The ministry did not give tariff levels. All 14 zones combine solar with storage. Four list flow batteries as the storage technology: an apartment complex in Jocheon-eup, a village in Gangjeong and an industrial park in Gujwa-eup, all on Jeju Island, and three villages in Napo-myeon, Gunsan. Jeju has four of the 14 zones, more than any other region. The ministry specified vanadium flow technology only for the lava seawater industrial park in Gujwa-eup, where solar and storage will supply the lava seawater center, about 20 tenant companies and an electric vehicle charging station. It did not name the storage technology at the other 10 zones. Its project summary does not list storage capacities, costs or operators. The zones span five types: two apartment complexes, six villages, two industrial parks, one bio-resource area and three others. In Yeoju, Gyeonggi Province, solar in three or four villages will be linked through a virtual power plant to supply about 60 homes, public facilities and businesses. In Goseong, Gangwon Province, solar and storage will first supply 22 public and commercial buildings, with biogas generation and heat supply to follow for 202 households. A sports complex in..."
-      },
-      "score": 5,
-      "category": "energy",
-      "reason": "Approved microgrid zones; real but ordinary policy designation, not yet",
-      "keptOn": "2026-12-31"
-    },
-    {
-      "item": {
         "id": "7238f042d41f",
         "title": "Byzantine mosaic emerges from war rubble in Syria",
         "url": "https://www.thehistoryblog.com/archives/77696",
@@ -141,6 +724,22 @@
       "category": "learning",
       "reason": "Vivid mosaic find, but single site framed by war rubble",
       "keptOn": "2026-12-31"
+    },
+    {
+      "item": {
+        "id": "ebe036d5779a",
+        "title": "Scientists solve a 40-year mystery behind the molecular machine that keeps deadly parasites alive",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261212075354.htm",
+        "sourceId": "sciencedaily-environment",
+        "sourceName": "ScienceDaily",
+        "rssCategories": [],
+        "publishedAt": "2026-12-31T06:33:56.000Z",
+        "description": "Scientists have uncovered the inner workings of a gigantic molecular machine that dangerous parasites depend on to survive, solving a nearly 40-year-old mystery. Its unique features could allow researchers to develop drugs that selectively disable parasites without harming human cells."
+      },
+      "score": 5,
+      "category": "science",
+      "reason": "Parasite machine mystery solved; drug potential not yet shown",
+      "keptOn": "2027-01-01"
     },
     {
       "item": {
@@ -191,513 +790,6 @@
       "score": 5,
       "category": "science",
       "reason": "Company self-promotion of robotaxi expansion, somewhat routine",
-      "keptOn": "2026-12-31"
-    },
-    {
-      "item": {
-        "id": "ca6b207a46c1",
-        "title": "New process unlocks more value out of wood waste",
-        "url": "https://newatlas.com/materials/borate-assisted-fractionation-lignin-wood/",
-        "sourceId": "new-atlas",
-        "sourceName": "New Atlas",
-        "rssCategories": [],
-        "publishedAt": "2026-12-31T03:56:06.000Z",
-        "description": "Few materials have given as much to humanity as wood. From shelters built hundreds of thousands of years ago to Viking ships to possibly trillions of books. Scientists have developed a new pulping process that gets even more out of wood. Continue Reading Category: Materials, Engineering Tags: EPFL, University of British Columbia, Wood",
-        "imageUrl": "https://assets.newatlas.com/dims4/default/5de01bb/2147483647/strip/true/crop/7728x5152+0+0/resize/1440x960!/format/webp/quality/85/?url=https%3A%2F%2Fnewatlas-brightspot.s3.ap-southeast-2.amazonaws.com%2F02%2F9e%2F37b94b474b30b3f9f831dfd51ca8%2Ffes30685.jpg"
-      },
-      "score": 5,
-      "category": "science",
-      "reason": "Useful pulping process, but no stated scale or result",
-      "keptOn": "2026-12-31"
-    },
-    {
-      "item": {
-        "id": "6a6e2c80e682",
-        "title": "UV Light Turns Titan's Icy Clouds into Organic Factories",
-        "url": "https://www.universetoday.com/articles/uv-light-turns-titans-icy-clouds-into-organic-factories",
-        "sourceId": "universe-today",
-        "sourceName": "Universe Today",
-        "rssCategories": [],
-        "publishedAt": "2026-12-31T02:36:23.000Z",
-        "description": "Saturn’s moon, Titan, is almost an enigma, as it’s a moon, but it has a dense atmosphere. Not only that, but its atmosphere is event denser than Earth’s. While other solar system moons like Io, Triton, and Callisto have gas envelopes that can be considered “atmospheres”, Titan’s atmosphere still reigns supreme. This is mainly because it’s so dense we literally can’t see through it, needing infrared or radar instruments to penetrate it and see the surface. Along with its thickness, what makes Titan’s atmosphere so intriguing is the chemical processes taking place that could provide key...",
-        "imageUrl": "https://www.universetoday.com/article_images/manoa-chemistry-titan-dragonfly-benzene_20261231_023013.jpg"
-      },
-      "score": 5,
-      "category": "science",
-      "reason": "Titan cloud chemistry finding, interesting but narrow",
-      "keptOn": "2026-12-31"
-    },
-    {
-      "item": {
-        "id": "5a711833915d",
-        "title": "PowerStead Heads to Virginia to Help Cut Electric Bills Under Jan. 1 Plug-in Solar Law",
-        "url": "https://cleantechnica.com/2026/12/30/powerstead-heads-to-virginia-to-help-cut-electric-bills-under-jan-1-plug-in-solar-law/",
-        "sourceId": "cleantechnica",
-        "sourceName": "CleanTechnica",
-        "rssCategories": [
-          "Clean Power",
-          "Consumer Technology",
-          "Solar Energy",
-          "balcony solar",
-          "plug-in solar",
-          "virginia"
-        ],
-        "publishedAt": "2026-12-31T01:10:40.000Z",
-        "description": "The veteran-owned company is developing solar kits for sunny balconies, decks, patios and yards ARLINGTON, Virginia — PowerStead Energy plans to bring its plug-in solar kits to Virginia as a new state law makes it simpler for homeowners and eligible renters to generate some of their own electricity. The law takes ... [continued]"
-      },
-      "score": 5,
-      "category": "energy",
-      "reason": "Company expansion tied to a state law; mostly commercial",
-      "keptOn": "2026-12-31"
-    },
-    {
-      "item": {
-        "id": "8a379d151e72",
-        "title": "A wood frog can survive a winter freeze that turns its eyes white and stops its heart",
-        "url": "https://www.earth.com/animals/how-wood-frogs-survive-winter-freezes/",
-        "sourceId": "earth-com",
-        "sourceName": "Earth.com",
-        "rssCategories": [
-          "Animals"
-        ],
-        "publishedAt": "2026-12-30T22:33:00.000Z",
-        "description": "In the far north, the amphibians can stay frozen for up to eight months a year. Sugar from the liver keeps ice from forming in their cells.",
-        "detail": "Under a layer of fallen leaves, a wood frog’s eyes turn white as the lenses freeze. Its heart stops beating. Its breathing stops, too. The frog is still alive. Wood frogs survive winter freezes in places as far apart as Virginia and Alaska. In the far north, they can stay frozen for up to eight months a year, according to the National Park Service . Ice can form around the frog’s cells, but the cells have a defense. The liver makes large amounts of glucose, the same sugar that circulates in human blood. As glucose enters the cells, it keeps ice crystals from forming inside them. Frozen on the forest floor Most northern frogs hibernate underwater, where their body temperature never drops below freezing. Wood frogs spend the winter on land. In parts of Missouri, a wood frog may hibernate under thick leaves or in damp soil beneath logs or brush. Adults measure 1.5 to 2.75 inches (3.8 to 7 cm) long, though some reach 3.5 inches (8.9 cm), according to the Missouri Department of Conservation . When a black bear hibernates , its metabolism drops by about 75%. A frozen wood frog, by contrast, enters a state of suspended animation. Not a single muscle moves. Ice fills the frog’s abdomen and forms a casing around its organs. More crystals grow between the skin and the muscles underneath. In most other animals, ice can puncture blood vessels and dry out cells. Wood frogs share their ability to survive freezing with another amphibian, the gray tree frog . 193 straight days frozen in Alaska Researchers from the University of Alaska Fairbanks and their colleagues tracked 18 wild wood frogs in Interior Alaska. The frogs spent an average of 193 consecutive days frozen. All 18 survived. The researchers averaged the lowest temperature each frog experienced and came up with about 6°F (-15°C). The coldest reading for any individual frog was about -1°F (-18°C), according to their 2014 study in the Journal of Experimental Biology. The Alaska frogs endured more extreme conditions than...",
-        "imageUrl": "https://cff2.earth.com/media-2026/2026/12/30164941/wood-frog-fallen-leaves.jpg"
-      },
-      "score": 5,
-      "category": "animals",
-      "reason": "Striking animal fact, but one species, a passing fact",
-      "keptOn": "2026-12-31"
-    },
-    {
-      "item": {
-        "id": "d869f425d818",
-        "title": "An atlas of transcripts in the human cortex could help diagnose genetic disorders",
-        "url": "https://news.exeter.ac.uk/uncategorized/an-atlas-of-transcripts-in-the-human-cortex-could-help-diagnose-genetic-disorders/",
-        "sourceId": "university-of-exeter",
-        "sourceName": "University of Exeter",
-        "rssCategories": [
-          "Uncategorized"
-        ],
-        "publishedAt": "2026-12-30T21:50:24.000Z",
-        "description": "Researchers have mapped out thousands of novel transcripts in the cortex of the human brain,... An atlas of transcripts in the human cortex could help diagnose genetic disorders appeared first on University of Exeter News.",
-        "detail": "Researchers have mapped out thousands of novel transcripts in the cortex of the human brain, creating an atlas which could help identify the genetic cause of developmental disorders in patients for whom a genetic diagnosis has not previously been possible. The team at the University of Exeter studies how individual genes can produce multiple distinct RNA transcripts, for example through alternative splicing – in which exons from the same gene are joined in different combinations, leading to different mRNA transcripts, which can encode different versions of proteins. The team set out to investigate and map diversity in these transcripts in the human brain, and how this changes across the human lifespan, from prenatal development to old age. They discovered thousands of previously unknown transcripts. By integrating the novel transcripts identified in this study with whole genome sequencing data from the 100,000 Genomes Project, the University of Exeter-led team identified genetic variants which were not inherited from either parent ( de novo ) in individuals with neurodevelopmental disorders. These variants occur within previously uncharacterised protein-coding sequences of genes linked to neurodevelopmental disorders and may therefore have been overlooked in previous genetic analyses. The study was funded by the Simons Foundation Autism Research Initiative, the Medical Research Council and the European Union’s Horizon Programme. It was supported by Wellcome and the NIHR Exeter Biomedical Research Centre. Dr Rosemary Bamford , at the University of Exeter Medical School , who led the study now published in Cell Genomics , said: “We’ve created the most comprehensive atlas of transcripts in the human cortex to date, using long-read sequencing to map out the structure and abundance of thousands of novel transcripts in the human cortex. We’re now making our findings available to progress global research, and we’d encourage researchers to use the atlas to revisit genes..."
-      },
-      "score": 5,
-      "category": "science",
-      "reason": "Transcript atlas could aid diagnosis; ordinary, no striking number",
-      "keptOn": "2026-12-31"
-    },
-    {
-      "item": {
-        "id": "54fcece96c1d",
-        "title": "China’s 4,409-pound electric aircraft could carry 882 pounds of cargo without pilot",
-        "url": "https://interestingengineering.com/transportation/electric-cargo-aircraft-v2000cg",
-        "sourceId": "interesting-engineering",
-        "sourceName": "Interesting Engineering",
-        "rssCategories": [
-          "Transportation"
-        ],
-        "publishedAt": "2026-12-30T21:02:39.000Z",
-        "description": "A two-ton electric aircraft built to carry cargo without a pilot on board completed its...",
-        "detail": "A two-ton electric aircraft built to carry cargo without a pilot on board completed its first public flight demonstration in Hong Kong. The V2000CG CarryAll, developed by Shanghai-based AutoFlight, took part in a government-backed trial in Mui Wo on Lantau Island on Dec. 29, 2026. The aircraft has a maximum takeoff weight of 4,409 pounds (2,000 kilograms) and can carry up to 882 pounds (400 kilograms) of cargo. The flight demo was part of Hong Kong’s bid to broaden the use of its low-altitude economy, unmanned aircraft for logistics and other commercial applications. Aircraft completes 31 test flights in Hong Kong AutoFlight began testing the CarryAll in Mui Wo on December 9 and completed 31 sorties over 10 flight days before the public demonstration, according to the company’s announcement . The trials looked at flight performance, control between flight modes, emergency response and operational safety. They also examined airspace coordination and ground risks in Hong Kong’s challenging terrain and maritime environment. The CarryAll uses an electric vertical takeoff and landing (eVTOL) design , allowing it to lift off and land without a conventional runway before transitioning to forward flight. AutoFlight says it is the world’s first tonne-class eVTOL to obtain all three airworthiness certificates from China’s Civil Aviation Administration: a Type Certificate, Production Certificate and Airworthiness Certificate, covering its design, production and airworthiness. The company announced in July 2025 that the aircraft had completed more than 24,855 miles (40,000 kilometers) of flight testing before delivery. Cargo flights could reach remote areas The showcase was part of Regulatory Sandbox X, a Hong Kong government initiative designed to test more complex applications for unmanned aircraft. The project was co-hosted by the Development Bureau and engineering consultancy AECOM, with Chun Wo Construction and Engineering and AutoFlight participating. “Through...",
-        "imageUrl": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/auto-flight.jpg"
-      },
-      "score": 5,
-      "category": "science",
-      "reason": "Pilotless electric cargo flight, interesting but modest scale",
-      "keptOn": "2026-12-31"
-    },
-    {
-      "item": {
-        "id": "108d66c68d83",
-        "title": "For the First Time, Visitors Can Explore the Centuries-Old Underground Tunnels Beneath Rome’s Capitoline Hill",
-        "url": "https://www.smithsonianmag.com/smart-news/for-the-first-time-visitors-can-explore-the-centuries-old-underground-tunnels-beneath-romes-capitoline-hill-revealing-ancient-temple-foundations-and-a-demolished-neighborhood-180990121/",
-        "sourceId": "smithsonian-smart-news",
-        "sourceName": "Smithsonian Magazine",
-        "rssCategories": [],
-        "publishedAt": "2026-12-30T19:45:10.000Z",
-        "description": "After decades as a closed storage space for salvaged artifacts, the Grottoni del Campidoglio now welcomes small guided groups into seven subterranean chambers beneath Villa Caffarelli’s garden"
-      },
-      "score": 5,
-      "category": "learning",
-      "reason": "Vivid tunnels open, but only small guided groups",
-      "keptOn": "2026-12-31"
-    },
-    {
-      "item": {
-        "id": "4e8571a897ce",
-        "title": "Scientists create dense 16-state memory using tiny four-bit semiconductor pillars",
-        "url": "https://www.thebrighterside.news/post/scientists-create-dense-16-state-memory-using-tiny-four-bit-semiconductor-pillars/",
-        "sourceId": "the-brighter-side-of-news",
-        "sourceName": "The Brighter Side of News",
-        "rssCategories": [
-          "Celebrities",
-          "Global Good",
-          "Innovations",
-          "aluminum oxide",
-          "CartPole",
-          "chemical vapor deposition",
-          "Global Good News",
-          "Heejun Yang",
-          "in-memory computing",
-          "Innovation News",
-          "KAIST",
-          "memristors",
-          "multilevel memory",
-          "Nature Nanotechnology",
-          "neuromorphic computing",
-          "reinforcement learning",
-          "Research",
-          "Science",
-          "semiconductor manufacturing",
-          "SnS nanopillars",
-          "Technology",
-          "tin monosulfide",
-          "Yongjoon Lee"
-        ],
-        "publishedAt": "2026-12-30T19:07:00.000Z",
-        "description": "KAIST researchers grew sub-10-nanometer SnS channels at 250°C and demonstrated 16-state memory, with AI potential tested in simulations.",
-        "detail": "Key Takeaways Researchers grew tin monosulfide nanopillars narrower than 10 nanometers at 250°C, using tiny openings in aluminum oxide to confine their formation. The resulting memristors distinguished 16 conductance states, equivalent to four bits per device, and showed reproducible switching in a 100-device array. Device-calibrated simulations supported memory recall and reinforcement learning, while precise pillar placement and integration with existing circuits remain development goals. Tiny openings in an insulating oxide layer became growth guides for semiconductor pillars narrower than 10 nanometers. Memory devices built around those pillars distinguished 16 electrical states, enough to represent four bits instead of one. The result offers a manufacturing route toward denser memory devices, rather than a finished replacement for commercial chips. First author Yongjoon Lee and corresponding author Heejun Yang worked with collaborators across South Korea, China and Taiwan. Their approach combines low-temperature growth with resistance-based storage, connecting materials research to future AI hardware. The KAIST team reported the work in Nature Nanotechnology . Turning oxide openings into growth guides Adding semiconductor structures above completed circuitry requires controlling heat. Processes that exceed a circuit’s thermal limits can compromise earlier manufacturing steps. Growing materials elsewhere and transferring them offers another route, but risks damage and contamination, complicating efforts to build smaller computing components. BEOL-compatible, oxide-confined CVD for SnS nanopillar memristor arrays. (CREDIT: Nature Nanotechnology) The team chose tin monosulfide, or SnS, which can form at relatively low temperatures. Researchers placed a 30-nanometer aluminum oxide layer over a 20-nanometer tin film, then introduced sulfur vapor. The oxide usually acts as an insulator, but its microscopic openings provided pathways for sulfur to reach the tin....",
-        "imageUrl": "https://www.thebrighterside.news/uploads/2026/12/mem1.webp?auto=webp"
-      },
-      "score": 5,
-      "category": "science",
-      "reason": "Lab-stage memory device; interesting but not yet deployed",
-      "keptOn": "2026-12-31"
-    },
-    {
-      "item": {
-        "id": "86b2297cac7f",
-        "title": "Hubble Manages to take an Indirect Peek inside Haumea",
-        "url": "https://www.universetoday.com/articles/hubble-manages-to-take-an-indirect-peek-inside-haumea",
-        "sourceId": "universe-today",
-        "sourceName": "Universe Today",
-        "rssCategories": [],
-        "publishedAt": "2026-12-30T19:00:00.000Z",
-        "description": "The dwarf planet population in our outer solar system contains some really oddball-looking worlds. Take Haumea, for instance. It's egg-shaped and rotates on its axis in less than four hours. Something sculpted it into that strange shape, and some event in its history sent it whirling through space on a 285.5-year-long orbit. Astronomers can't look inside it directly, but they have discovered a way to peek inside indirectly.",
-        "imageUrl": "https://www.universetoday.com/article_images/STScI-01M9ZSWX9062M7YRWA8PD9P8JS_20261230_193920.jpeg"
-      },
-      "score": 5,
-      "category": "science",
-      "reason": "Clever Haumea interior method, modest audience",
-      "keptOn": "2026-12-31"
-    },
-    {
-      "item": {
-        "id": "d6c1112b24b6",
-        "title": "Hundreds of manatees take refuge from cold snap in waters of Florida state park",
-        "url": "https://www.theguardian.com/us-news/2026/dec/30/manatees-florida-cold-snap-state-park",
-        "sourceId": "guardian-wildlife",
-        "sourceName": "The Guardian",
-        "rssCategories": [
-          "Florida",
-          "US news",
-          "Wildlife",
-          "Marine life",
-          "Environment"
-        ],
-        "publishedAt": "2026-12-30T17:59:14.000Z",
-        "description": "More than 500 of the marine mammals throng Blue Spring state park as temperatures in St Johns River plummet A cold snap in Florida has prompted a seasonal record of more than 500 manatees to pack into the waters of a popular state park that wildlife advocates call their “hot tub”. Temperatures in the St Johns River plunged to 60.3F (15.7C) on Monday, causing hordes of the marine mammals to move into the warmer environs of Blue Spring state park in Florida’s Volusia county, about 35 miles (56km) north of Orlando. Continue reading...",
-        "imageUrl": "https://i.guim.co.uk/img/media/c9d12c4c52e6535104fd84a2aa1e0cb877605512/309_0_1349_1080/master/1349.jpg?width=700&quality=85&auto=format&fit=max&s=af1a7c1dcc944244d90d3f1fe9bce4b3"
-      },
-      "score": 5,
-      "category": "animals",
-      "reason": "Record manatee gathering during a cold snap; ordinary, not hopeful",
-      "keptOn": "2026-12-31"
-    },
-    {
-      "item": {
-        "id": "fdbe43486788",
-        "title": "Selections from 2026: Building a 3D Map of the Early Universe",
-        "url": "https://aasnova.org/2026/12/30/selections-from-2026-building-a-3d-map-of-the-early-universe/",
-        "sourceId": "aas-nova",
-        "sourceName": "AAS Nova",
-        "rssCategories": [
-          "Features",
-          "Highlights",
-          "cosmology",
-          "large-scale structure of the universe",
-          "surveys"
-        ],
-        "publishedAt": "2026-12-30T17:00:28.000Z",
-        "description": "Using observations from the Hobby-Eberly Telescope Dark Energy Experiment, researchers mapped the location of excited hydrogen gas in the early universe.",
-        "detail": "Editor’s Note: For the remainder of 2026, we’ll be looking at a few selections that we haven’t yet discussed on AAS Nova from among the most-downloaded articles published in AAS journals this year. The usual posting schedule will resume on 4 January 2027. Lyα Intensity Mapping in HETDEX: Galaxy-Lyα Intensity Cross-Power Spectrum Published March 2026 Main takeaway: Maja Lujan Niemeyer (Max Planck Institute for Astrophysics; Ludwig Maximilian University of Munich) and collaborators analyzed data from the Hobby-Eberly Telescope Dark Energy Experiment (HETDEX), which aims to detect more than a million bright Lyman-alpha-emitting galaxies with redshifts of z = 1.88–3.52 (roughly 9–11 billion years ago). With this vast dataset, the team investigated the integrated light from faint galaxies and gas clouds, using a technique called line-intensity mapping to determine the large-scale distribution of excited hydrogen gas. Why it’s interesting: A schematic showing how line-intensity mapping is used to determine the growth of large-scale structures over time. Click to enlarge. [ NASA / LAMBDA Archive Team ] Line-intensity mapping is one of many methods that astronomers use to probe the large-scale structure of our universe and test theories of cosmology. This technique involves mapping the distribution and redshift of an individual spectral line — in this case, an ultraviolet line called Lyman-alpha — to create a three-dimensional map of where that line arises. Line-intensity maps help to trace the location of matter in our universe, and creating maps at multiple redshifts allows researchers to understand how structures develop over time. Unlike surveys that rely on galaxies bright enough to be detected individually, line-intensity mapping makes use of the nebulous sea of unresolved line emission from fainter sources. Line-intensity mapping using Lyman-alpha has been explored before, but never on such a large scale or with such a high-caliber dataset. More on HETDEX, plus...",
-        "imageUrl": "https://aasnova.org/wp-content/uploads/2026/12/LIM_Image.png"
-      },
-      "score": 5,
-      "category": "science",
-      "reason": "3D map of early universe; real but niche and modest",
-      "keptOn": "2026-12-31"
-    },
-    {
-      "item": {
-        "id": "e0638c739303",
-        "title": "New Year’s resolutions can last longer than their reputation suggests",
-        "url": "https://www.earth.com/lifestyle/new-years-resolutions-can-last-longer-than-their-reputation-suggests/",
-        "sourceId": "earth-com",
-        "sourceName": "Earth.com",
-        "rssCategories": [
-          "Lifestyle"
-        ],
-        "publishedAt": "2026-12-30T17:00:00.000Z",
-        "description": "After a year, 59% of those who answered the last survey were largely keeping their resolutions. One-time advice made no clear difference.",
-        "detail": "New Year’s resolutions have a reputation for falling apart within a matter of weeks. But when researchers followed hundreds of adults in Sweden for a full year, nearly six in ten of those who answered the final survey were still largely on track. The usual goal-setting advice, given just once around the start of the year, didn’t clearly improve people’s odds. The work was led by Martin Oscarsson and Per Carlbring from Stockholm University , with colleagues from Karolinska Institutet , Linköping University and Luleå University of Technology . “New Year’s resolutions have an undeservedly bad reputation,” said Carlbring, a professor of clinical psychology. Tracking New Year’s resolutions The team used social media and news coverage to recruit adults in Sweden who planned to make a resolution, some for 2024 and others for 2025. In all, 629 people signed up, and 554 of them completed the first questionnaire. People picked their own goals. About 32% of the resolutions were about exercise and fitness, 13% were about weight loss and 11% were about healthier eating. Everyone was also placed at random in one of four groups, and one of those got no extra guidance at all. The second group was given a short text about getting somebody else involved, such as a friend or a colleague. They then had to write down who that would be and what kind of help they wanted. The third group was shown how to break a big goal into smaller steps, each with a deadline of its own. The fourth got SMART, a well-known goal-setting checklist. The letters here stand for Specific, Measurable, Attractive, Realistic and Time-bound. All of this advice came just once, at the end of the first questionnaire. From then on, every group got the same monthly survey. It asked how well they’d stuck to their resolution over the previous 30 days, from 0% to 100%. Most people who answered had succeeded To count as a success, a person had to give a rating of 70% or higher in the final survey. On the survey’s scale,...",
-        "imageUrl": "https://cff2.earth.com/media-2026/2026/12/29050754/winter-runner.jpg"
-      },
-      "score": 5,
-      "category": "wellbeing",
-      "reason": "Survey result, ordinary and modest",
-      "keptOn": "2026-12-31"
-    },
-    {
-      "item": {
-        "id": "a58e6d43c1f7",
-        "title": "ReWilding Program Reintroduces Rare Caracal Wildcat to the Saudi Desert",
-        "url": "https://www.goodnewsnetwork.org/first-reintroduction-of-caracal-cat-in-saudi-arabia-at-royal-reserve/",
-        "sourceId": "gnn",
-        "sourceName": "Good News Network",
-        "rssCategories": [
-          "Animals",
-          "Wildlife",
-          "Restoration",
-          "Cats",
-          "Saudi Arabia"
-        ],
-        "publishedAt": "2026-12-30T16:30:14.000Z",
-        "description": "Conservationists have returned two Arabian caracals to a reserve in Saudi Arabia, a species not recorded in the country’s northwest since the 90s. The medium-sized wild cat is also the first predator brought back under the country’s ReWild Arabia program which seeks to restore healthy populations of 23 large wild animals on a landscape scale..."
-      },
-      "score": 5,
-      "category": "animals",
-      "reason": "Two caracals returned; real but small, though part of a",
-      "keptOn": "2026-12-31"
-    },
-    {
-      "item": {
-        "id": "eb8b8662efaf",
-        "title": "Ice Age Hunter-Gatherers Carried Seafood Deep Into the Peruvian Desert 12,300 Years Ago",
-        "url": "https://www.zmescience.com/science/archaeology/sea-lion-bones-peru-desert/",
-        "sourceId": "zme-science",
-        "sourceName": "ZME Science",
-        "rssCategories": [
-          "Anthropology",
-          "Archaeology",
-          "News",
-          "ancient migration",
-          "andes",
-          "archaeology",
-          "hunter-gatherers",
-          "ice age",
-          "obsidian",
-          "Paiján",
-          "Pampa Lechuza",
-          "prehistoric humans",
-          "south america"
-        ],
-        "publishedAt": "2026-12-30T16:13:16.000Z",
-        "description": "An ancient oasis reveals a surprisingly interconnected world stretching from the Pacific to the Andes.",
-        "imageUrl": "https://cdn.zmescience.com/wp-content/uploads/2026/12/feat-3.jpg"
-      },
-      "score": 5,
-      "category": "learning",
-      "reason": "Interesting archaeology, but ordinary and no striking scale",
-      "keptOn": "2026-12-31"
-    },
-    {
-      "item": {
-        "id": "8cc3d0c2edb7",
-        "title": "The secret to exercise’s brain-protecting power may be hiding in your blood",
-        "url": "https://www.sciencedaily.com/releases/2026/12/261219225148.htm",
-        "sourceId": "sciencedaily-health",
-        "sourceName": "ScienceDaily",
-        "rssCategories": [],
-        "publishedAt": "2026-12-30T16:10:10.000Z",
-        "description": "Scientists have discovered that exercise enriches tiny circulating particles with a muscle-produced protein that helps protect memory. These particles improved memory in aging mice and prevented Alzheimer’s-related memory deficits in animal models, revealing a promising new pathway for protecting brain health."
-      },
-      "score": 5,
-      "category": "health",
-      "reason": "Early animal research on exercise and memory; not yet scaled",
-      "keptOn": "2026-12-31"
-    },
-    {
-      "item": {
-        "id": "f56b1be9c25e",
-        "title": "Scientists turn CO2 into fuel using nothing but sunlight",
-        "url": "https://www.energylivenews.com/2026/12/30/scientists-turn-co2-into-fuel-using-nothing-but-sunlight/",
-        "sourceId": "energy-live-news",
-        "sourceName": "Energy Live News",
-        "rssCategories": [
-          "Industry News",
-          "Nature & Environment",
-          "Science & Digital",
-          "carbon dioxide",
-          "fuel",
-          "sunlight",
-          "Syngas",
-          "UK"
-        ],
-        "publishedAt": "2026-12-30T16:00:00.000Z",
-        "description": "A project aims to mimic photosynthesis to convert CO2 into valuable fuels and chemicals",
-        "detail": "A £9.4 million project to develop technology that uses sunlight to convert carbon dioxide (CO2) from the air into sustainable fuels and chemicals is being led by researchers at the University of Liverpool. The project Air2Fuel is inspired by photosynthesis and will initially focus on producing syngas – a mixture of carbon monoxide and hydrogen used in chemical manufacturing – before progressing to more complex chemicals such as ethylene (an important raw material in plastics production). Professor Cowan, Lead Researcher, said: “This is an exciting and innovative research project that brings together leading experts from chemistry, engineering and materials science from UK universities to address this sustainability challenge. “This project builds on our work to drive clean growth supporting the wider ambition of our new Centre for Energy and Environmental Technologies (CEET), which we recently launched.” The project also involves 11 industrial partners and will support postdoctoral researchers and PhD students. By combining expertise in chemistry, materials science and engineering, the contributors say they aim to establish the UK as a global leader in solar-driven CO 2 capture and conversion."
-      },
-      "score": 5,
-      "category": "science",
-      "reason": "Early research project aiming at CO2 fuel; not yet a",
-      "keptOn": "2026-12-31"
-    },
-    {
-      "item": {
-        "id": "12846e545aa2",
-        "title": "China revives EV subsidies of nearly $2,000 and cuts off gas cars",
-        "url": "https://electrek.co/2026/12/30/china-ev-subsidies-2027-gas-cars-cut-off/",
-        "sourceId": "electrek",
-        "sourceName": "Electrek",
-        "rssCategories": [
-          "News",
-          "byd",
-          "china",
-          "ev incentives",
-          "Tesla",
-          "xpeng"
-        ],
-        "publishedAt": "2026-12-30T15:50:49.000Z",
-        "description": "China will pay people to buy an electric car again in 2027, even if they don’t have an old one to trade in. The subsidy covers 6% of the price, up to 13,000 yuan (about $1,950). Gas cars are out. Smaller-engined ones still qualified for money under this year’s national trade-in program, but the 2027 version only covers battery-electric and plug-in hybrid vehicles. more…",
-        "imageUrl": "https://electrek.co/wp-content/uploads/sites/3/2025/05/BYD-sales-EV-Shanghai.jpg?quality=82&strip=all&w=1400"
-      },
-      "score": 5,
-      "category": "energy",
-      "reason": "Nationwide EV subsidy announced for next year; future, not yet",
-      "keptOn": "2026-12-31"
-    },
-    {
-      "item": {
-        "id": "8cbeb30fe2b4",
-        "title": "Tiny magnetic whirlwinds reveal hidden flaws in quantum devices",
-        "url": "https://www.sciencedaily.com/releases/2026/12/261229020619.htm",
-        "sourceId": "sciencedaily-technology",
-        "sourceName": "ScienceDaily",
-        "rssCategories": [],
-        "publishedAt": "2026-12-30T15:20:12.000Z",
-        "description": "Physicists have discovered that tiny magnetic whirlwinds can expose hidden imperfections inside quantum devices without taking them apart. The unexpected discovery could lead to better computer memory and more powerful sensors at a fraction of the cost of traditional inspection methods."
-      },
-      "score": 5,
-      "category": "science",
-      "reason": "Quantum device inspection method, early and modest",
-      "keptOn": "2026-12-31"
-    },
-    {
-      "item": {
-        "id": "3aca54203805",
-        "title": "A new family of exotic particles made entirely of charm quarks",
-        "url": "https://phys.org/news/2026-12-family-exotic-particles-charm-quarks.html",
-        "sourceId": "physorg",
-        "sourceName": "Phys.org",
-        "rssCategories": [
-          "Particle & Nuclear Physics"
-        ],
-        "publishedAt": "2026-12-30T15:10:01.000Z",
-        "description": "The CMS Collaboration has found compelling evidence for a family of exotic particles containing two charm quarks and two charm antiquarks. The results provide a clearer picture of these states and offer new insights into how the strong interaction binds quarks into composite particles.",
-        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/a-new-family-of-exotic.jpg"
-      },
-      "score": 5,
-      "category": "science",
-      "reason": "New particle evidence; real discovery but needs jargon",
-      "keptOn": "2026-12-31"
-    },
-    {
-      "item": {
-        "id": "9d6fca115444",
-        "title": "Squid and cuttlefish carry a family of venom genes scientists missed",
-        "url": "https://www.earth.com/animals/squid-and-cuttlefish-carry-a-family-of-venom-genes-scientists-missed/",
-        "sourceId": "earth-com",
-        "sourceName": "Earth.com",
-        "rssCategories": [
-          "Animals"
-        ],
-        "publishedAt": "2026-12-30T14:57:11.000Z",
-        "description": "Squid and cuttlefish share a whole family of venom genes, not just the one paralyzing toxin that scientists already knew about.",
-        "detail": "Squid and cuttlefish use venom to subdue their prey. Until now, though, scientists had fully described only one of their paralyzing venom proteins. It is a toxin from the golden cuttlefish known as SE-CTX. A new study found that the gene for SE-CTX belongs to a larger family of related genes, which the researchers named deca-ctx. They found members of the family in squid and cuttlefish. Mandë Holford led the work as a professor of chemistry and biochemistry at the CUNY Graduate Center and Hunter College . She is now a professor of organismic and evolutionary biology at Harvard University . Her team identified 29 related venom genes across 20 species of squid and cuttlefish. They haven’t yet tested what the proteins made from those genes actually do. “Venom is one of nature’s most extraordinary laboratories for molecular innovation,” said Holford. “One of the most exciting aspects of this research is seeing how evolution can generate extraordinary molecular diversity from a single ancestral venom gene.” One known cuttlefish toxin Octopuses, squid and cuttlefish are cephalopods, and together they make up more than 800 species of soft-bodied animals. They are successful predators thanks to their camouflage , their complex nervous systems and their venom. Scientists have known since the late 1800s that the animals’ saliva is toxic. Researchers back then injected fluid from octopus venom glands into crabs. The crabs struggled to move and then died. Later studies found that the main effect of this venom appears to be paralysis, seen in crabs, mice and locusts. The venom is made in an organ called the posterior salivary gland, which sits near the animals’ digestive organs. Octopuses, cuttlefish and bobtail squid all have a pair of these glands. Most other squid have just one. Several paralyzing proteins have been found in the glands. But SE-CTX was the only one whose full chain of building blocks was known. It was first isolated from the golden cuttlefish in a 2008 study....",
-        "imageUrl": "https://cff2.earth.com/media-2026/2026/12/30062958/common-cuttlefish.jpg"
-      },
-      "score": 5,
-      "category": "animals",
-      "reason": "Real discovery but narrow subject, runs only on slow days",
-      "keptOn": "2026-12-31"
-    },
-    {
-      "item": {
-        "id": "a43d9ad39ffc",
-        "title": "Do New Year’s resolutions really work? Scientists have a surprising answer",
-        "url": "https://www.sciencedaily.com/releases/2026/12/261230080910.htm",
-        "sourceId": "sciencedaily-science",
-        "sourceName": "ScienceDaily",
-        "rssCategories": [],
-        "publishedAt": "2026-12-30T14:13:57.000Z",
-        "description": "Nearly six in ten people who responded to a yearlong study were still sticking to their New Year’s resolutions, challenging the popular belief that most inevitably fail. Surprisingly, traditional goal-setting advice made little difference, suggesting that a more flexible, long-term approach may be worth considering."
-      },
-      "score": 5,
-      "category": "wellbeing",
-      "reason": "Resolution study is useful but ordinary; modest scale",
-      "keptOn": "2026-12-31"
-    },
-    {
-      "item": {
-        "id": "e4d3d2e4042a",
-        "title": "Chinese startup switches on compact nuclear fusion prototype built in 18 months",
-        "url": "https://interestingengineering.com/energy/nova-1-achieves-first-plasma",
-        "sourceId": "interesting-engineering",
-        "sourceName": "Interesting Engineering",
-        "rssCategories": [
-          "Energy"
-        ],
-        "publishedAt": "2026-12-30T14:06:00.000Z",
-        "description": "A Shanghai startup has switched on its first fusion prototype. The milestone brings the company...",
-        "detail": "A Shanghai startup has switched on its first fusion prototype. The milestone brings the company closer to building compact power plants for artificial intelligence data centers. NovaFusionX said on Tuesday that its Nova-1 prototype has achieved First Plasma. The team built the machine in roughly 18 months. It now shifts from assembly into active physics testing. The company aims to supply high-density, zero-carbon electricity directly beside computing hubs, where rising power demand has become a major bottleneck. Domestic hardware and tight deadlines NovaFusionX built Nova-1 to “quasi-commercial” operating standards from the start rather than treating it as a purely experimental rig. All of its core subsystems are domestically produced. On the containment side, the machine pairs modular high-field magnets with a large-bore quartz ultra-high vacuum chamber. A high-power, all-solid-state pulsed power supply drives the plasma . A nanosecond-level control and data system monitors it. Integrated fueling and diagnostic tools are now running with those four units. The company aims to have a 50-100 MW commercial demonstration plant running in the early 2030s. Reaching that target depends on two nearer milestones. NovaFusionX must hit a plasma temperature of ~180 million °F (100 million degrees Celsius) in 2027. It then plans to achieve deuterium-tritium equivalent net energy gain (Q greater than 1) in 2029. Global race toward compact fusion physics In June 2026, Washington state health regulators granted rival Helion Energy licenses that let it continue building its Orion plant, after the company completed work on its office and assembly buildings. Industry watchers are tracking whether Helion can meet a 2028 deal to supply Microsoft with fusion power, targeting at least 50 MW after a one-year ramp-up. Earlier, in February 2026, Helion said its Polaris prototype ran deuterium-tritium fuel and reached ~270 million °F (150 million degrees Celsius), a first for a privately...",
-        "imageUrl": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/Fusion-plasma.jpg"
-      },
-      "score": 5,
-      "category": "science",
-      "reason": "Startup fusion prototype switched on, limited scale so far",
-      "keptOn": "2026-12-31"
-    },
-    {
-      "item": {
-        "id": "5e67fa2a0e48",
-        "title": "US-developed silicon anode hits 550 mAh/g, 50% above graphite’s theoretical limit",
-        "url": "https://interestingengineering.com/energy/silicon-anode-battery-prototype-cells",
-        "sourceId": "interesting-engineering",
-        "sourceName": "Interesting Engineering",
-        "rssCategories": [
-          "Energy"
-        ],
-        "publishedAt": "2026-12-30T14:00:30.000Z",
-        "description": "Australian energy storage company 1414 Degrees has hired Rochester Institute of Technology (RIT) to build...",
-        "detail": "Australian energy storage company 1414 Degrees has hired Rochester Institute of Technology (RIT) to build prototype cells with its silicon anode material, according to a company announcement. The first prototype cells, however, are not expected until March 2027. The material, called SiNTL, is designed for the anode, the negative electrode that takes in lithium as a battery charges. SiNTL was developed at George Washington University (GWU). For this silicon anode battery work, RIT’s Battery Development Center will determine how to convert SiNTL into battery electrodes and then manufacture various types of battery cells. SiNTL has reached about 550 milliampere-hours per gram (mAh/g), a measure of charge stored for its weight, in test cells, 1414 Degrees says. That is around 50 percent greater than conventional graphite anodes which theoretically achieve just under 372 mAh/g. However, the figure relates to the anode material and not whole batteries. How the silicon anode battery material works Silicon can store much more lithium than graphite. However, silicon expands as it does so, and particles can expand by around 300 percent. Repeated expansion and contraction of silicon can cause particles to break and result in reduced battery performance, according to a published study . 1414 Degrees coats silicon nanoparticles with aluminum and places them within graphite. The coating assists with both electrical conductivity and protection against oxidation while the graphite helps to control expansion of the silicon, the company says. The coating process occurs at temperatures between 257 and 356 degrees Fahrenheit (125 to 180 degrees Celsius). In August, 1414 Degrees said a formulation designed for about 550 mAh/g had completed more than 640 charge-discharge cycles. However, the company did not say how much capacity remained. Other researchers are working on novel electrolytes to help prevent silicon from cracking. Space and drone partners to test cells The RIT center can...",
-        "imageUrl": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/Lithium-ion-coin-cell-batteries.jpg"
-      },
-      "score": 5,
-      "category": "energy",
-      "reason": "Battery anode lab result, partnership still ahead, modest scale",
-      "keptOn": "2026-12-31"
-    },
-    {
-      "item": {
-        "id": "ec70370d1660",
-        "title": "Forming planet WISPIT 2b shows moderately eccentric orbit",
-        "url": "https://phys.org/news/2026-12-planet-wispit-2b-moderately-eccentric.html",
-        "sourceId": "physorg",
-        "sourceName": "Phys.org",
-        "rssCategories": [
-          "Exoplanets & Astrobiology"
-        ],
-        "publishedAt": "2026-12-30T13:40:04.000Z",
-        "description": "Studying protoplanets, also called planetary embryos or \"baby\" planets, is essential for understanding how Earth formed and evolved and how we might search for life beyond Earth. To accomplish this, astronomers observe and analyze protoplanets in exoplanetary systems that display characteristics similar to those thought to have existed in the early days of our solar system when our planets were forming and evolving. But how well can protoplanets be observed and studied, and what can they teach us about planetary formation and evolution?",
-        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/wispit-2b.jpg"
-      },
-      "score": 5,
-      "category": "science",
-      "reason": "Early planet observation; real but modest, no striking scale",
       "keptOn": "2026-12-31"
     }
   ]

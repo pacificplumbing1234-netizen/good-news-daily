@@ -60261,8 +60261,8 @@
     },
     "5541a710c740": {
       "url": "https://www.ess-news.com/2026/12/31/south-korea-designates-14-microgrid-zones-four-with-flow-batteries/",
-      "date": "2026-12-31",
-      "r": "reserved"
+      "date": "2027-01-01",
+      "r": "rejected"
     },
     "1c473068c2ca": {
       "url": "https://www.pv-magazine.com/2026/12/31/qatari-researchers-slash-solar-yield-prediction-errors-in-desert-climates/",
@@ -61276,8 +61276,9 @@
     },
     "8a379d151e72": {
       "url": "https://www.earth.com/animals/how-wood-frogs-survive-winter-freezes/",
-      "date": "2026-12-31",
-      "r": "reserved"
+      "date": "2027-01-01",
+      "r": "published",
+      "t": "A wood frog can survive a winter freeze that turns its eyes white and stops its heart"
     },
     "2de79b5a69c9": {
       "url": "https://www.earth.com/animals/zebrafish-embryos-died-more-often-within-a-day-if-their-fathers-had-spent-two-weeks-in-warm-water/",
@@ -62430,6 +62431,1725 @@
       "date": "2026-12-31",
       "r": "published",
       "t": "Snapchat Parent Company Agrees to Settlement Over Child Safety Standards"
+    },
+    "162d91da8f97": {
+      "url": "https://www.goodnewsnetwork.org/lost-in-the-woods-a-hansel-and-gretel-trail-of-hotdogs-brought-a-womans-beloved-dog-home/",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "7374830f651f": {
+      "url": "https://www.goodnewsnetwork.org/kindness-stories-2026-year-people-showed-up/",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "425227da0315": {
+      "url": "https://www.sciencedaily.com/releases/2026/12/261216074032.htm",
+      "date": "2027-01-01",
+      "r": "reserved"
+    },
+    "17b1e1f185cd": {
+      "url": "https://www.sciencedaily.com/releases/2026/12/261222011751.htm",
+      "date": "2027-01-01",
+      "r": "reserved"
+    },
+    "695000c0a345": {
+      "url": "https://www.sciencedaily.com/releases/2026/12/261222065132.htm",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "5560c6d9f943": {
+      "url": "https://www.sciencedaily.com/releases/2026/12/261214215238.htm",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "96b73c2568f6": {
+      "url": "https://www.sciencedaily.com/releases/2026/12/261221080228.htm",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "e59a9fabb748": {
+      "url": "https://www.sciencedaily.com/releases/2026/12/261219011225.htm",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "afd61bf6be4e": {
+      "url": "https://www.sciencedaily.com/releases/2026/12/261230080903.htm",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "ebe036d5779a": {
+      "url": "https://www.sciencedaily.com/releases/2026/12/261212075354.htm",
+      "date": "2027-01-01",
+      "r": "reserved"
+    },
+    "e0507df48904": {
+      "url": "https://phys.org/news/2026-12-efficient-biofactories.html",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "5c6908747aae": {
+      "url": "https://phys.org/news/2026-12-california-storms-rose-parade-delay.html",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "f7024f5cf80c": {
+      "url": "https://phys.org/news/2026-12-eggs-survive-story-inch-gel.html",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "cd7d7e59a16e": {
+      "url": "https://phys.org/news/2026-12-cry-anger-culture.html",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "e9c700122645": {
+      "url": "https://phys.org/news/2026-12-molecular-reveals-west-african-hijacks.html",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "156fb179bc16": {
+      "url": "https://phys.org/news/2026-12-evidence-solar-neutrino-absorption-argon.html",
+      "date": "2027-01-01",
+      "r": "reserved"
+    },
+    "1f055eaa6771": {
+      "url": "https://phys.org/news/2026-12-deep-bottomless-grooves-materials.html",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "bab7ebcdd5f7": {
+      "url": "https://medicalxpress.com/news/2026-12-south-africa-zika-virus-vietnam.html",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "131fd2b34e6b": {
+      "url": "https://medicalxpress.com/news/2026-12-reveals-key-genes-human-spine.html",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "c1d649ca6e54": {
+      "url": "https://medicalxpress.com/news/2026-12-brain-cooling-treatment-results-clinical.html",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "b0e752ef881c": {
+      "url": "https://medicalxpress.com/news/2026-06-breast-cancer-ai-scans-medical.html",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "99299336b9d8": {
+      "url": "https://medicalxpress.com/news/2026-12-links-overlooked-rna-sequences-als.html",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "84b64e459fbb": {
+      "url": "https://medicalxpress.com/news/2026-12-playlist-advice.html",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "b1f4e4d62f33": {
+      "url": "https://www.berkeleyside.org/2026/12/31/all-the-times-berkeley-got-there-first-from-inventions-to-transformations",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "630f390d7328": {
+      "url": "https://www.berkeleyside.org/2026/12/31/rogue-ai-enslaves-humanity-in-70s-thriller-shot-in-berkeley-hills",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "02e16b736cf7": {
+      "url": "https://reasonstobecheerful.world/gen-z-doulas/",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "cfc26ccb7808": {
+      "url": "https://thebetterindia.com/sustainability/sustainable-tourism-destinations-india-2027-12970873",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "13acd622b56e": {
+      "url": "https://thebetterindia.com/conservation/nature/indian-conservationists-lessons-gen-alpha-2027-12970907",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "705b68e0950d": {
+      "url": "https://thebetterindia.com/culture/1-january-indian-history-events-12943936",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "21deb6a464df": {
+      "url": "https://thebetterindia.com/culture/why-india-celebrates-january-1-new-year-history-gregorian-calendar-12943329",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "eaa5b5da0ea4": {
+      "url": "https://thebetterindia.com/parenting/dad-son-discussion-about-women-awkward-questions-from-parents-content-creator-anuj-paul-12968490",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "08f23fb1fd72": {
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169098",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "f3bb4e4f91b9": {
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169096",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "ed45acccc3dd": {
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169094",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "63a850376707": {
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169093",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "1e55cb7ff3b3": {
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169092",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "7571a7caf4cc": {
+      "url": "https://science.nasa.gov/image-article/apod-2027-january-1-an-atlas-of-the-southern-summer-sky/",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "2400d4d93cbc": {
+      "url": "https://science.nasa.gov/earth/earth-observatory/2027-and-still-counting/",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "10e678da25b4": {
+      "url": "https://www.nasa.gov/news-release/nasa/",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "4811db8ae017": {
+      "url": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa/",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "5b424e8697cd": {
+      "url": "https://www.nasa.gov/image-article/artemis-iii-sls-short-stack-rolls-out/",
+      "date": "2027-01-01",
+      "r": "reserved"
+    },
+    "69f575162cd0": {
+      "url": "https://ww2.kqed.org/news/2026/12/31/have-tech-billionaires-waged-a-war-on-democracy/",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "1077fd9a023f": {
+      "url": "https://ww2.kqed.org/news/2026/12/31/the-bay-areas-been-battered-by-storms-heres-whats-ahead/",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "7413cc03f9bd": {
+      "url": "https://ww2.kqed.org/news/2026/12/31/lawsuit-seeks-100-million-in-damages-for-mass-graves-at-no-kill-animal-rescue/",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "6d4b96121a9c": {
+      "url": "https://ww2.kqed.org/news/2026/12/31/catch-up-quick-on-these-new-california-laws-taking-effect-in-2027/",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "0c45ce8f035b": {
+      "url": "https://ww2.kqed.org/news/2026/12/31/new-years-eve-2026-san-francisco-bay-area-bart-muni-vta-caltrain-samtrans-schedule-free-rides-nye-dec-31/",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "36fabc29ea06": {
+      "url": "https://ww2.kqed.org/news/2026/12/31/when-will-national-parks-be-free-in-2027-heres-the-list/",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "af61f160570c": {
+      "url": "https://ww2.kqed.org/news/2026/12/31/some-are-trying-to-make-hiking-outdoor-activities-more-accessible/",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "e3f1d11a5df2": {
+      "url": "https://ww2.kqed.org/news/2026/12/31/free-things-to-do-rain-bay-area-january-2027-new-year/",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "e69334833087": {
+      "url": "https://humanprogress.org/openai-says-ai-may-have-solved-a-math-conjecture/",
+      "date": "2027-01-01",
+      "r": "reserved"
+    },
+    "bdd6688f9145": {
+      "url": "https://humanprogress.org/our-editors-2026-end-of-year-missive/",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "4b395e4b2d8d": {
+      "url": "https://humanprogress.org/apollo-8-photos-may-show-a-nuclear-blast-over-china/",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "bcb5135e2282": {
+      "url": "https://humanprogress.org/byd-rolls-out-free-city-driving-assistance-to-entry-level-cars/",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "e27e487f171a": {
+      "url": "https://humanprogress.org/argentina-passes-bill-easing-port-to-port-rules-for-foreign-ships/",
+      "date": "2027-01-01",
+      "r": "reserved"
+    },
+    "3fa3fced7b07": {
+      "url": "https://www.pv-magazine.com/2027/01/01/energy-shifts-2026-grid-fees-give-german-batteries-a-hard-deadline/",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "80df18074e0b": {
+      "url": "https://www.pv-magazine.com/2027/01/01/mexico-selects-11-solar-projects-in-second-renewable-energy-tender/",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "2a560ae2fe2c": {
+      "url": "https://www.pv-magazine.com/2027/01/01/solar-yearbook-2026-mexico-revives-utility-scale-pv-development/",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "b651c62d7c5a": {
+      "url": "https://www.pv-magazine.com/2027/01/01/south-korean-investors-buy-into-australian-solar-park-with-220-mwh-bess/",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "fc870712cad2": {
+      "url": "https://www.pv-magazine.com/2027/01/01/chile-grid-restrictions-could-increase-renewable-curtailment-by-20/",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "319ef8534b61": {
+      "url": "https://www.pv-magazine.com/2026/12/31/italian-capacity-market-winners-detail-awards-ahead-of-terna-report/",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "62bcd01c3d8d": {
+      "url": "https://www.pv-magazine.com/2026/12/31/swiss-energy-communities-could-unlock-650-mw-of-additional-solar/",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "9d5c0c7cb6a2": {
+      "url": "https://www.pv-magazine.com/2026/12/31/solar-yearbook-2026-italy-closes-in-on-7-gw-of-annual-solar-installations/",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "9a053dbdb19e": {
+      "url": "https://www.pv-magazine.com/2026/12/31/energy-shifts-2026-iron-air-storage-lands-a-1-gwh-european-deal/",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "674a4eda4597": {
+      "url": "https://www.carbonbrief.org/analysis-evs-data-centres-and-summer-heat-lifts-uk-electricity-use-again-in-2026",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "906af0ccad1a": {
+      "url": "https://news.mit.edu/2026/ai-powered-approach-could-unlock-more-powerful-magnets-fusion-energy-1231",
+      "date": "2027-01-01",
+      "r": "reserved"
+    },
+    "90936718ba3d": {
+      "url": "https://sfstandard.com/2026/12/31/ice-releases-usf-nursing-professor-ann-lawani/",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "f9ad0393f476": {
+      "url": "https://sfstandard.com/2026/12/31/bay-area-rings-2027-flood-watch-as-rain-arrives/",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "e183320b96aa": {
+      "url": "https://sfstandard.com/2026/12/31/san-francisco-commercial-real-estate-ai-boom-year-in-review/",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "a2e9eaf02a5f": {
+      "url": "https://sfstandard.com/2026/12/31/49ers-playoffs-no-1-seed-super-bowl/",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "3612ff3eaaf5": {
+      "url": "https://sfstandard.com/2026/12/31/how-anthony-davis-changes-warriors-draymond-green/",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "be5d50d14371": {
+      "url": "https://sfstandard.com/business/san-francisco-best-saunas/",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "e79b2ffdcc86": {
+      "url": "https://happyeconews.com/why-the-philippines-should-declare-a-national-climate-emergency-in-2027/",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "a3e9e0bbb577": {
+      "url": "https://happyeconews.com/progress-at-cop31-despite-no-deal/",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "90ad2900dc50": {
+      "url": "https://www.vox.com/future-perfect/516145/ai-hiv-care-chatbot-treatment-sean-young",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "18b331fbb0e4": {
+      "url": "https://electrek.co/2026/12/31/cadillac-lyriq-v-2026-review/",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "a6956b3b34d0": {
+      "url": "https://electrek.co/2026/12/31/these-were-the-coolest-wildest-and-strangest-non-car-electric-vehicles-i-tested-this-year/",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "f44eb3efd966": {
+      "url": "https://electrek.co/2026/12/31/money-talks-this-electric-truck-fleet-is-saving-35-for-every-100-miles-driven/",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "0bfb09acf891": {
+      "url": "https://electrek.co/2026/12/31/stellantis-wants-to-blame-evs-the-truth-is-nobody-wants-anything-they-make/",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "72d6285f9b4d": {
+      "url": "https://cleantechnica.com/2026/12/31/what-new-years-resolutions-should-we-make-about-the-food-well-eat-in-2027/",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "8af2d7d6544d": {
+      "url": "https://cleantechnica.com/2026/12/31/trump-congress-ban-chinese-cars-in-usa/",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "a29da1e019fe": {
+      "url": "https://cleantechnica.com/2026/12/31/sans-ai-type-face-is-ai-resistant/",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "5fe10329485c": {
+      "url": "https://cleantechnica.com/2026/12/31/high-gas-prices-push-americans-toward-electric-vehicles-but-market-policies-still-way-behind/",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "10f5027e6ad0": {
+      "url": "https://cleantechnica.com/2026/12/31/russia-lng-eu-ban-china-methanol-renewable-ukraine-war/",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "761991d6bd04": {
+      "url": "https://cleantechnica.com/2026/12/31/europes-hydrogen-pipeline-plans-need-a-customer-check/",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "cac8737055b5": {
+      "url": "https://www.psypost.org/psychology-study-finds-popular-new-years-resolution-advice-shows-no-convincing-payoff-over-12-months/",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "de6dfc0e7c46": {
+      "url": "https://www.psypost.org/fear-of-rejection-and-pressure-to-be-a-man-linked-to-deeper-frustration-over-not-finding-a-partner/",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "250a346ff74e": {
+      "url": "https://www.psypost.org/child-attachment-security-shapes-the-link-between-parental-accommodation-and-sep/",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "65fa4410218f": {
+      "url": "https://www.psypost.org/new-study-sheds-light-on-how-appreciating-your-body-relates-to-sexual-difficulties-for-both-you-and-your-partner/",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "18ddb69b2701": {
+      "url": "https://www.psypost.org/why-does-mdma-make-heavy-drinking-rats-cut-back-neuroscientists-point-to-the-amygdala/",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "96e97065f090": {
+      "url": "https://www.psypost.org/socially-anxious-people-keep-bracing-for-a-threat-long-after-its-gone-study-finds/",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "9e1654518f0f": {
+      "url": "https://www.psypost.org/positive-emotions-and-personality-traits-appear-to-reinforce-one-another-over-time/",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "229eb55e2ac9": {
+      "url": "https://www.psypost.org/new-psychology-research-indicates-dissimilarity-pessimism-is-widespread-and-prevents-people-from-connecting/",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "24016ed9fedc": {
+      "url": "https://www.psypost.org/mothers-in-more-conservative-couples-are-somewhat-more-likely-to-see-parenting-as-unfair-study-finds/",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "c1766177cfea": {
+      "url": "https://www.news-medical.net/news/20261231/Adults-facing-greater-food-insecurity-tend-to-have-a-higher-BMI.aspx",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "fade73a1c8e8": {
+      "url": "https://www.news-medical.net/news/20261231/Eating-more-flavonoid-rich-foods-may-lower-dementia-risk-but-can-they-help-treat-Alzheimere28099s.aspx",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "25f72d1dd485": {
+      "url": "https://www.news-medical.net/news/20261231/Healthier-habits-linked-to-lower-risk-of-three-eye-diseases-with-one-surprising-exception.aspx",
+      "date": "2027-01-01",
+      "r": "reserved"
+    },
+    "c97073ff6395": {
+      "url": "https://www.news-medical.net/news/20261231/Omega-3-supplements-may-help-with-depression-more-after-childbirth-than-during-pregnancy.aspx",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "9308143e07c5": {
+      "url": "https://www.news-medical.net/news/20261231/Breast-milk-changes-when-mothers-get-sick-or-vaccinated-What-does-that-mean-for-babies.aspx",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "8b512885794b": {
+      "url": "https://nicenews.com/humanity/how-change-your-life-when-feeling-stuck/",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "0b22e61f3ea9": {
+      "url": "https://www.smithsonianmag.com/smart-news/meet-max-the-fluffy-white-puppy-who-recently-joined-the-popes-household-180990130/",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "d72804a9044e": {
+      "url": "https://www.smithsonianmag.com/smart-news/a-200-year-old-crucifix-painting-was-found-hidden-behind-a-portrait-of-spanish-conquistador-hernan-cortes-180990123/",
+      "date": "2027-01-01",
+      "r": "published",
+      "t": "A 200-Year-Old Crucifix Painting Was Found Hidden Behind a Portrait of Spanish Conquistador Hernán Cortés"
+    },
+    "fa799daf1533": {
+      "url": "https://www.theguardian.com/global-development/2027/jan/01/india-phangane-aajibaichi-shala-grandmothers-school-women-education-literacy",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "5cfc569d352c": {
+      "url": "https://www.theguardian.com/global-development/2026/dec/31/rewilded-patagonia-kris-tompkins-doug-national-parks-ai",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "49b40d3a48bb": {
+      "url": "https://www.mindful.org/the-turning-of-the-year-a-mindful-approach-to-reflection-belonging-and-renewal/",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "c122ac67e1f9": {
+      "url": "https://www.planetizen.com/news/2026/12/139143-how-washington-state-could-make-land-value-tax-reality",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "797f1763ad0f": {
+      "url": "https://www.planetizen.com/news/2026/12/139142-can-most-overwhelming-nye-party-america-be-sensory-friendly",
+      "date": "2027-01-01",
+      "r": "published",
+      "t": "Can the most overwhelming NYE party in America be sensory-friendly?"
+    },
+    "bbe7d8fd31c0": {
+      "url": "https://www.upworthy.com/researchers-are-blowing-peoples-minds-after-sharing-the-ideal-shower-length/",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "89b44b5f13d3": {
+      "url": "https://www.upworthy.com/linda-ronstadt-made-new-years-rockin-eve-history-playing-an-afterthought-that-became-her-first-hit/",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "9f2b22fe5fb6": {
+      "url": "https://www.upworthy.com/the-dinosaur-footsteps-in-jurassic-park-shook-a-glass-of-water-a-guitar-helped-make-the-shot/",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "03f16dcd25c7": {
+      "url": "https://www.upworthy.com/parents-feared-80s-heavy-metal-was-a-path-to-ruin-40-years-later-the-data-disagrees/",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "22fe153e07c9": {
+      "url": "https://www.upworthy.com/pn-woman-gta-6-app-boyfriend-real-life-missions/",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "5492412a06f4": {
+      "url": "https://www.upworthy.com/e-t-inspired-neil-diamond-to-write-a-massive-hit-that-landed-him-in-legal-trouble/",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "cf30c47e2fc8": {
+      "url": "https://www.upworthy.com/as-a-child-she-picked-cotton-for-sharecroppers-at-107-shes-a-living-library-of-american-history/",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "03d67ffb71dd": {
+      "url": "https://www.theguardian.com/environment/2021/aug/27/nature-lovers-guardian-young-country-diary-writers",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "75af53cd3a43": {
+      "url": "https://www.theguardian.com/news/2027/jan/01/why-stoats-turn-white-in-winter",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "c1fab4528037": {
+      "url": "https://www.theguardian.com/environment/2027/jan/01/country-diary-the-flight-of-the-fulmar-is-an-antidote-to-the-gloom",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "9086f6d43c21": {
+      "url": "https://news.mongabay.com/2027/01/eight-year-old-miss-little-environment-kenya-marren-akeyos-2027-new-years-wishes/",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "d4013bd0e4f7": {
+      "url": "https://www.the74million.org/article/bullying-drove-these-families-to-homeschool-leaving-public-school-came-at-a-cost/",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "8f804f301627": {
+      "url": "https://www.the74million.org/article/school-screen-time-laws-are-evolving-from-how-much-to-what-kind-of-content/",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "4b36d27d942a": {
+      "url": "https://edsource.org/2026/newsom-opts-california-into-federal-scholarship-tax-credit-program/773008",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "454a6c04d658": {
+      "url": "https://www.newscientist.com/article/2601907-why-the-2027-total-solar-eclipse-will-be-especially-spectacular/",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "2fbf8b9cbea4": {
+      "url": "https://www.newscientist.com/article/2605180-read-an-extract-from-stories-of-your-life-and-others-by-ted-chiang/",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "1eb3f398f8fa": {
+      "url": "https://www.newscientist.com/article/2604780-the-new-scientist-book-clubs-verdict-on-the-age-of-alchemy-a-fantastic-romp-through-chemistry/",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "338b7a879064": {
+      "url": "https://www.newscientist.com/article/2606229-grand-unified-theory-of-maths-may-have-been-partly-solved-by-ai/",
+      "date": "2027-01-01",
+      "r": "reserved"
+    },
+    "e9bba5e0764f": {
+      "url": "https://www.borgenmagazine.com/cuts-to-us-foreign-aid/",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "fc6567e9c8bb": {
+      "url": "https://allafrica.com/stories/202612310483.html",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "5b732878f84a": {
+      "url": "https://allafrica.com/stories/202612310400.html",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "c00fb37e0ed3": {
+      "url": "https://msmagazine.com/2026/12/31/california-ruling-crisis-pregnancy-centers-abortion-pill-reversal/",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "03229a59f87e": {
+      "url": "https://msmagazine.com/2026/12/31/russia-ukraine-book-club-cultural-genocide/",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "1976dd5e3199": {
+      "url": "https://msmagazine.com/2026/12/31/clint-eastwood-showed-us-the-good-the-bad-and-the-ugly-of-white-american-masculinity/",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "2e317217bf14": {
+      "url": "https://www.npr.org/2026/12/31/nx-s1-6088807/british-indie-label-that-brought-the-world-the-smiths-and-the-strokes-turned-50",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "56c8082f5c89": {
+      "url": "https://www.npr.org/2026/12/31/nx-s1-6021464/toast-of-the-nation-2027",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "9833eb894ef5": {
+      "url": "https://newatlas.com/biology/rare-black-parrot-chick/",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "acea7e206e2a": {
+      "url": "https://newatlas.com/consumer-tech/xteink-x3-x4pro-review-ereader/",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "c720973307cf": {
+      "url": "https://newatlas.com/architecture/2026-amazing-buildings/",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "76fa3d9d356b": {
+      "url": "https://newatlas.com/knives-multitools/gripngo-pro-pocket-ratchet-screwdriver/",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "c8d045e8688a": {
+      "url": "https://newatlas.com/military/first-submarine-reactor-dismantling/",
+      "date": "2027-01-01",
+      "r": "published",
+      "t": "Britain scores first submarine reactor dismantling"
+    },
+    "ee027ded6c6f": {
+      "url": "https://interestingengineering.com/ai-robotics/china-smart-badge-employee-work-place-survellance",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "c7210a4b9524": {
+      "url": "https://interestingengineering.com/ai-robotics/galbots-humanoid-robot-learns-breakdance",
+      "date": "2027-01-01",
+      "r": "reserved"
+    },
+    "356c3c41c4e0": {
+      "url": "https://interestingengineering.com/military/baykar-tb3-drone-glide-bomb",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "52cc4e2219dd": {
+      "url": "https://interestingengineering.com/military/iron-dome-intercepts-rockets-missiles",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "fc89b6732a42": {
+      "url": "https://interestingengineering.com/space/fcc-starcloud-88000-orbital-data-center-satellites",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "adb63050f97d": {
+      "url": "https://interestingengineering.com/ai-robotics/openai-55-papers-cosmic-censorship-navier-stokes-mathematics",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "2e8ddf5af7cf": {
+      "url": "https://interestingengineering.com/ai-robotics/tesla-optimus-gen-3-humanoid-robot-soccer",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "005f820ca954": {
+      "url": "https://interestingengineering.com/transportation/catl-battery-testing-facility-winter-conditions",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "776cd78e309d": {
+      "url": "https://www.popsci.com/science/leviathan-galaxy-jwst/",
+      "date": "2027-01-01",
+      "r": "reserved"
+    },
+    "d7695c6d9b79": {
+      "url": "https://www.popsci.com/gear/lowes-dewalt-free-tool-deal-new-year-sale/",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "8e039d167676": {
+      "url": "https://www.popsci.com/environment/rare-rainbow-swamp-phenomenon-spotted-in-virginia/",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "334cf44858de": {
+      "url": "https://www.scientificamerican.com/article/brain-waves-could-be-the-key-to-understanding-consciousness/",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "73ce5cca5d0d": {
+      "url": "https://www.scientificamerican.com/article/see-how-u-s-glaciers-are-shrinking/",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "c5ae75c15584": {
+      "url": "https://www.livescience.com/planet-earth/earthquakes/can-slow-earthquakes-help-scientists-predict-where-the-next-mega-quake-will-hit",
+      "date": "2027-01-01",
+      "r": "reserved"
+    },
+    "ec788be73b62": {
+      "url": "https://www.livescience.com/health/immune-system/the-mono-virus-a-key-trigger-for-ms-may-push-immune-cells-into-overdrive",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "cb7b9da913cb": {
+      "url": "https://www.livescience.com/space/is-this-how-the-milky-way-was-born",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "d13d12244819": {
+      "url": "https://www.livescience.com/health/neuroscience/spontaneous-thought-may-rest-on-special-ripples-of-brain-activity-but-scientists-worry-that-social-media-undermines-them",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "cde32324c4a0": {
+      "url": "https://www.livescience.com/archaeology/human-evolution/10-wild-things-we-learned-about-our-human-ancestors-in-2026-from-a-new-face-for-denisovans-to-the-fact-were-part-ghost",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "013385b9d3e8": {
+      "url": "https://www.zmescience.com/ecology/animals-ecology/cats-domestication-human-behavior/",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "680bbc1981dd": {
+      "url": "https://www.zmescience.com/ecology/animals-ecology/how-beavers-may-have-helped-shape-the-languages-of-europe/",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "32b8cd412efe": {
+      "url": "https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread/",
+      "date": "2027-01-01",
+      "r": "reserved"
+    },
+    "fc198d98407b": {
+      "url": "https://singularityhub.com/2026/12/31/these-were-our-favorite-tech-stories-from-around-the-web-in-2026/",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "e8c6e0bd4329": {
+      "url": "https://techxplore.com/news/2026-12-musk-downplays-anthropic-ai-grok.html",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "055bec553cd8": {
+      "url": "https://techxplore.com/news/2026-12-scammer-revealed.html",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "df7d8c7e8f58": {
+      "url": "https://techxplore.com/news/2026-12-snapchat-unveils-settlement-states-youth.html",
+      "date": "2027-01-01",
+      "r": "reserved"
+    },
+    "4f8000abe131": {
+      "url": "https://techxplore.com/news/2026-12-anthropic-ceo-hack-days-google.html",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "fb65dd01d04a": {
+      "url": "https://techxplore.com/news/2026-12-australian-supermarket-chain-resume-online.html",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "c251d8773c12": {
+      "url": "https://archaeology.org/news/2026/12/31/new-dating-pinpoints-when-thousands-of-ancient-buddhist-texts-were-hidden/",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "894e51ebf46e": {
+      "url": "https://www.theguardian.com/lifeandstyle/2027/jan/01/how-to-make-new-year-resolutions-that-stick-experts-scientists",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "ed25b273dfb3": {
+      "url": "https://www.theguardian.com/environment/2027/jan/01/could-we-fix-the-climate-crisis-by-2050-what-it-would-take",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "4a69fc0f08e3": {
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/31/me-diagnosis-science-women-dismissed-medical-profession",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "e62388aba1db": {
+      "url": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "a7749593784f": {
+      "url": "https://www.bbc.co.uk/news/articles/cw0778394981o",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "5678fe570687": {
+      "url": "https://www.bbc.co.uk/news/articles/c6pv9ex78xe3o",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "616f10f19979": {
+      "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "84dd4053487c": {
+      "url": "https://www.bbc.co.uk/news/videos/cqj99eprpv42o",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "67797e8ff040": {
+      "url": "https://www.bbc.co.uk/news/articles/cw622g3z2mggo",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "0639ea06be3d": {
+      "url": "https://www.bbc.co.uk/news/articles/cmvgg80nzdwyo",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "6c081835edfe": {
+      "url": "https://www.bbc.co.uk/news/articles/ckx22wp10z0jo",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "2128ad3113e1": {
+      "url": "https://www.npr.org/2026/12/30/nx-s1-6062500/with-few-federal-or-state-rules-on-kratom-counties-make-their-own",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "3209db52bb97": {
+      "url": "https://www.npr.org/2026/12/30/nx-s1-6081743/a-tiny-shrew-a-spotted-cat-and-2026s-other-animal-discoveries",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "6c0754dcbc4b": {
+      "url": "https://wildlife.org/your-favorite-wildlife-stories-of-2026/",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "306539894672": {
+      "url": "https://www.dailygood.org/view.php?qid=10940",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "5b78c24ddb9a": {
+      "url": "https://www.earth.com/plants/some-threatened-plants-in-one-european-country-turned-up-only-in-cities-not-in-nature-reserves/",
+      "date": "2027-01-01",
+      "r": "published",
+      "t": "How cities play a surprising role in conserving rare and threatened plant species"
+    },
+    "c4dff3449dd3": {
+      "url": "https://www.earth.com/science/a-north-sea-anchor-once-thought-to-be-roman-was-probably-made-in-the-late-1500s-or-early-1600s/",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "f9b0fbf4df44": {
+      "url": "https://www.earth.com/animals/wild-worms-from-high-altitudes-reveal-a-surprising-genetic-twist-in-how-group-behavior-evolves/",
+      "date": "2027-01-01",
+      "r": "reserved"
+    },
+    "a5be46175dfa": {
+      "url": "https://www.earth.com/climate/u-s-farm-insurance-may-leave-farmers-less-ready-for-the-next-drought/",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "305170885bef": {
+      "url": "https://www.earth.com/animals/in-simulations-a-wriggling-eel-left-a-longer-scent-trail-than-a-fish-that-swims-mainly-with-its-tail/",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "6a122da4e6fd": {
+      "url": "https://www.earth.com/animals/why-dolphins-keep-getting-stranded-on-cape-cod-one-of-the-worlds-hotspots-for-mass-strandings/",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "8643c26afee3": {
+      "url": "https://www.earth.com/environment/after-the-los-angeles-wildfires-ash-with-forever-chemicals-turned-up-in-homes-the-flames-never-reached/",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "a204b3aa48a7": {
+      "url": "https://www.earth.com/earth-science/rocks-may-crack-faster-once-it-gets-hotter-than-anything-theyve-been-through-before/",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "1911c0d4c97f": {
+      "url": "https://www.earth.com/climate/dry-desert-air-works-like-a-lid-over-the-red-sea-coast-helping-humid-heatwaves-last-longer/",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "7fcc3d86b905": {
+      "url": "https://www.earth.com/lifestyle/one-hospitals-trainee-doctors-often-ended-night-shifts-as-impaired-as-if-they-had-been-drinking/",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "2eb94d46735f": {
+      "url": "https://www.earth.com/lifestyle/science-may-stretch-the-human-lifespan-but-more-years-dont-guarantee-a-better-life/",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "ebfabdf52aad": {
+      "url": "https://www.earth.com/environment/chemists-made-a-liquid-that-turns-into-plastic-by-soaking-up-carbon-dioxide-from-the-air/",
+      "date": "2027-01-01",
+      "r": "reserved"
+    },
+    "c57dfe318b54": {
+      "url": "https://www.earth.com/animals/mice-bred-in-captivity-for-more-than-40-years-have-bigger-brains-than-wild-mice-do/",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "cad7adb86edc": {
+      "url": "https://www.earth.com/animals/skunk-smell-late-winter-mating-season/",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "c8607ef0b81a": {
+      "url": "https://www.earth.com/animals/red-fox-scream-january-breeding-season/",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "10595570036c": {
+      "url": "https://www.earth.com/animals/a-dog-faced-bat-found-in-city-parks-was-mistaken-for-an-amazon-species-for-decades/",
+      "date": "2027-01-01",
+      "r": "published",
+      "t": "A dog-faced bat found in city parks was mistaken for an Amazon species for decades"
+    },
+    "f74606b62633": {
+      "url": "https://www.earth.com/science/a-whitish-film-has-been-reported-on-sistine-chapel-walls-across-from-michelangelos-last-judgment/",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "f2b8d443318b": {
+      "url": "https://www.earth.com/earth-science/devils-kettle-waterfall-missing-water-mystery/",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "5835376434a0": {
+      "url": "https://spectrum.ieee.org/computer-science-board-game",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "dbfc016a9cf5": {
+      "url": "https://spectrum.ieee.org/weird-times-in-tech",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "a947c27739e3": {
+      "url": "https://www.universetoday.com/articles/nasas-maggie-mission-enters-phase-ii-development",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "f060ce5d2c0e": {
+      "url": "https://www.universetoday.com/articles/the-quadrantid-meteors-earth-at-perihelion-and-venus-at-dawn-kick-off-the-new-year",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "f7df066a4b13": {
+      "url": "https://www.universetoday.com/articles/nasa-just-funded-a-self-refilling-balloon-that-could-float-in-venuss-skies-indefinitely",
+      "date": "2027-01-01",
+      "r": "reserved"
+    },
+    "8fad04470881": {
+      "url": "https://pv-magazine-usa.com/2026/12/31/temperature-driven-cycling-and-module-fuses-cut-bess-thermal-event-losses-by-about-95/",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "c3c37c5862d8": {
+      "url": "https://pv-magazine-usa.com/2026/12/31/global-database-tracks-nearly-5000-battery-storage-projects/",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "cfda433ff4a3": {
+      "url": "https://pv-magazine-usa.com/2026/12/31/chinese-machines-behind-us-solar-push-could-add-30-gw-of-ingot-capacity/",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "efa9933235a9": {
+      "url": "https://pv-magazine-usa.com/2026/12/31/energy-shifts-2026-silvers-60-slump-defies-solars-copper-pivot/",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "20e1ec0f0c57": {
+      "url": "https://pv-magazine-usa.com/2026/12/31/will-advanced-energy-storage-decide-which-us-solar-projects-get-financed-in-2027/",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "c398f4f05eaf": {
+      "url": "https://pv-magazine-usa.com/2026/12/31/the-steel-bottleneck-why-u-s-solar-projects-face-a-delivery-certainty-test/",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "cf37937b08b8": {
+      "url": "https://www.ess-news.com/2027/01/01/large-storage-cells-gain-ground-in-a-year-of-lithium-whiplash/",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "48b89d9076fc": {
+      "url": "https://www.ess-news.com/2027/01/01/chiles-grid-restrictions-could-curtail-bess-charging-increase-renewable-losses/",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "d124521d80b6": {
+      "url": "https://www.ess-news.com/2027/01/01/germanys-year-of-battery-grid-fee-rules-ends-with-a-capacity-price/",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "4522ee83cd69": {
+      "url": "https://www.ess-news.com/2027/01/01/italy-awards-e285-7-million-grant-for-8-gwh-battery-factory/",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "c47a917b441d": {
+      "url": "https://balkangreenenergynews.com/croatia-opens-eur-16-3-million-call-for-recycling-critical-raw-materials-from-waste/",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "725a85dc417d": {
+      "url": "https://balkangreenenergynews.com/enlight-acquires-300-mw-wind-project-with-storage-in-romania-from-ox2/",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "d0423cdae35a": {
+      "url": "https://balkangreenenergynews.com/most-read-articles-on-balkan-green-energy-news-in-2026/",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "0e1ac3da5dc9": {
+      "url": "https://www.saurenergy.com/solar-energy-news/green-stocks-in-2026-a-great-start-a-shuddering-halt-12975512",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "e8f9a2402723": {
+      "url": "https://www.saurenergy.com/energy-jobs/renewable-energy-program-specialist-12968859",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "d95ae3abf13b": {
+      "url": "https://www.saurenergy.com/energy-jobs/senior-engineer-12968809",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "a8db0283edab": {
+      "url": "https://www.energylivenews.com/2027/01/01/net-hero-podcast-2026-wrap-up/",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "73dfd6267d91": {
+      "url": "https://www.energylivenews.com/2026/12/31/africa-gets-231m-electrification-boost/",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "ea65b2c9d002": {
+      "url": "https://www.energylivenews.com/2026/12/31/data-centres-and-electric-transport-drive-demand-beyond-expectations/",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "b341f58bcb3a": {
+      "url": "https://www.energylivenews.com/2026/12/31/dodgy-tech-costs-uk-frontline-workers-92-hours-a-year/",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "b9a55f462b1a": {
+      "url": "https://energy.economictimes.indiatimes.com/news/coal/coal-indias-production-rises-8-6-in-december-offtake-jumps-16-1/137219799",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "cef6c2a67beb": {
+      "url": "https://energy.economictimes.indiatimes.com/news/renewable/adani-green-totalenergies-sign-pact-for-1550-crore-investment/137218524",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "8ec2bb7c7a3b": {
+      "url": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/petronet-lng-extends-force-majeure-notices-to-gail-iocl-and-bpcl-amid-qatar-supply-disruptions/137216622",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "d104686ee689": {
+      "url": "https://energy.economictimes.indiatimes.com/news/power/bajel-projects-wins-transmission-line-project-worth-over-350-crore-from-powergrid/137216509",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "de1d4778b52e": {
+      "url": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/oil-regulator-proposes-separate-bourse-for-fuel-oil-naphtha-bitumen-pet-coke-and-base-oils/137216462",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "341db3d8343c": {
+      "url": "https://energy.economictimes.indiatimes.com/news/coal/wb-mine-blast-rescue-efforts-hit-fresh-hurdle-as-dewatering-exercise-halted/137216422",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "bc8ead2fe5be": {
+      "url": "https://energy.economictimes.indiatimes.com/news/power/kalpataru-projects-bags-1837-crore-in-orders-across-power-td-buildings-and-factories/137216346",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "06ad4e762d6d": {
+      "url": "https://renewablewatch.in/tech-focus/interview-with-ivan-saha-our-focus-is-on-high-efficiency-topcon-technology-12970705",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "5a60c869dbec": {
+      "url": "https://theenergyst.com/great-british-energy-solar-panels-cut-bills-for-nhs/",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "56832a093aa4": {
+      "url": "https://theenergyst.com/gridserve-adds-ehgv-charging-in-stevenage/",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "a83931660c4b": {
+      "url": "https://metrorailnews.in/beleghata-it-centre-stretch-crs-inspection/",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "91f89074bd71": {
+      "url": "https://metrorailnews.in/chennai-metro-double-decker-corridor-4-5-link/",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "97575ab2b258": {
+      "url": "https://metrorailnews.in/jaipur-metro-phase-2-ashoka-buildcon-loa/",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "f85b46727ed9": {
+      "url": "https://metrorailnews.in/delhi-metro-new-years-eve-1am/",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "76a985c42310": {
+      "url": "https://metrorailnews.in/chennai-metro-new-years-day-sunday-timetable/",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "4a56f06a59f9": {
+      "url": "https://www.metro-magazine.com/articles/beyond-the-headlines-6-metro-stories-worth-revisiting",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "d749169471bf": {
+      "url": "https://www.railadvent.co.uk/2027/01/50-off-train-tickets-in-new-year-sale.html",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "17451e8438ee": {
+      "url": "https://www.railadvent.co.uk/2026/12/12-days-of-christmas-1500-mainline-movements-happy-new-year.html",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "c33b7302b9ff": {
+      "url": "https://www.railadvent.co.uk/2026/12/duke-of-gloucester-steam-locomotive-to-visit-the-east-midlands.html",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "27911ea0bde7": {
+      "url": "https://www.railadvent.co.uk/2026/12/network-rail-and-dfto-colleagues-recognised-in-new-year-honours.html",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "f628ba790dec": {
+      "url": "https://www.railadvent.co.uk/2026/12/battery-electric-trains-coming-thanks-to-stadler-and-rock-rail-deal.html",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "21347dfaad0e": {
+      "url": "https://www.railadvent.co.uk/2026/12/train-order-gives-caf-a-foothold-in-morocco.html",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "6773320370c2": {
+      "url": "https://news.railbusinessdaily.com/king-honours-railway-workers/",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "764e402ba367": {
+      "url": "https://www.wwdmag.com/editorial-topical/article/55426935/wastewater-digests-top-10-feature-stories-in-2026",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "ca88ee0b9109": {
+      "url": "https://news.vumc.org/2026/12/31/activating-sting-improves-efficacy-of-her2-positive-breast-cancer-therapy/",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "d269c8eeb3da": {
+      "url": "https://news.vumc.org/2026/12/31/honoring-the-legacy-of-rhea-chapel-as-it-evolves-photo-gallery/",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "5659fd60b8b3": {
+      "url": "https://news.vumc.org/2026/12/31/home-cold-flu-ok-snuggle-pet-infectious-disease-doctor-says/",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "8629bfee7b0d": {
+      "url": "https://news.vumc.org/2026/12/31/harold-jordan-vanderbilts-first-african-american-resident-to-be-inducted-into-tennessee-health-care-hall-of-fame/",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "d1844c69df0c": {
+      "url": "https://news.med.miami.edu/focused-ultrasound-essential-tremor-uhealth/",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "584cebb20481": {
+      "url": "https://multiplesclerosisnewstoday.com/news-posts/2026/11/25/top-10-ms-news-stories-of-2026/",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "f0aace4246c8": {
+      "url": "https://news.uga.edu/uga-president-jere-w-morehead-recognized-as-georgian-of-the-year/",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "9db4190f64b8": {
+      "url": "https://aasnova.org/2026/12/31/looking-back-on-astronomy-in-2026-with-aas-nova/",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "feb6ee4cfa67": {
+      "url": "https://doi.org/10.3847/2041-8213/aeb4aa",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "8d7fa9742d19": {
+      "url": "https://scienceblog.com/dna-in-1-7-milligrams-of-powder-drilled-from-a-pearl-shows-a-nautilus-made-it-the-first-loose-pearl-confirmed-to-come-from-any-relative-of-squid-and-octopus/",
+      "date": "2027-01-01",
+      "r": "reserved"
+    },
+    "1d8808d39732": {
+      "url": "https://scienceblog.com/top-performers-often-underestimate-how-they-rank-a-pattern-seen-in-the-1999-dunning-kruger-study-partly-because-skilled-people-assume-what-feels-easy-to-them-is-easy-for-everyone/",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "52bba07705c5": {
+      "url": "https://scienceblog.com/husbands-in-a-small-los-angeles-study-blamed-an-average-of-about-eight-problems-for-the-end-of-their-marriage-and-wives-nearly-11-far-from-the-idea-that-most-divorces-have-a-single-cause/",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "02159f689110": {
+      "url": "https://www.thehistoryblog.com/archives/77701",
+      "date": "2027-01-01",
+      "r": "reserved"
+    },
+    "090af0635143": {
+      "url": "https://www.jpost.com/archaeology/article-919916",
+      "date": "2027-01-01",
+      "r": "reserved"
+    },
+    "c686ba0e790e": {
+      "url": "https://www.thebrighterside.news/post/a-robotic-thumb-lets-untrained-users-tell-materials-apart-without-touch-sensors/",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "ec757831fad1": {
+      "url": "https://www.thebrighterside.news/post/3000-years-of-sleep-history-reveal-why-we-struggle-to-rest/",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "9738973aa499": {
+      "url": "https://www.thebrighterside.news/post/did-the-early-universe-briefly-create-cosmic-string-time-machines/",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "d228f380356d": {
+      "url": "https://india.mongabay.com/2027/01/elusive-bird-hodgsons-frogmouth-recorded-after-75-years/",
+      "date": "2027-01-01",
+      "r": "published",
+      "t": "Elusive bird Hodgson’s frogmouth recorded after 75 years"
+    },
+    "63c607f0f340": {
+      "url": "https://geographical.co.uk/news/the-neighbouring-islands-where-new-year-arrives-almost-a-day-apart",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "a45fe88b97b1": {
+      "url": "https://geographical.co.uk/culture/review-empire-at-the-edge-of-the-world-by-giles-milton",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "f854b91e8181": {
+      "url": "https://acap.aq/latest-news/the-17th-seabird-group-conference-will-be-held-in-gdansk-poland-in-september-2027",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "f1ea7780d299": {
+      "url": "https://globalvoices.org/2027/01/01/women-in-north-macedonia-demand-justice-as-femicides-expose-institutional-failures/",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "5ffea0f2938c": {
+      "url": "https://globalvoices.org/2026/12/31/preserving-the-past-shaping-the-future-narendra-raj-prasais-journey-through-nepali-literature/",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "34c6c0a1976b": {
+      "url": "https://interestingengineering.com/science/microbes-marine-steel-rust-corrosion",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "9704b5bb94d2": {
+      "url": "https://interestingengineering.com/space/china-cq-20-methane-rocket-engine",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "02b03e2609a6": {
+      "url": "https://interestingengineering.com/transportation/must-read-transportation-stories-2026",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "57fe48c917f4": {
+      "url": "https://www.earth.com/space/nasa-pointed-a-spacecraft-at-earth-to-practice-spotting-oceans-on-distant-planets/",
+      "date": "2027-01-01",
+      "r": "reserved"
+    },
+    "d10df18835fe": {
+      "url": "https://www.earth.com/science/a-west-african-fruit-protein-far-sweeter-than-sugar-turns-on-our-sweet-taste-sensor-from-the-outside/",
+      "date": "2027-01-01",
+      "r": "reserved"
+    },
+    "c0f15989ae8c": {
+      "url": "https://www.ess-news.com/2026/12/30/latest-us-commerce-department-extends-tariff-probe-into-bess/",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "b09e90b11c3b": {
+      "url": "https://interestingengineering.com/transportation/tesla-shanghai-factory-one-million-cars",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "607689383840": {
+      "url": "https://www.earth.com/earth-science/damaged-rock-beside-a-fault-may-be-why-most-earthquakes-stay-small/",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "7c5b0c4c726b": {
+      "url": "https://www.earth.com/animals/lesser-horseshoe-bats-showed-signs-of-stress-in-their-genes-after-flying-past-a-floodlight/",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "160901c39fd6": {
+      "url": "https://www.upworthy.com/science-explains-why-our-first-loves-are-often-the-hardest-to-get-over/",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "47aa46d5acf2": {
+      "url": "https://www.upworthy.com/italy-has-a-parmigiana-that-makes-an-american-chicken-parm-look-like-a-distant-cousin/",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "7b4dfad403fa": {
+      "url": "https://www.npr.org/2026/12/31/nx-s1-6095420/building-strength-without-weights",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "74ede5659db5": {
+      "url": "https://www.earth.com/climate/thousands-of-lakes-reveal-a-troubling-pattern-in-earths-carbon-cycle/",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "03f9efedcb88": {
+      "url": "https://www.earth.com/science/language-and-toolmaking-may-share-brain-roots-but-practice-shifts-toolmaking-to-the-other-side/",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "f13c06b89c87": {
+      "url": "https://www.earth.com/animals/a-noreaster-left-dozens-of-dovekies-stranded-on-cape-cod-where-people-sometimes-mistake-them-for-baby-penguins/",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "53adcffe5c5b": {
+      "url": "https://humanprogress.org/dalian-terminal-reports-higher-shift-throughput/",
+      "date": "2027-01-01",
+      "r": "reserved"
+    },
+    "69330a10fce9": {
+      "url": "https://interestingengineering.com/military/3600-ton-frigate-joins-south-korea-navy",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "695b7dfdc6dd": {
+      "url": "https://www.earth.com/science/extra-virgin-olive-oil-keeps-its-edge-when-cooked/",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "0eadb7083082": {
+      "url": "https://www.earth.com/science/video-games-offer-a-fascinating-glimpse-into-the-neuroscience-of-teamwork/",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "65f9248e5985": {
+      "url": "https://interestingengineering.com/military/us-navy-uss-john-f-kennedy-aircraft-carrier",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "62f59bfd14d1": {
+      "url": "https://interestingengineering.com/military/chinas-110000-ton-carrier-nears-completion",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "649a48739436": {
+      "url": "https://www.earth.com/animals/a-jaguar-caught-on-a-trail-camera-in-arizona-is-a-young-male-never-recorded-there-before/",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "e7fee515bb78": {
+      "url": "https://www.earth.com/animals/dachshunds-and-some-other-dog-breeds-have-family-lines-centuries-older-than-the-first-kennel-clubs/",
+      "date": "2027-01-01",
+      "r": "published",
+      "t": "From medieval Spanish Greyhounds to early Dachshunds, ancient DNA rewrites the history of dog breeds"
+    },
+    "8d8152127e1b": {
+      "url": "https://www.earth.com/animals/japans-snow-fairy-is-a-long-tailed-tit-from-hokkaido-and-in-winter-it-sips-dripping-maple-sap-while-hovering/",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "5a8e6aba5ec3": {
+      "url": "https://www.earth.com/earth-science/kilauea-erupted-lava-faster-during-a-two-hour-fountain-than-at-any-other-point-in-its-two-year-eruption-early-estimates-show/",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "3dd88d5c64a1": {
+      "url": "https://interestingengineering.com/military/us-air-force-jet-simulator-software",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "8e082f3d827c": {
+      "url": "https://interestingengineering.com/military/atlas-drone-motor-outperforms-chinese-rival",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "b8b685c88b1d": {
+      "url": "https://www.earth.com/animals/birds-lost-their-dinosaur-leg-feathers-and-then-evolved-them-again-about-29-separate-times/",
+      "date": "2027-01-01",
+      "r": "reserved"
+    },
+    "5310e506349b": {
+      "url": "https://www.earth.com/earth-science/santorinis-2025-earthquakes-were-likely-set-off-when-swelling-magma-under-the-island-strained-a-second-volcano-nearby/",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "5140ecee030f": {
+      "url": "https://www.earth.com/animals/snow-can-work-like-home-insulation-and-a-whole-community-of-small-animals-spends-winter-in-the-gap-beneath-it/",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "d4e1237d264b": {
+      "url": "https://www.earth.com/lifestyle/a-flying-champagne-cork-tore-a-mans-retina-after-he-missed-a-step/",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "c040e7a87974": {
+      "url": "https://www.earth.com/animals/poppy-the-pygmy-hippos-baby-brother-born-four-days-before-christmas-weighed-13-pounds/",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "02f8191b8e36": {
+      "url": "https://www.earth.com/animals/deer-that-eat-oysters-and-stranded-fish-on-the-shore-may-be-carrying-ocean-nutrients-inland/",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "58f341aa77d5": {
+      "url": "https://interestingengineering.com/military/t-7a-jet-uses-shared-software",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "fda7b9d0d85d": {
+      "url": "https://interestingengineering.com/energy/chinas-geely-backtracks-on-nuclear-ev-job",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "3536e5967537": {
+      "url": "https://interestingengineering.com/innovation/3d-printed-car-road-legal-california",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "5d036b2b00f5": {
+      "url": "https://interestingengineering.com/science/magnetic-tunnel-junction-vortex-map-us",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "79c406666a22": {
+      "url": "https://www.pv-magazine.com/2026/12/30/zelestra-and-axpo-sign-three-spanish-hybrid-deals-with-1-gwh-of-storage/",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "f4db245343f5": {
+      "url": "https://www.bbc.co.uk/news/articles/cvy0ee88rwpxo",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "9ea9f280dbfb": {
+      "url": "https://www.bbc.co.uk/news/articles/cmx22y85enewo",
+      "date": "2027-01-01",
+      "r": "rejected"
+    },
+    "758ead966e2e": {
+      "url": "https://www.thebrighterside.news/post/billion-light-year-cosmic-ring-raises-new-questions-about-the-structure-of-the-universe/",
+      "date": "2027-01-01",
+      "r": "reserved"
+    },
+    "10c602a7fbc7": {
+      "url": "https://humanprogress.org/china-sets-records-for-total-and-commercial-space-launches/",
+      "date": "2027-01-01",
+      "r": "reserved"
+    },
+    "a3c4d5794f86": {
+      "url": "https://www.sciencedaily.com/releases/2026/12/261215010430.htm",
+      "date": "2027-01-01",
+      "r": "reserved"
+    },
+    "be646f1d2b56": {
+      "url": "https://www.universetoday.com/articles/voyager-1-sends-science-data-again-after-33-day-blackout",
+      "date": "2027-01-01",
+      "r": "reserved"
+    },
+    "2010bda7fe0d": {
+      "url": "https://www.earth.com/space/webb-reveals-a-hidden-generation-of-stars-in-a-distant-galaxy/",
+      "date": "2027-01-01",
+      "r": "reserved"
+    },
+    "e0d335fc166b": {
+      "url": "https://phys.org/news/2026-12-giant-galaxy-cosmic-dawn-stars.html",
+      "date": "2027-01-01",
+      "r": "reserved"
+    },
+    "6710607ba5f0": {
+      "url": "https://news.cancerresearchuk.org/2027/01/01/uk-begins-phasing-out-legal-sale-of-tobacco/",
+      "date": "2027-01-01",
+      "r": "published",
+      "t": "UK begins phasing out the legal sale of tobacco"
+    },
+    "af41357ec6b5": {
+      "url": "https://www.goodnewsnetwork.org/trees-are-absorbing-25-more-carbon-now-than-a-century-ago-100-year-analysis-shows/",
+      "date": "2027-01-01",
+      "r": "published",
+      "t": "Trees Are Absorbing 25% More Carbon Now Than a Century Ago, 100-year Analysis Shows"
+    },
+    "213fba22c4a7": {
+      "url": "https://www.pv-magazine.com/2027/01/01/greece-installs-record-2-9-gw-of-solar-in-first-10-months-of-2026/",
+      "date": "2027-01-01",
+      "r": "published",
+      "t": "Greece installs record 2.9 GW of solar in first 10 months of 2026"
+    },
+    "710ba6d822c8": {
+      "url": "https://www.universetoday.com/articles/curiosity-hits-5112-sols-breaks-mars-surface-record",
+      "date": "2027-01-01",
+      "r": "published",
+      "t": "Curiosity Hits 5,112 Sols, Breaks Mars Surface Record"
+    },
+    "56884de95480": {
+      "url": "https://cleantechnica.com/2026/12/31/tesla-byd-shine-in-34-bev-share-european-market-november-ev-sales-update/",
+      "date": "2027-01-01",
+      "r": "published",
+      "t": "Tesla & BYD Shine in 34% BEV Share European Market — November EV Sales Update"
+    },
+    "275d7d340e4a": {
+      "url": "https://www.earth.com/space/the-nearest-known-black-hole-about-420-light-years-away-has-a-dead-star-circling-it-astronomers-report/",
+      "date": "2027-01-01",
+      "r": "published",
+      "t": "The nearest known black hole, about 420 light-years away, has a dead star circling it, astronomers report"
+    },
+    "b2fddfbee6cc": {
+      "url": "https://www.earth.com/animals/people-may-have-carried-live-wallabies-across-more-than-60-miles-of-open-sea-42000-years-ago/",
+      "date": "2027-01-01",
+      "r": "published",
+      "t": "People may have carried live wallabies across more than 60 miles of open sea 42,000 years ago"
+    },
+    "35ebb4882c43": {
+      "url": "https://interestingengineering.com/energy/china-seawater-hydrogen-production-megawatt-sea-trial",
+      "date": "2027-01-01",
+      "r": "published",
+      "t": "World-first: China completes MW-scale seawater hydrogen trial with 99.99% pure output"
+    },
+    "2a73dedc4468": {
+      "url": "https://interestingengineering.com/innovation/mit-reinforcement-learning-superconducting-magnets-fusion",
+      "date": "2027-01-01",
+      "r": "published",
+      "t": "New defect-engineering method boosts superconducting magnet performance by 15 times"
+    },
+    "154e839e5ac3": {
+      "url": "https://archaeology.org/news/2026/12/31/burial-complex-uncovered-in-alexandria/",
+      "date": "2027-01-01",
+      "r": "published",
+      "t": "Burial Complex Uncovered in Alexandria"
+    },
+    "808dce556185": {
+      "url": "https://yaleclimateconnections.org/2026/12/in-a-boost-to-renewables-grid-scale-batteries-boomed-in-2026/",
+      "date": "2027-01-01",
+      "r": "published",
+      "t": "In a boost to renewables, grid-scale batteries boomed in 2026"
+    },
+    "60dd754f9ae3": {
+      "url": "https://interestingengineering.com/science/132-year-belgian-concrete-cracks-repairs",
+      "date": "2027-01-01",
+      "r": "published",
+      "t": "132-year-old concrete sealed up to 94% of its narrowest cracks in lab tests"
+    },
+    "471e1d2e551e": {
+      "url": "https://humanprogress.org/thousands-of-works-enter-us-public-domain-in-2027/",
+      "date": "2027-01-01",
+      "r": "published",
+      "t": "Thousands of Works Enter US Public Domain in 2027"
+    },
+    "aa8b7d5707e9": {
+      "url": "https://interestingengineering.com/science/new-exotic-particles-made-charm-quarks",
+      "date": "2027-01-01",
+      "r": "published",
+      "t": "World’s largest particle collider finds evidence for all-charm exotic particles"
+    },
+    "9a430248c360": {
+      "url": "https://humanprogress.org/global-nuclear-capacity-under-construction-hits-a-35-year-high/",
+      "date": "2027-01-01",
+      "r": "published",
+      "t": "Global Nuclear Capacity Under Construction Hits a 35-Year High"
+    },
+    "4ac48cb54089": {
+      "url": "https://www.popsci.com/technology/library-of-congress-new-deal-photos/",
+      "date": "2027-01-01",
+      "r": "published",
+      "t": "Library of Congress digitizes 175,000 photos from the Great Depression"
+    },
+    "df34e7341832": {
+      "url": "https://www.goodnewsnetwork.org/private-landowners-in-south-africas-flower-kingdom-volunteer-their-properties-to-conservation/",
+      "date": "2027-01-01",
+      "r": "published",
+      "t": "Private Landowners in South Africa’s ‘Flower Kingdom’ Volunteer Their Properties to Conservation"
+    },
+    "d8ca92123b33": {
+      "url": "https://interestingengineering.com/innovation/3d-printed-quadcopter-guiness-world-record",
+      "date": "2027-01-01",
+      "r": "published",
+      "t": "451-mph Blackbird sparks Guinness record claim after beating rival’s 378-mph run"
+    },
+    "49ab16a654d9": {
+      "url": "https://www.pv-magazine.com/2026/12/31/south-korea-designates-14-microgrid-zones-four-with-flow-batteries/",
+      "date": "2027-01-01",
+      "r": "published",
+      "t": "South Korea designates 14 microgrid zones, four with flow batteries"
+    },
+    "13138644ea14": {
+      "url": "https://www.thebrighterside.news/post/nearly-2100-species-have-been-found-living-inside-north-american-homes/",
+      "date": "2027-01-01",
+      "r": "published",
+      "t": "Nearly 2,100 Species Have Been Found Living Inside North American Homes"
+    },
+    "602c6ad52a4d": {
+      "url": "https://humanprogress.org/more-countries-report-multi-hazard-warning-systems/",
+      "date": "2027-01-01",
+      "r": "published",
+      "t": "More Countries Report Multi-Hazard Warning Systems"
+    },
+    "a4322d42d66a": {
+      "url": "https://humanprogress.org/padsplit-adds-affordable-rentals-in-spare-rooms/",
+      "date": "2027-01-01",
+      "r": "published",
+      "t": "PadSplit Adds Affordable Rentals in Spare Rooms"
     }
   }
 }
