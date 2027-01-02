@@ -2,48 +2,6 @@
   "items": [
     {
       "item": {
-        "id": "758ead966e2e",
-        "title": "Billion-light-year ‘Cosmic Ring’ raises new questions about the structure of the Universe",
-        "url": "https://www.thebrighterside.news/post/billion-light-year-cosmic-ring-raises-new-questions-about-the-structure-of-the-universe/",
-        "sourceId": "the-brighter-side-of-news",
-        "sourceName": "The Brighter Side of News",
-        "rssCategories": [
-          "Discoveries",
-          "Global Good",
-          "Good News",
-          "Space",
-          "Astronomy",
-          "baryon acoustic oscillations",
-          "Big Ring on the Sky",
-          "Cosmic Strings",
-          "Cosmological Principle",
-          "Cosmology",
-          "Dark Energy",
-          "early universe",
-          "Galaxies",
-          "Giant Arc",
-          "large-scale structure",
-          "New Discoveries",
-          "Quasars",
-          "Research",
-          "Science",
-          "Sloan Digital Sky Survey",
-          "Space News",
-          "Universe",
-          "University of Central Lancashire"
-        ],
-        "publishedAt": "2026-12-31T17:07:00.000Z",
-        "description": "A newly identified cosmic ring near the Giant Arc is forcing astronomers to reconsider how uniform the universe is on the largest scales.",
-        "detail": "Key Takeaways Astronomers identified the Big Ring, an apparent ultra-large structure about 9.2 billion light-years away with a diameter of roughly 1.3 billion light-years. The structure lies near the Giant Arc, another enormous feature found in the same cosmic neighborhood, challenging assumptions about how matter is distributed across the universe. The finding is not evidence that the standard cosmological model has failed, but it does raise questions about the Cosmological Principle and the statistical significance of rare structures. The universe looks smooth from a great enough distance. Galaxies gather into a vast cosmic web, but on the largest scales, cosmologists expect dense regions and empty regions to balance out. That assumption helps make the universe mathematically manageable. Now, another enormous pattern of galaxies and intervening matter is testing that picture. The Big Ring on the Sky appears about 9.2 billion light-years from Earth. Its diameter is roughly 1.3 billion light-years, and its circumference stretches about four billion light-years. The result adds to wider debates about cosmic expansion. The structure was identified by Alexia Lopez, a PhD researcher at the University of Central Lancashire . The study was published in the Monthly Notices of the Royal Astronomical Society . The Big Ring is not a solid object or a structure held together like a galaxy. It is a large-scale arrangement traced through matter between Earth and distant quasars. Its apparent ring also seems to have a coil-like shape when examined in greater detail. The work was carried out through UCLan’s Jeremiah Horrocks Institute . The Big Ring, an enormous cosmic structure, is centered near zero on the horizontal axis and extends from approximately −650 to +650 million light-years, spanning roughly 1.3 billion light-years. (CREDIT: University of Central Lancashire) The scale is difficult to picture. If the ring could be viewed from outside, its diameter would span the width...",
-        "imageUrl": "https://www.thebrighterside.news/uploads/2026/12/Galactic-ring-1-scaled-e1798665718590.webp?auto=webp"
-      },
-      "score": 7,
-      "category": "science",
-      "reason": "Billion-light-year cosmic ring challenges what we know about the universe",
-      "keptOn": "2027-01-01"
-    },
-    {
-      "item": {
         "id": "10c602a7fbc7",
         "title": "China Sets Records for Total and Commercial Space Launches",
         "url": "https://humanprogress.org/china-sets-records-for-total-and-commercial-space-launches/",
@@ -74,6 +32,70 @@
       "category": "science",
       "reason": "Webb reveals a star's final hours before exploding; a real",
       "keptOn": "2027-01-01"
+    },
+    {
+      "item": {
+        "id": "e6ced472349f",
+        "title": "Solar Yearbook 2026: Australia’s solar investment hits record highs",
+        "url": "https://www.pv-magazine.com/2027/01/02/solar-yearbook-2026-australias-solar-investment-hits-record-highs-as-battery-storage-accelerates/",
+        "sourceId": "pv-magazine",
+        "sourceName": "pv magazine",
+        "rssCategories": [
+          "Markets & Policy",
+          "Australia"
+        ],
+        "publishedAt": "2027-01-02T10:30:00.000Z",
+        "description": "Australia’s solar market gained momentum in 2026, with record utility-scale investment decisions and 3.47 GW of rooftop PV installed through November, supported by government-backed renewable energy tenders. Battery storage and hybrid solar projects expanded rapidly, although transmission constraints, grid connection delays and project delivery costs remained key challenges.",
+        "detail": "Australia’s solar market continued to expand in 2026, supported by record investment decisions for utility-scale projects, strong rooftop photovoltaic installations and rapid growth in battery energy storage. The country’s energy transition increasingly centered on combining solar generation with storage, as developers sought to improve dispatchability and address grid integration challenges. By October, large-scale solar projects totaling 3.5 GW had reached final investment decision during the year, surpassing the previous annual record by approximately 30%. A major driver of this investment was the federal government’s Capacity Investment Scheme (CIS), which provides long-term revenue support for renewable energy generation and storage projects. By reducing exposure to wholesale electricity price volatility, the scheme helps developers secure financing and advance projects that might otherwise struggle to reach financial close. In May, the government selected 19 renewable energy projects totaling 7.8 GW of generation capacity and 7.9 GWh of storage under one tender round. A further 17 projects, representing 5.4 GW of generation and 6.5 GWh of storage, were selected in December. The investment momentum was accompanied by progress in project delivery. According to the Australian Energy Market Operator (AEMO), a record 9.1 GW of new generation and storage capacity reached full output in the 2025–26 financial year, more than double the previous year’s total. Meanwhile, five renewable generation projects totaling 1.4 GW entered operation during the first half of 2026, alongside 2.3 GW/7.1 GWh of battery storage capacity. Australia’s distributed solar market also reached new heights. Rooftop photovoltaic installations totaled 3.47 GW between January and November, up 39% year on year, while government incentives accelerated the adoption of household batteries. The growing combination of rooftop solar and storage is reshaping electricity demand patterns and increasing..."
+      },
+      "score": 6,
+      "category": "energy",
+      "reason": "Record rooftop solar installs and utility investment in Australia",
+      "keptOn": "2027-01-02"
+    },
+    {
+      "item": {
+        "id": "5dd19b64df78",
+        "title": "GSU Adds 80 MW of Solar Capacity Across Four African Countries Through Six Projects in 2026",
+        "url": "https://solarquarter.com/2027/01/02/gsu-adds-80-mw-of-solar-capacity-across-four-african-countries-through-six-projects-in-2026/",
+        "sourceId": "solarquarter",
+        "sourceName": "SolarQuarter",
+        "rssCategories": [
+          "Projects & Tenders",
+          "Africa",
+          "Battery Energy Storage",
+          "Global South Utilities",
+          "renewableenergy",
+          "solar energy"
+        ],
+        "publishedAt": "2027-01-02T07:21:04.000Z",
+        "description": "Global South Utilities completed six solar projects across four African countries in 2026, adding 80 MW and serving nearly 373,000 households. Key developments include CAR’s 50 MW Sakaï plant with battery storage, Comoros’ three 20 MW facilities, and hybrid or solar plants in Chad and Somaliland. GSU plans Latin American expansion in 2027.",
+        "imageUrl": "https://i0.wp.com/solarquarter.com/wp-content/uploads/2022/10/6-2.png?fit=1200%2C675&quality=80&ssl=1"
+      },
+      "score": 6,
+      "category": "energy",
+      "reason": "Completed solar projects bring power to 373,000 households in Africa",
+      "keptOn": "2027-01-02"
+    },
+    {
+      "item": {
+        "id": "b82c6962ac77",
+        "title": "SpaceX launches 136 Falcon missions as Starship reaches major milestones in 2026",
+        "url": "https://interestingengineering.com/space/spacex-falcon-rocket-reuse-record-2026",
+        "sourceId": "interesting-engineering",
+        "sourceName": "Interesting Engineering",
+        "rssCategories": [
+          "Space"
+        ],
+        "publishedAt": "2027-01-01T18:43:32.000Z",
+        "description": "SpaceX completed 136 Falcon missions and five Starship test flights in 2026, setting new records...",
+        "detail": "SpaceX completed 136 Falcon missions and five Starship test flights in 2026, setting new records for rocket reuse and achieving a number of key milestones in the development of its next generation launch system. The company’s annual launch total was 133 Falcon 9s and 3 Falcon Heavies, delivering thousands of payloads into orbit. The milestone year also saw SpaceX pass 700 lifetime Falcon 9 launches, which puts the US space company well ahead of the competition in terms of total launches. The missions also comprised a mix of Starlink satellites for the global internet and Starshield spacecraft for national security operations. Falcon 9 sets another booster reuse record SpaceX kept pushing the boundaries of rocket reusability in 2026. A Falcon 9 first stage completed its 37th launch and landing, marking a new record for the number of times the booster had been reused by the company. The Falcon programme also supported NASA’s human spaceflight and cargo operations. SpaceX’s Dragon spacecraft carried eight astronauts to the ISS and completed two resupply missions, while delivering scientific experiments, equipment and supplies to the ISS. “Dragon flew eight astronauts to the International Space Station and delivered science and research on two resupply missions for NASA,” SpaceX wrote in a statement on X. Additionally, the mix of commercial satellite launches, national security payloads and crewed flights all helped SpaceX to maintain a very high launch rate throughout the year. Starship reaches orbit and demonstrates full recovery Starship also made a number of significant advances over the course of 5 test flights in 2026, including the introduction of the third generation of Starship and Super Heavy vehicles, powered by the Raptor 3 engines. The achievements were Starship’s first mission to orbit, the first deployment of the next gen Starlink V3 satellites and the first successful catch of the spacecraft by the tower’s mechanical arms. The final Starship flight of...",
+        "imageUrl": "https://www.youtube.com/embed/xGF2gUrv0WA"
+      },
+      "score": 6,
+      "category": "science",
+      "reason": "Record year of launches and test flights; clear numbers",
+      "keptOn": "2027-01-02"
     },
     {
       "item": {
@@ -173,52 +195,279 @@
     },
     {
       "item": {
-        "id": "cc6381be69e7",
-        "title": "Decades-old Apollo Moon rocks are rewriting the story of Earth’s oceans",
-        "url": "https://www.sciencedaily.com/releases/2026/12/261217201322.htm",
-        "sourceId": "sciencedaily-science",
-        "sourceName": "ScienceDaily",
-        "rssCategories": [],
-        "publishedAt": "2026-12-29T15:52:13.000Z",
-        "description": "Apollo Moon rocks have revealed that water-rich meteorites arriving over the past 4 billion years could not have supplied most of Earth’s water. The discovery challenges a long-standing theory about the origin of our oceans and offers fresh clues to how Earth became habitable."
+        "id": "e71eaf2efb06",
+        "title": "Doctors aim to build ‘living heart’ to help babies born with cardiac defects",
+        "url": "https://www.theguardian.com/science/2027/jan/02/project-living-heart-laboratory-cardiac-defects-children",
+        "sourceId": "guardian-medical-research",
+        "sourceName": "The Guardian",
+        "rssCategories": [
+          "Medical research",
+          "Heart disease",
+          "Children's health",
+          "Science",
+          "Health",
+          "US news",
+          "Boston",
+          "World news"
+        ],
+        "publishedAt": "2027-01-02T11:00:46.000Z",
+        "description": "US-funded project plans to create tissue to repair or replace parts of organ and end need for repeated operations Doctors have begun a highly ambitious project to build a living heart in the laboratory in the hope of producing tissues and ultimately whole organs for infants and babies born with life-threatening heart defects. The radical approach aims to end the repeated operations that children with severe congenital heart problems need as they grow, by repairing or replacing defective parts of the organ with lab-made heart tissue that adapts and grows with them. Continue reading...",
+        "imageUrl": "https://i.guim.co.uk/img/media/ff7fb4c4b516085b0cf3e3d07a8d0eb937cb372f/590_0_4320_3456/master/4320.jpg?width=700&quality=85&auto=format&fit=max&s=3dd048ba085b3e0ceff328a863c6968b"
       },
-      "score": 6,
-      "category": "science",
-      "reason": "Apollo rocks challenge the long-held theory of Earth's oceans",
-      "keptOn": "2026-12-30"
+      "score": 5,
+      "category": "health",
+      "reason": "Early project just begun; aspirational, no results yet",
+      "keptOn": "2027-01-02"
     },
     {
       "item": {
-        "id": "113b7943aa86",
-        "title": "The Moon may be hiding 100 million years of exploding stars",
-        "url": "https://www.sciencedaily.com/releases/2026/12/261213035446.htm",
-        "sourceId": "sciencedaily-science",
-        "sourceName": "ScienceDaily",
+        "id": "bfe87324aa4a",
+        "title": "Biodegradable sunscreen achieves SPF of 76 and stays on skin for days",
+        "url": "https://www.newscientist.com/article/2606225-biodegradable-sunscreen-achieves-spf-of-76-and-stays-on-skin-for-days/",
+        "sourceId": "new-scientist",
+        "sourceName": "New Scientist",
         "rssCategories": [],
-        "publishedAt": "2026-12-27T15:12:28.000Z",
-        "description": "The Moon’s battered surface may hold a remarkable record of exploding stars stretching back 100 million years or more. Researchers at the University of Hawai‘i have developed a mathematical model that decodes how billions of meteorite impacts have mixed and buried radioactive stardust deposited by distant supernovas. Successfully tested against lunar samples collected during NASA’s Apollo missions, the model accurately predicts how remnants of ancient stellar explosions are distributed beneath the Moon’s surface."
+        "publishedAt": "2027-01-02T09:00:00.000Z",
+        "description": "A new type of sunscreen made from a sugar-based polymer is designed to stick to skin and avoid contaminating the environment",
+        "imageUrl": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_325442451.jpg"
       },
-      "score": 6,
+      "score": 5,
       "category": "science",
-      "reason": "Model reads 100 million years of supernova records from the",
-      "keptOn": "2026-12-28"
+      "reason": "Lab sunscreen innovation, no stated reach yet",
+      "keptOn": "2027-01-02"
     },
     {
       "item": {
-        "id": "090af0635143",
-        "title": "Ancient seal impressions found in Jerusalem may offer a glimpse into early Hasmonean state economy",
-        "url": "https://www.jpost.com/archaeology/article-919916",
-        "sourceId": "the-jerusalem-post",
-        "sourceName": "The Jerusalem Post",
+        "id": "ae0363192874",
+        "title": "On its way to an asteroid in 2025, NASA’s OSIRIS-APEX watched Earth narrow toward a crescent and saw its infrared reflectance hold steady or rise, a pattern that points to sunlight glinting off the oceans",
+        "url": "https://scienceblog.com/on-its-way-to-an-asteroid-in-2025-nasas-osiris-apex-watched-earth-narrow-toward-a-crescent-and-saw-its-infrared-reflectance-hold-steady-or-rise-a-pattern-that-points-to-sunlight-glinting-off-the-o/",
+        "sourceId": "scienceblog",
+        "sourceName": "ScienceBlog",
+        "rssCategories": [
+          "Space"
+        ],
+        "publishedAt": "2027-01-02T08:59:00.000Z",
+        "description": "Spectra taken from up to 17 million kilometers away offer a real-world check on models that would search for oceans on planets around other stars.",
+        "detail": "A spacecraft on its way to an asteroid has given astronomers a long look at Earth as a distant, half-lit world, and part of what it recorded looks like sunlight bouncing off the sea. Between August 21 and September 18, 2025, NASA’s OSIRIS-APEX measured the light coming from the whole planet as its lit side narrowed toward a crescent. In visible light, Earth dimmed as expected. In the infrared, at wavelengths longer than about 1,500 nanometers, its reflectance leveled off or rose. That upturn is “highly suggestive of ocean glint,” according to the study, published December 16, 2026, in Nature by Amy Simon of NASA’s Goddard Space Flight Center and colleagues. The authors attribute the effect only partly to glint, because clouds and the aim of the instrument also shape the signal. Why a crescent Earth is the useful one A planet orbiting another star is too far away to show up as a disk. A telescope that collects its reflected starlight gets a single point, with land, sea and cloud blended together. One proposed way to tell that some of that light came off a liquid is to watch the planet as it turns crescent. Sunlight striking water at a shallow angle bounces forward strongly, so an ocean should stand out more as the crescent thins. Models have predicted this for years, but broad measurements of the real Earth from the right angle were missing. Satellites built to study Earth usually see it from a fixed geometry and cannot take in the entire disk at once. Earlier deep-space views, from the Galileo probe in 1990 and 1992 and the EPOXI mission in 2008, came from missions with other main goals. OSIRIS-APEX had the opportunity because it was heading back toward Earth for a gravity assist, a close pass that bent its path toward the asteroid Apophis. The spacecraft had already done one job under the name OSIRIS-REx, delivering the samples in which researchers later reported polyphosphates from asteroid Bennu . What the instruments saw from millions of kilometers out The team..."
+      },
+      "score": 5,
+      "category": "science",
+      "reason": "Real space observation, but technical and only modestly broad",
+      "keptOn": "2027-01-02"
+    },
+    {
+      "item": {
+        "id": "fb984721c186",
+        "title": "Torso 4 humanoid robot swaps motors for fluid-powered muscles with full tracking",
+        "url": "https://interestingengineering.com/ai-robotics/torso-4-humanoid-robot-fluid-muscles-clone-robotics",
+        "sourceId": "interesting-engineering",
+        "sourceName": "Interesting Engineering",
+        "rssCategories": [
+          "AI and Robotics"
+        ],
+        "publishedAt": "2027-01-02T04:35:42.000Z",
+        "description": "Clone Robotics has completed a major redesign of its muscle-powered android. Called Torso 4, the...",
+        "detail": "Clone Robotics has completed a major redesign of its muscle-powered android. Called Torso 4, the robot features an overhauled actuation and sensing system designed to improve movement control. The Poland-based robotics startup announced the update on December 31, 2026. It describes Torso 4 as “Clone’s first controllable, simulatable, and repeatable muscle-actuated android hardware.” Co-founder and CEO Dhanush Radhakrishnan says the team rebuilt the platform in just six months. He also describes it as the company’s first manufacturable android. Unlike conventional humanoids that rely on electric motors, Clone uses artificial muscles powered by pressurized fluid. These muscles pull on an anatomically modeled skeleton to reproduce aspects of human movement. A complete mechanical overhaul Torso 4 replaces several major components from its predecessors. Clone redesigned its artificial muscles, valves, joints and sensors as part of the overhaul. The company has also addressed an important engineering challenge with muscle-driven robotics: accurately tracking movement. Electric motors typically use encoders to report their rotational positions. Fluid-powered artificial muscles create a more complicated control problem. Multiple muscles can pull against each other to move a joint, making precise position measurements harder. Torso 4 tackles this through what Clone calls full observability. Its sensing system tracks movement across every degree of freedom (DoF), from the fingers to the lower spine. The coverage includes the hands, wrists, elbows, and shoulders. It also extends to the scapula, clavicle, cervical spine and lumbar spine. That information could help engineers compare simulated movements against physical performance. Better measurements should also make it easier to reproduce movements consistently. Clone Robotics claims its artificial muscles deliver human-level strength. It also rates the hydraulic power unit (HPU) and valves for human-level speed. However,...",
+        "imageUrl": "https://cms.interestingengineering.com/wp-content/uploads/2027/01/Clone-robotics-torso-4.jpg"
+      },
+      "score": 5,
+      "category": "science",
+      "reason": "Single humanoid robot redesign, no scale",
+      "keptOn": "2027-01-02"
+    },
+    {
+      "item": {
+        "id": "797a1752cc77",
+        "title": "Kidney stones, heart valve deposits and breast calcifications may all begin as tiny mineral spheres",
+        "url": "https://www.earth.com/science/kidney-stones-heart-valve-deposits-and-breast-calcifications-may-all-begin-as-tiny-mineral-spheres/",
+        "sourceId": "earth-com",
+        "sourceName": "Earth.com",
+        "rssCategories": [
+          "Science"
+        ],
+        "publishedAt": "2027-01-01T19:00:00.000Z",
+        "description": "Samples from three human organs contained tiny layered spheres that appear to share the same chemistry. The study didn't test any treatment.",
+        "detail": "Kidney stones, heart valve deposits and calcium specks in breast tissue form in different organs, yet all three may begin the same way. In human samples of each, researchers found tiny spheres that appear to be amorphous calcium phosphate, a mineral with no crystal structure. In the model the researchers propose, the spheres merge, build up in layers and can then change into crystals. That change appears to go furthest in the kidney, which may be why kidney stones grow so much larger than deposits in the heart or breast. If the model holds up in further testing, treatments could one day target that shared first step. None has been tested yet. The study was led by Bruce Fouke, a professor of earth science and environmental change at the University of Illinois Urbana-Champaign . Mayandi Sivaguru, who directs a microscopy facility there, is the paper’s first author. The two worked with colleagues at the University of Wisconsin-Madison, Mayo Clinic and UCLA Health . The team examined tissue and stones that had already been collected. “You can’t prevent, diagnose and treat something if you don’t know how it starts,” Fouke said. Bruce Fouke and Mayandi Sivaguru describe the research. Credit: University of Illinois Urbana-Champaign Samples from three organs The breast samples came from 156 biopsies at Mayo Clinic in Jacksonville, Florida, drawn from a group of 18,704 patients. Eight of those biopsies were chosen for closer analysis. Some of the breast tissue showed benign breast disease, which isn’t cancer. Some showed ductal carcinoma in situ, a condition in which abnormal cells are found inside the milk ducts but have not spread beyond them. Calcium deposits in breast tissue, known as breast calcifications, are often seen on mammograms . Most are not a sign of cancer, according to MedlinePlus , a service of the National Library of Medicine. A microscope shows rounded calcium deposits in human breast tissue. Credit: Mayandi Sivaguru/University of Illinois...",
+        "imageUrl": "https://cff2.earth.com/media-2026/2027/01/01013343/6242-kidney-stone-spherules-35.jpg"
+      },
+      "score": 5,
+      "category": "science",
+      "reason": "Useful mineral insight, but no treatment or result yet",
+      "keptOn": "2027-01-02"
+    },
+    {
+      "item": {
+        "id": "493bb71cb626",
+        "title": "Glowing icicles hang over a stellar nursery in Orion A",
+        "url": "https://www.earth.com/space/glowing-icicles-hang-over-a-stellar-nursery-in-orion-a/",
+        "sourceId": "earth-com",
+        "sourceName": "Earth.com",
+        "rssCategories": [
+          "Space"
+        ],
+        "publishedAt": "2027-01-01T16:05:46.000Z",
+        "description": "Slender clouds that resemble icicles fill this view of Orion A, where Webb and X-ray telescopes reveal young stars reshaping their stellar nursery.",
+        "detail": "Today’s Image of the Day takes us into Orion A, a vast cloud of gas and dust where slender columns hang like icicles against a backdrop of gold and blue. Bright pink and purple points mark young stars that are already changing the cloud in which they formed. The scene lies about 1,280 light-years from Earth. The image spans roughly two and a half light-years, a small patch of a much larger cloud where stars are still being born. Even this small patch is more than half as wide as the distance from the Sun to its nearest neighboring star. Thin wisps cross in front of brighter clouds, and some of the longest strands appear to taper into empty space. The image combines infrared and X-ray observations, each revealing a different part of the same stellar nursery. Where new stars begin forming Orion A is a molecular cloud, named for the form that much of its hydrogen takes. In cold, sheltered parts of the cloud, hydrogen atoms pair up to form molecules. Dust mixed with the gas helps shield these regions from radiation that would otherwise break the molecules apart. The gas is unevenly distributed. In some pockets, gravity draws enough material inward for a young star to take shape. Elsewhere, gas remains spread thinly through the cloud or is pushed around by stars that have already formed. That makes Orion A both a source of new stars and a record of what those stars do once they turn on. Gas and dust supplied the material for the stars scattered across this image. The stars, in turn, send energy back into the cloud. Where the colors come from The swirls of red, green, cyan, and blue come from infrared observations by the James Webb Space Telescope . Infrared light can pass through some of the dust that blocks visible light, revealing stars and structures that would otherwise be difficult to see. Assigning different colors to different infrared wavelengths brings those patterns together in a single image. The pink and purple points come from X-ray observations by NASA’s...",
+        "imageUrl": "https://cff2.earth.com/media-2026/2027/01/01110534/Orion-A.jpg"
+      },
+      "score": 5,
+      "category": "science",
+      "reason": "Pretty space image with no new finding or counted result",
+      "keptOn": "2027-01-02"
+    },
+    {
+      "item": {
+        "id": "a9bbb03c3a1c",
+        "title": "Wood satellites work to eliminate re-entry pollution",
+        "url": "https://newatlas.com/space-systems/wood-based-satellites-iss/",
+        "sourceId": "new-atlas",
+        "sourceName": "New Atlas",
         "rssCategories": [],
-        "publishedAt": "2027-01-01T11:04:43.000Z",
-        "description": "Two of the handles were stamped with the ancient name of Jerusalem, “yršlm,” the third with the inscription “yhd-t,” and the fourth bears an image of a fishing net.",
-        "imageUrl": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/753111"
+        "publishedAt": "2027-01-01T16:03:00.000Z",
+        "description": "Remember that opening scene from WALL-E in which low-Earth orbit looks like a snow-storm of space junk? Artistic license aside, there are around 17,000 working satellites streaking above our heads right now. That census doesn’t include all the dangerous debris from space machines accidentally shredding each other during high-speed collisions, nor the total number of satellites that the European Space Agency estimates will be in orbit by 2030: a staggering 100,000. Continue Reading Category: Space Systems, Engineering Tags: ETH Zurich, Wood, Satellite, Empa",
+        "imageUrl": "https://assets.newatlas.com/dims4/default/f5a1593/2147483647/strip/true/crop/3000x1500+0+0/resize/1440x720!/format/webp/quality/85/?url=https%3A%2F%2Fnewatlas-brightspot.s3.ap-southeast-2.amazonaws.com%2Fff%2F6f%2F264b19b747fa8788ad808ab7c01a%2Fimage-imageformat-carousel-dpr2-1597724808.jpg"
+      },
+      "score": 5,
+      "category": "science",
+      "reason": "Promising satellite idea, early and unscaled",
+      "keptOn": "2027-01-02"
+    },
+    {
+      "item": {
+        "id": "9d199fd6d6f6",
+        "title": "Early farmers in Spain baked stone to make blades 7,400 years ago",
+        "url": "https://phys.org/news/2026-12-early-farmers-spain-stone-blades.html",
+        "sourceId": "physorg",
+        "sourceName": "Phys.org",
+        "rssCategories": [
+          "Archaeology & Ancient History"
+        ],
+        "publishedAt": "2027-01-01T15:00:01.000Z",
+        "description": "Early farmers in northeastern Spain had access to plenty of stone for making blades. Their problem was getting it to break where they wanted it to. About 7,400 years ago, they were already solving that problem by baking the rock partway through the job.",
+        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/early-farmers-in-spain-2.jpg"
       },
       "score": 5,
       "category": "learning",
-      "reason": "Ancient seal find, interesting but modest reach",
-      "keptOn": "2027-01-01"
+      "reason": "Ancient stone-baking technique in one region; archaeology, limited scale",
+      "keptOn": "2027-01-02"
+    },
+    {
+      "item": {
+        "id": "67a1fd49f875",
+        "title": "CERN may have just uncovered the hidden structure of empty space",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261215010435.htm",
+        "sourceId": "sciencedaily-science",
+        "sourceName": "ScienceDaily",
+        "rssCategories": [],
+        "publishedAt": "2027-01-01T13:46:05.000Z",
+        "description": "Scientists at CERN’s Large Hadron Collider may have uncovered the first evidence of a mysterious phenomenon predicted by physicists nearly 50 years ago. Researchers analyzing proton collisions discovered an unexpected surplus of events in which particles scattered remarkably evenly in all directions, a potential signature of elusive processes known as QCD instantons. If confirmed, the discovery would demonstrate that seemingly empty space possesses a complex underlying structure capable of influencing particle collisions."
+      },
+      "score": 5,
+      "category": "science",
+      "reason": "Possible evidence of empty-space structure; tentative and jargon-heavy",
+      "keptOn": "2027-01-02"
+    },
+    {
+      "item": {
+        "id": "04621cea364b",
+        "title": "Google scientists reverse quantum scrambling, measure magnetic field using 49 qubits",
+        "url": "https://interestingengineering.com/science/google-reverse-quantum-scrambling-49-qubits",
+        "sourceId": "interesting-engineering",
+        "sourceName": "Interesting Engineering",
+        "rssCategories": [
+          "Science"
+        ],
+        "publishedAt": "2027-01-01T12:58:33.000Z",
+        "description": "Researchers at Google Quantum AI and the Unitary Foundation have successfully reversed quantum scrambling using...",
+        "detail": "Researchers at Google Quantum AI and the Unitary Foundation have successfully reversed quantum scrambling using a 49-qubit array and even reconstructed a magnetic field while doing so. The team used a ‘global echo’ technique and reached approximately 90 percent of the performance expected from non-interacting qubits. Quantum computers store information in quantum bits, or qubits, which can retain values of both 0 and 1 at the same time. While this property is useful for exponential-scale computation, it also presents a problem because the data can spread to other qubits on the chip and even disappear completely. Scientists call this quantum scrambling. Interestingly, though, the quantum nature of qubits also allows scrambling to be reversible and the information that seems to have disappeared can be brought back. The research team used a 7×7 array of qubits to demonstrate this reversal and then turned it into a protocol capable of spatial sensing. How did the team do it? The researchers used forward and backward evolution sequences, each consisting of eight Trotter steps or discrete time slices in quantum simulations. The sequences were used to first scramble and then unscramble a checkerboard image which was encoded onto the qubits. Two approaches were used. One is a localized ‘butterfly echo’ that seeks information from multiple sites by disturbing a single spin during the reversal step. The other is the global echo that applies field offsets across the entire array but extracts information at a scale that is linear to the number of qubits in the array. This shows that an array with a higher number of qubits can generate an image at a much higher resolution. The team also programmed a superconducting qubit grid to mimic a transverse-field Ising Model, a two-dimensional standard framework used to study quantum magnetism. Measuring the magnetic field Since the researchers could reverse the operations exactly, the scrambling was easy to reverse. A good protocol...",
+        "imageUrl": "https://cms.interestingengineering.com/wp-content/uploads/2027/01/Quantum-computer-1.jpg"
+      },
+      "score": 5,
+      "category": "science",
+      "reason": "Quantum research, too technical for a general reader",
+      "keptOn": "2027-01-02"
+    },
+    {
+      "item": {
+        "id": "96292f6a1be2",
+        "title": "China Pushes Local Car Sales with Revival of EV Purchase Rebates",
+        "url": "https://cleantechnica.com/2027/01/01/china-pushes-local-car-sales-with-revival-of-ev-purchase-rebates/",
+        "sourceId": "cleantechnica",
+        "sourceName": "CleanTechnica",
+        "rssCategories": [
+          "Clean Transport",
+          "Electric Cars",
+          "Electric Vehicles",
+          "EV Charging",
+          "EV Charging Stations",
+          "Uncategorized"
+        ],
+        "publishedAt": "2027-01-01T12:38:12.000Z",
+        "description": "China drops fossil fuel cars from 2027 auto subsidies CHINA’S decision to strip gasoline-powered cars from its 2027 national auto subsidy schedule while reviving direct rebates for electric vehicles widens the gap between foreign automakers tied to internal combustion engines and domestic brands scaling plug-in exports. The notice, designated Fagai ... [continued]"
+      },
+      "score": 5,
+      "category": "energy",
+      "reason": "National subsidy notice; ordinary policy, trade-competition framing",
+      "keptOn": "2027-01-02"
+    },
+    {
+      "item": {
+        "id": "9f3bae194746",
+        "title": "A radio signal from a quiet star 11.5 light-years away might have been powered by a planet",
+        "url": "https://www.earth.com/space/a-radio-signal-from-a-quiet-star-11-5-light-years-away-might-have-been-powered-by-a-planet/",
+        "sourceId": "earth-com",
+        "sourceName": "Earth.com",
+        "rssCategories": [
+          "Space"
+        ],
+        "publishedAt": "2027-01-01T12:11:00.000Z",
+        "description": "Astronomers detected the low-frequency emission once, for one hour in December 2020, and are weighing three explanations for its source.",
+        "detail": "For one hour on December 11, 2020, a European radio telescope picked up a signal from GJ 725A, a small red star about 11.5 light-years from Earth. Three days later it was gone, and the telescope hasn’t recorded it in any other observation. Stars of this kind are called red dwarfs, and such signals usually come from the ones that flare often. GJ 725A is old and quiet. The astronomers who found the signal can’t yet say what produced it. One possibility is a giant planet that nobody has detected. A small planet already known to orbit the star could also have set off the signal, and so could activity on the star itself. Henrik Edler, a postdoctoral fellow at ASTRON , the Netherlands Institute for Radio Astronomy, led the study that reported the detection. The international team described it as the lowest-frequency radio signal yet confirmed from a star system beyond our own. A signal seen only once The observation was part of a sky survey made with LOFAR , an array of radio antennas spread across Europe. The signal lasted for at least the whole hour. Eleven other observations in the survey were sensitive enough to detect a signal that bright, and it isn’t in any of them. Signals that come and go have puzzled radio astronomers before. One repeating radio signal turned out to come from a pair of stars in a tight orbit, with one star pulling gas off the other. Edler’s team wasn’t targeting GJ 725A. The astronomers were searching the survey for radio waves with a property called circular polarization, a sign of strongly magnetized surroundings. The signal from GJ 725A appeared between 42 and 50 megahertz, roughly half the frequency where the FM radio band begins. GJ 725A has a companion star close beside it in the sky, and LOFAR’s images were sharp enough to show that the signal came from GJ 725A. At first, though, the signal didn’t line up with anything, because the star moves unusually fast across the sky, according to a statement from ASTRON. The signal matched the...",
+        "imageUrl": "https://cff2.earth.com/media-2026/2026/12/30205442/exoplanets_strong-winds_magnetic-activity_ESO_1m-edited.jpg"
+      },
+      "score": 5,
+      "category": "science",
+      "reason": "Single uncertain radio signal, explanations still open",
+      "keptOn": "2027-01-02"
+    },
+    {
+      "item": {
+        "id": "e0f823e6406d",
+        "title": "Strengthened concrete puts astoundingly common fibers to use",
+        "url": "https://newatlas.com/materials/old-carpet-fibers-stronger-concrete/",
+        "sourceId": "new-atlas",
+        "sourceName": "New Atlas",
+        "rssCategories": [],
+        "publishedAt": "2027-01-01T12:03:00.000Z",
+        "description": "Two years ago, researchers at RMIT University in Australia began testing an innovative idea: using fibers from discarded clothing and other textiles to make concrete more resistant to cracking. This year, they took the technology out of the laboratory, using it to build a 50-meter (164-ft)-long public footpath in Geelong, Victoria. It’s a relatively short stretch, but it’s a significant milestone for this research, proving that it works in real-world conditions. Continue Reading Category: Materials, Engineering Tags: RMIT University, Carpet, Concrete, Recycling, Building and Construction,...",
+        "imageUrl": "https://assets.newatlas.com/dims4/default/3669d46/2147483647/strip/true/crop/6015x4015+0+0/resize/1438x960!/format/webp/quality/85/?url=https%3A%2F%2Fnewatlas-brightspot.s3.ap-southeast-2.amazonaws.com%2Fd2%2Fa6%2F594ee40c4f18b01301c479449797%2Fold-carpet-rolls-depositphotos-75914899-xl.jpg"
+      },
+      "score": 5,
+      "category": "science",
+      "reason": "Recycled-fiber concrete, one short footpath so far",
+      "keptOn": "2027-01-02"
+    },
+    {
+      "item": {
+        "id": "acc9da5a5112",
+        "title": "Turning Rs 45000 Into Rs 3 Crore: How 2 Friends Are Using Bamboo to Fight Plastic Waste",
+        "url": "https://thebetterindia.com/startup/new-year-bamboo-anna-startup-five-year-impact-rajasthan-12970802",
+        "sourceId": "better-india",
+        "sourceName": "The Better India",
+        "rssCategories": [
+          "Startup",
+          "Sustainability",
+          "Explore all stories"
+        ],
+        "publishedAt": "2027-01-01T12:00:37.000Z",
+        "description": "Five years ago, Bamboo Anna was little more than an idea shared by two friends in Banswara, Rajasthan. They had Rs 45,000 between them, one product to sell and no certainty that people would even buy it. Today, the business works with 70-80 artisans, has a core team of 15 people and has customers ordering its bamboo products from across India. Its revenue has grown from Rs 47 lakh in 2023 to Rs 1.45 crore in 2024-25, Rs 3.02 crore in 2025-26 and Rs 4.5 crore in 2026-27. Along the way, it has helped prevent an estimated 115 tonnes of plastic waste and increased the incomes of its artisans by...",
+        "detail": "Five years ago, Bamboo Anna was little more than an idea shared by two friends in Banswara, Rajasthan. They had Rs 45,000 between them, one product to sell and no certainty that people would even buy it. Today, the business works with 70-80 artisans, has a core team of 15 people and has customers ordering its bamboo products from across India. Its revenue has grown from Rs 47 lakh in 2023 to Rs 1.45 crore in 2024-25 , Rs 3.02 crore in 2025-26 and Rs 4.5 crore in 2026-27. Along the way, it has helped prevent an estimated 115 tonnes of plastic waste and increased the incomes of its artisans by 30-40%. But when co-founder Anil Chauhan looks back at the journey, it is not the numbers that stand out most. It is the change in the everyday lives of the people who make these products. Earlier, many artisans depended on daily work opportunities, with no assurance of consistent employment. Today, they have a more regular workplace and a routine they can count on. The enterprise now works with 70-80 artisans, offering them more consistent work opportunities and better incomes. \"Earlier, their work culture was on a daily basis. They would work and then sit free. By working with us, they now have consistency. They have a permanent workplace where they know they have to come every morning,\" Anil tells The Better India. It is a reminder that an idea to replace plastic can create a ripple effect much closer to home, too. Two Friends, Rs 45,000 and a Bamboo Toothbrush Anil and his friend Sawan Vaishnav had known each other for nearly 12-14 years when they decided to start Bamboo Anna in 2022. Their shared interest in nature and the growing problem of plastic pollution led them to explore bamboo as an alternative. While travelling, they had noticed plastic waste accumulating across mountains, rivers and roadsides. As they learnt more about bamboo, they began looking at how it could replace plastic in everyday products. From toothbrushes to hairbrushes and tongue cleaners, Bamboo...",
+        "imageUrl": "https://img-cdn.publive.online/fit-in/1280x960/english-betterindia/media/media_files/2026/12/31/bamboo-anna-2026-12-31-17-55-54.png"
+      },
+      "score": 5,
+      "category": "poverty",
+      "reason": "Small business story; modest artisan numbers, not broad scale",
+      "keptOn": "2027-01-02"
     },
     {
       "item": {
@@ -257,26 +506,6 @@
       "score": 5,
       "category": "science",
       "reason": "Interesting pearl origin finding, but narrow and ordinary",
-      "keptOn": "2027-01-01"
-    },
-    {
-      "item": {
-        "id": "02159f689110",
-        "title": "17th c. cannon found in Vietnam lagoon",
-        "url": "https://www.thehistoryblog.com/archives/77701",
-        "sourceId": "the-history-blog",
-        "sourceName": "The History Blog",
-        "rssCategories": [
-          "Modern(ish)"
-        ],
-        "publishedAt": "2027-01-01T06:55:30.000Z",
-        "description": "A rare bronze cannon-fired gun from the 17th century was discovered in Tam Giang Lagoon in Thanh Hóa City, in Vietnam’s North Central Coast. It was found and salvaged by a fisherman who contacted the Hue Imperial Antiquities Museum. Experts transported it to the museum for conservation and study. The gun is in excellent condition, … Read the full post →\"17th c. cannon found in Vietnam lagoon\"",
-        "detail": "A rare bronze cannon-fired gun from the 17th century was discovered in Tam Giang Lagoon in Thanh Hóa City, in Vietnam’s North Central Coast. It was found and salvaged by a fisherman who contacted the Hue Imperial Antiquities Museum. Experts transported it to the museum for conservation and study. The gun is in excellent condition, with only a few small spots of green corrosion material and sediment encrustations. It features two dolphin-shaped handles which originally held the gun mount. The mount was attached with two cylindrical pins in the middle of the low bottle. It is 5.4 feet long and one foot wide between the handles. It is embossed with decorative floral swirls, symbols and inscriptions in Latin. Inscriptions on the cannon identify the founder and the date. Experts at the Hue Imperial City Relics Conservation Center determined the cannon dates to 1660 or 1663 and was made by half-Portuguese cannon founder João da Cruz who worked at the court of the Nguyen lords of Đàng Trong (aka Cochinchina, central and southern Vietnam), a functionally independent kingdom under the nominal suzerainty of the Lê dynasty emperors in what is now Hanoi. Lord Nguyễn Phúc Tần was successful in a number of battles against Tonkin (Northern Vietnam), the Champa kingdoms and Cambodia. Joao’s cannons were of excellent quality and are believed to have played a key role in his defeat of Tonkin’s attempt to conquer Cochinchina in the 1650s and 1670s, and in his annexation of all of the Champa kingdoms. He assisted the Nguyễn lords in Đàng Trong (Southern Vietnam) in building and developing a weapons foundry to serve the defense needs against attacks from the Trịnh lords in Đàng Ngoài (Northern Vietnam), as well as to strengthen the military in the South. The foundry was located near the Phu Xuan riverbank, in the area near the present-day Phuong Duc church (Hue).",
-        "imageUrl": "https://www.thehistoryblog.com/wp-content/uploads/2027/01/Cannon-recovered.jpg"
-      },
-      "score": 5,
-      "category": "learning",
-      "reason": "Single cannon find, vivid but limited scale",
       "keptOn": "2027-01-01"
     },
     {
@@ -395,40 +624,6 @@
       "score": 5,
       "category": "science",
       "reason": "Galaxy record only 'could' be broken; not yet confirmed",
-      "keptOn": "2027-01-01"
-    },
-    {
-      "item": {
-        "id": "53adcffe5c5b",
-        "title": "Dalian Terminal Reports Higher Shift Throughput",
-        "url": "https://humanprogress.org/dalian-terminal-reports-higher-shift-throughput/",
-        "sourceId": "human-progress",
-        "sourceName": "Human Progress",
-        "rssCategories": [],
-        "publishedAt": "2026-12-31T16:46:52.000Z",
-        "description": "“Liaoning Port Group began operating Northeast China’s first fully automated, near-zero-carbon container terminal on 17 December. The facility occupies Zone 3 of the Dalian Container Terminal. All eight quay cranes now work by remote control, 24 rail-mounted yard cranes are automated, 40 driverless trucks are in service and all mobile machinery is electric; production energy...",
-        "detail": "“Liaoning Port Group began operating Northeast China’s first fully automated, near-zero-carbon container terminal on 17 December. The facility occupies Zone 3 of the Dalian Container Terminal. All eight quay cranes now work by remote control, 24 rail-mounted yard cranes are automated, 40 driverless trucks are in service and all mobile machinery is electric; production energy is fully clean. The scheduling system behind it, an AI-plus port resource orchestration platform, simulates terminal operations across space and time and is configurable rather than built for a single site, which the group says makes it replicable; the patent behind its workload balancer has been granted. It claims to have cut large-vessel stowage planning from four to eight hours to under five minutes, raised per-crane productivity 4.5% and the direct berthing rate 2.1%, and shortened vessel and truck time in port by 4% each. Shift throughput is up 1.7% to 10.2%; energy use per move is down 5% at the quay cranes and 7% at the yard cranes.” From Seatrade Maritime News ."
-      },
-      "score": 5,
-      "category": "energy",
-      "reason": "Automated port terminal is real but ordinary; slow-day filler",
-      "keptOn": "2027-01-01"
-    },
-    {
-      "item": {
-        "id": "e27e487f171a",
-        "title": "Argentina Passes Bill Easing Port-to-Port Rules for Foreign Ships",
-        "url": "https://humanprogress.org/argentina-passes-bill-easing-port-to-port-rules-for-foreign-ships/",
-        "sourceId": "human-progress",
-        "sourceName": "Human Progress",
-        "rssCategories": [],
-        "publishedAt": "2026-12-31T16:42:00.000Z",
-        "description": "“Argentina’s congress has passed a major rollback of the nation’s cabotage laws, which date back to WWII. Under existing law, only Argentine-flagged vessels can move cargo between Argentine ports – much like the Jones Act in the United States or similar cabotage restrictions elsewhere. The newly-passed bill will allow foreign vessels to carry most coastwise...",
-        "detail": "“Argentina’s congress has passed a major rollback of the nation’s cabotage laws, which date back to WWII. Under existing law, only Argentine-flagged vessels can move cargo between Argentine ports – much like the Jones Act in the United States or similar cabotage restrictions elsewhere. The newly-passed bill will allow foreign vessels to carry most coastwise cargoes, with exceptions. The bill passed by a margin of 42-24 in the Senate and 137-103 in the Chamber of Deputies, with strong support from rural regions in the northwest that stand to benefit most. Argentina’s libertarian president, Javier Milei, is expected to sign the measure into law.” From The Maritime Executive ."
-      },
-      "score": 5,
-      "category": "progress",
-      "reason": "Shipping rule eased; trade policy with little wow",
       "keptOn": "2027-01-01"
     },
     {
@@ -603,194 +798,6 @@
       "category": "learning",
       "reason": "Archaeology correction of ancient bread; interesting but modest reach",
       "keptOn": "2027-01-01"
-    },
-    {
-      "item": {
-        "id": "f7df066a4b13",
-        "title": "NASA Just Funded a Self-Refilling Balloon That Could Float in Venus’s Skies Indefinitely",
-        "url": "https://www.universetoday.com/articles/nasa-just-funded-a-self-refilling-balloon-that-could-float-in-venuss-skies-indefinitely",
-        "sourceId": "universe-today",
-        "sourceName": "Universe Today",
-        "rssCategories": [],
-        "publishedAt": "2026-12-31T12:35:38.000Z",
-        "description": "Venus’s surface is notoriously hostile, even to robots. Crushing pressure equivalent to a kilometer underwater on Earth combines with temperatures hot enough to melt lead. But if you read enough about the planet you’ll start to realize the middle part of its atmosphere isn’t really so bad. It’s the closest match in both pressure and temperature to our home planet anywhere else in the Solar System—it’s just full of carbon dioxide and clouds of sulfuric acid. Yet the first of those chemicals might be useful in keeping a balloon afloat, according to a new NASA Innovative Advanced Concepts (NIAC)...",
-        "detail": "Picture of a \"aerobot\" flying above the Blackrock Desert in Nevada. Credit - NASA JPL Venus’s surface is notoriously hostile, even to robots. Crushing pressure equivalent to a kilometer underwater on Earth combines with temperatures hot enough to melt lead. But if you read enough about the planet you’ll start to realize the middle part of its atmosphere isn’t really so bad. It’s the closest match in both pressure and temperature to our home planet anywhere else in the Solar System—it’s just full of carbon dioxide and clouds of sulfuric acid. Yet the first of those chemicals might be useful in keeping a balloon afloat, according to a new NASA Innovative Advanced Concepts (NIAC) Phase II award, given to Michael Hecht—who’s now at the Planetary Science Institute after having run the NIAC Phase I project from MIT—for what he’s calling Exploring Venus with Electrolysis, or EVE. If the name Michael Hecht sounds familiar, it’s probably because he was the lead on the MOXIE project. That toaster-sized technology demonstrator, which is attached to the Martian rover Perseverance, famously successfully turned Martian carbon dioxide into oxygen that future astronauts can breathe. Fraser even interviewed him about that particular mission a while back. MOXIE is an electrolysis unit, specifically a solid oxide electrolyzer (SOE). It takes in carbon dioxide – which is present in Mars’s atmosphere, and overwhelmingly abundant in Venus’s – zaps it with some electricity, and produces oxygen and carbon monoxide. On Mars, oxygen is one of the most valuable gases for astronauts, as it's useful not only for breathing but also for rocket fuel. But on Venus, EVE plans to use both gases for a very different purpose. Watch the video on YouTube Fraser talks about the NIAC Phase I award for EVE with an interview with Dr. Hecht Staying aloft in Venus’s atmosphere will most likely require a balloon with neutral buoyancy. Planetary scientists have taken to calling this system an “aerobot”, which...",
-        "imageUrl": "https://www.universetoday.com/article_images/1-blackrock.original_20261231_123529.jpg"
-      },
-      "score": 5,
-      "category": "science",
-      "reason": "Funded early concept study; not yet a real result",
-      "keptOn": "2027-01-01"
-    },
-    {
-      "item": {
-        "id": "b8b685c88b1d",
-        "title": "Birds lost their dinosaur leg feathers and then evolved them again about 29 separate times",
-        "url": "https://www.earth.com/animals/birds-lost-their-dinosaur-leg-feathers-and-then-evolved-them-again-about-29-separate-times/",
-        "sourceId": "earth-com",
-        "sourceName": "Earth.com",
-        "rssCategories": [
-          "Animals"
-        ],
-        "publishedAt": "2026-12-31T12:30:00.000Z",
-        "description": "In living species, feathered legs are linked to walking on snow and, in owls, to catching prey. Some dinosaurs likely used theirs in flight.",
-        "detail": "Most birds have bare lower legs, but owls and some other birds have legs covered in feathers. Researchers have now traced those leg feathers through more than 170 million years of dinosaur and bird evolution. Many of the dinosaur relatives of the first birds had feathered legs, and birds lost them early in their evolution. Birds later evolved them again an estimated 29 separate times. In living birds, the feathers are linked to walking on snow and to catching prey with the feet, particularly in owls. They likely play no part in flight. Itai Bloch, a postdoctoral researcher at the Steinhardt Museum of Natural History at Tel Aviv University , led the study. He worked with Yosef Kiat, a senior lecturer and curator of ornithology at the museum and the university’s School of Zoology. “Feathered legs seem to re-emerge where they are useful, and disappear where they are not,” Kiat said in an interview with Earth.com. How the legs were scored The feathers that cover a bird’s lower leg are called tarsal feathers. Bloch and Kiat checked 10,566 living bird species for them, about 95% of all known species. A species counted as feathered when feathers covered more than half the length of its lower leg. The two worked from specimens in the museum’s bird collection and from published descriptions. They also used images in the Macaulay Library , an archive at the Cornell Lab of Ornithology . For the extinct branches of the family tree, they added 44 kinds of dinosaurs and early birds known from fossils that preserve feathers. A statistical model then estimated whether the ancestors on each branch of that tree had feathered legs. The counts of losses and returns in this study are estimates from that model. Some dinosaurs had leg feathers Birds belong to a larger group of feathered dinosaurs. The model estimated a 96.5% probability that the common ancestor of that group had feathered legs. Among the fossil members of the group outside the bird line, 10 of 15 had them. What surprised...",
-        "imageUrl": "https://cff2.earth.com/media-2026/2026/12/26172617/6034-snowy-owl-flight.jpg"
-      },
-      "score": 5,
-      "category": "science",
-      "reason": "Interesting evolution fact, but a passing finding without scale",
-      "keptOn": "2027-01-01"
-    },
-    {
-      "item": {
-        "id": "df7d8c7e8f58",
-        "title": "Snapchat unveils settlement with US states in youth addiction suit",
-        "url": "https://techxplore.com/news/2026-12-snapchat-unveils-settlement-states-youth.html",
-        "sourceId": "techxplore",
-        "sourceName": "Tech Xplore",
-        "rssCategories": [
-          "Policy & Society"
-        ],
-        "publishedAt": "2026-12-31T12:00:01.000Z",
-        "description": "Snapchat on Wednesday became the latest social media company to strike an agreement with U.S. states to settle a youth addiction suit, imposing time limits for users younger than 18.",
-        "imageUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/snapchat-agrees-to-lim.jpg"
-      },
-      "score": 5,
-      "category": "progress",
-      "reason": "Settlement with time limits; youth addiction framing, modest good news",
-      "keptOn": "2027-01-01"
-    },
-    {
-      "item": {
-        "id": "17b1e1f185cd",
-        "title": "Scientists unlock nature’s secret recipe for a rare cancer-fighting compound",
-        "url": "https://www.sciencedaily.com/releases/2026/12/261222011751.htm",
-        "sourceId": "sciencedaily-science",
-        "sourceName": "ScienceDaily",
-        "rssCategories": [],
-        "publishedAt": "2026-12-31T10:27:35.000Z",
-        "description": "Researchers have decoded how plants produce mitraphylline, a rare compound with promising anticancer and anti-inflammatory properties. The discovery could unlock sustainable production of valuable natural compounds that have long been difficult to obtain."
-      },
-      "score": 5,
-      "category": "science",
-      "reason": "Plant pathway decoded for a compound; lab research, no stated",
-      "keptOn": "2027-01-01"
-    },
-    {
-      "item": {
-        "id": "268af7a337e0",
-        "title": "Ruto Issues Sh276.8 Million Bonus to 5,612 Sony Sugar Farmers",
-        "url": "https://kilimonews.co.ke/agricultural-products/ruto-issues-sh276-8-million-bonus-to-5612-sony-sugar-farmers/",
-        "sourceId": "kilimo-news",
-        "sourceName": "Kilimo News",
-        "rssCategories": [
-          "Agricultural Products",
-          "Agricultural Reforms",
-          "Ethanol Production",
-          "Kenya Agriculture",
-          "Kilimo News",
-          "Sony Sugar",
-          "sugar industry",
-          "Sugar Production",
-          "Sugarcane Farmers",
-          "William Ruto"
-        ],
-        "publishedAt": "2026-12-31T09:11:07.000Z",
-        "description": "President William Ruto has issued Sh276.8 million in bonus payments to 5,612 sugarcane farmers supplying South Nyanza Sugar Company (Sony Sugar), signalling renewed efforts to restore Kenya’s sugar industry and improve returns to growers. The payments, covering cane delivered in 2025, were announced during a cheque issuance ceremony at Sony Sugar Green Stadium in Awendo...",
-        "detail": "President William Ruto has issued Sh276.8 million in bonus payments to 5,612 sugarcane farmers supplying South Nyanza Sugar Company (Sony Sugar), signalling renewed efforts to restore Kenya’s sugar industry and improve returns to growers. The payments, covering cane delivered in 2025, were announced during a cheque issuance ceremony at Sony Sugar Green Stadium in Awendo Sub-County. The highest-earning farmer will receive Sh2.39 million, while the average bonus stands at Sh49,300. The payout is part of a wider government programme targeting 44,000 sugarcane farmers across five factories, with growers receiving Sh597 for every tonne of sugarcane delivered. Ruto said the payments were intended to reward farmers for their contribution to the industry while stimulating the local economy by enabling households to meet their needs, prepare children for school and invest in the next planting season. He said the bonuses fulfilled his commitment to ensure sugarcane farmers benefit from ongoing reforms and improved performance of public sugar factories. The President attributed Sony Sugar’s recovery to government interventions, including writing off Sh117 billion in debts owed by state-owned sugar factories, clearing farmers’ arrears and leasing four public mills to private investors. The factories—Nzoia, Chemilil, Muhoroni and South Nyanza—were leased to private investors to inject capital, strengthen management and modernise equipment while retaining public ownership. Sony Sugar was leased to Busia Sugar Company in May 2025, under the chairmanship of Talib Ali, after years of financial difficulties, mismanagement, stalled crushing operations, unpaid farmers’ arrears, and disruptions linked to county cess charges. Since the management change, the factory has recorded improvements, including timely payments to farmers, regular staff salaries, subsidised fertiliser, rehabilitation of facilities and increased cane development. Ruto contrasted the progress with his visit to the..."
-      },
-      "score": 5,
-      "category": "poverty",
-      "reason": "Bonus payment to sugar farmers, ordinary and modest in scale",
-      "keptOn": "2026-12-31"
-    },
-    {
-      "item": {
-        "id": "7238f042d41f",
-        "title": "Byzantine mosaic emerges from war rubble in Syria",
-        "url": "https://www.thehistoryblog.com/archives/77696",
-        "sourceId": "the-history-blog",
-        "sourceName": "The History Blog",
-        "rssCategories": [
-          "Ancient"
-        ],
-        "publishedAt": "2026-12-31T07:02:03.000Z",
-        "description": "A Byzantine-era mosaic decorated with elaborate geometric patterns has been uncovered during debris removal in Al-Ghassaniyah, northwestern Syria. The floor was likely part of an ancient church. Construction crews were clearing rubble from a collapsed building when the mosaic surfaced. Local residents had previously reported spotting ancient remains in the ruins of the building, and … Read the full post →\"Byzantine mosaic emerges from war rubble in Syria\"",
-        "detail": "A Byzantine-era mosaic decorated with elaborate geometric patterns has been uncovered during debris removal in Al-Ghassaniyah, northwestern Syria. The floor was likely part of an ancient church. Construction crews were clearing rubble from a collapsed building when the mosaic surfaced. Local residents had previously reported spotting ancient remains in the ruins of the building, and the parish priest had informed authorities, but the follow-up investigation did not turn up anything conclusive, so clearing continued. Created with small, square tesserae in white and different shades of red and grey, two large panels of the mosaic have been uncovered so far, separated by a guilloche pattern border. The larger of the two is the most elaborate. Inside a circle with a black outline and white border are interwoven circles, triangles, squares, diamond shapes and four different florals inside each of the four circles. The central circle contains two squares enlaced, one offset by 90 degrees, creating an eight-pointed star. The second panel has a larger circled flanked by two smaller ones. They too contain geometric shapes — squares, triangles — but in a much simpler arrangement without the intricate interlacing. Archaeologists believe this panel was made first, and then the mosaic floor was expanded to include the complex puzzle panel. Al-Ghassaniyah, in Jisr al-Shughur district, lies about 10 kilometers (6.2 miles) west of Jisr al-Shughur town. The historically Christian community had three main churches before the war, including an Antiochian Orthodox church. Most residents were displaced during the Syrian civil war, which began in 2011. In November 2025, Christian families started reclaiming homes and farmland there, and worshippers gathered for the village’s first Divine Liturgy in 13 years at its Latin church.",
-        "imageUrl": "https://www.thehistoryblog.com/wp-content/uploads/2026/12/HaTniUKXYAAPVLG.jpg"
-      },
-      "score": 5,
-      "category": "learning",
-      "reason": "Vivid mosaic find, but single site framed by war rubble",
-      "keptOn": "2026-12-31"
-    },
-    {
-      "item": {
-        "id": "ebe036d5779a",
-        "title": "Scientists solve a 40-year mystery behind the molecular machine that keeps deadly parasites alive",
-        "url": "https://www.sciencedaily.com/releases/2026/12/261212075354.htm",
-        "sourceId": "sciencedaily-environment",
-        "sourceName": "ScienceDaily",
-        "rssCategories": [],
-        "publishedAt": "2026-12-31T06:33:56.000Z",
-        "description": "Scientists have uncovered the inner workings of a gigantic molecular machine that dangerous parasites depend on to survive, solving a nearly 40-year-old mystery. Its unique features could allow researchers to develop drugs that selectively disable parasites without harming human cells."
-      },
-      "score": 5,
-      "category": "science",
-      "reason": "Parasite machine mystery solved; drug potential not yet shown",
-      "keptOn": "2027-01-01"
-    },
-    {
-      "item": {
-        "id": "260dd699b64a",
-        "title": "Researchers map thousands of novel human cortex transcripts",
-        "url": "https://www.news-medical.net/news/20261231/Researchers-map-thousands-of-novel-human-cortex-transcripts.aspx",
-        "sourceId": "news-medical",
-        "sourceName": "News-Medical",
-        "rssCategories": [],
-        "publishedAt": "2026-12-31T06:28:37.000Z",
-        "description": "Researchers have mapped out thousands of novel transcripts in the cortex of the human brain, creating an atlas which could help identify the genetic cause of developmental disorders in patients for whom a genetic diagnosis has not previously been possible.",
-        "imageUrl": "https://www.news-medical.net/image-handler/picture/2014/7/DNA_Genetics-620x480.jpg"
-      },
-      "score": 5,
-      "category": "science",
-      "reason": "Real research atlas, but ordinary with no striking number",
-      "keptOn": "2026-12-31"
-    },
-    {
-      "item": {
-        "id": "e7041e4c347e",
-        "title": "Family-focused therapy improves functioning in youth at risk for psychosis",
-        "url": "https://www.news-medical.net/news/20261231/Family-focused-therapy-improves-functioning-in-youth-at-risk-for-psychosis.aspx",
-        "sourceId": "news-medical",
-        "sourceName": "News-Medical",
-        "rssCategories": [],
-        "publishedAt": "2026-12-31T05:52:14.000Z",
-        "description": "Social withdrawal, loss of motivation and difficulty engaging in everyday activities are among the most persistent and challenging symptoms experienced by young people at clinical high risk for psychosis. A new UCLA-led clinical trial suggests that therapy involving the whole family could help.",
-        "imageUrl": "https://www.news-medical.net/image-handler/picture/2014/7/Psychosis-620x480.jpg"
-      },
-      "score": 5,
-      "category": "health",
-      "reason": "Clinical trial result for youth at risk, modest reach",
-      "keptOn": "2026-12-31"
-    },
-    {
-      "item": {
-        "id": "ae697c0f73b9",
-        "title": "Waymo Brings Autonomous Rides to More US Cities",
-        "url": "https://humanprogress.org/waymo-brings-autonomous-rides-to-more-us-cities/",
-        "sourceId": "human-progress",
-        "sourceName": "Human Progress",
-        "rssCategories": [],
-        "publishedAt": "2026-12-31T04:16:38.000Z",
-        "description": "“This year, we grew our commercial service from five major U.S. cities to 15, bringing safe, delightful, fully autonomous rides to communities across the country, including Dallas, Denver, Houston, Las Vegas, Miami, Nashville, Orlando, San Antonio, San Diego, and Tampa. We expanded to serve six major airports, and launched teen accounts in seven additional places,...",
-        "detail": "“This year, we grew our commercial service from five major U.S. cities to 15, bringing safe, delightful, fully autonomous rides to communities across the country, including Dallas, Denver, Houston, Las Vegas, Miami, Nashville, Orlando, San Antonio, San Diego, and Tampa. We expanded to serve six major airports, and launched teen accounts in seven additional places, giving young riders independence and their parents peace of mind. Tripling our commercial footprint meant more people choosing Waymo for their everyday trips. Today the Waymo Driver travels more than 7 million miles every week, and last week, provided more than 925,000 rides. Our expansions this year brought our lifetime mileage to over 420 million fully autonomous miles, with more than half of those miles driven this year. We added over 1,200 square miles of operating area and grew our fleet to over 7,000 vehicles, making Waymo even more useful for everyday needs. Alongside the introduction of the spacious, rider-focused Ojai and the sixth-generation Waymo Driver, we began on-road autonomous testing of our Georgia-built Hyundai IONIQ 5 vehicles, and introduced the world to our Toyota bZ4X platform, which we’ll integrate with the Waymo Driver at Toyota’s Takaoka plant.” From Waypoint ."
-      },
-      "score": 5,
-      "category": "science",
-      "reason": "Company self-promotion of robotaxi expansion, somewhat routine",
-      "keptOn": "2026-12-31"
     }
   ]
 }
